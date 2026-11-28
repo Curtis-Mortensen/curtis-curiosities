@@ -69,7 +69,7 @@ Problems hit while making it:
 - Cut points from Curtis were often half a second off what he described. Checking 5 frames around each
   point (1 s apart), and a frame-by-frame canvas-coverage readout at joins, found the exact spots,
   including 5 zoomed-out frames left at one join.
-- The 4th clip-join frame landing on a zoom-out at a cut is the kind of thing `flicker_scan.py` catches.
-  Run it on the short cut too.
+- A join that lands on a few zoomed-out frames is the kind of thing `flicker_scan.py` catches, so run it
+  (after `canvas_frac.py` at 30 fps) on every short cut too.
 
 Tested: these scripts reproduce the delivered Folk Hero short and vertical cuts. The vertical frames matched exactly.
