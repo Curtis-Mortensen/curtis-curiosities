@@ -2,6 +2,11 @@
 
 This log records changes to the workspace index and the choices made while keeping it aligned with the folders in this repository.
 
+## 2026-11-28 — Add Timelapse Zoom Cuts
+
+- Added `Timelapse-Zoom-Cuts/`: scripts that turn the artist's Krita recordings into a timelapse with the zoom checks cut. History and decisions are in its own `dev-log.md`.
+- Added it to the README's Other projects table.
+
 ## 2026-11-05 — Archive Research Bot leftovers
 
 - Moved `Research-Bot/dev-log.md` and the TTS emotion/sound-tag comparison report (merged via PR #57) into `archive/Research-Bot/`, since `Research-Bot/` was retired in the reorganization.
