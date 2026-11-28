@@ -41,3 +41,35 @@ script, per the repo's no-defensive-code rule. ffmpeg itself reports both errors
 Tested: `run_all.py` on clips 3 and 5 (2 min). Its keep lists matched the delivered timelapse exactly,
 it found 0 leftover flickers, and `review.png` showed the 3 close-call cuts (zoomed-out overviews held 4-6 s).
 The PowerShell script has been rendered here only through its bash twin, not yet on Windows.
+
+## 2026-11-28 — Short cut and vertical (TikTok/Shorts) scripts
+
+Added `short_cut.py`, `edit_short.py`, `find_pauses.py` and `vertical.py`. These are the steps used to make the
+Folk Hero short loop and its 9:16 version.
+
+Decisions (Curtis):
+- The short cut is picked by Curtis from the full 15x video, as keep-ranges. It loops: the finished drawing is
+  held 2 s at the start and the end.
+- Further trims are given in the short video's own timestamps, which `edit_short.py` translates back.
+- Vertical keeps only the canvas, on a background of the canvas's own colour. The window is as wide as the canvas
+  (at most 900 px), so the whole drawing fits at the start and end, and zoomed-in moments aren't blown up.
+- The camera never wanders side to side. Each view gets one straight-line pan fitted to where the strokes
+  happened, or holds still if they barely move.
+
+Problems hit while making it:
+- Cutting one video into eight pieces with `trim` in one ffmpeg run used too much memory and was killed.
+  Switched to a single `select` filter.
+- The first vertical version cropped inside the canvas, which was too zoomed in and cut off the finished
+  drawing. It also followed the pen with a 1.5 s moving average, which drifted side to side.
+  Replaced with padding plus straight-line pans.
+- A background colour sampled once didn't match every view, which left a faint box. It's now measured per
+  frame and eased.
+- Rotated-canvas views showed gray corners. Big gray patches are now painted with the background.
+  A morphological opening keeps sketch lines safe.
+- Cut points from Curtis were often half a second off what he described. Checking 5 frames around each
+  point (1 s apart), and a frame-by-frame canvas-coverage readout at joins, found the exact spots,
+  including 5 zoomed-out frames left at one join.
+- The 4th clip-join frame landing on a zoom-out at a cut is the kind of thing `flicker_scan.py` catches.
+  Run it on the short cut too.
+
+Tested: these scripts reproduce the delivered Folk Hero short and vertical cuts. The vertical frames matched exactly.

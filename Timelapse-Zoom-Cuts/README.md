@@ -20,6 +20,10 @@ views → keep, including zoomed-in and panned views where he's actually drawing
 | `flicker_scan.py` | Checks the finished timelapse for any flickers that slipped through |
 | `review_sheet.py` | Makes one picture of the close calls and leftover flickers for a human to check |
 | `run_all.py` | Runs everything above in order with one command |
+| `short_cut.py` | Builds a short, loopable cut from pieces of the full timelapse, with the finished drawing held at both ends |
+| `edit_short.py` | Removes more pieces using the short video's own timestamps |
+| `find_pauses.py` | Lists stretches where the screen sits completely still |
+| `vertical.py` | Turns a widescreen cut into 9:16 for TikTok/Shorts: canvas only, padded background, straight-line pans |
 
 ## Running it
 
@@ -38,6 +42,14 @@ To re-render on Windows (ffmpeg via `winget install Gyan.FFmpeg`):
 ```
 powershell -ExecutionPolicy Bypass -File .\make_final_timelapse.ps1 -Folder "C:\path\to\clips" -Speed 15 -Fps 30 -Output "timelapse.mp4"
 ```
+
+## Short and vertical cuts
+
+1. Write `segs.json`: the pieces of the full timelapse to keep, in seconds, e.g. `[[0,10.4],[29.8,32.6]]`.
+2. `python3 short_cut.py work/timelapse-15x.mp4 segs.json short.mp4` (adds 2 s of the finished drawing at both ends).
+3. More trims, in short-video time: `python3 edit_short.py segs.json 72-74.1 86-94`, then rerun step 2.
+   `python3 find_pauses.py short.mp4` lists still stretches worth cutting.
+4. `python3 vertical.py short.mp4 short-vertical.mp4` (needs opencv-python).
 
 ## Tuning
 
