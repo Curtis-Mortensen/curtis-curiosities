@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+ELI5: This is the list of news sources for the weekly roundup email.
+OPML is a standard "list of feeds" format, so the same file does two jobs:
+  1. A reader app (NetNewsWire, Feedly, Inoreader) can import it, so you can read the feeds yourself.
+  2. The weekly agent reads this list to know which feeds to check (see AGENT-INSTRUCTIONS.md).
+Each <outline> line is one feed: "text" is its name, "xmlUrl" is the feed address,
+"htmlUrl" is the normal web page. "category" tells the agent which topic it usually covers.
+Feeds marked "community feed" come from the Olshansk/rss-feeds project on GitHub, because
+that company has no official RSS feed. They can lag behind or stop updating.
+To add a source: copy a line and change the name and addresses. To drop one: delete its line.
+This repo is PUBLIC: never put a paid Substack's private feed link in here.
+All feeds were checked and loading on 2026-12-01.
+-->
+<opml version="2.0">
+  <head>
+    <title>Curtis - weekly roundup feeds</title>
+    <dateCreated>Tue, 01 Dec 2026 00:00:00 GMT</dateCreated>
+  </head>
+  <body>
+    <outline text="Companies" title="Companies">
+      <outline type="rss" text="Kilo Blog" xmlUrl="https://blog.kilo.ai/feed" htmlUrl="https://blog.kilo.ai" category="coding-agents"/>
+      <outline type="rss" text="Cursor Changelog" xmlUrl="https://cursor.com/changelog/rss.xml" htmlUrl="https://cursor.com/changelog" category="coding-agents"/>
+      <outline type="rss" text="Cursor Blog (community feed)" xmlUrl="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cursor.xml" htmlUrl="https://cursor.com/blog" category="coding-agents"/>
+      <outline type="rss" text="GitHub Changelog" xmlUrl="https://github.blog/changelog/feed/" htmlUrl="https://github.blog/changelog/" category="coding-agents"/>
+      <outline type="rss" text="The GitHub Blog" xmlUrl="https://github.blog/feed/" htmlUrl="https://github.blog" category="coding-agents"/>
+      <outline type="rss" text="Anthropic News (community feed)" xmlUrl="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml" htmlUrl="https://www.anthropic.com/news" category="models"/>
+      <outline type="rss" text="Anthropic Engineering (community feed)" xmlUrl="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml" htmlUrl="https://www.anthropic.com/engineering" category="coding-agents"/>
+      <outline type="rss" text="OpenAI News" xmlUrl="https://openai.com/news/rss.xml" htmlUrl="https://openai.com/news" category="models"/>
+      <outline type="rss" text="xAI / Grok News (community feed)" xmlUrl="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_xainews.xml" htmlUrl="https://x.ai/news" category="models"/>
+      <outline type="rss" text="METR" xmlUrl="https://metr.org/feed.xml" htmlUrl="https://metr.org" category="research"/>
+    </outline>
+    <outline text="Substacks" title="Substacks">
+      <outline type="rss" text="Latent Space" xmlUrl="https://www.latent.space/feed" htmlUrl="https://www.latent.space" category="coding-agents"/>
+      <outline type="rss" text="Interconnects" xmlUrl="https://www.interconnects.ai/feed" htmlUrl="https://www.interconnects.ai" category="research"/>
+      <outline type="rss" text="Import AI" xmlUrl="https://importai.substack.com/feed" htmlUrl="https://importai.substack.com" category="research"/>
+      <outline type="rss" text="Ahead of AI" xmlUrl="https://magazine.sebastianraschka.com/feed" htmlUrl="https://magazine.sebastianraschka.com" category="research"/>
+      <outline type="rss" text="One Useful Thing" xmlUrl="https://www.oneusefulthing.org/feed" htmlUrl="https://www.oneusefulthing.org" category="general"/>
+    </outline>
+  </body>
+</opml>
