@@ -21,14 +21,23 @@ No Gmail and no browser needed.
    Some sites refuse plain scripts; a normal browser-like user agent usually fixes that.
 3. Drop the noise: hiring posts, event promos, "we're in the news" roundups, and
    duplicates (the same launch covered by several feeds counts once; link the company's own post).
-4. Rank what's left. Curtis cares most about:
-   1. **Coding agents and tools** (Kilo, Cursor, Claude Code, Copilot, Codex and similar)
-   2. **Research and benchmarks** (METR, evals, leaderboards, new papers)
-   3. Everything else (model launches, business news) only if it's a big deal.
+4. Sort what's left into two groups and rank each. Curtis cares most about:
+   - **AI news:**
+     1. **Coding agents and tools** (Kilo, Cursor, Claude Code, Copilot, Codex and similar)
+     2. **Research and benchmarks** (METR, evals, leaderboards, new papers)
+     3. **Genuinely new products**: AI used in a way that seems actually novel or useful, not
+        another chatbot wrapper.
+     4. Model launches only if they're a big deal.
+   - **AI economics:** how companies are investing (spending, data centers, funding rounds),
+     whether AI is replacing or changing jobs, IPOs, and economic data. Give extra weight to
+     **countries outside the US**, especially developing nations: when an AI tool sweeps a
+     country (the way OpenClaw swept China), that's exactly what he wants to hear about.
    The feed's `category` in the OPML is a hint, not a rule. Judge each post by what it says.
 5. Write the section in this shape:
    - **AI news this week** (5-8 items, best first): title, source, one or two lines in your
      own words on what happened and why it matters to someone who uses coding agents, link.
+   - **AI economics** (3-6 items, same format): lead with the number or the country when there
+     is one ("India's IT services hiring fell 12%...").
    - **Also out this week**: one line each, at most 8.
    - **Feeds that didn't load**: names only (leave out if none).
 6. Keep any quote under 15 words. Summarize in your own words.

@@ -6,8 +6,8 @@ points to the real files: the feed list, the agent instructions, and the dev log
 # Newsletter Feed
 
 A weekly AI-news roundup built from RSS feeds instead of a crowded inbox. Every Sunday a
-Claude scheduled task reads the feeds, picks the best posts (coding agents and research
-first), and puts them in one email alongside job openings and a recap of the week.
+Claude scheduled task reads the feeds, picks the best posts (coding agents, research, and AI economics
+around the world), and puts them in one email alongside job openings and a recap of the week.
 
 **Plan:** GitHub Issue #61. **Status:** step 1 (feed list and instructions).
 

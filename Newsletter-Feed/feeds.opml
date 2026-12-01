@@ -11,6 +11,8 @@ that company has no official RSS feed. They can lag behind or stop updating.
 To add a source: copy a line and change the name and addresses. To drop one: delete its line.
 This repo is PUBLIC: never put a paid Substack's private feed link in here.
 All feeds were checked and loading on 2026-12-01.
+Categories: coding-agents, research, economics (investment, jobs, IPOs), global (countries outside
+the US), products (new AI products), models, general.
 -->
 <opml version="2.0">
   <head>
@@ -36,6 +38,11 @@ All feeds were checked and loading on 2026-12-01.
       <outline type="rss" text="Import AI" xmlUrl="https://importai.substack.com/feed" htmlUrl="https://importai.substack.com" category="research"/>
       <outline type="rss" text="Ahead of AI" xmlUrl="https://magazine.sebastianraschka.com/feed" htmlUrl="https://magazine.sebastianraschka.com" category="research"/>
       <outline type="rss" text="One Useful Thing" xmlUrl="https://www.oneusefulthing.org/feed" htmlUrl="https://www.oneusefulthing.org" category="general"/>
+      <outline type="rss" text="Exponential View" xmlUrl="https://www.exponentialview.co/feed" htmlUrl="https://www.exponentialview.co" category="economics"/>
+      <outline type="rss" text="Noahpinion" xmlUrl="https://www.noahpinion.blog/feed" htmlUrl="https://www.noahpinion.blog" category="economics"/>
+      <outline type="rss" text="ChinaTalk" xmlUrl="https://www.chinatalk.media/feed" htmlUrl="https://www.chinatalk.media" category="global"/>
+      <outline type="rss" text="Ben's Bites" xmlUrl="https://www.bensbites.com/feed" htmlUrl="https://www.bensbites.com" category="products"/>
+      <outline type="rss" text="Rest of World (news site, not a Substack)" xmlUrl="https://restofworld.org/feed/latest" htmlUrl="https://restofworld.org" category="global"/>
     </outline>
   </body>
 </opml>

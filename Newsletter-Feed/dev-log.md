@@ -20,5 +20,11 @@ what went wrong, so the next person (or agent) does not have to guess.
   fit his topics, not from a subscriber ranking (none was checked).
 - The Substack feeds, Kilo and OpenAI returned 403 to a plain Python request but loaded with curl;
   the instructions mention using a browser-like user agent.
+- Curtis then added an **AI economics** topic (investment, jobs, IPOs, economic data, countries
+  outside the US, especially developing nations) and genuinely novel AI products, and allowed up to
+  10 extra sources. Added Exponential View, Noahpinion, ChinaTalk, Ben's Bites, and Rest of World
+  (a news site, not a Substack, picked because it covers tech in developing countries). 20 feeds
+  total, all loading on 2026-12-01. SemiAnalysis was checked but skipped: its public feed's newest
+  post was from Sep 2025.
 - Rewrote `AGENT-INSTRUCTIONS.md` for RSS and removed the Gmail filter steps. Removed the draft
   plan file (`.cursor/plans/`) because the plan now lives in the Issue.
