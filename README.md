@@ -21,6 +21,7 @@ A collection of independent projects and experiments, grouped by topic. Each pro
 | [Cleveland Justice Site](Cleveland-Justice-Site/) | Archived static site concept about justice statistics in Cleveland. |
 | [D&D Manual](DNDR-Manual/) | LaTeX recreation and development files for a D&D rules manual. |
 | [DriveThruCards Deck Automator](DriveThruCards-Deck-Automator/) | Playwright helper and plan for organizing and uploading card art to DriveThruCards. |
+| [Newsletter Feed](Newsletter-Feed/) | Draft plan and agent instructions for turning chosen newsletters into a curated highlights feed. |
 | [nanDECK Scripts](NanDeck-Scripts/) | Card layout tools, including the current Python/PIL rendering workflow and original nanDECK files. |
 | [Quote Wallpapers](Quote-Wallpapers/) | Generate wallpaper images from quotes stored in SQLite. |
 | [Web Design & Dev](Web-Design-And-Dev/) | Web projects, including a Next.js marketing site and a band portfolio. |

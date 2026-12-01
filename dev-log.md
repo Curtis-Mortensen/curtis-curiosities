@@ -2,6 +2,11 @@
 
 This log records changes to the workspace index and the choices made while keeping it aligned with the folders in this repository.
 
+## 2026-12-01 — Add Newsletter Feed draft plan
+
+- Added `Newsletter-Feed/` (draft plan with three options, agent instructions, its own dev log) and a row for it in the README's "Other projects" table.
+- Documentation only; no code. The plan is a draft until the human approves an option.
+
 ## 2026-11-05 — Archive Research Bot leftovers
 
 - Moved `Research-Bot/dev-log.md` and the TTS emotion/sound-tag comparison report (merged via PR #57) into `archive/Research-Bot/`, since `Research-Bot/` was retired in the reorganization.
