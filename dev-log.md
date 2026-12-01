@@ -2,6 +2,11 @@
 
 This log records changes to the workspace index and the choices made while keeping it aligned with the folders in this repository.
 
+## 2026-12-01 — Add Newsletter Feed (plan Issue #61, step 1)
+
+- Added `Newsletter-Feed/` (feed list as OPML, agent instructions for a weekly RSS roundup, its own dev log) and a row for it in the README's "Other projects" table.
+- The approved plan lives in GitHub Issue #61, which replaced draft PR #60. Documentation and data only; no code.
+
 ## 2026-11-05 — Archive Research Bot leftovers
 
 - Moved `Research-Bot/dev-log.md` and the TTS emotion/sound-tag comparison report (merged via PR #57) into `archive/Research-Bot/`, since `Research-Bot/` was retired in the reorganization.
