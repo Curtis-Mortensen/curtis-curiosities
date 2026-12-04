@@ -73,3 +73,21 @@ Problems hit while making it:
   (after `canvas_frac.py` at 30 fps) on every short cut too.
 
 Tested: these scripts reproduce the delivered Folk Hero short and vertical cuts. The vertical frames matched exactly.
+
+## 2026-12-03 — Clip order bug with OBS filenames (Mimic chest timelapse)
+
+Bug: the joined timelapse came out in the wrong order. `make_final_ps1.py` sorted clips by the first number
+in each clip's filename. OBS names like `2026-09-29 22-39-24.mp4` all start with the year, so every clip got
+the same key and the order was whatever `glob` returned. The per-clip checks didn't catch it, because they only
+look inside each clip, not at the order of the joined video.
+
+Fix: sort by the `<N>` that `run_all.py` puts at the front of each cuts JSON name, which is the order in
+clips.txt. Numbered names like `folk-hero 7 ...` already relied on clips.txt order matching their number, so
+nothing changes for them.
+
+Process note (saved in the skill): order is decided from each clip's first and last frame, even when Curtis
+lists an order, and checked again on the joined video with a contact sheet.
+
+Tested: regenerated the render script for the 4 Mimic chest clips; the `-i` order matched clips.txt and the
+re-rendered video ran from blank sketch to finished drawing. Rendering clips one at a time and joining them
+with the concat demuxer (`-c copy`) also worked.
