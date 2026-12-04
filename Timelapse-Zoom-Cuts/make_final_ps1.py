@@ -6,8 +6,8 @@
 #   speed or frame rate without redoing the detection.
 #
 # What it does:
-#   Reads one JSON file per clip (written by run_all.py from find_cuts.py's output), sorts them by the
-#   number in the filename, and builds one ffmpeg "filter" that, for each clip:
+#   Reads one JSON file per clip (written by run_all.py from find_cuts.py's output), puts them in order by
+#   the number at the front of each JSON's name ("<N> <file>.json", N from clips.txt), and builds one ffmpeg "filter" that, for each clip:
 #     select   -> keeps only the kept time ranges
 #     setpts   -> squeezes time so the video plays Speed times faster
 #     fps      -> sets the output frame rate
@@ -24,8 +24,12 @@
 import sys, json, glob, os, re
 
 cuts_dir, out = sys.argv[1], sys.argv[2]
-items = [json.load(open(p)) for p in glob.glob(os.path.join(cuts_dir, "*.json"))]
-items.sort(key=lambda d: int(re.search(r'\d+', d["file"]).group()))   # clip order = first number in the name
+# Clip order = the N that run_all.py puts at the front of each JSON name ("<N> <file>.json"), i.e. the order
+# in clips.txt. (Sorting by the first number in the clip's own name broke on OBS names like
+# "2026-09-29 22-39-24.mp4", where every clip starts with the year.)
+paths = sorted(glob.glob(os.path.join(cuts_dir, "*.json")),
+               key=lambda p: int(re.match(r'\d+', os.path.basename(p)).group()))
+items = [json.load(open(p)) for p in paths]
 
 
 def filt(speed_var, fps_var):
