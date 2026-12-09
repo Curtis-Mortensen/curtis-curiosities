@@ -23,6 +23,7 @@ A collection of independent projects and experiments, grouped by topic. Each pro
 | [DriveThruCards Deck Automator](DriveThruCards-Deck-Automator/) | Playwright helper and plan for organizing and uploading card art to DriveThruCards. |
 | [nanDECK Scripts](NanDeck-Scripts/) | Card layout tools, including the current Python/PIL rendering workflow and original nanDECK files. |
 | [Quote Wallpapers](Quote-Wallpapers/) | Generate wallpaper images from quotes stored in SQLite. |
+| [Timelapse Tools](Timelapse-Tools/) | PowerShell + ffmpeg script that turns drawing recordings into a sped-up timelapse with zoom checks cut. |
 | [Web Design & Dev](Web-Design-And-Dev/) | Web projects, including a Next.js marketing site and a band portfolio. |
 | [Win Install](Win-Install/) | PowerShell and winget setup scripts for a fresh Windows machine. |
 
