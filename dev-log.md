@@ -2,6 +2,10 @@
 
 This log records changes to the workspace index and the choices made while keeping it aligned with the folders in this repository.
 
+## 2026-12-09 — Add Timelapse Tools
+
+- Added `Timelapse-Tools/make_final_timelapse.ps1`, the Folk Hero drawing timelapse script (cuts zoom checks, speeds up and joins clips). Moved here from loose storage in Google Drive so the script lives with Curtis's other code.
+
 ## 2026-11-05 — Archive Research Bot leftovers
 
 - Moved `Research-Bot/dev-log.md` and the TTS emotion/sound-tag comparison report (merged via PR #57) into `archive/Research-Bot/`, since `Research-Bot/` was retired in the reorganization.
