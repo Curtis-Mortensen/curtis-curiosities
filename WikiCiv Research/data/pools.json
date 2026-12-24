@@ -1,0 +1,32 @@
+{
+ "farming": {
+  "query": "(\"crop\" OR \"soil\" OR \"seed\") AND (\"tolerance\" OR \"variety trial\" OR \"soil test\" OR \"low input\" OR \"yield response\")",
+  "all": 158270,
+  "cited_over_50": 21480,
+  "open_access": 85615
+ },
+ "materials": {
+  "query": "(\"steel\" OR \"aluminium\" OR \"aluminum\" OR \"cast iron\" OR \"copper alloy\") AND (\"recycling\" OR \"scrap\" OR \"heat treatment\" OR \"alloy identification\" OR \"foundry\")",
+  "all": 100442,
+  "cited_over_50": 6489,
+  "open_access": 40714
+ },
+ "medicine": {
+  "query": "(\"low-resource\" OR \"austere\" OR \"improvised\" OR \"resource-limited\") AND (\"treatment\" OR \"diagnosis\" OR \"drug preparation\" OR \"surgery\")",
+  "all": 47546,
+  "cited_over_50": 2588,
+  "open_access": 33533
+ },
+ "power": {
+  "query": "(\"steam engine\" OR \"water wheel\" OR \"micro-hydro\" OR \"small wind turbine\" OR \"boiler\") AND (\"design\" OR \"efficiency\" OR \"safety\")",
+  "all": 48085,
+  "cited_over_50": 1970,
+  "open_access": 18863
+ },
+ "electronics": {
+  "query": "(\"electronic waste\" OR \"salvage\" OR \"component reuse\" OR \"crystal radio\" OR \"vacuum tube\") AND (\"repair\" OR \"reuse\" OR \"recovery\" OR \"test\")",
+  "all": 33194,
+  "cited_over_50": 3225,
+  "open_access": 15041
+ }
+}
