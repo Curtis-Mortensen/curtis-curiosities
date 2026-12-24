@@ -1,0 +1,80 @@
+time_utc,stage,job,counted_tokens,cache_reads,web_searches,list_price_usd,ok
+2026-12-24T19:35:33+00:00,screen,04-low-radionuclide-crops,29535,0,0,0.00603,True
+2026-12-24T19:35:56+00:00,find pages,04-low-radionuclide-crops,99836,10656,4,0.0536,True
+2026-12-24T19:36:21+00:00,extract facts,04-low-radionuclide-crops/3,18010,0,0,0.00516,True
+2026-12-24T19:36:22+00:00,extract facts,04-low-radionuclide-crops/1,35730,0,0,0.00879,True
+2026-12-24T19:36:23+00:00,extract facts,04-low-radionuclide-crops/2,18676,0,0,0.00554,True
+2026-12-24T19:36:37+00:00,extract facts,04-low-radionuclide-crops/6,23024,665,0,0.00567,True
+2026-12-24T19:36:41+00:00,extract facts,04-low-radionuclide-crops/5,24114,665,0,0.00635,True
+2026-12-24T19:36:43+00:00,extract facts,04-low-radionuclide-crops/4,27134,665,0,0.0072,True
+2026-12-24T19:36:48+00:00,extract facts,04-low-radionuclide-crops/7,7250,665,0,0.00233,True
+2026-12-24T19:36:50+00:00,extract facts,04-low-radionuclide-crops/8,6520,665,0,0.00195,True
+2026-12-24T19:38:17+00:00,extract facts,04-low-radionuclide-crops/3,4328,12127,0,0.00208,True
+2026-12-24T19:38:18+00:00,extract facts,04-low-radionuclide-crops/2,4730,11991,0,0.00228,True
+2026-12-24T19:38:21+00:00,extract facts,04-low-radionuclide-crops/1,5183,29556,0,0.00268,True
+2026-12-24T19:38:32+00:00,extract facts,04-low-radionuclide-crops/6,3434,19473,0,0.00171,True
+2026-12-24T19:38:33+00:00,extract facts,04-low-radionuclide-crops/5,4516,19045,0,0.00224,True
+2026-12-24T19:38:41+00:00,extract facts,04-low-radionuclide-crops/8,2267,4387,0,0.00097,True
+2026-12-24T19:38:43+00:00,extract facts,04-low-radionuclide-crops/7,3629,4321,0,0.00165,True
+2026-12-24T19:38:46+00:00,extract facts,04-low-radionuclide-crops/4,8267,21222,0,0.00414,True
+2026-12-24T19:39:39+00:00,check facts,04-low-radionuclide-crops,21622,550,0,0.0083,True
+2026-12-24T19:40:01+00:00,write cards,04-low-radionuclide-crops,9553,0,0,0.00349,True
+2026-12-24T19:40:31+00:00,nz trials,2026-Harvest-Snippet-13.pdf,3491,0,0,0.00073,True
+2026-12-24T19:40:31+00:00,nz trials,2026-Harvest-Snippet-1.pdf,3633,0,0,0.00078,True
+2026-12-24T19:40:32+00:00,nz trials,2026-Harvest-Snippet-15.pdf,2740,751,0,0.00059,True
+2026-12-24T19:40:33+00:00,nz trials,2026-Harvest-Snippet-12.pdf,4083,0,0,0.00099,True
+2026-12-24T19:40:33+00:00,nz trials,2026-Harvest-Snippet-10.pdf,4288,0,0,0.0011,True
+2026-12-24T19:40:34+00:00,nz trials,2026-Harvest-Snippet-11.pdf,4355,0,0,0.00112,True
+2026-12-24T19:40:35+00:00,nz trials,2026-Harvest-Snippet-17.pdf,3479,751,0,0.00087,True
+2026-12-24T19:40:37+00:00,nz trials,2026-Harvest-Snippet-8.pdf,3429,751,0,0.00089,True
+2026-12-24T19:40:38+00:00,nz trials,2026-Harvest-Snippet-3.pdf,3293,751,0,0.00091,True
+2026-12-24T19:40:38+00:00,nz trials,426747-FAR-harvest-snippets-2024-issue-10.pdf,3595,751,0,0.00093,True
+2026-12-24T19:40:39+00:00,nz trials,2026-Harvest-snippet-7.pdf,3499,751,0,0.00093,True
+2026-12-24T19:40:40+00:00,nz trials,2026-Harvest-Snippet-9.pdf,3787,751,0,0.00106,True
+2026-12-24T19:40:41+00:00,nz trials,426747-FAR-harvest-snippets-2024-issue-12.pdf,3316,751,0,0.00088,True
+2026-12-24T19:40:42+00:00,nz trials,426747-FAR-harvest-snippets-2024-issue-13.pdf,3231,751,0,0.00083,True
+2026-12-24T19:40:44+00:00,nz trials,426747-FAR-harvest-snippets-2024-issue-14.pdf,3315,751,0,0.00087,True
+2026-12-24T19:40:44+00:00,nz trials,426747-FAR-harvest-snippets-2024-issue-5.pdf,3395,751,0,0.00089,True
+2026-12-24T19:40:45+00:00,nz trials,426747-FAR-harvest-snippets-2024-issue-8.pdf,3426,751,0,0.00084,True
+2026-12-24T19:40:45+00:00,nz trials,426747-FAR-harvest-snippets-2024-issue-7.pdf,3386,751,0,0.0009,True
+2026-12-24T19:40:46+00:00,nz trials,426747-FAR-harvest-snippets-2024-issue-6.pdf,3453,751,0,0.00093,True
+2026-12-24T19:40:46+00:00,nz trials,426747-FAR-harvest-snippets-2024-issue-9.pdf,3591,751,0,0.00092,True
+2026-12-24T19:40:48+00:00,nz trials,FAR-harvest-snippets-2024-issue-1.pdf,5832,751,0,0.00135,True
+2026-12-24T19:40:50+00:00,nz trials,FAR-harvest-snippets-2025-issue-11.pdf,3434,751,0,0.00092,True
+2026-12-24T19:40:50+00:00,nz trials,FAR-harvest-snippets-2025-issue-13.pdf,3177,751,0,0.0008,True
+2026-12-24T19:40:50+00:00,nz trials,FAR-harvest-snippets-2025-issue-12.pdf,3347,751,0,0.00086,True
+2026-12-24T19:40:51+00:00,nz trials,FAR-harvest-snippets-2025-issue-14.pdf,3187,751,0,0.00081,True
+2026-12-24T19:40:52+00:00,nz trials,FAR-harvest-snippets-2025-issue-15.pdf,3394,751,0,0.00088,True
+2026-12-24T19:40:54+00:00,nz trials,FAR-harvest-snippets-2025-issue-16.pdf,3330,751,0,0.00088,True
+2026-12-24T19:40:54+00:00,nz trials,FAR-harvest-snippets-2025-issue-17.pdf,3458,751,0,0.00085,True
+2026-12-24T19:40:55+00:00,nz trials,FAR-harvest-snippets-2025-issue-2.pdf,3962,751,0,0.00102,True
+2026-12-24T19:40:55+00:00,nz trials,FAR-harvest-snippets-2025-issue-18.pdf,3671,751,0,0.00095,True
+2026-12-24T19:40:57+00:00,nz trials,FAR-harvest-snippets-2025-issue-4.pdf,3411,751,0,0.0009,True
+2026-12-24T19:40:57+00:00,nz trials,FAR-harvest-snippets-2025-issue-6.pdf,3692,751,0,0.00095,True
+2026-12-24T19:40:58+00:00,nz trials,FAR-harvest-snippets-2025-issue-7.pdf,3402,751,0,0.00088,True
+2026-12-24T19:41:00+00:00,nz trials,FAR-harvest-snippets-2025-issue-8.pdf,3301,751,0,0.00086,True
+2026-12-24T19:41:00+00:00,nz trials,FAR-harvest-snippets-2025-issue-9.pdf,3343,751,0,0.00087,True
+2026-12-24T19:41:02+00:00,nz trials,FAR-harvest-snippets-2026-issue-2.pdf,4101,751,0,0.00107,True
+2026-12-24T19:41:03+00:00,nz trials,Harvest-Snippets-2-Autumn-sown-milling-wheat-cultivar-performance-Mid-Canterbury-Irrigated.pdf,3602,751,0,0.00098,True
+2026-12-24T19:41:03+00:00,nz trials,FAR-harvest-snippets-2026-issue-6.pdf,3564,751,0,0.00094,True
+2026-12-24T19:41:04+00:00,nz trials,Harvest-Snippets-3-Autumn-sown-feed-and-biscuit-wheat-cultivar-performance-South-Canterbury-Dryland.pdf,3574,751,0,0.00089,True
+2026-12-24T19:41:04+00:00,nz trials,Harvest-Snippets-4-Autumn-sown-feed-and-biscuit-wheat-cultivar-performance-Manawatu-Dryland.pdf,3719,751,0,0.00091,True
+2026-12-24T19:41:36+00:00,screen,debug-60,12295,0,0,0.00323,True
+2026-12-24T19:44:27+00:00,screen,04-low-radionuclide-crops/1,20267,0,0,0.0053,True
+2026-12-24T19:44:46+00:00,screen,04-low-radionuclide-crops/101,20266,0,0,0.00539,True
+2026-12-24T19:46:01+00:00,screen,04-low-radionuclide-crops/1,19097,0,0,0.00497,True
+2026-12-24T19:46:18+00:00,screen,04-low-radionuclide-crops/101,21618,0,0,0.00548,True
+2026-12-24T19:46:20+00:00,screen,04-low-radionuclide-crops/101,2104,0,0,0.00049,True
+2026-12-24T19:48:05+00:00,extract facts,04-low-radionuclide-crops/5,23282,0,0,0.0057,True
+2026-12-24T19:48:07+00:00,extract facts,04-low-radionuclide-crops/4,26280,0,0,0.00655,True
+2026-12-24T19:48:10+00:00,extract facts,04-low-radionuclide-crops/2,17623,0,0,0.00499,True
+2026-12-24T19:48:16+00:00,extract facts,04-low-radionuclide-crops/3,19443,0,0,0.00586,True
+2026-12-24T19:48:17+00:00,extract facts,04-low-radionuclide-crops/1,36630,0,0,0.00922,True
+2026-12-24T19:48:18+00:00,extract facts,04-low-radionuclide-crops/6,22607,715,0,0.00546,True
+2026-12-24T19:48:18+00:00,extract facts,04-low-radionuclide-crops/7,7416,715,0,0.00241,True
+2026-12-24T19:48:20+00:00,extract facts,04-low-radionuclide-crops/8,6693,715,0,0.00203,True
+2026-12-24T19:48:35+00:00,extract facts,04-low-radionuclide-crops/9,22591,715,0,0.006,True
+2026-12-24T19:48:38+00:00,extract facts,04-low-radionuclide-crops/11,22619,715,0,0.00607,True
+2026-12-24T19:48:44+00:00,extract facts,04-low-radionuclide-crops/10,26659,715,0,0.00765,True
+2026-12-24T19:49:24+00:00,check facts,04-low-radionuclide-crops,60822,550,0,0.01508,True
+2026-12-24T19:50:08+00:00,write cards,04-low-radionuclide-crops,19963,0,0,0.0073,True
