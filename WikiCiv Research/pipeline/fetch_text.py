@@ -19,6 +19,7 @@ def to_text(url):
         if not files:
             return ""
         url = files[0]["_links"]["content"]["href"]
+    url = url.replace("http://", "https://")  # only secure addresses get through from here
     # PubMed Central web pages block scripts, but Europe PMC officially serves the same papers.
     paper = re.search(r"ncbi\.nlm\.nih\.gov/.*?(PMC\d+)", url)
     if paper:

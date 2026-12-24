@@ -1,0 +1,786 @@
+{
+ "question": "Which essential medicines can be made or preserved locally?",
+ "quotes_not_found": 21,
+ "rejected_by_checker": [
+  {
+   "id": "F2",
+   "why": "Source gives total osmolarity as 245 mOsmol/l; the claim states mmol/l, a unit change."
+  },
+  {
+   "id": "F18",
+   "why": "Source says polyethylene 'should be considered' only for immediate use; claim makes it a mandatory 'should be used'."
+  },
+  {
+   "id": "F21",
+   "why": "Source gives weight x 75 ml only; the 'for the first 4 hours' timing appears nowhere in the quote or passage."
+  },
+  {
+   "id": "F43",
+   "why": "Table gives 'Total Osmolarity 245' with no unit; the claim's 'mmol/litre' is not stated in the provided text."
+  },
+  {
+   "id": "F75",
+   "why": "Quote only says no cross-country vaccine comparison exists; it does not support a claim about other essential medicines."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "ORAL REHYDRATION SALTS Production of the new ORS (WHO/UNICEF)",
+   "link": "https://iris.who.int/server/api/core/bitstreams/e52f1746-cf33-4a63-9f97-4c0bfaaeb230/content",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 13
+  },
+  {
+   "id": "S2",
+   "title": "The Treatment of Diarrhoea: A manual for physicians and other senior health workers",
+   "link": "https://iris.who.int/server/api/core/bitstreams/df59ceab-2498-4a64-bd93-ad7566addb4e/content",
+   "found_through": "web search",
+   "licence": "© World Health Organization 2005. All rights reserved. Requests to reproduce or translate WHO publications, whether for sale or noncommercial distribution, should be addressed to WHO Press.",
+   "facts_kept": 10
+  },
+  {
+   "id": "S3",
+   "title": "Threats posed by stockpiles of expired pharmaceuticals in low- and middle-income countries: a Ugandan perspective",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5537748/",
+   "found_through": "web search",
+   "licence": "This is an open access article distributed under the terms of the Creative Commons Attribution IGO License (http://creativecommons.org/licenses/by/3.0/igo/legalcode), which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited.",
+   "facts_kept": 11
+  },
+  {
+   "id": "S4",
+   "title": "Oral rehydration salts : production of the new ORS",
+   "link": "https://iris.who.int/handle/10665/69227",
+   "found_through": "WHO IRIS",
+   "licence": "© World Health Organization 2006 All rights reserved. Reproduction or translation of WHO publications, for sale or noncommercial distribution, requires permission from WHO Press.",
+   "facts_kept": 13
+  },
+  {
+   "id": "S5",
+   "title": "The use of expired resuscitation medications for life-threatening first aid conditions: a systematic search and narrative review.",
+   "link": "https://europepmc.org/article/PMC/PMC12546671",
+   "found_through": "Europe PMC",
+   "licence": "cc by",
+   "facts_kept": 13
+  },
+  {
+   "id": "S6",
+   "title": "Replacement of intravenous therapy by oral rehydration solution in a large treatment centre for diarrhoea with dehydration*",
+   "link": "https://iris.who.int/handle/10665/260675",
+   "found_through": "WHO IRIS",
+   "licence": "© World Health Organization 1998 (printed on the article pages; no other licence statement seen)",
+   "facts_kept": 2
+  },
+  {
+   "id": "S7",
+   "title": "Vaccine Handling Management in Korea, Japan, and Taiwan: A Comparative Study of Storage Standards, Implementation Practices, and Regulatory Approaches.",
+   "link": "https://europepmc.org/article/PMC/PMC13457786",
+   "found_through": "Europe PMC",
+   "licence": "cc by-nc",
+   "facts_kept": 13
+  },
+  {
+   "id": "S8",
+   "title": "Oral rehydration therapy : from theory to practice",
+   "link": "https://iris.who.int/handle/10665/47494",
+   "found_through": "WHO IRIS",
+   "licence": "not stated",
+   "facts_kept": 1
+  },
+  {
+   "id": "S9",
+   "title": "Draft regional guidelines on stability testing of active substances and pharmaceutical products",
+   "link": "https://iris.who.int/handle/10665/122424",
+   "found_through": "WHO IRIS",
+   "licence": "not stated",
+   "facts_kept": 5
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "source": "S1",
+   "claim": "The new ORS formulation contains 2.6 g/litre sodium chloride, 13.5 g/litre anhydrous glucose, 1.5 g/litre potassium chloride and 2.9 g/litre trisodium citrate dihydrate, giving a total of 20.5 g/litre.",
+   "quote": "Sodium chloride  2.6  12.683  Sodium  75",
+   "context_quote": "TABLE 1. Composition of the new ORS formulation; headings: New ORS grams/litre | % | New ORS mmol/litre",
+   "kind": "data",
+   "limits": "New ORS formulation dissolved in drinking water, per litre of solution"
+  },
+  {
+   "id": "F3",
+   "source": "S1",
+   "claim": "Citrate-containing ORS is stable in tropical countries up to 60°C with no discoloration, and has a shelf-life of 2-3 years without particular storage precautions.",
+   "quote": "stability in tropical countries, where - up to temperatures of 60°C - no discoloration occurs. A shelf-life of 2-3 years can be assumed without any particular storage precautions.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "ORS-citrate formulation in tropical countries"
+  },
+  {
+   "id": "F4",
+   "source": "S1",
+   "claim": "Locally available permeable packaging such as polyethylene can be used for citrate ORS instead of hermetically sealed aluminium laminate, which is not imperative.",
+   "quote": "Packing in hermetically sealed aluminum laminate is not imperative. For example, the use of polyethylene or any other locally available (permeable) packaging material is possible.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "ORS-citrate packaging; applies when local packaging materials are used"
+  },
+  {
+   "id": "F5",
+   "source": "S1",
+   "claim": "Glucose-based ORS mixtures should use anhydrous glucose, because monohydrate glucose with trisodium citrate in hot, humid conditions can cause the mixture to liquefy.",
+   "quote": "Only anhydrous glucose is recommended. Contact of glucose monohydrate with trisodium citrate and prolonged exposure to tropical (hot and humid) conditions can lead to liquefaction of the whole mixture.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "ORS production in tropical (hot and humid) conditions"
+  },
+  {
+   "id": "F6",
+   "source": "S1",
+   "claim": "Glucose for ORS does not need pyrogen-free pharmaceutical grade; an oral grade that meets International Pharmacopoeia limits is fully acceptable.",
+   "quote": "An “oral grade” quality is therefore fully acceptable, provided that the quality is within the limits set in the International Pharmacopoeia (Ph. Int., 4th ed).",
+   "context_quote": "4.1.2 Quality for use in ORS",
+   "kind": "instructions",
+   "limits": "Glucose used for locally made ORS"
+  },
+  {
+   "id": "F7",
+   "source": "S1",
+   "claim": "If glucose is unavailable, health authorities may replace it with sucrose at 40 g for a one-litre solution, in exceptional cases.",
+   "quote": "replace it by sucrose (40 g for a one-litre solution), and apply",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Exceptional cases or when glucose is not available; one-litre solution"
+  },
+  {
+   "id": "F8",
+   "source": "S1",
+   "claim": "Trisodium citrate dihydrate is recommended for ORS because it is more widely available and produced in large quantities; anhydrous citrate costs about 40% more.",
+   "quote": "The recommended ORS-citrate composition contains trisodium citrate, dihydrate in view of the fact that this quality is more widely available on the market and produced in large quantities.",
+   "context_quote": "4.4.2 Quality for use in ORS",
+   "kind": "instructions",
+   "limits": "Sodium citrate for ORS-citrate production"
+  },
+  {
+   "id": "F9",
+   "source": "S1",
+   "claim": "Potassium chloride for ORS can be produced locally; the document lists its essential requirements as assay min. 99%, heavy metals max. 10 µg/g and loss on drying max. 10 mg/g.",
+   "quote": "Assay  min. 99% (calculated with reference to\n  the dried substance)\n  Heavy metals  max. 10 µg/g\n  Loss on drying  max. 10 mg/g",
+   "context_quote": "4.3.4 Order specifications, Potassium chloride (non-injectable)",
+   "kind": "data",
+   "limits": "Potassium chloride used for ORS, when reduced essential requirements are applied"
+  },
+  {
+   "id": "F10",
+   "source": "S1",
+   "claim": "A small production unit must still have quality control facilities, and a modest unit producing a limited number of packets is covered by the same specifications.",
+   "quote": "Since the same specifications are to be applied regardless of quantity and type of production, even a modest production unit producing a limited number of packets will have to be equipped with quality control facilities.",
+   "context_quote": "3.6.2 Decentralized production",
+   "kind": "hazard",
+   "limits": "Decentralized or cottage-industry ORS production"
+  },
+  {
+   "id": "F11",
+   "source": "S1",
+   "claim": "Integrating ORS production into an existing pharmaceutical facility that already makes other powder drugs is generally the most appropriate approach.",
+   "quote": "Generally, the most appropriate approach to ORS production is to integrate it into an existing pharmaceutical production facility, preferably one that is producing other essential drugs",
+   "context_quote": "3.6.3 Integrated or independent ORS production",
+   "kind": "instructions",
+   "limits": "Local production planning where an existing pharmaceutical facility is available"
+  },
+  {
+   "id": "F12",
+   "source": "S1",
+   "claim": "Each finished ORS packet batch must be kept in quarantine until it has passed quality control tests, and a box of packets from each batch is retained for one year longer than the product's shelf life.",
+   "quote": "All batches are kept in a separate quarantine area until they have passed the quality control tests",
+   "context_quote": "6.8 Quarantine",
+   "kind": "instructions",
+   "limits": "Locally produced ORS batches"
+  },
+  {
+   "id": "F13",
+   "source": "S1",
+   "claim": "Packaging boxes and cartons for ORS must be labelled with product name, quantity, batch number, expiry date and manufacturer name.",
+   "quote": "The boxes and cartons must be provided with labels indicating the following:",
+   "context_quote": "6.7 Packing/labeling",
+   "kind": "instructions",
+   "limits": "ORS packing for transport in production"
+  },
+  {
+   "id": "F14",
+   "source": "S2",
+   "claim": "ORS solution is made by dissolving glucose and several salts (Oral Rehydration Salts) in water.",
+   "quote": "are dissolved in water to form ORS solution (Annex 2).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Oral rehydration solution for acute diarrhoea; general description of the mixture in the document."
+  },
+  {
+   "id": "F15",
+   "source": "S2",
+   "claim": "Rice-based ORS can be prepared by cooking rice powder at 50-80 g/l for at least 10 minutes and then adding salts at the same concentrations as WHO ORS.",
+   "quote": "prepared by cooking rice powder (50-80g/l) for at least 10 minutes and then adding salts in concentrations identical",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Experimental rice-based ORS in clinical evaluation studies; the method described was used in studies from 1980 onward."
+  },
+  {
+   "id": "F16",
+   "source": "S2",
+   "claim": "The theoretical shelf life of rice-based ORS is estimated at around one year.",
+   "quote": "theoretical shelf life of rice-based ORS is estimated at around one year, similar to infant/baby food products",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rice-based ORS, under hermetic packing; this is an estimate, not a tested value."
+  },
+  {
+   "id": "F17",
+   "source": "S2",
+   "claim": "Hermetic packing is a crucial condition for the one-year theoretical shelf life of rice-based ORS.",
+   "quote": "A crucial condition, however, is hermetic packing.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Rice-based ORS storage; rice with high fat content can become rancid over time."
+  },
+  {
+   "id": "F19",
+   "source": "S2",
+   "claim": "Produced on a larger scale, a 500 ml packet of rice-based ORS would cost around US$0.10, or about US$0.20 for one litre of solution.",
+   "quote": "Produced on a larger scale, a packet for 500 ml would cost around US$ 0.10, or about US$ 0.20 for one litre of solution.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Estimated price at larger production scale; the WHO trial lot price was US$2.10 per kg. Prices are from the document's date and may not apply now."
+  },
+  {
+   "id": "F20",
+   "source": "S2",
+   "claim": "The reduced (low) osmolarity ORS formulation contains 75 mEq/l of sodium and 75 mmol/l of glucose.",
+   "quote": "containing 75 mEq/l of sodium and 75 mmol/l of glucose, is now the ORS formulation officially recommended by",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Reduced (low) osmolarity ORS solution, the formulation WHO and UNICEF recommend; applies when ORS/ORT is mentioned in this document."
+  },
+  {
+   "id": "F22",
+   "source": "S2",
+   "claim": "Zinc supplementation for diarrhoea at home is 10-20 mg given every day for 10 to 14 days.",
+   "quote": "Rule 2: Give supplemental zinc (10 - 20 mg) to the child, every day for 10 to 14 days",
+   "context_quote": "Table of contents, section 4.2 Treatment Plan A: home therapy to prevent dehydration and malnutrition",
+   "kind": "data",
+   "limits": "Children with diarrhoea receiving home therapy under Treatment Plan A; dose is stated by the document's rule."
+  },
+  {
+   "id": "F23",
+   "source": "S2",
+   "claim": "For severely malnourished children with diarrhoea, one ORS packet is dissolved in two litres of clean water instead of one litre, with added potassium chloride and sucrose.",
+   "quote": "dissolve one ORS packet into two litres of clean water (to make two litres instead of one litre);",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Modified solution for severely malnourished children under hospital management of dehydration, where full-strength ORS is not used; also add 45 ml of KCl stock (100 g KCl/l) and 50 g sucrose."
+  },
+  {
+   "id": "F24",
+   "source": "S3",
+   "claim": "Manufacturers generally assign pharmaceuticals shelf-lives of one to five years.",
+   "quote": "Manufacturers generally assign pharmaceuticals shelf-lives of one to five years.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "General manufacturer practice, as stated in the article's pharmaceutical salvage section"
+  },
+  {
+   "id": "F25",
+   "source": "S3",
+   "claim": "In a United States FDA shelf-life extension programme, the shelf-lives of at least 88% of tested products were increased by at least one year.",
+   "quote": "the shelf-lives of at least 88% of the tested products have been increased by at least one year",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "US Food and Drug Administration programme over more than three decades; not a low- or middle-income country result"
+  },
+  {
+   "id": "F26",
+   "source": "S3",
+   "claim": "Shelf-life extension or drug salvage is only feasible where there is sufficient capacity for pharmaceutical analysis.",
+   "quote": "such shelf-life extension or drug salvage is only feasible where there is sufficient capacity for pharmaceutical analysis",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Applies to salvage of expired medicines; most low-income countries will need investment in analytical infrastructure first"
+  },
+  {
+   "id": "F27",
+   "source": "S3",
+   "claim": "In low- and middle-income countries, medications that pass tests for efficacy and safety could have their useful lives extended, which could save money and the environment.",
+   "quote": "it should be possible to extend the useful lives of medications that pass tests for efficacy and safety",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Low- and middle-income countries, subject to testing for efficacy and safety; the article notes this is feasible only with analytical capacity"
+  },
+  {
+   "id": "F28",
+   "source": "S3",
+   "claim": "According to WHO guidance, a drug donation to a low- or middle-income country should be on the essential medicines list of the recipient country.",
+   "quote": "the donation is on the essential medicines list of the recipient country",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Donations received by low- and middle-income countries, per WHO guidance as cited in the article"
+  },
+  {
+   "id": "F29",
+   "source": "S3",
+   "claim": "International guidelines require that donated drugs have a shelf-life of at least one year on arrival.",
+   "quote": "that the drugs involved have a shelf-life of at least one year on arrival",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Drug donations to recipient countries under international guidelines"
+  },
+  {
+   "id": "F30",
+   "source": "S3",
+   "claim": "Donations of recycled medicines should be denied entry into the recipient country.",
+   "quote": "any donations of recycled medicines should be denied entry",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Drug donations, per WHO guidance as cited in the article"
+  },
+  {
+   "id": "F31",
+   "source": "S3",
+   "claim": "Personnel at a drug disposal site should wear protective gear.",
+   "quote": "personnel at the disposal site should wear protective gear",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Disposal of expired pharmaceuticals, per WHO guidelines as cited in the article"
+  },
+  {
+   "id": "F32",
+   "source": "S3",
+   "claim": "Cheaper drug disposal methods such as engineered landfill or waste immobilization by encapsulation or inertization may be evaluated for safety as alternatives to ultra-high-temperature incineration.",
+   "quote": "evaluate the safety of using cheaper methods of drug disposal – e.g. engineered landfill or waste immobilization by encapsulation or inertization",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Low- and middle-income countries where incineration is costly or scarce; safety must be evaluated first"
+  },
+  {
+   "id": "F33",
+   "source": "S3",
+   "claim": "In Uganda in 2016, incineration of expired drugs cost an hourly supervisory fee of about US$ 30 plus a service fee of US$ 0.75 per kg of pharmaceutical waste.",
+   "quote": "an hourly supervisory fee, charged by the national medicines regulatory agency, of about US$ 30 plus a service fee, charged by the service provider, of US$ 0.75 per kg of pharmaceutical waste",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Uganda, 2016, ultra-high-temperature incinerators approved by the national medicines regulatory agency"
+  },
+  {
+   "id": "F34",
+   "source": "S3",
+   "claim": "If expired pharmaceuticals are not adequately monitored or regulated, they may be repackaged and sold as counterfeits.",
+   "quote": "If not adequately monitored or regulated, expired pharmaceuticals may be repackaged and sold as counterfeits",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Low- and middle-income country supply chains with stockpiles of expired medicines"
+  },
+  {
+   "id": "F35",
+   "source": "S4",
+   "claim": "The new ORS is considered a medicine and has been included in the WHO model list of Essential Medicines.",
+   "quote": "the new ORS is considered as a medicine, like the old formulation, and has been included in the WHO model list of Essential Medicines.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "ORS (new reduced-osmolarity formulation) as described in this WHO/UNICEF document"
+  },
+  {
+   "id": "F36",
+   "source": "S4",
+   "claim": "Because ORS is a medicine, it should be manufactured as a pharmaceutical product following all Good Manufacturing Practices requirements.",
+   "quote": "Therefore, it should be manufactured as a pharmaceutical product, following all the requirements of the Good Manufacturing Practices.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Any local production of ORS, including small or cottage-scale production"
+  },
+  {
+   "id": "F37",
+   "source": "S4",
+   "claim": "ORS-citrate has a shelf-life of 2-3 years without any particular storage precautions.",
+   "quote": "A shelf-life of 2-3 years can be assumed without any particular storage precautions.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "ORS-citrate formulation; the document notes it is stable in tropical countries"
+  },
+  {
+   "id": "F38",
+   "source": "S4",
+   "claim": "ORS-citrate shows no discoloration in tropical conditions up to 60°C.",
+   "quote": "is its stability in tropical countries, where - up to temperatures of 60°C - no discoloration occurs.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "ORS-citrate compared with bicarbonate-containing ORS; temperatures up to 60°C"
+  },
+  {
+   "id": "F39",
+   "source": "S4",
+   "claim": "Hermetically sealed aluminium laminate packaging is not essential; locally available permeable packaging such as polyethylene can be used.",
+   "quote": "the use of polyethylene or any other locally available (permeable) packaging material is possible.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "ORS-citrate packaging; the document notes that in dry and hot countries permeable packs release water of crystallization and keep the powder free-flowing"
+  },
+  {
+   "id": "F40",
+   "source": "S4",
+   "claim": "Glucose for ORS does not need pyrogen-free pharmaceutical grade; an oral grade meeting International Pharmacopoeia limits is fully acceptable.",
+   "quote": "An “oral grade” quality is therefore fully acceptable, provided that the quality is within the limits set in the International Pharmacopoeia",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Glucose used to prepare ORS solution"
+  },
+  {
+   "id": "F41",
+   "source": "S4",
+   "claim": "If glucose is not available, health authorities may replace it with sucrose at 40 g per one-litre solution, under the Codex food standard.",
+   "quote": "replace it by sucrose (40 g for a one-litre solution)",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Exceptional cases or when glucose is unavailable; decided by health authorities"
+  },
+  {
+   "id": "F42",
+   "source": "S4",
+   "claim": "In the new ORS formulation, sodium chloride is 2.6 grams per litre.",
+   "quote": "Sodium chloride  2.6  12.683  Sodium  75",
+   "context_quote": "TABLE 1. Composition of the new ORS formulation | New ORS grams/litre % New ORS mmol/litre",
+   "kind": "data",
+   "limits": "New ORS formulation, per litre of drinking water"
+  },
+  {
+   "id": "F44",
+   "source": "S4",
+   "claim": "Potassium chloride for ORS may need country-specific specifications when it is produced locally.",
+   "quote": "in certain circumstances or when potassium chloride is produced locally,",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Potassium chloride used as an ORS ingredient; health authorities set requirements"
+  },
+  {
+   "id": "F45",
+   "source": "S4",
+   "claim": "Only anhydrous glucose is recommended, because glucose monohydrate combined with trisodium citrate in prolonged tropical humidity can liquefy the whole mixture.",
+   "quote": "Only anhydrous glucose is recommended. Contact of glucose monohydrate with trisodium",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "ORS mixture stored in hot and humid tropical conditions"
+  },
+  {
+   "id": "F46",
+   "source": "S4",
+   "claim": "Integrating ORS production into an existing pharmaceutical facility that already makes other powdered essential drugs is generally the most appropriate approach.",
+   "quote": "Generally, the most appropriate approach to ORS production is to integrate it into an existing pharmaceutical production facility",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Where an existing facility makes powder drugs and can produce ORS with existing equipment"
+  },
+  {
+   "id": "F47",
+   "source": "S4",
+   "claim": "Independent ORS production in new premises can cost from US$130 to 750 per square metre for civil works, so local evaluation is advised.",
+   "quote": "Experience has shown that costs can vary from US$130 - 750 per square metre.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Civil works for ORS production premises; depends on local construction material availability"
+  },
+  {
+   "id": "F48",
+   "source": "S5",
+   "claim": "In the review's summary, albuterol (salbutamol) retained 98 % of its active drug 20 to 30 years past expiration.",
+   "quote": "Albuterol (salbutamol) retained 98 % active drug 20–30 years past expiration.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Results summary; albuterol (salbutamol) stored past labeled expiration; source studies are bench studies with varying storage conditions"
+  },
+  {
+   "id": "F49",
+   "source": "S5",
+   "claim": "Aspirin (acetylsalicylic acid) could retain active drug for up to 40 years after expiration.",
+   "quote": "Aspirin (acetylsalicylic acid) could retain active drug for up to 40 years after expiration.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Results summary; aspirin past labeled expiration; conditions varied across included studies"
+  },
+  {
+   "id": "F50",
+   "source": "S5",
+   "claim": "Epinephrine autoinjectors could retain epinephrine for at least 36 months after expiration.",
+   "quote": "Epinephrine autoinjectors could retain epinephrine for at least 36 months after expiration.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Results summary; epinephrine autoinjectors; under individual study conditions"
+  },
+  {
+   "id": "F51",
+   "source": "S5",
+   "claim": "Naloxone retained active drug for at least 19 months after expiration.",
+   "quote": "Naloxone retained active drug for at least 19 months after expiration.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Results summary; naloxone past labeled expiration; under individual study conditions"
+  },
+  {
+   "id": "F52",
+   "source": "S5",
+   "claim": "In a Zilker et al. study, albuterol retained almost 100 % of its original active drug after more than 20 years past expiration, with degradation products present only in low, nontoxic concentrations.",
+   "quote": "In a study by Zilker et al., 7 albuterol was found to retain almost 100 % of its original active drug after more than 20 years past its expiration dating.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Albuterol (salbutamol) stability study cited in the review"
+  },
+  {
+   "id": "F53",
+   "source": "S5",
+   "claim": "In an FDA shelf-life extension study, all 10 lots of naloxone HCl were extended at least 5 years past their expiration date.",
+   "quote": "Expiration dates of all lots of evaluated naloxone were extended by the FDA for an additional 5 years.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Naloxone HCl injection lots tested in the FDA shelf-life extension program"
+  },
+  {
+   "id": "F54",
+   "source": "S5",
+   "claim": "Naloxone expired by up to 19 months retained more than 100 % of mean active drug.",
+   "quote": "Hossain et al. 25 found that naloxone that was expired by up to 19 months retained >100 % mean active drug.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Naloxone expired by up to 19 months; laboratory analysis"
+  },
+  {
+   "id": "F55",
+   "source": "S5",
+   "claim": "Expiration dates typically range up to three years, but many medications may retain more than 90 % of their base potency well beyond that period.",
+   "quote": "Expiration dates typically range up to three years, however, many medications may retain >90 % of their base potency well beyond this expiration period.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "General statement on drug expiration dates; not specific to any one first aid medicine"
+  },
+  {
+   "id": "F56",
+   "source": "S5",
+   "claim": "When only 162 mg of expired aspirin is available for an acute myocardial infarction, a non-expired 162 mg dose may be considered when it becomes available.",
+   "quote": "administration of a non-expired 162 mg dose may be considered when it becomes available if only 162 mg of expired aspirin was initially used.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Acute myocardial infarction; the review notes the recommended chewed dose is 160–325 mg ASA; applies when expired aspirin is the only option"
+  },
+  {
+   "id": "F57",
+   "source": "S5",
+   "claim": "Health Canada has recommended that, during an anaphylactic reaction with only an expired EpiPen, the device should be used immediately and emergency medical care sought.",
+   "quote": "In light of shortages, Health Canada has recommended that if you are experiencing an anaphylactic reaction and only have an expired EpiPen, you should use it immediately and seek emergency medical care.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Anaphylaxis during shortages in Canada; the review presents this as guidance from Health Canada"
+  },
+  {
+   "id": "F58",
+   "source": "S5",
+   "claim": "Even after expired epinephrine autoinjectors were heated or frozen to extreme temperatures, they retained a portion of their original epinephrine content as long as they could still function.",
+   "quote": "Even after being heated or frozen to extreme temperatures, as long as EAIs are able to function, they were found to retain a portion of their original epinephrine content.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Epinephrine autoinjectors (EAIs) only; cited studies used extreme temperature exposure"
+  },
+  {
+   "id": "F59",
+   "source": "S5",
+   "claim": "Over time expired epinephrine loses potency and becomes discolored, but no harmful degradation products have been found in expired epinephrine solution.",
+   "quote": "These studies demonstrated that, over time, epinephrine loses potency and becomes discolored, but there has been no evidence of harmful degradation products found in expired epinephrine solution.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Expired epinephrine solution and autoinjectors in the reviewed studies"
+  },
+  {
+   "id": "F60",
+   "source": "S5",
+   "claim": "The naloxone degradation product nornaloxone was detected after more than 20 years past expiration but not in clinically significant amounts.",
+   "quote": "One potentially harmful degradation product of naloxone, nornaloxone (noroxymorphone), was detected in samples of naloxone that had been stored >20 years past their expiration dates, though this product was not found in clinically significant amounts.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Naloxone stored more than 20 years past expiration"
+  },
+  {
+   "id": "F61",
+   "source": "S6",
+   "claim": "In this study, ORS cost US$0.11 per litre in both 1980 and 1981, while IV fluids and IV sets cost US$2.81 per litre.",
+   "quote": "IV fluids (litres) and IV sets  13 077  2.81  36 749  6 433  2.81  18 077",
+   "context_quote": "Table 4. Comparison of the overall cost per patient during the two periods in 1980 and 1981 | No. of units | Cost per unit (US$) | Total cost (US$) | ORS (litres) row: 1 038 | 0.11 | 114 (1980); 11 480 | 0.11 | 1 263 (1981)",
+   "kind": "data",
+   "limits": "ICDDR-B treatment centre costing in Dhaka, Bangladesh; costs in US$ at the time of the study; ORS was prepared in the centre"
+  },
+  {
+   "id": "F62",
+   "source": "S6",
+   "claim": "Rehydration with oral rehydration solution was as effective as intravenous fluid therapy in treating moderate and some severe dehydration due to diarrhoea.",
+   "quote": "rehydration by oral rehydration solution (ORS) is as effective as intravenous fluid therapy.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Moderate and some severe dehydration due to diarrhoea; ICDDR-B treatment centre in Bangladesh, 1980-1981"
+  },
+  {
+   "id": "F63",
+   "source": "S7",
+   "claim": "All three countries share the basic principle of storing vaccines at 2–8°C to maintain their efficacy.",
+   "quote": "All three countries share the common goal of maintaining vaccine efficacy through proper cold chain practices and adhere to basic principles – storing vaccines at 2–8°C, using dedicated refrigeration equipment",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Vaccines in Korea, Japan and Taiwan; the document covers vaccines only, not other essential medicines"
+  },
+  {
+   "id": "F64",
+   "source": "S7",
+   "claim": "Taiwan's guidelines ban household refrigerators for vaccines and allow only equipment proven to reliably keep the 2°C to 8°C range.",
+   "quote": "its guidelines strictly ban the use of household refrigerators for vaccines, allowing only equipment proven to reliably maintain the 2°C to 8°C range",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Taiwan national guidelines (as described in 2025 study)"
+  },
+  {
+   "id": "F65",
+   "source": "S7",
+   "claim": "In Korea, if a general-use refrigerator is used, vaccines must be kept in a separate, clearly labeled container to avoid contamination.",
+   "quote": "if a general-use refrigerator is used, vaccines must be kept in a separate, clearly labeled container to avoid contamination",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Korea; household combination fridge–freezers are discouraged"
+  },
+  {
+   "id": "F66",
+   "source": "S7",
+   "claim": "Korean guidance recommends that thermometers and data loggers be calibrated at least annually, with calibration certificates kept on file.",
+   "quote": "it is recommended that thermometers and data loggers undergo calibration at least annually, and that calibration certificates be maintained on file",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Korea; recommendation rather than legal requirement"
+  },
+  {
+   "id": "F67",
+   "source": "S7",
+   "claim": "Korea's 2021 guidelines call for digital data loggers with alarms, supplemented by manual thermometer checks twice daily.",
+   "quote": "supplemented by manual thermometer checks twice daily",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Korea, 2021 national guidelines"
+  },
+  {
+   "id": "F68",
+   "source": "S7",
+   "claim": "Taiwan performs temperature mapping of each storage unit and places vaccines according to the mapped temperature zones.",
+   "quote": "Taiwan takes a data-driven approach by performing temperature mapping of each storage unit and organizing vaccine placement accordingly",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Taiwan clinics"
+  },
+  {
+   "id": "F69",
+   "source": "S7",
+   "claim": "In Korea and Japan, vaccines are kept in their original packaging as a light barrier.",
+   "quote": "Vaccines are kept in their original packaging as a light barrier in Korea and Japan",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Korea and Japan; Taiwan adds light-sensitive indicator cards with shipments"
+  },
+  {
+   "id": "F70",
+   "source": "S7",
+   "claim": "Korean guidance advises keeping refrigerator doors closed during a power outage and moving vaccines to a pre-identified alternative storage if the outage is prolonged.",
+   "quote": "The Korean guidelines advise keeping refrigerator doors closed during power outages and suggest relocating vaccines to a pre-identified alternative storage if an outage is prolonged",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Korea; compliance relies on individual clinic initiative"
+  },
+  {
+   "id": "F71",
+   "source": "S7",
+   "claim": "In Korea, a spare refrigerator or an uninterruptible power supply is encouraged as contingency planning but is not strictly required.",
+   "quote": "such as maintaining a spare refrigerator or an uninterruptible power supply, but these are not strictly required",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Korea clinics"
+  },
+  {
+   "id": "F72",
+   "source": "S7",
+   "claim": "During a temperature excursion, Korean staff are instructed to keep the refrigerator or freezer door closed and leave electronic data loggers running.",
+   "quote": "Staff are instructed to keep the refrigerator or freezer door closed to preserve the internal temperature and to leave any electronic data loggers running",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Korea excursion response"
+  },
+  {
+   "id": "F73",
+   "source": "S7",
+   "claim": "In Taiwan, a vaccine vial showing evidence of freezing is definitively discarded.",
+   "quote": "if a vial shows evidence of freezing, that vaccine is definitively discarded",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Taiwan excursion response; uses freeze indicator cards"
+  },
+  {
+   "id": "F74",
+   "source": "S7",
+   "claim": "In Japan, if there is any doubt about a vaccine's integrity after a temperature excursion, it should be considered compromised and not used.",
+   "quote": "if there is any doubt about a vaccine’s integrity after an excursion, it should be considered compromised and not used",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Japan; provider judgment with package insert and stability information"
+  },
+  {
+   "id": "F76",
+   "source": "S8",
+   "claim": "Annual production of ORS packets rose from 110 million in 1983 to 270 million in 1985, with most produced in 42 developing countries.",
+   "quote": "annual production of 0~~ rose from I I o million packets in I 9 8 3 to 2 70 mtlhon packe_ts",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Global ORS packet production, 1983 to 1985, as reported at ICORT II; the source text is OCR-garbled in places, so the figures should be checked against the original"
+  },
+  {
+   "id": "F77",
+   "source": "S9",
+   "claim": "Stability results obtained at higher temperatures and humidities, such as 30 °C/75% RH, are acceptable for all countries in the Region.",
+   "quote": "Test results conducted at higher temperatures and humidities, e.g. at 30 °C/75% RH, should be acceptable for all countries.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Stability test results for pharmaceutical products in the Eastern Mediterranean Region; applies to the stated condition or harsher ones."
+  },
+  {
+   "id": "F78",
+   "source": "S9",
+   "claim": "A study at 50 °C/ambient humidity on one batch for up to three months may help identify formulation and packaging suited to extremely hot and dry conditions.",
+   "quote": "stability studies conducted on one batch of the pharmaceutical product for up to three months at 50 °C/ambient humidity may be useful",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Development phase only; for extremely hot and dry conditions."
+  },
+  {
+   "id": "F79",
+   "source": "S9",
+   "claim": "A water loss of 5% from its initial value after three months at 40 °C/NMT 25% RH is considered a significant change for a product in a semi-permeable container.",
+   "quote": "A 5% loss in water from its initial value is considered a significant change for a product packaged in a semi-permeable container after an equivalent of three months’ storage at 40 °C/NMT 25% RH.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Semi-permeable containers (e.g. LDPE bottles or pouches); a 5% or more loss may be acceptable for containers of 1 ml or less or unit-dose products if justified."
+  },
+  {
+   "id": "F80",
+   "source": "S9",
+   "claim": "Photostability testing should be conducted on at least one primary batch of the pharmaceutical product, where appropriate.",
+   "quote": "Photostability testing should be conducted on at least one primary batch of the pharmaceutical product if appropriate.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Pharmaceutical products; applied if appropriate to the product."
+  },
+  {
+   "id": "F81",
+   "source": "S9",
+   "claim": "For certain pharmacy dosing regimes, up to three months of open storage may be required.",
+   "quote": "To accommodate certain specific pharmacy dosing regimes, up to three months open storage may be required.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "In-use stability of multi-dose products after the container is opened; specific pharmacy dosing regimes."
+  }
+ ]
+}

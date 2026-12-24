@@ -1,0 +1,23 @@
+http://www.fao.org/3/a-br244e.pdf,<urlopen error [Errno -2] Name or service not known>
+https://stacks.cdc.gov/view/cdc/246995,<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
+https://stacks.cdc.gov/view/cdc/219617,<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
+https://stacks.cdc.gov/view/cdc/10651/cdc_10651_DS1.pdf,<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
+https://www.cdc.gov/niosh/publications/surveyreports/pdfs/326-12a.pdf,HTTP Error 403: Forbidden
+https://stacks.cdc.gov/view/cdc/203675,<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
+https://www.cdc.gov/niosh/docs/2011-107/pdfs/2011-107.pdf,HTTP Error 403: Forbidden
+https://www.osti.gov/servlets/purl/2542094,<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
+https://www.osti.gov/servlets/purl/1404924,<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
+https://www.osti.gov/servlets/purl/825650,<urlopen error [Errno -2] Name or service not known>
+http://www.fao.org/3/ca2796en/CA2796EN.pdf,<urlopen error [Errno -2] Name or service not known>
+https://www.osti.gov/servlets/purl/1841590,<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
+https://fao.org/docrep/x5871e/x5871e04.htm,<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
+https://cdn.who.int/media/docs/default-source/wash-documents/who-tn-11-measuring-chlorine-levels-in-water-supplies.pdf,<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
+https://cdn.who.int/media/docs/default-source/wash-documents/hwt-after-emergencies.pdf?sfvrsn=f28f139a_4,<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
+https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/dwq-guidelines-4/gdwq4-with-add1-annex5.pdf,<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
+https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/water-disinfection-for-travelers.html,HTTP Error 403: Forbidden
+https://cdn.who.int/media/docs/default-source/medicines/norms-and-standards/guidelines/distribution/trs1044-annex8-points-to-consider-for-setting-the-remaining-shelf-life-of-medical-products.pdf,<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
+https://cdn.who.int/media/docs/default-source/medicines/local-production/risk_based_identication.pdf?sfvrsn=39e83b25_1,<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
+https://cdn.who.int/media/docs/default-source/medicines/norms-and-standards/guidelines/trs1025/trs1025-annex8.pdf?sfvrsn=dfb3eca3_2,<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
+https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1248510/fullTextXML,HTTP Error 500: 
+https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3839457/fullTextXML,HTTP Error 500: 
+https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular142e2.pdf,HTTP Error 404: Not Found

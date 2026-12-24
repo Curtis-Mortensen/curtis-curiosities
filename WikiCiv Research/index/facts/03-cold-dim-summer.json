@@ -1,0 +1,877 @@
+{
+ "question": "Which crops still yield in a cold, dim summer?",
+ "quotes_not_found": 5,
+ "rejected_by_checker": [
+  {
+   "id": "F26",
+   "why": "Source says 'Winter oats' and 'white and spring cabbage'; claim drops 'winter' and generalizes to all cabbage."
+  },
+  {
+   "id": "F79",
+   "why": "Source gives 74%, not 74.4%; the added decimal is not in the source and conflicts with the 26% shortfall."
+  },
+  {
+   "id": "F80",
+   "why": "Source gives 29%, not 29.3%; the added decimal is not in the source."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "FAO: 3.4 Herbaceous crops (potato cold/frost stress notes)",
+   "link": "https://www.fao.org/4/i2800e/i2800e07.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 11
+  },
+  {
+   "id": "S2",
+   "title": "FAO: Frost protection: fundamentals, practice, and economics - Volume 1 (critical temperatures, freezing injury)",
+   "link": "https://www.fao.org/4/y7223e/y7223e0a.htm",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 10
+  },
+  {
+   "id": "S3",
+   "title": "Mathematical optimization of frost resistant crop production to ensure food supply during a nuclear winter catastrophe",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202904/",
+   "found_through": "web search",
+   "licence": "Creative Commons Attribution 4.0 International License (CC BY 4.0), http://creativecommons.org/licenses/by/4.0/ ; copyright © The Author(s) 2023",
+   "facts_kept": 13
+  },
+  {
+   "id": "S4",
+   "title": "A regional nuclear conflict would compromise global food security",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7132296/",
+   "found_through": "web search",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives License 4.0 (CC BY-NC-ND)",
+   "facts_kept": 12
+  },
+  {
+   "id": "S5",
+   "title": "ORO-747 Effects of fallout radiation on crop production (radiosensitivity table; OCR text, verify against original)",
+   "link": "https://www.osti.gov/servlets/purl/4187794",
+   "found_through": "web search",
+   "licence": "not stated (the document carries only a distribution statement: \"Approved for public release; distribution unlimited.\")",
+   "facts_kept": 0
+  },
+  {
+   "id": "S6",
+   "title": "Supplemental LED inter-lighting compensates for a shortage of light for plant growth and yield under the lack of sunshine",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6211714/",
+   "found_through": "web search",
+   "licence": "Creative Commons Attribution License (CC BY 4.0), as stated in the document: \"This is an open access article distributed under the terms of the Creative Commons Attribution License\" and \"https://creativecommons.org/licenses/by/4.0/\"",
+   "facts_kept": 14
+  },
+  {
+   "id": "S7",
+   "title": "Nuclear winter; Impacts on the growing season in New Zealand",
+   "link": "https://www.osti.gov/etdeweb/biblio/5361294",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 6
+  },
+  {
+   "id": "S8",
+   "title": "Response of Yield Parameters of Field Pea ( Pisum sativum L.) to Different Shading Levels Under Rainfed Conditions.",
+   "link": "https://europepmc.org/article/PMC/PMC13765919",
+   "found_through": "Europe PMC",
+   "licence": "cc by",
+   "facts_kept": 12
+  },
+  {
+   "id": "S9",
+   "title": "Mathematical optimization of frost resistant crop production to ensure food supply during a nuclear winter catastrophe",
+   "link": "https://doi.org/10.1038/s41598-023-35354-7",
+   "found_through": "OpenAlex",
+   "licence": "cc-by",
+   "facts_kept": 12
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "source": "S1",
+   "claim": "Potato is particularly suited to a cool climate.",
+   "quote": "Potato is particularly suited to a cool climate.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Potato crop, general growing conditions as described in the FAO potato section"
+  },
+  {
+   "id": "F2",
+   "source": "S1",
+   "claim": "For potato, the temperature for frost or cold stress is 1 °C and less, and heat stress begins at 35 °C or higher.",
+   "quote": "The temperature for frost or cold stress for potato is considered 1 oC and less, whereas that of heat stress is 35 oC or higher.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Potato; cultivars differ in tolerance and damage depends on stress intensity and duration"
+  },
+  {
+   "id": "F3",
+   "source": "S1",
+   "claim": "Optimum soil temperature for potato tuber growth is 15 to 18 °C, and suggested air temperatures are a daytime 25 to 32 °C and a night-time 12 to 18 °C.",
+   "quote": "Optimum soil temperature for tuber growth is 15 to 18 oC whereas air temperature requirements for growing potatoes are a diurnal temperature of 25 to 32 oC and night temperature of 12 to 18 oC.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Potato; FAO AquaCrop-based notes"
+  },
+  {
+   "id": "F4",
+   "source": "S1",
+   "claim": "In northern China's water-deficit areas, potato is grown as a rainfed, short-season crop of 90-110 days.",
+   "quote": "where potato is a rainfed and short season crop (90-",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Northern China water-deficit areas; supplementary irrigation needed but not frequently applied"
+  },
+  {
+   "id": "F5",
+   "source": "S1",
+   "claim": "Quinoa is tolerant to frost, partly because of the protection provided by its heterogeneous canopy, although tolerance varies with cultivar and appears to diminish at late phenological stages.",
+   "quote": "Quinoa is tolerant to frost, partly because of the protection provided by its heterogeneous",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Quinoa on the Andean Altiplano; tolerance varies by cultivar and diminishes at late stages"
+  },
+  {
+   "id": "F6",
+   "source": "S1",
+   "claim": "Leaf freezing of quinoa occurred only between -5 and -6 °C, and was delayed under mild water stress.",
+   "quote": "Leaf freezing of quinoa occurred only between -5 and -6 °C, and is delayed in case of mild water stress",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Quinoa; as reported from Bois et al., 2006"
+  },
+  {
+   "id": "F7",
+   "source": "S1",
+   "claim": "Quinoa has a low base temperature for plant processes, averaging 2 °C in one cultivar study.",
+   "quote": "Tbase averaged 2 ºC and the temperature at which maximum rate was reached averaged 22 oC.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Quinoa leaf appearance rate across cultivars from various altitudes and latitudes"
+  },
+  {
+   "id": "F8",
+   "source": "S1",
+   "claim": "Barley is generally believed to be better adapted than wheat to stressful situations, so it is normally sown in harsher environments than wheat.",
+   "quote": "barley is generally believed to be better adapted than wheat to stressful situations and therefore it is normally sown in harsher environments than wheat",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Barley compared with wheat; general"
+  },
+  {
+   "id": "F9",
+   "source": "S1",
+   "claim": "The season length of a spring-type barley ranges from 90 to 130 days.",
+   "quote": "The season length of a spring type ranges from 90 to 130 days while a winter type needs about 180 to 250 days to mature",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Barley; spring type versus winter type"
+  },
+  {
+   "id": "F10",
+   "source": "S1",
+   "claim": "Sunflower seedlings are at risk of cold or frost damage as planting is advanced, and are quite sensitive up to the sixth-leaf stage.",
+   "quote": "However, the risk of losing the plant stand increases as planting date is advanced because of cold or frost damage to seedlings, which are quite sensitive up to the sixth-leaf stage",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Sunflower; early planting in cold environments"
+  },
+  {
+   "id": "F11",
+   "source": "S1",
+   "claim": "Sunflower's basal (base) temperature for crop development is 4 °C, with an optimum of 28 °C and a maximum of 40 °C.",
+   "quote": "The cardinal temperatures for crop development are: basal temperature = 4 ºC; optimum temperature = 28 ºC, and maximum temperature = 40 ºC.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Sunflower crop development in AquaCrop"
+  },
+  {
+   "id": "F12",
+   "source": "S2",
+   "claim": "Many fruit, vegetable and ornamental crops of tropical origin suffer physiological (chilling) damage when exposed to temperatures below about +12.5 °C.",
+   "quote": "Many fruit, vegetable and ornamental crops of tropical origin experience physiological damage when subjected to temperatures below about +12.5 °C, hence well above freezing temperatures.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Chilling injury above 0 °C in crops of tropical origin; document is about frost and chilling, not cool-summer yield."
+  },
+  {
+   "id": "F13",
+   "source": "S2",
+   "claim": "Plants fall into four freeze-sensitivity categories: tender, slightly hardy, moderately hardy, and very hardy.",
+   "quote": "Plants fall into four freeze-sensitivity categories: (1) tender; (2) slightly hardy; (3) moderately hardy; and (4) very hardy",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "General classification from Levitt (1980) as presented in the document; applies to freezing, not cool or dim conditions."
+  },
+  {
+   "id": "F14",
+   "source": "S2",
+   "claim": "Slightly hardy plants, including many fruit and vegetable truck crops, are sensitive to freezing down to about -5 °C.",
+   "quote": "Slightly hardy plants include most of the subtropical fruit trees, deciduous trees during certain periods, and fruit and vegetable horticultural [truck] crops that are sensitive to freezing down to about -5 °C.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Freezing temperature thresholds for the slightly hardy category only."
+  },
+  {
+   "id": "F15",
+   "source": "S2",
+   "claim": "Some plants, such as many C4 plants, palm leaves and tomato plants, have very little or no capacity to harden against freezing.",
+   "quote": "However there are plants (e.g. many C 4 plants, palm tree leaves and tomato plants) that have very little or no hardening capacity",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Freeze hardening only; examples given without quantified temperatures."
+  },
+  {
+   "id": "F16",
+   "source": "S2",
+   "claim": "Lettuce, which originated in a temperate climate, can be damaged at temperatures near 0 °C.",
+   "quote": "Some exceptions are lettuce, which originated in a temperate climate, but can be damaged at temperatures near 0 °C and some subtropical fruits trees that can withstand temperatures to -5 to -8 °C.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Exception to the general rule that temperate-climate crops tolerate freezing; near 0 °C."
+  },
+  {
+   "id": "F17",
+   "source": "S2",
+   "claim": "Among cereal crops, rye has the highest freezing resistance, followed by bread wheat, triticale, barley, then oats and durum wheat.",
+   "quote": "For cereal crops, the relative resistance to freezing of cereals is (from most resistant): Rye > Bread wheat > Triticale > Barley > Oats and Durum wheat.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Relative ranking for freezing; ranking only, no temperatures in this sentence."
+  },
+  {
+   "id": "F18",
+   "source": "S2",
+   "claim": "When hardening is complete, no plant destruction occurs at -40 to -45 °C for rye, and at temperatures above -10 °C for durum wheat.",
+   "quote": "However, when hardening is complete, no plant destruction occurs with temperatures that range between -40 to -45 °C for rye, up to above -10 °C for durum wheat (Lecomte, 1989).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Fully hardened cereals in winter, per Lecomte (1989); not a summer growing-season value."
+  },
+  {
+   "id": "F19",
+   "source": "S2",
+   "claim": "Spring wheat has critical damage temperatures of -9 to -10 °C at germination, -1 to -2 °C at flowering, and -2 to -4 °C at fruiting.",
+   "quote": "Spring wheat -9, -10 -1, -2 -2, -4",
+   "context_quote": "TABLE 4. 5 A range of critical damage temperatures (°C) for grain, forage and silage crops | CROP | GERMINATION | FLOWERING | FRUITING",
+   "kind": "data",
+   "limits": "Grain, forage and silage crops; source is Ventskevich (1958); values are from shelter-type studies and the document warns they are approximate."
+  },
+  {
+   "id": "F20",
+   "source": "S2",
+   "claim": "Tomato and tobacco have critical damage temperatures of 0 to -1 °C at germination, flowering and fruiting.",
+   "quote": "Tomato 0, -1 0, -1 0, -1 Tobacco 0, -1 0, -1 0, -1",
+   "context_quote": "TABLE 4. 5 A range of critical damage temperatures (°C) for grain, forage and silage crops | CROP | GERMINATION | FLOWERING | FRUITING",
+   "kind": "data",
+   "limits": "Among the least cold-tolerant crops in the table; source Ventskevich (1958)."
+  },
+  {
+   "id": "F21",
+   "source": "S2",
+   "claim": "Hardiness of cold-hardened fruit plants is quickly lost during a few warm days, while regaining it takes much longer.",
+   "quote": "Although cold temperatures cause fruit plants to harden against frost damage, hardiness is quickly lost during a few warm days. The fruit buds will regain hardiness but at a much slower rate than they lose it.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Fruit plants and fruit buds; relevant to warm spells during cold periods."
+  },
+  {
+   "id": "F22",
+   "source": "S3",
+   "claim": "At current production levels, frost resistant food crops in New Zealand could not feed all citizens following a nuclear war.",
+   "quote": "At current production levels, frost resistant food crops could not feed all New Zealand citizens following a nuclear war.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "New Zealand, after nuclear war; current production levels of frost resistant crops; study assumes a complete end to trade"
+  },
+  {
+   "id": "F23",
+   "source": "S3",
+   "claim": "The top-ranked frost resistant crop combinations for feeding the New Zealand population, in descending order, begin with wheat and carrots, then sugar beet, then oats.",
+   "quote": "The optimized combinations of frost resistant crops that were found to feed the entire population were, in descending order: wheat and carrots; sugar beet; oats;",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "New Zealand; base case with no nuclear winter (NW0) and full dietary energy and protein requirements; optimized for minimum cropping land"
+  },
+  {
+   "id": "F24",
+   "source": "S3",
+   "claim": "In the no nuclear winter scenario, current frost resistant crop production in New Zealand could provide an estimated 74% of the population's dietary energy.",
+   "quote": "current levels of frost resistant crop production in New Zealand were estimated to be capable of providing 74% of the dietary energy of the population in the no nuclear winter scenario",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "New Zealand; base case; no nuclear winter scenario"
+  },
+  {
+   "id": "F25",
+   "source": "S3",
+   "claim": "In the severe nuclear winter scenario, current frost resistant crop production in New Zealand could provide only 29% of the population's dietary energy, leaving a 71% shortfall.",
+   "quote": "But this level of provision was only 29% for the severe nuclear winter scenario (i.e., leaving a 71% shortfall).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "New Zealand; base case; severe nuclear winter scenario as labelled in the paper's results text"
+  },
+  {
+   "id": "F27",
+   "source": "S3",
+   "claim": "Winter barley, winter canola, winter field beans, winter linseed, savoy cabbage and spinach are rated as having reasonable frost hardiness, with damaging temperatures of −7 to −10 °C.",
+   "quote": "− 7 to − 10 °C | Reasonable frost hardiness | Winter barley*, winter canola*, winter field beans*, winter linseed*, savoy cabbage, spinach",
+   "context_quote": "Table 2 Relative frost resistance of temperate crop species (source: 33 , with minor adaptations). | Damaging temperature range | General hardiness rating | Food crops and grasses for livestock",
+   "kind": "data",
+   "limits": "Damaging temperature range −7 to −10 °C; temperate crop species"
+  },
+  {
+   "id": "F28",
+   "source": "S3",
+   "claim": "Winter rye and dormant deciduous plants are rated as very frost hardy at temperatures colder than −15 °C.",
+   "quote": "Colder than − 15 °C | Very frost hardy | Winter rye* # , dormant deciduous plants including dormant grapevine",
+   "context_quote": "Table 2 Relative frost resistance of temperate crop species (source: 33 , with minor adaptations). | Damaging temperature range | General hardiness rating | Food crops and grasses for livestock",
+   "kind": "data",
+   "limits": "Damaging temperature colder than −15 °C; temperate crop species"
+  },
+  {
+   "id": "F29",
+   "source": "S3",
+   "claim": "Some cultivars are more cold tolerant still, down to −24 °C for the winter wheat cultivar Norstar and −33 °C for the winter rye cultivar Puma.",
+   "quote": "There are some cultivars that are even more cold tolerant (e.g., down to − 24 °C for the winter wheat cultivar Norstar and − 33 °C for the winter rye cultivar Puma 28 ).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Specific named cultivars only; cited values from the source"
+  },
+  {
+   "id": "F30",
+   "source": "S3",
+   "claim": "Reported carrot crop production in New Zealand varies widely, from 70 to 170 tonnes per hectare.",
+   "quote": "the reported carrot crop production in New Zealand varies from 70 to 170 t/ha",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "New Zealand carrot production; the paper notes this wide range as a limitation"
+  },
+  {
+   "id": "F31",
+   "source": "S3",
+   "claim": "A 3 °C decline in temperature would delay the maturity of wheat crops in the Canterbury region by about 40 days.",
+   "quote": "a 3 °C decline in temperature would delay the maturity of wheat crops in the Canterbury region by about 40 days",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Canterbury region, New Zealand; 3 °C temperature decline scenario"
+  },
+  {
+   "id": "F32",
+   "source": "S3",
+   "claim": "In Southland, a 3 °C temperature decline may mean full maturation of grain crops is not possible.",
+   "quote": "But in more southern parts of the country full maturation of grain crops may not be possible",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Southland region, New Zealand; 3 °C temperature decline scenario"
+  },
+  {
+   "id": "F33",
+   "source": "S3",
+   "claim": "In Ophir (Central Otago), a 1 °C drop in minimum temperature cuts the frost-free period by around 24 days, from 93 days.",
+   "quote": "for Ophir (Central Otago) a 1 °C drop in minimum temperature decreases the frost-free period by around 24 days (from 93 days)",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Ophir, Central Otago, New Zealand; estimates from the 1980s as noted by the paper"
+  },
+  {
+   "id": "F34",
+   "source": "S3",
+   "claim": "Most vegetables can potentially be harvested before full size if nuclear winter effects are more severe than expected during summer, whereas grains need to reach full maturity.",
+   "quote": "most vegetables can potentially be harvested before full size if nuclear winter effects were more severe than anticipated during summer months (unlike grains which need to reach full maturity)",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Vegetable crops versus grains; summer months under more severe nuclear winter conditions"
+  },
+  {
+   "id": "F35",
+   "source": "S4",
+   "claim": "Rice shows the lowest overall losses of the four staple crops, with a 3.4% (±4.6%) production loss in year 5 after a nuclear conflict.",
+   "quote": "rice (21% of cereal production) shows lowest overall losses; the 3.4% ( ± 4.6%) loss in year 5 barely exceeds the historical SD",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Simulated global scenario for a 5 Tg soot India–Pakistan conflict; India and Pakistan excluded; year 5 after the conflict."
+  },
+  {
+   "id": "F36",
+   "source": "S4",
+   "claim": "Simulated rice production responses vary widely across crop models, ranging from −9% to +4%.",
+   "quote": "The crop model spread, however, is high (−9 to +4%).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rice only; simulated nuclear-winter-type cooling scenario; the spread is across six crop models."
+  },
+  {
+   "id": "F37",
+   "source": "S4",
+   "claim": "Soybean shows the largest global-scale production decline, at 16.8% (±2.2%) on average over 5 years after the conflict, with robust agreement among models.",
+   "quote": "Soybean exhibits the largest global-scale impacts with 16.8% ( ± 2.2%) production decline on average for 5 y, supported by robust model agreement",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Global average over 5 post-conflict years in the simulated 5 Tg soot scenario; India and Pakistan excluded."
+  },
+  {
+   "id": "F38",
+   "source": "S4",
+   "claim": "Maize production is projected to fall 12.6% (±1.2%) globally on average over 5 years after the conflict.",
+   "quote": "shows production losses of 12.6% ( ± 1.2%) globally, on average for 5 y after the conflict",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Global average over 5 post-conflict years in the simulated 5 Tg soot scenario; India and Pakistan excluded."
+  },
+  {
+   "id": "F39",
+   "source": "S4",
+   "claim": "Winter wheat shows larger 5-year average losses (−13.3%) than spring wheat (−6.9%), because winter wheat grows through colder temperatures more likely to cross critical thresholds.",
+   "quote": "Winter wheat shows larger 5-y average impacts (−13.3%; SI Appendix , Fig. S3 ) than spring wheat (−6.9%; SI Appendix , Fig. S4 ), because winter wheat experiences colder temperatures during its growing period that are more likely to cross critical thresholds.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Simulated wheat responses in the nuclear conflict scenario; 5-year post-conflict average."
+  },
+  {
+   "id": "F40",
+   "source": "S4",
+   "claim": "Yield declines exceed 30% at latitudes beyond 30°N, where surface temperature falls by more than 3°C and shortwave radiation by more than 10%.",
+   "quote": "Yield impacts follow a distinct geographic pattern, with declines > 30% at latitudes beyond 30°N ( Fig. 3 ), where surface temperature and shortwave radiation fall by > 3°C and > 10%, respectively.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Latitudes poleward of 30°N in the simulated scenario; applies to the crop yield responses modeled, not observed."
+  },
+  {
+   "id": "F41",
+   "source": "S4",
+   "claim": "Rainfed crops suffer more severe simulated losses (−14% global 5-year average) than irrigated crops (−6%), for all crops except rice.",
+   "quote": "rainfed systems generally experience more severe negative impacts (−14% global 5-y average) than irrigated systems (−6%) globally across all crops except rice",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Global 5-year average in simulated scenario; rice is the exception."
+  },
+  {
+   "id": "F42",
+   "source": "S4",
+   "claim": "Colder temperatures cause larger crop losses than changes in precipitation or solar radiation in the simulated scenario.",
+   "quote": "Colder temperatures drive losses more than changes in precipitation and solar radiation, leading to strongest impacts in temperate regions poleward of 30°N",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Simulated 5 Tg soot scenario; strongest impacts in temperate regions poleward of 30°N, lasting 10 to 15 years."
+  },
+  {
+   "id": "F43",
+   "source": "S4",
+   "claim": "In the simulation, temperature is the largest single driver of maize yield loss globally, at −5.0% on a 5-year average.",
+   "quote": "temperature is the largest factor globally (−5.0%, 5-y average; Fig. 5 and SI Appendix , Fig. S8 )",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Maize only; single-driver perturbation runs; global 5-year average."
+  },
+  {
+   "id": "F44",
+   "source": "S4",
+   "claim": "Cooler temperatures hurt high-latitude, temperature-limited crops mainly by preventing crops from reaching physiological maturity within a growing season and by causing cold damage.",
+   "quote": "Cooler temperatures affect high-latitude temperature-limited agriculture, primarily through failure to reach physiological maturity within a growing season and cold damage",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "High-latitude, temperature-limited agriculture in the simulated cooling scenario."
+  },
+  {
+   "id": "F45",
+   "source": "S4",
+   "claim": "Switching to faster-maturing crop varieties, or to crops that tolerate lower temperatures and radiation (such as potatoes or beets instead of cereal grain), could help alleviate production shocks in later seasons.",
+   "quote": "switching to faster-maturing crop varieties or other crops that tolerate lower temperatures and radiation levels",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Adaptation option discussed by the authors; seed availability, infrastructure and farming knowledge may limit large-scale use."
+  },
+  {
+   "id": "F46",
+   "source": "S4",
+   "claim": "Supplemental irrigation could stabilize yields where precipitation declines, if water availability allows, such as in parts of the United States and the North China Plains.",
+   "quote": "If water availability allows, supplemental irrigation could stabilize yields in regions with precipitation declines such as in parts of the United States and the North China Plains",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Only where water is available; regions with precipitation declines in the simulated scenario."
+  },
+  {
+   "id": "F47",
+   "source": "S6",
+   "claim": "In a tomato study, shading on 40% and 60% of days reduced fruit yield by 18.5% and 23.3%, respectively, compared with the control.",
+   "quote": "Shading decreased fruit yield by 18.5% in the 40% treatment and by 23.3% in the 60% treatment.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Single-truss tomato grown in a Japanese greenhouse with 30% shade cloth applied on 40% or 60% of days; not tested on other crops or on cold conditions."
+  },
+  {
+   "id": "F48",
+   "source": "S6",
+   "claim": "Shading on 40% and 60% of days lowered daily light integral (DLI) by 26% and 40%, respectively, in tomato.",
+   "quote": "Shading during 40% and 60% of days diminished daily light integral (DLI) by 26% and 40%, respectively",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Tomato in a Japanese greenhouse, simulated cloudy days using 30% shade cloth."
+  },
+  {
+   "id": "F49",
+   "source": "S6",
+   "claim": "The control tomato plants (no shading, no supplemental light) received a mean DLI of 8.4 mol m−2 per day.",
+   "quote": "Control plants (no shading, no supplemental inter-lighting) received a mean DLI of 8.4 mol m −2",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Single-truss tomato in the study greenhouse; mean ± SEM was 8.4 ± 0.7 (n = 15)."
+  },
+  {
+   "id": "F50",
+   "source": "S6",
+   "claim": "Shading on 40% and 60% of days decreased tomato DLI to 6.2 and 5.0 mol m−2 per day, respectively.",
+   "quote": "Shading of plants for 40% and 60% of days decreased DLI to 6.2 and 5.0 mol m −2 , respectively",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Single-truss tomato in the study greenhouse, Japan."
+  },
+  {
+   "id": "F51",
+   "source": "S6",
+   "claim": "A minimum DLI of 4 mol m−2 d−1 is needed for single-truss tomato production.",
+   "quote": "A minimum of 4 mol m −2 d −1 is needed for single-truss tomato production [ 39 ].",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Single-truss tomato in greenhouse production, as cited by the authors."
+  },
+  {
+   "id": "F52",
+   "source": "S6",
+   "claim": "Supplemental LED inter-lighting contributed 2.8 and 4.2 mol m−2 per day of DLI in the 40% and 60% shading treatments, respectively.",
+   "quote": "Supplemental LED inter-lighting contributed 2.8 and 4.2 mol m −2 DLI, respectively.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Red and blue LED inter-lighting at PPFD 220 μmol m−2 s−1 in tomato; not a general value for other crops or light levels."
+  },
+  {
+   "id": "F53",
+   "source": "S6",
+   "claim": "In tomato, a 1% reduction in DLI reduced yield by 0.7% under 40% shading and by 0.6% under 60% shading.",
+   "quote": "a 1% reduction in DLI reduced yield by 0.7% in the 40% treatment and by 0.6% in the 60% treatment.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Single-truss tomato in a Japanese greenhouse with simulated cloudy days."
+  },
+  {
+   "id": "F54",
+   "source": "S6",
+   "claim": "In greenhouse crop production, a rule of thumb says a 1% reduction in DLI results in a 1% reduction in yield.",
+   "quote": "the ‘1% rule of thumb’ says that a 1% reduction in the daily light integral (DLI) results in a 1% reduction in yield",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Greenhouse crops generally, as cited by the authors; the study's own tomato values were lower (0.6–0.7%)."
+  },
+  {
+   "id": "F55",
+   "source": "S6",
+   "claim": "In tomato, the yield reduction from lower DLI was slightly lower in summer than in winter and spring.",
+   "quote": "A similar relationship was found in tomato during winter and spring, although the yield reduction was slightly lower in summer",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Tomato in greenhouse production, as cited from a previous study [36]; the document gives no summer temperature or light values."
+  },
+  {
+   "id": "F56",
+   "source": "S6",
+   "claim": "Shading on 40% and 60% of days reduced fruit soluble solids content by 12.3% and 9.3%, respectively, in tomato.",
+   "quote": "Shading also reduced the fruit soluble solids content, by 12.3% and 9.3%, respectively.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Single-truss tomato fruit in the study greenhouse."
+  },
+  {
+   "id": "F57",
+   "source": "S6",
+   "claim": "Between 40% and 60% of all days over the past 5 years in Japan were cloudy or rainy.",
+   "quote": "Between 40% and 60% of all days over the past 5 years in Japan were cloudy or rainy [ 44 ].",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Japan, as reported in the cited source; the study used this as the basis for its shading treatments."
+  },
+  {
+   "id": "F58",
+   "source": "S6",
+   "claim": "To simulate cloudy weather, the study used 30% shade cloth applied on 40% or 60% of the growth period days.",
+   "quote": "To simulate cloudy weather, we used 30% shade cloth to create treatments",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Tomato experiment in a Japanese greenhouse; method does not establish cold conditions."
+  },
+  {
+   "id": "F59",
+   "source": "S6",
+   "claim": "Supplemental LED inter-lighting kept tomato yield and soluble solids content similar to the control under both shading treatments.",
+   "quote": "supplemental inter-lighting improved the light distribution within plants and compensated DLI, and maintained similar yield and soluble solids content in both shade treatments as in the control.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Single-truss tomato in a Japanese greenhouse; the study did not test other crops or cold, dim summers directly."
+  },
+  {
+   "id": "F60",
+   "source": "S6",
+   "claim": "The LED inter-lighting was applied with a 12-hour photoperiod from the first anthesis until harvest.",
+   "quote": "we applied LED inter-lighting with a 12-h photoperiod from the very first anthesis until harvest in order to maximize yield while minimizing energy costs.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Single-truss tomato inter-lighting setup described in the study; LED modules at PPFD 220 μmol m−2 s−1."
+  },
+  {
+   "id": "F61",
+   "source": "S7",
+   "claim": "A cooling of 5 °C, equivalent to temperatures during the last glacial maximum, dramatically reduces primary production in New Zealand (modelled scenario).",
+   "quote": "A cooling of 5 deg. C, equivalent to temperatures during the last glacial maximum, dramatically reduces primary production.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Modelled southern hemisphere nuclear winter scenario for New Zealand agriculture; uniform 5 °C cooling; the document does not name specific crops."
+  },
+  {
+   "id": "F62",
+   "source": "S7",
+   "claim": "A spring cooling of 3 °C and a cooling of 1 °C in other seasons eliminates yields from many warm temperate crops and lowers grass production.",
+   "quote": "A spring cooling of 3 deg. C and other seasons of 1 deg. C eliminates yields from many warm temperate crops and lowers grass production.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Modelled scenario for New Zealand mid-latitude agriculture after a northern hemisphere nuclear war; applies to many warm temperate crops, not all crops."
+  },
+  {
+   "id": "F63",
+   "source": "S7",
+   "claim": "Smaller temperature decreases than those modelled have less effect on New Zealand agricultural production.",
+   "quote": "Smaller temperature decreases have less effect.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Relative statement from the same modelling study; no specific smaller values are given in the abstract."
+  },
+  {
+   "id": "F64",
+   "source": "S7",
+   "claim": "Cooling in the middle of the growing season (summer) can have serious consequences for agriculture, whereas cooling during the dormant season (winter) may have little effect.",
+   "quote": "Cooling in the middle of the growing season (summer) can have serious consequences, whereas cooling during the dormant season (winter) may have little effect.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Southern hemisphere mid-latitudes, New Zealand agriculture, modelled nuclear winter conditions."
+  },
+  {
+   "id": "F65",
+   "source": "S7",
+   "claim": "The impact of southern cooling on agriculture depends on the magnitude, duration and starting date of the cooling.",
+   "quote": "The impact of such cooling on agriculture depends on the magnitude, duration and starting date of the southern nuclear winter.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Nuclear winter scenarios affecting New Zealand agriculture."
+  },
+  {
+   "id": "F66",
+   "source": "S7",
+   "claim": "Given the limitations and uncertainties of the models, the nuclear winter scenarios in this study should be treated with caution.",
+   "quote": "Given the limitations and uncertainties of the models, these scenarios should be treated with caution;",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Applies to the temperature-reduction model results for New Zealand agriculture in this 1986 study."
+  },
+  {
+   "id": "F67",
+   "source": "S8",
+   "claim": "Field pea is a cool-season crop, and temperatures above about 25 °C during flowering and pod filling reduce seed set, seed number and seed weight.",
+   "quote": "Pea is a cool-season crop, and temperatures above approximately 25 °C during flowering and pod filling reduce seed set, seed number and seed weight",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Field pea in general, as stated in the document's introduction; based on cited literature, not tested in this study"
+  },
+  {
+   "id": "F68",
+   "source": "S8",
+   "claim": "The Araka field pea variety shows high tolerance to cool climatic conditions and early frosts during the vegetative growth stage.",
+   "quote": "Although it exhibits high tolerance to cool climatic conditions and early frosts during the vegetative growth stage",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Araka variety as described in the Diyarbakır, Türkiye study; vegetative stage only"
+  },
+  {
+   "id": "F69",
+   "source": "S8",
+   "claim": "The Araka variety is highly sensitive to water scarcity during the flowering and pod-filling (generative) stage.",
+   "quote": "the ‘Araka’ variety is highly sensitive to biotic and abiotic stress factors, particularly water scarcity, during the generative stage (flowering and pod-filling stages)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Araka variety; generative stage (flowering and pod filling); rainfed conditions in Diyarbakır"
+  },
+  {
+   "id": "F70",
+   "source": "S8",
+   "claim": "The Yaprak field pea variety prefers cool climatic conditions.",
+   "quote": "this variety, like other peas, prefers cool climatic conditions",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Yaprak variety as described in the document"
+  },
+  {
+   "id": "F71",
+   "source": "S8",
+   "claim": "In excessively hot regions, Yaprak pods tend to become fibrous, which leads to a loss of market value.",
+   "quote": "However, due to its narrow harvest window, the pods in excessively hot regions tend to become fibrous, which leads to a loss of market value",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Yaprak variety; excessively hot regions; narrow harvest window"
+  },
+  {
+   "id": "F72",
+   "source": "S8",
+   "claim": "In a two-year rainfed trial in Diyarbakır, Türkiye, 90% shading reduced seed yield of both pea varieties in both years by 9–35%.",
+   "quote": "90% shading reduced seed yield of both varieties in both years (by 9–35%)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Field pea, rainfed semi-arid Diyarbakır, 2022 and 2023, relative to full sunlight"
+  },
+  {
+   "id": "F73",
+   "source": "S8",
+   "claim": "Averaged over varieties and years, seed yield under 40% shading (1.09 t/ha) did not differ from full sunlight (1.10 t/ha).",
+   "quote": "seed yield under 40% shading (1.09 t ha −1 ) did not differ from that under full sunlight (1.10 t ha −1 )",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Field pea, rainfed Diyarbakır, averaged over two seasons and two varieties"
+  },
+  {
+   "id": "F74",
+   "source": "S8",
+   "claim": "Araka yielded 19–24% more seed under 75% shading than under full sunlight in both years.",
+   "quote": "Araka yielded 19–24% more under 75% shading than under full sunlight in both years",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Araka variety only; rainfed Diyarbakır trial, 2022 and 2023"
+  },
+  {
+   "id": "F75",
+   "source": "S8",
+   "claim": "Biomass yield was highest under full sunlight (3.06 t/ha) and fell by 16–28% under shading.",
+   "quote": "biomass yield was highest under full sunlight (3.06 t ha −1 ) and decreased by 16–28% under shading",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Field pea, rainfed Diyarbakır, averaged over years and varieties"
+  },
+  {
+   "id": "F76",
+   "source": "S8",
+   "claim": "In the cooler 2023 season, seed yield was 46% higher than in 2022 (1.18 vs 0.81 t/ha).",
+   "quote": "and seed yield was 46% higher (1.18 vs. 0.81 t ha −1 )",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Field pea, rainfed Diyarbakır; 2023 versus 2022 season; the 2023 season had lower May maximum temperature"
+  },
+  {
+   "id": "F77",
+   "source": "S8",
+   "claim": "The cooler 2023 season had a lower May maximum temperature than 2022 (32.5 °C vs 37.8 °C).",
+   "quote": "had a lower maximum temperature in May (32.5 vs. 37.8 °C)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Diyarbakır, Türkiye field site, May, 2023 versus 2022"
+  },
+  {
+   "id": "F78",
+   "source": "S8",
+   "claim": "Under the study's conditions, 40% shading can be applied to high-yielding varieties such as Yaprak without a yield penalty and may increase yield in hot, dry seasons.",
+   "quote": "light shading (40%) can be applied to high-yielding varieties such as Yaprak without a yield penalty, and may increase yield in hot, dry seasons",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Conditions similar to this study (rainfed semi-arid Diyarbakır, two seasons, one site); not tested in cold, dim summers"
+  },
+  {
+   "id": "F81",
+   "source": "S9",
+   "claim": "The optimized base-case combination of frost resistant crops was wheat (96.8% of area) and carrots (3.2% of area), needing 116,000 ha, about 18.6% of current New Zealand cropping area.",
+   "quote": "1) Wheat (96.8% of area), carrots (3.2% of area) | 116,000 | 18.6%",
+   "context_quote": "Table 5 Top ten crops/crop combinations and land required for optimized provision of dietary energy and protein per unit cropping area (ha) in the “no nuclear winter” scenario (Scenario NW0). | Prioritized frost resistant crops/crop combinations | Total cropping area required (ha)* | Equivalent % of current area in New Zealand used in cropping |",
+   "kind": "data",
+   "limits": "New Zealand; no nuclear winter scenario (NW0); base case with full dietary energy and protein requirements"
+  },
+  {
+   "id": "F82",
+   "source": "S9",
+   "claim": "The ranking of frost resistant crops after wheat and carrots, in descending order of efficiency, was sugar beet, oats, onions and carrots, cabbage and barley, canola and cabbage, linseed and parsnip, rye and lupins, swede and field beans, and cauliflower.",
+   "quote": "The next most efficient crop/s were, in descending order: sugar beet; oats; onions and carrots; cabbage and barley; canola and cabbage; linseed and parsnip; rye and lupins; swede and field beans; and cauliflower (Table 5 ).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "New Zealand; no nuclear winter scenario (NW0); optimization minimizing cropping land for dietary energy and protein"
+  },
+  {
+   "id": "F83",
+   "source": "S9",
+   "claim": "Wheat maturation in Canterbury would be delayed by about 40 days with a 3 °C decline in temperature.",
+   "quote": "a 3 °C decline in temperature would delay the maturity of wheat crops in the Canterbury region by about 40 days 19",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Canterbury region, New Zealand; 3 °C temperature decline"
+  },
+  {
+   "id": "F84",
+   "source": "S9",
+   "claim": "Frost resistance ratings group crops by the temperature at which they are damaged; for example, cauliflower curds and spring cabbage fall in different hardiness bands, with winter wheat rated good frost hardiness at -10 to -15 °C.",
+   "quote": "Winter wheat* # \n Grasses: perennial ryegrass",
+   "context_quote": "Table 2 Relative frost resistance of temperate crop species (source: 33 , with minor adaptations). | Damaging temperature range | General hardiness rating | Food crops and grasses for livestock |",
+   "kind": "data",
+   "limits": "Temperate crop species; damaging temperature ranges as stated in Table 2"
+  },
+  {
+   "id": "F85",
+   "source": "S9",
+   "claim": "Winter rye is in the very frost hardy category, with some cultivars tolerating temperatures down to -33 °C.",
+   "quote": "There are some cultivars that are even more cold tolerant (e.g., down to − 24 °C for the winter wheat cultivar Norstar and − 33 °C for the winter rye cultivar Puma 28 ).",
+   "context_quote": "Table 2 footnote (#)",
+   "kind": "data",
+   "limits": "Specific cultivars Norstar (winter wheat) and Puma (winter rye)"
+  },
+  {
+   "id": "F86",
+   "source": "S9",
+   "claim": "Winter cereals typically suffer an estimated annual average yield loss from winter injury of 7% for winter wheat in the US, and up to 70% or more on some occasions.",
+   "quote": "with an estimated annual average loss for winter wheat in the US at 7% (and up to 70% + on some occasions) 28",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Winter wheat in the United States; winter injury"
+  },
+  {
+   "id": "F87",
+   "source": "S9",
+   "claim": "Wheat in New Zealand is said to require imported diesel, fertilizer and pesticides, so it is not fully independent of imported inputs.",
+   "quote": "albeit with dependence on imported diesel, fertilizer and pesticides",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "New Zealand wheat production; post-war trade cut-off scenario"
+  },
+  {
+   "id": "F88",
+   "source": "S9",
+   "claim": "Vegetable crops can potentially be harvested before full size during severe nuclear winter summers, whereas grains must reach full maturity.",
+   "quote": "Furthermore, most vegetables can potentially be harvested before full size if nuclear winter effects were more severe than anticipated during summer months (unlike grains which need to reach full maturity).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Vegetable crops versus grains in New Zealand nuclear winter conditions"
+  },
+  {
+   "id": "F89",
+   "source": "S9",
+   "claim": "In a severe nuclear winter, a 3 °C temperature decline in Southland might prevent maturation of grain crops.",
+   "quote": "Also noted was that in Southland a 3 °C decline in temperature might actually prevent maturation of grain crops 19 .",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Southland region, New Zealand; 3 °C temperature decline"
+  },
+  {
+   "id": "F90",
+   "source": "S9",
+   "claim": "For Ophir (Central Otago), a 1 °C drop in minimum temperature shortens the frost-free period by around 24 days, from 93 days.",
+   "quote": "for Ophir (Central Otago) a 1 °C drop in minimum temperature decreases the frost-free period by around 24 days (from 93 days)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Ophir, Central Otago, New Zealand; estimates from the 1980s"
+  }
+ ]
+}

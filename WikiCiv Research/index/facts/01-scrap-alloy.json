@@ -1,0 +1,567 @@
+{
+ "question": "What alloy is this scrap, and is it safe to handle?",
+ "quotes_not_found": 26,
+ "rejected_by_checker": [],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Sorting techniques for mixed metal scrap (Journal Article)",
+   "link": "https://www.osti.gov/etdeweb/biblio/5974420",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 4
+  },
+  {
+   "id": "S2",
+   "title": "Nondestructive spot test method for magnesium and magnesium alloys - NASA Technical Reports Server (NTRS)",
+   "link": "https://ntrs.nasa.gov/citations/19730018719",
+   "found_through": "web search",
+   "licence": "Copyright: Work of the US Gov. Public Use Permitted.",
+   "facts_kept": 5
+  },
+  {
+   "id": "S3",
+   "title": "NASA/TM-2007-213740 Guide for Oxygen Compatibility Assessments on Oxygen",
+   "link": "https://ntrs.nasa.gov/api/citations/20070016582/downloads/20070016582.pdf",
+   "found_through": "web search",
+   "licence": "Not stated. The document gives a distribution statement only: \"Unclassified/Unlimited\".",
+   "facts_kept": 11
+  },
+  {
+   "id": "S4",
+   "title": "http://www.inchem.org/documents/ehc/ehc/ehc106.htm (WHO beryllium, Environmental Health Criteria 106)",
+   "link": "https://iris.who.int/server/api/core/bitstreams/ba3c2c0e-6bba-4d64-85d3-503ccf95dd5d/content",
+   "found_through": "web search",
+   "licence": "(c) World Health Organization 1990. Publications of the World Health Organization enjoy copyright protection in accordance with the provisions of Protocol 2 of the Universal Copyright Convention. All rights reserved. WHO welcomes requests for permission to reproduce or translate its publications, in part or in full.",
+   "facts_kept": 9
+  },
+  {
+   "id": "S5",
+   "title": "Nondestructive spot test method for magnesium and magnesium alloys",
+   "link": "https://ntrs.nasa.gov/citations/19730018719",
+   "found_through": "NASA NTRS",
+   "licence": "The text states: \"may be manufactured and used by or for the Government of the United States of America for governmental purposes without the payment of any royalties thereon or therefor.\" (U.S. Patent 3,744,972, NASA-owned.)",
+   "facts_kept": 0
+  },
+  {
+   "id": "S6",
+   "title": "Alloy selective optical sorting of mixed post-consumer aluminum scrap streams",
+   "link": "https://www.osti.gov/biblio/3021470",
+   "found_through": "OSTI",
+   "licence": "not stated",
+   "facts_kept": 4
+  },
+  {
+   "id": "S7",
+   "title": "Nondestructive Spot Tests Allow Rapid Identification of Metals",
+   "link": "https://ntrs.nasa.gov/citations/19700000502",
+   "found_through": "NASA NTRS",
+   "licence": "not stated",
+   "facts_kept": 0
+  },
+  {
+   "id": "S8",
+   "title": "Recycling-Oriented Development and Microstructure-Property Evaluation of High-Recycled 6xxx Aluminum Alloys and CRM-Lean 6111 Alloy for Automotive Applications.",
+   "link": "https://europepmc.org/article/PMC/PMC12842945",
+   "found_through": "Europe PMC",
+   "licence": "cc by",
+   "facts_kept": 9
+  },
+  {
+   "id": "S9",
+   "title": "Microstructure and Properties of As-Cast and Heat-Treated 2017A Aluminium Alloy Obtained from Scrap Recycling.",
+   "link": "https://europepmc.org/article/PMC/PMC7795794",
+   "found_through": "Europe PMC",
+   "licence": "cc by",
+   "facts_kept": 12
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "source": "S1",
+   "claim": "The U.S. Bureau of Mines researched methods for sorting and identifying mixed metal scrap so that this resource could be better utilized.",
+   "quote": "The U.S. Bureau of Mines is conducting research on methods for sorting and identifying mixed metal scrap so that this resource can be better utilized.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Abstract of a 1986 journal article; general context for mixed metal scrap, not a specific alloy."
+  },
+  {
+   "id": "F2",
+   "source": "S1",
+   "claim": "A mechanical method for separating wrought and cast aluminum scrap, and instrumental methods for identifying mixed aluminum scrap and mixed high-value scrap, are reviewed in the article.",
+   "quote": "A mechanical method for separating wrought and cast aluminum scrap and instrumental methods for identifying mixed aluminum scrap and mixed high-value scrap are reviewed.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Applies to aluminum scrap and mixed high-value scrap; the document gives no details of the methods."
+  },
+  {
+   "id": "F3",
+   "source": "S1",
+   "claim": "New research on spark testing and field experience in high-value scrap sorting are discussed in the article.",
+   "quote": "New research on spark testing and field experience in high-value scrap sorting are discussed.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "High-value scrap sorting; the document does not describe the spark test procedure or results."
+  },
+  {
+   "id": "F4",
+   "source": "S1",
+   "claim": "The record's subject index lists aluminium, cobalt base alloys, iron base alloys, nickel base alloys and stainless steels among its keywords.",
+   "quote": "SCRAP METALS; SORTING; ALUMINIUM; COBALT BASE ALLOYS; IRON BASE ALLOYS; NICKEL BASE ALLOYS; STAINLESS STEELS; ALLOYS;",
+   "context_quote": "Subject:",
+   "kind": "data",
+   "limits": "Database subject keywords for the article as a whole; these are not an identification of any particular scrap sample."
+  },
+  {
+   "id": "F5",
+   "source": "S2",
+   "claim": "The described method is a nondestructive spot test for identifying magnesium and magnesium alloys.",
+   "quote": "Nondestructive spot test method for magnesium and magnesium alloys",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Spot test for magnesium and magnesium alloys; the document does not identify any specific alloy of a given scrap sample."
+  },
+  {
+   "id": "F6",
+   "source": "S2",
+   "claim": "The method is intended for identifying magnesium and various magnesium alloys commonly used in aerospace applications.",
+   "quote": "A method for spot test identification of magnesium and various magnesium alloys commonly used in aerospace applications is described.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Magnesium and magnesium alloys commonly used in aerospace applications."
+  },
+  {
+   "id": "F7",
+   "source": "S2",
+   "claim": "The spot test uses several drops of 3 M hydrochloric acid placed on the surface to be tested.",
+   "quote": "The spot test identification involves color codes obtained when several drops of 3 M hydrochloric acid are placed on the surface to be tested.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Surface of the magnesium or magnesium alloy part being tested; concentration given as 3 M hydrochloric acid."
+  },
+  {
+   "id": "F8",
+   "source": "S2",
+   "claim": "After approximately thirty seconds, two drops of the reacted acid are transferred to each of two depressions in a spot plate.",
+   "quote": "After approximately thirty seconds, two drops of this reacted acid is transferred to each of two depressions in a spot plate",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Timing is approximately thirty seconds after the acid is applied to the test surface."
+  },
+  {
+   "id": "F9",
+   "source": "S2",
+   "claim": "Subsequent color changes after adding other chemicals to the spot plate indicate magnesium or its alloy.",
+   "quote": "for additions of other chemicals with subsequent color changes indicating magnesium or its alloy",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Color change read in the spot plate depressions; the specific chemicals and color codes for each alloy are not given in the document."
+  },
+  {
+   "id": "F10",
+   "source": "S3",
+   "claim": "In general, copper and nickel-based alloys are resistant to ignition by particle impact in oxygen.",
+   "quote": "In general, copper and nickel-based alloys are resistant to ignition by particle impact.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Metals in gaseous oxygen; particle impact ignition mechanism"
+  },
+  {
+   "id": "F11",
+   "source": "S3",
+   "claim": "Highly reactive materials such as aluminum and titanium can be ignited when impacted by inert particles.",
+   "quote": "However, some highly reactive materials, such as aluminum and titanium, can be ignited when impacted by inert particles.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Oxygen systems; particle impact ignition"
+  },
+  {
+   "id": "F12",
+   "source": "S3",
+   "claim": "Particle impact is a very effective ignition mechanism for metals, but less likely to ignite nonmetals unless they are very hard.",
+   "quote": "Particle impact is a very effective ignition mechanism for metals, but less likely to ignite nonmetals unless they are very hard.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Oxygen systems; general metal and nonmetal comparison"
+  },
+  {
+   "id": "F13",
+   "source": "S3",
+   "claim": "Data show that aluminum, magnesium, titanium, and lithium-based alloys can be ignited by mechanical impact, while most metals are not susceptible to it.",
+   "quote": "Most metals are not susceptible to ignition by mechanical impact. However, data has shown that aluminum, magnesium, titanium, and lithium-based alloys",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Oxygen systems; mechanical impact ignition"
+  },
+  {
+   "id": "F14",
+   "source": "S3",
+   "claim": "Fresh metal exposure ignition is characteristic of metals that oxidize quickly and have a high heat of formation for their oxides, such as aluminum and titanium alloys.",
+   "quote": "metal that oxidizes quickly and has a high heat of formation for its oxides, such as aluminum and titanium alloys;",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Oxygen-wetted metal; requires destruction or rapid removal of the oxide layer"
+  },
+  {
+   "id": "F15",
+   "source": "S3",
+   "claim": "Metals that normally resist ignition are more flammable in oxygen when they have thin cross-sections or are finely divided.",
+   "quote": "metals, including those that normally exhibit high resistance to ignition, are more flammable in oxygen when they have thin cross-sections",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Metal components in oxygen service; configuration-dependent flammability"
+  },
+  {
+   "id": "F16",
+   "source": "S3",
+   "claim": "With few exceptions, materials become more flammable in oxygen as pressures increase.",
+   "quote": "With few exceptions, materials become more flammable in oxygen as pressures increase.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Oxygen systems; includes metals, plastics, elastomers, lubricants and contaminants"
+  },
+  {
+   "id": "F17",
+   "source": "S3",
+   "claim": "Oxygen systems should be operated at the lowest possible pressure and oxygen concentration.",
+   "quote": "Hence, oxygen systems should be operated at the lowest possible pressure and oxygen concentration.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Oxygen systems in general"
+  },
+  {
+   "id": "F18",
+   "source": "S3",
+   "claim": "Particle impact ignition requires gas velocities typically greater than approximately 30 m/s (100 ft/s).",
+   "quote": "gas velocities, typically greater than approximately 30 m/s (100 ft/s) (ASTM STP 986); and",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Particles entrained in flowing gaseous oxygen"
+  },
+  {
+   "id": "F19",
+   "source": "S3",
+   "claim": "If a material's flammability is unknown or its construction materials have not been selected, the material should be considered flammable when assessing ignition mechanisms.",
+   "quote": "If the flammability of a material is unknown, or the materials of construction have not been selected, then the material should be considered flammable",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Assessment of ignition mechanisms in oxygen systems"
+  },
+  {
+   "id": "F20",
+   "source": "S3",
+   "claim": "Absolute flammability thresholds are difficult to establish without testing the actual use configuration.",
+   "quote": "absolute flammability thresholds are difficult to establish without testing the actual use configuration.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Material flammability in oxygen; applies to the specific design configuration"
+  },
+  {
+   "id": "F21",
+   "source": "S4",
+   "claim": "Lockalloy, the only beryllium alloy with a high beryllium content described in the document, contains 62% beryllium and 38% aluminium.",
+   "quote": "The only alloy with a high beryllium content is lockalloy containing 62% beryllium and 38% aluminium.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Beryllium-aluminium alloy (Lockalloy), as described in this WHO document"
+  },
+  {
+   "id": "F22",
+   "source": "S4",
+   "claim": "Lockalloy has a high modulus of elasticity and low density with reasonable ductility.",
+   "quote": "Lockalloy has a high modulus of elasticity and low density with reasonable ductility.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Lockalloy (beryllium-aluminium alloy) only"
+  },
+  {
+   "id": "F23",
+   "source": "S4",
+   "claim": "In the document's alloy composition table, the copper-beryllium alloy (Cu, Be) is listed with 0.3-2.0 % Be.",
+   "quote": "Copper alloy,  11133-98-5  Beryllium-copper-  0.3-2.0 % Be;",
+   "context_quote": "Table 2. CAS chemical names and registry numbers, synonyms, trade names, berylli | CAS chemical  CAS  Synonyms and trade names  Composition  Form",
+   "kind": "data",
+   "limits": "Copper-beryllium alloy (Cu, Be) as listed in the table; the table is adapted from IARC (1980)"
+  },
+  {
+   "id": "F24",
+   "source": "S4",
+   "claim": "Copper-beryllium alloys are described as the most important beryllium alloys.",
+   "quote": "The commercial manufacture of copper-beryllium alloys, which are the most important beryllium alloys",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Commercial beryllium alloys as described in the document"
+  },
+  {
+   "id": "F25",
+   "source": "S4",
+   "claim": "Beryllium-nickel alloy is used in place of beryllium-copper alloy for high-temperature applications.",
+   "quote": "Beryllium-nickel alloy is used in the place of beryllium-copper alloy for high-temperature applications",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "High-temperature applications"
+  },
+  {
+   "id": "F26",
+   "source": "S4",
+   "claim": "Beryllium metal has a density of 1.85 g/cm3 in the document's table of physical and chemical properties.",
+   "quote": "Beryllium  9.01  1278 ± 5  2970  1.85  alpha-close-packed",
+   "context_quote": "Table 3. Physical and chemical properties of beryllium and selected beryllium co | Chemical name | Atomic/ molecular mass | Melting-point (°C) | Boiling-point (°C) | Density (g/cm3) | Crystal system",
+   "kind": "data",
+   "limits": "Pure beryllium metal; the table gives no temperature for this density value"
+  },
+  {
+   "id": "F27",
+   "source": "S4",
+   "claim": "Zinc beryllium silicate and beryllium oxide were abandoned in fluorescent tube phosphors in 1949 because of considerable health hazards.",
+   "quote": "Zinc beryllium silicate and beryllium oxide were used widely in fluorescent tube phosphors, until this application was abandoned in 1949 because of considerable health hazards",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Use of these beryllium compounds in fluorescent tube phosphors"
+  },
+  {
+   "id": "F28",
+   "source": "S4",
+   "claim": "Beryllium extraction and production plants emit dusts and fumes of several beryllium forms, including beryl ore dust and beryllium oxide acid fume and dust.",
+   "quote": "Beryllium extraction and production plants emit many forms of beryllium including beryl ore dust, beryllium and beryllium oxide acid fume and dust",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Beryllium extraction and production plants; emission data given are from older US EPA sources (1971-1973)"
+  },
+  {
+   "id": "F29",
+   "source": "S4",
+   "claim": "Most beryllium scrap is resold to the producer rather than recycled from end-products.",
+   "quote": "Most of the beryllium scrap is resold to the producer;",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Beryllium scrap; the document gives no handling or safety instructions for scrap"
+  },
+  {
+   "id": "F30",
+   "source": "S6",
+   "claim": "Sodium hydroxide solutions with concentrations as low as 2% produced distinct colors within the first two minutes of etching scrap pieces.",
+   "quote": "NaOH solutions with concentrations as low as 2%",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Etching of Twitch scrap pieces at room conditions as reported; concentration in percent"
+  },
+  {
+   "id": "F31",
+   "source": "S6",
+   "claim": "Wrought scrap pieces colored by the two-step process were not checked by XRF, so their alloy identities are estimates based on coupon colors.",
+   "quote": "While XRF was not performed on these pieces to confirm their chemistries, the",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Two-step colored wrought scrap pieces in Fig. 4f"
+  },
+  {
+   "id": "F32",
+   "source": "S6",
+   "claim": "The sorted pieces were analyzed with a Bruker S1 TITAN 600 handheld x-ray fluorescence analyzer (XRF) to confirm their chemistry and alloy type.",
+   "quote": "The sorted pieces were then analyzed with a Bruker S1 TITAN 600 handheld x-ray",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Identification of sorted Al scrap pieces; the analyzer includes an aluminum alloy calibration package"
+  },
+  {
+   "id": "F33",
+   "source": "S6",
+   "claim": "Polishing some scrap pieces with sandpaper and wire brushes significantly improved XRF accuracy and match quality.",
+   "quote": "Polishing of some pieces significantly",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Handheld XRF analysis of aluminum scrap pieces"
+  },
+  {
+   "id": "F34",
+   "source": "S8",
+   "claim": "The 6063 and 6082 alloys were checked against the EN-573-3 alloy standard, and both compositions were found to be in the standard range.",
+   "quote": "The 6063 and 6082 alloys are controlled with respect to the related alloy standard, EN-573-3 [ 11 ]. It is seen that both compositions of these alloys are in the standard range.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Lab and industrial DC-cast 6063 and 6082 alloys in this study; the document does not give the full composition table values in the text"
+  },
+  {
+   "id": "F35",
+   "source": "S8",
+   "claim": "The 6082 alloy was made from 100% post-consumer scrap, while the 6063 alloy was made from 70% post-consumer scrap and 30% pre-consumer scrap.",
+   "quote": "The 6082 alloy was produced using 100% post-consumer scrap, while the 6063 alloy was produced using a mixture of 70% post-consumer scrap and 30% pre-consumer scrap.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Feedstock for the alloys in this study only"
+  },
+  {
+   "id": "F36",
+   "source": "S8",
+   "claim": "The 6111 alloy was produced entirely from primary feedstock and its chemical design was optimized to limit magnesium and silicon.",
+   "quote": "The 6111 alloy was produced entirely from primary feedstock; however, its chemical design was optimized to limit the usage of critical alloying elements such as magnesium and silicon.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "The 6111 alloy in this study"
+  },
+  {
+   "id": "F37",
+   "source": "S8",
+   "claim": "Molten aluminum hydrogen content was measured with an AlScan analyser according to EN 583 and EN 12680-1 standards.",
+   "quote": "Molten aluminum of the selected alloys was analyzed with an AlScan hydrogen content analyzer (ABB Measurement & Analytics, Zürich, Switzerland), according to EN 583 and EN 12680-1 standards",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Molten aluminum of the alloys selected in this study"
+  },
+  {
+   "id": "F38",
+   "source": "S8",
+   "claim": "The hydrogen content of the 6082 alloy decreased from 0.3 mL/100 g to 0.17 mL/100 g after refining.",
+   "quote": "The hydrogen content of the 6082 alloys has decreased from 0.3 mL/100 g to 0.17 mL/100 g after rafination.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "6082 alloy melt in this study, before and after refining"
+  },
+  {
+   "id": "F39",
+   "source": "S8",
+   "claim": "A hydrogen content over 0.25 mL/100 g is considered high for aluminum alloys.",
+   "quote": "a hydrogen content over 0.25 mL/100 g is considered to be a high hydrogen content for aluminum alloys.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Threshold attributed by the authors to Samuel et al.; applies to molten aluminum alloys"
+  },
+  {
+   "id": "F40",
+   "source": "S8",
+   "claim": "Casting molten aluminum with high hydrogen content may cause gas porosity, which can create discontinuity and tearing potential during extrusion.",
+   "quote": "Casting of the molten aluminum with a high hydrogen content may yield gas porosity formation and therefore create discontinuity and tearing potential during the extrusion process",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Process risk during casting and extrusion of aluminum billets; not a handling-safety statement"
+  },
+  {
+   "id": "F41",
+   "source": "S8",
+   "claim": "The refined 6063 alloy sample had a total inclusion content of 0.113 mm2/kg, which is in the moderate inclusion class.",
+   "quote": "The refined 6063 alloy sample (first sample) exhibited the lowest TIC value of 0.113 mm 2 /kg, placing it in the moderate inclusion class.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Single refined 6063 sample measured by PREFIL in this study"
+  },
+  {
+   "id": "F42",
+   "source": "S8",
+   "claim": "The publisher disclaims responsibility for any injury to people or property resulting from ideas, methods, instructions or products in the article.",
+   "quote": "MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Publisher's disclaimer for the whole article; the document contains no handling-safety instructions for scrap"
+  },
+  {
+   "id": "F43",
+   "source": "S9",
+   "claim": "The tested material was a 2017A aluminium alloy for plastic processing obtained from recycling.",
+   "quote": "The testing material was a 2017A aluminium alloy for plastic processing obtained from recycling.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Scrap-derived 2017A ingots made by continuous casting in this study"
+  },
+  {
+   "id": "F44",
+   "source": "S9",
+   "claim": "The measured chemical composition of the recycled-scrap 2017A ingot was 0.49 wt% Si, 0.22 wt% Fe, 4.01 wt% Cu, 0.56 wt% Mn, 0.72 wt% Mg, with the balance Al.",
+   "quote": "2017A alloy ** | 0.49 | 0.22 | 4.01 | 0.56 | 0.72 | 0.063 | 0.20 | 0.17 | 0.077 | balance",
+   "context_quote": "Table 2 Chemical composition of the 2017A aluminium alloy, weight %. | Alloy | Elements Content, wt % | - | Si | Fe | Cu | Mn | Mg | Cr | Zn | Zr | Ti | Al |",
+   "kind": "data",
+   "limits": "Ingots made from scrap by continuous casting, measured by spectrometer"
+  },
+  {
+   "id": "F45",
+   "source": "S9",
+   "claim": "The standard PN EN 573-3 composition range for 2017A gives Cu 3.50–4.50 wt% and Mg 0.4–1.8 wt%.",
+   "quote": "2017A alloy * | 0.20–0.80 | 0.70 | 3.50–4.50 | 0.4–1.0 | 0.4–1.8 | 0.10 | 0.25 | 0.10 | 0.10 | balance",
+   "context_quote": "Table 2 Chemical composition of the 2017A aluminium alloy, weight %. | Alloy | Elements Content, wt % | - | Si | Fe | Cu | Mn | Mg | Cr | Zn | Zr | Ti | Al |",
+   "kind": "data",
+   "limits": "Reference standard range for 2017A, not the measured scrap values"
+  },
+  {
+   "id": "F46",
+   "source": "S9",
+   "claim": "The alloy's Cu/Mg ratio is 5.57 and its Mg/Si ratio is 1.46.",
+   "quote": "The value of the Cu/Mg ratio is 5.57, and for Mg/Si it is 1.46.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Recycled-scrap 2017A alloy in this study"
+  },
+  {
+   "id": "F47",
+   "source": "S9",
+   "claim": "As-cast recycled 2017A ingots had tensile strength Rm = 315.7 MPa, yield strength Rp0.2 = 165.2 MPa, and elongation A5 = 8.8%.",
+   "quote": "tensile strength R m = 315.7 MPa, yield strength R 0 . 2 = 165.2 MPa, and relative elongation A 5 = 8.8%.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "As-cast state, static tensile test, continuous-cast scrap ingots"
+  },
+  {
+   "id": "F48",
+   "source": "S9",
+   "claim": "The average hardness of as-cast 2017A ingots made from scrap was 98 HB.",
+   "quote": "The average hardness of 2017A alloy ingots made from scrap in the continuous casting process was 98 HB",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "As-cast ingots from continuous casting of scrap; Brinell HBW2.5/62.5 method"
+  },
+  {
+   "id": "F49",
+   "source": "S9",
+   "claim": "The highest hardness of the alloy, 150.3 HB, was obtained after solution heat treatment from 510 °C and aging at 175 °C.",
+   "quote": "The highest hardness—150.3 HB—of 2017A alloy was obtained after solution heat treatment from 510 °C and aging at 175 °C.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Heat-treated recycled 2017A alloy in this study"
+  },
+  {
+   "id": "F50",
+   "source": "S9",
+   "claim": "The highest strength was obtained after solution heat treatment at 510 °C for 6 h with water quenching and natural aging at 25 °C for 70 h.",
+   "quote": "solution heat treatment at 510 °C/6 h/water quenching and natural aging at 25 °C for 70 h",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Best-performing T4 condition reported for recycled-scrap 2017A in this study"
+  },
+  {
+   "id": "F51",
+   "source": "S9",
+   "claim": "Solution heat treatment samples were annealed for 6 h and water-cooled to about 15–20 °C.",
+   "quote": "annealed for 6 h and cooled in water to ~15–20 °C to solutionize.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Laboratory solution heat treatment of 2017A samples at 490, 500, and 510 °C"
+  },
+  {
+   "id": "F52",
+   "source": "S9",
+   "claim": "Aluminium smelters cannot safely accept old scrap because its composition is usually unknown and it can be contaminated.",
+   "quote": "Aluminium smelters are unable to safely accept this old scrap as its composition is usually unknown and it can be contaminated.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Old (post-consumer) aluminium scrap; general industry statement in the introduction"
+  },
+  {
+   "id": "F53",
+   "source": "S9",
+   "claim": "Coated scrap must be processed in a gas-fired rotary furnace to remove coatings, lacquers and paints before remelting.",
+   "quote": "Coated scrap needs to be processed through a gas fired rotary furnace to remove the coatings, lacquers, paints etc.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Industrial aluminium scrap recycling; coated scrap only"
+  },
+  {
+   "id": "F54",
+   "source": "S9",
+   "claim": "Molten aluminium scrap is usually cast at about 700 °C to form ingots.",
+   "quote": "The molten aluminium scrap is usually cast at a temperature of 700 °C to form ingots.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Industrial remelting and casting of aluminium scrap; the study's furnace was held at 740 °C"
+  }
+ ]
+}

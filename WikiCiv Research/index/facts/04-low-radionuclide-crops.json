@@ -1,0 +1,883 @@
+{
+ "question": "Which crops take up the least radioactive caesium and strontium?",
+ "quotes_not_found": 1,
+ "rejected_by_checker": [
+  {
+   "id": "F1",
+   "why": "2.0×10^-3 is the Minimum column; the mean is 3.2×10^-1 for 39 records."
+  },
+  {
+   "id": "F2",
+   "why": "3.6×10^-3 is the Minimum column; the cereal grain mean is 1.1×10^-1."
+  },
+  {
+   "id": "F3",
+   "why": "3.9×10^-3 is the Minimum column; the leafy vegetable leaves mean is 7.6×10^-1."
+  },
+  {
+   "id": "F4",
+   "why": "7.1×10^-3 is the Minimum column; the non-leafy fruit mean is 3.6×10^-1."
+  },
+  {
+   "id": "F5",
+   "why": "1.2×10^-1 is the Minimum column; the maize stems and shoots mean is 7.3×10^-1."
+  },
+  {
+   "id": "F14",
+   "why": "The dietary-intake clause about fresh vegetables and fruit is not in the quote or passage."
+  },
+  {
+   "id": "F29",
+   "why": "Ranges 0.0004–0.25 and 0.0005–0.06 are removal percentages; the TFs are 0.02–0.94 and 0.0037–0.22."
+  },
+  {
+   "id": "F30",
+   "why": "Ranges 0.003–0.89 and 0.0006–0.3 are removal percentages; the TFs are 0.03–1.4 and 0.006–0.5."
+  },
+  {
+   "id": "F31",
+   "why": "Ranges 0.008–1.7 and 0.001–0.6 are removal percentages; the TFs are 0.45–9.1 and 0.07–3.0."
+  },
+  {
+   "id": "F71",
+   "why": "The Plavsk location is not named in the quote or passage; only the abbreviation PRH appears."
+  },
+  {
+   "id": "F72",
+   "why": "The year 2021 for the soil measurement is not stated in the quote or passage."
+  },
+  {
+   "id": "F82",
+   "why": "The Fukushima field-trial setting for the peanut/soybean comparison is not stated in the quote or passage."
+  },
+  {
+   "id": "F88",
+   "why": "The year 2018 is not stated in the quote or passage."
+  },
+  {
+   "id": "F90",
+   "why": "EMS induction of the mutant lines is not stated in the quote or passage."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Handbook of Parameter Values for the Prediction of Radionuclide Transfer in (IAEA TRS-472)",
+   "link": "https://www-pub.iaea.org/mtcd/publications/pdf/trs472_web.pdf",
+   "found_through": "web search",
+   "licence": "IAEA copyright notice: \"All IAEA scientific and technical publications are protected by the terms of the Universal Copyright Convention as adopted in 1952 (Berne) and as revised in 1972 (Paris).\" The document's own copyright text is truncated in the excerpt.",
+   "facts_kept": 6
+  },
+  {
+   "id": "S2",
+   "title": "Ch06 (FAO-hosted parameter values chapter)",
+   "link": "https://openknowledge.fao.org/server/api/core/bitstreams/869c08da-35a3-48ad-89ba-4c081e700c35/content/T0228E06.htm",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 10
+  },
+  {
+   "id": "S3",
+   "title": "Ch07 (FAO-hosted parameter values chapter)",
+   "link": "https://openknowledge.fao.org/server/api/core/bitstreams/869c08da-35a3-48ad-89ba-4c081e700c35/content/T0228E07.htm",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 11
+  },
+  {
+   "id": "S4",
+   "title": "TRS 424",
+   "link": "https://www-pub.iaea.org/MTCD/Publications/PDF/TRS424_web.pdf",
+   "found_through": "web search",
+   "licence": "© IAEA, 2004. Permission to reproduce or translate the information contained in this publication may be obtained by writing to the International Atomic Energy Agency, Wagramer Strasse 5, P.O. Box 100, A-1400 Vienna, Austria.",
+   "facts_kept": 8
+  },
+  {
+   "id": "S5",
+   "title": "GUIDELINES FOR REMEDIATION STRATEGIES TO REDUCE THE RADIOLOGICAL CONSEQUENCES OF ENVIRONMENTAL CONTAMINATION (TRS 475)",
+   "link": "https://www-pub.iaea.org/MTCD/Publications/PDF/trs475_web.pdf",
+   "found_through": "web search",
+   "licence": "Copyright notice partly shown in the excerpt: \"All IAEA scientific and technical publications are protected by the terms of the Universal Copyright Convention as adopted in 1952 (Berne) and as revised in 1972 (Paris).\" The text is cut off after that point, so the full licence terms are not stated.",
+   "facts_kept": 7
+  },
+  {
+   "id": "S6",
+   "title": "IAEA-TECDOC-1376 Assessing radiation doses to the public from radionuclides in",
+   "link": "https://www-pub.iaea.org/MTCD/Publications/PDF/te_1376_web.pdf",
+   "found_through": "web search",
+   "licence": "Copyright statement seen: \"© IAEA, 2003\". No reuse licence stated.",
+   "facts_kept": 5
+  },
+  {
+   "id": "S7",
+   "title": "Transfer factor 137Cs and 90Sr from different soils to different plants in Syria (Journal Article)",
+   "link": "https://www.osti.gov/etdeweb/biblio/20664851",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 11
+  },
+  {
+   "id": "S8",
+   "title": "Transfer of radiocaesium from soils to crops as influenced by soil type, ploughing and potassium fertilization. Data from long term post-Chernobyl field experiments in Russia and Sweden (Miscellaneous)",
+   "link": "https://www.osti.gov/etdeweb/biblio/179440",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 5
+  },
+  {
+   "id": "S9",
+   "title": "Transfer of 137 Cs into Maize ( Zea mays L.) at Different Growth Stages in the Area Contaminated by the Chernobyl Fallout.",
+   "link": "https://europepmc.org/article/PMC/PMC13517659",
+   "found_through": "Europe PMC",
+   "licence": "cc by",
+   "facts_kept": 12
+  },
+  {
+   "id": "S10",
+   "title": "Suppressing radiocesium uptake and root-to-shoot translocation in crops: Molecular, agronomic, and ecological strategies.",
+   "link": "https://europepmc.org/article/PMC/PMC13683474",
+   "found_through": "Europe PMC",
+   "licence": "cc by-nc-nd",
+   "facts_kept": 10
+  },
+  {
+   "id": "S11",
+   "title": "Identification of soybean mutants with low cesium accumulation, characterization of the causative gene, and field evaluation.",
+   "link": "https://europepmc.org/article/PMC/PMC13051629",
+   "found_through": "Europe PMC",
+   "licence": "cc by",
+   "facts_kept": 10
+  }
+ ],
+ "facts": [
+  {
+   "id": "F6",
+   "source": "S1",
+   "claim": "The soil-to-plant transfer factor concept assumes equilibrium or quasi-equilibrium conditions in the soil-plant system, which holds in most cases when flows from soil to plants are negligible compared with the total amount in soil.",
+   "quote": "By definition, the soil to plant transfer factors concept implies equilibrium or quasi-equilibrium conditions in the soil–plant system.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "General principle for soil-to-plant transfer factors (Fv) in the handbook; not specific to a crop or to caesium or strontium."
+  },
+  {
+   "id": "F7",
+   "source": "S2",
+   "claim": "On sandy soil under standard conditions, cereals have the lowest standard transfer factor for Cs-134/137 (0.016), below tubers (0.028), grass (0.041) and green vegetables (0.098).",
+   "quote": "Cereals | 0.016 | 0.090 | 5.6 x 10-5",
+   "context_quote": "Some 'standard' soil-plant transfer factors (TF S ) (from ref. 178, pp. 11 & 12). Radionuclides | Soil type | Crop type | Cs-134, 137 | Sr-89, 90 | Pu-238. etc.",
+   "kind": "data",
+   "limits": "Sandy soil, standard conditions (top 10 cm grass / 20 cm other crops, 10% OM grass, 4% OM other crops, pH 6, 2-year contamination); dry soil basis, plant ratio as tabulated in the source"
+  },
+  {
+   "id": "F8",
+   "source": "S2",
+   "claim": "On clay soil under standard conditions, cereals have the lowest standard transfer factor for Cs-134/137 (0.011) and tubers are next (0.014).",
+   "quote": "Tubers | 0.014 | 0.066 | 2 x 10-4",
+   "context_quote": "Some 'standard' soil-plant transfer factors (TF S ) (from ref. 178, pp. 11 & 12). Radionuclides | Soil type | Crop type | Cs-134, 137 | Sr-89, 90 | Pu-238. etc.",
+   "kind": "data",
+   "limits": "Clay soil, standard conditions; transfer factors as tabulated in the source"
+  },
+  {
+   "id": "F9",
+   "source": "S2",
+   "claim": "On loamy soil under standard conditions, cereals have a Cs-134/137 transfer factor of 0.014 and a Sr-89/90 transfer factor of 0.19, while tubers have 0.021 for Cs and 0.13 for Sr.",
+   "quote": "Tubers | 0.021 | 0.13 | 3 x 10-4",
+   "context_quote": "Some 'standard' soil-plant transfer factors (TF S ) (from ref. 178, pp. 11 & 12). Radionuclides | Soil type | Crop type | Cs-134, 137 | Sr-89, 90 | Pu-238. etc.",
+   "kind": "data",
+   "limits": "Loamy soil, standard conditions; transfer factors as tabulated in the source"
+  },
+  {
+   "id": "F10",
+   "source": "S2",
+   "claim": "On loamy soil and clay soil under standard conditions, green vegetables and grass show the highest Sr-89/90 transfer factors (for example 2.2 for green vegetables on loamy soil), far above cereals and tubers.",
+   "quote": "Green vegetables | 0.073 | 2.2 | -",
+   "context_quote": "Some 'standard' soil-plant transfer factors (TF S ) (from ref. 178, pp. 11 & 12). Radionuclides | Soil type | Crop type | Cs-134, 137 | Sr-89, 90 | Pu-238. etc.",
+   "kind": "data",
+   "limits": "Loamy soil, standard conditions; the same table gives 1.1 for green vegetables and 1.2 for grass on clay soil"
+  },
+  {
+   "id": "F11",
+   "source": "S2",
+   "claim": "More strontium-89/90 is taken up by legumes than by fruit or cereal crops, so cereals and fruit take up less strontium than legumes.",
+   "quote": "more strontium-89/90 is taken up by legumes than by fruit or cereal crops",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Species comparison from the source; uptake depends on species and variety, other things being equal"
+  },
+  {
+   "id": "F12",
+   "source": "S2",
+   "claim": "In the conservative post-Chernobyl scenario for Central Europe, the Cs-137 contamination level is 1.6 Bq/kg for cereals and 1 Bq/kg for potatoes and fruits, compared with 4 Bq/kg for green vegetables.",
+   "quote": "Cereals | 0.04 | 1.6 | 100 | 160",
+   "context_quote": "Conservative scenario for poet-' Chernobyl ' dietary intake of cesium-137 in 'Central Europe' (estimate by author). Basket commodity | TF (fresh wt.) (Eq.5) | CL Bq kg -1 | Average food intake per capita kg yr -1 | Intake of Cs-137 per cap. Bq yr -1",
+   "kind": "data",
+   "limits": "Estimate by the author for Central Europe after Chernobyl, based on assumed soil deposit of 10,000 Bq m-2 and assumed transfer factors; not a measured value"
+  },
+  {
+   "id": "F13",
+   "source": "S2",
+   "claim": "In the same conservative scenario, potatoes have a Cs-137 contamination level of 1 Bq/kg and green vegetables have 4 Bq/kg (fresh weight).",
+   "quote": "Green vegetables | 0.1 | 4 | 50 | 200",
+   "context_quote": "Conservative scenario for poet-' Chernobyl ' dietary intake of cesium-137 in 'Central Europe' (estimate by author). Basket commodity | TF (fresh wt.) (Eq.5) | CL Bq kg -1 | Average food intake per capita kg yr -1 | Intake of Cs-137 per cap. Bq yr -1",
+   "kind": "data",
+   "limits": "Central Europe, estimated scenario with assumed deposit and transfer factors; not measured"
+  },
+  {
+   "id": "F15",
+   "source": "S2",
+   "claim": "Cesium-137 tends to accumulate in certain but not all species of fungi, including edible species, and lichens and mosses tend to accumulate and retain relatively high levels of fallout radionuclides.",
+   "quote": "Cesium-137 tends to accumulate in certain but not all species of fungi, including edible species.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Species-dependent; from the plant uptake studies summarized in the source"
+  },
+  {
+   "id": "F16",
+   "source": "S2",
+   "claim": "Fresh crops were treated as needing a moisture conversion: a moisture content of about 20% can be assumed for harvested cereals and 75% for other crops when converting transfer factors to a wet-weight basis.",
+   "quote": "for this purpose a moisture content of about 20% can be assumed for harvested cereals, 75% for other crops.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Used for converting dry-weight transfer factors to wet weight (Eq. 5); assumed values, not measured"
+  },
+  {
+   "id": "F17",
+   "source": "S3",
+   "claim": "Choice of crop is only an option after fallout has occurred, so it is a post-fallout measure rather than a planned one.",
+   "quote": "Choice of crop would only be a post-fallout option.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Crop choice after a radioactive fallout episode (Section 2.7.5)"
+  },
+  {
+   "id": "F18",
+   "source": "S3",
+   "claim": "Where only surface contamination is present, minimum tillage followed by planting a deep-rooted crop should reduce radionuclide uptake compared with shallow-rooted crops.",
+   "quote": "minimum tillage followed by the planting of a deep-rooted crop should reduce the uptake",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Only while contamination is at the surface; compared with shallow-rooted crops (ref. 199, p. 273)"
+  },
+  {
+   "id": "F19",
+   "source": "S3",
+   "claim": "In early work, ploughing a surface deposit to 28 cm reduced soil-to-plant transfer by only about 25%.",
+   "quote": "Early work indicated a reduction of only 25 % by ploughing-in a surface deposit to 28 cm (58).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Early work cited in the document; effect on soil-plant transfer only"
+  },
+  {
+   "id": "F20",
+   "source": "S3",
+   "claim": "Uptake of strontium-89/90 by plants tends to lessen with liming and increased soil pH.",
+   "quote": "the uptake of strontium-89/90 tends to lessen with liming and increased pH (77, Vol. I, p. 107)",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Soil amendment effect on strontium-89/90 uptake; not a crop-species comparison"
+  },
+  {
+   "id": "F21",
+   "source": "S3",
+   "claim": "Uptake of caesium-134/137 tends to lessen with the addition of K-P fertilizer.",
+   "quote": "that of cesium-134/137 by the addition of K-P fertilizer (77, Vol. I, p. 331; 91)",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Soil amendment effect on caesium-134/137 uptake; not a crop-species comparison"
+  },
+  {
+   "id": "F22",
+   "source": "S3",
+   "claim": "In the SPADE model's spike scenario (30 MBq m-2), predicted caesium-137 in cereals harvested after 120 days was 4.8 MBq kg-1 fresh weight in year 1, 0.4 in year 2 and 0.2 in year 3.",
+   "quote": "Cereals (harvested after 120 days) | 4.8 | 0.4 | 0.2",
+   "context_quote": "TABLE XVII Cesium-137 contamination levels (CL-fresh weight basis) in foodstuffs indicated by SPADE model for different input scenarios (from ref. 79); columns: MBq kg -1 | Year -1 | Year -2 | Year -3",
+   "kind": "data",
+   "limits": "Model prediction (SPADE), caesium-137 only, fresh weight, spike deposit of 30 MBq m-2"
+  },
+  {
+   "id": "F23",
+   "source": "S3",
+   "claim": "In the SPADE model's spike scenario (30 MBq m-2), predicted caesium-137 in leafy green vegetables harvested after 200 days was 2.6 MBq kg-1 fresh weight in year 1, falling to 0.006 in year 2 and 0.008 in year 3.",
+   "quote": "Leafy green vegetable (harvested after 200 days) | 2.6 | 0.006 | 0.008",
+   "context_quote": "TABLE XVII Cesium-137 contamination levels (CL-fresh weight basis) in foodstuffs indicated by SPADE model for different input scenarios (from ref. 79); columns: MBq kg -1 | Year -1 | Year -2 | Year -3",
+   "kind": "data",
+   "limits": "Model prediction (SPADE), caesium-137 only, fresh weight, spike deposit of 30 MBq m-2"
+  },
+  {
+   "id": "F24",
+   "source": "S3",
+   "claim": "In the SPADE model's spike scenario (30 MBq m-2), predicted caesium-137 in milk harvested after 270 days was 0.04 MBq kg-1 fresh weight in year 1, 0.03 in year 2 and 0.02 in year 3.",
+   "quote": "Milk (after 270 days) | 0.04 | 0.03 | 0.02",
+   "context_quote": "TABLE XVII Cesium-137 contamination levels (CL-fresh weight basis) in foodstuffs indicated by SPADE model for different input scenarios (from ref. 79); columns: MBq kg -1 | Year -1 | Year -2 | Year -3",
+   "kind": "data",
+   "limits": "Model prediction (SPADE), caesium-137 only, fresh weight, spike deposit of 30 MBq m-2"
+  },
+  {
+   "id": "F25",
+   "source": "S3",
+   "claim": "For a safety check of residual soil contamination, a fast-growing plant grown under temporary glass or plastic cover can be used as a radiobio-assay.",
+   "quote": "a radiobio-assay using a fast growing plant under temporary glass or plastic cover (to accelerate growth but using the undisturbed soil) would be useful.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Safety check before re-sowing, in the Recovery Phase, using undisturbed soil"
+  },
+  {
+   "id": "F26",
+   "source": "S3",
+   "claim": "For a soil safety check, the test plant should be a species with a high transfer factor (TF) for the residual soil radionuclides.",
+   "quote": "A plant species with a high TF value for the residual soil radionuclides should be chosen.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Choice of test plant for a radiobio-assay; not a guide to crops with low uptake"
+  },
+  {
+   "id": "F27",
+   "source": "S3",
+   "claim": "No remedial measure should be undertaken at farm, extension or advisory service level without guidance from the appropriate radiological protection or public health authority.",
+   "quote": "no remedial measure should be undertaken at farm, extension or advisory service level without the guidance of the appropriate radiological protection or public health authority",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Any countermeasure after a nuclear accident fallout episode"
+  },
+  {
+   "id": "F28",
+   "source": "S4",
+   "claim": "In normal agricultural systems, annual 137Cs removal rates by crop biomass are all less than 1%, and the highest removal is found for grassland.",
+   "quote": "The 137Cs removal rates are all less than 1%, and the highest removal is found for grassland.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Normal agricultural land use; annual removal as a fraction of total content in the soil (arable tilled layer or 0–12.5 cm grassland layer)"
+  },
+  {
+   "id": "F32",
+   "source": "S4",
+   "claim": "Strontium-90 transfer factors in green vegetables and Brassica plants are typically around unity, with upper levels around 10.",
+   "quote": "The TFs of 90Sr in green vegetables and Brassica plants are typically around unity and the upper levels are around 10",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Green vegetables and Brassica plants; transfer factors of 90Sr"
+  },
+  {
+   "id": "F33",
+   "source": "S4",
+   "claim": "The highest strontium-90 transfers are typical for leguminous perennial grasses (Trifolium family) and Brassica plants.",
+   "quote": "The highest transfers of 90Sr are typical for leguminous perennial grasses",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Strontium-90 uptake by plants; Trifolium family and Brassica plants"
+  },
+  {
+   "id": "F34",
+   "source": "S4",
+   "claim": "The highest caesium uptake typically occurs in perennial grasses.",
+   "quote": "It is known that the highest caesium uptake typically occurs in perennial grasses.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Caesium-137 uptake in normal agricultural land use systems"
+  },
+  {
+   "id": "F35",
+   "source": "S4",
+   "claim": "Choosing a rape variety with less uptake offers activity reductions of up to three times in rape products.",
+   "quote": "Choosing a rape variety with less uptake offers activity reductions of up to three times.",
+   "context_quote": "TABLE 3. EFFECTS OF VARIOUS COUNTERMEASURES ON RAPE RADIOACTIVITY; headings: Activity reduction in rape products (137Cs, 90Sr)",
+   "kind": "data",
+   "limits": "Rape grown on radioactively contaminated land in Belarus"
+  },
+  {
+   "id": "F36",
+   "source": "S5",
+   "claim": "Cereal grasses accumulate radionuclides about 2- to 3-fold less than legume grasses.",
+   "quote": "accumulation of radionuclides by cereal grasses is ca. 2- to 3-fold lower than that by legume grasses",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Grass used as fodder on contaminated agricultural land; the text relates this to fodder for animals."
+  },
+  {
+   "id": "F37",
+   "source": "S5",
+   "claim": "Grass mixtures made mostly of cereals accumulate 1.5- to 3.0-fold less radionuclides than legume grasses, and this is recommended for radical improvement of fodder land.",
+   "quote": "It is recommended that grass mixtures be comprised mostly of cereals which accumulate 1.5- to 3.0-fold less radionuclides compared with legume grasses",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Radical improvement of grassland used for fodder production in contaminated areas."
+  },
+  {
+   "id": "F38",
+   "source": "S5",
+   "claim": "For surface improvement of fodder land, the grass composition may include up to 20% legume grasses.",
+   "quote": "The grass composition used for surface improvement may include up to 20% legume grasses (white clover, vetch)",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Surface improvement of grassland used for fodder on contaminated land."
+  },
+  {
+   "id": "F39",
+   "source": "S5",
+   "claim": "Polishing rice removes 90% of the caesium and 80% of the strontium from the raw product.",
+   "quote": "Polishing of rice removes 90% of the Cs and 80% of the Sr of the raw product",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Processing of rice after harvest; applies to food processing, not to the growing crop."
+  },
+  {
+   "id": "F40",
+   "source": "S5",
+   "claim": "Milling grain of cereals to flour reduces radionuclide concentration by 2- to 10-fold.",
+   "quote": "Milling grain of cereals (wheat, rye, barley, oats, grain) to flour reduces the concentration of radionuclides by 2- to 10-fold",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Cereal grain milled to flour after contamination; applies to wheat, rye, barley and oats."
+  },
+  {
+   "id": "F41",
+   "source": "S5",
+   "claim": "The caesium activity concentration in sugar will be 100- to 1000-fold lower than in the initial raw material (sugar beet).",
+   "quote": "The Cs activity concentration in sugar will be 100- to 1000-fold lower than in initial raw materials (sugar beet)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Sugar produced from sugar beet as raw material."
+  },
+  {
+   "id": "F42",
+   "source": "S5",
+   "claim": "Application of phosphates can reduce strontium availability to plants because strontium phosphate is relatively insoluble.",
+   "quote": "Application of phosphates can reduce Sr availability to plants because strontium phosphate is relatively insoluble",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Agricultural soils contaminated with radiostrontium; a soil-based measure, not a crop choice."
+  },
+  {
+   "id": "F43",
+   "source": "S6",
+   "claim": "For 137Cs, the expected soil-to-plant transfer factor for peas, root crops and green vegetables (dry weight basis) ranges from 1.1 × 10-2 (lower) to 4.6 × 10-1 (upper), with a default of 2 × 10-1 (dimensionless).",
+   "quote": "Cs  1.1 × 10-2  4.6 × 10-1  2 × 10-1",
+   "context_quote": "TABLE XII. EXPECTED RANGES OF SOIL-TO-PLANT TRANSFER FACTORS FOR 137Cs AND 90Sr UPTAKE BY PEAS, ROOT CROPS AND GREEN VEGETABLES (DRY WEIGHT BASIS) [19]; headings: Nuclide | Soil-to-plant TF (dimensionless) : Lower | Upper | Default",
+   "kind": "data",
+   "limits": "Garden soil; peas, root crops and green vegetables combined in one range (not ranked per crop); dry weight basis; IAEA TECDOC-1376 Table XII"
+  },
+  {
+   "id": "F44",
+   "source": "S6",
+   "claim": "For 90Sr, the expected soil-to-plant transfer factor for peas, root crops and green vegetables (dry weight basis) ranges from 2.0 × 10-2 (lower) to 3.0 × 100 (upper), with a default of 2 × 10-1 (dimensionless).",
+   "quote": "Sr  2.0 × 10-2  3.0 × 100  2 × 10-1",
+   "context_quote": "TABLE XII. EXPECTED RANGES OF SOIL-TO-PLANT TRANSFER FACTORS FOR 137Cs AND 90Sr UPTAKE BY PEAS, ROOT CROPS AND GREEN VEGETABLES (DRY WEIGHT BASIS) [19]; headings: Nuclide | Soil-to-plant TF (dimensionless) : Lower | Upper | Default",
+   "kind": "data",
+   "limits": "Garden soil; peas, root crops and green vegetables combined in one range (not ranked per crop); dry weight basis; IAEA TECDOC-1376 Table XII"
+  },
+  {
+   "id": "F45",
+   "source": "S6",
+   "claim": "The default soil-to-plant transfer factors were chosen close to values for potato and vegetables, which garden owners can produce and consume in significant amounts.",
+   "quote": "The default values of TFs have been selected close to these for potato and vegetables, which can be produced and consumed by garden owners in significant amounts",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Garden soil conditioned with wood ash (domestic scenario); the document does not give separate transfer factors for each crop"
+  },
+  {
+   "id": "F46",
+   "source": "S6",
+   "claim": "The default ratio of water content in root crops and vegetables to that in soil (WCveg/WCs) is 0.2 (dimensionless).",
+   "quote": "The default value for WCveg/WCs is assumed to be 0.2 [19].",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Ingestion dose calculation for vegetables grown in soil conditioned with wood ash; root crops and vegetables"
+  },
+  {
+   "id": "F47",
+   "source": "S6",
+   "claim": "For 90Sr, the critical scenario is domestic garden soil conditioning with ash because of the relatively high transfer of this radionuclide from soil to vegetation.",
+   "quote": "the critical scenario is domestic garden soil conditioning with ash because of the relatively high transfer of this radionuclide from soil to vegetation",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Most exposed population group; domestic garden soil conditioning with wood ash; default parameter values"
+  },
+  {
+   "id": "F48",
+   "source": "S7",
+   "claim": "Cs-137 transfer factor in cereal grains was the lowest of the crops tested, at 0.002 in aridisol and 0.0012 in inciptisol (transfer factor, dimensionless).",
+   "quote": "0.002 and 0.0012 (lowest) in cereal grains for the aridisol and the inciptisol respectively",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Edible parts; Syria; aridisol and inciptisol soils; field conditions"
+  },
+  {
+   "id": "F49",
+   "source": "S7",
+   "claim": "Cs-137 transfer factor in potato tubers was the highest of the crops tested, at 0.027 in aridisol and 0.011 in inciptisol (transfer factor, dimensionless).",
+   "quote": "0.027 and 0.011 (highest) in potato tubers",
+   "context_quote": "The values in edible parts for {sup 137}Cs were",
+   "kind": "data",
+   "limits": "Edible parts; Syria; aridisol and inciptisol soils; field conditions"
+  },
+  {
+   "id": "F50",
+   "source": "S7",
+   "claim": "Cs-137 transfer factor in broad bean was 0.0075 in aridisol and 0.0047 in inciptisol (transfer factor, dimensionless).",
+   "quote": "0.0075 and 0.0047 in broad bean",
+   "context_quote": "The values in edible parts for {sup 137}Cs were",
+   "kind": "data",
+   "limits": "Edible parts; Syria; aridisol and inciptisol soils; field conditions"
+  },
+  {
+   "id": "F51",
+   "source": "S7",
+   "claim": "Cs-137 transfer factor in mixed vegetables (cabbage and spinach) was 0.012 in aridisol and 0.009 in inciptisol (transfer factor, dimensionless).",
+   "quote": "0.012 and 0.009 in mixed vegetable (Cabbage and spinach)",
+   "context_quote": "The values in edible parts for {sup 137}Cs were",
+   "kind": "data",
+   "limits": "Edible parts; Syria; aridisol and inciptisol soils; field conditions"
+  },
+  {
+   "id": "F52",
+   "source": "S7",
+   "claim": "Sr-90 transfer factor across all crops ranged from 0.034 to 2.06 in aridisol and from 0.026 to 1.42 in inciptisol (transfer factor, dimensionless).",
+   "quote": "ranged for all crops between 0.034-2.06 for the aridisol and between 0.026-1.42 for the inciptisol",
+   "context_quote": "The transfer factor values of {sup 90}Sr were much higher than that of {sup 137}Cs",
+   "kind": "data",
+   "limits": "Syria; aridisol and inciptisol soils; field conditions over four years"
+  },
+  {
+   "id": "F53",
+   "source": "S7",
+   "claim": "Sr-90 transfer factors were much higher than Cs-137 transfer factors for the crops tested.",
+   "quote": "The transfer factor values of {sup 90}Sr were much higher than that of {sup 137}Cs",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Syria; aridisol and inciptisol soils; field conditions"
+  },
+  {
+   "id": "F54",
+   "source": "S7",
+   "claim": "Using cereals as the reference plant, the conversion factors ranged from 3.8 to 13.5 for Cs-137 and from 1.9 to 60.5 for Sr-90 (folds, not transfer factors).",
+   "quote": "ranged between 3.8 and 13.5 folds for {sup 137}Cs, and between 1.9 and 60.5 folds for {sup 90}Sr",
+   "context_quote": "The calculated conversion factors for both soils, using cereals as the reference plants",
+   "kind": "data",
+   "limits": "Syria; aridisol and inciptisol soils; cereals as reference plants"
+  },
+  {
+   "id": "F55",
+   "source": "S7",
+   "claim": "Transfer factors of both Cs-137 and Sr-90 were about 8-30% higher in unfertilized crops than in fertilized crops.",
+   "quote": "increased in the unfertilized crops by {approx}8-30% than the fertilized crops",
+   "context_quote": "However the transfer factor values of both radionuclides",
+   "kind": "data",
+   "limits": "Syria; aridisol and inciptisol soils; field conditions"
+  },
+  {
+   "id": "F56",
+   "source": "S7",
+   "claim": "Transfer factors of Cs-137 and Sr-90 were about 1.2 to 2.5 times higher in aridisol than in inciptisol.",
+   "quote": "higher in the aridisol compared with the inciptisol by {approx}1.2-2.5 folds",
+   "context_quote": "The transfer factors of {sup 137}Cs and {sup 90}Sr were",
+   "kind": "data",
+   "limits": "Syria; aridisol versus inciptisol soils"
+  },
+  {
+   "id": "F57",
+   "source": "S7",
+   "claim": "The transfer factor study was carried out under field conditions for four years.",
+   "quote": "were investigated under field conditions for four years",
+   "context_quote": "The transfer factor of {sup 137}Cs and {sup 90}Sr from contaminated soils (Aridisol and Inciptisol) to some common crops",
+   "kind": "test method",
+   "limits": "Syria; contaminated aridisol and inciptisol soils; common crops"
+  },
+  {
+   "id": "F58",
+   "source": "S7",
+   "claim": "Cs-137 transfer factor in alfalfa was 0.022 in aridisol and 0.013 in inciptisol (transfer factor, dimensionless).",
+   "quote": "0.022 and 0.013 in alfalfa",
+   "context_quote": "The values in edible parts for {sup 137}Cs were",
+   "kind": "data",
+   "limits": "Edible parts; Syria; aridisol and inciptisol soils; field conditions"
+  },
+  {
+   "id": "F59",
+   "source": "S8",
+   "claim": "Potassium fertilization of contaminated grassland at 100-250 kg per ha usually reduced the soil-to-grass transfer factor by 20-50% compared with unfertilized plots.",
+   "quote": "Potassium fertilization of the contaminated grassland in amounts of 100-250 kg per ha usually reduced the transfer factor soil-grass by 20-50% as compared with the unfertilized plots.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Contaminated grassland in long-term post-Chernobyl field experiments in Russia and Sweden, 1987-1992; soil-grass transfer factor; reduction is usual, not universal"
+  },
+  {
+   "id": "F60",
+   "source": "S8",
+   "claim": "Ploughing up contaminated grassland reduced the transfer factors by a value of 10 or more.",
+   "quote": "After ploughing up the contaminated grassland a reduction of the transfer factors by a value of 10 or more was obtained.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Contaminated grassland in post-Chernobyl field experiments in Russia and Sweden; transfer factor from soil to crop"
+  },
+  {
+   "id": "F61",
+   "source": "S8",
+   "claim": "Establishing a new grassland combined with potassium fertilization gave reduction factors of 15-20 or more.",
+   "quote": "The effect of establishing a new grassland combined with potassium fertilization leads to reduction factors of 15-20 or more.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Post-Chernobyl field experiments in Russia and Sweden; grassland crops; reduction factors relative to untreated grassland"
+  },
+  {
+   "id": "F62",
+   "source": "S8",
+   "claim": "The transfer factor and the effects of remedial treatments decreased in the order peat soils > sandy soils > black soils.",
+   "quote": "The transfer factor and the effects of the various treatments decreased in the order: peat soils>sandy soils>black soils.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Soil types studied: sandy (Russia and Sweden), peat (Sweden), black (Russia); radiocaesium transfer from soil to crops"
+  },
+  {
+   "id": "F63",
+   "source": "S8",
+   "claim": "The 137Cs fallout density at the experimental sites varied between ca 0.2 MBq per m2 (Gavle area, Sweden) and ca 1.3 MBq per m2 (Novisibkov area, Russia).",
+   "quote": "The {sup 137}Cs fallout density at the experimental sites as determined by the soil sampling varied between ca 0.2 MBq per m{sup 2} (Gavle area, Sweden) and ca 1.3 MBq per m{sup 2} (Novisibkov area, Russia).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Experimental sites only, as determined by soil sampling; Gavle area (Sweden) and Novisibkov area (Russia)"
+  },
+  {
+   "id": "F64",
+   "source": "S9",
+   "claim": "The transfer factor for 137Cs in maize is 6.2 × 10⁻³ for cob kernels (grain) and 3.8 × 10⁻² for stems and leaves.",
+   "quote": "The transfer factor is estimated to be 6.2 × 10 −3 for cob kernels (grain) and 3.8 × 10 −2 for stems and leaves",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Grain maize Pioneer P7515 on clayey Luvic Chernozem in the Plavsk radioactive hotspot, Tula region, Russia, 2021 field study"
+  },
+  {
+   "id": "F65",
+   "source": "S9",
+   "claim": "Over the growing season, the 137Cs transfer factor for maize ranged from 1.5 × 10⁻² to 3.6 × 10⁻², with a geometric mean of 2.2 × 10⁻².",
+   "quote": "TF demonstrated statistically insignificant fluctuations (1.5 × 10 −2 –3.6 × 10 −2 ) with a geometric mean of 2.2 × 10 −2",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Maize from three-to-five-leaf stage to ripening, on contaminated arable chernozem (176 ± 19 kBq m−2) in the post-Chernobyl Plavsk hotspot"
+  },
+  {
+   "id": "F66",
+   "source": "S9",
+   "claim": "Generalized IAEA analysis indicates that 137Cs transfer to maize is somewhat higher than for cereals in general, and increases significantly under hot, arid climatic conditions.",
+   "quote": "shows that the intensity of biological migration of the radionuclide in the “soil–maize” system is somewhat higher than for cereals in general, and, in addition, increases significantly under hot, arid climatic conditions",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Temperate, subtropical and tropical climate zones; comparison with cereals in general"
+  },
+  {
+   "id": "F67",
+   "source": "S9",
+   "claim": "Maize aerial parts ranked for 137Cs activity as leaves > tassels, cob husks > cob stalks, stems > kernels, with the maximum difference about tenfold.",
+   "quote": "137 Cs activity concentrations in aerial parts of maize decreased in the following order: leaves > tassels, cob husks > cob stalks, stems > kernels, with the maximum difference in values being approximately tenfold",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Aerial parts of maize in the Plavsk hotspot, late season (September)"
+  },
+  {
+   "id": "F68",
+   "source": "S9",
+   "claim": "At the ripeness stage (S4), the ratio of 137Cs activity concentrations in the cob was kernel : stalk : husks = 1 : 3 : 4.",
+   "quote": "at the stage of ripeness S4, the ratios of activity concentrations in cob were: kernel: stalk: husks = 1: 3: 4",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Maize cob parts at physiological maturity, Plavsk hotspot, 2021"
+  },
+  {
+   "id": "F69",
+   "source": "S9",
+   "claim": "Maize tassels (male generative organs) contained about four times more radiocaesium than cobs (female organs).",
+   "quote": "the four times higher radiocaesium content in maize’s male generative organs (tassels) compared with that in the female ones (cobs)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Maize generative organs, Plavsk hotspot, 2021 study"
+  },
+  {
+   "id": "F70",
+   "source": "S9",
+   "claim": "The grain of Gramineae (cereal) plants is well known to be effectively protected against accumulation of radioactive elements.",
+   "quote": "The phenomenon of effective protection of the grain of plants of the Gramineae family against the accumulation of radioactive elements is well known",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Cereal grain in general, as cited by the authors from earlier studies"
+  },
+  {
+   "id": "F73",
+   "source": "S9",
+   "claim": "Annual maize harvest removed no more than 0.2% of the 137Cs inventory in the arable chernozem–maize system, so more than 99.8% stayed in the soil.",
+   "quote": "the radionuclide removal with the annual harvest was not more than 0.2%, while more than 99.8% remained deposited in the soil",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Maize on contaminated chernozem in the Plavsk hotspot, one growing season"
+  },
+  {
+   "id": "F74",
+   "source": "S9",
+   "claim": "The results come from a single growing season with one maize hybrid and one soil type, so they may not generalise fully.",
+   "quote": "the current study was based on the results of one growth season, with one maize hybrid and one soil type",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Field study, Plavsk hotspot, 2021; applicability to other crops or soils is not tested in the document"
+  },
+  {
+   "id": "F75",
+   "source": "S9",
+   "claim": "The document reports no strontium (Sr) measurements; its data cover 137Cs and 40K only.",
+   "quote": "Determination of the γ-emitting radionuclides—technogenic 137 Cs and naturally occurring 40 K—in soil and crops was carried out",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Methods section of this maize study; gamma-spectrometry measured 137Cs and 40K only"
+  },
+  {
+   "id": "F76",
+   "source": "S10",
+   "claim": "Paddy rice has a geometric mean soil-to-plant radiocesium concentration ratio of about 0.01 kg/kg in flooded, illite-dominated clay and loam soils in temperate regions.",
+   "quote": "~0.0003 to ~0.1 | ~0.01 | ~1300 to >10,000 | Illite/FES content & redox potential",
+   "context_quote": "Table 1 Soil-to-plant transfer of r-Cs as a function of soil mineralogy, cultivation environment, and r-Cs interception potential.* | Crop group | Cultivation environment | Soil type (dominant mineralogy) | Observed CR range † (kg kg −1 ) | Geometric mean CR (kg kg −1 ) | Typical RIP § (mmol kg −1 ) | Primary predictor(s) and scientific mechanism of r-Cs transfer",
+   "kind": "data",
+   "limits": "Paddy rice, flooded/anaerobic, clay and loam (illite-dominated, temperate); descriptive global summary, not a universal coefficient"
+  },
+  {
+   "id": "F77",
+   "source": "S10",
+   "claim": "Vegetables and forage grown on volcanic ash (Andosol) soils have a geometric mean soil-to-plant radiocesium concentration ratio of about 0.1 kg/kg.",
+   "quote": "Vegetables & forage | Aerobic | Volcanic ash/Andosols (Allophane/Imogolite) | ~0.01 to ~1 | ~0.1",
+   "context_quote": "Table 1 Soil-to-plant transfer of r-Cs as a function of soil mineralogy, cultivation environment, and r-Cs interception potential.* | Crop group | Cultivation environment | Soil type (dominant mineralogy) | Observed CR range † (kg kg −1 ) | Geometric mean CR (kg kg −1 ) | Typical RIP § (mmol kg −1 ) | Primary predictor(s) and scientific mechanism of r-Cs transfer",
+   "kind": "data",
+   "limits": "Vegetables and forage, aerobic, volcanic ash/Andosols; descriptive global summary"
+  },
+  {
+   "id": "F78",
+   "source": "S10",
+   "claim": "Cereals and herbs grown on highly weathered Ferralsols (kaolinite) have a geometric mean soil-to-plant radiocesium concentration ratio of about 0.3 kg/kg.",
+   "quote": "Cereals & herbs | Aerobic | Highly weathered/Ferralsols (Kaolinite) | ~0.01 to ~3 | ~0.3",
+   "context_quote": "Table 1 Soil-to-plant transfer of r-Cs as a function of soil mineralogy, cultivation environment, and r-Cs interception potential.* | Crop group | Cultivation environment | Soil type (dominant mineralogy) | Observed CR range † (kg kg −1 ) | Geometric mean CR (kg kg −1 ) | Typical RIP § (mmol kg −1 ) | Primary predictor(s) and scientific mechanism of r-Cs transfer",
+   "kind": "data",
+   "limits": "Cereals and herbs, aerobic, highly weathered Ferralsols; descriptive global summary"
+  },
+  {
+   "id": "F79",
+   "source": "S10",
+   "claim": "Leafy vegetables and grassland herbs grown on organic soils and peat have a geometric mean soil-to-plant radiocesium concentration ratio of about 3.0 kg/kg.",
+   "quote": "Leafy veg. & grassland herbs | Aerobic to waterlogged | Organic soils and peat (negligible mineral clay) | ~0.1 to ~100 | ~3.0",
+   "context_quote": "Table 1 Soil-to-plant transfer of r-Cs as a function of soil mineralogy, cultivation environment, and r-Cs interception potential.* | Crop group | Cultivation environment | Soil type (dominant mineralogy) | Observed CR range † (kg kg −1 ) | Geometric mean CR (kg kg −1 ) | Typical RIP § (mmol kg −1 ) | Primary predictor(s) and scientific mechanism of r-Cs transfer",
+   "kind": "data",
+   "limits": "Leafy vegetables and grassland herbs, aerobic to waterlogged, organic soils and peat"
+  },
+  {
+   "id": "F80",
+   "source": "S10",
+   "claim": "Various crops grown on coral sand and atoll soils have a geometric mean soil-to-plant radiocesium concentration ratio well above 1 (>> 1 kg/kg), with observed ratios up to above 50.",
+   "quote": "Various crops | Aerobic | Coral sands & Atoll soils (Carbonate-dominated) | Up to >50 | >> 1",
+   "context_quote": "Table 1 Soil-to-plant transfer of r-Cs as a function of soil mineralogy, cultivation environment, and r-Cs interception potential.* | Crop group | Cultivation environment | Soil type (dominant mineralogy) | Observed CR range † (kg kg −1 ) | Geometric mean CR (kg kg −1 ) | Typical RIP § (mmol kg −1 ) | Primary predictor(s) and scientific mechanism of r-Cs transfer",
+   "kind": "data",
+   "limits": "Various crops, aerobic, carbonate-dominated coral sands and atoll soils; indicates extreme bioaccumulation risk"
+  },
+  {
+   "id": "F81",
+   "source": "S10",
+   "claim": "The Table 1 concentration ratio values are descriptive summaries and should not be treated as universal crop- or soil-specific coefficients.",
+   "quote": "global CR ranges and geometric means should be interpreted as descriptive summaries rather than universal crop- or soil-specific coefficients",
+   "context_quote": "† CR denotes the concentration ratio of r-Cs in plant tissue to that in soil. The CR evidence base is the harmonized global database of Vanheukelom et al. ( 2025b ), which contains 7182 CR observations compiled from 139 source documents.",
+   "kind": "instructions",
+   "limits": "Applies to all Table 1 global CR ranges and geometric means; availability of data differs among crops, soils and climates"
+  },
+  {
+   "id": "F83",
+   "source": "S10",
+   "claim": "In Fukushima wheat, grain contamination consistently fell below detection limits when soil exchangeable potassium was above about 25 mg K2O per 100 g soil.",
+   "quote": "above ~25 mg K 2 O per 100 g soil, grain contamination consistently fell below detection limits",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Survey of over 200 wheat varieties in Fukushima (Kubo et al., 2020); wheat only, soil exchangeable K threshold"
+  },
+  {
+   "id": "F84",
+   "source": "S10",
+   "claim": "The lcs1 low-cesium rice mutant had grain radiocesium roughly 50% lower than standard cultivars, and as low as 32% of wild type at the highest-activity field site.",
+   "quote": "characterized by grain r-Cs roughly 50% lower than standard cultivars, and as low as 32% of wild type at the highest-activity field site",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rice lcs1 mutant (ion-beam mutagenesis) in field experiments; not a naturally occurring crop variety"
+  },
+  {
+   "id": "F85",
+   "source": "S10",
+   "claim": "Disruption of the OsHAK1 gene provides a direct route to reducing radiocesium uptake in rice.",
+   "quote": "whereas disruption of OsHAK1 provides a direct route to reduce Cs uptake in rice",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Rice; genetic exclusion as a complement to soil management, subject to regulatory frameworks that differ by jurisdiction"
+  },
+  {
+   "id": "F86",
+   "source": "S11",
+   "claim": "Increasing potassium (K) fertilizer application has decreased radiocesium uptake by various crops such as rice and soybeans.",
+   "quote": "increasing K fertilizer application has resulted in decreased radiocesium uptake by various crops such as rice and soybeans",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "General finding cited from earlier studies in the Introduction; applies to rice and soybeans only."
+  },
+  {
+   "id": "F87",
+   "source": "S11",
+   "claim": "The recommended exchangeable K level for suppressing caesium absorption is above 208 mg/kg.",
+   "quote": "significantly lower than the recommended value (>208 mg/kg) for suppressing Cs absorption",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Soil exchangeable K; recommendation attributed to MAFF, NARO and NIAES (2015); applies to the Japanese field trials described."
+  },
+  {
+   "id": "F89",
+   "source": "S11",
+   "claim": "Homozygous gmsos1 soybean mutants had seed caesium concentrations 45.1% to 83.8% lower than the wild type.",
+   "quote": "the Cs concentration was consistently lower than that of the wild type, ranging from 45.1 to 83.8%",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Field trials in Fukushima fields (Fields A and B) with mutant siblings from crosses with cv. Enrei; the size of the reduction varied by field and year."
+  },
+  {
+   "id": "F91",
+   "source": "S11",
+   "claim": "Stable 133Cs was used as a stand-in for radiocesium in screening because it is expected to behave the same way in soybean plants.",
+   "quote": "133 Cs is expected to behave exactly like radiocesium in soybean plants",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Screening of soybean seeds; this is an expectation based on literature, and 137Cs and 133Cs seed values were found to be positively correlated across the mutant lines."
+  },
+  {
+   "id": "F92",
+   "source": "S11",
+   "claim": "Radiocesium has a half-life of 2.06 years for 134Cs and 30.2 years for 137Cs, and emits harmful beta and gamma radiation during decay.",
+   "quote": "(2.06 years for 134 Cs and 30.2 years for 137 Cs) and emits harmful β and γ radiation during its decay",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Radioactive isotopes released by the TEPCO Fukushima Daiichi accident, as described in the Introduction."
+  },
+  {
+   "id": "F93",
+   "source": "S11",
+   "claim": "Seeds of the gmsos1 mutant had significantly higher sodium concentrations than wild-type seeds in both fields tested.",
+   "quote": "the mutant lines had a significantly higher seed Na concentration than the wild-type line in both fields",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Field A and Field B, 2020, F4 lines of EnT-2953 and 'Enrei'; a trade-off of the low-caesium mutant."
+  },
+  {
+   "id": "F94",
+   "source": "S11",
+   "claim": "In Field A, gmsos1 mutant plants had significantly lower seed weight per plant than wild-type plants, but this was not seen in Field B.",
+   "quote": "individuals with the gmsos1 genotype cultivated in Field A exhibited a significantly lower seed weight per plant than the wild type, whereas no significant differences were observed in the seed weights between the mutant and wild types cultivated in Field B",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Low-K Field A versus Field B; preliminary comparison of F2, F3 and F4 individuals."
+  },
+  {
+   "id": "F95",
+   "source": "S11",
+   "claim": "The gmsos1 mutation may reduce soybean salt tolerance, and this effect may vary with genetic background.",
+   "quote": "the gmsos1 mutation may reduce the salt tolerance, although its effect may vary depending on the genetic background",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Authors' inference from a CRISPR loss-of-function study; cultivation tests in high-salt fields were recommended but not done."
+  }
+ ]
+}

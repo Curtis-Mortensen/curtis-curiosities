@@ -1,0 +1,347 @@
+{
+ "question": "Which salvaged items must never be cut or melted?",
+ "quotes_not_found": 0,
+ "rejected_by_checker": [
+  {
+   "id": "F13",
+   "why": "Claim says both the low-energy gamma and the steel housing are shielded; the source says only the steel housing shields."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "IAEA STI/PUB/1509 (scrap monitoring and response to radioactive sources)",
+   "link": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1509_web.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 5
+  },
+  {
+   "id": "S2",
+   "title": "IAEA STI/PUB/1510 (national strategy for orphan sources, including scrap melting case)",
+   "link": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1510_web.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 8
+  },
+  {
+   "id": "S3",
+   "title": "ORNL/TM-2000/10 Depleted Uranium Storage and Disposal",
+   "link": "https://www.osti.gov/servlets/purl/752983",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 0
+  },
+  {
+   "id": "S4",
+   "title": "Pyrophoricity of Uranium (OSTI report)",
+   "link": "https://www.osti.gov/servlets/purl/46607",
+   "found_through": "web search",
+   "licence": "The document contains a U.S. Government license statement in its Acknowledgment: \"Accordingly, the U.S. Government retains a nonexclusive, royalty-free license to publish or reproduce the published form of this contribution, or allow others to do so, for U. S. Government purposes.\"",
+   "facts_kept": 0
+  },
+  {
+   "id": "S5",
+   "title": "Treatment and Stabilization of Potentially Pyrophoric Radioactive Metal Chips and Turnings (Conference)",
+   "link": "https://www.osti.gov/etdeweb/biblio/21208556",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 5
+  },
+  {
+   "id": "S6",
+   "title": "An assessment of the flammability and explosion potential of transuranic waste (Technical Report)",
+   "link": "https://www.osti.gov/biblio/5825411",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 0
+  },
+  {
+   "id": "S7",
+   "title": "An internet of radiation sensor system (IoRSS) to detect radioactive sources out of regulatory control.",
+   "link": "https://europepmc.org/article/PMC/PMC9065099",
+   "found_through": "Europe PMC",
+   "licence": "cc by",
+   "facts_kept": 6
+  },
+  {
+   "id": "S8",
+   "title": "Depleted uranium : sources, exposure and health effects",
+   "link": "https://iris.who.int/handle/10665/66930",
+   "found_through": "WHO IRIS",
+   "licence": "All rights are reserved by the World Health Organization. The document may not be reviewed, abstracted, quoted, reproduced or translated, in part or in whole, without the prior written permission of WHO.",
+   "facts_kept": 6
+  },
+  {
+   "id": "S9",
+   "title": "Chemical, biological, radiological, and nuclear decontamination: Recent trends and future perspective.",
+   "link": "https://europepmc.org/article/PMC/PMC3148627",
+   "found_through": "Europe PMC",
+   "licence": "cc by-nc-sa",
+   "facts_kept": 0
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "source": "S1",
+   "claim": "Melting an orphan source with scrap metal, or rupturing it when mixed with scrap metal, has resulted in contaminated recycled metal and wastes.",
+   "quote": "The melting of an orphan source with scrap metal or its rupturing when mixed with scrap metal has also resulted in contaminated recycled metal and wastes.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Orphan radioactive sources mixed into scrap metal in metal recycling and production facilities"
+  },
+  {
+   "id": "F2",
+   "source": "S1",
+   "claim": "If contaminated material is not detected at a metal recycling facility, workers may be exposed to radiation and radionuclides may enter finished products and wastes.",
+   "quote": "If the contaminated material is not detected at the metal recycling and production facility, workers may be exposed to radiation and radionuclides may become incorporated into various finished products and wastes",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Radioactive material in scrap metal at metal recycling and production facilities that is not detected"
+  },
+  {
+   "id": "F3",
+   "source": "S1",
+   "claim": "Orphan sources have led to accidents with serious, even fatal, consequences from radiation exposure of individuals.",
+   "quote": "Orphan sources have led to accidents with serious, even fatal, consequences as a result of the exposure of individuals to radiation",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Orphan radioactive sources generally, including those entering scrap metal supply chains"
+  },
+  {
+   "id": "F4",
+   "source": "S1",
+   "claim": "In melting incidents, the two radionuclides most commonly implicated were 137Cs (48%) and 60Co (26%).",
+   "quote": "The data also demonstrate (Fig. I–2) that the two radionuclides most commonly implicated in melting incidents are 137Cs (48%) and 60Co (26%).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Data from a list of 60 events of unintended melting of radioactive sources between 1983 and 1998, as summarized in the document"
+  },
+  {
+   "id": "F5",
+   "source": "S1",
+   "claim": "Recovered radioactive material in storage at a metal recycling facility should be accessible only to authorized persons trained in radiation protection.",
+   "quote": "Access to recovered radioactive material while in storage at a metal recycling and production facility should be limited to authorized persons who have been appropriately trained in radiation protection.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Recovered radioactive material held in storage at a metal recycling and production facility"
+  },
+  {
+   "id": "F6",
+   "source": "S2",
+   "claim": "In the past there have been significant health and economic consequences caused by orphan sources contained in scrap metal in various phases of recycling.",
+   "quote": "In the past there have been significant health and economic consequences caused by orphan sources contained in scrap metal in various phases of recycling.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Scrap metal recycling, all phases of recycling"
+  },
+  {
+   "id": "F7",
+   "source": "S2",
+   "claim": "If a radioactive source is not found before it is shredded or melted with scrap metal, releasing radioactive material may cause environmental contamination.",
+   "quote": "If a radioactive source is not discovered prior to its shredding or melting along with the scrap metal, the consequent release of radioactive material may lead to environmental contamination",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Radioactive sources inside scrap metal that is shredded or melted without prior detection"
+  },
+  {
+   "id": "F8",
+   "source": "S2",
+   "claim": "Lead, tungsten or depleted uranium from a source shield may be sent for recycling while the source is still inside the shield.",
+   "quote": "lead, tungsten or depleted uranium from a source shield may be sent for recycling while the source is still contained inside the shield",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Decommissioned facilities and gauging devices sent for scrap recycling"
+  },
+  {
+   "id": "F9",
+   "source": "S2",
+   "claim": "If a source is not detected before or during melting, it may be vaporized or diluted and incorporated into new metal ingots or slag.",
+   "quote": "If the source is not detected before or during melting, it may be vaporized or diluted and incorporated into the new metal ingots or slag.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Metal melting process with undetected sources"
+  },
+  {
+   "id": "F10",
+   "source": "S2",
+   "claim": "If contaminated steel is built into items people stay near for long periods, accumulated doses can become significant.",
+   "quote": "if contaminated steel is incorporated into items that people can be close to for a long period of time",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Contaminated recycled steel used in furniture or building structures"
+  },
+  {
+   "id": "F11",
+   "source": "S2",
+   "claim": "The use of radiation detectors at various points throughout the metal recycling process is almost always justified.",
+   "quote": "The use of radiation detectors at various points throughout the metal recycling process is almost always justified.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Metal recycling facilities"
+  },
+  {
+   "id": "F12",
+   "source": "S2",
+   "claim": "Individuals in the metal recycling industry should be trained to recognize the appearance of the radiation warning symbol.",
+   "quote": "Individuals involved in the metal recycling industry should be trained with regard to the visual appearance of the radiation warning symbol",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Metal recycling industry workers"
+  },
+  {
+   "id": "F14",
+   "source": "S5",
+   "claim": "The DOE pyrophoric radioactive metal chips and turnings inventory was identified as approximately 2,000 containers weighing over 192,000 kilograms.",
+   "quote": "approximately 2,000 containers of potentially pyrophoric radioactive metal chips and turnings, weighing over 192,000 kilograms have been identified",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "US DOE nuclear complex inventory of potentially pyrophoric radioactive metal chips and turnings, as described in this 2006 conference abstract"
+  },
+  {
+   "id": "F15",
+   "source": "S5",
+   "claim": "The chips and turnings, mostly depleted uranium and thorium metals, must be treated without igniting the radioactive metal.",
+   "quote": "must be treated to remove or immobilize a wide range of hazardous and toxic regulated waste constituents without igniting the radioactive metal",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Pyrophoric radioactive metal wastes (mostly depleted uranium and thorium) in the DOE inventory; applies during treatment"
+  },
+  {
+   "id": "F16",
+   "source": "S5",
+   "claim": "The treated metal wastes must be placed in an inert condition to prevent future pyrophoric problems during storage, transportation, and disposal.",
+   "quote": "the treated metal wastes must be placed in an inert condition to prevent any future pyrophoric problems during storage, transportation, and disposal",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Treated pyrophoric radioactive metal wastes, before storage, transport and disposal"
+  },
+  {
+   "id": "F17",
+   "source": "S5",
+   "claim": "The treatment method had to remove oil, PCBs, and volatile organics from the chips without causing ignition of the pyrophoric metals.",
+   "quote": "The successful treatment method had to be capable of removing oil, PCBs, and volatile organics without resulting in ignition of the pyrophoric metals.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Chips and turnings contaminated with mineral oil, PCBs and volatile organics, as treated in the Perma-Fix DOE contract"
+  },
+  {
+   "id": "F18",
+   "source": "S5",
+   "claim": "The document does not say which salvaged items must never be cut or melted; it only states that pyrophoric radioactive metal chips and turnings must be treated without igniting the metal.",
+   "quote": "without igniting the radioactive metal",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Applies only to the DOE pyrophoric radioactive metal chips and turnings in this document; cutting and melting are not addressed"
+  },
+  {
+   "id": "F19",
+   "source": "S7",
+   "claim": "The document does not explicitly say that any salvaged item must never be cut; it addresses melting only in terms of the outcome.",
+   "quote": "Melting an orphan source with scrap metal produces contaminated recycled metal and waste; the consequences will be extremely serious for humans and the environment, affecting the economy and social stability.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Scrap metal recycling and production facilities; applies to orphan radioactive sources mixed with scrap metal. The document gives no explicit no-cutting rule."
+  },
+  {
+   "id": "F20",
+   "source": "S7",
+   "claim": "Melting an orphan source with scrap metal produces contaminated recycled metal and waste, with extremely serious consequences for humans and the environment.",
+   "quote": "Melting an orphan source with scrap metal produces contaminated recycled metal and waste; the consequences will be extremely serious for humans and the environment, affecting the economy and social stability.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Scrap metal recycling and production facilities; orphan radioactive sources mixed into scrap."
+  },
+  {
+   "id": "F21",
+   "source": "S7",
+   "claim": "Orphan sources are usually gathered as scrap metal because of their heavy metallic containers, so they can enter scrap streams.",
+   "quote": "Orphan sources are usually gathered as scrap metal because of their heavy metallic containers.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Scrap collection and recycling; applies to orphan radioactive sources in general."
+  },
+  {
+   "id": "F22",
+   "source": "S7",
+   "claim": "Lost radioactive sources are usually sealed sources made of metal rods and pellets, and their containers are also metal, so they are usually sold to a steel scrap collector for recycling.",
+   "quote": "Lost radioactive sources are usually sealed sources, made of metal rods and pellets, and their containers are also metal.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Lost radioactive sources; applies to the metal construction of sealed sources as described in the document."
+  },
+  {
+   "id": "F23",
+   "source": "S7",
+   "claim": "If contaminated material is not detected at a metal recycling and production facility, workers may be exposed to radiation, and radionuclides may become incorporated into finished products and wastes.",
+   "quote": "If the contaminated material is not detected at the metal recycling and production facility, workers may be exposed to radiation, and radionuclides may become incorporated into various finished products and wastes",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Metal recycling and production facilities where contaminated scrap is not detected."
+  },
+  {
+   "id": "F24",
+   "source": "S7",
+   "claim": "Because metal shields radioactive sources in scrap, the location of the detection system installation is essential to increase the probability of detection.",
+   "quote": "Therefore, to increase the probability of being detected, the location of the radiation detection system installation in this case is essential.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Scrap metal recycling facilities; installation of fixed detection devices at entrances, cranes, or furnace doors."
+  },
+  {
+   "id": "F25",
+   "source": "S8",
+   "claim": "Depleted uranium (DU) is a pyrophoric metal that can produce oxides that can be inhaled when it is heated, such as by welding.",
+   "quote": "DU is a pyrophoric metal that can produce oxides that can be inhaled when heated (welded).",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "DU scrap or metal parts being heated or welded; applies to the handling of DU metal generally"
+  },
+  {
+   "id": "F26",
+   "source": "S8",
+   "claim": "Collecting intact or fragmented DU penetrators, unexploded munitions, armour or other DU-containing equipment for souvenirs or for fabrication into other products should be actively discouraged.",
+   "quote": "Thus collecting of intact or fragmented DU penetrators, unexploded munitions/armour or other equipment containing DU for souvenirs or fabrication into other products should be actively discouraged (see Chapter 4).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Locations where DU has been used militarily; the document says 'discouraged', not an absolute prohibition, and does not explicitly mention cutting or melting"
+  },
+  {
+   "id": "F27",
+   "source": "S8",
+   "claim": "In all locations where DU has been used militarily, the public is recommended not to handle remnants of armaments.",
+   "quote": "In all locations where DU has been used militarily, it is recommended that the public do not handle remnants of armaments (not least because of other more immediate hazards associated with unexploded ordinance).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Sites of military DU use; the stated reason includes hazards from unexploded ordnance"
+  },
+  {
+   "id": "F28",
+   "source": "S8",
+   "claim": "While the radioactivity of DU is low, large pieces of DU are capable of delivering significant doses to the skin.",
+   "quote": "While the radioactivity of DU is low, large pieces of DU are capable of delivering significant doses to the skin (see Chapter 9).",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Large pieces of DU; applies to contact with DU in conflict areas"
+  },
+  {
+   "id": "F29",
+   "source": "S8",
+   "claim": "Because DU is a radioactive metal, restrictions are needed on its disposal, and DU scrap metal could possibly be added to other scrap metals for use in refabricated products.",
+   "quote": "Since DU is a radioactive metal, restrictions are needed on the disposal of DU. There is the possibility that DU scrap metal could be added to other scrap metals for use in refabricated products.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Disposal and recycling of DU scrap metal; the document does not give a rule on cutting or melting"
+  },
+  {
+   "id": "F30",
+   "source": "S8",
+   "claim": "Disposal of DU should normally come under appropriate national or international (IAEA) recommendations for use of radioactive materials.",
+   "quote": "Disposal of DU should normally come under appropriate national or international (IAEA) recommendations for use of radioactive materials.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Disposal of DU at national or international level"
+  }
+ ]
+}

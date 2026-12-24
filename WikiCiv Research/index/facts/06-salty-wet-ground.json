@@ -1,0 +1,791 @@
+{
+ "question": "What grows in salty or waterlogged ground?",
+ "quotes_not_found": 10,
+ "rejected_by_checker": [
+  {
+   "id": "F35",
+   "why": "Passage attributes the first table to Land Reclamation Directorate studies, not NIAB; claim overgeneralizes the NIAB source."
+  },
+  {
+   "id": "F42",
+   "why": "Quote never names Kafr el Sheikh or Beheira for this yield-reduction statement; location is unsupported."
+  },
+  {
+   "id": "F52",
+   "why": "Table gives threshold and slope and rating S; the causal reason about flooded conditions is not stated."
+  },
+  {
+   "id": "F53",
+   "why": "Garbled Table 19 leaves unclear whether the waterlogged cultivars sit in the Pakistan column; cannot verify."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "3.4 Herbaceous crops",
+   "link": "https://www.fao.org/4/i2800e/i2800e07.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 12
+  },
+  {
+   "id": "S2",
+   "title": "Water quality for agriculture",
+   "link": "https://www.fao.org/4/t0234e/t0234e03.htm",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 12
+  },
+  {
+   "id": "S3",
+   "title": "APPENDIX 1. SALT TOLERANT SPECIES BASED ON RESEARCH IN PAKISTAN",
+   "link": "https://www.fao.org/4/y3796e/y3796e0c.htm",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 11
+  },
+  {
+   "id": "S4",
+   "title": "The use of saline waters for crop production FAO LIBRARY FICHE AN 329895 FOOD",
+   "link": "https://openknowledge.fao.org/server/api/core/bitstreams/ce125328-31af-4cb4-94a8-893e9a891607/content",
+   "found_through": "web search",
+   "licence": "All rights reserved. No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form or by any means without the prior permission of the copyright owner (FAO, 1992; the document shows \"C) FAO 1992\").",
+   "facts_kept": 12
+  },
+  {
+   "id": "S5",
+   "title": "Agricultural Drainage Water Management in Arid and Semi-arid Areas",
+   "link": "https://www.fao.org/4/ap103e/ap103e.pdf",
+   "found_through": "web search",
+   "licence": "FAO copyright notice: reproduction and dissemination for educational or other non-commercial purposes are authorized without prior written permission provided the source is fully acknowledged; reproduction for resale or other commercial purposes is prohibited without written permission of the copyright holders. © FAO 2002.",
+   "facts_kept": 6
+  },
+  {
+   "id": "S6",
+   "title": "Waterlogging Tolerance of Crops: Breeding, Mechanism of Tolerance, Molecular Approaches, and Future Prospects",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3591200/",
+   "found_through": "web search",
+   "licence": "CC BY 3.0. Document states: \"This is an open access article distributed under the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited.\" Link given: https://creativecommons.org/licenses/by/3.0/",
+   "facts_kept": 9
+  },
+  {
+   "id": "S7",
+   "title": "Exploration of desert halophytes plant",
+   "link": "https://www.fao.org/fileadmin/user_upload/GSP/GSAS21/045.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 1
+  },
+  {
+   "id": "S8",
+   "title": "Waterlogging Tolerance of Crops: Breeding, Mechanism of Tolerance, Molecular Approaches, and Future Prospects",
+   "link": "https://doi.org/10.1155/2013/963525",
+   "found_through": "OpenAlex",
+   "licence": "cc-by",
+   "facts_kept": 11
+  },
+  {
+   "id": "S9",
+   "title": "Phenotyping for waterlogging tolerance in crops: current trends and future prospects",
+   "link": "https://doi.org/10.1093/jxb/erac243",
+   "found_through": "OpenAlex",
+   "licence": "cc-by",
+   "facts_kept": 7
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "source": "S1",
+   "claim": "Rice is adapted to waterlogged soil, but complete submergence can kill it.",
+   "quote": "Although rice is adapted to waterlogging, complete submergence can be lethal.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Rice (lowland rice) in waterlogged or flooded fields"
+  },
+  {
+   "id": "F2",
+   "source": "S1",
+   "claim": "Most rice varieties survive complete submergence for only 3-4 days, while some rainfed lowland varieties survive up to 14 days.",
+   "quote": "Most rice varieties can survive complete submergence of only 3-4 days though some rainfed lowland rice varieties can survive up to 14 days",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rice under complete submergence; depends on depth, temperature and turbidity of the water"
+  },
+  {
+   "id": "F3",
+   "source": "S1",
+   "claim": "For rice, the threshold for yield reduction is 3 dS/m soil electrical conductivity (ECe), and yield loss reaches 90 percent at 10 dS/m ECe.",
+   "quote": "The threshold for yield reduction is 3 dS/m of soil electric conductivity (ECe), with 90 percent yield loss at 10 dS/m ECe.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rice grown in salt-affected soil"
+  },
+  {
+   "id": "F4",
+   "source": "S1",
+   "claim": "Barley is considered the most salt tolerant of the cereals.",
+   "quote": "However, barley is considered to be the most salt tolerant of cereals.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Barley in salt-affected (salinity-prone) irrigated areas"
+  },
+  {
+   "id": "F5",
+   "source": "S1",
+   "claim": "Wheat is considered moderately tolerant to soil salinity.",
+   "quote": "Wheat is considered moderately tolerant to soil salinity.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Wheat grown in saline soil"
+  },
+  {
+   "id": "F6",
+   "source": "S1",
+   "claim": "At 100 mM sodium (about 10 dS/m), shoot growth falls by about 45 percent in bread wheat and about 50 percent in durum wheat.",
+   "quote": "a concentration of 100 mM (about 10 dS/m) reducing shoot growth by around 45 percent in bread wheat and about 50 percent in durum.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Sand or solution culture with sodium; not field soil conditions"
+  },
+  {
+   "id": "F7",
+   "source": "S1",
+   "claim": "Cotton has high salinity tolerance: yield starts to fall above 9 dS/m ECe and approaches zero at 27 dS/m.",
+   "quote": "Soil pH of 7 to 8 is considered optimum; and tolerance to salinity is high, with yield decreases occurring at ECe values >9 dS/m and yield approaching zero at 27 dS/m.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Cotton; soil pH 7 to 8 considered optimum"
+  },
+  {
+   "id": "F8",
+   "source": "S1",
+   "claim": "Sugar beet yield is unaffected at 7 dS/m ECe, falls 50 percent at 15 dS/m, and is lost entirely at 24 dS/m.",
+   "quote": "Yield decrease is 0 percent at an ECe of 7 dS/m, 50 percent at ECe of 15 dS/m, and 100 percent at ECe of 24 dS/m.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Sugar beet after the early growth stages; early growth ECe should not exceed 3 dS/m"
+  },
+  {
+   "id": "F9",
+   "source": "S1",
+   "claim": "Potato is moderately sensitive to soil salinity, with a threshold of 2-3 dS/m ECe and 100 percent yield loss at 10 dS/m.",
+   "quote": "The crop is moderately sensitive to soil salinity with a threshold of the electrical conductivity of the saturated soil paste extract (ECe) of 2-3 dS/m, reaching 100 percent yield loss at 10 dS/m.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Potato; ECe measured on saturated soil paste extract"
+  },
+  {
+   "id": "F10",
+   "source": "S1",
+   "claim": "Tomato is moderately sensitive to salinity, with an average root zone salinity threshold of about 2.5 dS/m ECe.",
+   "quote": "The average root zone salinity threshold (ECe ) is about 2.5 dS/m.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Tomato; root zone salinity"
+  },
+  {
+   "id": "F11",
+   "source": "S1",
+   "claim": "Soybean tolerates flooding or waterlogging for up to 7 days, but yield can fall by more than 40 percent if prolonged flooding occurs at floral initiation or the start of seed filling.",
+   "quote": "However soybean tolerates ﬂooding or waterlogging up to 7 days, but yield can be reduced by more than 40 percent if prolonged ﬂooding occurs at ﬂoral initiation or beginning of the seed ﬁlling stage.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Soybean in waterlogged soil; timing of flooding matters"
+  },
+  {
+   "id": "F12",
+   "source": "S1",
+   "claim": "Quinoa is a facultative halophyte that can grow in non-saline to extremely saline conditions, depending on the cultivar.",
+   "quote": "Quinoa is a facultative halophyte (Bosque-Sanchez et al., 2003) and can grow in non-saline to extremely saline conditions, depending on the cultivar.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Quinoa; varies by cultivar"
+  },
+  {
+   "id": "F13",
+   "source": "S2",
+   "claim": "Date palm (Phoenix dactylifera) keeps 100% yield potential up to a root-zone soil salinity (ECe) of 4.0 dS/m, when the irrigation water salinity (ECw) is 2.7 dS/m.",
+   "quote": "Date palm (phoenix dactylifera) 4.0 2.7 6.8 4.5 11 7.3 18 12 32 21",
+   "context_quote": "Table 4 CROP TOLERANCE AND YIELD POTENTIAL OF SELECTED CROPS AS INFLUENCED BY IRRIGATION WATER SALINITY (EC w ) OR SOIL SALINITY (EC e ) 1 | YIELD POTENTIAL 2 | FIELD CROPS | 100% | 90% | 75% | 50% | 0% | “maximum” 3 | EC e EC w EC e EC w EC e EC w EC e EC w EC e EC w (ECe and ECw in dS/m)",
+   "kind": "data",
+   "limits": "Fruit crop; salinity-only limitation; a guide to relative tolerance, as stated in Table 4 footnotes; values in dS/m."
+  },
+  {
+   "id": "F14",
+   "source": "S2",
+   "claim": "Barley (Hordeum vulgare) keeps 100% yield potential up to a root-zone soil salinity (ECe) of 8.0 dS/m, with irrigation water salinity (ECw) of 5.3 dS/m.",
+   "quote": "Barley (Hordeum vulgare) 4 8.0 5.3 10 6.7 13 8.7 18 12 28 19",
+   "context_quote": "Table 4 CROP TOLERANCE AND YIELD POTENTIAL OF SELECTED CROPS AS INFLUENCED BY IRRIGATION WATER SALINITY (EC w ) OR SOIL SALINITY (EC e ) 1 | YIELD POTENTIAL 2 | FIELD CROPS | 100% | 90% | 75% | 50% | 0% | “maximum” 3 | EC e EC w EC e EC w EC e EC w EC e EC w EC e EC w (ECe and ECw in dS/m)",
+   "kind": "data",
+   "limits": "Field crop; late seedling stage to maturity; barley is less tolerant during germination and seeding stage (footnote 4)."
+  },
+  {
+   "id": "F15",
+   "source": "S2",
+   "claim": "Cotton (Gossypium hirsutum) keeps 100% yield potential up to a root-zone soil salinity (ECe) of 7.7 dS/m, with irrigation water salinity (ECw) of 5.1 dS/m.",
+   "quote": "Cotton (Gossypium hirsutum) 7.7 5.1 9.6 6.4 13 8.4 17 12 27 18",
+   "context_quote": "Table 4 CROP TOLERANCE AND YIELD POTENTIAL OF SELECTED CROPS AS INFLUENCED BY IRRIGATION WATER SALINITY (EC w ) OR SOIL SALINITY (EC e ) 1 | YIELD POTENTIAL 2 | FIELD CROPS | 100% | 90% | 75% | 50% | 0% | “maximum” 3 | EC e EC w EC e EC w EC e EC w EC e EC w EC e EC w (ECe and ECw in dS/m)",
+   "kind": "data",
+   "limits": "Field crop; salinity-only limitation; values in dS/m."
+  },
+  {
+   "id": "F16",
+   "source": "S2",
+   "claim": "Sugarbeet (Beta vulgaris) keeps 100% yield potential up to a root-zone soil salinity (ECe) of 7.0 dS/m, with irrigation water salinity (ECw) of 4.7 dS/m.",
+   "quote": "Sugarbeet (Beta vulgaris) 5 7.0 4.7 8.7 5.8 11 7.5 15 10 24 16",
+   "context_quote": "Table 4 CROP TOLERANCE AND YIELD POTENTIAL OF SELECTED CROPS AS INFLUENCED BY IRRIGATION WATER SALINITY (EC w ) OR SOIL SALINITY (EC e ) 1 | YIELD POTENTIAL 2 | FIELD CROPS | 100% | 90% | 75% | 50% | 0% | “maximum” 3 | EC e EC w EC e EC w EC e EC w EC e EC w EC e EC w (ECe and ECw in dS/m)",
+   "kind": "data",
+   "limits": "Field crop; salinity-only limitation; values in dS/m."
+  },
+  {
+   "id": "F17",
+   "source": "S2",
+   "claim": "Alfalfa (Medicago sativa) keeps 100% yield potential only up to a root-zone soil salinity (ECe) of 2.0 dS/m, with irrigation water salinity (ECw) of 1.3 dS/m.",
+   "quote": "Alfalfa (Medicago sativa) 2.0 1.3 3.4 2.2 5.4 3.6 8.8 5.9 16 10",
+   "context_quote": "Table 4 CROP TOLERANCE AND YIELD POTENTIAL OF SELECTED CROPS AS INFLUENCED BY IRRIGATION WATER SALINITY (EC w ) OR SOIL SALINITY (EC e ) 1 | YIELD POTENTIAL 2 | FIELD CROPS | 100% | 90% | 75% | 50% | 0% | “maximum” 3 | EC e EC w EC e EC w EC e EC w EC e EC w EC e EC w (ECe and ECw in dS/m)",
+   "kind": "data",
+   "limits": "Forage crop; salinity-only limitation; values in dS/m; shows a lower tolerance than barley, cotton or sugarbeet in the same table."
+  },
+  {
+   "id": "F18",
+   "source": "S2",
+   "claim": "Crops are rated by soil salinity at which yield loss begins: Tolerant is 6.0–10.0 dS/m and Moderately tolerant is 3.0–6.0 dS/m, while Sensitive is below 1.3 dS/m.",
+   "quote": "Sensitive < 1.3 ds/m Moderately sensitive 1.3 – 3.0 ds/m Moderately tolerant 3.0 – 6.0 ds/m Tolerant 6.0 – 10.0 ds/m",
+   "context_quote": "Relative crop salinity tolerance rating | Soil salinity (ECe) at which yield loss begins (units: ds/m)",
+   "kind": "data",
+   "limits": "Broad relative grouping from Figure 10 (Maas 1984); a guide for general planning, not absolute tolerance; applies to soil salinity ECe."
+  },
+  {
+   "id": "F19",
+   "source": "S2",
+   "claim": "Salinity problems in irrigated agriculture are very frequently associated with an uncontrolled water table within one to two metres of the ground surface.",
+   "quote": "Salinity problems encountered in irrigated agriculture are very frequently associated with an uncontrolled water table within one to two metres of the ground surface",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Irrigated agriculture; waterlogging-related salinity; depth 1–2 m below ground surface."
+  },
+  {
+   "id": "F20",
+   "source": "S2",
+   "claim": "Leaching can only be done if drainage below the crop root zone is sufficient to prevent a rise in the water table, so that the water table is not a source of salt by itself.",
+   "quote": "Leaching can only be done, however, if the drainage below the crop root zone is sufficient to prevent a rise in the water table so that it is not a source of salt by itself.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Irrigated land with salinity control by leaching; applies where a water table is present."
+  },
+  {
+   "id": "F21",
+   "source": "S2",
+   "claim": "If surface soil salinity in the seeding area is greater than 4 ds/m, it may inhibit or delay germination and early seedling growth.",
+   "quote": "if the soil salinity in the surface soil (seeding area) is greater than 4 ds/m, it may inhibit or delay germination and early seedling growth",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Surface soil in seeding area; applies to germination and early seedling stage, where tolerance can differ from late seedling to maturity."
+  },
+  {
+   "id": "F22",
+   "source": "S2",
+   "claim": "Onion (Allium cepa) shows a 50 percent emergence reduction at soil salinity (ECe) of 5.6–7.5 dS/m during germination.",
+   "quote": "Onion (Allium cepa) 5.6 – 7.5",
+   "context_quote": "Table 7 RELATIVE SALT TOLERANCE OF VARIOUS CROPS AT GERMINATION 1 | Crop | 50 percent Emergence reduction (ECe in ds/m)",
+   "kind": "data",
+   "limits": "Germination stage only; data from Maas (1984); values in ds/m (ECe)."
+  },
+  {
+   "id": "F23",
+   "source": "S2",
+   "claim": "In gypsiferous soils, plants will tolerate about 2 dS/m higher soil salinity (ECe) than the values in Table 4 indicate, while the water salinity (ECw) stays the same.",
+   "quote": "In gypsiferous soils, plants will tolerate about 2 dS/m higher soil salinity (ECe) than indicated but the water salinity (ECw) will remain the same as shown in this table.",
+   "context_quote": "Table 4 footnote 1",
+   "kind": "data",
+   "limits": "Gypsiferous soils only; adds about 2 dS/m to the soil salinity (ECe) tolerance in Table 4."
+  },
+  {
+   "id": "F24",
+   "source": "S2",
+   "claim": "Sub-irrigation raises the water table into the root zone and then drains it within a few hours to a day or two, to prevent aeration problems.",
+   "quote": "by rapidly raising the water table into the root zone, and after a few hours to a day or two, draining it to prevent aeration problems.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Only in a few situations; the water table rise and fall takes 2–5 days; salts must be controlled by adequate rainfall or pre-plant leaching."
+  },
+  {
+   "id": "F25",
+   "source": "S3",
+   "claim": "In Land Reclamation Directorate studies in Pakistan, Kallar grass's yield decreased by 50% at an EC_e of 16.0 dS/m at 25°C.",
+   "quote": "Kallar grass 9.0 12.4 14.0 16.0",
+   "context_quote": "Salt tolerance of crops (Land Reclamation Directorate Studies, Pakistan) | Crop | EC e threshold (dS/m at 25°C) | EC e (dS/m) at which yield decreased by 10% / 25% / 50%",
+   "kind": "data",
+   "limits": "Pakistan; Land Reclamation Directorate studies; EC_e in dS/m at 25°C; Kallar grass as a crop"
+  },
+  {
+   "id": "F26",
+   "source": "S3",
+   "claim": "In the same Pakistan studies, garden cress's yield decreased by 50% at an EC_e of 17.0 dS/m at 25°C, with a threshold of 7.5 dS/m.",
+   "quote": "Garden cress 7.5 9.2 12.2 17.0",
+   "context_quote": "Salt tolerance of crops (Land Reclamation Directorate Studies, Pakistan) | Crop | EC e threshold (dS/m at 25°C) | EC e (dS/m) at which yield decreased by 10% / 25% / 50%",
+   "kind": "data",
+   "limits": "Pakistan; EC_e in dS/m at 25°C; garden cress"
+  },
+  {
+   "id": "F27",
+   "source": "S3",
+   "claim": "In the same Pakistan studies, barley's yield decreased by 50% at an EC_e of 15.7 dS/m at 25°C, with a threshold of 7.0 dS/m.",
+   "quote": "Barley 7.0 8.9 11.6 15.7",
+   "context_quote": "Salt tolerance of crops (Land Reclamation Directorate Studies, Pakistan) | Crop | EC e threshold (dS/m at 25°C) | EC e (dS/m) at which yield decreased by 10% / 25% / 50%",
+   "kind": "data",
+   "limits": "Pakistan; EC_e in dS/m at 25°C; barley"
+  },
+  {
+   "id": "F28",
+   "source": "S3",
+   "claim": "Sugar cane is much more sensitive to salinity, with a yield-loss threshold of only 1.8 dS/m at 25°C in the Pakistan studies.",
+   "quote": "Sugar cane 1.8 3.0 5.5 9.9",
+   "context_quote": "Salt tolerance of crops (Land Reclamation Directorate Studies, Pakistan) | Crop | EC e threshold (dS/m at 25°C) | EC e (dS/m) at which yield decreased by 10% / 25% / 50%",
+   "kind": "data",
+   "limits": "Pakistan; EC_e threshold in dS/m at 25°C; sugar cane is sensitive, so it is a poor choice for saline ground"
+  },
+  {
+   "id": "F29",
+   "source": "S3",
+   "claim": "At NIAB, Pakistan, Atriplex ammenicola showed a 50% green matter yield reduction at a rootzone salinity EC_e of 33.0 dS/m, the highest value in that list.",
+   "quote": "Atriplex ammenicola 33.0 Acacia cambagei 27.7",
+   "context_quote": "Species/Varieties | Rootzone salinity (EC e) associated with 50% green matter yield reduction (dS/m)",
+   "kind": "data",
+   "limits": "Pakistan, NIAB studies; rootzone EC_e in dS/m; applies to the listed species only"
+  },
+  {
+   "id": "F30",
+   "source": "S3",
+   "claim": "At NIAB, Pakistan, Leptochloa fusca (Kallar grass) showed a 50% green matter yield reduction at a rootzone salinity EC_e of 22.0 dS/m.",
+   "quote": "Leptochloa fusca (Kallar grass) 22.0 Brassica napus (Gobhi sarson) 19.5",
+   "context_quote": "Species/Varieties | Rootzone salinity (EC e) associated with 50% green matter yield reduction (dS/m)",
+   "kind": "data",
+   "limits": "Pakistan, NIAB studies; rootzone EC_e in dS/m"
+  },
+  {
+   "id": "F31",
+   "source": "S3",
+   "claim": "Eucalyptus camaldulensis (Saphaida) is listed as tolerant of salinity, waterlogging and drought in the Pakistan list of trees.",
+   "quote": "Eucalyptus camaldulensis (Saphaida) Salinity, waterlogging and drought",
+   "context_quote": "Salt tolerant trees, saltbushes and grasses Trees Name | Tolerance to",
+   "kind": "data",
+   "limits": "Pakistan list; tolerance categories as stated in the source"
+  },
+  {
+   "id": "F32",
+   "source": "S3",
+   "claim": "Terminala arjuna (Arjan) is listed as tolerant of both salinity and waterlogging.",
+   "quote": "Terminala arjuna (Arjan) Salinity and Waterlogging",
+   "context_quote": "Salt tolerant trees, saltbushes and grasses Trees Name | Tolerance to",
+   "kind": "data",
+   "limits": "Pakistan list; the source spells the name 'Terminala'"
+  },
+  {
+   "id": "F33",
+   "source": "S3",
+   "claim": "Suaeda fruticosa (Lana) is listed as a saltbush tolerant of salinity and sodicity.",
+   "quote": "Suaeda fruticosa (Lana) Salinity/Sodicity Salsola soda (Sajji) -do-",
+   "context_quote": "Salt tolerant trees, saltbushes and grasses Saltbushes Name | Tolerance To",
+   "kind": "data",
+   "limits": "Pakistan list; saltbush species"
+  },
+  {
+   "id": "F34",
+   "source": "S3",
+   "claim": "Kallar grass (Leptochloa fusca) is listed as tolerant of salinity and sodicity among the salt-tolerant grasses.",
+   "quote": "Leptochloa fusca (Kallar grass) Salinity/Sodicity",
+   "context_quote": "Salt tolerant trees, saltbushes and grasses Grasses Name | Tolerance To",
+   "kind": "data",
+   "limits": "Pakistan list; grasses"
+  },
+  {
+   "id": "F36",
+   "source": "S4",
+   "claim": "Several halophytes, such as Atriplex nummalatia, have potential for use as crop plants and can be grown with seawater.",
+   "quote": "several halophytes (such as Atriplex nummalatia) have potential for use as crop plants and can be grown with seawater",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Pilot-sized operations reported by O'Leary (1984); long-term results were not yet available."
+  },
+  {
+   "id": "F37",
+   "source": "S4",
+   "claim": "Some halophytes, such as Salicornia, appear to have even better potential as oil seed crops.",
+   "quote": "Some halophytes, such as Salicornia, appear to have even better potential as oil seed crops.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Halophytes grown with saline water; an appearance of potential, not a proven yield result."
+  },
+  {
+   "id": "F38",
+   "source": "S4",
+   "claim": "The most productive halophytes yielded the equivalent of 8 to 17 metric tonnes of dry matter per hectare.",
+   "quote": "The most productive halophytes yielded the equivalent of 8 to 17 metric tonnes of dry matter per hectare.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Halophytes grown with highly saline water in pilot-sized operations (O'Leary 1984)."
+  },
+  {
+   "id": "F39",
+   "source": "S4",
+   "claim": "The majority of Israel's saline groundwaters range between 2 and 8 dS/m in EC (about 1200 to 5600 mg/l in TDS).",
+   "quote": "The majority of the saline groundwaters range between 2 and 8 dS/m in EC (about 1200 to 5600 mg/1 in TDS).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Israel; saline groundwater used for irrigation."
+  },
+  {
+   "id": "F40",
+   "source": "S4",
+   "claim": "In Siwa Oasis (Egypt), springs of salinity 2 to 4 dS/m were used successfully to irrigate olive and date-palm orchards.",
+   "quote": "Siwa once contained a thousand springs, of salinity ranging from EC 2 to 4 dS/m, which were used successfully to irrigate olive and date-palm orchards",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Siwa Oasis in the New Valley; past use of natural springs."
+  },
+  {
+   "id": "F41",
+   "source": "S4",
+   "claim": "In the Siwa oasis, salinity and waterlogging developed in some lands because of over-irrigation without adequate drainage.",
+   "quote": "Due to over-irrigation without appropriate drainage facilities, seepage as well as run off to low lying land, salinity and waterlogging have developed in some lands of the oasis.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Siwa oasis; caused by over-irrigation and lack of drainage facilities."
+  },
+  {
+   "id": "F43",
+   "source": "S4",
+   "claim": "Drainage water of salinity 2 to 2.5 dS/m can be safely used for irrigation when appropriate management practices are applied.",
+   "quote": "drainage water of salinity 2 to 2.5 dS/m can be safely used for irrigation without long term hazardous consequences to crops or soils",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Pilot studies in Kafr el Sheikh and Beheira Governorates, with crop selection, soil amendments, deep ploughing, leaching, mulching and organic manuring."
+  },
+  {
+   "id": "F44",
+   "source": "S4",
+   "claim": "Salt tolerant crops such as wheat, cotton and sugarbeet can be irrigated directly with drainage water, while sensitive crops should be irrigated with fresh Nile water.",
+   "quote": "salt tolerant crops (wheat, cotton, sugarbeet, etc.) directly with drainage water",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Fayoum Governorate pilot demonstrations (Ibshwai District, 1985 to 1987), with drainage water at EC 2.8 dS/m."
+  },
+  {
+   "id": "F45",
+   "source": "S4",
+   "claim": "Barley reaches 50% yield at a saturated soil extract EC of 18 dS/m.",
+   "quote": "Barley  Hordeum vulgare  18  16-24",
+   "context_quote": "Relative salt tolerance of various crops at emergence and during growth to maturity (after Maas 1986) | Crop | Electrical conductivity of saturated soil extract (dS/m): 50% yield, 50% emergence | Common name | Botanical name",
+   "kind": "data",
+   "limits": "Growth to maturity; absolute tolerances vary with climate, soil and cultural practices."
+  },
+  {
+   "id": "F46",
+   "source": "S4",
+   "claim": "Rice reaches 50% yield at a saturated soil extract EC of 3.6 dS/m.",
+   "quote": "Rice  Oryza sativa  3.6  18",
+   "context_quote": "Relative salt tolerance of various crops at emergence and during growth to maturity (after Maas 1986) | Crop | Electrical conductivity of saturated soil extract (dS/m): 50% yield, 50% emergence | Common name | Botanical name",
+   "kind": "data",
+   "limits": "Growth to maturity; rice is more sensitive during emergence (50% emergence at 18 dS/m, not a safe seedbed level)."
+  },
+  {
+   "id": "F47",
+   "source": "S4",
+   "claim": "Date palm has a salinity threshold of 4.0 dS/m and is rated tolerant to salinity.",
+   "quote": "Date palm  Phoenix dactylifera  4.0  3.6  T",
+   "context_quote": "Salt tolerance of woody crops (after Maas 1986) | Crop | Electrical conductivity of saturated soil extract: Threshold (dS/m), slope (%/dS/m) | Rating",
+   "kind": "data",
+   "limits": "Woody crop; threshold EC in saturated soil extract; yield loss slope 3.6 % per dS/m above threshold."
+  },
+  {
+   "id": "F48",
+   "source": "S5",
+   "claim": "Halophytes grow better at low to moderate salinity levels, unlike conventional salt-tolerant crops whose growth falls after a threshold salinity.",
+   "quote": "Halophytes have a special feature as their growth is improved at low to moderate salinity levels (Goodin et al., 1999).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Salt-affected land and irrigation water; halophytes in general, as described in the reuse section of the drainage water report"
+  },
+  {
+   "id": "F49",
+   "source": "S5",
+   "claim": "Where irrigation water is too saline to grow conventional agricultural crops, irrigating halophytes might be considered.",
+   "quote": "Where the irrigation water is too saline to grow conventional agricultural crops, irrigation of halophytes might be considered.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Saline irrigation water too salty for conventional crops"
+  },
+  {
+   "id": "F50",
+   "source": "S5",
+   "claim": "Trees and shrubs used as fodder in salt-affected regions can act as a nutrient pump and lower saline shallow groundwater tables.",
+   "quote": "They can serve as a nutrient pump and lower saline shallow groundwater tables.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Trees and shrubs as complements to grasslands in salt-affected regions; applies to shallow saline groundwater"
+  },
+  {
+   "id": "F51",
+   "source": "S5",
+   "claim": "Pasture improvement programmes in salt-affected regions have used halophytes and salt tolerant shrubs and grass species.",
+   "quote": "Pasture improvement programmes in salt-affected regions throughout the world have used halophytes and salt tolerant shrubs and grass species.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Salt-affected regions worldwide"
+  },
+  {
+   "id": "F54",
+   "source": "S6",
+   "claim": "Traditional flood-adapted rice landraces can withstand complete submergence or flooding for 10 days or more and resume growth after the water recedes.",
+   "quote": "farmers traditionally cultivate flood-adopted lowlands and landraces which can withstand complete submergence or flooding for 10 days or more and can resume its growth after desubmergence",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rice landraces grown by farmers in flood-prone lowlands; duration as stated in the document"
+  },
+  {
+   "id": "F55",
+   "source": "S6",
+   "claim": "Indian rice accession FR13A was 100% tolerant of 7 days of complete submergence when tested on 10-day-old seedlings.",
+   "quote": "while FR13A was found to be 100% tolerant for 7 days of complete submergence of 10 days old seedlings",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rice accession FR13A; seedlings aged 10 days; complete submergence"
+  },
+  {
+   "id": "F56",
+   "source": "S6",
+   "claim": "Lowland rice is usually grown in fields with standing water of 5–25 cm, and seasonal flash floods of about 50 cm or more can submerge the whole field.",
+   "quote": "Lowland rice varieties are usually cultivated in fields with standing water of 5–25 cm, usually vulnerable to seasonal flash floods of about 50 cm or more water level",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Lowland rice fields"
+  },
+  {
+   "id": "F57",
+   "source": "S6",
+   "claim": "Sub1 rice varieties, when flooded for 1 to 2 weeks, showed a clear yield advantage over susceptible varieties.",
+   "quote": "when subjected to flooding for 1 to 2 weeks, Sub1 varieties showed a remarkable advantages in terms of yield than the susceptible ones",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rice Sub1 varieties derived from FR13A; flooding for 1 to 2 weeks"
+  },
+  {
+   "id": "F58",
+   "source": "S6",
+   "claim": "Waterlogging causes about 39-40% yield loss in wheat.",
+   "quote": "About 39-40% yield loss is recorded under waterlogging condition",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Wheat grown under waterlogging conditions"
+  },
+  {
+   "id": "F59",
+   "source": "S6",
+   "claim": "Barley yield loss from waterlogging is estimated at 20–25%, and may exceed 50% depending on plant damage.",
+   "quote": "Estimated 20–25% yield loss can happen depending upon plant damage; it may be exceed 50% due to waterlogging",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Barley under waterlogging"
+  },
+  {
+   "id": "F60",
+   "source": "S6",
+   "claim": "About 15% of maize-growing areas in South-East Asia face waterlogging, which may cause yield loss of about 25–30% annually.",
+   "quote": "Fifteen percent of all maize growing areas of South-East Asia face waterlogging problem, which may lead to yield loss of a range about 25–30% annually",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Maize in tropical and subtropical South-East Asia"
+  },
+  {
+   "id": "F61",
+   "source": "S6",
+   "claim": "Two days of flooding can cause 18% soybean yield loss at the late vegetative stage, and up to 26% if flooding occurs at early reproductive stage.",
+   "quote": "Only 2 days of flooding can cause 18% of yield loss at late vegetative stage while it may exceed to 26% if flooding occurs at early reproductive stage of soybean",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Soybean; flooding of 2 days as stated"
+  },
+  {
+   "id": "F62",
+   "source": "S6",
+   "claim": "The document says transgenic rice with tolerance to salt and flood can be produced, but it does not report that any crop is grown in salty soil.",
+   "quote": "Transgene rice with specific attributes like, tolerance to virus, insects. Pests, salt, low temperature, and flood can be produced",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Transgenic rice; a possibility stated in the document, not a field result; the document does not discuss salty ground otherwise"
+  },
+  {
+   "id": "F63",
+   "source": "S7",
+   "claim": "Plants were exposed to NaCl salt at 0, 70, 140 and 210 mM in a Completely Randomized Design with four blocks.",
+   "quote": "subjected to different doses of NaCl salt applications at 0, 70, 140, 210 mM level",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Two shrub species, each with 4 treatments and 3 replications; hydroponic Hoagland solution"
+  },
+  {
+   "id": "F64",
+   "source": "S8",
+   "claim": "Lowland rice is usually grown in fields with standing water of 5–25 cm.",
+   "quote": "Lowland rice varieties are usually cultivated in fields with standing water of 5–25 cm, usually vulnerable to seasonal flash floods",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Lowland rice fields in flood-prone areas; the document does not discuss salty soil."
+  },
+  {
+   "id": "F65",
+   "source": "S8",
+   "claim": "Over 22 million hectares of lowland rice land worldwide are vulnerable to flash flooding.",
+   "quote": "Almost a total of over 22 million hectares of lowland rice cultivable area worldwide are vulnerable to flash flooding",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Lowland rice cultivable area worldwide; the figure is from the document's introduction."
+  },
+  {
+   "id": "F66",
+   "source": "S8",
+   "claim": "Traditional flood-adapted rice landraces can withstand complete submergence or flooding for 10 days or more and resume growth after the water recedes.",
+   "quote": "farmers traditionally cultivate flood-adopted lowlands and landraces which can withstand complete submergence or flooding for 10 days or more and can resume its growth after desubmergence",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rice landraces grown by farmers in flood-prone lowlands."
+  },
+  {
+   "id": "F67",
+   "source": "S8",
+   "claim": "Traditional flood-tolerant rice landraces usually yield not more than 2 t/ha, compared with 6–8 t/ha for semidwarf varieties.",
+   "quote": "Usually these landraces have total yield not more than 2 t/ha, in contrast to semidwarf varieties which have yield of 6–8 t/ha.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rice in low-lying flood-prone fields; yield values as reported in the document."
+  },
+  {
+   "id": "F68",
+   "source": "S8",
+   "claim": "The rice accession FR13A was 100% tolerant of 7 days of complete submergence when tested on 10-day-old seedlings.",
+   "quote": "FR13A was found to be 100% tolerant for 7 days of complete submergence of 10 days old seedlings",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rice seedlings; complete submergence test as described in the document."
+  },
+  {
+   "id": "F69",
+   "source": "S8",
+   "claim": "In soybean, only 2 days of flooding can cause 18% yield loss at the late vegetative stage, and up to 26% if flooding occurs at early reproductive stage.",
+   "quote": "Only 2 days of flooding can cause 18% of yield loss at late vegetative stage while it may exceed to 26% if flooding occurs at early reproductive stage of soybean",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Soybean under flooding; yield loss figures as reported in the document."
+  },
+  {
+   "id": "F70",
+   "source": "S8",
+   "claim": "Wheat yield loss under waterlogging is about 39-40%.",
+   "quote": "About 39-40% yield loss is recorded under waterlogging condition",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Wheat under waterlogging conditions."
+  },
+  {
+   "id": "F71",
+   "source": "S8",
+   "claim": "Barley yield loss from waterlogging is estimated at 20–25%, and may exceed 50% depending on plant damage.",
+   "quote": "Estimated 20–25% yield loss can happen depending upon plant damage; it may be exceed 50% due to waterlogging",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Barley under waterlogging."
+  },
+  {
+   "id": "F72",
+   "source": "S8",
+   "claim": "About 15% of maize growing areas in South-East Asia face waterlogging, which may cause yield loss of about 25–30% annually.",
+   "quote": "Fifteen percent of all maize growing areas of South-East Asia face waterlogging problem, which may lead to yield loss of a range about 25–30% annually",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Maize in South-East Asia; tropical and subtropical regions."
+  },
+  {
+   "id": "F73",
+   "source": "S8",
+   "claim": "Very few plant species are naturally adapted to grow in long-term waterlogged soil, which tends to accumulate reduced and toxic mineral forms.",
+   "quote": "very few number of plants are naturally adapted to grow in this kind of soil",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Soil affected by long-term waterlogging; the document does not name the species."
+  },
+  {
+   "id": "F74",
+   "source": "S8",
+   "claim": "The document states that transgenic rice with tolerance to salt and flood can be produced, but it reports no results for crops grown in salty soil.",
+   "quote": "Transgene rice with specific attributes like, tolerance to virus, insects. Pests, salt, low temperature, and flood can be produced",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Transgenic rice; a stated possibility, not a measured field result. No salty-ground crop is named."
+  },
+  {
+   "id": "F75",
+   "source": "S9",
+   "claim": "Cultivated rice (Oryza sativa) is described as an adapted crop with little yield reduction under waterlogging, whereas maize (Zea mays) is described as highly sensitive with substantial yield declines.",
+   "quote": "Yield reductions range greatly between species, from little reduction in adapted crops such as cultivated rice ( Oryza sativa L.) to substantial declines in highly sensitive crops such as maize ( Zea mays L.)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Waterlogging stress; comparison between crop species as described in the review"
+  },
+  {
+   "id": "F76",
+   "source": "S9",
+   "claim": "Aside from rice, most of the world's important crops are not well adapted to aquatic or semi-aquatic agriculture.",
+   "quote": "Aside from rice as the notable exception, most of the world's important crops are not well-adapted to aquatic or semi-aquatic agriculture.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Flooding and waterlogged conditions; general statement about major crops in the review"
+  },
+  {
+   "id": "F77",
+   "source": "S9",
+   "claim": "The co-occurrence of salinity and waterlogging is increasing worldwide because of intensive irrigation, rising saline water tables, and sea water intrusion.",
+   "quote": "The co-occurrence of salinity and waterlogging stresses is increasing worldwide due to intensive irrigation systems, rise of saline water tables, and sea water intrusion",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Worldwide, as stated in the review; no specific regions or plant species given"
+  },
+  {
+   "id": "F78",
+   "source": "S9",
+   "claim": "Waterlogging combined with salinity has exacerbated effects compared with salinity alone, because waterlogging impairs ion transport needed for salinity tolerance.",
+   "quote": "waterlogging causes oxygen deficiency and energy deficits that impair ion transport processes, which are key salinity tolerance mechanisms, resulting in exacerbated effects compared with salinity alone",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Plants facing both salinity and waterlogging; mechanism described in the review"
+  },
+  {
+   "id": "F79",
+   "source": "S9",
+   "claim": "Waterlogging causes an average crop yield decrease of around a third, though the impact varies greatly between crop species.",
+   "quote": "Waterlogging causes an average yield decrease of around a third; however, this impact varies greatly between crop species and with other stress conditions",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Average across crops as cited in the review; varies by species and other stresses"
+  },
+  {
+   "id": "F80",
+   "source": "S9",
+   "claim": "Waterlogging rapidly reduces oxygen supply to the roots, forcing a switch to fermentation for energy, which provides only a short-term and less efficient energy solution.",
+   "quote": "Waterlogging rapidly reduces oxygen supply to the roots, preventing aerobic respiration and forcing a switch to fermentation for energy",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Waterlogged root zone in crops"
+  },
+  {
+   "id": "F81",
+   "source": "S9",
+   "claim": "Waterlogging duration in crop species experiments usually ranges from 8 to 28 days.",
+   "quote": "Waterlogging duration usually ranges from 8 to 28 d for crop species experiments",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Crop species phenotyping experiments; not a field recommendation"
+  }
+ ]
+}

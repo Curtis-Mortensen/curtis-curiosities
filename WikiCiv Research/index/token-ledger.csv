@@ -96,3 +96,126 @@ time_utc,stage,job,counted_tokens,cache_reads,web_searches,list_price_usd,ok
 2026-12-24T19:56:59+00:00,screen,08-safe-water/101,4278,15185,0,0.00207,True
 2026-12-24T19:57:04+00:00,screen,09-local-medicines/101,22970,0,0,0.00582,True
 2026-12-24T19:57:06+00:00,screen,07-cold-seed-banks/101,22277,0,0,0.00598,True
+2026-12-24T19:57:13+00:00,screen,10-local-yield-vs-model/101,25424,0,0,0.00645,True
+2026-12-24T19:57:25+00:00,find pages,05-hand-soil-tests,70052,3751,3,0.03951,True
+2026-12-24T19:57:26+00:00,find pages,03-cold-dim-summer,68357,3744,3,0.03934,True
+2026-12-24T19:57:28+00:00,find pages,01-scrap-alloy,72252,3745,3,0.04025,True
+2026-12-24T19:57:28+00:00,find pages,02-never-cut-or-melt,78679,3754,3,0.04063,True
+2026-12-24T19:57:39+00:00,find pages,06-salty-wet-ground,76641,3745,3,0.04032,True
+2026-12-24T19:57:40+00:00,find pages,07-cold-seed-banks,80640,3744,3,0.04072,True
+2026-12-24T19:57:44+00:00,find pages,09-local-medicines,76421,3744,3,0.04068,True
+2026-12-24T19:57:44+00:00,find pages,08-safe-water,80429,3745,3,0.0413,True
+2026-12-24T19:57:55+00:00,find pages,10-local-yield-vs-model,77254,3745,3,0.04057,True
+2026-12-24T20:03:21+00:00,extract facts,03-cold-dim-summer/5,18030,715,0,0.00378,True
+2026-12-24T20:03:21+00:00,extract facts,02-never-cut-or-melt/4,10009,715,0,0.00219,True
+2026-12-24T20:03:21+00:00,extract facts,02-never-cut-or-melt/3,17379,715,0,0.0037,True
+2026-12-24T20:03:23+00:00,extract facts,02-never-cut-or-melt/5,7044,715,0,0.00191,True
+2026-12-24T20:03:23+00:00,extract facts,02-never-cut-or-melt/6,4314,715,0,0.00097,True
+2026-12-24T20:03:25+00:00,extract facts,01-scrap-alloy/1,5359,715,0,0.00167,True
+2026-12-24T20:03:27+00:00,extract facts,01-scrap-alloy/2,4563,715,0,0.00164,True
+2026-12-24T20:03:28+00:00,extract facts,02-never-cut-or-melt/9,15155,715,0,0.00329,True
+2026-12-24T20:03:29+00:00,extract facts,02-never-cut-or-melt/2,18534,715,0,0.00465,True
+2026-12-24T20:03:30+00:00,extract facts,02-never-cut-or-melt/1,18980,715,0,0.00478,True
+2026-12-24T20:03:32+00:00,extract facts,01-scrap-alloy/3,18835,715,0,0.00501,True
+2026-12-24T20:03:32+00:00,extract facts,03-cold-dim-summer/1,20306,715,0,0.00535,True
+2026-12-24T20:03:33+00:00,extract facts,02-never-cut-or-melt/7,16793,715,0,0.00425,True
+2026-12-24T20:03:35+00:00,extract facts,02-never-cut-or-melt/8,18347,715,0,0.00453,True
+2026-12-24T20:03:35+00:00,extract facts,03-cold-dim-summer/2,22551,715,0,0.00601,True
+2026-12-24T20:03:35+00:00,extract facts,03-cold-dim-summer/4,19984,715,0,0.00549,True
+2026-12-24T20:03:37+00:00,extract facts,03-cold-dim-summer/6,17090,715,0,0.00474,True
+2026-12-24T20:03:39+00:00,extract facts,01-scrap-alloy/6,20215,715,0,0.00511,True
+2026-12-24T20:03:41+00:00,extract facts,03-cold-dim-summer/7,5619,715,0,0.00171,True
+2026-12-24T20:03:43+00:00,extract facts,01-scrap-alloy/7,6444,715,0,0.00251,True
+2026-12-24T20:03:45+00:00,extract facts,01-scrap-alloy/5,17637,715,0,0.00582,True
+2026-12-24T20:03:46+00:00,extract facts,03-cold-dim-summer/9,3226,15649,0,0.00157,True
+2026-12-24T20:03:46+00:00,extract facts,01-scrap-alloy/8,18509,715,0,0.00469,True
+2026-12-24T20:03:47+00:00,extract facts,01-scrap-alloy/4,25132,715,0,0.00749,True
+2026-12-24T20:03:47+00:00,extract facts,03-cold-dim-summer/3,23952,715,0,0.0073,True
+2026-12-24T20:03:50+00:00,check facts,02-never-cut-or-melt,20449,550,0,0.00522,True
+2026-12-24T20:03:54+00:00,extract facts,03-cold-dim-summer/8,20189,715,0,0.0055,True
+2026-12-24T20:04:05+00:00,extract facts,01-scrap-alloy/9,29412,18291,0,0.00832,True
+2026-12-24T20:04:24+00:00,check facts,03-cold-dim-summer,63471,550,0,0.01508,True
+2026-12-24T20:04:25+00:00,check facts,01-scrap-alloy,38872,550,0,0.00929,True
+2026-12-24T20:04:34+00:00,extract facts,05-hand-soil-tests/4,18187,715,0,0.00435,True
+2026-12-24T20:04:38+00:00,extract facts,05-hand-soil-tests/2,5911,715,0,0.00223,True
+2026-12-24T20:04:39+00:00,extract facts,05-hand-soil-tests/1,5524,715,0,0.00207,True
+2026-12-24T20:04:40+00:00,extract facts,06-salty-wet-ground/1,20691,715,0,0.00544,True
+2026-12-24T20:04:45+00:00,extract facts,05-hand-soil-tests/5,21654,715,0,0.00592,True
+2026-12-24T20:04:46+00:00,extract facts,06-salty-wet-ground/3,9737,715,0,0.00368,True
+2026-12-24T20:04:47+00:00,extract facts,06-salty-wet-ground/2,22692,715,0,0.00646,True
+2026-12-24T20:04:47+00:00,extract facts,05-hand-soil-tests/3,8427,715,0,0.00331,True
+2026-12-24T20:04:47+00:00,extract facts,06-salty-wet-ground/5,24904,715,0,0.00672,True
+2026-12-24T20:04:48+00:00,check facts,04-low-radionuclide-crops,90609,550,0,0.02246,True
+2026-12-24T20:04:50+00:00,extract facts,05-hand-soil-tests/6,6793,715,0,0.0025,True
+2026-12-24T20:04:51+00:00,extract facts,06-salty-wet-ground/4,23916,715,0,0.00688,True
+2026-12-24T20:04:52+00:00,extract facts,07-cold-seed-banks/4,15922,715,0,0.00336,True
+2026-12-24T20:04:54+00:00,extract facts,05-hand-soil-tests/7,11105,715,0,0.0034,True
+2026-12-24T20:04:54+00:00,extract facts,06-salty-wet-ground/6,18645,715,0,0.00477,True
+2026-12-24T20:04:56+00:00,extract facts,05-hand-soil-tests/8,18801,715,0,0.00513,True
+2026-12-24T20:04:58+00:00,extract facts,06-salty-wet-ground/9,17638,715,0,0.00433,True
+2026-12-24T20:05:00+00:00,extract facts,07-cold-seed-banks/5,19078,715,0,0.00473,True
+2026-12-24T20:05:01+00:00,extract facts,06-salty-wet-ground/7,7721,715,0,0.00269,True
+2026-12-24T20:05:03+00:00,extract facts,07-cold-seed-banks/2,18631,715,0,0.00479,True
+2026-12-24T20:05:03+00:00,extract facts,05-hand-soil-tests/9,20741,715,0,0.0055,True
+2026-12-24T20:05:03+00:00,extract facts,07-cold-seed-banks/1,18898,715,0,0.005,True
+2026-12-24T20:05:04+00:00,extract facts,07-cold-seed-banks/3,20070,715,0,0.00529,True
+2026-12-24T20:05:05+00:00,extract facts,07-cold-seed-banks/7,16910,715,0,0.00364,True
+2026-12-24T20:05:06+00:00,extract facts,06-salty-wet-ground/8,5374,15246,0,0.00264,True
+2026-12-24T20:05:12+00:00,extract facts,07-cold-seed-banks/6,22264,715,0,0.00611,True
+2026-12-24T20:05:17+00:00,extract facts,07-cold-seed-banks/8,20419,715,0,0.00524,True
+2026-12-24T20:05:18+00:00,extract facts,07-cold-seed-banks/9,20553,715,0,0.00525,True
+2026-12-24T20:05:39+00:00,check facts,07-cold-seed-banks,40590,550,0,0.00985,True
+2026-12-24T20:05:41+00:00,check facts,06-salty-wet-ground,69515,550,0,0.01664,True
+2026-12-24T20:05:44+00:00,check facts,05-hand-soil-tests,64171,550,0,0.01621,True
+2026-12-24T20:05:49+00:00,extract facts,09-local-medicines/1,16995,715,0,0.00409,True
+2026-12-24T20:05:57+00:00,extract facts,09-local-medicines/3,15204,715,0,0.00438,True
+2026-12-24T20:05:57+00:00,extract facts,08-safe-water/4,10595,715,0,0.00351,True
+2026-12-24T20:05:57+00:00,extract facts,08-safe-water/3,19040,715,0,0.00531,True
+2026-12-24T20:05:58+00:00,extract facts,08-safe-water/2,20389,715,0,0.00562,True
+2026-12-24T20:05:59+00:00,extract facts,08-safe-water/1,19822,715,0,0.00557,True
+2026-12-24T20:06:00+00:00,extract facts,09-local-medicines/5,21992,715,0,0.00598,True
+2026-12-24T20:06:01+00:00,extract facts,10-local-yield-vs-model/4,19466,715,0,0.00523,True
+2026-12-24T20:06:01+00:00,extract facts,09-local-medicines/4,20131,715,0,0.00566,True
+2026-12-24T20:06:02+00:00,extract facts,10-local-yield-vs-model/2,22208,715,0,0.00585,True
+2026-12-24T20:06:03+00:00,extract facts,08-safe-water/5,23784,715,0,0.00669,True
+2026-12-24T20:06:07+00:00,extract facts,08-safe-water/7,14140,715,0,0.00357,True
+2026-12-24T20:06:07+00:00,extract facts,10-local-yield-vs-model/1,21656,715,0,0.00614,True
+2026-12-24T20:06:07+00:00,extract facts,09-local-medicines/2,21823,715,0,0.00649,True
+2026-12-24T20:06:07+00:00,extract facts,10-local-yield-vs-model/3,22669,715,0,0.00645,True
+2026-12-24T20:06:08+00:00,extract facts,09-local-medicines/6,16602,715,0,0.00475,True
+2026-12-24T20:06:12+00:00,extract facts,10-local-yield-vs-model/5,30373,39384,0,0.00877,True
+2026-12-24T20:06:13+00:00,extract facts,09-local-medicines/7,18791,715,0,0.00508,True
+2026-12-24T20:06:16+00:00,extract facts,08-safe-water/6,21037,715,0,0.00569,True
+2026-12-24T20:06:17+00:00,extract facts,08-safe-water/8,20073,715,0,0.00554,True
+2026-12-24T20:06:19+00:00,extract facts,09-local-medicines/8,10675,715,0,0.00361,True
+2026-12-24T20:06:19+00:00,extract facts,10-local-yield-vs-model/7,19442,715,0,0.00519,True
+2026-12-24T20:06:20+00:00,extract facts,10-local-yield-vs-model/6,23075,715,0,0.00615,True
+2026-12-24T20:06:20+00:00,extract facts,09-local-medicines/9,18177,715,0,0.00499,True
+2026-12-24T20:06:25+00:00,extract facts,10-local-yield-vs-model/8,20527,715,0,0.00546,True
+2026-12-24T20:06:28+00:00,extract facts,08-safe-water/9,23527,715,0,0.00703,True
+2026-12-24T20:06:34+00:00,extract facts,10-local-yield-vs-model/9,24091,715,0,0.0068,True
+2026-12-24T20:06:50+00:00,check facts,09-local-medicines,54255,550,0,0.01327,True
+2026-12-24T20:07:04+00:00,check facts,10-local-yield-vs-model,54819,550,0,0.01328,True
+2026-12-24T20:07:06+00:00,check facts,08-safe-water,66388,550,0,0.01645,True
+2026-12-24T20:07:25+00:00,write cards,02-never-cut-or-melt,8707,0,0,0.00311,True
+2026-12-24T20:07:29+00:00,write cards,01-scrap-alloy,11160,0,0,0.00377,True
+2026-12-24T20:07:48+00:00,write cards,04-low-radionuclide-crops,20073,0,0,0.00705,True
+2026-12-24T20:07:51+00:00,write cards,03-cold-dim-summer,20459,0,0,0.00737,True
+2026-12-24T20:08:07+00:00,write cards,06-salty-wet-ground,18343,0,0,0.00661,True
+2026-12-24T20:08:11+00:00,write cards,07-cold-seed-banks,12513,0,0,0.00416,True
+2026-12-24T20:08:21+00:00,write cards,05-hand-soil-tests,23141,0,0,0.00875,True
+2026-12-24T20:08:23+00:00,write cards,08-safe-water,17221,0,0,0.0058,True
+2026-12-24T20:08:36+00:00,write cards,09-local-medicines,14912,0,0,0.005,True
+2026-12-24T20:08:36+00:00,write cards,10-local-yield-vs-model,13746,0,0,0.00456,True
+2026-12-24T20:17:24+00:00,extract facts,17-steel-tools/4 r2,27169,0,0,0.00828,True
+2026-12-24T20:17:29+00:00,extract facts,17-steel-tools/1 r2,29387,0,0,0.00901,True
+2026-12-24T20:17:30+00:00,extract facts,17-steel-tools/2 r2,27737,0,0,0.00868,True
+2026-12-24T20:17:33+00:00,extract facts,17-steel-tools/3 r2,29106,0,0,0.00935,True
+2026-12-24T20:17:36+00:00,check facts,17-steel-tools/4 r2,10386,550,0,0.0029,True
+2026-12-24T20:17:39+00:00,check facts,17-steel-tools/1 r2,6040,550,0,0.0018,True
+2026-12-24T20:17:54+00:00,extract facts,17-steel-tools/5 r2,21167,745,0,0.0056,True
+2026-12-24T20:17:54+00:00,check facts,17-steel-tools/3 r2,17793,550,0,0.00508,True
+2026-12-24T20:17:57+00:00,check facts,17-steel-tools/2 r2,14194,550,0,0.00468,True
+2026-12-24T20:18:02+00:00,check facts,17-steel-tools/5 r2,8059,550,0,0.00216,True
+2026-12-24T20:19:04+00:00,write cards,17-steel-tools,22502,0,0,0.00912,True
+2026-12-24T20:19:30+00:00,audit cards,17-steel-tools,21072,550,0,0.00625,True

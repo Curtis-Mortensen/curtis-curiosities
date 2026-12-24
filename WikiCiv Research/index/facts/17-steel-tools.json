@@ -1,0 +1,725 @@
+{
+ "question": "How do we turn salvaged steel into good tools and test it?",
+ "quotes_not_found": 10,
+ "rejected_by_checker": [
+  {
+   "id": "S2/7",
+   "why": "Garbled table header leaves unclear whether 490°F is the 1-hour or 8-minute column; column assignment cannot be confirmed."
+  },
+  {
+   "id": "S5/10",
+   "why": "Source limits this to 'some sizes of steel' and requires quick draw while watching colors; claim omits both."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Heat Treatment and Properties of Iron and Steel (NBS Monograph 88)",
+   "link": "https://nvlpubs.nist.gov/nistpubs/Legacy/MONO/nbsmonograph88.pdf",
+   "found_through": "hand-picked",
+   "licence": "not stated",
+   "facts_kept": 6
+  },
+  {
+   "id": "S2",
+   "title": "The Working of Steel",
+   "link": "https://www.gutenberg.org/ebooks/20282",
+   "found_through": "hand-picked",
+   "licence": "The document says: \"You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org.\"",
+   "facts_kept": 15
+  },
+  {
+   "id": "S3",
+   "title": "A few secrets of the metallurgist simply told",
+   "link": "https://www.gutenberg.org/ebooks/75326",
+   "found_through": "hand-picked",
+   "licence": "This eBook is for the use of anyone anywhere in the United States and most other parts of the world at no cost and with almost no restrictions whatsoever. You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org.",
+   "facts_kept": 17
+  },
+  {
+   "id": "S4",
+   "title": "Practical forging and art smithing",
+   "link": "https://www.gutenberg.org/ebooks/69488",
+   "found_through": "hand-picked",
+   "licence": "The Project Gutenberg eBook licence statement: \"This eBook is for the use of anyone anywhere in the United States and most other parts of the world at no cost and with almost no restrictions whatsoever. You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org.\"",
+   "facts_kept": 16
+  },
+  {
+   "id": "S5",
+   "title": "Farm Mechanics: Machinery and Its Use to Save Hand Labor on the Farm.",
+   "link": "https://www.gutenberg.org/ebooks/39791",
+   "found_through": "hand-picked",
+   "licence": "The text carries the Project Gutenberg eBook notice: copy and re-use permitted under the Project Gutenberg License included with the eBook or at www.gutenberg.org; the book itself is a 1918 publication by Frederick J. Drake & Co.",
+   "facts_kept": 12
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "source": "S1",
+   "claim": "Make brine as a 5 to 10 percent solution of salt (sodium chloride) in water.",
+   "quote": "Brine usually is made of a 5- to 10-percent solution of salt (sodium chloride) in water.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "brine quenching medium",
+   "part": 1
+  },
+  {
+   "id": "F2",
+   "source": "S1",
+   "claim": "High-carbon steel quenched in brine and then tempered at 800 °F has Rockwell C hardness of about 45.",
+   "quote": "C, Same as (A) after tempering at 800° F; tempered martensite, Rockwell C hardness=45. X500.",
+   "context_quote": "15. Microstructures and corresponding hardness of heat-treated high carbon steel.",
+   "kind": "data",
+   "limits": "high carbon steel; reference condition A is as quenched in brine",
+   "part": 2
+  },
+  {
+   "id": "F3",
+   "source": "S1",
+   "claim": "When normalized structural steel is to be used in the normalized condition, reheat it to about 1,200 to 1,300 °F to relieve stresses and improve ductility.",
+   "quote": "heating to a temperature of about 1,200 to 1,300 °F.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "structural steels used in the normalized condition",
+   "part": 3
+  },
+  {
+   "id": "F4",
+   "source": "S1",
+   "claim": "For full annealing, let the steel cool slowly, ordinarily in the furnace.",
+   "quote": "The steel is ordinarily allowed to cool slowly in the furnace,",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "full annealing of plain carbon steel",
+   "part": 3
+  },
+  {
+   "id": "F5",
+   "source": "S1",
+   "claim": "Heat the Jominy end-quench test bar to the hardening temperature for 30 minutes before quenching its end.",
+   "quote": "is heated to the hardening temperature for 30 min.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "standard end-quench (Jominy) test bar of 1 in diameter by 4 in long",
+   "part": 5
+  },
+  {
+   "id": "F6",
+   "source": "S1",
+   "claim": "A slowly cooled eutectoid steel with 0.80 percent carbon has a tensile strength of about 115,000 lb/in².",
+   "quote": "Tensile strength— 115,000 Ib/in^.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "slowly cooled eutectoid (0.80% carbon) steel with pearlite structure",
+   "part": 5
+  },
+  {
+   "id": "F7",
+   "source": "S2",
+   "claim": "Forgings of this steel can be hardened by cooling in still air or by quenching in oil or water from 1,650 to 1,750 deg.F.",
+   "quote": "The forgings can be hardened by cooling in still air or quenching in oil or water from a temperature between 1,650 and 1,750 deg.F.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Forgings of the alloy steel described in the document's annealing and hardening section",
+   "part": 1
+  },
+  {
+   "id": "F8",
+   "source": "S2",
+   "claim": "For quenching, brine gives the most hardness, and plain water and oil come next.",
+   "quote": "Of these three the brine will give the most hardness, and plain water and oil come next.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Plain water, brine and oil as quenching baths for carbon tool steel",
+   "part": 1
+  },
+  {
+   "id": "F9",
+   "source": "S2",
+   "claim": "Do not quench heated steel in a tank of ice water, because the shock may make the bar fly to pieces.",
+   "quote": "but this does not mean that it is a good plan to dip the heated steel into a tank of ice water, for the shock would be so great that the bar would probably fly to pieces.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Quenching heated steel in very cold baths",
+   "part": 1
+  },
+  {
+   "id": "F10",
+   "source": "S2",
+   "claim": "For the valve steel described, quench in oil from 1,650 deg.F. then temper or draw at 1,100 to 1,200 deg.F.",
+   "quote": "The usual heat treatment is to quench in oil from 1,650 deg.F. and temper or draw at 1,100 to 1,200 deg.F.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "The steel used for valves described in the document",
+   "part": 1
+  },
+  {
+   "id": "F11",
+   "source": "S2",
+   "claim": "Pack-hardening uses tool steel of 60 to 80 points of carbon, packed in charred leather and wood charcoal, heated at a low-red heat for 2 or 3 hours.",
+   "quote": "It consists in using tool steel of carbon contents ranging from 60 to 80 points, packing this in a box with charred leather mixed with wood charcoal and heating at a low-red heat for 2 or 3 hr.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Surface hardening of tool steel by pack-hardening, not through-hardening",
+   "part": 1
+  },
+  {
+   "id": "F12",
+   "source": "S2",
+   "claim": "Oil baths can be used for tempering up to 500 deg.F.; above that, fused-salt baths are required.",
+   "quote": "Oil baths can be used up to temperatures of 500 deg.F.; above this, fused-salt baths are required.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Tempering by bath instead of by colour",
+   "part": 2
+  },
+  {
+   "id": "F13",
+   "source": "S2",
+   "claim": "For ordinary rough work, holding 8 minutes at the tempering temperature is sufficient; the finest work should use the longer 1 hour time.",
+   "quote": "For the finest work the longer time is preferable, while for ordinary rough work 8 min. is sufficient, after the steel has reached the specified temperature.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Tempering with the times given in the tempering temperature table",
+   "part": 2
+  },
+  {
+   "id": "F14",
+   "source": "S2",
+   "claim": "Polish at least one face of the steel so that the oxide colour film can be seen when tempering by colour.",
+   "quote": "The steel should have at least one polished face so that this film of oxides may be seen.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Tempering by colour in an ordinary furnace",
+   "part": 2
+  },
+  {
+   "id": "F15",
+   "source": "S2",
+   "claim": "Anneal carbon steel at temperatures of 1,450 to 1,600 deg.F.",
+   "quote": "For carbon steel the temperatures recommended for annealing vary from 1,450 to 1,600 deg.F.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Carbon steel; the maker's recommendation for special steels takes precedence",
+   "part": 3
+  },
+  {
+   "id": "F16",
+   "source": "S2",
+   "claim": "Do not anneal tool steel in spent bone, because the phosphorus in the bone will injure it.",
+   "quote": "Machinery steel may be annealed in spent ground-bone that has been used in casehardening; _but tool steel must never be annealed in this way_, as it will be injured",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Annealing packing material for tool steel",
+   "part": 3
+  },
+  {
+   "id": "F17",
+   "source": "S2",
+   "claim": "Spring grade steel contains 0.85 to 1.05 per cent carbon and suits automobile and other vehicle springs.",
+   "quote": "Spring 0.85-1.05 Automobile and other vehicle springs; tools,",
+   "context_quote": "Table of steel grades (no title shown); headings: Grades | Approximate carbon range | Common uses",
+   "kind": "data",
+   "limits": "Approximate carbon range for commercial grades",
+   "part": 4
+  },
+  {
+   "id": "F18",
+   "source": "S2",
+   "claim": "High-carbon machinery steel has above 0.30 per cent carbon and is hardly ever above 0.60 per cent.",
+   "quote": "The carbon content of this steel is above 30 points and is hardly ever above 60 points or 0.60 per cent.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "High-carbon machinery steel as defined in the document",
+   "part": 4
+  },
+  {
+   "id": "F19",
+   "source": "S2",
+   "claim": "Tool steel should be very low in sulphur, preferably not higher than 0.03 per cent.",
+   "quote": "Tool steel and other fine steels should be very low in sulphur, preferably not higher than 0.03 per cent.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Tool steel and other fine steels",
+   "part": 4
+  },
+  {
+   "id": "F20",
+   "source": "S2",
+   "claim": "A file can be used to test the hardness of very hard steel.",
+   "quote": "Files were also used to test the hardness of very hard steel.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Rough field check for very hard steel; not a standardised test",
+   "part": 5
+  },
+  {
+   "id": "F21",
+   "source": "S2",
+   "claim": "Cold-bend test: bend a small bar flat upon itself and examine the stretched outer fibres for any sign of a break.",
+   "quote": "a small bar was bent flat upon itself, and the stretched fibers examined for any sign of break.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Simple cold-bend check of steel toughness",
+   "part": 5
+  },
+  {
+   "id": "F22",
+   "source": "S3",
+   "claim": "Harden plain carbon steel by slowly heating it to a dull cherry red, about 1450 degrees Fahrenheit, then quench it in clear cold water while keeping it moving until cold.",
+   "quote": "bringing the same slowly up to a dull cherry red, or to about 1450 degrees Fahrenheit, and then quenching in clear cold water",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Carbon steels in general; the document says the treatment varies with each brand.",
+   "part": 1
+  },
+  {
+   "id": "F23",
+   "source": "S3",
+   "claim": "Heat simple carbon tool steel slowly to a low red heat of about 1375 degrees Fahrenheit and quench it in good clean lukewarm water; the higher the carbon, the lower the heat.",
+   "quote": "Heat slowly to Low Red heat, approximately 1375 degrees Fahrenheit (the higher the carbon the lower the heat). Care not to over-heat. Quench in good clean luke warm water.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Simple carbon tool steel (typical analysis in the appendix).",
+   "part": 1
+  },
+  {
+   "id": "F24",
+   "source": "S3",
+   "claim": "Harden non-shrinking oil hardening steel in oil, preferably fish oil, and never quench it in water.",
+   "quote": "Harden in lard, linseed or cottonseed oil; preferably fish oil. Do not quench in water.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Non-shrinking oil hardening steel, used for threading dies, taps, gauges and similar tools.",
+   "part": 1
+  },
+  {
+   "id": "F25",
+   "source": "S3",
+   "claim": "Heat high speed steel slowly in a pre-heater to 1700 degrees Fahrenheit, then rapidly in a superheater to 2300 degrees Fahrenheit, then harden in an air blast or clean oil while keeping it in motion.",
+   "quote": "Heat slowly in pre-heater to 1700 degrees Fahrenheit. Then rapidly in superheater to 2300 degrees Fahrenheit",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Typical high speed steel; only the end of the tool should reach white heat.",
+   "part": 1
+  },
+  {
+   "id": "F26",
+   "source": "S3",
+   "claim": "To air-harden special hot work alloy steel, heat it to 1675 to 1750 degrees Fahrenheit and place it under a dry air blast or stand it in a cool place.",
+   "quote": "If air is used heat to 1675 degrees to 1750 degrees Fahrenheit and place under dry air blast, or stand in cool place.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Special hot work alloy steel with about 0.86% carbon and 3.71% chromium.",
+   "part": 1
+  },
+  {
+   "id": "F27",
+   "source": "S3",
+   "claim": "Temper high speed steel by drawing it in oil at temperatures from 400 to 600 degrees Fahrenheit.",
+   "quote": "Draw in oil from 400 degrees Fahrenheit to 600 degrees Fahrenheit.",
+   "context_quote": "HEAT TREATMENT. Heat slowly in pre-heater to 1700 degrees Fahrenheit. Then rapidly in superheater to 2300 degrees Fahrenheit, taking care not to burn or fuse delicate projections on special tools.",
+   "kind": "instructions",
+   "limits": "Typical high speed steel tools such as lathe, planer and milling tools.",
+   "part": 2
+  },
+  {
+   "id": "F28",
+   "source": "S3",
+   "claim": "Oxide tint at tempering shows pale yellow at about 428 degrees Fahrenheit and golden yellow at about 469 degrees Fahrenheit.",
+   "quote": "Pale Yellow 428 Degrees Fahrenheit\n Golden Yellow 469 Degrees Fahrenheit",
+   "context_quote": "The following range of temperatures are interesting, as being approximately indicated by the thin film of oxide tints which occur on the tool undergoing a tempering operation:",
+   "kind": "data",
+   "limits": "Approximate, on carbon steel tools; read from the thin film of oxide colour on the surface.",
+   "part": 2
+  },
+  {
+   "id": "F29",
+   "source": "S3",
+   "claim": "Oxide tint at tempering shows purple at about 531 degrees Fahrenheit, bright blue at about 550 degrees Fahrenheit and dark blue at about 601 degrees Fahrenheit.",
+   "quote": "Purple 531 Degrees Fahrenheit\n Bright Blue 550 Degrees Fahrenheit\n Dark Blue 601 Degrees Fahrenheit",
+   "context_quote": "The following range of temperatures are interesting, as being approximately indicated by the thin film of oxide tints which occur on the tool undergoing a tempering operation:",
+   "kind": "data",
+   "limits": "Approximate, on carbon steel tools; read from the thin film of oxide colour on the surface.",
+   "part": 2
+  },
+  {
+   "id": "F30",
+   "source": "S3",
+   "claim": "Draw cutting tools, taps and reamers of non-shrinking oil steel at 250 to 300 degrees Fahrenheit, and large blanking or stamping dies at 400 to 450 degrees Fahrenheit.",
+   "quote": "Draw cutting tools, taps and reamers at 250 degrees to 300 degrees Fahrenheit. Large tools such as blanking and stamping dies at 400 degrees to 450 degrees Fahrenheit.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Non-shrinking oil hardening steel; tool size decides the temper.",
+   "part": 2
+  },
+  {
+   "id": "F31",
+   "source": "S3",
+   "claim": "For tools that must take shock, such as chisels and rivet sets, draw the special alloy steel from 250 to 400 degrees Fahrenheit after quenching in tempered water.",
+   "quote": "Quench in good clean tempered water; keeping tool constantly in motion. Draw from 250 degrees Fahrenheit to 400 degrees Fahrenheit.",
+   "context_quote": "TYPICAL ANALYSIS OF SPECIAL ALLOY STEEL.",
+   "kind": "instructions",
+   "limits": "Special alloy steel with about 0.78% carbon and 0.29% vanadium, used for shock tools.",
+   "part": 2
+  },
+  {
+   "id": "F32",
+   "source": "S3",
+   "claim": "To anneal, heat the packed steel slowly to a dull red heat of about 1500 degrees Fahrenheit.",
+   "quote": "The whole receptacle is next slowly brought up to a dull red heat, of about 1500 degrees Fahrenheit.",
+   "context_quote": "ANNEALING. The steel is first packed in lime, charcoal, fine dry ashes or sand, and then sealed in long air-tight tubes or boxes.",
+   "kind": "instructions",
+   "limits": "Steel packed in lime, charcoal, ash or sand and sealed in air-tight tubes or boxes.",
+   "part": 3
+  },
+  {
+   "id": "F33",
+   "source": "S3",
+   "claim": "Hold the annealing heat evenly through the steel for three to eight hours.",
+   "quote": "It is very important to heat the material uniformly all the way through, and then hold it in this condition from three to eight hours.",
+   "context_quote": "ANNEALING. The steel is first packed in lime, charcoal, fine dry ashes or sand, and then sealed in long air-tight tubes or boxes.",
+   "kind": "instructions",
+   "limits": "Annealing of tool steel in a sealed packed container.",
+   "part": 3
+  },
+  {
+   "id": "F34",
+   "source": "S3",
+   "claim": "Typical high speed steel contains about 0.66 percent carbon, with 18.01 percent tungsten.",
+   "quote": "Carbon .66 %\n Tungsten 18.01 %",
+   "context_quote": "TYPICAL ANALYSIS OF HIGH SPEED STEEL. (rows: Carbon %, Tungsten %, Chromium %, Vanadium %, Phosphorus %, Sulphur %, Manganese %, Silicon %, Iron (by deduction) %)",
+   "kind": "data",
+   "limits": "Best-grade high speed steel analysis given in the appendix; the document treats this as a typical value.",
+   "part": 4
+  },
+  {
+   "id": "F35",
+   "source": "S3",
+   "claim": "Simple carbon tool steel contains about 1.12 percent carbon.",
+   "quote": "Carbon 1.12 %\n Phosphorus .009%\n Sulphur .011%",
+   "context_quote": "TYPICAL ANALYSIS OF SIMPLE CARBON TOOL STEEL. (rows: Carbon %, Phosphorus %, Sulphur %, Manganese %, Silicon %, Iron (by deduction) %)",
+   "kind": "data",
+   "limits": "Typical analysis of simple carbon tool steel in the appendix.",
+   "part": 4
+  },
+  {
+   "id": "F36",
+   "source": "S3",
+   "claim": "Die steel for hot work contains about 0.39 percent carbon and 8.41 percent tungsten.",
+   "quote": "Carbon .39 %\n Tungsten 8.41 %",
+   "context_quote": "TYPICAL ANALYSIS OF DIE STEEL FOR HOT WORK. (rows: Carbon %, Tungsten %, Chromium %, Phosphorus %, Sulphur %, Manganese %, Silicon %, Iron (by deduction) %)",
+   "kind": "data",
+   "limits": "Typical hot work die steel in the appendix.",
+   "part": 4
+  },
+  {
+   "id": "F37",
+   "source": "S3",
+   "claim": "A sharp scleroscope rebound from a hardened steel ball shows hardness: the higher the rebound, the harder the piece.",
+   "quote": "The higher the rebound, the harder the piece.",
+   "context_quote": "One of the most common is called the scleroscope in which a hardened steel ball is allowed to drop from a given height on to the piece of steel to be tested.",
+   "kind": "test method",
+   "limits": "Needs a scleroscope and a hardened steel ball dropped from a fixed height; the document does not give the drop height.",
+   "part": 5
+  },
+  {
+   "id": "F38",
+   "source": "S3",
+   "claim": "Test a hardened piece by trying to scratch it with a hardened steel file; a properly hardened piece should resist the file.",
+   "quote": "Next, we test the piece with a hardened steel file",
+   "context_quote": "A slight test of the imagination: heat a piece of .9% carbon tool steel, quench it in ice water, then tap it on the anvil.",
+   "kind": "test method",
+   "limits": "Test piece of about 0.9% carbon tool steel quenched in ice water; the file should be harder than the piece if it cuts.",
+   "part": 5
+  },
+  {
+   "id": "F39",
+   "source": "S4",
+   "claim": "The hardening heat for carbon tool steel is about 1300 to 1400 degrees Fahrenheit, which is a cherry red.",
+   "quote": "The hardening heat is about 1300 to 1400 degrees Fahrenheit, or a cherry red.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Carbon tool steel in the school forge shop; the document states no other steels for this heat.",
+   "part": 1
+  },
+  {
+   "id": "F40",
+   "source": "S4",
+   "claim": "Heat the steel to a dark red colour and cool it in water or oil to harden it.",
+   "quote": "a dark red color and cooled in water or oil. This is called hardening.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Carbon tool steel; the document describes this for a piece of tool steel as the example of hardening.",
+   "part": 1
+  },
+  {
+   "id": "F41",
+   "source": "S4",
+   "claim": "When dipping a hardened chisel, hold it vertically and dip about 1½ inches into 16 gallons of salt and water heated to 60° to 70° F, keeping it moving.",
+   "quote": "dipped about 1½ inches into 16 gallons of salt and water, heated from 60° to 70° F.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Flat cold chisel of 75 to 95 point carbon steel, quench bath of salt and water.",
+   "part": 1
+  },
+  {
+   "id": "F42",
+   "source": "S4",
+   "claim": "Handling cyanide used for case hardening is dangerous, because even its fumes are poisonous.",
+   "quote": "Care must be taken in handling cyanide as even the fumes are poisonous.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Case hardening of mild steel or wrought iron using a cyanide bath.",
+   "part": 1
+  },
+  {
+   "id": "F43",
+   "source": "S4",
+   "claim": "Temper colour light straw corresponds to 430° F and suits lathe tools made of 130 point carbon steel.",
+   "quote": "Light straw—430° F. Lathe tools—130 point carbon.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Temper colours on polished hardened carbon tool steel, per the document's list.",
+   "part": 2
+  },
+  {
+   "id": "F44",
+   "source": "S4",
+   "claim": "Temper colour dark straw corresponds to 470° F and suits taps and dies made of 120 point carbon steel.",
+   "quote": "Dark straw—470° F. Taps and dies—120 point carbon.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Temper colours on polished hardened carbon tool steel, per the document's list.",
+   "part": 2
+  },
+  {
+   "id": "F45",
+   "source": "S4",
+   "claim": "Temper colour purple gray corresponds to 530° F and suits chisels and blacksmiths' tools made of 75 to 95 point carbon steel.",
+   "quote": "Purple gray—530° F. Chisels and blacksmiths’ tools, 75 to 95 point carbon.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Temper colours on polished hardened carbon tool steel, per the document's list.",
+   "part": 2
+  },
+  {
+   "id": "F46",
+   "source": "S4",
+   "claim": "About 400 degrees Fahrenheit relieves the strain in hardened steel, and about 600 degrees leaves a trace of hardness, which suits springs.",
+   "quote": "About 400 degrees Fahrenheit relieves the strain in a hardened piece of steel; 600 degrees leaves a trace of hardness and is about right for springs.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Tempering of hardened carbon steel in the forge shop.",
+   "part": 2
+  },
+  {
+   "id": "F47",
+   "source": "S4",
+   "claim": "To anneal in a hurry, heat the steel red, set it on a dry place on the forge until black, then plunge it into water quickly; repeat until the piece is cool.",
+   "quote": "A simple way to anneal, when in a hurry, is to heat the steel red, setting it in a dry place on the forge until black.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Carbon steel in the school forge; quick method when time is short.",
+   "part": 3
+  },
+  {
+   "id": "F48",
+   "source": "S4",
+   "claim": "To anneal a chisel, heat it very slowly to a dark red and set it in a dry place on the forge so it cools.",
+   "quote": "The chisel is now heated very slowly to a dark red and set in a dry place on the forge to anneal.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Flat cold chisel after hammering, before rehardening.",
+   "part": 3
+  },
+  {
+   "id": "F49",
+   "source": "S4",
+   "claim": "Use a carbon steel of about 75 to 95 point for all forge shop tools.",
+   "quote": "A carbon steel should be used for all forge shop tools. About 75 to 95 point is suitable.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "School forge shop tools such as chisels and blacksmiths' tools.",
+   "part": 4
+  },
+  {
+   "id": "F50",
+   "source": "S4",
+   "claim": "Steel with less than 40 point carbon does not harden to advantage and is classed as machinery steel, so it should not be used for hardened tools.",
+   "quote": "Steel containing less than 40 point does not harden to advantage and is classed with machinery steel.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Carbon steel classification by point (one-hundredth of one per cent carbon).",
+   "part": 4
+  },
+  {
+   "id": "F51",
+   "source": "S4",
+   "claim": "A carbon content of 10 point means 0.10 per cent carbon, so 150 point means 1.5 per cent carbon.",
+   "quote": "The word point means one-hundredth of one per cent, thus 10 point carbon means ten one-hundredths of one per cent.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Used by the document to express carbon content of tool steels.",
+   "part": 4
+  },
+  {
+   "id": "F52",
+   "source": "S4",
+   "claim": "To check hardening heat, nick a small bar every half inch, heat it from white at one end to dark red further back, cool it in water, break it and read the grain; a very fine grain means the right heat.",
+   "quote": "In order to know the results of heating and cooling steel one should take a small bar and cut nicks in it with a chisel every half inch.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Carbon tool steel; the test uses a small bar with nicks cut every half inch.",
+   "part": 5
+  },
+  {
+   "id": "F53",
+   "source": "S4",
+   "claim": "A chisel that cannot be cut with a file after hardening and tempering is too hard and the temper must be run out more.",
+   "quote": "If, after hardening and tempering a chisel, it cannot be cut with a file, it is too hard and the temper must be run out more.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Hardened and tempered carbon steel chisel.",
+   "part": 5
+  },
+  {
+   "id": "F54",
+   "source": "S4",
+   "claim": "If a broken hardened chisel shows coarse grain, it was overheated and must be annealed, rehardened and tempered again.",
+   "quote": "If the grain of steel is very fine when broken the chisel had the proper heat when quenched, but if it looks coarse the tool was too hot when cooled and must be annealed, rehardened and tempered.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Carbon tool steel chisel after quenching; grain checked on the broken end.",
+   "part": 5
+  },
+  {
+   "id": "F55",
+   "source": "S5",
+   "claim": "Anneal new tool steel by heating it all over as evenly as possible to a dull cherry red in a slow fire.",
+   "quote": "This is done by heating it to a dull cherry red in a slow fire.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "New tool steel before shaping; the document recommends a charcoal fire because it has no sulphur or other injurious impurities",
+   "part": 3
+  },
+  {
+   "id": "F56",
+   "source": "S5",
+   "claim": "After heating, bury the annealed steel several inches deep in powdered charcoal and leave it to cool.",
+   "quote": "After heating the piece of new steel all over as evenly as possible it should be buried several inches deep in powdered charcoal and left to cool.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "New tool steel being annealed",
+   "part": 3
+  },
+  {
+   "id": "F57",
+   "source": "S5",
+   "claim": "Dip tool steel into water with the steel held perpendicular so that all sides cool alike and the tool is less likely to warp.",
+   "quote": "Tool steel should be held in a perpendicular position when it enters the water to cool all sides alike.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Quenching tool steel in water when tempering",
+   "part": 1
+  },
+  {
+   "id": "F58",
+   "source": "S5",
+   "claim": "Use warm water in the dipping tub, because steel is likely to crack when tempered in cold water.",
+   "quote": "The water in the dipping tub should be warm, as steel is likely to check or crack when it is tempered in cold water.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Water quench for tempering steel tools",
+   "part": 1
+  },
+  {
+   "id": "F59",
+   "source": "S5",
+   "claim": "Dip slowly, sometimes holding the point or cutting edge in the water while letting the shank cool slowly enough to stay soft.",
+   "quote": "It is better to dip slowly, sometimes holding the point, or cutting edge, in the water while permitting the shank to cool slowly enough to remain soft.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Water quench of tool steel",
+   "part": 1
+  },
+  {
+   "id": "F60",
+   "source": "S5",
+   "claim": "Dip dies when the steel shows a bright straw color, since dies are made very hard.",
+   "quote": "The color of the steel at dipping time should be a bright straw color.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Tempering dies",
+   "part": 2
+  },
+  {
+   "id": "F61",
+   "source": "S5",
+   "claim": "Temper cold chisels for cutting iron to a violet color.",
+   "quote": "If cold chisels are to be used for cutting iron, the color should be violet",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Cold chisels used on iron",
+   "part": 2
+  },
+  {
+   "id": "F62",
+   "source": "S5",
+   "claim": "Temper cold chisels for cutting stone to a purple color.",
+   "quote": "if the chisels are for cutting stone, purple is the color.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Cold chisels used on stone",
+   "part": 2
+  },
+  {
+   "id": "F63",
+   "source": "S5",
+   "claim": "Temper drills for boring iron to a dark straw color at the cutting edge, merging back into blue.",
+   "quote": "Drills for boring iron are tempered a dark straw color at the cutting edge merging back into blue.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Drills for boring iron",
+   "part": 2
+  },
+  {
+   "id": "F64",
+   "source": "S5",
+   "claim": "Cold chisels will break in use if they are tempered too hard, so avoid over-hardening them.",
+   "quote": "Cold chisels will break when being used if tempered too hard.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Cold chisels",
+   "part": 2
+  },
+  {
+   "id": "F65",
+   "source": "S5",
+   "claim": "Do not finish tool steel with bastard files, because they are too rough for it.",
+   "quote": "Bastard files are too rough for tool steel.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Filing shaped tool steel to finish",
+   "part": 1
+  },
+  {
+   "id": "F66",
+   "source": "S5",
+   "claim": "To make a saw-set from an old flat file, heat it in the forge fire to draw the temper and anneal it by covering it with ashes.",
+   "quote": "Heat the file in the forge fire to draw the temper and anneal it by covering it with ashes.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Reusing an old worn-out flat file as a circular saw-set",
+   "part": 3
+  }
+ ],
+ "parts": [
+  "Hardening: which steels harden, how hot, water or oil",
+  "Tempering colours and what each suits",
+  "Annealing and normalizing",
+  "Which salvaged parts have which carbon content",
+  "Simple tests of hardness and strength"
+ ]
+}

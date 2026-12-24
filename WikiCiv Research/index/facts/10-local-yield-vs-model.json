@@ -1,0 +1,714 @@
+{
+ "question": "How do I check New Zealand-style local yields against a model?",
+ "quotes_not_found": 30,
+ "rejected_by_checker": [
+  {
+   "id": "F11",
+   "why": "Source ties pests, diseases and hail to biomass differences, not yield differences; the claim changes the outcome."
+  },
+  {
+   "id": "F58",
+   "why": "Evaluation includes the same site and seasons as calibration, excluding only one planting date; full independence is overstated."
+  },
+  {
+   "id": "F67",
+   "why": "Source says 'wheat', not 'winter wheat'; 'across years' is also not stated."
+  },
+  {
+   "id": "F68",
+   "why": "Source says '29 out of the 171 wheat fields'; 'winter' is added and not stated."
+  },
+  {
+   "id": "F71",
+   "why": "Quote and table top give the ensemble mean (7.7 vs 8.5), not a median as the claim states."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "AquaCrop training handbook Book I: Understanding AquaCrop (FAO)",
+   "link": "https://www.fao.org/docs/aquacroplibraries/default-document-library/traininghandbooknoi_understandingaquacrop.pdf",
+   "found_through": "web search",
+   "licence": "© FAO, 2026. FAO encourages use, reproduction and dissemination of the material. It may be copied, downloaded and printed for private study, research and teaching, or for non-commercial products or services, provided FAO is acknowledged as source and copyright holder and FAO's endorsement is not implied. Translation, adaptation, resale and other commercial rights are requested via www.fao.org/contact-us/licence-request or copyright@fao.org.",
+   "facts_kept": 12
+  },
+  {
+   "id": "S2",
+   "title": "SOIL 12, 821-833 (2026): RMSE and %RMSE definitions for model evaluation",
+   "link": "https://www.osti.gov/pages/servlets/purl/3547196",
+   "found_through": "web search",
+   "licence": "This work is distributed under the Creative Commons Attribution 4.0 License.",
+   "facts_kept": 6
+  },
+  {
+   "id": "S3",
+   "title": "Wheat adaptability evaluation in semi-arid Central Morocco using APSIM (PMC)",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8632900/",
+   "found_through": "web search",
+   "licence": "Creative Commons Attribution 4.0 International License (CC BY 4.0), as stated in the article's open access statement: \"This article is licensed under a Creative Commons Attribution 4.0 International License\"",
+   "facts_kept": 12
+  },
+  {
+   "id": "S4",
+   "title": "Assessing combined climatic effects on spring wheat phenophase and grain yield in Inner Mongolia (PMC)",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5669425/",
+   "found_through": "web search",
+   "licence": "Creative Commons Attribution License (per the document's open-access statement: \"This is an open access article distributed under the terms of the Creative Commons Attribution License\")",
+   "facts_kept": 13
+  },
+  {
+   "id": "S5",
+   "title": "Implementation and application of APSIM for crop modelling in Ethiopia: a review (PMC)",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11145479/",
+   "found_through": "web search",
+   "licence": "This is an open access article under the CC BY-NC license (http://creativecommons.org/licenses/by-nc/4.0/).",
+   "facts_kept": 8
+  },
+  {
+   "id": "S6",
+   "title": "Performance of four crop models for simulations of wheat phenology, leaf growth, biomass and yield across planting dates (PMC)",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6002079/",
+   "found_through": "web search",
+   "licence": "Creative Commons Attribution License (the document states it is distributed under the terms of the Creative Commons Attribution License, permitting unrestricted use, distribution, and reproduction with the original author and source credited).",
+   "facts_kept": 12
+  },
+  {
+   "id": "S7",
+   "title": "Korhonen, Palosuo, Persson et al. refereed postprint (NORA)",
+   "link": "https://nora.nerc.ac.uk/id/eprint/520161/1/N520161PP.pdf",
+   "found_through": "web search",
+   "licence": "This manuscript version is made available under the CC-BY-NC-ND 4.0 license http://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "facts_kept": 2
+  },
+  {
+   "id": "S8",
+   "title": "Whole-farm yield map datasets, validated against weighed yields (NORA)",
+   "link": "https://nora.nerc.ac.uk/id/eprint/537528/1/1-s2.0-S0308521X24001227-main.pdf",
+   "found_through": "web search",
+   "licence": "CC BY 4.0, per the document's copyright line: \"pen access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).\" (the text is split by extraction artefacts)",
+   "facts_kept": 4
+  },
+  {
+   "id": "S9",
+   "title": "Ensemble agroecosystem modeling enhances predictions of crop yields and soil carbon across the United States",
+   "link": "https://www.osti.gov/biblio/3547196",
+   "found_through": "OSTI",
+   "licence": "This work is distributed under the Creative Commons Attribution 4.0 License.",
+   "facts_kept": 4
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "source": "S1",
+   "claim": "When simulated crop yield differs from observed yield, some of the input data may be wrong.",
+   "quote": "When the simulated crop yield differs from the observed yield, some of the input data (Fig. 1.4) might be wrong.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "AquaCrop yield-checking procedure; general, not specific to New Zealand or any region"
+  },
+  {
+   "id": "F2",
+   "source": "S1",
+   "claim": "Checks of a simulation against observed yield should be done in the order of the calculation scheme.",
+   "quote": "it is essential to do the checks along a sequence, which follows the order of the calculation scheme (sections 4.3 to 4.6)",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "AquaCrop model evaluation; applies when simulated and observed yield disagree"
+  },
+  {
+   "id": "F3",
+   "source": "S1",
+   "claim": "If yield still differs after earlier checks, the reference harvest index (HIo) may be the cause.",
+   "quote": "If after all previous checks, the observed final yield is still different from the simulated yield, the inaccuracy might be due to the selected value for the reference harvest index (HIo).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Final check in AquaCrop yield evaluation, after canopy, transpiration and biomass checks"
+  },
+  {
+   "id": "F4",
+   "source": "S1",
+   "claim": "Local land races are likely to have a smaller reference harvest index than the default crop-file value.",
+   "quote": "On the other hand, local land races are likely to have a smaller HIo than the default specified in the crop files.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Local landraces versus default crop files in AquaCrop; no region-specific values given"
+  },
+  {
+   "id": "F5",
+   "source": "S1",
+   "claim": "Bstress, the maximum end-of-season biomass in a fertility-stressed field, can be obtained from farmers, experimental fields or agricultural statistics on local crop production.",
+   "quote": "Bstress can be easily obtained from farmers, experimental fields or agricultural statistics on local crop production (it is B in a good rainy year with small or none existing water stress during the growing cycle).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Well-watered fields free of weeds, pests, diseases and salinity; good rainy year with little or no water stress"
+  },
+  {
+   "id": "F6",
+   "source": "S1",
+   "claim": "Relative biomass production is Brel = Bstress/Bref, the fertility-stressed maximum biomass divided by the stress-free reference biomass.",
+   "quote": "The relative biomass production (Brel = Bstress/Bref) refers to the maximum dry aboveground biomass (Bstress) that can be expected at the end of the growing season in a field with soil fertility stress with reference to stress-free conditions (Bref).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Soil fertility setting in AquaCrop field management; both biomass values observed in well-watered fields"
+  },
+  {
+   "id": "F7",
+   "source": "S1",
+   "claim": "Dry above-ground biomass samples should be oven-dried in a well-ventilated oven for 48 hours at 65°C.",
+   "quote": "To obtain dry above-ground biomass, the samples should stay in a well-ventilated oven for 48 hours at 65°C.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Destructive biomass sampling for comparing observed and simulated biomass"
+  },
+  {
+   "id": "F8",
+   "source": "S1",
+   "claim": "Biomass sampling areas should be at least 1 m2 and representative of field conditions.",
+   "quote": "The sampling areas should be large enough (at least 1 m2) and representative for the conditions in the field.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Destructive sampling in randomly selected small areas, several times per growing cycle"
+  },
+  {
+   "id": "F9",
+   "source": "S1",
+   "claim": "Biomass lost to wind or removed by animals should be estimated and included when determining biomass B.",
+   "quote": "Any biomass lost at the field by wind or removed by animals should be estimated, and accounted for when determining B;",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Observed biomass comparison in AquaCrop"
+  },
+  {
+   "id": "F10",
+   "source": "S1",
+   "claim": "Simulated daily ETo can be compared with mean monthly ETo values from the New_LocClim software for the location.",
+   "quote": "To check if ETo is well calculated, the (daily) ETo values used for simulations can be compared with the mean monthly values specified in the New_LocClim software for the particular location (Tab. 6.2).",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Checks ETo used in AquaCrop; New_LocClim gives estimates of average climate at world locations, and the document does not mention New Zealand"
+  },
+  {
+   "id": "F12",
+   "source": "S1",
+   "claim": "Using 10-daily or monthly rainfall should be avoided because rainfall is highly variable over time.",
+   "quote": "the use of 10-daily or monthly rainfall should be avoided since rainfall is extremely heterogeneous distributed over time",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Rainfall input resolution for AquaCrop simulations"
+  },
+  {
+   "id": "F13",
+   "source": "S2",
+   "claim": "For the ensemble corn yield, the mean was 7.7 Mg ha−1 against an observed 8.5 Mg ha−1, with an RMSE of 3.0 Mg ha−1, in the 2014–2023 baseline under corn–soybean rotation across CONUS.",
+   "quote": "corn: 7.7 vs. 8.5 Mg ha−1 , RMSE = 3.0 Mg ha−1",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Ensemble mean, baseline period 2014–2023, conventional corn–soybean rotation, continental US; not a value for any other region."
+  },
+  {
+   "id": "F14",
+   "source": "S2",
+   "claim": "The ensemble corn yield achieved RMSE = 3.0 Mg ha−1 and NRMSE = 39 %, the smallest error among the compared models.",
+   "quote": "RMSE = 3.0 Mg ha−1 , NRMSE = 39 %",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Corn yield, CONUS croplands, 2014–2023 NASS comparison in this study."
+  },
+  {
+   "id": "F15",
+   "source": "S2",
+   "claim": "The ensemble soybean yield achieved the lowest error, with RMSE = 1.0 Mg ha−1 and NRMSE = 41 %.",
+   "quote": "RMSE = 1.0 Mg ha−1 , NRMSE = 41 %",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Soybean yield, CONUS, 2014–2023 comparison against NASS observations."
+  },
+  {
+   "id": "F16",
+   "source": "S2",
+   "claim": "The soybean yield RMSE was 1.0 Mg ha−1 in calibration and 1.0 Mg ha−1 in validation, indicating the framework was not overfitted.",
+   "quote": "1.0 Mg ha−1 (calibration) vs. 1.0 Mg ha−1 (validation)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Ensemble soybean yield in this study; the authors treated identical calibration and validation errors as evidence against overfitting."
+  },
+  {
+   "id": "F17",
+   "source": "S2",
+   "claim": "Observed crop yields were taken from the National Agricultural Statistics Service and measured soil organic carbon from the Rapid Carbon Assessment, and these were used to evaluate the models.",
+   "quote": "evaluated using observed crop yields from the National Agricultural Statistics Service and measured SOC data from the Rapid Carbon Assessment",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Continental United States study; these sources are specific to the US and would not apply to New Zealand data without a different observation source."
+  },
+  {
+   "id": "F18",
+   "source": "S2",
+   "claim": "The 4 km spatial resolution used in the study may not capture fine-scale variability in soils and management, which could limit use for field-scale checks.",
+   "quote": "4 km spatial resolution, while appropriate for regional-scale assessments, may not capture fine-scale variability in soils",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Model grid of 4 km in the CONUS study; applies to field-scale or local comparisons, not regional ones."
+  },
+  {
+   "id": "F19",
+   "source": "S3",
+   "claim": "The Morocco APSIM-Wheat study reported model performance of RMSE = 0.13, NSE = 0.95, and d = 0.98 for wheat yield.",
+   "quote": "The study showed that the performance of the model was fairly accurate as judged by having RMSE = 0.13, NSE = 0.95, and d = 0.98.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Wheat grain yield in the Rhamna region, Central Morocco; APSIM v7.10; Marzak cultivar; calibration period 2013–2019 (6 cropping years compared)"
+  },
+  {
+   "id": "F20",
+   "source": "S3",
+   "claim": "For good model performance, RMSE should be close to 0, indicating better agreement between simulated and observed values.",
+   "quote": "For good model performance, values of RMSE [Eq.  4 ] should be close to 0, that indicate the better agreement between the two variables 80 .",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Interpretation of RMSE for simulated vs measured wheat yield in this study"
+  },
+  {
+   "id": "F21",
+   "source": "S3",
+   "claim": "An NSE or d value of 1 indicates a perfect match between simulated and observed data, while 0 indicates no agreement.",
+   "quote": "The agreement value of 1 indicates a perfect match of the simulated to the observed data for NSE [Eq.  5 ] 78 and d [Eq.  6 ] 81 . Vice versa, 0 indicates no agreement for both.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Nash–Sutcliffe efficiency (NSE) and index of agreement (d) as used in this study"
+  },
+  {
+   "id": "F22",
+   "source": "S3",
+   "claim": "In the study's formulas, Yi sim is the predicted value, Yi obs is the observed value, Y mean is the mean of the observed values, and n is the number of observations.",
+   "quote": "where Yi sim is the predicted value, Yi obs is the observed value, Y mean is the mean of the observed values and n is the number of observations.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Definitions of RMSE, NSE and d for comparing simulated and measured yield"
+  },
+  {
+   "id": "F23",
+   "source": "S3",
+   "claim": "Linear regression was used to compare graphically and statistically measured and predicted wheat yield when evaluating the APSIM model.",
+   "quote": "Linear regression was used to compare graphically and to analyze statistically measured and predicted data of wheat yield, in order to evaluate the adaptability and the performance of the APSIM model.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Evaluation of APSIM for wheat in Rhamna, Central Morocco"
+  },
+  {
+   "id": "F24",
+   "source": "S3",
+   "claim": "In the study's table, measured vs simulated grain yield was 1.66 vs 1.44 t/ha for 2013–2014 and 0.26 vs 0.27 t/ha for 2014–2015.",
+   "quote": "2013–2014 | 1.66 | 1.44 | 2014–2015 | 0.26 | 0.27 |",
+   "context_quote": "Table 2 Statistical indices of assessing the performance of APSIM-Wheat model in predicting grain yield. Cropping year | Grain yield (t/ha) | Measured | Simulated",
+   "kind": "data",
+   "limits": "Marzak wheat cultivar, Rhamna region, Central Morocco; grain yield in t/ha"
+  },
+  {
+   "id": "F25",
+   "source": "S3",
+   "claim": "The APSIM model was calibrated until its simulated wheat yield matched the measured wheat yield of the Rhamna region.",
+   "quote": "a calibration of the APSIM model was realized until obtaining a simulated wheat yield that fully matches with the measured wheat yield of Rhamna region",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Rhamna region, Central Morocco; rainfed conditions, Marzak cultivar"
+  },
+  {
+   "id": "F26",
+   "source": "S3",
+   "claim": "The APSIM model inputs were daily weather data for 7 years (2013 to 2019), soil data, and water balance parameters, plus crop growth and management data.",
+   "quote": "They were carried out using: (i) a daily weather data for 7 years (2013 to 2019), (ii) soil data, (iii) water balance parameters",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Model setup under natural rainfed conditions in Rhamna, Central Morocco"
+  },
+  {
+   "id": "F27",
+   "source": "S3",
+   "claim": "Electrical conductivity of soil was measured with an EC meter using a 1:5 soil-to-water ratio.",
+   "quote": "electrical conductivity (EC) using the EC meter in a 1:5 soil to water ratio",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Soil samples from wheat fields in the Rhamna province, Morocco"
+  },
+  {
+   "id": "F28",
+   "source": "S3",
+   "claim": "APSIM operates as a dynamic farming systems model on a daily time-step.",
+   "quote": "is a dynamic farming systems simulation model that combines biophysical and management modules within a central engine (Fig.  2 ) on a daily time-step",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "General description of the APSIM model as used in this study"
+  },
+  {
+   "id": "F29",
+   "source": "S3",
+   "claim": "Three parameters were found to be the most sensitive in the APSIM wheat model: photoperiod, vernalization, and the initial fraction of plant available water capacity (PAWC).",
+   "quote": "Three parameters are found to be the most sensitive with the relative sensitivity values such as: photoperiod, vernalization and the initial fraction of plant available water capacity (PAWC).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "APSIM-Wheat calibration for Rhamna, Central Morocco"
+  },
+  {
+   "id": "F30",
+   "source": "S3",
+   "claim": "APSIM can be used in other regions, including small-scale farming in Africa, as long as it is validated for local conditions and crops.",
+   "quote": "it can be used everywhere in the world, including in small-scale farming systems of Africa, as long as it is validated for local conditions and crops.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "General use of APSIM; the authors state validation for local conditions and crops is required"
+  },
+  {
+   "id": "F31",
+   "source": "S4",
+   "claim": "In this APSIM-wheat study, NRMSE within 10% was taken to indicate higher simulation accuracy.",
+   "quote": "the simulation has a higher accuracy when NRMSE is controlled within 10%",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "APSIM-wheat evaluation in Inner Mongolia, China; the study's own threshold, not a general standard"
+  },
+  {
+   "id": "F32",
+   "source": "S4",
+   "claim": "In this study, a model effectiveness (ME) value greater than 0.5 was taken to mean the simulation results were better.",
+   "quote": "When M E > 0.5, the simulation results of the model are better.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "APSIM-wheat evaluation in Inner Mongolia, China"
+  },
+  {
+   "id": "F33",
+   "source": "S4",
+   "claim": "In this study, a consistency indicator D closer to 1 was taken to mean a better simulation.",
+   "quote": "If D is closer to 1, the simulation result is better",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "APSIM-wheat evaluation in Inner Mongolia, China"
+  },
+  {
+   "id": "F34",
+   "source": "S4",
+   "claim": "The study's accuracy statistics were R², D, RMSE, MAE, NRMSE and model effectiveness (ME), computed between simulated and measured values.",
+   "quote": "the following statistics were used to test the APSIM-Wheat model: the coefficient of determination between the simulated value and measured value (R 2 ), consistency indicator (D), root mean square error (RMSE), mean absolut",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "APSIM-wheat evaluation in Inner Mongolia, China"
+  },
+  {
+   "id": "F35",
+   "source": "S4",
+   "claim": "The APSIM-wheat model was calibrated using field data from the 2008–2011 growing seasons at 10 agro-meteorological stations in Inner Mongolia.",
+   "quote": "The APSIM-wheat model was calibrated by using experimental data sets obtained during the 2008–2011 growing seasons in the 10 agro-meteorological experimental stations in Inner Mongolia.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Inner Mongolia spring wheat; 10 stations; 2008–2011 seasons"
+  },
+  {
+   "id": "F36",
+   "source": "S4",
+   "claim": "The model was validated with data from the 2011–2014 growing seasons at 10 stations, data not used for calibration.",
+   "quote": "The performance of the APSIM-wheat model was validated with experimental data sets obtained during the 2011–2014 growing seasons in the 10 agro-meteorological experimental stations, which were not used for model calibration.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Inner Mongolia spring wheat; 10 stations; validation seasons 2011–2014 held out from calibration"
+  },
+  {
+   "id": "F37",
+   "source": "S4",
+   "claim": "For emergence and maturity, the simulated-versus-measured NRMSEs were 1.06%-5.09% and 0.65%-1.45%, both within 10%.",
+   "quote": "The NRMSEs were 1.06%-5.09% and 0.65%-1.45%, which were controlled within 10%.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Spring wheat validation at 10 Inner Mongolia sites, 2011–2014 season data"
+  },
+  {
+   "id": "F38",
+   "source": "S4",
+   "claim": "For spring wheat yield, the simulated-versus-measured NRMSE was 0.92%-6.4%, within 10%, and the D index was 0.85–0.95.",
+   "quote": "The NRMSE of the yield was 0.92%-6.4%, which was controlled within 10%.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Spring wheat yield at 10 Inner Mongolia sites in the validation results"
+  },
+  {
+   "id": "F39",
+   "source": "S4",
+   "claim": "For spring wheat yield, the RMSE ranged from 28.95 kg·ha-1 to 208.35 kg·ha-1 across the sites.",
+   "quote": "The RMSE of the yield fluctuated from 28.95 kg·ha -1 to 208.35 kg·ha -1 .",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Spring wheat yield, Inner Mongolia sites; units kg·ha-1"
+  },
+  {
+   "id": "F40",
+   "source": "S4",
+   "claim": "For spring wheat yield, the D index was 0.85–0.95 and MAE ranged from 41.1 to 410.85 (units not stated in the source sentence).",
+   "quote": "The D index was 0.85–0.95. The range of the MAE value was 41.1–410.85.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Spring wheat yield validation, Inner Mongolia; MAE units not given in the document"
+  },
+  {
+   "id": "F41",
+   "source": "S4",
+   "claim": "When only sunshine hours are observed, solar radiation must be calculated from sunshine hours before it can be entered into APSIM.",
+   "quote": "However, the meteorological data acquired from the meteorological observation station were only sunshine hours. Therefore, it was necessary to calculate the solar radiation according to sunshine hour.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Inner Mongolia stations that recorded only sunshine hours; the study's conversion was checked against local observations"
+  },
+  {
+   "id": "F42",
+   "source": "S4",
+   "claim": "The FAO-56 Penman–Monteith equation is recommended for estimating reference crop evapotranspiration (ET0) from full climate records.",
+   "quote": "The Penman–Monteith (FAO-56 PM) equation is recommended as the standard method for estimating ET 0 from full climate records by the Food and Agriculture Organization of the United Nations (FAO)",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Estimating ET0 from full climate records, as recommended by FAO"
+  },
+  {
+   "id": "F43",
+   "source": "S4",
+   "claim": "Regional empirical or statistical models are scale-dependent and cannot reliably predict responses at sub-regional scales.",
+   "quote": "It is well known that all regional empirical/statistical models are scale-dependent and cannot reliably predict responses at sub-regional scales.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Regional statistical models; the document's limitation statement for Inner Mongolia spring wheat"
+  },
+  {
+   "id": "F44",
+   "source": "S5",
+   "claim": "Validation of an APSIM model uses independent datasets that were not used in model calibration.",
+   "quote": "Validation is the process of assessing the performance and reliability of the APSIM model using independent datasets not used in the model calibration process.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "APSIM crop models in general, as described in the review's introduction"
+  },
+  {
+   "id": "F45",
+   "source": "S5",
+   "claim": "Reviewed APSIM studies in Ethiopia most often compared simulated and observed values using Root Mean Square Error (RMSE).",
+   "quote": "But most of them used common statistical tools such as Root Mean Square Error (RMSE) equation (1)",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "APSIM maize, wheat and sorghum studies in Ethiopia reviewed by the authors"
+  },
+  {
+   "id": "F46",
+   "source": "S5",
+   "claim": "A high index of agreement or coefficient of determination alone does not show how far predictions deviate from observed values, so an error measure such as RMSE is also needed.",
+   "quote": "since they do not show how much the predicted value deviates from the measured or observed value",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Checking APSIM sorghum results in Ethiopia; general principle stated by the authors"
+  },
+  {
+   "id": "F47",
+   "source": "S5",
+   "claim": "The review treats an NRMSE below 10 % as an excellent agreement between predicted and observed values.",
+   "quote": "which is an excellent result agreement (NRMSE <10 %)",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "APSIM wheat days to flowering in Ethiopia; threshold cited by the review from other references"
+  },
+  {
+   "id": "F48",
+   "source": "S5",
+   "claim": "In the APSIM sorghum validation by Ref. [21], the yield prediction deviated by 130 kg/ha (about 0.14 ton/ha) from observed values.",
+   "quote": "for the sorghum yield prediction, the APSIM sorghum model deviates 130 kg (about 0.14ton)/ha",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "APSIM sorghum, Ethiopia, Gebrekiros et al. [21] field data"
+  },
+  {
+   "id": "F49",
+   "source": "S5",
+   "claim": "The review advises using enough weather, soil, crop parameter and management data for APSIM calibration and validation.",
+   "quote": "The researchers surveyed in this study suggest using sufficient weather, soil, crop parameters, and management data for calibration and validation.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "APSIM crop modelling in Ethiopia; recommendation from reviewed studies"
+  },
+  {
+   "id": "F50",
+   "source": "S5",
+   "claim": "Using many years of input data for APSIM calibration and validation is advisable for better prediction accuracy.",
+   "quote": "taking many years of data for APSIM model calibration and validation is advisable for better prediction accuracy",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "APSIM in Ethiopia; the review notes many studies used only one season or year of data"
+  },
+  {
+   "id": "F51",
+   "source": "S5",
+   "claim": "To get the full efficiency of APSIM sorghum, the model should first be carefully and correctly parameterized, calibrated and validated using many real-field experiments.",
+   "quote": "it is important to first carefully and correctly parameterize, calibrate, and validate by using many real-field experiments",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "APSIM sorghum in Ethiopia; authors' conclusion"
+  },
+  {
+   "id": "F52",
+   "source": "S6",
+   "claim": "Normalized root mean square error (NRMSE) expresses the average relative deviation between observed and simulated values as a percentage.",
+   "quote": "NRMSE evaluates the average relative deviation between observed and simulated values in percentage.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Model evaluation of wheat simulations in this study; the document does not discuss New Zealand data."
+  },
+  {
+   "id": "F53",
+   "source": "S6",
+   "claim": "NRMSE is calculated as RMSE divided by the mean observed grain yield, multiplied by 100.",
+   "quote": "NRMSE = RMSE / Mean Observed Grain Yield × 100",
+   "context_quote": "Simulation performance was evaluated by calculating the statistical indices below",
+   "kind": "test method",
+   "limits": "Applied to grain yield in this study; the formula is given for wheat field data in Pakistan."
+  },
+  {
+   "id": "F54",
+   "source": "S6",
+   "claim": "The index of agreement (d) is a dimensionless and bounded measure, originally provided by Willmott, used to compare observed and simulated data.",
+   "quote": "index of agreement (d), is a dimensionless and bounded measure originally provided by Willmott",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Comparison of observed and simulated values in this wheat study."
+  },
+  {
+   "id": "F55",
+   "source": "S6",
+   "claim": "In the grain yield formulas, Pi is the simulated grain yield and Oi is the observed grain yield.",
+   "quote": "where, Pi is simulated grain yield and Oi is observed grain yield.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Grain yield statistics for the wheat models in this study."
+  },
+  {
+   "id": "F56",
+   "source": "S6",
+   "claim": "Calibration is the process of adjusting each model's parameters to reflect local conditions.",
+   "quote": "Calibration is the process of adjusting each model’s parameters to reflect local conditions.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "General crop-model calibration as described for the four wheat models in this study."
+  },
+  {
+   "id": "F57",
+   "source": "S6",
+   "claim": "In this study, each model was calibrated using data from the least-stressed planting date of 15 November 2013–14 at Faisalabad, and the 15 November planting was excluded from evaluation.",
+   "quote": "Each of the four models for each cultivars was calibrated using data collected from the least-stressed planting date 15 th November, 2013–14 at Faisalabad",
+   "context_quote": "Model calibration and genetic coefficients",
+   "kind": "instructions",
+   "limits": "Wheat cultivars Lasani-2008, Punjab-2011 and Galaxy-2013 at Faisalabad and Layyah, Pakistan."
+  },
+  {
+   "id": "F59",
+   "source": "S6",
+   "claim": "Where local cultivar genetic coefficients are unavailable, crop-specific parameters can be estimated by iteration and comparison of simulated and observed data.",
+   "quote": "So, crop specific parameters were estimated through iteration approach [ 36 ] and comparison of simulated and observed data.",
+   "context_quote": "Model calibration and genetic coefficients",
+   "kind": "instructions",
+   "limits": "Used when genetic coefficients for local cultivars are not available; applied to wheat in Pakistan."
+  },
+  {
+   "id": "F60",
+   "source": "S6",
+   "claim": "The minimum weather inputs for these crop models are daily minimum and maximum temperature, solar radiation, rainfall, and station longitude and latitude.",
+   "quote": "The minimum weather data requirements are daily temperature (minimum and maximum), solar radiation, rainfall, and station information (longitude and latitude).",
+   "context_quote": "Model input data",
+   "kind": "instructions",
+   "limits": "Minimum daily weather data for these four wheat models; other data may be needed for full setup."
+  },
+  {
+   "id": "F61",
+   "source": "S6",
+   "claim": "During calibration at Lasani-2008 (cv.), the percentage difference between observed and simulated grain yield (kg/ha) was -1.10% for CROPSIM-Wheat and 3.58% for CERES-Wheat.",
+   "quote": "Grain Yield (kg ha -1 ) | -1.10 | 3.58 | -0.13 | -4.73 | -0.60 |",
+   "context_quote": "Table 2 Percentage differences (%) between observed and simulated data of four models CROPSIM-Wheat, CERES-Wheat, DSSAT-Nwheat and APSIM-Wheat for calibration of cultivars coefficients of Lasani-2008, Punjab-2011 and Galaxy-2013. | cv. Lasani-2008 | CROPSIM-Wheat | CERES-Wheat | DSSAT-NWheat | APSIM-Wheat | Mean",
+   "kind": "data",
+   "limits": "Calibration only, cultivar Lasani-2008, Faisalabad 15 November 2013–14 planting."
+  },
+  {
+   "id": "F62",
+   "source": "S6",
+   "claim": "At Faisalabad in 2013–14, the normalized RMSE of grain yield for CROPSIM-Wheat was 49.3%, and for APSIM-Wheat it was 65.5%.",
+   "quote": "Grain yield (kg ha -1 ) | 49.3 | 28.8 | 62.6 | 35.3 | 44.8 | 29.8 | 65.5 | 49.1 | 45.6 |",
+   "context_quote": "Table 3 Normalized root mean square error (%) of days to anthesis and maturity, grain and biological yield and leaf area index maximum of CROPSIM-Wheat, CERES-Wheat, DSSAT-Nwheat and APSIM-Wheat with observed data during 2013–14 and 2014–15 at Faisalabad.",
+   "kind": "data",
+   "limits": "Evaluation data for Faisalabad, Pakistan (semi-arid site), 2013–14 and 2014–15 seasons."
+  },
+  {
+   "id": "F63",
+   "source": "S6",
+   "claim": "Models did not simulate days to maturity well for late planting dates, which were grown under high temperatures.",
+   "quote": "Overall, models did not simulate DTM well for late planting dates, which were under high temperatures.",
+   "context_quote": "Days to maturity of different models",
+   "kind": "hazard",
+   "limits": "Late planting dates with high temperatures in Punjab, Pakistan; the document gives no NZ-specific guidance."
+  },
+  {
+   "id": "F64",
+   "source": "S7",
+   "claim": "Nine treatments were held out for model evaluation and the remaining 24 treatments were used for model calibration.",
+   "quote": "(in total 9 treatments) and used the remaining 24 for model calibration",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Timothy dataset from Rovaniemi, Særheim, Québec and Fredericton, with one evaluation treatment per treatment type"
+  },
+  {
+   "id": "F65",
+   "source": "S7",
+   "claim": "Models were run on an annual basis, with simulations starting for each growing season in spring.",
+   "quote": "The models were run on an annual basis, starting simulations for each growing season in the spring.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Timothy simulations in this study; winter seasons were not simulated"
+  },
+  {
+   "id": "F66",
+   "source": "S8",
+   "claim": "The combine yield (CY) mean for each field is the mean of all grid cell yields.",
+   "quote": "A Combine Yield (CY) mean for each field was calculated using the mean of all grid cell yields.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Field-level comparison of combine yield with recorded yield"
+  },
+  {
+   "id": "F69",
+   "source": "S8",
+   "claim": "Combine yield errors can be large for some crops, with spring linseed, spring oats and spring wheat errors of 52.2%, 74.4% and 56.4% respectively.",
+   "quote": "The accuracy of spring linseed, spring oats and spring wheat was very poor, with differences between RY and CY of 52.2%, 74.4% and 56.4% respectively.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Minor crops not in the main rotation; calibration likely less rigorous"
+  },
+  {
+   "id": "F70",
+   "source": "S9",
+   "claim": "The study evaluated simulated crop yields against observed crop yields from the National Agricultural Statistics Service (NASS) and measured soil organic carbon from the Rapid Carbon Assessment (RaCA).",
+   "quote": "evaluated using observed crop yields from the National Agricultural Statistics Service and measured SOC data from the Rapid Carbon Assessment.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Continental United States (CONUS) cultivated lands; this is a US dataset, not New Zealand data"
+  },
+  {
+   "id": "F72",
+   "source": "S9",
+   "claim": "The inputs were soil parameters such as texture, bulk density, moisture retention, hydraulic conductivity, SOC and pH derived from the Soil Survey Geographic Database (SSURGO).",
+   "quote": "derived from the Soil Survey Geographic Database (SSURGO) (Soil Survey Staff, 2023).",
+   "context_quote": "Section 2.1: The key soil parameters for model initialization included multilayer soil texture, bulk density, soil moisture retention characteristics, hydraulic conductivity, soil organic carbon (SOC), and pH",
+   "kind": "instructions",
+   "limits": "Model initialization inputs for US cropland simulations"
+  },
+  {
+   "id": "F73",
+   "source": "S9",
+   "claim": "The 4 km grid resolution may not capture fine-scale variability in soils and management, which could limit use for field-scale applications.",
+   "quote": "4 km spatial resolution, while appropriate for regional-scale assessments, may not capture fine-scale variability in soils",
+   "context_quote": "Section 4 Discussion: the 4 km spatial resolution ... could limit its applicability for field-scale applications",
+   "kind": "hazard",
+   "limits": "Regional to national scale; not suitable on its own for field or local-scale carbon credit work"
+  }
+ ]
+}

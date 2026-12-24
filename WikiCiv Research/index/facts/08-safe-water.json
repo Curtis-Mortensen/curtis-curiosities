@@ -1,0 +1,905 @@
+{
+ "question": "How is safe drinking water made and checked?",
+ "quotes_not_found": 10,
+ "rejected_by_checker": [
+  {
+   "id": "F84",
+   "why": "Drops the pH below 8 condition stated in the passage's target value; the claim applies it universally."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "WHO: Managing Water in the Home (WHO/SDE/WSH/02.07)",
+   "link": "https://iris.who.int/server/api/core/bitstreams/4b42b606-4f88-44df-b8fb-4d3eb4a06481/content",
+   "found_through": "web search",
+   "licence": "This document is not issued to the general public and all rights are reserved by the World Health Organization. The document may not be reviewed, abstracted, quoted, reproduced or translated, in part or in whole, without the prior written permission of WHO.",
+   "facts_kept": 12
+  },
+  {
+   "id": "S2",
+   "title": "WHO: A guide to strengthening chlorination practices in small- to medium-sized water supplies",
+   "link": "https://iris.who.int/server/api/core/bitstreams/74a59934-fe26-440b-b2ec-2ca98dd3f7af/content",
+   "found_through": "web search",
+   "licence": "Creative Commons Attribution-NonCommercial-ShareAlike 3.0 IGO licence (CC BY-NC-SA 3.0 IGO; https://creativecommons.org/licenses/by-nc-sa/3.0/igo). The document states \"Some rights reserved.\"",
+   "facts_kept": 13
+  },
+  {
+   "id": "S3",
+   "title": "WHO: Guidelines for drinking-water quality: small water supplies",
+   "link": "https://iris.who.int/server/api/core/bitstreams/4a3dc8a4-9f08-4d62-b7ec-96d70be6b177/content",
+   "found_through": "web search",
+   "licence": "Creative Commons Attribution-NonCommercial-ShareAlike 3.0 IGO (CC BY-NC-SA 3.0 IGO), as stated in the document.",
+   "facts_kept": 12
+  },
+  {
+   "id": "S4",
+   "title": "WHO Technical Note 5: Emergency treatment of drinking water at the point of use",
+   "link": "https://www.who.int/docs/default-source/wash-documents/wash-in-emergencies/technical-notes-on-wash-in-emergencies/who-tn-05-emergency-treatment-of-drinking-water-at-the-point-of-use.pdf?sfvrsn=99f943f6_4",
+   "found_through": "web search",
+   "licence": "© World Health Organization 2013. All rights reserved. The document says the material is distributed without warranty, and that the reader is responsible for its interpretation and use.",
+   "facts_kept": 3
+  },
+  {
+   "id": "S5",
+   "title": "A Summary Catalogue of Microbial Drinking Water Tests for Low and Medium Resource Settings",
+   "link": "https://doi.org/10.3390/ijerph9051609",
+   "found_through": "OpenAlex",
+   "licence": "cc-by",
+   "facts_kept": 10
+  },
+  {
+   "id": "S6",
+   "title": "Hybrid Slow Sand Filtration for Emerging Applications in Water Treatment.",
+   "link": "https://europepmc.org/article/PMC/PMC13393020",
+   "found_through": "Europe PMC",
+   "licence": "cc by-nc-nd",
+   "facts_kept": 5
+  },
+  {
+   "id": "S7",
+   "title": "Perspective on Electrochemical Lead Detection: Distributed Sensing to Address Unevenly Distributed Risk.",
+   "link": "https://europepmc.org/article/PMC/PMC13658982",
+   "found_through": "Europe PMC",
+   "licence": "cc by",
+   "facts_kept": 14
+  },
+  {
+   "id": "S8",
+   "title": "Household water treatment and safe storage : manual for the participant",
+   "link": "https://iris.who.int/handle/10665/206916",
+   "found_through": "WHO IRIS",
+   "licence": "© World Health Organization 2013 All rights reserved. The document also states that permission to reproduce WHO publications must be requested from WHO.",
+   "facts_kept": 13
+  },
+  {
+   "id": "S9",
+   "title": "Guide to selecting drinking-water quality field testing equipment",
+   "link": "https://iris.who.int/handle/10665/388286",
+   "found_through": "WHO IRIS",
+   "licence": "CC BY-NC-SA 3.0 IGO",
+   "facts_kept": 10
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "source": "S1",
+   "claim": "At doses of a few mg/l and contact times of about 30 minutes, free chlorine generally inactivates more than 4 log10 (>99.99%) of enteric bacteria and viruses.",
+   "quote": "At doses of a few mg/l and contact times of about 30 minutes, free chlorine generally inactivates >4 log10 (>99.99%) of enteric bacteria and viruses.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Free chlorine used to disinfect drinking water; enteric bacteria and viruses; not Cryptosporidium or Mycobacteria"
+  },
+  {
+   "id": "F2",
+   "source": "S1",
+   "claim": "For point-of-use or household water treatment, the most practical forms of free chlorine are liquid sodium hypochlorite, solid calcium hypochlorite and bleaching powder.",
+   "quote": "For point-of-use or household water treatment, the most practical forms of free chlorine are liquid sodium hypochlorite, solid calcium hypochlorite and bleaching powder",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Household and point-of-use drinking water treatment with free chlorine"
+  },
+  {
+   "id": "F3",
+   "source": "S1",
+   "claim": "Of the drinking water disinfectants, free chlorine is the most widely used, the most easily used and the most affordable.",
+   "quote": "Of the drinking water disinfectants, free chlorine is the most widely used, the most easily used and the most affordable.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Comparison of drinking water disinfectants as described in the document"
+  },
+  {
+   "id": "F4",
+   "source": "S1",
+   "claim": "Suspended matter in water reduces the microbiocidal efficacy of chlorine and other chemical disinfectants.",
+   "quote": "Suspended matter in water reduces the microbiocidal efficacy of chlorine and other chemical disinfectants,",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Turbid water; chlorine and other chemical disinfectants"
+  },
+  {
+   "id": "F5",
+   "source": "S1",
+   "claim": "Chloramination is not recommended for household water treatment.",
+   "quote": "Treatment of water with chloramines is not commonly practiced at point-of-use and is not recommended for household water treatment.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Household and point-of-use water treatment using chloramines"
+  },
+  {
+   "id": "F6",
+   "source": "S1",
+   "claim": "Reductions in household diarrheal diseases of 6-90% have been observed, depending on the technology and the exposed population and local conditions.",
+   "quote": "Reductions in household diarrheal diseases of 6-90% have been observed, depending on the technology and the exposed population and local conditions.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Household water treatment and safe storage in developing and developed countries; varies by technology and setting"
+  },
+  {
+   "id": "F7",
+   "source": "S1",
+   "claim": "UV disinfection units for small batches or low flows at community level are estimated to cost 0.02 US$ per 1000 liters of water, including electricity, consumables and annualized capital cost.",
+   "quote": "UV units to treat small batches (1 to several liters) or low flows (1 to several liters per minute) of water at the community level are estimated to have costs of 0.02 US$ per 1000 liters of water",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Community-level UV treatment; estimate from the document"
+  },
+  {
+   "id": "F8",
+   "source": "S1",
+   "claim": "If UV lamp units were used at household level, annual costs would probably be in the range of US$10-100 per year.",
+   "quote": "probably in the range of $US10-100 per year.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "UV lamp disinfection units used at household level, not community level"
+  },
+  {
+   "id": "F9",
+   "source": "S1",
+   "claim": "Ozone gas released by treated water can cause safety hazards, so care must be taken to prevent them.",
+   "quote": "care must be taken to prevent safety hazards from the release of ozone gas by the treated water.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Ozone disinfection of drinking water; suited mainly to community systems run by trained personnel"
+  },
+  {
+   "id": "F10",
+   "source": "S1",
+   "claim": "The toxicity of chlorine dioxide and its by-products, such as chlorite, limits the use of this disinfectant.",
+   "quote": "The toxicity of chlorine dioxide and its by-products, such as chlorite, limits the use of this disinfectant,",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Chlorine dioxide used for drinking water disinfection"
+  },
+  {
+   "id": "F11",
+   "source": "S1",
+   "claim": "Collection, treatment and storage of household water should be managed according to a Water Safety Plan that includes HACCP as a management tool.",
+   "quote": "collection, treatment and storage of household water should be developed and managed according to a Water Safety Plan that includes HACCP as a management tool.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Household water systems, consistent with the forthcoming WHO Guidelines for Drinking-water Quality"
+  },
+  {
+   "id": "F12",
+   "source": "S1",
+   "claim": "Free chlorine is stable in water and can persist for days if there is no appreciable chlorine-demanding material in the water.",
+   "quote": "Free chlorine is stable in water and can persist for days if there is no appreciable chlorine demanding material in the water.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Free chlorine in drinking water; persistence depends on chlorine-demanding material"
+  },
+  {
+   "id": "F13",
+   "source": "S2",
+   "claim": "For effective disinfection, WHO recommends turbidity below 1 NTU, preferably much lower where possible.",
+   "quote": "For effective disinfection, the WHO9 recommends that the turbidity of water should be <1 Nephelometric Turbidity Unit (NTU); preferably, much lower where possible.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Water before chlorine disinfection"
+  },
+  {
+   "id": "F14",
+   "source": "S2",
+   "claim": "Where turbidity cannot be brought below 1 NTU before disinfection, as in small or lower-resource supplies, the aim should be to keep it below 5 NTU.",
+   "quote": "In such situations, the aim should be to maintain turbidity <5 NTU prior to disinfection.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Small supplies and lower-resource settings, before disinfection"
+  },
+  {
+   "id": "F15",
+   "source": "S2",
+   "claim": "Above 5 NTU, chlorination should still be practised, but higher chlorine doses or contact times are needed to inactivate harmful microorganisms.",
+   "quote": "Above 5 NTU, chlorination should still be practised, but higher chlorine doses or contact times will be required to inactivate harmful microorganisms.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Water turbidity above 5 NTU before disinfection"
+  },
+  {
+   "id": "F16",
+   "source": "S2",
+   "claim": "For effective disinfection at pH below 8, WHO recommends a minimum contact time of 30 minutes where the residual chlorine concentration is at least 0.5 mg/L.",
+   "quote": "For effective disinfection of drinking-water at the point of disinfection, WHO9 recommends a minimum contact time of 30 minutes where the residual chlorine concentration is ≥0.5 mg/L and the pH of the water is <pH 8.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "At the point of disinfection; water pH below 8"
+  },
+  {
+   "id": "F17",
+   "source": "S2",
+   "claim": "A minimum residual chlorine concentration of 0.2 mg/L must always be maintained up to the point of consumer delivery.",
+   "quote": "A minimum residual chlorine concentration of 0.2 mg/L must always be maintained to the point of consumer delivery.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "All times, from treatment through distribution to the consumer"
+  },
+  {
+   "id": "F18",
+   "source": "S2",
+   "claim": "During distribution, the chlorine residual should aim to be between 0.2 and 0.5 mg/L at the point of consumer delivery.",
+   "quote": "the residual chlorine concentration during distribution to the point of consumer delivery should aim to be between 0.2 and 0.5 mg/L.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "After chlorination at the water treatment plant is complete"
+  },
+  {
+   "id": "F19",
+   "source": "S2",
+   "claim": "Chlorine concentration in drinking-water supplied to consumers should always be below the WHO guideline value of 5 mg/L.",
+   "quote": "At all times, the concentration of chlorine in drinking-water supplied to consumers should be below the WHO guideline value of 5 mg/L9.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Drinking-water supplied to consumers"
+  },
+  {
+   "id": "F20",
+   "source": "S2",
+   "claim": "The optimum pH of drinking-water is generally between pH 6.5 and pH 8.5.",
+   "quote": "the optimum pH of drinking-water is generally between pH 6.5 and pH 8.5.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Drinking-water generally; considered alongside other water quality factors"
+  },
+  {
+   "id": "F21",
+   "source": "S2",
+   "claim": "For water below pH 8, WHO recommends a minimum Ct value; this equals 30 minutes of contact at a residual of 0.5 mg/L, giving 15 min.mg/L.",
+   "quote": "Based on Equation 2, this equates to 30 minutes contact time with a residual chlorine concentration of 0.5 mg/L (i.e., 30 min x 0.5 mg/L = 15 min.mg/L)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Water with pH below 8; Ct = residual chlorine (mg/L) x contact time (min)"
+  },
+  {
+   "id": "F22",
+   "source": "S2",
+   "claim": "The residual chlorine is typically measured at the treatment plant at least 30 minutes after chlorine is added, to measure the chlorine demand.",
+   "quote": "this is typically measured20 at the water treatment plant at a minimum of 30 minutes after chlorine has been added to the water.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Water treatment plant; chlorine demand calculation (Equation 1)"
+  },
+  {
+   "id": "F23",
+   "source": "S2",
+   "claim": "Residual chlorine may be measured using a basic chlorine test kit.",
+   "quote": "The residual chlorine may be determined using a basic chlorine test kit (see Section 2.5.1).",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Field measurement where laboratory equipment is not available"
+  },
+  {
+   "id": "F24",
+   "source": "S2",
+   "claim": "Concentrated chlorine can cause irritation, chemical burns and even death on contact or inhalation, so staff need protective equipment and training.",
+   "quote": "Contact with, or inhalation of, concentrated forms of chlorine may result in irritation, chemical burns and even death.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Staff handling concentrated chlorine powder or liquid at water treatment plants"
+  },
+  {
+   "id": "F25",
+   "source": "S2",
+   "claim": "Chlorine liquid solutions are typically prepared from chlorine powder to an active chlorine concentration of between 1 and 5 percent.",
+   "quote": "Typically, chlorine liquid solutions are prepared from chlorine powder to an active chlorine concentration of between 1-5%.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Preparing chlorine liquid from powder at a water treatment plant; exact strength decided case by case"
+  },
+  {
+   "id": "F26",
+   "source": "S3",
+   "claim": "The aim for small water supplies should be water in which E. coli is not detectable in a 100 mL sample.",
+   "quote": "The aim should be to produce water where E. coli is not detectable in a 100 mL sample",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Microbial safety target for small water supplies; microbial grading schemes may help where this target is hard to achieve."
+  },
+  {
+   "id": "F27",
+   "source": "S3",
+   "claim": "For chlorinated supplies, a minimum free chlorine residual of 0.2 mg/L is recommended at the point of delivery for piped supplies with household connections, or at the point of use for non-piped supplies.",
+   "quote": "a minimum free chlorine residual of 0.2 mg/L is recommended at the point of delivery for piped supplies with household connections, or at the point of use for non-piped supplies.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Chlorinated small water supplies; protects against low-level recontamination during distribution and storage."
+  },
+  {
+   "id": "F28",
+   "source": "S3",
+   "claim": "Where water is carried by users from a tapstand or water kiosk, the free chlorine residual at the delivery point should be at least 0.5 mg/L to allow for chlorine decay during transport and storage.",
+   "quote": "For points of delivery that require transportation by water users (e.g. tapstand or water kiosk), the free chlorine residual concentration should be higher (e.g. at least 0.5 mg/L) at the delivery point",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Chlorinated supplies where water is transported by users (tapstand, water kiosk)."
+  },
+  {
+   "id": "F29",
+   "source": "S3",
+   "claim": "To ensure effective chlorine disinfection, sufficient contact time must be ensured, for example 0.5 mg/L free chlorine for at least 30 minutes at pH less than 8.",
+   "quote": "sufficient contact time between free chlorine and the drinking-water must be ensured (e.g. 0.5 mg/L for at least 30 minutes at pH less than 8)",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Chlorine disinfection; example values given in the document, and doses or contact times should be adjusted as needed."
+  },
+  {
+   "id": "F30",
+   "source": "S3",
+   "claim": "For effective disinfection, turbidity should be below 1 NTU, where NTU means nephelometric turbidity unit.",
+   "quote": "Turbidity: <1 NTU (nephelometric turbidity unit) for effective disinfection",
+   "context_quote": "Table 3.5 • Turbidity, free chlorine residual and pH monitoring: considerations, locations and minimum frequencies according to water supply type (Target values)",
+   "kind": "data",
+   "limits": "Target value for small water supplies using disinfection."
+  },
+  {
+   "id": "F31",
+   "source": "S3",
+   "claim": "If turbidity below 1 NTU cannot be achieved, the aim should be to keep turbidity below 5 NTU, and disinfection should still be practised above 5 NTU.",
+   "quote": "if <1 NTU for effective disinfection is not achievable, the aim should be to keep turbidity below 5 NTU. In these cases, higher disinfection doses and/or contact times will be required",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Where turbidity cannot reach 1 NTU; higher disinfection doses or contact times are needed."
+  },
+  {
+   "id": "F32",
+   "source": "S3",
+   "claim": "The optimum pH for a water supply is generally considered to be between pH 6.5 and 8.5, and for effective chlorination the pH should be less than 8.",
+   "quote": "the optimum pH for a water supply is generally considered to be between pH 6.5 and 8.5.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "General guidance; the optimum varies with context, and balancing includes corrosion control."
+  },
+  {
+   "id": "F33",
+   "source": "S3",
+   "claim": "E. coli is most commonly measured by cultivating samples in specific growth media and incubating them overnight.",
+   "quote": "E. coli is most commonly measured by cultivating samples in specific growth media and incubating overnight.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Standard laboratory culture method for E. coli in drinking-water; research on faster methods is ongoing."
+  },
+  {
+   "id": "F34",
+   "source": "S3",
+   "claim": "Where regulations allow field test kits, their performance should first be validated, and they are often simpler to use and less expensive than laboratory methods.",
+   "quote": "Regulations should allow the use of field test kits when performance has been validated. Field test kits offer an alternative to analysis in formal laboratory settings",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Small water supplies; applies where regulations permit field testing."
+  },
+  {
+   "id": "F35",
+   "source": "S3",
+   "claim": "During outbreaks of waterborne disease, or when faecal contamination is detected, free chlorine should be raised to at least 0.5 mg/L throughout the system as a minimum immediate response.",
+   "quote": "During outbreaks of waterborne disease, or when faecal contamination of a drinking-water supply is detected, the concentration of free chlorine should be increased to at least 0.5 mg/L throughout the system",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Emergency response for small water supplies; a minimum immediate response."
+  },
+  {
+   "id": "F36",
+   "source": "S3",
+   "claim": "The greatest public health threat from microorganisms in water is drinking water contaminated by human or animal faeces.",
+   "quote": "The greatest public health threat from microorganisms in water is consumption of drinking-water that is contaminated by human or animal faeces.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Microbial risk in drinking-water generally."
+  },
+  {
+   "id": "F37",
+   "source": "S3",
+   "claim": "Waterborne disease can result from even a single exposure to microbially contaminated water, so any E. coli exceedance should be investigated and remedied urgently.",
+   "quote": "Waterborne disease can result from even a single exposure to microbially contaminated water. For this reason, any E. coli exceedance should be investigated and remedied urgently.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Microbial exceedances in drinking-water supplies."
+  },
+  {
+   "id": "F38",
+   "source": "S4",
+   "claim": "Only water used for drinking and preparing food needs to be treated, which still amounts to about five litres per person per day.",
+   "quote": "Only water used for drinking and preparing food needs to be treated. Nevertheless, this still amounts to about five litres per person per day.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Emergency drinking-water treatment at the point of use; general planning figure in the document"
+  },
+  {
+   "id": "F39",
+   "source": "S4",
+   "claim": "The number of chlorine tablets required depends on container size and the percentage of active chlorine in the tablets, and the manufacturer's instructions must be consulted before dosing.",
+   "quote": "The required number of chlorine tablets depends on size of container and % of active chlorine in tablets. Before dosing consult with manufacturer’s instructions.",
+   "context_quote": "Figure 5.5. How to treat water with chlorine tablets (adapted from IFRC, Geneva)",
+   "kind": "instructions",
+   "limits": "Chlorine tablet treatment; dosing varies by product formulation"
+  },
+  {
+   "id": "F40",
+   "source": "S4",
+   "claim": "Everyone should wash their hands with soap and water after defecation, before preparing food, before eating or feeding children, and after cleaning a child's feces.",
+   "quote": "Everyone should wash their hands with soap and water:",
+   "context_quote": "Box 5.1. Handwashing",
+   "kind": "instructions",
+   "limits": "Handwashing for people handling drinking water and food, in emergencies"
+  },
+  {
+   "id": "F41",
+   "source": "S5",
+   "claim": "The catalogue identified 44 microbial drinking-water tests, of which 18 give a presence/absence result and 26 give enumeration of bacterial concentration.",
+   "quote": "In total 44 tests have been identified, 18 of which yield a presence/absence result and 26 of which provide enumeration of bacterial concentration.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Faecal indicator bacteria tests catalogued for low and medium resource settings"
+  },
+  {
+   "id": "F42",
+   "source": "S5",
+   "claim": "WHO recommends that the microbial quality of drinking-water be measured using faecal indicator bacteria, preferably Escherichia coli.",
+   "quote": "WHO recommends that the microbial quality of drinking-water be measured using faecal indicator bacteria, preferably Escherichia coli",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Microbial quality testing of drinking-water, as stated by WHO in this document"
+  },
+  {
+   "id": "F43",
+   "source": "S5",
+   "claim": "Water samples should ideally be tested within 6 hours and in any case within 24 hours, kept below 8 °C, and not frozen.",
+   "quote": "Sample transportation, especially within the recommended timeframe (<24 h, preferably <6 h [ 6 ]) and temperature range (<8 °C but not frozen [ 5 ]), is often impractical.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Transport of water samples to the laboratory for microbial testing; the document notes this is often impractical in rural areas"
+  },
+  {
+   "id": "F44",
+   "source": "S5",
+   "claim": "Per-test costs in the catalogue ranged from $0.60 to $5.00 for presence/absence tests and from $0.50 to $7.50 for quantitative tests, in USD.",
+   "quote": "The cost per test was found to vary from $0.60 to $5.00 for a presence/absence test and from $0.50 to $7.50 for a quantitative format",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Costs obtained from websites, catalogues or supplier quotations at February 2012 exchange rates; costs vary by location"
+  },
+  {
+   "id": "F45",
+   "source": "S5",
+   "claim": "Tests included in the catalogue were required to have a sample volume of at least 1 mL, giving a lower detection limit of 100 or fewer indicator organisms per 100 mL.",
+   "quote": "The volume of the sample is least 1 mL, providing a lower detection limit of ≤100 indicator organisms per 100 mL.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Inclusion criterion for tests in this catalogue"
+  },
+  {
+   "id": "F46",
+   "source": "S5",
+   "claim": "Low-cost electric incubators depend on electricity and may not reach higher temperatures such as 44.5°C needed for thermotolerant coliforms (TTC).",
+   "quote": "Reliant on electricity, may not be available for higher temperatures (44.5°C for TTC)",
+   "context_quote": "Table 6 Alternatives to standard equipment and methods. Standard 1 | Alternative 1 | Advantages | Limitations",
+   "kind": "data",
+   "limits": "Low-cost electric incubator (e.g., egg incubator) used in place of a laboratory incubator"
+  },
+  {
+   "id": "F47",
+   "source": "S5",
+   "claim": "Boiled water used in place of deionised water may not inactivate all organisms and can concentrate chemical contaminants, so blanks need to be run.",
+   "quote": "May not inactivate all organisms; can concentrate chemical contaminants need to run blanks",
+   "context_quote": "Table 6 Alternatives to standard equipment and methods. Standard 1 | Alternative 1 | Advantages | Limitations",
+   "kind": "hazard",
+   "limits": "Boiled water as a low-cost alternative to a de-ioniser"
+  },
+  {
+   "id": "F48",
+   "source": "S5",
+   "claim": "When bleach or disinfectant is used, care must be taken when reusing components to prevent false negatives caused by residual disinfectant.",
+   "quote": "care must be taken in reusing components to prevent false negatives due to residual disinfectant",
+   "context_quote": "Table 6 Alternatives to standard equipment and methods. Standard 1 | Alternative 1 | Advantages | Limitations",
+   "kind": "hazard",
+   "limits": "Bleach or disinfectant used for sterilisation/disinfection in low-cost testing"
+  },
+  {
+   "id": "F49",
+   "source": "S5",
+   "claim": "For surveillance monitoring, testing volumes below the WHO Guideline of 100 mL should only be considered if most supplies are known to be contaminated.",
+   "quote": "For surveillance monitoring the testing of volumes lower than the WHO Guideline of 100 mL should only be considered if the majority of supplies are known to be contaminated.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Surveillance monitoring of drinking-water sources"
+  },
+  {
+   "id": "F50",
+   "source": "S5",
+   "claim": "Few of the identified tests are ideal for low-resource settings when run according to their standard protocols, especially quantitative tests.",
+   "quote": "Few of the identified tests are ideal for low-resource settings if implemented according to their standard protocols.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Low-resource settings; standard test protocols as assessed in this document"
+  },
+  {
+   "id": "F51",
+   "source": "S6",
+   "claim": "In the reviewed table, coliforms in water treated by SSF fell from 26,400 to 3.88 CFU/100 mL.",
+   "quote": "Coliforms | From 26,400 to 3.88 (CFU/100 mL)",
+   "context_quote": "Table 1 Removal Efficiency of SSF of Various Organic Pollutants | Type of pollutant | Extraction capacity (mg/L) | Filtration rate",
+   "kind": "data",
+   "limits": "Values as listed in the review's Table 1 for SSF studies; the review's body text gives different coliform figures (1400 to 43.88 CFU/100 mL), so the sources conflict."
+  },
+  {
+   "id": "F52",
+   "source": "S6",
+   "claim": "In the reviewed table, turbidity fell from 67.35 to 2.28 NTU in SSF at a filtration rate of 0.05 m/s.",
+   "quote": "Turbidity | From 67.35 to 2.28 NTU | 0.05 m/s",
+   "context_quote": "Table 1 Removal Efficiency of SSF of Various Organic Pollutants | Type of pollutant | Extraction capacity (mg/L) | Filtration rate",
+   "kind": "data",
+   "limits": "Lab or pilot SSF study cited in Table 1; not a general drinking-water standard."
+  },
+  {
+   "id": "F53",
+   "source": "S6",
+   "claim": "In the reviewed table, turbidity fell from 12.36 to 1.2 NTU in SSF at a filtration rate of 1 mL/min.",
+   "quote": "Turbidity | From 12.36 to 1.2 NTU | 1 mL/min",
+   "context_quote": "Table 1 Removal Efficiency of SSF of Various Organic Pollutants | Type of pollutant | Extraction capacity (mg/L) | Filtration rate",
+   "kind": "data",
+   "limits": "Lab-scale SSF study cited in Table 1."
+  },
+  {
+   "id": "F54",
+   "source": "S6",
+   "claim": "In the reviewed table, monochlorophenols fell from 20 to 0 mg/L in SSF at a filtration rate of 3–4 m/day.",
+   "quote": "Monochlorophenols | From 20 to 0 mg/L | 3–4 m/day",
+   "context_quote": "Table 1 Removal Efficiency of SSF of Various Organic Pollutants | Type of pollutant | Extraction capacity (mg/L) | Filtration rate",
+   "kind": "data",
+   "limits": "Surface-water SSF study; the review's text reports this as 20 to 0 μg/L, so the units conflict with the table."
+  },
+  {
+   "id": "F55",
+   "source": "S6",
+   "claim": "In the reviewed table, DEET fell from 25 to 2.00 μg/L in SSF at a filtration rate of 10 cm/h.",
+   "quote": "DEET | From 25 to 2.00 μg/L | 10 cm/h",
+   "context_quote": "Table 1 Removal Efficiency of SSF of Various Organic Pollutants | Type of pollutant | Extraction capacity (mg/L) | Filtration rate",
+   "kind": "data",
+   "limits": "Lab-scale granular activated carbon sandwich in SSF, tested on synthetic tertiary wastewater; not drinking water."
+  },
+  {
+   "id": "F56",
+   "source": "S7",
+   "claim": "The US EPA action limit for lead in drinking water is 10 µg/l, while the EU and Canada action limit is 5 µg/l.",
+   "quote": "the enforceable US Environmental Protection Agency (EPA) action limit is 10 µ g l −1 . However, the US action limit is above the European Union and Canada lead action limit set at 5 µ g l −1",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "US, EU and Canada drinking water; enforceable action limits as stated in the document"
+  },
+  {
+   "id": "F57",
+   "source": "S7",
+   "claim": "Standard lead testing in drinking water (EPA Methods 200.8 and 200.7) uses nitric acid to lower the sample pH below 2 before analysis.",
+   "quote": "Standard sample preparation methods in EPA Method 200.8 and 200.7 use nitric acid to lower pH below 2 for improved lead recovery, reduced matrix effects, and high capability with lead detection methods.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Laboratory sample preparation for total lead in drinking water under EPA Methods 200.8 and 200.7"
+  },
+  {
+   "id": "F58",
+   "source": "S7",
+   "claim": "Appropriate preservation, digestion, and sample handling are essential when the analytical objective is total lead, including both dissolved and particulate fractions.",
+   "quote": "Appropriate preservation, digestion, and sample handling are essential when the analytical objective is total lead, including dissolved and particulate fractions",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Lead analysis in drinking water where total lead is the goal"
+  },
+  {
+   "id": "F59",
+   "source": "S7",
+   "claim": "Hydrochloric acid (pH < 2) is used as a sample preparation additive to improve digestion but is not the primary acid because it interferes with standard detection methods.",
+   "quote": "Hydrochloric acid (pH < 2) is used as a sample preparation additive to improve digestion, however, is not the primary acid treatment due to interferences with standard detection methods.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Laboratory sample preparation for lead in drinking water"
+  },
+  {
+   "id": "F60",
+   "source": "S7",
+   "claim": "The US EPA Method 200.8 ICP-MS analysis has a lead detection limit of 0.6 µg/l.",
+   "quote": "US EPA Method 200.8 indicates a lead detection limit of 0.6 µ g l −1 for ICP-MS analysis.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "ICP-MS analysis of lead under EPA Method 200.8"
+  },
+  {
+   "id": "F61",
+   "source": "S7",
+   "claim": "Commercial electrochemical lead sensors have a limit of detection of 2 µg/l with 104.9% lead recovery compared with standard ICP-MS, in one study (Triantafyllidou et al., 2023).",
+   "quote": "Triantafyllidou et al. (2023) found commercially available electrochemical systems had a limit of detection of 2 µ g l −1 and lead recovery of 104.9% when comparing to the standard ICP-MS measurement.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Commercially available electrochemical systems compared with ICP-MS in the cited study"
+  },
+  {
+   "id": "F62",
+   "source": "S7",
+   "claim": "Bismuth-coated electrodes have reached lead detection limits of 0.2 µg/l.",
+   "quote": "Limits of detection have dropped to 0.2 µ g l −1 for bismuth-coated electrodes.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Laboratory electrochemical lead detection with bismuth-coated electrodes"
+  },
+  {
+   "id": "F63",
+   "source": "S7",
+   "claim": "Electrochemical lead sensors must address particulate lead, because some sample preparation ends with neutralization and can underestimate high particulate lead concentrations or report false negatives.",
+   "quote": "These sensors offer low limits of detection but sample preparation ends with neutralization so often under estimate high particulate lead concentrations or report unacceptable false negatives.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Palintest Kemio Heavy Metals and Trace2o Leadometer portable electrochemical systems"
+  },
+  {
+   "id": "F64",
+   "source": "S7",
+   "claim": "Colorimetric at-home lead test strips are easy to use and widely accessible, but they are not quantifiably accurate.",
+   "quote": "Colorimetric methods such as at-home lead test strips have been promoted as simple, easy, and cheap lead indicators and are widely accessible.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "At-home lead test strips for drinking water; the document states they are not quantifiably accurate"
+  },
+  {
+   "id": "F65",
+   "source": "S7",
+   "claim": "Dissolved and small particulate lead is colorless, tasteless, and unnoticeable at moderate concentrations in drinking water, so it cannot be detected by senses.",
+   "quote": "Dissolved and small particulate lead is colorless, tasteless, and unnoticeable at moderate concentrations in drinking water.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Moderate lead concentrations in drinking water"
+  },
+  {
+   "id": "F66",
+   "source": "S7",
+   "claim": "Over-the-counter test kits for drinking water are affordable and give rapid results, but they require user interpretation and are not always accurate.",
+   "quote": "Over-the-counter test kits are available, affordable, and provide rapid results, however, they require user interpretation and are not always accurate.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Private-side drinking water testing with over-the-counter kits"
+  },
+  {
+   "id": "F67",
+   "source": "S7",
+   "claim": "When lead concerns arise on the private drinking water line, the EPA recommends sending samples to certified laboratories and contacting the utility about service line materials.",
+   "quote": "When lead contamination concerns arise on the private drinking water line, the EPA recommends sending samples to certified laboratories and reaching out to utilities about service line materials.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Private drinking water lines in the US"
+  },
+  {
+   "id": "F68",
+   "source": "S7",
+   "claim": "Optimal corrosion control uses phosphates, carbonates, or silicates to form insoluble lead scale on plumbing, which reduces lead release into water.",
+   "quote": "Soluble lead has been controlled and is required to be controlled by phosphates, carbonates, or silicates, also known as optimal corrosion control (40 CFR 141.82). These chemicals create insoluble lead scale on plumbing to reduce lead release into the water.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "US public water systems under 40 CFR 141.82"
+  },
+  {
+   "id": "F69",
+   "source": "S7",
+   "claim": "Point-of-use (POU) filters are recommended as a temporary solution to mitigate lead particulates under the LCRI.",
+   "quote": "Point-of-use (POU) filters are recommended as a temporary solution to mitigate lead particulates under the LCRI and have been implemented to reduce lead consumption and therefore exposure at the tap.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "US, under the Lead and Copper Rule Improvements (LCRI)"
+  },
+  {
+   "id": "F70",
+   "source": "S8",
+   "claim": "Log10 reduction value (LRV) is calculated as log10 of the pathogen concentration in untreated water divided by the concentration in treated water.",
+   "quote": "LRV = log10(Cuntreated/Ctreated) where C = concentration of the pathogen in the water",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Used to express microbiological performance of household water treatment and safe storage (HWTS) methods"
+  },
+  {
+   "id": "F71",
+   "source": "S8",
+   "claim": "A 3 log10 reduction equals a 99.9% reduction in pathogens.",
+   "quote": "3 log10 reduction = 99.9% reduction",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Log10 reduction values as used for HWTS performance"
+  },
+  {
+   "id": "F72",
+   "source": "S8",
+   "claim": "Faecal contamination of drinking-water is commonly measured using E. coli or thermotolerant coliforms (TTC), reported as colony-forming units per 100 ml of water.",
+   "quote": "Numbers are reported as the number of colony-forming units (CFU) of E. coli or TTC per 100 ml of water.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Common indicator of drinking-water quality for faecal contamination"
+  },
+  {
+   "id": "F73",
+   "source": "S8",
+   "claim": "Where chlorine is used, residual chlorine in the household's drinking water is an indicator that the method is actually being used.",
+   "quote": "an effective indicator of actual use is the presence of residual chlorine in the water the household uses for drinking",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Households using chlorine disinfection"
+  },
+  {
+   "id": "F74",
+   "source": "S8",
+   "claim": "For chlorination, correct use can be defined as treating water with a sufficient chlorine dose and keeping a minimum chlorine residual for up to 24 hours after treatment.",
+   "quote": "maintaining a minimum chlorine residual for up to 24 hours after treatment",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Chlorination as defined for assessing consistent household use; the minimum residual level is not given in the document"
+  },
+  {
+   "id": "F75",
+   "source": "S8",
+   "claim": "WHO's protective target for household water treatment requires a log reduction value of at least 2 for bacteria, at least 3 for viruses, and at least 2 for protozoa.",
+   "quote": "Protective  ≥2  ≥3  ≥2  (≥ 99%)  (≥ 99.9%)  (≥ 99%)",
+   "context_quote": "Table 4.4.2.2  Health-based performance targets for household water treatment | Target  lRv for bacteria  lRv fo viruses  lRv for protozoa",
+   "kind": "data",
+   "limits": "Health-based performance targets for household water treatment (WHO 2011)"
+  },
+  {
+   "id": "F76",
+   "source": "S8",
+   "claim": "WHO's highly protective target for household water treatment requires a log reduction value of at least 4 for bacteria, at least 5 for viruses, and at least 4 for protozoa.",
+   "quote": "Highly protective  ≥4  ≥5  ≥4 (≥ 99.99%)  (≥ 99.999%)  (≥ 99.99%)",
+   "context_quote": "Table 4.4.2.2  Health-based performance targets for household water treatment | Target  lRv for bacteria  lRv fo viruses  lRv for protozoa",
+   "kind": "data",
+   "limits": "Health-based performance targets for household water treatment (WHO 2011)"
+  },
+  {
+   "id": "F77",
+   "source": "S8",
+   "claim": "Most household filters such as biosand and ceramic filters achieve only 1–2 log (90%–99%) reduction in pathogens.",
+   "quote": "Most HWTS options, such as biosand and ceramic filters, achieve lower reductions in pathogens (1–2 log or 90%–99% reduction).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Typical performance; depends on source water contamination level"
+  },
+  {
+   "id": "F78",
+   "source": "S8",
+   "claim": "Boiling's effectiveness is not affected by the chemical or physical condition of the water.",
+   "quote": "The effectiveness of boiling is not impacted by the chemical or physical condition of the water.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Boiling as a household water treatment method"
+  },
+  {
+   "id": "F79",
+   "source": "S8",
+   "claim": "Clear water does not necessarily mean it is free of pathogens and safe to drink.",
+   "quote": "clear water does not necessarily mean that it is free of pathogens and safe to drink",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Visual assessment of drinking-water"
+  },
+  {
+   "id": "F80",
+   "source": "S8",
+   "claim": "Safe storage means keeping treated water away from contamination sources and using a clean, covered container.",
+   "quote": "Safe storage means keeping treated water away from sources of contamination and using a clean and covered container.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Household storage of treated drinking-water"
+  },
+  {
+   "id": "F81",
+   "source": "S8",
+   "claim": "Treated water should be poured from the storage container rather than scooped out, and used as soon as possible, preferably on the same day.",
+   "quote": "pouring treated water from the container instead of scooping the water out of it,",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Household handling of stored treated water; the same-day guidance is stated as 'preferably on the same day'"
+  },
+  {
+   "id": "F82",
+   "source": "S8",
+   "claim": "If even 5% of the water consumed is untreated, much of the health benefit of household water treatment is lost.",
+   "quote": "In a model developed by Brown and Clasen (2012), much of the benefit was lost if even 5% of the water consumed was untreated",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Modelled result from Brown and Clasen (2012); the goal is that the target population consumes treated water exclusively"
+  },
+  {
+   "id": "F83",
+   "source": "S9",
+   "claim": "The WHO guideline value for E. coli or thermotolerant coliforms is that they are not detectable in any 100 mL sample.",
+   "quote": "Guideline value: not detectable in any 100 mL sample (see section 7.4 of the Guidelines for drinking-water quality (3)).",
+   "context_quote": "Table A4.1. E. coli (or thermotolerant coliforms) testing method comparison",
+   "kind": "data",
+   "limits": "Drinking-water testing for E. coli or thermotolerant coliforms; applies to 100 mL samples"
+  },
+  {
+   "id": "F85",
+   "source": "S9",
+   "claim": "Free chlorine residual should be maintained throughout the distribution system at a concentration of at least 0.2 mg/L at the point of delivery.",
+   "quote": "Further, a chlorine residual should be maintained throughout the distribution system, with a concentration of ≥ 0.2 mg/L at the point of delivery.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Chlorinated piped supplies, at the point of delivery to consumers"
+  },
+  {
+   "id": "F86",
+   "source": "S9",
+   "claim": "E. coli is the preferred faecal indicator organism for verifying microbial safety of drinking-water, and thermotolerant coliforms are a less reliable but acceptable alternative.",
+   "quote": "The preferred indicator organism is E. coli, although thermotolerant coliforms provide a less reliable but acceptable alternative (7).",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Verifying microbial safety of drinking-water"
+  },
+  {
+   "id": "F87",
+   "source": "S9",
+   "claim": "Turbidity, and free chlorine residual and pH if water is chlorinated, are important indicators of pathogen removal or inactivation.",
+   "quote": "These are turbidity and, if water is chlorinated, free chlorine residual and pH.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Drinking-water monitoring; free chlorine and pH apply only where water is chlorinated"
+  },
+  {
+   "id": "F88",
+   "source": "S9",
+   "claim": "A 1:10 dilution can be prepared by combining 10 mL of sample with 90 mL of sterile water.",
+   "quote": "For example, a 1 : 10 dilution can be prepared by combining 10 mL of sample with 90 mL of sterile water.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Membrane filtration E. coli testing of turbid or high-count water; footnote example"
+  },
+  {
+   "id": "F89",
+   "source": "S9",
+   "claim": "After membrane filtration of a 1:10 diluted sample, colonies counted are multiplied by the dilution factor, so 45 colonies counted equals 450 CFU/100 mL.",
+   "quote": "colonies are counted and multiplied by the dilution factor, e.g. 45 colonies counted × 10-fold dilution = 450 CFU/100 mL.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Worked example for a 10-fold dilution; result expressed as CFU/100 mL"
+  },
+  {
+   "id": "F90",
+   "source": "S9",
+   "claim": "In risk-based monitoring, once E. coli concentrations exceed the very high risk threshold of 100 CFU/100 mL, precise counting adds limited value and direct plating may be preferable.",
+   "quote": "However, in risk-based monitoring contexts, once concentrations exceed the very high risk threshold (≥100 CFU/100 mL), precise enumeration provides limited additional value.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Risk-based monitoring contexts; the source suggests direct plating methods may then be preferable"
+  },
+  {
+   "id": "F91",
+   "source": "S9",
+   "claim": "Testing water with high turbidity can clog the membrane filter in membrane filtration tests.",
+   "quote": "Additionally, testing water with high turbidity can present challenges, such as the membrane filter clogging.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Membrane filtration E. coli testing; dilution may be required for turbid water"
+  },
+  {
+   "id": "F92",
+   "source": "S9",
+   "claim": "Membrane filtration testing is vulnerable to contamination if aseptic techniques are not followed properly.",
+   "quote": "Vulnerability to contamination from improper aseptic techniques is considerable.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Membrane filtration method for E. coli testing in field settings"
+  }
+ ]
+}

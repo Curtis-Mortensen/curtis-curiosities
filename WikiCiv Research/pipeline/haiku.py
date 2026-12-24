@@ -4,16 +4,17 @@
 # It does three jobs:
 #   1. Starts one Haiku helper through the "claude" command and hands back its answer.
 #   2. Writes down how many tokens that helper used in index/token-ledger.csv.
-#   3. Refuses to start another helper once the 5 million token budget is spent.
+#   3. Refuses to start another helper once the token budget is spent (5 million for round 1, 10 million
+#      in total once round 2 was approved).
 #
 # What counts toward the budget: text sent in, text saved to the cache, and text written.
 # Re-reading cached text ("cache reads") is recorded too, but not counted, because the
-# figures the 5M plan was built from did not include it.
+# figures the plan was built from did not include it.
 import csv, json, subprocess, tempfile, threading
 from datetime import datetime, timezone
 from paths import INDEX
 
-BUDGET = 5_000_000
+BUDGET = 10_000_000
 ROOM_TO_FINISH = 150_000  # helpers already running still finish, so we stop starting new ones early
 LEDGER = INDEX / "token-ledger.csv"
 lock = threading.Lock()  # stops two helpers from writing to the ledger at the same moment

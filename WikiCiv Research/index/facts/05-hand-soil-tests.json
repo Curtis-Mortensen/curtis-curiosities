@@ -1,0 +1,931 @@
+{
+ "question": "How do I test soil pH, salt and potassium by hand?",
+ "quotes_not_found": 4,
+ "rejected_by_checker": [
+  {
+   "id": "F36",
+   "why": "The 5% and 10% reagent concentrations do not appear in the quoted or passage text, so they are unsupported."
+  },
+  {
+   "id": "F51",
+   "why": "Source limits air-drying and sieving to laboratory conditions; the claim drops that condition and generalizes."
+  },
+  {
+   "id": "F80",
+   "why": "Source says measurements could potentially have been impacted by evaporation; the claim states it affected results."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Trowel Chemical soil properties: pH strips field exercise (FAO GSDP)",
+   "link": "https://www.fao.org/fileadmin/user_upload/GSP/GSDP/Field_exercises/pH_strips_EN.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 7
+  },
+  {
+   "id": "S2",
+   "title": "Trowel Chemical soil properties: pH with LDD kit (FAO GSDP)",
+   "link": "https://www.fao.org/fileadmin/user_upload/GSP/GSDP/Field_exercises/pH_LDDkit_EN.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 8
+  },
+  {
+   "id": "S3",
+   "title": "How to measure the pH value of soil, Ghana (FAO openknowledge)",
+   "link": "https://openknowledge.fao.org/server/api/core/bitstreams/39a88276-21d2-4c70-bffc-1490a18de811/content",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 12
+  },
+  {
+   "id": "S4",
+   "title": "Soil testing methods, Global Soil Doctors Programme (FAO openknowledge)",
+   "link": "https://openknowledge.fao.org/server/api/core/bitstreams/a673cac1-636c-486b-b4c5-a39d522b659f/content",
+   "found_through": "web search",
+   "licence": "Creative Commons Attribution-NonCommercial-ShareAlike 3.0 IGO (CC BY-NC-SA 3.0 IGO)",
+   "facts_kept": 12
+  },
+  {
+   "id": "S5",
+   "title": "Soil salinity assessment: Methods and interpretation of electrical conductivity measurements (FAO)",
+   "link": "https://www.fao.org/4/x2002e/x2002e.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 10
+  },
+  {
+   "id": "S6",
+   "title": "Trowel Chemical soil properties: salinity lab exercise (FAO GSDP)",
+   "link": "https://www.fao.org/fileadmin/user_upload/GSP/GSDP/Field_exercises/New_format_EN/C03a-salinity-lab-EN.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 11
+  },
+  {
+   "id": "S7",
+   "title": "Standard operating procedure for saturated soil paste extract (FAO GLOSOLAN)",
+   "link": "https://www.fao.org/fileadmin/user_upload/GSP/GLOSOLAN/Capacity_development/SOP-Saturated_Soil_Paste_Extract_GLOSOLAN_training_final.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 13
+  },
+  {
+   "id": "S8",
+   "title": "AI enabled, mobile soil pH classification with colorimetric paper sensors for sustainable agriculture",
+   "link": "https://doi.org/10.1371/journal.pone.0317739",
+   "found_through": "OpenAlex",
+   "licence": "cc-by",
+   "facts_kept": 11
+  },
+  {
+   "id": "S9",
+   "title": "Seed-Zone Salinity and Regional Ionic Signatures Associated with Cotton Emergence Failure Under Mulched Drip Irrigation in Southern Xinjiang.",
+   "link": "https://europepmc.org/article/PMC/PMC13667022",
+   "found_through": "Europe PMC",
+   "licence": "cc by",
+   "facts_kept": 12
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "source": "S1",
+   "claim": "A soil pH below 7 is acidic, and a soil pH above 7 is alkaline.",
+   "quote": "At pH values less than 7, the soil is acidic, whereas at pH values greater than 7, the soil is alkaline.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "General soil pH classification, as stated in the document for pH scale interpretation"
+  },
+  {
+   "id": "F2",
+   "source": "S1",
+   "claim": "A soil pH ranging from 5.5 to 7 is rated GOOD for crops, with the evaluation depending on the specific crop requirements.",
+   "quote": "pH ranging from 5.5 to 7.",
+   "context_quote": "EVALUATION EXAMPLES (depending on the specific crop requirements) | POOR | MODERATE | GOOD",
+   "kind": "data",
+   "limits": "Evaluation example for the pH strip field test; the document says it depends on specific crop requirements"
+  },
+  {
+   "id": "F3",
+   "source": "S1",
+   "claim": "Collect a dried soil sample, clean out roots and vegetation debris with a spatula, and place the soil in the palette.",
+   "quote": "the spatula, clean it from roots and vegetation debris and place it in the drawing palette.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Field pH test using indicator strips, step 1 of the procedure; the sample must be dried"
+  },
+  {
+   "id": "F4",
+   "source": "S1",
+   "claim": "Add the same volume of water as soil to the sample, then stir the solution.",
+   "quote": "Add the same volume of water as",
+   "context_quote": "PROCEDURE, step 2 (water added using the squeezable bottle)",
+   "kind": "instructions",
+   "limits": "Field pH test using indicator strips, step 2 of the procedure"
+  },
+  {
+   "id": "F5",
+   "source": "S1",
+   "claim": "Dip a tip of the paper strip into the soil solution, then compare the resulting colour with the scale on the colour chart to estimate pH.",
+   "quote": "soil solution and compare the resulting color with the scale shown on the color chart.",
+   "context_quote": "PROCEDURE, step 3",
+   "kind": "test method",
+   "limits": "Field pH test using indicator strips; gives an estimate of soil pH"
+  },
+  {
+   "id": "F6",
+   "source": "S1",
+   "claim": "The pH strip method is quick and easy to use in the field, and different soil types can be compared in a short time.",
+   "quote": "Quick and easy to determine in the field. Different soil types can be",
+   "context_quote": "ADVANTAGES OF THE METHOD",
+   "kind": "data",
+   "limits": "PH indicator strip method in the field"
+  },
+  {
+   "id": "F7",
+   "source": "S1",
+   "claim": "The pH strip method gives approximate results and is not suitable if an exact pH value is needed.",
+   "quote": "Approximated results. Not suitable if exact pH value is needed",
+   "context_quote": "LIMITATIONS OF THE METHOD",
+   "kind": "hazard",
+   "limits": "PH indicator strip method; use a more precise method when an exact pH is required"
+  },
+  {
+   "id": "F8",
+   "source": "S2",
+   "claim": "A soil with pH less than 7 is acidic, and a soil with pH greater than 7 is alkaline.",
+   "quote": "At pH values less than 7, the soil is acidic, whereas at pH values greater than 7, the soil is alkaline.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Applies to the pH scale as described in this document, using the universal colorimetric indicator kit."
+  },
+  {
+   "id": "F9",
+   "source": "S2",
+   "claim": "In the evaluation examples, a soil with pH ranging from 5.5 to 7 is rated GOOD and is neutral.",
+   "quote": "pH ranging from 5.5 to 7.",
+   "context_quote": "EVALUATION EXAMPLES (depending on the specific crop requirements) | POOR | MODERATE | GOOD",
+   "kind": "data",
+   "limits": "Depends on specific crop requirements, as stated in the document."
+  },
+  {
+   "id": "F10",
+   "source": "S2",
+   "claim": "Step 1: collect one or more soil samples and place them into the test plate, filling only half of each spot with soil.",
+   "quote": "Place the samples into the test plate, make sure to fill only half of each spot with soil.",
+   "context_quote": "PROCEDURE",
+   "kind": "instructions",
+   "limits": "Uses the universal colorimetric indicator pH kit described in the document."
+  },
+  {
+   "id": "F11",
+   "source": "S2",
+   "claim": "Step 2: add a few drops of mixed indicator to the soil samples until saturation.",
+   "quote": "Add a few drops of mixed indicator on soil samples until saturation.",
+   "context_quote": "PROCEDURE",
+   "kind": "instructions",
+   "limits": "Uses the mixed indicator solution supplied with the pH kit."
+  },
+  {
+   "id": "F12",
+   "source": "S2",
+   "claim": "Step 3: mix the soil and indicator thoroughly with a spatula, and add more indicator if needed.",
+   "quote": "Mix soil and indicator thoroughly with the spatula. Add more indicator if needed.",
+   "context_quote": "PROCEDURE",
+   "kind": "instructions",
+   "limits": "Uses the spatula included with the pH kit."
+  },
+  {
+   "id": "F13",
+   "source": "S2",
+   "claim": "Step 4: sprinkle the white powder on the soil samples and wait a few minutes for the color to develop.",
+   "quote": "Sprinkle the powder on soil samples and wait few minutes for the color to develop.",
+   "context_quote": "PROCEDURE",
+   "kind": "instructions",
+   "limits": "Uses the white powder supplied with the pH kit."
+  },
+  {
+   "id": "F14",
+   "source": "S2",
+   "claim": "Step 5: compare the resulting color with the pH reading chart, choose the closest match within 3 minutes, and read the corresponding pH value.",
+   "quote": "Compare the resulting color with the pH reading chart provided. Choose the closest match possible within 3 minutes and read the corresponding pH value.",
+   "context_quote": "PROCEDURE",
+   "kind": "instructions",
+   "limits": "Requires the pH reading chart provided with the kit; the match should be made within 3 minutes."
+  },
+  {
+   "id": "F15",
+   "source": "S2",
+   "claim": "The colorimetric pH method is easy to use, needs no specific knowledge, is quite accurate, and lets different soil types be compared in a short time.",
+   "quote": "Easy to determine, no specific knowledge required. Quite accurate.",
+   "context_quote": "ADVANTAGES OF THE METHOD",
+   "kind": "test method",
+   "limits": "Universal colorimetric indicator pH kit method described in the document."
+  },
+  {
+   "id": "F16",
+   "source": "S3",
+   "claim": "A pH indicator kit with a pH scale is needed to measure soil pH, along with water, a container and a wooden stick to stir.",
+   "quote": "A pH indicator kit with a pH scale is needed",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Measuring soil pH by hand, Ghana (TECA practice 8241, 2015)"
+  },
+  {
+   "id": "F17",
+   "source": "S3",
+   "claim": "Most of the soils in west Africa are too acidic.",
+   "quote": "Most of soils in west Africa are too acidic.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "West Africa, general soil conditions"
+  },
+  {
+   "id": "F18",
+   "source": "S3",
+   "claim": "Most crops grow well in soils with a pH between 5.5 and 6.5.",
+   "quote": "between 5.5 and 6.5. However, most soils",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Crops generally; reference range for soil pH"
+  },
+  {
+   "id": "F19",
+   "source": "S3",
+   "claim": "Most soils used for agriculture in southern Ghana typically have a pH of 4.5 to 5 and are usually too acidic.",
+   "quote": "4.5 to 5. They are usually too acidic and limit",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Southern Ghana agricultural soils"
+  },
+  {
+   "id": "F20",
+   "source": "S3",
+   "claim": "Take a soil sample for pH testing by using a spade to remove the first few centimetres of soil, then digging a hole and collecting the sample in a container.",
+   "quote": "Use a spade to remove the first few",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Field soil sampling before pH testing"
+  },
+  {
+   "id": "F21",
+   "source": "S3",
+   "claim": "For perennial crops such as mangos or oranges, the soil sample hole should be 0 to 30 cm deep or more.",
+   "quote": "soil should be 0 to 30 cm",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Perennial crops such as mangos or oranges"
+  },
+  {
+   "id": "F22",
+   "source": "S3",
+   "claim": "Mix the soil samples taken from several spots together before taking the sample for analysis.",
+   "quote": "4. Mix the different samples together and",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Field soil sampling; several spots on the field"
+  },
+  {
+   "id": "F23",
+   "source": "S3",
+   "claim": "To test soil pH by hand, mix one part soil with two parts water and stir the mixture for 30 minutes.",
+   "quote": "2. Stir the mixture for 30 min.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Hand pH test using a pH indicator kit; soil-to-water ratio of one to two"
+  },
+  {
+   "id": "F24",
+   "source": "S3",
+   "claim": "After stirring, let the soil mixture settle for two hours before testing.",
+   "quote": "3. Allow the soil mixture to settle for two",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Hand pH test using a pH indicator kit"
+  },
+  {
+   "id": "F25",
+   "source": "S3",
+   "claim": "Dip one stick from the pH indicator kit into the settled mixture for a few seconds, then compare its colour with the pH scale to read the soil pH.",
+   "quote": "5. Compare the colour on your stick with the",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Hand pH test using a pH indicator kit with a pH scale"
+  },
+  {
+   "id": "F26",
+   "source": "S3",
+   "claim": "To raise soil pH by one unit, about ten bags of lime per acre are needed.",
+   "quote": "About ten bags of lime per acre are needed",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Acidic soils; lime application per acre"
+  },
+  {
+   "id": "F27",
+   "source": "S3",
+   "claim": "Lime for correcting acidic soil should be applied so that it raises soil pH by one unit.",
+   "quote": "to increase the pH value by one unit.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Acidic soils treated with lime"
+  },
+  {
+   "id": "F28",
+   "source": "S4",
+   "claim": "A pH meter method uses about 20 g of air-dried soil (or one teaspoon) shaken with 40 ml of water for one minute, then left to settle for 20 to 30 minutes before reading.",
+   "quote": "Place a table tea-spoon full of air dried soil (if the measuring scale is present – measure a 20 g sample of soil) into the water bottle",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Soil pH, Method 1 soil pH meter method, air-dried soil; requires a pH meter with pH 4 and 7 calibration solutions"
+  },
+  {
+   "id": "F29",
+   "source": "S4",
+   "claim": "For the pH meter method, add 40 ml of water to the soil, shake vigorously by hand for a minute, and wait 20 to 30 minutes for the solution to settle.",
+   "quote": "Add 40 ml of water (deionized if possible) With the bottle cap on, shake the soil solution vigorously by hand for a minute Wait 20 to 30 minutes for the solution to settle",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Soil pH meter method (active soil pH)"
+  },
+  {
+   "id": "F30",
+   "source": "S4",
+   "claim": "A universal pH indicator method: add 2-3 drops of universal indicator to a half-full teaspoon of soil in a 50 ml bottle, then match the resulting colour (blue to orange) to a pH colour card.",
+   "quote": "Pour 2-3 drops of universal indicator solution into the soil. When the indicator is fully mixed with the soil, it will give off a certain color (ranging from blue to orange)",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Soil pH, Method 2 colour cards; estimate only, not exact pH; universal indicator solution can be hard to find and is expensive"
+  },
+  {
+   "id": "F31",
+   "source": "S4",
+   "claim": "A pH test strip method mixes 2 to 3 teaspoons of soil with around 500 mL of water, shakes for 3 to 5 minutes, lets it settle, then inserts indicator paper into the solution and compares its colour.",
+   "quote": "A certain quantity of soil (2 – 3 teaspoons) is mixed with around 500mL of water (deionized if possible)and then shaken vigorously by hand for 3 to 5 minutes.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Soil pH, Method 3 pH test strip"
+  },
+  {
+   "id": "F32",
+   "source": "S4",
+   "claim": "A simple vinegar and baking soda test can indicate whether soil is acidic or alkaline: fizzing or foaming with baking soda suggests acidic soil, and with vinegar suggests alkaline soil.",
+   "quote": "If after stirring, the soil gives off fizzing sounds, forms bubbles or foams, then that soil is acidic",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Soil pH, Method 4; qualitative only, gives no exact pH value and results should be validated with more accurate methods"
+  },
+  {
+   "id": "F33",
+   "source": "S4",
+   "claim": "The vinegar and baking soda test is fast and easy and can be done by anyone without technical soil knowledge or special equipment, but it does not give exact pH values.",
+   "quote": "This method is fast, easy and could be performed by any person without any technical knowledge of soils or specific equipment",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Soil pH, Method 4 vinegar and baking soda test"
+  },
+  {
+   "id": "F34",
+   "source": "S4",
+   "claim": "For the 1:1 ratio salinity method, add the same amount of water as soil (for example 10 mL of water to 10 g of soil), mix, let settle about 20 minutes, then measure electrical conductivity.",
+   "quote": "Obtain a soil sample and add the same ratio of water to the sample. For example, 10mL of water are added to 10g of soil.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Soil salinity, Method 3 1:1 ratio method; requires an electrical conductivity meter"
+  },
+  {
+   "id": "F35",
+   "source": "S4",
+   "claim": "Electrical conductivity readings should be taken at 25 °C and expressed in dS/m, and a 0.01 N KCl solution should read 1.413 dS/m at 25 °C to check the meter.",
+   "quote": "The temperature should be 25 °C, and the result expressed in dS/m. If the measurement is done at another temperature, it should be corrected.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Soil salinity, Method 1 electrical conductivity; requires a conductivity meter"
+  },
+  {
+   "id": "F37",
+   "source": "S4",
+   "claim": "Visual signs of soil salinity in the field include patchy crop growth, bare soil, salt crystals on the surface, and light grey or white colours on the soil surface.",
+   "quote": "Patchy crop growth Bare soil Salt crystals on the soil surface Puffy dry soils",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Soil salinity, Method 5 field symptoms; no materials needed but not very accurate and may be too late when visible"
+  },
+  {
+   "id": "F38",
+   "source": "S4",
+   "claim": "The document does not give a field method for measuring potassium (K) by hand; it states that NPK nutrient content methods are found in the soil testing kit.",
+   "quote": "The methods and instructions for measuring soil nutrient content (NPK) can be found in the soil testing kit.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Soil nutrients NPK; refers to the separate Soil Testing Kit, not described in this document"
+  },
+  {
+   "id": "F39",
+   "source": "S4",
+   "claim": "Potassium chloride is added in the pH meter method to measure active acidity, and the document notes this gives a lower pH than water alone.",
+   "quote": "IT IS DETERMINED BY ADDING A KNOWN AMOUNT OF POTASSIUM CHLORIDE INTO THE SOIL SOLUTION AFTER ADDING WATER. THIS PH MEASURE SHOULD BE LOWER THAN THE ONE MEASURED ONLY USING WATER.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Soil pH, note under pH meter method; the document does not give a potassium test procedure"
+  },
+  {
+   "id": "F40",
+   "source": "S5",
+   "claim": "Salinity is customarily assessed as the electrical conductivity of the extract of a saturated soil-paste sample, called ECe.",
+   "quote": "of the electrical conductivity of the extract of a saturated soil-paste sample (ECe;",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Laboratory definition of soil salinity; the document's customary basis for salinity assessment."
+  },
+  {
+   "id": "F41",
+   "source": "S5",
+   "claim": "ECp (electrical conductivity of a saturated soil-paste) can be measured in the laboratory or in the field using simple and inexpensive equipment.",
+   "quote": "ECp can be measured either in the laboratory or in the field using simple and inexpensive equipment.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Soil salinity by saturated paste; equipment described in the document is not specified in this sentence."
+  },
+  {
+   "id": "F42",
+   "source": "S5",
+   "claim": "Using a saturated-paste method avoids collecting extracts and is faster and more field-practical than conventional extraction procedures.",
+   "quote": "The method is faster and more field-practical than the conventional extraction procedures.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Saturated soil-paste method for soil salinity; the paste method still requires making saturated soil pastes from soil samples."
+  },
+  {
+   "id": "F43",
+   "source": "S5",
+   "claim": "Conventional saturation-percentage methods involve oven-drying for 24 hours.",
+   "quote": "conventional methods (the latter involves oven-drying for 24 hours)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Conventional laboratory measurement of ECe and SP, as compared with the paste-weight method."
+  },
+  {
+   "id": "F44",
+   "source": "S5",
+   "claim": "For the saturated-paste calculation, the average particle density of mineral soils is assumed to be 2.65 g/cm3 and the density of saturated soil-paste extracts is assumed to be 1.00.",
+   "quote": "Assuming the average particle density (ρs) of mineral soils to be 2.65 g/cm3 and the density of saturated soil-paste extracts (ρw) to be 1.00",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Mineral soils; default assumptions used in the document's saturated-paste equations."
+  },
+  {
+   "id": "F45",
+   "source": "S5",
+   "claim": "Temperature correction: EC25 is obtained by multiplying the EC measured at temperature t (ECt) by a temperature factor ft.",
+   "quote": "where ECt is the EC at the measured temperature t.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Referencing conductivity readings to 25 °C; the factor ft is taken from the document's temperature relations."
+  },
+  {
+   "id": "F46",
+   "source": "S5",
+   "claim": "Total cation or anion concentration in mmol charge/L is approximately 10 times EC25 (in dS/m).",
+   "quote": "concentration, mmoles charge/litre ≅10 x EC25, in dS/m",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Approximate relation for soil extracts and water samples; the document notes it is only approximate."
+  },
+  {
+   "id": "F47",
+   "source": "S5",
+   "claim": "Total dissolved solids in mg/L are approximately 640 times EC25 (in dS/m).",
+   "quote": "total dissolved solids, mg/litre ≅ 640 x EC25, in dS/m",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Approximate relation for soil extracts and water samples; the document notes it is only approximate."
+  },
+  {
+   "id": "F48",
+   "source": "S5",
+   "claim": "Estimating soil water EC from ECe and the ratio of water contents will usually give excessively high values.",
+   "quote": "ECe and the ratio of their water contents will usually be excessively high.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Estimates of soil-water EC from saturation-extract EC; salts in the extract may not be present under field conditions."
+  },
+  {
+   "id": "F49",
+   "source": "S5",
+   "claim": "Measuring the concentration of a particular solute requires a soil or soil-water sample to be analysed in the laboratory, which takes more time, expense and effort than field instrument methods.",
+   "quote": "then either a sample of soil, or of the soil water, is required to be",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Applies when a specific solute or ion concentration is needed, not to total salinity measured by EC."
+  },
+  {
+   "id": "F50",
+   "source": "S6",
+   "claim": "To check a conductivity meter, rinse the cell, place it in about 75 mL of KCl solution in a 100 mL beaker, and the meter should read 1.413 dS/m.",
+   "quote": "Check the accuracy of the EC meter, which should give a reading of 1.413",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Instrument check of the EC meter using KCl solution (0.01 N), before soil testing; if the reading is wrong, calibrate per the instrument instructions"
+  },
+  {
+   "id": "F52",
+   "source": "S6",
+   "claim": "For the 1:1 salinity test, add an equal mass-to-volume ratio of water: for example, 50 mL of water to 50 g of soil.",
+   "quote": "For example, 50 mL of water are added to 50 g of soil.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "1:1 soil EC method; the document's example uses 50 mL water with 50 g soil"
+  },
+  {
+   "id": "F53",
+   "source": "S6",
+   "claim": "Mix the soil with water thoroughly, then let it settle for around 20 minutes before measuring.",
+   "quote": "Thoroughly mix the soil sample with water and let it settle for around 20 minutes.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "1:1 soil EC method"
+  },
+  {
+   "id": "F54",
+   "source": "S6",
+   "claim": "Take the EC reading from the clear solution above the settled precipitate.",
+   "quote": "Measure the electrical conductivity in the solution above the precipitate",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "1:1 soil EC method, after settling"
+  },
+  {
+   "id": "F55",
+   "source": "S6",
+   "claim": "For sandy soil, saturated paste EC (ECe) equals the 1:1 EC reading multiplied by 2.42.",
+   "quote": "In sandy soil: ECe = EC1:1 x 2.42",
+   "context_quote": "Recalculate your measurement (EC1:1) to saturated paste solution (ECe): conversion factors by soil texture",
+   "kind": "data",
+   "limits": "Sandy soil only; EC in dS/m"
+  },
+  {
+   "id": "F56",
+   "source": "S6",
+   "claim": "For loamy soil, saturated paste EC (ECe) equals the 1:1 EC reading multiplied by 2.06.",
+   "quote": "In loamy soil: ECe = EC1:1 x 2.06",
+   "context_quote": "Recalculate your measurement (EC1:1) to saturated paste solution (ECe): conversion factors by soil texture",
+   "kind": "data",
+   "limits": "Loamy soil only; EC in dS/m"
+  },
+  {
+   "id": "F57",
+   "source": "S6",
+   "claim": "For clay soil, saturated paste EC (ECe) equals the 1:1 EC reading multiplied by 1.96.",
+   "quote": "In clay soil: ECe = EC1:1 x 1.96",
+   "context_quote": "Recalculate your measurement (EC1:1) to saturated paste solution (ECe): conversion factors by soil texture",
+   "kind": "data",
+   "limits": "Clay soil only; EC in dS/m"
+  },
+  {
+   "id": "F58",
+   "source": "S6",
+   "claim": "If soil texture is unknown, saturated paste EC (ECe) equals the 1:1 EC reading multiplied by 2.11.",
+   "quote": "If no information about soil texture is available: ECe = EC1:1 x 2.11",
+   "context_quote": "Recalculate your measurement (EC1:1) to saturated paste solution (ECe): conversion factors by soil texture",
+   "kind": "data",
+   "limits": "Used only when soil texture is not known; EC in dS/m"
+  },
+  {
+   "id": "F59",
+   "source": "S6",
+   "claim": "The 1:1 EC method is cheap, so it can be used on many samples to compare areas within one field.",
+   "quote": "This method is cheap and",
+   "context_quote": "ADVANTAGES OF THE METHOD",
+   "kind": "data",
+   "limits": "Soil salinity testing by the EC 1:1 method"
+  },
+  {
+   "id": "F60",
+   "source": "S6",
+   "claim": "The EC method needs an electrical conductivity meter calibrated with a standard salt solution, and it cannot be carried out in the field.",
+   "quote": "Cannot be carried on in the field.",
+   "context_quote": "LIMITATIONS OF THE METHOD",
+   "kind": "instructions",
+   "limits": "EC 1:1 salinity method; requires lab equipment and calibration"
+  },
+  {
+   "id": "F61",
+   "source": "S7",
+   "claim": "Soil salinity is generally defined as a condition where the electrical conductivity of the saturated soil paste extract (ECe) in the root zone exceeds 4 dS/m at 25 °C.",
+   "quote": "generally defined as one in which the electrical conductivity (EC) of saturate soil paste extract (ECe) in the root zone exceeds 4 dS m-1 at 25 oC",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Root zone of soil; ECe measured on saturated paste extract at 25 °C"
+  },
+  {
+   "id": "F62",
+   "source": "S7",
+   "claim": "Weigh 200 g of soil into a 500 ml beaker or ceramic dish, then weigh the container plus its contents.",
+   "quote": "Weigh 200 g of soil into 500 ml beakers/ceramic dishes.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Standard saturated paste preparation; sample weight may vary with soil texture, and about 400 g is suggested for high-clay soils"
+  },
+  {
+   "id": "F63",
+   "source": "S7",
+   "claim": "Add distilled water slowly while stirring and mixing with a spatula until a saturated paste is reached.",
+   "quote": "Slowly add distilled water while stirring and mixing with spatula until saturated paste is achieved.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Saturated soil paste preparation; more water needed for clay-rich soils"
+  },
+  {
+   "id": "F64",
+   "source": "S7",
+   "claim": "A soil paste is saturated when it glistens, flows slightly when the container is tipped, and slides freely and cleanly from the spatula, unless the soil has high clay content.",
+   "quote": "The soil paste glistens as it reflects light, flows slightly when container is tipped, and slides freely and cleanly from spatula unless the soil has a high clay content.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Visual and tactile saturation check; criteria change for high-clay soils"
+  },
+  {
+   "id": "F65",
+   "source": "S7",
+   "claim": "Let the paste stand for 1 to 2 hours, recheck the saturation criteria, and add more water or soil if needed; the paste may stand up to 24 hours.",
+   "quote": "Allow paste to stand for 1 to 2 hrs and then recheck criteria for saturation. If necessary, add more water or soil.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Saturated soil paste; the whole method should not exceed 24 hours of standing"
+  },
+  {
+   "id": "F66",
+   "source": "S7",
+   "claim": "Saturation percentage is calculated as the weight of water added (g) divided by the weight of soil (g), multiplied by 100.",
+   "quote": "SP = (weight of water added (gr)/ weight of soil (gr))*100",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Assumes 1 g of water equals 1 ml; applies to saturated paste method"
+  },
+  {
+   "id": "F67",
+   "source": "S7",
+   "claim": "Set the mechanical extractor to a 1-hour extraction time, start it, then move the syringe contents into a test tube for analysis.",
+   "quote": "Set extractor to 1-hour extraction time and start extractor.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Vacuum or mechanical extraction of saturated paste extract"
+  },
+  {
+   "id": "F68",
+   "source": "S7",
+   "claim": "Distilled or deionised water used for the paste should have an EC below 0.001 dS/m.",
+   "quote": "Deionized water/distilled water, it should have an EC < 0.001 dS m-1",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Water used for preparing saturated paste and wetting filter paper"
+  },
+  {
+   "id": "F69",
+   "source": "S7",
+   "claim": "The extract is used to measure EC and major ions, including K+, Na+, Ca2+, Mg2+, Cl- and others.",
+   "quote": "Na+, Ca2+, Mg2+, K+, Cl-, SO42- , HCO3-, CO32- , NO3-, etc.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Ions measured in saturated paste extract; the document gives no method for determining K+ in other forms"
+  },
+  {
+   "id": "F70",
+   "source": "S7",
+   "claim": "Electrical conductivity increases by about 1.9 % per degree Celsius, so EC readings are standardised to a reference temperature of 25 °C.",
+   "quote": "Electrical conductivity increases at approximately 1.9 % per degree centigrade increase in temperature",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Conductivity meter readings; commonly used reference temperature is 25 °C"
+  },
+  {
+   "id": "F71",
+   "source": "S7",
+   "claim": "Wear gloves and a lab coat during this analysis, because soil from polluted areas or fields irrigated with grey or sewage water may cause infection through skin contact.",
+   "quote": "Therefor, gloves and lab coats must be worn when performing this analysis.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Soil handling; higher risk for soils from polluted areas or irrigated with grey or sewage water"
+  },
+  {
+   "id": "F72",
+   "source": "S7",
+   "claim": "Common error: adding too much water so the paste is over-saturated.",
+   "quote": "Adding plenty of water (over saturated)",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Saturated paste preparation in the lab"
+  },
+  {
+   "id": "F73",
+   "source": "S7",
+   "claim": "Air-dry, grind and sieve soil samples to pass through a 2 mm sieve before preparing the paste.",
+   "quote": "Soil samples are air-dried, ground and homogenized to pass through a 2 mm sieve.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Sample preparation before saturated paste method"
+  },
+  {
+   "id": "F74",
+   "source": "S8",
+   "claim": "For a soil sample, the field method inserts a soil probe about 20 cm deep into the ground to extract the sample.",
+   "quote": "we have inserted a soil probe about 20 cm deep into the ground for extracting a soil sample",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Soil pH sampling in the field, as used in this study (soybean farm, Brazil)"
+  },
+  {
+   "id": "F75",
+   "source": "S8",
+   "claim": "The soil is sieved through a 2 mm mesh sieve before extraction.",
+   "quote": "sieving the soil sample through a 2mm mesh sieve",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Soil pH extract preparation for the study's protocol"
+  },
+  {
+   "id": "F76",
+   "source": "S8",
+   "claim": "The sieved soil is mixed with 0.01 M CaCl2 solution in a 1:2.5 ratio in a capped vial.",
+   "quote": "mixing the result with 0.01M CaCl 2 solution in a 1:2.5 ratio in a vial with a cap",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Soil pH extraction protocol used in calibration and field testing"
+  },
+  {
+   "id": "F77",
+   "source": "S8",
+   "claim": "The soil and CaCl2 mixture is shaken for 60 seconds and then left to settle for 20 minutes.",
+   "quote": "shaking it for 60 seconds and letting it settle for 20 minutes",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Soil pH extraction protocol used in calibration and field testing"
+  },
+  {
+   "id": "F78",
+   "source": "S8",
+   "claim": "The test starts by pipetting 15 μL of the soil extract supernatant onto each test spot and waiting 5 minutes.",
+   "quote": "The test protocol starts with pipetting 15 μ L of soil extract supernatant onto each test spot and waiting for 5 min.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Paper-based colorimetric soil pH sensor, as used in this study"
+  },
+  {
+   "id": "F79",
+   "source": "S8",
+   "claim": "Soil pH is classed as low below 3.9, medium between 3.9 and 6.3, and high above 6.3.",
+   "quote": "A “low pH” class for values below 3.9, a “high pH” class for values above 6.3, and a “medium pH” class for the values in between.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Three-class scheme based on the operating range of the colorimetric indicators (BCG and BCP) in this study; the document's own field table uses pH 3–3.9, 4.0–6.3 and 6.4–9"
+  },
+  {
+   "id": "F81",
+   "source": "S8",
+   "claim": "Reference soil pH in the study was measured with a commercially available potentiometric pH meter (Simpla 140, AKSO).",
+   "quote": "we have measured the pH of each soil extract using a commercially available, potentiometric pH meter (Simpla 140, AKSO)",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Reference method used to check the paper sensor results; requires a pH meter rather than a hand test"
+  },
+  {
+   "id": "F82",
+   "source": "S8",
+   "claim": "The mobile system correctly classified soil pH in 97% of test cases in the field study.",
+   "quote": "The mobile system has correctly classified soil pH in 97% of test cases",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Smartphone-assisted system at a 9-hectare soybean test site; accuracy reported after excluding tests compromised by weather, so not a hand-only result"
+  },
+  {
+   "id": "F83",
+   "source": "S8",
+   "claim": "The mobile system is capable of detecting pH values in the range of 3 to 9.",
+   "quote": "While the mobile system is capable of detecting pH-values in the range of 3–9",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Colorimetric indicator system described in the study; soil of the test site averaged about pH 6"
+  },
+  {
+   "id": "F84",
+   "source": "S8",
+   "claim": "Calibration used 14 reference soil samples with pH values from 3.4 to 6.9, measured under laboratory conditions.",
+   "quote": "the calibration dataset contains images of paper sensors tested with liquid soil extract obtained with 14 reference soil samples with pH-values ranging from 3.4 to 6.9",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Calibration dataset for the paper-sensor pH classifier in this study"
+  },
+  {
+   "id": "F85",
+   "source": "S9",
+   "claim": "Soil pH was measured in a 1:2.5 soil-to-water suspension in the study's laboratory.",
+   "quote": "Soil pH was measured in a 1:2.5 soil-to-water suspension.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Laboratory analysis at the Xinjiang Academy of Agricultural Sciences testing laboratory; soils from southern Xinjiang cotton fields; not a field kit procedure."
+  },
+  {
+   "id": "F86",
+   "source": "S9",
+   "claim": "Electrical conductivity was measured in a 1:5 soil-to-water extract and reported as EC 1:5 in mS cm −1.",
+   "quote": "Electrical conductivity was measured in a 1:5 soil-to-water extract and is reported throughout as EC 1:5 (mS cm −1 )",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Standardized laboratory extract for comparative soil characterization in this survey; no conversion to saturated-paste ECe was used."
+  },
+  {
+   "id": "F87",
+   "source": "S9",
+   "claim": "Total water-soluble salts were determined gravimetrically by evaporating a filtered 1:5 extract.",
+   "quote": "Total water-soluble salts were determined gravimetrically after evaporation of a filtered 1:5 extract.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Laboratory method used in this study; reported in g kg −1 of oven-dry soil."
+  },
+  {
+   "id": "F88",
+   "source": "S9",
+   "claim": "Chloride in the 1:5 extract was determined by silver nitrate titration using the Mohr method.",
+   "quote": "Cl − by AgNO 3 titration (Mohr method)",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Laboratory titration on 1:5 extract in this study; not described as a field test."
+  },
+  {
+   "id": "F89",
+   "source": "S9",
+   "claim": "Sodium and potassium in the 1:5 extract were determined by flame photometry.",
+   "quote": "Ca 2+ and Mg 2+ by EDTA complexometric titration; and Na + and K + by flame photometry.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Laboratory instrument method on 1:5 extract; the document does not report potassium values or give a hand-test procedure for K."
+  },
+  {
+   "id": "F90",
+   "source": "S9",
+   "claim": "Soil samples were air-dried in the shade, gently crushed, and passed through a 2-mm sieve before analysis.",
+   "quote": "Samples were air-dried in the shade, gently crushed, passed through a 2-mm nylon sieve, and stored in sealed polyethylene bags until analysis.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Sample preparation for the survey soils; stored in sealed polyethylene bags until analysis."
+  },
+  {
+   "id": "F91",
+   "source": "S9",
+   "claim": "Samples were taken as a composite of the 0–10 cm soil layer, pooled from adjacent seed holes within each microsite.",
+   "quote": "Because the samples represented a composite 0–10 cm interval, they inherently averaged vertical heterogeneity",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Sampling of seed-zone microsites in commercial cotton fields after emergence status was apparent."
+  },
+  {
+   "id": "F92",
+   "source": "S9",
+   "claim": "Total salt classes were non-saline below 3 g kg −1, slightly saline 3–6 g kg −1, moderately saline 6–10 g kg −1, severely saline 10–20 g kg −1, and extremely saline above 20 g kg −1.",
+   "quote": "non-saline (<3 g kg −1 ), slightly saline (3–6 g kg −1 ), moderately saline (6–10 g kg −1 ), severely saline (10–20 g kg −1 ), or extremely saline (>20 g kg −1 )",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Classes follow Chinese soil survey conventions as cited by the authors; applied to total water-soluble salt in g kg −1 soil."
+  },
+  {
+   "id": "F93",
+   "source": "S9",
+   "claim": "For pH classes, pH was grouped as below 8.0, 8.0 to 8.5, and above 8.5.",
+   "quote": "pH was grouped as <8.0, 8.0–8.5, and >8.5",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Categories used only to summarize paired shifts in this survey, not as mechanistic thresholds for cotton emergence."
+  },
+  {
+   "id": "F94",
+   "source": "S9",
+   "claim": "The EC 1:5 result is a standardized comparison measure and should not be read as direct in situ soil-solution salinity.",
+   "quote": "EC 1:5 was used as a standardized comparative soil-characterization measure and should not be interpreted as a direct measurement of in situ soil-solution salinity",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Interpretation caveat for the 1:5 extract method in this study."
+  },
+  {
+   "id": "F95",
+   "source": "S9",
+   "claim": "EC 1:5 values should not be directly substituted into crop salt-tolerance functions based on saturated-paste ECe.",
+   "quote": "the EC 1:5 values reported here should not be directly substituted into crop salt-tolerance functions based on saturated-paste ECe",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Because the two extraction methods differ in soil-to-water ratio and ionic composition."
+  },
+  {
+   "id": "F96",
+   "source": "S9",
+   "claim": "The exploratory EC 1:5 cut-points were 2.51 mS cm −1 for Kashgar and 1.17 mS cm −1 for Aksu, and they require external validation before field use.",
+   "quote": "Exploratory in-sample EC 1:5 diagnostic cut-points were 2.51 mS cm −1 for Kashgar and 1.17 mS cm −1 for Aksu.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Derived from a single-year, contrast-selected dataset in southern Xinjiang; not validated externally and not physiological thresholds."
+  }
+ ]
+}
