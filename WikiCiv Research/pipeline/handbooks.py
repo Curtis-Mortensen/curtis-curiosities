@@ -37,6 +37,11 @@ def manuals_for(topic):
 def name_of(address):
     return re.sub(r"\W+", "-", address)[-110:] + ".txt"
 
+def text_address(page):
+    """Where the plain text of a book sits, for the two libraries our series lists come from."""
+    item = page.split("/")[-1]
+    return f"https://www.gutenberg.org/cache/epub/{item}/pg{item}.txt" if "gutenberg" in page else f"https://archive.org/download/{item}/{item}_djvu.txt"
+
 def archive_text(address):
     """Most Archive books name their text file after the book. When not, ask the Archive for its real name."""
     item = address.split("/")[4]

@@ -1958,3 +1958,342 @@ time_utc,stage,job,counted_tokens,cache_reads,web_searches,list_price_usd,ok
 2026-12-24T22:03:52+00:00,extract facts,41-keeping-records-a-hundred-years/6 r2,15863,6043,0,0.0051,True
 2026-12-24T22:03:54+00:00,probe: rate,27-how-wrong-are-field-tests 0,6945,566,0,0.00234,True
 2026-12-24T22:03:55+00:00,extract facts,41-keeping-records-a-hundred-years/5 r2,18983,745,0,0.00597,True
+2026-12-24T22:03:56+00:00,check facts,41-keeping-records-a-hundred-years/6 r2,4764,550,0,0.0012,True
+2026-12-24T22:04:00+00:00,extract facts,41-keeping-records-a-hundred-years/4 r2,21164,745,0,0.00677,True
+2026-12-24T22:04:00+00:00,extract facts,39-motors-into-generators/6 r2,3333,745,0,0.00077,True
+2026-12-24T22:04:02+00:00,extract facts,39-motors-into-generators/2 r2,13892,745,0,0.00298,True
+2026-12-24T22:04:03+00:00,check facts,41-keeping-records-a-hundred-years/2 r2,11085,550,0,0.00327,True
+2026-12-24T22:04:04+00:00,check facts,41-keeping-records-a-hundred-years/3 r2,10118,550,0,0.00291,True
+2026-12-24T22:04:06+00:00,extract facts,40-roads-carts-and-fuel/2 r2,8927,745,0,0.003,True
+2026-12-24T22:04:06+00:00,check facts,41-keeping-records-a-hundred-years/5 r2,10042,550,0,0.00283,True
+2026-12-24T22:04:07+00:00,probe: rate,27-how-wrong-are-field-tests 60,6870,566,0,0.00229,True
+2026-12-24T22:04:08+00:00,check facts,41-keeping-records-a-hundred-years/4 r2,6652,550,0,0.00191,True
+2026-12-24T22:04:09+00:00,extract facts,41-keeping-records-a-hundred-years/7 r2,6198,745,0,0.00219,True
+2026-12-24T22:04:09+00:00,extract facts,40-roads-carts-and-fuel/4 r2,18828,745,0,0.00519,True
+2026-12-24T22:04:11+00:00,probe: rate,27-how-wrong-are-field-tests 120,2264,566,0,0.00065,True
+2026-12-24T22:04:14+00:00,extract facts,40-roads-carts-and-fuel/3 r2,17873,745,0,0.00543,True
+2026-12-24T22:04:14+00:00,check facts,41-keeping-records-a-hundred-years/7 r2,5650,550,0,0.00148,True
+2026-12-24T22:04:15+00:00,probe: pick,43-iron-from-ore papers,6235,523,0,0.00145,True
+2026-12-24T22:04:16+00:00,extract facts,41-keeping-records-a-hundred-years/10 r2,18641,16185,0,0.00453,True
+2026-12-24T22:04:16+00:00,check facts,40-roads-carts-and-fuel/2 r2,5931,550,0,0.00183,True
+2026-12-24T22:04:16+00:00,probe: pick,30-working-horses papers,6624,523,0,0.0016,True
+2026-12-24T22:04:17+00:00,extract facts,40-roads-carts-and-fuel/5 r2,12859,745,0,0.00464,True
+2026-12-24T22:04:17+00:00,check facts,40-roads-carts-and-fuel/4 r2,6788,550,0,0.00189,True
+2026-12-24T22:04:18+00:00,extract facts,39-motors-into-generators/3 r2,17486,745,0,0.00508,True
+2026-12-24T22:04:18+00:00,check facts,41-keeping-records-a-hundred-years/10 r2,2587,550,0,0.00064,True
+2026-12-24T22:04:18+00:00,extract facts,40-roads-carts-and-fuel/6 r2,16658,745,0,0.00562,True
+2026-12-24T22:04:23+00:00,extract facts,40-roads-carts-and-fuel/1 r2,22266,745,0,0.00719,True
+2026-12-24T22:04:24+00:00,extract facts,41-keeping-records-a-hundred-years/1 r2,28306,745,0,0.01007,True
+2026-12-24T22:04:25+00:00,extract facts,39-motors-into-generators/4 r2,15345,745,0,0.00511,True
+2026-12-24T22:04:25+00:00,extract facts,39-motors-into-generators/8 r2,19806,745,0,0.00584,True
+2026-12-24T22:04:26+00:00,extract facts,39-motors-into-generators/7 r2,13935,745,0,0.00482,True
+2026-12-24T22:04:27+00:00,extract facts,43-iron-from-ore/2 r2,14222,745,0,0.0031,True
+2026-12-24T22:04:28+00:00,check facts,40-roads-carts-and-fuel/3 r2,9853,550,0,0.00288,True
+2026-12-24T22:04:28+00:00,check facts,39-motors-into-generators/3 r2,10655,550,0,0.00283,True
+2026-12-24T22:04:29+00:00,check facts,40-roads-carts-and-fuel/5 r2,10348,550,0,0.0029,True
+2026-12-24T22:04:29+00:00,extract facts,35-when-imports-stopped/2 r2,13693,745,0,0.00282,True
+2026-12-24T22:04:29+00:00,extract facts,39-motors-into-generators/1 r2,21899,745,0,0.0067,True
+2026-12-24T22:04:30+00:00,extract facts,40-roads-carts-and-fuel/7 r2,8834,745,0,0.00286,True
+2026-12-24T22:04:31+00:00,check facts,40-roads-carts-and-fuel/6 r2,11073,550,0,0.00309,True
+2026-12-24T22:04:31+00:00,extract facts,35-when-imports-stopped/1 r2,14547,745,0,0.00311,True
+2026-12-24T22:04:33+00:00,extract facts,39-motors-into-generators/5 r2,21672,745,0,0.00713,True
+2026-12-24T22:04:33+00:00,extract facts,41-keeping-records-a-hundred-years/9 r2,20544,745,0,0.00641,True
+2026-12-24T22:04:34+00:00,extract facts,40-roads-carts-and-fuel/8 r2,9613,745,0,0.00324,True
+2026-12-24T22:04:35+00:00,extract facts,41-keeping-records-a-hundred-years/8 r2,21741,745,0,0.00692,True
+2026-12-24T22:04:39+00:00,check facts,39-motors-into-generators/7 r2,11364,550,0,0.00315,True
+2026-12-24T22:04:39+00:00,check facts,39-motors-into-generators/8 r2,11924,550,0,0.00337,True
+2026-12-24T22:04:40+00:00,check facts,40-roads-carts-and-fuel/8 r2,7268,550,0,0.00183,True
+2026-12-24T22:04:40+00:00,check facts,40-roads-carts-and-fuel/7 r2,7191,550,0,0.00212,True
+2026-12-24T22:04:41+00:00,check facts,40-roads-carts-and-fuel/1 r2,12059,550,0,0.00363,True
+2026-12-24T22:04:42+00:00,check facts,41-keeping-records-a-hundred-years/8 r2,8084,550,0,0.00202,True
+2026-12-24T22:04:43+00:00,check facts,41-keeping-records-a-hundred-years/1 r2,11806,550,0,0.00374,True
+2026-12-24T22:04:43+00:00,check facts,39-motors-into-generators/4 r2,9287,550,0,0.00306,True
+2026-12-24T22:04:43+00:00,check facts,39-motors-into-generators/1 r2,8452,550,0,0.00265,True
+2026-12-24T22:04:44+00:00,extract facts,35-when-imports-stopped/3 r2,16455,745,0,0.00456,True
+2026-12-24T22:04:44+00:00,extract facts,43-iron-from-ore/4 r2,15560,745,0,0.00488,True
+2026-12-24T22:04:46+00:00,extract facts,43-iron-from-ore/6 r2,14183,745,0,0.00474,True
+2026-12-24T22:04:46+00:00,extract facts,38-land-and-labour-to-feed-us/5 r2,15259,745,0,0.00423,True
+2026-12-24T22:04:46+00:00,extract facts,38-land-and-labour-to-feed-us/1 r2,14524,745,0,0.00402,True
+2026-12-24T22:04:46+00:00,check facts,41-keeping-records-a-hundred-years/9 r2,10781,550,0,0.00302,True
+2026-12-24T22:04:47+00:00,extract facts,35-when-imports-stopped/6 r2,17587,745,0,0.00513,True
+2026-12-24T22:04:48+00:00,check facts,39-motors-into-generators/5 r2,14367,550,0,0.00388,True
+2026-12-24T22:04:49+00:00,check facts,35-when-imports-stopped/3 r2,5938,550,0,0.00156,True
+2026-12-24T22:04:49+00:00,extract facts,38-land-and-labour-to-feed-us/4 r2,16741,745,0,0.00489,True
+2026-12-24T22:04:50+00:00,extract facts,43-iron-from-ore/5 r2,21523,745,0,0.00646,True
+2026-12-24T22:04:50+00:00,extract facts,39-motors-into-generators/9 r2,15283,745,0,0.00471,True
+2026-12-24T22:04:50+00:00,extract facts,35-when-imports-stopped/5 r2,17272,745,0,0.00531,True
+2026-12-24T22:04:52+00:00,check facts,38-land-and-labour-to-feed-us/1 r2,4400,550,0,0.00125,True
+2026-12-24T22:04:52+00:00,extract facts,43-iron-from-ore/7 r2,15127,745,0,0.00504,True
+2026-12-24T22:04:53+00:00,probe: rate,40-roads-carts-and-fuel 0,6688,566,0,0.00221,True
+2026-12-24T22:04:53+00:00,extract facts,35-when-imports-stopped/7 r2,19209,745,0,0.00584,True
+2026-12-24T22:04:53+00:00,extract facts,38-land-and-labour-to-feed-us/3 r2,17971,745,0,0.00544,True
+2026-12-24T22:04:54+00:00,check facts,38-land-and-labour-to-feed-us/5 r2,5666,550,0,0.00167,True
+2026-12-24T22:04:55+00:00,extract facts,38-land-and-labour-to-feed-us/6 r2,19432,745,0,0.00589,True
+2026-12-24T22:04:56+00:00,check facts,43-iron-from-ore/6 r2,10500,550,0,0.00279,True
+2026-12-24T22:04:56+00:00,check facts,35-when-imports-stopped/6 r2,7523,550,0,0.00208,True
+2026-12-24T22:04:56+00:00,check facts,35-when-imports-stopped/5 r2,7399,550,0,0.0019,True
+2026-12-24T22:04:57+00:00,extract facts,35-when-imports-stopped/4 r2,22266,745,0,0.00688,True
+2026-12-24T22:04:58+00:00,probe: rate,41-keeping-records-a-hundred-years 0,6434,566,0,0.00211,True
+2026-12-24T22:04:58+00:00,check facts,43-iron-from-ore/4 r2,11551,550,0,0.00326,True
+2026-12-24T22:04:59+00:00,probe: rate,40-roads-carts-and-fuel 60,3271,566,0,0.00103,True
+2026-12-24T22:05:00+00:00,extract facts,39-motors-into-generators/12 r2,13755,745,0,0.00406,True
+2026-12-24T22:05:01+00:00,extract facts,43-iron-from-ore/3 r2,23156,745,0,0.00777,True
+2026-12-24T22:05:02+00:00,check facts,35-when-imports-stopped/7 r2,8051,550,0,0.00221,True
+2026-12-24T22:05:02+00:00,series titles,Project Gutenberg,20465,0,0,0.00512,True
+2026-12-24T22:05:02+00:00,check facts,38-land-and-labour-to-feed-us/4 r2,9042,550,0,0.00264,True
+2026-12-24T22:05:03+00:00,check facts,43-iron-from-ore/5 r2,9961,550,0,0.0029,True
+2026-12-24T22:05:04+00:00,check facts,38-land-and-labour-to-feed-us/3 r2,9112,550,0,0.0026,True
+2026-12-24T22:05:04+00:00,check facts,39-motors-into-generators/9 r2,10198,550,0,0.00302,True
+2026-12-24T22:05:05+00:00,extract facts,38-land-and-labour-to-feed-us/2 r2,22218,745,0,0.00727,True
+2026-12-24T22:05:05+00:00,check facts,35-when-imports-stopped/4 r2,8057,550,0,0.00209,True
+2026-12-24T22:05:05+00:00,extract facts,39-motors-into-generators/11 r2,14911,745,0,0.00521,True
+2026-12-24T22:05:06+00:00,check facts,43-iron-from-ore/7 r2,11019,550,0,0.00312,True
+2026-12-24T22:05:06+00:00,probe: rate,41-keeping-records-a-hundred-years 60,4988,566,0,0.00158,True
+2026-12-24T22:05:06+00:00,extract facts,39-motors-into-generators/10 r2,14950,745,0,0.00515,True
+2026-12-24T22:05:07+00:00,series titles,Project Gutenberg,22133,0,0,0.00583,True
+2026-12-24T22:05:07+00:00,series titles,Project Gutenberg,22124,0,0,0.00593,True
+2026-12-24T22:05:07+00:00,series titles,Project Gutenberg,21508,0,0,0.00573,True
+2026-12-24T22:05:08+00:00,series titles,Project Gutenberg,21859,0,0,0.00588,True
+2026-12-24T22:05:08+00:00,extract facts,43-iron-from-ore/1 r2,26204,745,0,0.0087,True
+2026-12-24T22:05:08+00:00,probe: pick,44-wool-and-cloth wikis,3064,523,0,0.00088,True
+2026-12-24T22:05:09+00:00,series titles,Project Gutenberg,23235,0,0,0.00619,True
+2026-12-24T22:05:09+00:00,series titles,Project Gutenberg,21916,0,0,0.00593,True
+2026-12-24T22:05:11+00:00,check facts,39-motors-into-generators/12 r2,7407,550,0,0.00218,True
+2026-12-24T22:05:11+00:00,series titles,Project Gutenberg,22776,0,0,0.00628,True
+2026-12-24T22:05:11+00:00,check facts,39-motors-into-generators/10 r2,3527,550,0,0.00098,True
+2026-12-24T22:05:11+00:00,series titles,Project Gutenberg,22521,0,0,0.00629,True
+2026-12-24T22:05:12+00:00,series titles,Project Gutenberg,22836,575,0,0.00634,True
+2026-12-24T22:05:12+00:00,series titles,Project Gutenberg,23411,0,0,0.00649,True
+2026-12-24T22:05:12+00:00,series titles,Project Gutenberg,23261,0,0,0.0065,True
+2026-12-24T22:05:13+00:00,check facts,39-motors-into-generators/11 r2,9880,550,0,0.00251,True
+2026-12-24T22:05:14+00:00,series titles,Project Gutenberg,23418,0,0,0.00658,True
+2026-12-24T22:05:14+00:00,check facts,43-iron-from-ore/1 r2,6783,550,0,0.00179,True
+2026-12-24T22:05:14+00:00,probe: rate,35-when-imports-stopped 0,5414,566,0,0.00173,True
+2026-12-24T22:05:14+00:00,series titles,Project Gutenberg,23719,575,0,0.00674,True
+2026-12-24T22:05:15+00:00,extract facts,38-land-and-labour-to-feed-us/7 r2,18641,745,0,0.00557,True
+2026-12-24T22:05:16+00:00,series titles,Project Gutenberg,14489,575,0,0.00337,True
+2026-12-24T22:05:16+00:00,check facts,38-land-and-labour-to-feed-us/6 r2,12807,550,0,0.00406,True
+2026-12-24T22:05:17+00:00,check facts,38-land-and-labour-to-feed-us/2 r2,9895,550,0,0.00272,True
+2026-12-24T22:05:18+00:00,check facts,43-iron-from-ore/3 r2,12835,550,0,0.00385,True
+2026-12-24T22:05:21+00:00,extract facts,38-land-and-labour-to-feed-us/8 r2,21033,745,0,0.00624,True
+2026-12-24T22:05:24+00:00,extract facts,38-land-and-labour-to-feed-us/9 r2,18459,745,0,0.00526,True
+2026-12-24T22:05:24+00:00,extract facts,29-group-size/2 r2,15360,745,0,0.00453,True
+2026-12-24T22:05:25+00:00,probe: rate,39-motors-into-generators 0,6472,566,0,0.00219,True
+2026-12-24T22:05:25+00:00,check facts,38-land-and-labour-to-feed-us/7 r2,8803,550,0,0.00247,True
+2026-12-24T22:05:26+00:00,series titles,Project Gutenberg,19427,575,0,0.00526,True
+2026-12-24T22:05:26+00:00,series titles,Project Gutenberg,20609,575,0,0.00562,True
+2026-12-24T22:05:27+00:00,series titles,Project Gutenberg,21570,575,0,0.00588,True
+2026-12-24T22:05:27+00:00,series titles,Project Gutenberg,19385,575,0,0.00532,True
+2026-12-24T22:05:28+00:00,extract facts,29-group-size/1 r2,16611,745,0,0.00492,True
+2026-12-24T22:05:29+00:00,check facts,38-land-and-labour-to-feed-us/9 r2,4985,550,0,0.00133,True
+2026-12-24T22:05:30+00:00,probe: rate,43-iron-from-ore 0,6432,566,0,0.00211,True
+2026-12-24T22:05:31+00:00,check facts,38-land-and-labour-to-feed-us/8 r2,7838,550,0,0.00225,True
+2026-12-24T22:05:32+00:00,series titles,Project Gutenberg,24164,575,0,0.00711,True
+2026-12-24T22:05:33+00:00,check facts,29-group-size/2 r2,8308,550,0,0.00221,True
+2026-12-24T22:05:33+00:00,extract facts,38-land-and-labour-to-feed-us/10 r2,20773,745,0,0.00645,True
+2026-12-24T22:05:34+00:00,check facts,29-group-size/1 r2,5713,550,0,0.00148,True
+2026-12-24T22:05:35+00:00,extract facts,29-group-size/3 r2,20289,745,0,0.0062,True
+2026-12-24T22:05:35+00:00,probe: rate,39-motors-into-generators 60,5271,566,0,0.00177,True
+2026-12-24T22:05:35+00:00,probe: rate,43-iron-from-ore 60,3399,566,0,0.00106,True
+2026-12-24T22:05:35+00:00,extract facts,29-group-size/5 r2,18320,745,0,0.00579,True
+2026-12-24T22:05:36+00:00,extract facts,30-working-horses/3 r2,14949,745,0,0.00385,True
+2026-12-24T22:05:37+00:00,extract facts,38-land-and-labour-to-feed-us/13 r2,15099,745,0,0.00385,True
+2026-12-24T22:05:37+00:00,extract facts,38-land-and-labour-to-feed-us/11 r2,17456,745,0,0.00511,True
+2026-12-24T22:05:39+00:00,series titles,Project Gutenberg,25052,575,0,0.00747,True
+2026-12-24T22:05:40+00:00,extract facts,29-group-size/6 r2,22779,745,0,0.00722,True
+2026-12-24T22:05:43+00:00,check facts,38-land-and-labour-to-feed-us/13 r2,4015,550,0,0.00112,True
+2026-12-24T22:05:43+00:00,extract facts,30-working-horses/5 r2,16630,745,0,0.00463,True
+2026-12-24T22:05:45+00:00,check facts,29-group-size/3 r2,6787,550,0,0.00202,True
+2026-12-24T22:05:47+00:00,check facts,38-land-and-labour-to-feed-us/11 r2,6737,550,0,0.00195,True
+2026-12-24T22:05:47+00:00,extract facts,38-land-and-labour-to-feed-us/12 r2,20114,745,0,0.00637,True
+2026-12-24T22:05:47+00:00,check facts,30-working-horses/3 r2,11821,550,0,0.00314,True
+2026-12-24T22:05:49+00:00,check facts,38-land-and-labour-to-feed-us/10 r2,14467,550,0,0.00408,True
+2026-12-24T22:05:50+00:00,check facts,29-group-size/6 r2,8919,550,0,0.00246,True
+2026-12-24T22:05:50+00:00,extract facts,30-working-horses/6 r2,19629,745,0,0.00592,True
+2026-12-24T22:05:50+00:00,probe: pick,37-digging-a-well papers,6388,523,0,0.0015,True
+2026-12-24T22:05:51+00:00,extract facts,30-working-horses/4 r2,18989,745,0,0.00577,True
+2026-12-24T22:05:51+00:00,check facts,29-group-size/5 r2,7738,550,0,0.00268,True
+2026-12-24T22:05:52+00:00,check facts,30-working-horses/5 r2,7075,550,0,0.00205,True
+2026-12-24T22:05:52+00:00,extract facts,29-group-size/4 r2,33034,745,0,0.0105,True
+2026-12-24T22:05:54+00:00,extract facts,29-group-size/7 r2,16993,745,0,0.00497,True
+2026-12-24T22:05:58+00:00,check facts,30-working-horses/4 r2,7212,550,0,0.00187,True
+2026-12-24T22:05:58+00:00,extract facts,30-working-horses/2 r2,21850,745,0,0.00698,True
+2026-12-24T22:05:59+00:00,extract facts,29-group-size/8 r2,18780,745,0,0.00574,True
+2026-12-24T22:06:00+00:00,extract facts,30-working-horses/1 r2,23058,745,0,0.00739,True
+2026-12-24T22:06:03+00:00,check facts,38-land-and-labour-to-feed-us/12 r2,10028,550,0,0.00312,True
+2026-12-24T22:06:04+00:00,check facts,29-group-size/4 r2,9854,550,0,0.0029,True
+2026-12-24T22:06:06+00:00,check facts,30-working-horses/6 r2,10173,550,0,0.00312,True
+2026-12-24T22:06:07+00:00,check facts,29-group-size/7 r2,7786,550,0,0.00246,True
+2026-12-24T22:06:07+00:00,check facts,30-working-horses/2 r2,9430,550,0,0.00252,True
+2026-12-24T22:06:11+00:00,extract facts,29-group-size/9 r2,18123,745,0,0.00574,True
+2026-12-24T22:06:12+00:00,extract facts,30-working-horses/9 r2,16472,745,0,0.00428,True
+2026-12-24T22:06:13+00:00,extract facts,29-group-size/10 r2,18170,745,0,0.00538,True
+2026-12-24T22:06:15+00:00,check facts,30-working-horses/1 r2,10666,550,0,0.0032,True
+2026-12-24T22:06:15+00:00,check facts,29-group-size/8 r2,10848,550,0,0.00324,True
+2026-12-24T22:06:16+00:00,probe: rate,38-land-and-labour-to-feed-us 0,6919,566,0,0.0023,True
+2026-12-24T22:06:16+00:00,check facts,30-working-horses/9 r2,3746,550,0,0.001,True
+2026-12-24T22:06:19+00:00,extract facts,30-working-horses/7 r2,21317,745,0,0.00688,True
+2026-12-24T22:06:22+00:00,extract facts,30-working-horses/8 r2,21734,745,0,0.00677,True
+2026-12-24T22:06:23+00:00,check facts,29-group-size/9 r2,10611,550,0,0.00291,True
+2026-12-24T22:06:23+00:00,series titles,Extension bulletins,16862,575,0,0.00346,True
+2026-12-24T22:06:24+00:00,series titles,Extension bulletins,16698,575,0,0.00347,True
+2026-12-24T22:06:25+00:00,series titles,Extension bulletins,17807,575,0,0.00377,True
+2026-12-24T22:06:26+00:00,check facts,29-group-size/10 r2,9861,550,0,0.0029,True
+2026-12-24T22:06:26+00:00,series titles,Extension bulletins,17729,575,0,0.00385,True
+2026-12-24T22:06:27+00:00,probe: rate,38-land-and-labour-to-feed-us 60,6534,566,0,0.00212,True
+2026-12-24T22:06:27+00:00,series titles,Extension bulletins,19079,575,0,0.00421,True
+2026-12-24T22:06:29+00:00,series titles,FAO on the Internet Archive,18281,575,0,0.00412,True
+2026-12-24T22:06:30+00:00,extract facts,30-working-horses/10 r2,20698,745,0,0.00596,True
+2026-12-24T22:06:31+00:00,series titles,Blacksmithing,19133,575,0,0.00457,True
+2026-12-24T22:06:31+00:00,series titles,FAO on the Internet Archive,19016,575,0,0.0045,True
+2026-12-24T22:06:33+00:00,series titles,Appropriate technology,19741,575,0,0.00476,True
+2026-12-24T22:06:35+00:00,check facts,30-working-horses/8 r2,9240,550,0,0.00271,True
+2026-12-24T22:06:35+00:00,series titles,Blacksmithing,19634,575,0,0.0049,True
+2026-12-24T22:06:35+00:00,series titles,FAO on the Internet Archive,19336,575,0,0.0047,True
+2026-12-24T22:06:35+00:00,series titles,Household manuals,18902,575,0,0.00416,True
+2026-12-24T22:06:35+00:00,probe: pick,36-old-and-missing-medicines papers,7066,523,0,0.00174,True
+2026-12-24T22:06:35+00:00,series titles,FAO on the Internet Archive,18907,575,0,0.00447,True
+2026-12-24T22:06:36+00:00,extract facts,30-working-horses/11 r2,21008,745,0,0.0065,True
+2026-12-24T22:06:36+00:00,probe: rate,29-group-size 0,6039,566,0,0.00196,True
+2026-12-24T22:06:36+00:00,series titles,Appropriate technology,20670,575,0,0.00524,True
+2026-12-24T22:06:37+00:00,extract facts,30-working-horses/13 r2,18585,745,0,0.00535,True
+2026-12-24T22:06:37+00:00,series titles,FAO on the Internet Archive,21872,575,0,0.00552,True
+2026-12-24T22:06:39+00:00,check facts,30-working-horses/7 r2,12154,550,0,0.00377,True
+2026-12-24T22:06:40+00:00,series titles,Household manuals,19716,575,0,0.00446,True
+2026-12-24T22:06:40+00:00,series titles,Appropriate technology,22217,575,0,0.00582,True
+2026-12-24T22:06:41+00:00,extract facts,30-working-horses/12 r2,20206,745,0,0.00611,True
+2026-12-24T22:06:42+00:00,series titles,Homesteading,20379,575,0,0.00526,True
+2026-12-24T22:06:42+00:00,series titles,Hesperian and village health,20802,575,0,0.0054,True
+2026-12-24T22:06:43+00:00,check facts,30-working-horses/13 r2,7123,550,0,0.0018,True
+2026-12-24T22:06:43+00:00,check facts,30-working-horses/10 r2,7766,550,0,0.00245,True
+2026-12-24T22:06:44+00:00,series titles,Peace Corps manuals,19836,575,0,0.00457,True
+2026-12-24T22:06:44+00:00,probe: rate,29-group-size 60,4650,566,0,0.0015,True
+2026-12-24T22:06:44+00:00,series titles,FAO on the Internet Archive,23150,575,0,0.00637,True
+2026-12-24T22:06:45+00:00,extract facts,30-working-horses/14 r2,14082,745,0,0.00367,True
+2026-12-24T22:06:46+00:00,series titles,Peace Corps manuals,21392,575,0,0.00505,True
+2026-12-24T22:06:50+00:00,series titles,Homesteading,23597,575,0,0.00641,True
+2026-12-24T22:06:50+00:00,series titles,Peace Corps manuals,18963,575,0,0.00452,True
+2026-12-24T22:06:51+00:00,series titles,Peace Corps manuals,22711,575,0,0.00564,True
+2026-12-24T22:06:51+00:00,series titles,International Correspondence S,21220,575,0,0.00565,True
+2026-12-24T22:06:52+00:00,series titles,Peace Corps manuals,21077,575,0,0.0053,True
+2026-12-24T22:06:54+00:00,check facts,30-working-horses/12 r2,9936,550,0,0.00282,True
+2026-12-24T22:06:54+00:00,check facts,30-working-horses/11 r2,12575,550,0,0.00375,True
+2026-12-24T22:06:56+00:00,series titles,International Correspondence S,23904,575,0,0.00639,True
+2026-12-24T22:06:56+00:00,series titles,Peace Corps manuals,23466,575,0,0.00619,True
+2026-12-24T22:06:57+00:00,check facts,30-working-horses/14 r2,10947,550,0,0.00302,True
+2026-12-24T22:06:58+00:00,series titles,Project Gutenberg,20478,575,0,0.00528,True
+2026-12-24T22:07:02+00:00,series titles,Project Gutenberg,21554,575,0,0.0059,True
+2026-12-24T22:07:03+00:00,series titles,Project Gutenberg,21383,575,0,0.00571,True
+2026-12-24T22:07:14+00:00,extract facts,30-working-horses/15 r2,22049,745,0,0.00726,True
+2026-12-24T22:07:19+00:00,series titles,USDA Farmers' Bulletins,16314,575,0,0.00334,True
+2026-12-24T22:07:19+00:00,series titles,Extension bulletins,16804,575,0,0.00345,True
+2026-12-24T22:07:19+00:00,series titles,Extension bulletins,17484,575,0,0.00362,True
+2026-12-24T22:07:19+00:00,series titles,Extension bulletins,16769,575,0,0.00351,True
+2026-12-24T22:07:19+00:00,series titles,Extension bulletins,18285,575,0,0.0038,True
+2026-12-24T22:07:19+00:00,series titles,USDA Farmers' Bulletins,16621,575,0,0.00349,True
+2026-12-24T22:07:20+00:00,series titles,Extension bulletins,12965,575,0,0.00274,True
+2026-12-24T22:07:21+00:00,series titles,USDA Farmers' Bulletins,15343,575,0,0.00332,True
+2026-12-24T22:07:21+00:00,series titles,Extension bulletins,17615,575,0,0.00378,True
+2026-12-24T22:07:26+00:00,series titles,US Army technical manuals,19313,575,0,0.00455,True
+2026-12-24T22:07:28+00:00,check facts,30-working-horses/15 r2,10108,550,0,0.00294,True
+2026-12-24T22:07:29+00:00,series titles,US Army technical manuals,18398,575,0,0.00436,True
+2026-12-24T22:07:30+00:00,series titles,US Army technical manuals,20725,575,0,0.00476,True
+2026-12-24T22:07:31+00:00,series titles,US Army technical manuals,19220,575,0,0.0047,True
+2026-12-24T22:07:32+00:00,series titles,US Army technical manuals,21092,575,0,0.00507,True
+2026-12-24T22:07:33+00:00,series titles,US Army technical manuals,20237,575,0,0.00491,True
+2026-12-24T22:07:33+00:00,series titles,US Army technical manuals,20893,575,0,0.00535,True
+2026-12-24T22:07:34+00:00,extract facts,36-old-and-missing-medicines/3 r2,12461,745,0,0.00267,True
+2026-12-24T22:07:35+00:00,series titles,US Army technical manuals,19968,575,0,0.00513,True
+2026-12-24T22:07:35+00:00,series titles,US Army technical manuals,21942,575,0,0.00546,True
+2026-12-24T22:07:35+00:00,series titles,US Army technical manuals,19703,575,0,0.00419,True
+2026-12-24T22:07:35+00:00,series titles,US Army technical manuals,21896,575,0,0.00578,True
+2026-12-24T22:07:35+00:00,series titles,US Army technical manuals,20520,575,0,0.0048,True
+2026-12-24T22:07:36+00:00,series titles,US Army technical manuals,20693,575,0,0.0047,True
+2026-12-24T22:07:37+00:00,series titles,USDA Farmers' Bulletins,21464,575,0,0.00579,True
+2026-12-24T22:07:38+00:00,series titles,US Army technical manuals,20850,575,0,0.0056,True
+2026-12-24T22:07:39+00:00,probe: rate,30-working-horses 0,6416,566,0,0.00211,True
+2026-12-24T22:07:41+00:00,series titles,US Army technical manuals,19155,575,0,0.00452,True
+2026-12-24T22:07:42+00:00,series titles,US Army technical manuals,23282,575,0,0.00647,True
+2026-12-24T22:07:42+00:00,probe: pick,44-wool-and-cloth papers,6352,523,0,0.00158,True
+2026-12-24T22:07:42+00:00,series titles,US Army technical manuals,21595,575,0,0.00507,True
+2026-12-24T22:07:42+00:00,extract facts,36-old-and-missing-medicines/2 r2,11808,745,0,0.00325,True
+2026-12-24T22:07:42+00:00,series titles,US Navy training courses,15436,575,0,0.00359,True
+2026-12-24T22:07:44+00:00,series titles,Peace Corps manuals,19910,575,0,0.00458,True
+2026-12-24T22:07:44+00:00,series titles,Peace Corps manuals,15639,575,0,0.00348,True
+2026-12-24T22:07:44+00:00,series titles,Peace Corps manuals,20593,575,0,0.00474,True
+2026-12-24T22:07:45+00:00,series titles,US Army technical manuals,23058,575,0,0.0065,True
+2026-12-24T22:07:48+00:00,extract facts,36-old-and-missing-medicines/5 r2,14649,745,0,0.00431,True
+2026-12-24T22:07:48+00:00,series titles,US Navy training courses,22152,575,0,0.00549,True
+2026-12-24T22:07:48+00:00,series titles,Peace Corps manuals,22331,575,0,0.00542,True
+2026-12-24T22:07:48+00:00,series titles,Peace Corps manuals,22363,575,0,0.00544,True
+2026-12-24T22:07:50+00:00,series titles,Appropriate technology,14993,575,0,0.00352,True
+2026-12-24T22:07:50+00:00,probe: rate,30-working-horses 60,6029,566,0,0.00196,True
+2026-12-24T22:07:50+00:00,series titles,Appropriate technology,19291,575,0,0.0045,True
+2026-12-24T22:07:50+00:00,check facts,36-old-and-missing-medicines/2 r2,5348,550,0,0.00161,True
+2026-12-24T22:07:51+00:00,series titles,Peace Corps manuals,21099,575,0,0.00533,True
+2026-12-24T22:07:52+00:00,series titles,Hesperian and village health,17448,575,0,0.00414,True
+2026-12-24T22:07:53+00:00,series titles,Peace Corps manuals,22503,575,0,0.00576,True
+2026-12-24T22:07:53+00:00,extract facts,36-old-and-missing-medicines/6 r2,19349,745,0,0.00579,True
+2026-12-24T22:07:54+00:00,series titles,FAO on the Internet Archive,17704,575,0,0.00387,True
+2026-12-24T22:07:55+00:00,check facts,36-old-and-missing-medicines/5 r2,7196,550,0,0.00189,True
+2026-12-24T22:07:56+00:00,extract facts,36-old-and-missing-medicines/4 r2,19622,745,0,0.00586,True
+2026-12-24T22:07:56+00:00,series titles,US Navy training courses,23344,575,0,0.00641,True
+2026-12-24T22:07:58+00:00,extract facts,36-old-and-missing-medicines/1 r2,19265,745,0,0.00603,True
+2026-12-24T22:07:58+00:00,series titles,Household manuals,18421,575,0,0.00396,True
+2026-12-24T22:07:58+00:00,extract facts,36-old-and-missing-medicines/7 r2,19164,745,0,0.00595,True
+2026-12-24T22:07:58+00:00,series titles,FAO on the Internet Archive,20007,575,0,0.00497,True
+2026-12-24T22:07:59+00:00,check facts,36-old-and-missing-medicines/4 r2,2069,550,0,0.0005,True
+2026-12-24T22:08:00+00:00,write cards,34-herd-size-and-inbreeding,24109,0,0,0.00876,True
+2026-12-24T22:08:00+00:00,series titles,FAO on the Internet Archive,19200,575,0,0.00464,True
+2026-12-24T22:08:00+00:00,probe: rate,30-working-horses 120,5582,566,0,0.00185,True
+2026-12-24T22:08:01+00:00,series titles,International Correspondence S,19005,575,0,0.00506,True
+2026-12-24T22:08:01+00:00,series titles,FAO on the Internet Archive,22101,575,0,0.00563,True
+2026-12-24T22:08:02+00:00,series titles,FAO on the Internet Archive,19948,575,0,0.00498,True
+2026-12-24T22:08:02+00:00,write cards,32-is-this-building-safe,23603,0,0,0.00903,True
+2026-12-24T22:08:03+00:00,series titles,Merit badge booklets,13616,575,0,0.00299,True
+2026-12-24T22:08:03+00:00,series titles,Blacksmithing,20531,575,0,0.00508,True
+2026-12-24T22:08:03+00:00,series titles,FAO on the Internet Archive,22145,575,0,0.00589,True
+2026-12-24T22:08:04+00:00,series titles,Household manuals,15354,575,0,0.00356,True
+2026-12-24T22:08:04+00:00,series titles,Household manuals,20191,575,0,0.00466,True
+2026-12-24T22:08:04+00:00,check facts,36-old-and-missing-medicines/6 r2,9145,550,0,0.00257,True
+2026-12-24T22:08:06+00:00,series titles,Blacksmithing,20547,575,0,0.00534,True
+2026-12-24T22:08:06+00:00,series titles,Blacksmithing,18980,575,0,0.00494,True
+2026-12-24T22:08:07+00:00,write cards,28-wagon-wheel,23033,0,0,0.00913,True
+2026-12-24T22:08:08+00:00,series titles,International Correspondence S,24050,575,0,0.00678,True
+2026-12-24T22:08:09+00:00,series titles,Homesteading,17090,575,0,0.00413,True
+2026-12-24T22:08:10+00:00,check facts,36-old-and-missing-medicines/7 r2,10873,550,0,0.003,True
+2026-12-24T22:08:11+00:00,extract facts,36-old-and-missing-medicines/8 r2,21243,745,0,0.0059,True
+2026-12-24T22:08:12+00:00,write cards,24-canning,27586,0,0,0.01046,True
+2026-12-24T22:08:13+00:00,check facts,36-old-and-missing-medicines/1 r2,12094,550,0,0.00347,True
+2026-12-24T22:08:14+00:00,series titles,Household manuals,23878,575,0,0.0064,True
+2026-12-24T22:08:16+00:00,write cards,42-tools-that-make-tools,27391,0,0,0.01065,True
+2026-12-24T22:08:19+00:00,write cards,31-is-electricity-worth-it,27958,0,0,0.01085,True
+2026-12-24T22:08:19+00:00,extract facts,36-old-and-missing-medicines/9 r2,19581,745,0,0.00596,True
+2026-12-24T22:08:20+00:00,series titles,Trades,16458,575,0,0.00413,True
+2026-12-24T22:08:22+00:00,series titles,Trades,19696,575,0,0.00513,True
+2026-12-24T22:08:22+00:00,check facts,36-old-and-missing-medicines/8 r2,9010,550,0,0.00257,True
+2026-12-24T22:08:23+00:00,series titles,Trades,21650,575,0,0.00587,True
+2026-12-24T22:08:24+00:00,series titles,Homesteading,22916,575,0,0.00657,True
+2026-12-24T22:08:24+00:00,series titles,Trades,20639,575,0,0.00555,True
+2026-12-24T22:08:25+00:00,series titles,Trades,23551,575,0,0.00652,True
+2026-12-24T22:08:28+00:00,series titles,Trades,24073,575,0,0.00677,True
+2026-12-24T22:08:29+00:00,series titles,Trades,21586,575,0,0.00608,True
+2026-12-24T22:08:29+00:00,series titles,Trades,24674,575,0,0.00707,True
+2026-12-24T22:08:30+00:00,series titles,Trades,23967,575,0,0.00677,True
+2026-12-24T22:08:30+00:00,audit cards,32-is-this-building-safe,23249,608,0,0.00704,True
+2026-12-24T22:08:31+00:00,extract facts,36-old-and-missing-medicines/10 r2,21501,745,0,0.00708,True
+2026-12-24T22:08:31+00:00,audit cards,34-herd-size-and-inbreeding,21312,608,0,0.00677,True
+2026-12-24T22:08:32+00:00,write cards,33-starting-poultry,32443,0,0,0.01314,True
+2026-12-24T22:08:33+00:00,series titles,Trades,24413,575,0,0.00716,True
+2026-12-24T22:08:33+00:00,series titles,Trades,23660,575,0,0.00691,True
+2026-12-24T22:08:33+00:00,write cards,23-growing-wheat,32638,0,0,0.01299,True
+2026-12-24T22:08:36+00:00,audit cards,28-wagon-wheel,18334,608,0,0.00589,True
+2026-12-24T22:08:39+00:00,check facts,36-old-and-missing-medicines/9 r2,13846,550,0,0.0041,True
+2026-12-24T22:08:46+00:00,check facts,36-old-and-missing-medicines/10 r2,14026,550,0,0.00379,True
+2026-12-24T22:08:49+00:00,audit cards,42-tools-that-make-tools,24308,608,0,0.00766,True
+2026-12-24T22:08:57+00:00,audit cards,33-starting-poultry,22843,608,0,0.00658,True
+2026-12-24T22:08:58+00:00,probe: rate,36-old-and-missing-medicines 0,6982,566,0,0.00226,True
+2026-12-24T22:09:01+00:00,audit cards,31-is-electricity-worth-it,26349,608,0,0.00865,True
+2026-12-24T22:09:04+00:00,audit cards,24-canning,31558,608,0,0.01059,True
+2026-12-24T22:09:06+00:00,probe: rate,36-old-and-missing-medicines 60,4861,566,0,0.00157,True
+2026-12-24T22:09:34+00:00,audit cards,23-growing-wheat,32331,608,0,0.01122,True

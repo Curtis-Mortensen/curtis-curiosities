@@ -12,7 +12,7 @@ from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 import gather
 from haiku import ask
-from handbooks import fetch
+from handbooks import fetch, text_address
 from paths import ATLAS, CACHE, HERE, load, save
 
 PAGES = HERE.parent / "pages"
@@ -60,6 +60,10 @@ def works_for(topic):
         text = fetch(r) if r["fulltext"] else ""
         why = rights(text, r["year"], r["licence"]) if len(text) > 3000 else ""
         (copy if why else point).append({"title": r["title"], "year": r["year"], "link": r["link"], "why": why, "text": text})
+    for r in SERIES[topic["id"]][:4]:
+        text = fetch({"fulltext": text_address(r["link"])})
+        why = "public domain in the United States, from Project Gutenberg" if "gutenberg" in r["link"] else rights(text, r["year"], "")
+        (copy if why and len(text) > 3000 else point).append({"title": r["title"], "year": r["year"] or "1929 or earlier", "link": r["link"], "why": why, "text": text})
     encyclopedia = []
     for w in WIKI[topic["id"]]:
         path = CACHE / "wiki" / (w["article"].replace("/", "-") + ".txt")
@@ -125,7 +129,7 @@ You do not write the page. You choose which numbered paragraphs go on it, and a 
     print(f"  page {topic['id']} {topic['name']}: {len(extracts) - len(dropped)} extracts from {len(used)} works, {len(dropped)} dropped", flush=True)
 
 if __name__ == "__main__":
-    HANDBOOKS, WIKI, RECORDS = defaultdict(list), defaultdict(list), defaultdict(list)
+    HANDBOOKS, WIKI, RECORDS, SERIES = defaultdict(list), defaultdict(list), defaultdict(list), defaultdict(list)
     with open(ATLAS / "handbooks.csv", newline="") as f:
         for b in csv.DictReader(f):
             for t in b["topics"].split() if b["practical"] in "23" and b["scan"] != "bad" else []:
@@ -137,12 +141,15 @@ if __name__ == "__main__":
         for r in csv.DictReader(f):
             if r["useful_0_to_2"] == "2" and r["library"] not in ("Internet Archive", "Open Library"):  # those two are in the handbook list
                 RECORDS[r["topic"]].append({**r, "fulltext": r["full_text_address"]})
+    with open(ATLAS / "series.csv", newline="") as f:
+        for r in sorted(csv.DictReader(f), key=lambda r: "gutenberg" not in r["link"]):  # clean, copyright-free texts first
+            SERIES[r["topic"]].append(r)
     topics = [t for t in load(ATLAS / "topics.json") if not t["same_as"]]
     if sys.argv[1].startswith("T"):
         chosen = [t for t in topics if t["id"] in sys.argv[1:]]
     else:
         have = {p.name[:4] for p in PAGES.glob("*/*.md")}
-        rest = sorted((t for t in topics if t["id"] not in have), key=lambda t: -(2 * len(HANDBOOKS[t["id"]]) + len(RECORDS[t["id"]])))
+        rest = sorted((t for t in topics if t["id"] not in have), key=lambda t: -(2 * len(HANDBOOKS[t["id"]]) + 2 * len(SERIES[t["id"]]) + len(RECORDS[t["id"]])))
         chosen = rest[:int(sys.argv[1])]
     with ThreadPoolExecutor(8) as pool:
         list(pool.map(build, chosen))

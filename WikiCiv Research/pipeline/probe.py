@@ -13,7 +13,7 @@ import gather
 from catalogs import CATALOGS, groups, openalex
 from deepen import read_and_check
 from haiku import ask
-from handbooks import fetch
+from handbooks import fetch, text_address
 from harvesters import europepmc
 from paths import ATLAS, CACHE, INDEX, load, save
 from probe_plans import PROBES
@@ -26,7 +26,10 @@ def books(probe, wanted):
     """Handbooks whose contents page showed they cover one of the probe's topics."""
     with open(ATLAS / "handbooks.csv", newline="") as f:
         rows = [r for r in csv.DictReader(f) if set(r["topics"].split()) & set(probe["topics"]) and r["practical"] in "23" and r["scan"] != "bad"]
-    return [{**r, "title": r["real_title"]} for r in rows if wanted(int(r["year"][:4]) if r["year"][:4].isdigit() else 0)]
+    found = [{**r, "title": r["real_title"]} for r in rows]
+    with open(ATLAS / "series.csv", newline="") as f:  # booklets known only by title, from series.py and bulletins.py
+        found += [{**r, "source": r["series"], "fulltext": text_address(r["link"])} for r in csv.DictReader(f) if r["topic"] in probe["topics"]]
+    return [r for r in found if wanted(int(r["year"][:4]) if r["year"][:4].isdigit() else 0)]
 
 def mapped(probe, *libraries):
     with open(ATLAS / "records.csv", newline="") as f:

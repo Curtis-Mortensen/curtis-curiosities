@@ -1,7 +1,31 @@
 probe,arm,documents,facts,facts_scored_3,instructions,tests,data,hazards,rejected
+22-metal-composition,handbooks,5,62,4,17,13,27,5,4
+22-metal-composition,old books,4,40,2,7,6,22,5,5
+22-metal-composition,papers,5,50,0,23,6,20,1,5
+22-metal-composition,reports,1,10,1,1,3,6,0,1
+23-growing-wheat,handbooks,5,41,0,24,4,9,4,4
+23-growing-wheat,old books,2,14,8,9,0,5,0,1
+23-growing-wheat,papers,5,60,20,30,11,17,2,10
+24-canning,handbooks,5,68,37,41,1,20,6,8
+24-canning,old books,5,68,13,40,2,21,5,4
+24-canning,papers,5,29,3,8,0,10,11,7
+25-earth-walls,handbooks,5,64,22,35,11,15,3,7
+25-earth-walls,old books,4,24,8,13,0,10,1,3
+25-earth-walls,papers,5,57,13,25,8,17,7,11
+25-earth-walls,es,2,23,4,10,5,6,2,3
 26-beans-in-seven-languages,papers,3,38,9,14,7,13,4,7
 26-beans-in-seven-languages,pt,3,35,10,19,1,13,2,6
 26-beans-in-seven-languages,es,3,32,9,14,1,15,2,8
 26-beans-in-seven-languages,fr,3,30,4,12,0,17,1,3
 26-beans-in-seven-languages,ru,3,21,0,4,0,17,0,3
 26-beans-in-seven-languages,de,2,20,0,7,1,10,2,2
+27-how-wrong-are-field-tests,handbooks,7,59,4,19,7,26,7,5
+27-how-wrong-are-field-tests,papers,7,69,8,17,20,28,4,3
+28-wagon-wheel,old books,2,0,0,0,0,0,0,0
+28-wagon-wheel,papers,5,25,2,12,2,9,2,2
+28-wagon-wheel,wikis,5,49,7,30,1,15,3,2
+29-group-size,handbooks,5,42,1,19,0,23,0,1
+29-group-size,papers,5,56,4,17,10,26,3,6
+30-working-horses,handbooks,5,59,4,26,1,26,6,8
+30-working-horses,old books,5,51,8,32,1,10,8,5
+30-working-horses,papers,5,58,8,23,6,21,8,10
