@@ -52,9 +52,10 @@ Which furnace design, built from local clay or brick, can hold a crucible at mel
 
 What fuel and air supply reach melting heat fastest, and how much fuel does one kilogram of metal need?
 
-- **Handbook cover:** fair (2 mapped). Works found: 18, likely useful: 1 to 2.
+- **Handbook cover:** fair (3 mapped). Works found: 18, likely useful: 1 to 2.
 - **Needs first:** charcoal supply, thermometer or pyrometer, bellows or fan
 - [Wood Working, Wood Turning, Patternmaking, Green-Sand Molding, Core Making, Dry-Sand and Loam Work, Cupola Practice, Mixing Cast Iron (International Correspondence Schools, 1905)](https://archive.org/details/woodworkingwoodt00inteuoft), 1905
+- [Improved Cookstove Training Manual No. T-40, Malcolm Lillywhite (Peace Corps, 1984)](https://archive.org/details/micro_IA41153345_0711), 1984. Leans on its drawings
 - [Tool-Steel: A Concise Handbook, Otto Thallner, translated by William T. Brannt (1902)](https://archive.org/details/toolsteelconcise00thalrich), 1902. Leans on its drawings. Careful: Molten lead and prussiate salt baths: toxic fumes and burn risk; modern safety needed.
 
 ## T247 Sorting scrap metal by type
@@ -68,20 +69,22 @@ Which simple tests (magnet, spark, weight, color) reliably separate iron, copper
 
 Which local sand and binder mix holds a clean shape from a wooden pattern without crumbling?
 
-- **Handbook cover:** fair (3 mapped). Works found: 2,641, likely useful: 121 to 162.
+- **Handbook cover:** fair (4 mapped). Works found: 2,641, likely useful: 121 to 162.
 - **Needs first:** fine sand, clay binder, wooden pattern
 - [Wood Working, Wood Turning, Patternmaking, Green-Sand Molding, Core Making, Dry-Sand and Loam Work, Cupola Practice, Mixing Cast Iron (International Correspondence Schools, 1905)](https://archive.org/details/woodworkingwoodt00inteuoft), 1905
 - [American Pattern Shop Practice (1907), author not shown in excerpt](https://archive.org/details/americanpattern00mccagoog), 1907. Leans on its drawings
+- [Foundry Practice, N. D. Titov and Yu. A. Stepanov (Mir Publishers, 1981)](https://archive.org/details/foundrypracticebytitovnstepanov), no year
 - [Title not shown in the excerpt (1903; sections: woodworking, wood turning, patternmaking, green-sand, cores, loam, cupola practice)](https://archive.org/details/woodworkingwood00compgoog), 1903
 
 ## T249 Pouring and cooling castings
 
 At what melt temperature and pour speed do castings come out sound, without cracks, cold shuts or gas holes?
 
-- **Handbook cover:** fair (2 mapped). Works found: 5,197, likely useful: 79 to 155.
+- **Handbook cover:** fair (3 mapped). Works found: 5,197, likely useful: 79 to 155.
 - **Needs first:** long-handled ladle, heat-resistant gloves, eye shield
 - [Wood Working, Wood Turning, Patternmaking, Green-Sand Molding, Core Making, Dry-Sand and Loam Work, Cupola Practice, Mixing Cast Iron (International Correspondence Schools, 1905)](https://archive.org/details/woodworkingwoodt00inteuoft), 1905
 - [American Pattern Shop Practice (1907), author not shown in excerpt](https://archive.org/details/americanpattern00mccagoog), 1907. Leans on its drawings
+- [Foundry Practice, N. D. Titov and Yu. A. Stepanov (Mir Publishers, 1981)](https://archive.org/details/foundrypracticebytitovnstepanov), no year
 
 ## T250 Finding and testing usable iron ore
 
@@ -130,13 +133,15 @@ Which forge design and air source gives enough heat for our fuel and our buildin
 - [Forging: Manual of Practical Instruction in Hand Forging of Wrought Iron and Steel (1917); author not shown in excerpt](https://archive.org/details/forgingmanualpr01jerngoog), 1917. Leans on its drawings. Careful: Cyanide hardening uses toxic cyanide salts; handle with strict care.
 - [Hand-Forging and Wrought-Iron Ornamental Work (1911), Google scan; author not shown in the pages given](https://openlibrary.org/works/OL5847924W), 1911. Leans on its drawings
 - [Tool-Steel: A Concise Handbook on Tool-Steel in General (1902), anonymous](https://archive.org/details/toolsteelconcise00thal), 1902. Leans on its drawings. Careful: Lead and yellow prussiate salt baths are toxic; avoid them today.
+- **Page built:** [Forge construction and air supply](../../pages/tools-and-materials/T255-forge-construction-and-air-supply.md)
 
 ## T256 Identifying salvaged steel by testing
 
 Which salvaged metal pieces are steel, and roughly how much carbon do they hold?
 
-- **Handbook cover:** fair (5 mapped). Works found: 1,036, likely useful: 16 to 31.
+- **Handbook cover:** rich (6 mapped). Works found: 1,036, likely useful: 16 to 31.
 - **Needs first:** steel file, bright grinding surface, known steel samples for comparison
+- [A Short Handbook of Heat Treatment, I. Kamenichny (Peace Publishers, Moscow)](https://archive.org/details/in.ernet.dli.2015.350245), no year. Careful: Cyanide salt case-hardening is highly toxic; avoid without proper ventilation and training.
 - [Forging: Manual of Practical Instruction in Hand Forging of Wrought Iron and Steel (1919); author not shown in excerpt](https://archive.org/details/forgingmanualpr00jerngoog), 1919. Leans on its drawings. Careful: Cyanide hardening uses toxic cyanide salts; handle with strict care.
 - [Forging: Manual of Practical Instruction in Hand Forging of Wrought Iron and Steel (1917); author not shown in excerpt](https://archive.org/details/forgingmanualpr01jerngoog), 1917. Leans on its drawings. Careful: Cyanide hardening uses toxic cyanide salts; handle with strict care.
 - [Methods for the Identification of Aircraft Tubing of Plain Carbon Steel and Chromium-Molybdenum Steel, W. H. Mutchler and R. W. Buzzard, NACA Technical Note No. 350 (1930)](https://ntrs.nasa.gov/citations/19930081101), 1930
@@ -147,34 +152,37 @@ Which salvaged metal pieces are steel, and roughly how much carbon do they hold?
 
 Which hardening and tempering temperatures and quench media give tools the hardness they need without cracking?
 
-- **Handbook cover:** rich (21 mapped). Works found: 49k, likely useful: 809 to 1,584.
+- **Handbook cover:** rich (24 mapped). Works found: 49k, likely useful: 809 to 1,584.
 - **Needs first:** test steel pieces, quench tank with water and oil, tongs
 - [Hand Forging and Wrought-Iron Ornamental Work, Thomas F. Googerty (Popular Mechanics, 1911)](https://archive.org/details/hand-forging-and-wrought-iron-ornamental-work), 1911. Leans on its drawings
+- [American Blacksmithing, Toolsmiths' and Steelworkers' Manual (Frederick J. Drake & Co., 1916), author not shown in sample](https://archive.org/details/americanblacksmi1916holm), 1916
+- [The Tool Hardeners' Handbook on Steel (Spear & Jackson Ltd., Sheffield), author not shown, undated](https://archive.org/details/ToolHardnersHandbookOnSteel), no year. Careful: Lead and salt bath heating hazards not addressed in sample; some methods dated.
 - [Heat Treating and Inspection of Metals, TM 1-423, War Department technical manual (1941)](https://openlibrary.org/works/OL5451722W), 1941
 - [Hardening, Tempering and Heat Treatment, Tubal Cain, Argus Books Workshop Practice Series (1990)](https://archive.org/details/Hardening_Tempering_And_Heat_Treatment_For_Model_Engineers_By_Tubal_Cain_Argus_B), no year
 - [The Blacksmith's Guide, Hardening and Tempering and Tool Forging sections (1907)](https://openlibrary.org/works/OL10862537W), 1907. Leans on its drawings
-- [Forge-Practice and Heat Treatment of Steel, John Lord Bacon, 3rd ed. rev. Edward R. Markham (1919)](https://archive.org/details/forgepracticehea00bacorich), 1919
-- [Blacksmith-Shop Equipment; Hand Forging; Tool Dressing (International Textbook Co., 1916)](https://openlibrary.org/works/OL1490552W), 1916
+- **Page built:** [Heat treating steel for hardness](../../pages/tools-and-materials/T257-heat-treating-steel-for-hardness.md)
 
 ## T258 Making the shop's own hand tools
 
 Which hand tools must the shop forge first to keep forging, and what size and steel should each be?
 
-- **Handbook cover:** rich (11 mapped). Works found: 102, likely useful: 3 to 5.
+- **Handbook cover:** rich (12 mapped). Works found: 102, likely useful: 3 to 5.
 - **Needs first:** heavy steel block for anvil, hammer, scrap steel stock
 - [Hand Forging and Wrought-Iron Ornamental Work, Thomas F. Googerty (Popular Mechanics, 1911)](https://archive.org/details/hand-forging-and-wrought-iron-ornamental-work), 1911. Leans on its drawings
+- [American Blacksmithing, Toolsmiths' and Steelworkers' Manual (Frederick J. Drake & Co., 1916), author not shown in sample](https://archive.org/details/americanblacksmi1916holm), 1916
 - [The Blacksmith's Guide, Hardening and Tempering and Tool Forging sections (1907)](https://openlibrary.org/works/OL10862537W), 1907. Leans on its drawings
 - [Blacksmith-Shop Equipment; Hand Forging; Tool Dressing (International Textbook Co., 1916)](https://openlibrary.org/works/OL1490552W), 1916
 - [The Mechanician: A Treatise on the Construction and Manipulation of Tools (1879), author not shown in sample](https://openlibrary.org/works/OL7858297W), 1879. Leans on its drawings
 - [The Mechanician (1879), Cornell University Library copy; same work as book 3](https://openlibrary.org/works/OL18115208W), 1879. Leans on its drawings
-- [The Complete Practical Machinist, Joshua Rose (1885 edition)](https://archive.org/details/completepractica00roserich), 1885
+- **Page built:** [Making the shop's own hand tools](../../pages/tools-and-materials/T258-making-the-shop-s-own-hand-tools.md)
 
 ## T259 Forging farm and household implements
 
 Which farm and household items should the forge repair or replace first, given limited scrap and fuel?
 
-- **Handbook cover:** fair (3 mapped). Works found: 74, likely useful: 3 to 5.
+- **Handbook cover:** fair (4 mapped). Works found: 74, likely useful: 3 to 5.
 - **Needs first:** anvil or steel block, scrap leaf springs or rebar, working forge fire
+- [American Blacksmithing, Toolsmiths' and Steelworkers' Manual (Frederick J. Drake & Co., 1916), author not shown in sample](https://archive.org/details/americanblacksmi1916holm), 1916
 - [Forge-Practice and Heat Treatment of Steel, John Lord Bacon, 3rd ed. rev. Edward R. Markham (1919)](https://archive.org/details/forgepracticehea00bacorich), 1919
 - [Hand-Forging and Wrought-Iron Ornamental Work, Thomas F. Googerty (1911), figure list and one scroll page](https://archive.org/details/cu31924020587873), 1911. Leans on its drawings
 - [Hand-Forging and Wrought-Iron Ornamental Work (1911), Google scan; author not shown in the pages given](https://openlibrary.org/works/OL5847924W), 1911. Leans on its drawings
@@ -183,8 +191,9 @@ Which farm and household items should the forge repair or replace first, given l
 
 Which salvaged pieces are plain carbon steel, and which are alloy or stainless, based on spark and file tests?
 
-- **Handbook cover:** fair (3 mapped). Works found: 2,380, likely useful: 107 to 142.
+- **Handbook cover:** fair (4 mapped). Works found: 2,380, likely useful: 107 to 142.
 - **Needs first:** bench grinder, steel scrap samples, dark workshop light
+- [A Short Handbook of Heat Treatment, I. Kamenichny (Peace Publishers, Moscow)](https://archive.org/details/in.ernet.dli.2015.350245), no year. Careful: Cyanide salt case-hardening is highly toxic; avoid without proper ventilation and training.
 - [Methods for the Identification of Aircraft Tubing of Plain Carbon Steel and Chromium-Molybdenum Steel, W. H. Mutchler and R. W. Buzzard, NACA Technical Note No. 350 (1930)](https://ntrs.nasa.gov/citations/19930081101), 1930
 - [Methods for the Identification of Aircraft Tubing of Plain Carbon Steel and Chromium-Molybdenum Steel, NACA Technical Note 350, Mutchler and Buzzard (1930)](https://archive.org/details/nasa_techdoc_19930081101), 1930
 - [Methods for the Identification of Aircraft Tubing of Plain Carbon Steel and Chromium-Molybdenum Steel, NACA Technical Note 350, Mutchler and Buzzard (1930), NTRS copy](https://archive.org/details/NASA_NTRS_Archive_19930081101), 1930
@@ -193,53 +202,56 @@ Which salvaged pieces are plain carbon steel, and which are alloy or stainless, 
 
 What cooling method and temperature range softens or refines this steel enough to file, cut and drill?
 
-- **Handbook cover:** rich (12 mapped). Works found: 2,289, likely useful: 35 to 68.
+- **Handbook cover:** rich (15 mapped). Works found: 2,289, likely useful: 35 to 68.
 - **Needs first:** forge or furnace, sand or ash for slow cooling, heat-colour chart
+- [The Tool Hardeners' Handbook on Steel (Spear & Jackson Ltd., Sheffield), author not shown, undated](https://archive.org/details/ToolHardnersHandbookOnSteel), no year. Careful: Lead and salt bath heating hazards not addressed in sample; some methods dated.
 - [Heat Treating and Inspection of Metals, TM 1-423, War Department technical manual (1941)](https://openlibrary.org/works/OL5451722W), 1941
+- [A Short Handbook of Heat Treatment, I. Kamenichny (Peace Publishers, Moscow)](https://archive.org/details/in.ernet.dli.2015.350245), no year. Careful: Cyanide salt case-hardening is highly toxic; avoid without proper ventilation and training.
 - [Forging: Manual of Practical Instruction in Hand Forging of Wrought Iron and Steel (1919); author not shown in excerpt](https://archive.org/details/forgingmanualpr00jerngoog), 1919. Leans on its drawings. Careful: Cyanide hardening uses toxic cyanide salts; handle with strict care.
 - [Forging: Manual of Practical Instruction in Hand Forging of Wrought Iron and Steel (1917); author not shown in excerpt](https://archive.org/details/forgingmanualpr01jerngoog), 1917. Leans on its drawings. Careful: Cyanide hardening uses toxic cyanide salts; handle with strict care.
 - [The Complete Practical Machinist, Joshua Rose (1885 edition)](https://archive.org/details/completepractica00roserich), 1885
-- [The Heat Treatment of Tool Steel, Harry Brearley (1918)](https://archive.org/details/TheHeatTreatmentOfSteel), 1918. Leans on its drawings
-- [Heat Treatment and Properties of Iron and Steel, NBS Monograph 88, Digges, Rosenberg and Geil (1966)](https://archive.org/details/DTIC_ADA361141), 1966. Careful: Lists cyaniding and salt baths without cyanide poison warnings.
+- **Page built:** [Annealing and normalizing to soften steel](../../pages/tools-and-materials/T261-annealing-and-normalizing-to-soften-steel.md)
 
 ## T262 Choosing a quench medium for hardening
 
 Which quench medium (water, brine, oil or air) gives enough hardness without cracking this steel part?
 
-- **Handbook cover:** rich (9 mapped). Works found: 2,724, likely useful: 40 to 79.
+- **Handbook cover:** rich (10 mapped). Works found: 2,724, likely useful: 40 to 79.
 - **Needs first:** clean quench tank, tongs and gloves, lard or vegetable oil
+- [The Tool Hardeners' Handbook on Steel (Spear & Jackson Ltd., Sheffield), author not shown, undated](https://archive.org/details/ToolHardnersHandbookOnSteel), no year. Careful: Lead and salt bath heating hazards not addressed in sample; some methods dated.
 - [Heat Treating and Inspection of Metals, TM 1-423, War Department technical manual (1941)](https://openlibrary.org/works/OL5451722W), 1941
 - [Hardening, Tempering and Heat Treatment, Tubal Cain, Argus Books Workshop Practice Series (1990)](https://archive.org/details/Hardening_Tempering_And_Heat_Treatment_For_Model_Engineers_By_Tubal_Cain_Argus_B), no year
 - [The Blacksmith's Guide, Hardening and Tempering and Tool Forging sections (1907)](https://openlibrary.org/works/OL10862537W), 1907. Leans on its drawings
 - [The Heat Treatment of Tool Steel, Harry Brearley (1918)](https://archive.org/details/TheHeatTreatmentOfSteel), 1918. Leans on its drawings
 - [Heat Treatment and Properties of Iron and Steel, NBS Monograph 88, Digges, Rosenberg and Geil (1966)](https://archive.org/details/DTIC_ADA361141), 1966. Careful: Lists cyaniding and salt baths without cyanide poison warnings.
-- [Tool-Steel: A Concise Handbook on Tool-Steel in General (1902), anonymous](https://archive.org/details/toolsteelconcise00thal), 1902. Leans on its drawings. Careful: Lead and yellow prussiate salt baths are toxic; avoid them today.
+- **Page built:** [Choosing a quench medium for hardening](../../pages/tools-and-materials/T262-choosing-a-quench-medium-for-hardening.md)
 
 ## T263 Tempering by colour to set toughness
 
 At what straw or blue colour does this hardened part reach the hardness and toughness its job requires?
 
-- **Handbook cover:** rich (15 mapped). Works found: 7,896, likely useful: 118 to 231.
+- **Handbook cover:** rich (18 mapped). Works found: 7,896, likely useful: 118 to 231.
 - **Needs first:** bright polished test surface, heat source with control, cleaned hardened sample
+- [American Blacksmithing, Toolsmiths' and Steelworkers' Manual (Frederick J. Drake & Co., 1916), author not shown in sample](https://archive.org/details/americanblacksmi1916holm), 1916
+- [The Tool Hardeners' Handbook on Steel (Spear & Jackson Ltd., Sheffield), author not shown, undated](https://archive.org/details/ToolHardnersHandbookOnSteel), no year. Careful: Lead and salt bath heating hazards not addressed in sample; some methods dated.
 - [Heat Treating and Inspection of Metals, TM 1-423, War Department technical manual (1941)](https://openlibrary.org/works/OL5451722W), 1941
 - [Hardening, Tempering and Heat Treatment, Tubal Cain, Argus Books Workshop Practice Series (1990)](https://archive.org/details/Hardening_Tempering_And_Heat_Treatment_For_Model_Engineers_By_Tubal_Cain_Argus_B), no year
 - [The Blacksmith's Guide, Hardening and Tempering and Tool Forging sections (1907)](https://openlibrary.org/works/OL10862537W), 1907. Leans on its drawings
 - [Forge-Practice and Heat Treatment of Steel, John Lord Bacon, 3rd ed. rev. Edward R. Markham (1919)](https://archive.org/details/forgepracticehea00bacorich), 1919
-- [Forging: Manual of Practical Instruction in Hand Forging of Wrought Iron and Steel (1919); author not shown in excerpt](https://archive.org/details/forgingmanualpr00jerngoog), 1919. Leans on its drawings. Careful: Cyanide hardening uses toxic cyanide salts; handle with strict care.
-- [Forging: Manual of Practical Instruction in Hand Forging of Wrought Iron and Steel (1917); author not shown in excerpt](https://archive.org/details/forgingmanualpr01jerngoog), 1917. Leans on its drawings. Careful: Cyanide hardening uses toxic cyanide salts; handle with strict care.
+- **Page built:** [Tempering by colour to set toughness](../../pages/tools-and-materials/T263-tempering-by-colour-to-set-toughness.md)
 
 ## T264 Testing hardness and toughness of treated steel
 
 Does the treated part pass simple file, scratch, bend and drop tests that show its hardness and toughness are right?
 
-- **Handbook cover:** rich (7 mapped). Works found: 32k, likely useful: 466 to 912.
+- **Handbook cover:** rich (8 mapped). Works found: 32k, likely useful: 466 to 912.
 - **Needs first:** set of test files, reference steel bars of known hardness, record book
 - [Heat Treating and Inspection of Metals, TM 1-423, War Department technical manual (1941)](https://openlibrary.org/works/OL5451722W), 1941
+- [A Short Handbook of Heat Treatment, I. Kamenichny (Peace Publishers, Moscow)](https://archive.org/details/in.ernet.dli.2015.350245), no year. Careful: Cyanide salt case-hardening is highly toxic; avoid without proper ventilation and training.
 - [Forging: Manual of Practical Instruction in Hand Forging of Wrought Iron and Steel (1919); author not shown in excerpt](https://archive.org/details/forgingmanualpr00jerngoog), 1919. Leans on its drawings. Careful: Cyanide hardening uses toxic cyanide salts; handle with strict care.
 - [Forging: Manual of Practical Instruction in Hand Forging of Wrought Iron and Steel (1917); author not shown in excerpt](https://archive.org/details/forgingmanualpr01jerngoog), 1917. Leans on its drawings. Careful: Cyanide hardening uses toxic cyanide salts; handle with strict care.
 - [The Heat Treatment of Tool Steel, Harry Brearley (1918)](https://archive.org/details/TheHeatTreatmentOfSteel), 1918. Leans on its drawings
 - [Methods for the Identification of Aircraft Tubing of Plain Carbon Steel and Chromium-Molybdenum Steel, W. H. Mutchler and R. W. Buzzard, NACA Technical Note No. 350 (1930)](https://ntrs.nasa.gov/citations/19930081101), 1930
-- [Heat-Treatment of Steel: A Comprehensive Treatise (1920), compiled and edited by Erik Oberg](https://archive.org/details/heattreatmentst00unkngoog), 1920. Careful: Carbonaceous gas casehardening is hazardous (carbon monoxide); needs ventilation.
 
 ## T265 Soft soldering copper pipe and wire
 
@@ -276,14 +288,14 @@ Which electrode size, amperage and power source let us weld salvaged mild steel 
 
 Which flux, temperature and hammer technique reliably join wrought iron pieces in a charcoal forge?
 
-- **Handbook cover:** rich (8 mapped). Works found: 345, likely useful: 9 to 16.
+- **Handbook cover:** rich (10 mapped). Works found: 345, likely useful: 9 to 16.
 - **Needs first:** charcoal forge, anvil and hammers, sand or borax flux
 - [Soldering, Brazing and Welding, ed. Bernard E. Jones (Work handbook, 1916/1918)](https://openlibrary.org/works/OL16332924W), 1918. Leans on its drawings
 - [Hand Forging and Wrought-Iron Ornamental Work, Thomas F. Googerty (Popular Mechanics, 1911)](https://archive.org/details/hand-forging-and-wrought-iron-ornamental-work), 1911. Leans on its drawings
+- [American Blacksmithing, Toolsmiths' and Steelworkers' Manual (Frederick J. Drake & Co., 1916), author not shown in sample](https://archive.org/details/americanblacksmi1916holm), 1916
 - [Forge-Practice and Heat Treatment of Steel, John Lord Bacon, 3rd ed. rev. Edward R. Markham (1919)](https://archive.org/details/forgepracticehea00bacorich), 1919
 - [Blacksmith-Shop Equipment; Hand Forging; Tool Dressing (International Textbook Co., 1916)](https://openlibrary.org/works/OL1490552W), 1916
 - [Forging: Manual of Practical Instruction in Hand Forging of Wrought Iron and Steel (1919); author not shown in excerpt](https://archive.org/details/forgingmanualpr00jerngoog), 1919. Leans on its drawings. Careful: Cyanide hardening uses toxic cyanide salts; handle with strict care.
-- [Forging: Manual of Practical Instruction in Hand Forging of Wrought Iron and Steel (1917); author not shown in excerpt](https://archive.org/details/forgingmanualpr01jerngoog), 1917. Leans on its drawings. Careful: Cyanide hardening uses toxic cyanide salts; handle with strict care.
 
 ## T269 Testing welded and brazed joints
 
@@ -316,14 +328,15 @@ Which power source suits each machine: treadle, belt from engine, water wheel, o
 
 Which salvaged steel and grind angle cut mild steel without chatter or fast wear?
 
-- **Handbook cover:** rich (7 mapped). Works found: 11k, likely useful: 172 to 330.
+- **Handbook cover:** rich (8 mapped). Works found: 11k, likely useful: 172 to 330.
 - **Needs first:** salvaged tool steel, bench grinder, quench oil or water
 - [The Blacksmith's Guide, Hardening and Tempering and Tool Forging sections (1907)](https://openlibrary.org/works/OL10862537W), 1907. Leans on its drawings
 - [Lathe and Planer Tools, Machinery's Reference Series No. 7, 4th ed. (1912), W. J. Kaup and others](https://openlibrary.org/works/OL16758899W), 1912. Leans on its drawings. Careful: Cutting speeds are for old tool steels; check modern values.
+- [A Short Handbook of Heat Treatment, I. Kamenichny (Peace Publishers, Moscow)](https://archive.org/details/in.ernet.dli.2015.350245), no year. Careful: Cyanide salt case-hardening is highly toxic; avoid without proper ventilation and training.
 - [The Complete Practical Machinist, Joshua Rose (1885 edition)](https://archive.org/details/completepractica00roserich), 1885
 - [Machinery's Reference Series No. 31, Screw Thread Tools and Gages (Industrial Press, 1909; chapter authors listed)](https://archive.org/details/machinerysreferenceseriesno31screwthreadtoolsandgauge), no year
 - [Machinery's Reference Series No. 32, Screw Thread Cutting (Industrial Press, 1909; chapter authors listed)](https://archive.org/details/machinerysreferenceseriesno32screwthreadcutting), no year
-- [Lathe Work for Beginners: A Practical Treatise (1922), Raymond Francis Yates](https://archive.org/details/latheworkforbegi00yate), 1922. Leans on its drawings
+- **Page built:** [Making and sharpening lathe cutting tools](../../pages/tools-and-materials/T272-making-and-sharpening-lathe-cutting-tools.md)
 
 ## T273 Checking machine tool alignment and accuracy
 
@@ -347,6 +360,7 @@ Which change gears and tooling produce the thread pitch needed for bolts and nut
 - [Building a Small Lathe, L. C. Mason (TEE Publishing; first ed. 1977, reprint 2001)](https://archive.org/details/buildingasmalllathebyl.c.mason), no year. Leans on its drawings. Careful: Methods untested to current safety standards, per publisher's own warning.
 - [Machinery's Reference Series No. 31, Screw Thread Tools and Gages (Industrial Press, 1909; chapter authors listed)](https://archive.org/details/machinerysreferenceseriesno31screwthreadtoolsandgauge), no year
 - [Machinery's Reference Series No. 32, Screw Thread Cutting (Industrial Press, 1909; chapter authors listed)](https://archive.org/details/machinerysreferenceseriesno32screwthreadcutting), no year
+- **Page built:** [Cutting screw threads on a lathe](../../pages/tools-and-materials/T274-cutting-screw-threads-on-a-lathe.md)
 
 ## T275 Building a trusted reference length standard
 
@@ -359,10 +373,11 @@ Which salvaged steel can be ground, hardened and checked into a length standard 
 
 What reading and zeroing routine keeps our calipers and micrometers within an agreed error?
 
-- **Handbook cover:** fair (2 mapped). Works found: 78, likely useful: 1 to 3.
+- **Handbook cover:** fair (3 mapped). Works found: 78, likely useful: 1 to 3.
 - **Needs first:** salvaged caliper or micrometer, reference length standard, clean cloth and light oil
 - [Basic Skills for Gages & Measurement: New Paradigm for Effective Workforce Skills (St. Louis Community College, 1995)](https://eric.ed.gov/?id=ED426194), 1995. Leans on its drawings
 - [Machinery's Reference Series No. 31, Screw Thread Tools and Gages (Industrial Press, 1909; chapter authors listed)](https://archive.org/details/machinerysreferenceseriesno31screwthreadtoolsandgauge), no year
+- [Modern Machine-Shop Practice (1901), author not shown](https://archive.org/details/modernmachinesho01roseuoft), 1901. Careful: Describes 1901 power machinery; no modern safety guidance; some practice is dated.
 
 ## T277 Identifying screw thread size and pitch
 
@@ -393,10 +408,11 @@ What tap drill size, lubricant and turning method give sound threads in our salv
 
 What clearance or interference should each fit allow so parts assemble and still hold?
 
-- **Handbook cover:** fair (2 mapped). Works found: 56k, likely useful: 819 to 1,617.
+- **Handbook cover:** fair (3 mapped). Works found: 56k, likely useful: 819 to 1,617.
 - **Needs first:** calipers or micrometer, sample shafts and holes, a fit-test log
 - [TM 37-265/266 Instruction Guide: Care and Maintenance of Ball and Roller Bearings (War Department, 1945)](https://archive.org/details/TM37-265), 1945. Careful: Dry-cleaning solvent is flammable and toxic; needs ventilation and no open flame.
 - [IS 919 (Part 2): 1993, ISO System of Limits and Fits, Part 2: Tables of Standard Tolerance Grades and Limit Deviations for Holes and Shafts (Bureau of Indian Standards)](https://archive.org/details/gov.in.is.919.2.1993), 1993
+- [Modern Machine-Shop Practice (1901), author not shown](https://archive.org/details/modernmachinesho01roseuoft), 1901. Careful: Describes 1901 power machinery; no modern safety guidance; some practice is dated.
 
 ## T280 Sharpening chisels and plane irons
 
@@ -422,7 +438,7 @@ Which filing angle, tooth set and jointing method make a salvaged handsaw cut st
 
 Which hand-made reference tests reveal an out-of-square tool, bench or board before it ruins a joint?
 
-- **Handbook cover:** rich (7 mapped). Works found: 1,327, likely useful: 19 to 38.
+- **Handbook cover:** rich (8 mapped). Works found: 1,327, likely useful: 19 to 38.
 - **Needs first:** straightedge, known-true square, marking knife
 - [Bench Work in Wood, W. F. M. Goss (1888)](https://archive.org/details/benchworkinwood02gossgoog), 1888. Leans on its drawings
 - [Bench Work in Wood, W. F. M. Goss (1890)](https://archive.org/details/benchworkinwood03gossgoog), 1890. Leans on its drawings
@@ -435,19 +451,21 @@ Which hand-made reference tests reveal an out-of-square tool, bench or board bef
 
 What tenon size and wood species hold a salvaged frame under expected load without a metal fastener?
 
-- **Handbook cover:** fair (2 mapped). Works found: 1,626, likely useful: 76 to 101.
+- **Handbook cover:** fair (3 mapped). Works found: 1,626, likely useful: 76 to 101.
 - **Needs first:** mortise chisel, brace and bit, handsaw
 - [Bench Work in Wood, W. F. M. Goss (1888)](https://archive.org/details/benchworkinwood02gossgoog), 1888. Leans on its drawings
 - [Bench Work in Wood, W. F. M. Goss (1890)](https://archive.org/details/benchworkinwood03gossgoog), 1890. Leans on its drawings
+- [The carpenters, joiners, cabinet makers, and gilders' companion (1876); author not shown in sample](https://archive.org/details/carpentersjoiner00rein), 1876
 
 ## T284 Box and drawer joints: dovetail and box
 
 Which hand-cut drawer or box joint gives adequate strength with the fewest tools and least wood waste?
 
-- **Handbook cover:** fair (2 mapped). Works found: 13, likely useful: 1 to 2.
+- **Handbook cover:** fair (3 mapped). Works found: 13, likely useful: 1 to 2.
 - **Needs first:** dovetail saw, marking knife, bench vise
 - [Bench Work in Wood, W. F. M. Goss (1888)](https://archive.org/details/benchworkinwood02gossgoog), 1888. Leans on its drawings
 - [Bench Work in Wood, W. F. M. Goss (1890)](https://archive.org/details/benchworkinwood03gossgoog), 1890. Leans on its drawings
+- [The carpenters, joiners, cabinet makers, and gilders' companion (1876); author not shown in sample](https://archive.org/details/carpentersjoiner00rein), 1876
 
 ## T285 Locating and field-testing clay deposits
 
@@ -547,8 +565,9 @@ Which spindle weight and twist give the strongest yarn from each available fiber
 
 Which local plant dyes stay colorful after repeated washing with the mordants we can make?
 
-- **Handbook cover:** thin (0 mapped). Works found: 7,196, likely useful: 545 to 656.
+- **Handbook cover:** thin (1 mapped). Works found: 7,196, likely useful: 545 to 656.
 - **Needs first:** mordant salts, large dye pots, wash test swatches
+- [A Manual of Dyeing (1910), Christopher Rawson and Knecht](https://archive.org/details/manualofdyeingfo01knec), 1910. Careful: Arsenic, chromium and other toxic mordant compounds are described with no safety guidance.
 
 ## T299 Backstrap and frame weaving
 
@@ -664,10 +683,11 @@ Which ash sources and leaching steps give the strongest usable lye per kilogram 
 
 Which low-cost test (titration, pH strips or hydrometer) best confirms a batch's concentration before use?
 
-- **Handbook cover:** fair (2 mapped). Works found: 25k, likely useful: 363 to 714.
+- **Handbook cover:** fair (3 mapped). Works found: 25k, likely useful: 363 to 714.
 - **Needs first:** pH strips, glass burette, known-strength reference
 - [Making Vinegar in the Home and on the Farm, USDA Farmers' Bulletin 1424 (1924), no author shown](https://archive.org/details/MakingVinegarInTheHomeAndOnTheFarm), 1924. Careful: Historic 1924 advice; verify current food-safety and pasteurization guidance before use.
 - [Making vinegar in the home and on the farm, USDA Farmers' Bulletin 1424 (1924), no author shown; second scan](https://archive.org/details/CAT87203540), 1924. Careful: Historic 1924 advice; verify current food-safety and pasteurization guidance before use.
+- [A Manual of Dyeing (1910), Christopher Rawson and Knecht](https://archive.org/details/manualofdyeingfo01knec), 1910. Careful: Arsenic, chromium and other toxic mordant compounds are described with no safety guidance.
 
 ## T314 Vinegar making and acid preservation
 
@@ -681,6 +701,7 @@ What starter, temperature and sugar level produce vinegar acidic enough to prese
 - [Making Vinegar in the Home and on the Farm, USDA Farmers' Bulletin 1424 (1924), no author shown](https://archive.org/details/MakingVinegarInTheHomeAndOnTheFarm), 1924. Careful: Historic 1924 advice; verify current food-safety and pasteurization guidance before use.
 - [Making vinegar in the home and on the farm, USDA Farmers' Bulletin 1424 (1924), no author shown; second scan](https://archive.org/details/CAT87203540), 1924. Careful: Historic 1924 advice; verify current food-safety and pasteurization guidance before use.
 - [Making Cider Vinegar at Home, Bulletin 258 (1904), F. H. Hall and L. L. Van Slyke, NY Agricultural Experiment Station](https://archive.org/details/MakingCiderVinegarAtHome), 1904. Careful: Century-old research; storage temperatures and acid standards may not match current rules.
+- **Page built:** [Vinegar making and acid preservation](../../pages/tools-and-materials/T314-vinegar-making-and-acid-preservation.md)
 
 ## T315 Storing and handling caustic and acid chemicals
 
@@ -725,8 +746,9 @@ Which lime type (hydrated, nonhydraulic, or hydraulic) suits each job, and does 
 
 What kiln design and burn time turn limestone or seashell into quicklime without wasting fuel?
 
-- **Handbook cover:** thin (1 mapped). Works found: 359, likely useful: 6 to 12.
+- **Handbook cover:** fair (2 mapped). Works found: 359, likely useful: 6 to 12.
 - **Needs first:** limestone or seashell, firewood or charcoal, clay bricks or stones
+- [Experiment Station Work LXII, USDA Farmers' Bulletin 435 (1911)](https://archive.org/details/CAT87204653), 1911. Careful: 1911 spray and livestock advice is historic; check current guidance before use.
 - [Practical Treatise on Limes, Hydraulic Cements, and Mortars, Q. A. Gillmore (1874 ed.)](https://archive.org/details/treatispractical00gillrich), 1874
 
 ## T322 Slaking quicklime into lime putty
@@ -754,8 +776,9 @@ Which salvaged plaster or gypsum is still usable, and how do we test its set tim
 
 Which hide or bone glue recipe holds wood joints strongest, and how long does a batch stay usable?
 
-- **Handbook cover:** thin (0 mapped). Works found: 73, likely useful: 1 to 3.
+- **Handbook cover:** thin (1 mapped). Works found: 73, likely useful: 1 to 3.
 - **Needs first:** hide or bone scraps, cooking pot and thermometer, wood test joints
+- [The carpenters, joiners, cabinet makers, and gilders' companion (1876); author not shown in sample](https://archive.org/details/carpentersjoiner00rein), 1876
 
 ## T326 Earth pigment and lime paints
 
@@ -827,8 +850,9 @@ How do we measure whether a batch resists water, flows at cold temperature, and 
 
 Which surface signs (outcrops, streambank layers, spoil heaps, plant cover) justify digging a test pit?
 
-- **Handbook cover:** thin (0 mapped). Works found: 17k, likely useful: 271 to 530.
+- **Handbook cover:** thin (1 mapped). Works found: 17k, likely useful: 271 to 530.
 - **Needs first:** local geology map, hand auger, shovel and sample bags
+- [Gold: its occurrence and extraction (1882)](https://archive.org/details/cihm_17408), 1882. Careful: Mercury amalgamation and roasting amalgam: toxic vapour, no safety guidance given.
 
 ## T336 Testing clay for bricks and pottery
 
@@ -841,8 +865,9 @@ Which simple tests (ribbon length, drying shrinkage, fired hardness) show a clay
 
 Which hand method (wedges, feather-and-tap, heat-and-water) splits local stone reliably without blasting?
 
-- **Handbook cover:** thin (0 mapped). Works found: 95, likely useful: 2 to 3.
+- **Handbook cover:** thin (1 mapped). Works found: 95, likely useful: 2 to 3.
 - **Needs first:** iron wedges, sledgehammer and feathers, stone bars
+- [Practical Masonry: A Guide to the Art of Stone Cutting, 1904](https://archive.org/details/practicalmasonry00purciala), 1904. Leans on its drawings
 
 ## T338 Digging pits and shafts safely
 
@@ -855,8 +880,9 @@ At what depth and in which soil must a hand-dug pit or shaft be timbered, benche
 
 Which field tests (streak colour, hardness, magnet, burn) separate workable ore and coal from look-alike rock?
 
-- **Handbook cover:** thin (0 mapped). Works found: 24k, likely useful: 352 to 689.
+- **Handbook cover:** thin (1 mapped). Works found: 24k, likely useful: 352 to 689.
 - **Needs first:** unglazed porcelain streak plate, steel file and hardness picks, strong magnet
+- [Gold: its occurrence and extraction (1882)](https://archive.org/details/cihm_17408), 1882. Careful: Mercury amalgamation and roasting amalgam: toxic vapour, no safety guidance given.
 
 ## T602 Sawing logs and seasoning timber
 
@@ -913,8 +939,9 @@ Does each aid match the user's height, weight and grip, and hold its load on rou
 
 Which cleaning and coating method keeps salvaged tools rust-free through a damp season?
 
-- **Handbook cover:** thin (1 mapped). Works found: 238, likely useful: 5 to 10.
+- **Handbook cover:** fair (2 mapped). Works found: 238, likely useful: 5 to 10.
 - **Needs first:** wire brushes and sand, linseed oil or wax, dry lockable storage
+- [The carpenters, joiners, cabinet makers, and gilders' companion (1876); author not shown in sample](https://archive.org/details/carpentersjoiner00rein), 1876
 - [TM 37-265/266 Instruction Guide: Care and Maintenance of Ball and Roller Bearings (War Department, 1945)](https://archive.org/details/TM37-265), 1945. Careful: Dry-cleaning solvent is flammable and toxic; needs ventilation and no open flame.
 
 ## T655 Which tools to make first

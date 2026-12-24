@@ -370,6 +370,7 @@ How far off does a compass-and-pace route log drift, and how often must the team
 - [The Seaman's Complete Daily Assistant and New Mariner's Compass (1796)](https://archive.org/details/seamanscompleted00moor), 1796. Careful: 1796 magnetic variation and log-line methods are obsolete; verify with current data.
 - [American Practical Navigator: An Epitome of Navigation, Vol. 1 (DMA, 1977; frontispiece Nathaniel Bowditch)](https://archive.org/details/DTIC_ADA082196), 1977. Careful: Radio and satellite navigation chapters describe superseded systems; use current publications.
 - [Daboll's Practical Navigation (1820), revised by Samuel Green](https://archive.org/details/dabollspractical00dabo), 1820. Careful: 1820 directions for restoring the drowned are obsolete; use current first-aid guidance.
+- **Page built:** [Compass routes and dead reckoning](../../pages/organization/T446-compass-routes-and-dead-reckoning.md)
 
 ## T448 Latitude and time from the sun
 
@@ -503,6 +504,7 @@ Which checks, in what order, locate the failed part fastest using only a multime
 - [IBM Mobile Systems HMM Vol 1 (1995); same text as Book 2, file labeled Compaq](https://archive.org/details/compaq-service-manual-cl57-1405x-45sl-n51xx-series.pdf), no year. Leans on its drawings. Careful: Describes 1995 laptops; parts and procedures are obsolete
 - [Amiga Computer Model 1000 Assembly Level Repair, Commodore-Amiga (1985)](https://archive.org/details/Amiga_Computer_Model_1000_Assembly_Level_Repair_1985_Commodore), 1985. Leans on its drawings
 - [Atari 600XL Computer Field Service Manual, Rev 1 (1983)](https://archive.org/details/Atari600XLComputerFieldServiceManualRev1), 1983. Leans on its drawings
+- **Page built:** [Diagnosing faults on circuit boards](../../pages/organization/T462-diagnosing-faults-on-circuit-boards.md)
 
 ## T463 Soldering and rework with hand tools
 
@@ -559,6 +561,7 @@ Which common faults, such as failed capacitors, dead fans, or worn batteries, ca
 - [Epson QX-10 Technical Manual: Troubleshooting (1983)](https://archive.org/details/bitsavers_epsonQX10QroubleshootingMay83_2689958), 1983. Careful: Discharge resistor value garbled in scan; verify before handling CRT anode.
 - [AN/GRR-17 R-1490 Shortwave receiver Operation and Maintenance Manual (1968)](https://archive.org/details/tm-05866-a-15-sep-1968), 1968. Leans on its drawings
 - [Technical Service Manual for Micromoog/Multimoog synthesizers (Manual No. 993 040188 002), Moog](https://archive.org/details/synthmanual-moog-micromoog-and-multimoog-service-notes), no year. Leans on its drawings
+- **Page built:** [Hand-tool repair of electronics](../../pages/organization/T468-hand-tool-repair-of-electronics.md)
 
 ## T469 Verifying digital data backups
 

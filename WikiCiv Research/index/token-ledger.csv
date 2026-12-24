@@ -1623,3 +1623,338 @@ time_utc,stage,job,counted_tokens,cache_reads,web_searches,list_price_usd,ok
 2026-12-24T21:59:39+00:00,handbook contents,Buildings T039,16250,873,0,0.00448,True
 2026-12-24T21:59:41+00:00,probe: pick,31-is-electricity-worth-it papers,5769,523,0,0.00142,True
 2026-12-24T21:59:41+00:00,handbook contents,Buildings T041,14312,873,0,0.00404,True
+2026-12-24T21:59:44+00:00,handbook contents,Buildings T648,13611,873,0,0.00365,True
+2026-12-24T21:59:44+00:00,handbook contents,Power and T346,11369,873,0,0.00296,True
+2026-12-24T21:59:46+00:00,probe: pick,33-starting-poultry papers,6804,523,0,0.00167,True
+2026-12-24T21:59:49+00:00,handbook contents,Buildings T026,15907,873,0,0.00436,True
+2026-12-24T21:59:49+00:00,probe: rate,24-canning 0,8665,566,0,0.00317,True
+2026-12-24T21:59:58+00:00,handbook contents,Power and T351,16066,873,0,0.00426,True
+2026-12-24T22:00:03+00:00,pages: choose,T209,23088,646,0,0.10159,True
+2026-12-24T22:00:04+00:00,pages: choose,T523,28234,646,0,0.12035,True
+2026-12-24T22:00:05+00:00,probe: rate,24-canning 60,7391,566,0,0.00256,True
+2026-12-24T22:00:05+00:00,pages: choose,T176,47022,646,0,0.19749,True
+2026-12-24T22:00:06+00:00,handbook contents,Power and T352,14390,873,0,0.00395,True
+2026-12-24T22:00:07+00:00,pages: choose,T133,48710,646,0,0.20642,True
+2026-12-24T22:00:07+00:00,pages: choose,T117,36777,646,0,0.15604,True
+2026-12-24T22:00:09+00:00,handbook contents,Power and T362,15831,873,0,0.00419,True
+2026-12-24T22:00:10+00:00,pages: choose,T514,29814,646,0,0.12879,True
+2026-12-24T22:00:10+00:00,extract facts,28-wagon-wheel/2 r2,14367,745,0,0.00294,True
+2026-12-24T22:00:10+00:00,extract facts,28-wagon-wheel/3 r2,3563,745,0,0.0008,True
+2026-12-24T22:00:10+00:00,pages: review,T176,5097,559,0,0.02424,True
+2026-12-24T22:00:12+00:00,pages: review,T209,4763,559,0,0.02569,True
+2026-12-24T22:00:12+00:00,pages: choose,T118,49917,646,0,0.21221,True
+2026-12-24T22:00:12+00:00,extract facts,28-wagon-wheel/4 r2,6907,745,0,0.0016,True
+2026-12-24T22:00:12+00:00,extract facts,28-wagon-wheel/1 r2,13703,745,0,0.00294,True
+2026-12-24T22:00:13+00:00,pages: review,T117,4876,559,0,0.02294,True
+2026-12-24T22:00:14+00:00,handbook contents,Power and T613,16138,873,0,0.00401,True
+2026-12-24T22:00:14+00:00,extract facts,28-wagon-wheel/10 r2,6447,745,0,0.00134,True
+2026-12-24T22:00:14+00:00,handbook contents,Power and T369,14926,873,0,0.00383,True
+2026-12-24T22:00:15+00:00,pages: review,T523,5894,559,0,0.03279,True
+2026-12-24T22:00:16+00:00,probe: rate,24-canning 120,5939,566,0,0.00201,True
+2026-12-24T22:00:17+00:00,pages: review,T133,6113,559,0,0.03179,True
+2026-12-24T22:00:18+00:00,extract facts,28-wagon-wheel/5 r2,9987,745,0,0.0027,True
+2026-12-24T22:00:21+00:00,handbook contents,Power and T381,18251,873,0,0.00482,True
+2026-12-24T22:00:21+00:00,pages: review,T514,6709,559,0,0.03614,True
+2026-12-24T22:00:22+00:00,probe: pick,30-working-horses old books,2477,523,0,0.00071,True
+2026-12-24T22:00:22+00:00,probe: pick,30-working-horses handbooks,2688,523,0,0.00081,True
+2026-12-24T22:00:23+00:00,pages: choose,T525,34748,646,0,0.14676,True
+2026-12-24T22:00:23+00:00,check facts,28-wagon-wheel/5 r2,4122,550,0,0.00107,True
+2026-12-24T22:00:23+00:00,handbook contents,Power and T610,17017,873,0,0.00426,True
+2026-12-24T22:00:23+00:00,pages: choose,T126,36320,646,0,0.15142,True
+2026-12-24T22:00:26+00:00,handbook contents,Tools and T281,17947,873,0,0.00448,True
+2026-12-24T22:00:28+00:00,pages: review,T118,8680,559,0,0.04641,True
+2026-12-24T22:00:28+00:00,pages: review,T126,3053,559,0,0.01528,True
+2026-12-24T22:00:29+00:00,handbook contents,Power and T663,18553,873,0,0.00544,True
+2026-12-24T22:00:30+00:00,handbook contents,Tools and T303,16561,873,0,0.0042,True
+2026-12-24T22:00:30+00:00,pages: review,T525,5823,559,0,0.02869,True
+2026-12-24T22:00:31+00:00,extract facts,28-wagon-wheel/7 r2,18244,745,0,0.00515,True
+2026-12-24T22:00:32+00:00,handbook contents,Power and T393,14397,873,0,0.0036,True
+2026-12-24T22:00:33+00:00,extract facts,28-wagon-wheel/11 r2,8789,745,0,0.00311,True
+2026-12-24T22:00:35+00:00,extract facts,28-wagon-wheel/9 r2,12682,745,0,0.00426,True
+2026-12-24T22:00:36+00:00,extract facts,32-is-this-building-safe/2 r2,16027,745,0,0.00393,True
+2026-12-24T22:00:37+00:00,extract facts,32-is-this-building-safe/3 r2,16830,745,0,0.00415,True
+2026-12-24T22:00:38+00:00,handbook contents,Power and T387,16531,873,0,0.00448,True
+2026-12-24T22:00:38+00:00,pages: choose,T536,50159,646,0,0.21139,True
+2026-12-24T22:00:39+00:00,handbook contents,Tools and T605,17167,873,0,0.00477,True
+2026-12-24T22:00:40+00:00,pages: choose,T468,21929,646,0,0.09528,True
+2026-12-24T22:00:40+00:00,extract facts,28-wagon-wheel/8 r2,16891,745,0,0.00573,True
+2026-12-24T22:00:41+00:00,extract facts,28-wagon-wheel/12 r2,13504,745,0,0.00403,True
+2026-12-24T22:00:41+00:00,handbook contents,Power and T390,17072,873,0,0.00427,True
+2026-12-24T22:00:42+00:00,extract facts,28-wagon-wheel/6 r2,21508,745,0,0.00683,True
+2026-12-24T22:00:42+00:00,pages: choose,T520,26959,646,0,0.119,True
+2026-12-24T22:00:43+00:00,pages: choose,T128,32431,646,0,0.13879,True
+2026-12-24T22:00:43+00:00,check facts,32-is-this-building-safe/2 r2,6507,550,0,0.00169,True
+2026-12-24T22:00:44+00:00,handbook contents,Power and T372,14134,873,0,0.0037,True
+2026-12-24T22:00:44+00:00,check facts,28-wagon-wheel/11 r2,7754,550,0,0.00223,True
+2026-12-24T22:00:45+00:00,check facts,28-wagon-wheel/9 r2,9962,550,0,0.00262,True
+2026-12-24T22:00:45+00:00,check facts,28-wagon-wheel/7 r2,10424,550,0,0.00307,True
+2026-12-24T22:00:46+00:00,extract facts,23-growing-wheat/4 r2,3529,745,0,0.00088,True
+2026-12-24T22:00:47+00:00,pages: review,T468,5956,559,0,0.02967,True
+2026-12-24T22:00:48+00:00,pages: choose,T155,22541,646,0,0.1006,True
+2026-12-24T22:00:48+00:00,pages: review,T128,5689,559,0,0.02698,True
+2026-12-24T22:00:49+00:00,extract facts,31-is-electricity-worth-it/5 r2,18103,745,0,0.0053,True
+2026-12-24T22:00:49+00:00,extract facts,23-growing-wheat/7 r2,15683,745,0,0.00322,True
+2026-12-24T22:00:49+00:00,pages: choose,T642,39532,646,0,0.16896,True
+2026-12-24T22:00:49+00:00,handbook contents,Tools and T307,12860,873,0,0.00307,True
+2026-12-24T22:00:50+00:00,pages: choose,T159,49679,646,0,0.20893,True
+2026-12-24T22:00:51+00:00,extract facts,31-is-electricity-worth-it/3 r2,18542,745,0,0.00567,True
+2026-12-24T22:00:51+00:00,pages: review,T536,7385,559,0,0.04039,True
+2026-12-24T22:00:51+00:00,check facts,28-wagon-wheel/12 r2,8635,550,0,0.00237,True
+2026-12-24T22:00:52+00:00,check facts,28-wagon-wheel/6 r2,8031,550,0,0.00219,True
+2026-12-24T22:00:52+00:00,handbook contents,Tools and T660,8283,873,0,0.00204,True
+2026-12-24T22:00:53+00:00,extract facts,31-is-electricity-worth-it/4 r2,21165,745,0,0.00636,True
+2026-12-24T22:00:54+00:00,extract facts,32-is-this-building-safe/4 r2,19749,745,0,0.00623,True
+2026-12-24T22:00:55+00:00,pages: review,T520,8100,559,0,0.04202,True
+2026-12-24T22:00:55+00:00,extract facts,32-is-this-building-safe/5 r2,20094,745,0,0.00624,True
+2026-12-24T22:00:55+00:00,pages: review,T155,4323,559,0,0.02301,True
+2026-12-24T22:00:56+00:00,check facts,28-wagon-wheel/8 r2,11748,550,0,0.00335,True
+2026-12-24T22:00:57+00:00,extract facts,31-is-electricity-worth-it/1 r2,21846,745,0,0.00676,True
+2026-12-24T22:00:57+00:00,handbook contents,Tools and T315,13824,873,0,0.00329,True
+2026-12-24T22:00:57+00:00,extract facts,31-is-electricity-worth-it/6 r2,20136,745,0,0.00648,True
+2026-12-24T22:00:58+00:00,pages: review,T642,6089,559,0,0.03083,True
+2026-12-24T22:00:58+00:00,check facts,32-is-this-building-safe/3 r2,14130,550,0,0.0043,True
+2026-12-24T22:00:59+00:00,extract facts,32-is-this-building-safe/1 r2,20066,745,0,0.00657,True
+2026-12-24T22:00:59+00:00,extract facts,23-growing-wheat/3 r2,18685,745,0,0.00495,True
+2026-12-24T22:00:59+00:00,extract facts,32-is-this-building-safe/6 r2,23196,745,0,0.00716,True
+2026-12-24T22:01:00+00:00,extract facts,31-is-electricity-worth-it/2 r2,23341,745,0,0.00726,True
+2026-12-24T22:01:00+00:00,handbook contents,Tools and T328,15749,873,0,0.00345,True
+2026-12-24T22:01:01+00:00,check facts,31-is-electricity-worth-it/5 r2,6842,550,0,0.00215,True
+2026-12-24T22:01:02+00:00,pages: review,T159,7334,559,0,0.03856,True
+2026-12-24T22:01:02+00:00,extract facts,23-growing-wheat/5 r2,18223,745,0,0.00525,True
+2026-12-24T22:01:03+00:00,extract facts,23-growing-wheat/2 r2,17166,745,0,0.00512,True
+2026-12-24T22:01:03+00:00,handbook contents,Power and T395,15948,873,0,0.00389,True
+2026-12-24T22:01:03+00:00,handbook contents,Tools and T334,16840,873,0,0.00435,True
+2026-12-24T22:01:03+00:00,extract facts,32-is-this-building-safe/7 r2,18316,745,0,0.00509,True
+2026-12-24T22:01:04+00:00,probe: pick,34-herd-size-and-inbreeding papers,6822,523,0,0.0017,True
+2026-12-24T22:01:04+00:00,handbook contents,Tools and T325,15823,873,0,0.00408,True
+2026-12-24T22:01:04+00:00,handbook contents,Tools and T250,23487,873,0,0.007,True
+2026-12-24T22:01:04+00:00,check facts,31-is-electricity-worth-it/3 r2,7995,550,0,0.00246,True
+2026-12-24T22:01:05+00:00,check facts,23-growing-wheat/3 r2,4216,550,0,0.00107,True
+2026-12-24T22:01:05+00:00,extract facts,23-growing-wheat/6 r2,19088,745,0,0.0057,True
+2026-12-24T22:01:06+00:00,write cards,22-metal-composition,29464,0,0,0.01149,True
+2026-12-24T22:01:06+00:00,pages: choose,T446,36683,646,0,0.15454,True
+2026-12-24T22:01:06+00:00,check facts,32-is-this-building-safe/6 r2,5189,550,0,0.00141,True
+2026-12-24T22:01:07+00:00,check facts,32-is-this-building-safe/4 r2,10155,550,0,0.00281,True
+2026-12-24T22:01:07+00:00,check facts,32-is-this-building-safe/5 r2,9857,550,0,0.00258,True
+2026-12-24T22:01:07+00:00,check facts,31-is-electricity-worth-it/4 r2,11888,550,0,0.00325,True
+2026-12-24T22:01:07+00:00,pages: choose,T173,31638,646,0,0.13823,True
+2026-12-24T22:01:08+00:00,pages: choose,T012,27816,646,0,0.12023,True
+2026-12-24T22:01:09+00:00,pages: choose,T194,22665,646,0,0.09671,True
+2026-12-24T22:01:09+00:00,handbook contents,Tools and T311,18981,873,0,0.00517,True
+2026-12-24T22:01:09+00:00,probe: rate,28-wagon-wheel 0,6788,566,0,0.00227,True
+2026-12-24T22:01:10+00:00,check facts,31-is-electricity-worth-it/1 r2,9258,550,0,0.00259,True
+2026-12-24T22:01:10+00:00,check facts,31-is-electricity-worth-it/6 r2,11750,550,0,0.00311,True
+2026-12-24T22:01:10+00:00,check facts,32-is-this-building-safe/7 r2,5081,550,0,0.00141,True
+2026-12-24T22:01:11+00:00,extract facts,23-growing-wheat/8 r2,19967,745,0,0.00574,True
+2026-12-24T22:01:11+00:00,pages: choose,T272,32882,646,0,0.14379,True
+2026-12-24T22:01:13+00:00,pages: review,T194,5267,559,0,0.02413,True
+2026-12-24T22:01:13+00:00,check facts,32-is-this-building-safe/1 r2,10173,550,0,0.00298,True
+2026-12-24T22:01:13+00:00,probe: rate,28-wagon-wheel 60,2668,566,0,0.00078,True
+2026-12-24T22:01:14+00:00,probe: pick,38-land-and-labour-to-feed-us handbooks,2829,523,0,0.0008,True
+2026-12-24T22:01:14+00:00,probe: pick,42-tools-that-make-tools old books,3270,523,0,0.00102,True
+2026-12-24T22:01:15+00:00,pages: review,T446,4964,559,0,0.02615,True
+2026-12-24T22:01:15+00:00,extract facts,31-is-electricity-worth-it/8 r2,5167,745,0,0.00164,True
+2026-12-24T22:01:15+00:00,check facts,23-growing-wheat/6 r2,9646,550,0,0.00253,True
+2026-12-24T22:01:15+00:00,pages: review,T173,6007,559,0,0.02995,True
+2026-12-24T22:01:15+00:00,extract facts,33-starting-poultry/4 r2,13924,745,0,0.00442,True
+2026-12-24T22:01:15+00:00,probe: pick,41-keeping-records-a-hundred-years handbooks,2948,523,0,0.00095,True
+2026-12-24T22:01:16+00:00,check facts,31-is-electricity-worth-it/2 r2,11233,550,0,0.0033,True
+2026-12-24T22:01:17+00:00,check facts,23-growing-wheat/2 r2,10609,550,0,0.003,True
+2026-12-24T22:01:17+00:00,check facts,23-growing-wheat/5 r2,10918,550,0,0.00323,True
+2026-12-24T22:01:18+00:00,check facts,31-is-electricity-worth-it/8 r2,1999,550,0,0.00047,True
+2026-12-24T22:01:18+00:00,probe: pick,39-motors-into-generators wikis,3160,523,0,0.00087,True
+2026-12-24T22:01:18+00:00,pages: choose,T563,27194,646,0,0.11985,True
+2026-12-24T22:01:18+00:00,probe: pick,42-tools-that-make-tools wikis,2947,523,0,0.00084,True
+2026-12-24T22:01:19+00:00,handbook contents,Tools and T331,18760,873,0,0.00489,True
+2026-12-24T22:01:19+00:00,extract facts,31-is-electricity-worth-it/11 r2,6212,745,0,0.00181,True
+2026-12-24T22:01:19+00:00,probe: pick,40-roads-carts-and-fuel wikis,4571,523,0,0.00122,True
+2026-12-24T22:01:20+00:00,extract facts,31-is-electricity-worth-it/12 r2,16249,745,0,0.00335,True
+2026-12-24T22:01:20+00:00,extract facts,23-growing-wheat/1 r2,22972,745,0,0.00763,True
+2026-12-24T22:01:21+00:00,pages: review,T012,6438,559,0,0.03537,True
+2026-12-24T22:01:21+00:00,extract facts,33-starting-poultry/5 r2,20556,745,0,0.00617,True
+2026-12-24T22:01:22+00:00,extract facts,32-is-this-building-safe/8 r2,18915,745,0,0.00554,True
+2026-12-24T22:01:22+00:00,handbook contents,Tools and T294,14907,873,0,0.00378,True
+2026-12-24T22:01:23+00:00,check facts,23-growing-wheat/8 r2,10394,550,0,0.00293,True
+2026-12-24T22:01:24+00:00,handbook contents,Transport T064,14898,873,0,0.00369,True
+2026-12-24T22:01:24+00:00,extract facts,33-starting-poultry/3 r2,20339,745,0,0.00635,True
+2026-12-24T22:01:24+00:00,extract facts,33-starting-poultry/6 r2,21901,745,0,0.00684,True
+2026-12-24T22:01:25+00:00,check facts,31-is-electricity-worth-it/11 r2,3842,550,0,0.00103,True
+2026-12-24T22:01:25+00:00,extract facts,33-starting-poultry/1 r2,21817,745,0,0.00687,True
+2026-12-24T22:01:25+00:00,handbook contents,Tools and T339,16763,873,0,0.00441,True
+2026-12-24T22:01:25+00:00,pages: choose,T591,44786,646,0,0.19545,True
+2026-12-24T22:01:25+00:00,pages: review,T272,8327,559,0,0.044,True
+2026-12-24T22:01:26+00:00,handbook contents,Tools and T337,14417,873,0,0.00381,True
+2026-12-24T22:01:26+00:00,extract facts,31-is-electricity-worth-it/9 r2,10961,745,0,0.00352,True
+2026-12-24T22:01:26+00:00,handbook contents,Transport T057,11201,873,0,0.00295,True
+2026-12-24T22:01:27+00:00,handbook contents,Tools and T657,15999,873,0,0.0039,True
+2026-12-24T22:01:28+00:00,check facts,33-starting-poultry/4 r2,9878,550,0,0.00275,True
+2026-12-24T22:01:29+00:00,handbook contents,Tools and T605,16342,873,0,0.00402,True
+2026-12-24T22:01:29+00:00,extract facts,31-is-electricity-worth-it/13 r2,13792,745,0,0.00366,True
+2026-12-24T22:01:29+00:00,check facts,32-is-this-building-safe/8 r2,7773,550,0,0.00198,True
+2026-12-24T22:01:29+00:00,check facts,31-is-electricity-worth-it/9 r2,2009,550,0,0.0005,True
+2026-12-24T22:01:31+00:00,extract facts,31-is-electricity-worth-it/7 r2,19842,745,0,0.00616,True
+2026-12-24T22:01:31+00:00,check facts,23-growing-wheat/1 r2,7034,550,0,0.00204,True
+2026-12-24T22:01:31+00:00,pages: review,T563,7376,559,0,0.03891,True
+2026-12-24T22:01:31+00:00,pages: choose,T594,27273,646,0,0.12125,True
+2026-12-24T22:01:32+00:00,check facts,33-starting-poultry/1 r2,7259,550,0,0.00188,True
+2026-12-24T22:01:32+00:00,handbook contents,Transport T067,14348,873,0,0.0038,True
+2026-12-24T22:01:32+00:00,handbook contents,Transport T081,13488,873,0,0.00362,True
+2026-12-24T22:01:33+00:00,check facts,33-starting-poultry/5 r2,7404,550,0,0.00219,True
+2026-12-24T22:01:34+00:00,check facts,33-starting-poultry/6 r2,8937,550,0,0.00237,True
+2026-12-24T22:01:35+00:00,check facts,33-starting-poultry/3 r2,9908,550,0,0.0027,True
+2026-12-24T22:01:35+00:00,extract facts,31-is-electricity-worth-it/10 r2,16606,745,0,0.0051,True
+2026-12-24T22:01:36+00:00,write cards,25-earth-walls,37638,0,0,0.01549,True
+2026-12-24T22:01:37+00:00,check facts,31-is-electricity-worth-it/13 r2,8160,550,0,0.00209,True
+2026-12-24T22:01:37+00:00,handbook contents,Tools and T608,15454,873,0,0.00406,True
+2026-12-24T22:01:38+00:00,extract facts,42-tools-that-make-tools/1 r2,13289,745,0,0.00392,True
+2026-12-24T22:01:39+00:00,pages: review,T591,6472,559,0,0.03546,True
+2026-12-24T22:01:39+00:00,pages: review,T594,6021,559,0,0.03053,True
+2026-12-24T22:01:40+00:00,check facts,31-is-electricity-worth-it/7 r2,7765,550,0,0.00205,True
+2026-12-24T22:01:40+00:00,extract facts,23-growing-wheat/9 r2,22128,745,0,0.00703,True
+2026-12-24T22:01:41+00:00,check facts,31-is-electricity-worth-it/10 r2,3396,550,0,0.00095,True
+2026-12-24T22:01:41+00:00,handbook contents,Transport T078,13006,873,0,0.0034,True
+2026-12-24T22:01:41+00:00,probe: pick,40-roads-carts-and-fuel papers,6681,523,0,0.00164,True
+2026-12-24T22:01:42+00:00,extract facts,32-is-this-building-safe/9 r2,29791,14007,0,0.00895,True
+2026-12-24T22:01:43+00:00,extract facts,23-growing-wheat/11 r2,19301,745,0,0.00592,True
+2026-12-24T22:01:46+00:00,handbook contents,Transport T069,7890,873,0,0.00204,True
+2026-12-24T22:01:46+00:00,check facts,42-tools-that-make-tools/1 r2,5091,550,0,0.00141,True
+2026-12-24T22:01:46+00:00,extract facts,23-growing-wheat/12 r2,21610,745,0,0.00648,True
+2026-12-24T22:01:47+00:00,extract facts,31-is-electricity-worth-it/14 r2,20208,745,0,0.00613,True
+2026-12-24T22:01:48+00:00,extract facts,23-growing-wheat/10 r2,22879,745,0,0.00707,True
+2026-12-24T22:01:49+00:00,handbook contents,Livestock T646,5725,873,0,0.00141,True
+2026-12-24T22:01:49+00:00,audit cards,22-metal-composition,24605,608,0,0.00838,True
+2026-12-24T22:01:49+00:00,extract facts,33-starting-poultry/7 r2,18646,745,0,0.00527,True
+2026-12-24T22:01:51+00:00,check facts,23-growing-wheat/11 r2,7986,550,0,0.00205,True
+2026-12-24T22:01:51+00:00,extract facts,42-tools-that-make-tools/3 r2,21495,745,0,0.00665,True
+2026-12-24T22:01:52+00:00,check facts,32-is-this-building-safe/9 r2,8201,550,0,0.00223,True
+2026-12-24T22:01:53+00:00,extract facts,42-tools-that-make-tools/6 r2,21068,745,0,0.0066,True
+2026-12-24T22:01:53+00:00,extract facts,42-tools-that-make-tools/4 r2,21236,745,0,0.00668,True
+2026-12-24T22:01:54+00:00,handbook contents,Transport T653,10597,873,0,0.00275,True
+2026-12-24T22:01:54+00:00,extract facts,33-starting-poultry/2 r2,28692,745,0,0.01054,True
+2026-12-24T22:01:55+00:00,extract facts,33-starting-poultry/10 r2,11602,745,0,0.00389,True
+2026-12-24T22:01:57+00:00,check facts,33-starting-poultry/7 r2,6307,550,0,0.00165,True
+2026-12-24T22:01:57+00:00,extract facts,42-tools-that-make-tools/5 r2,22457,745,0,0.00734,True
+2026-12-24T22:01:57+00:00,extract facts,33-starting-poultry/9 r2,18196,745,0,0.00552,True
+2026-12-24T22:01:58+00:00,check facts,23-growing-wheat/9 r2,13117,550,0,0.00386,True
+2026-12-24T22:01:58+00:00,handbook contents,Transport T085,13094,873,0,0.00352,True
+2026-12-24T22:01:59+00:00,check facts,42-tools-that-make-tools/4 r2,5195,550,0,0.00138,True
+2026-12-24T22:02:00+00:00,handbook contents,Transport T071,15906,873,0,0.00384,True
+2026-12-24T22:02:00+00:00,handbook contents,Transport T073,15530,873,0,0.00415,True
+2026-12-24T22:02:01+00:00,check facts,31-is-electricity-worth-it/14 r2,11127,550,0,0.00319,True
+2026-12-24T22:02:01+00:00,extract facts,34-herd-size-and-inbreeding/4 r2,16295,745,0,0.00475,True
+2026-12-24T22:02:02+00:00,check facts,42-tools-that-make-tools/6 r2,8441,550,0,0.00226,True
+2026-12-24T22:02:02+00:00,check facts,23-growing-wheat/12 r2,11537,550,0,0.00334,True
+2026-12-24T22:02:02+00:00,check facts,33-starting-poultry/2 r2,5361,550,0,0.00155,True
+2026-12-24T22:02:02+00:00,handbook contents,Livestock T091,16356,873,0,0.00428,True
+2026-12-24T22:02:03+00:00,extract facts,33-starting-poultry/8 r2,21220,745,0,0.00657,True
+2026-12-24T22:02:03+00:00,handbook contents,Transport T080,16090,873,0,0.00447,True
+2026-12-24T22:02:03+00:00,extract facts,42-tools-that-make-tools/2 r2,24794,745,0,0.00826,True
+2026-12-24T22:02:03+00:00,probe: rate,32-is-this-building-safe 0,6170,566,0,0.002,True
+2026-12-24T22:02:05+00:00,check facts,42-tools-that-make-tools/3 r2,10608,550,0,0.0031,True
+2026-12-24T22:02:06+00:00,handbook contents,Livestock T132,13823,873,0,0.00372,True
+2026-12-24T22:02:06+00:00,handbook contents,Transport T581,15859,873,0,0.00451,True
+2026-12-24T22:02:06+00:00,check facts,33-starting-poultry/10 r2,8534,550,0,0.00243,True
+2026-12-24T22:02:07+00:00,check facts,42-tools-that-make-tools/5 r2,9115,550,0,0.00248,True
+2026-12-24T22:02:07+00:00,handbook contents,Livestock T116,17987,873,0,0.00487,True
+2026-12-24T22:02:08+00:00,extract facts,34-herd-size-and-inbreeding/2 r2,18876,745,0,0.0059,True
+2026-12-24T22:02:08+00:00,extract facts,34-herd-size-and-inbreeding/6 r2,19299,745,0,0.00585,True
+2026-12-24T22:02:08+00:00,extract facts,33-starting-poultry/11 r2,21408,745,0,0.00697,True
+2026-12-24T22:02:09+00:00,extract facts,34-herd-size-and-inbreeding/5 r2,17469,745,0,0.0056,True
+2026-12-24T22:02:11+00:00,handbook contents,Transport T083,12670,873,0,0.00359,True
+2026-12-24T22:02:11+00:00,handbook contents,Livestock T590,13897,873,0,0.00403,True
+2026-12-24T22:02:11+00:00,check facts,42-tools-that-make-tools/2 r2,8569,550,0,0.00222,True
+2026-12-24T22:02:12+00:00,probe: rate,32-is-this-building-safe 60,4482,566,0,0.00144,True
+2026-12-24T22:02:12+00:00,probe: rate,31-is-electricity-worth-it 0,6192,566,0,0.002,True
+2026-12-24T22:02:12+00:00,check facts,34-herd-size-and-inbreeding/4 r2,8974,550,0,0.0025,True
+2026-12-24T22:02:13+00:00,extract facts,34-herd-size-and-inbreeding/1 r2,19898,745,0,0.00645,True
+2026-12-24T22:02:13+00:00,handbook contents,Transport T089,15366,873,0,0.00386,True
+2026-12-24T22:02:14+00:00,extract facts,34-herd-size-and-inbreeding/3 r2,20424,745,0,0.00678,True
+2026-12-24T22:02:14+00:00,extract facts,42-tools-that-make-tools/9 r2,7675,745,0,0.00243,True
+2026-12-24T22:02:15+00:00,check facts,23-growing-wheat/10 r2,14779,550,0,0.00484,True
+2026-12-24T22:02:16+00:00,check facts,34-herd-size-and-inbreeding/5 r2,6380,550,0,0.00169,True
+2026-12-24T22:02:16+00:00,extract facts,42-tools-that-make-tools/7 r2,20994,745,0,0.0064,True
+2026-12-24T22:02:16+00:00,probe: pick,39-motors-into-generators papers,6221,523,0,0.00147,True
+2026-12-24T22:02:17+00:00,probe: pick,36-old-and-missing-medicines handbooks,2548,523,0,0.00076,True
+2026-12-24T22:02:17+00:00,extract facts,27-how-wrong-are-field-tests/4 r2,16155,745,0,0.00422,True
+2026-12-24T22:02:17+00:00,audit cards,25-earth-walls,24463,608,0,0.00814,True
+2026-12-24T22:02:18+00:00,check facts,34-herd-size-and-inbreeding/2 r2,10257,550,0,0.00269,True
+2026-12-24T22:02:18+00:00,handbook contents,Livestock T137,12600,873,0,0.00321,True
+2026-12-24T22:02:19+00:00,check facts,42-tools-that-make-tools/9 r2,4772,550,0,0.00119,True
+2026-12-24T22:02:20+00:00,probe: pick,41-keeping-records-a-hundred-years papers,6272,523,0,0.0015,True
+2026-12-24T22:02:20+00:00,check facts,34-herd-size-and-inbreeding/6 r2,7109,550,0,0.00208,True
+2026-12-24T22:02:20+00:00,handbook contents,Livestock T146,16005,873,0,0.00403,True
+2026-12-24T22:02:20+00:00,extract facts,27-how-wrong-are-field-tests/2 r2,16657,745,0,0.00447,True
+2026-12-24T22:02:21+00:00,extract facts,27-how-wrong-are-field-tests/3 r2,17584,745,0,0.00474,True
+2026-12-24T22:02:21+00:00,handbook contents,Livestock T106,14556,873,0,0.00393,True
+2026-12-24T22:02:21+00:00,probe: rate,31-is-electricity-worth-it 60,5193,566,0,0.00166,True
+2026-12-24T22:02:22+00:00,pages: choose,T179,35831,646,0,0.15632,True
+2026-12-24T22:02:22+00:00,check facts,33-starting-poultry/8 r2,12113,550,0,0.00372,True
+2026-12-24T22:02:22+00:00,check facts,33-starting-poultry/11 r2,11909,550,0,0.00335,True
+2026-12-24T22:02:23+00:00,check facts,33-starting-poultry/9 r2,13017,550,0,0.00442,True
+2026-12-24T22:02:23+00:00,extract facts,42-tools-that-make-tools/13 r2,9362,745,0,0.00209,True
+2026-12-24T22:02:24+00:00,check facts,34-herd-size-and-inbreeding/1 r2,9291,550,0,0.00255,True
+2026-12-24T22:02:25+00:00,check facts,34-herd-size-and-inbreeding/3 r2,10504,550,0,0.0028,True
+2026-12-24T22:02:25+00:00,check facts,42-tools-that-make-tools/7 r2,7921,550,0,0.00216,True
+2026-12-24T22:02:26+00:00,check facts,27-how-wrong-are-field-tests/2 r2,4479,550,0,0.00126,True
+2026-12-24T22:02:27+00:00,extract facts,27-how-wrong-are-field-tests/5 r2,17098,745,0,0.00521,True
+2026-12-24T22:02:28+00:00,check facts,27-how-wrong-are-field-tests/4 r2,6498,550,0,0.00198,True
+2026-12-24T22:02:30+00:00,extract facts,33-starting-poultry/12 r2,20986,745,0,0.00684,True
+2026-12-24T22:02:31+00:00,check facts,27-how-wrong-are-field-tests/3 r2,6457,550,0,0.00187,True
+2026-12-24T22:02:31+00:00,probe: rate,23-growing-wheat 0,7315,566,0,0.00254,True
+2026-12-24T22:02:31+00:00,extract facts,42-tools-that-make-tools/10 r2,13847,745,0,0.00495,True
+2026-12-24T22:02:31+00:00,extract facts,42-tools-that-make-tools/11 r2,20666,745,0,0.00606,True
+2026-12-24T22:02:32+00:00,probe: pick,37-digging-a-well wikis,4376,523,0,0.00113,True
+2026-12-24T22:02:33+00:00,extract facts,42-tools-that-make-tools/8 r2,21940,745,0,0.00686,True
+2026-12-24T22:02:33+00:00,extract facts,27-how-wrong-are-field-tests/1 r2,20344,745,0,0.00645,True
+2026-12-24T22:02:35+00:00,pages: review,T179,6789,559,0,0.0371,True
+2026-12-24T22:02:36+00:00,extract facts,42-tools-that-make-tools/12 r2,17685,745,0,0.00551,True
+2026-12-24T22:02:40+00:00,extract facts,34-herd-size-and-inbreeding/10 r2,10211,745,0,0.0035,True
+2026-12-24T22:02:40+00:00,check facts,33-starting-poultry/12 r2,9372,550,0,0.00252,True
+2026-12-24T22:02:42+00:00,check facts,42-tools-that-make-tools/8 r2,9559,550,0,0.00251,True
+2026-12-24T22:02:43+00:00,extract facts,27-how-wrong-are-field-tests/9 r2,16861,745,0,0.00421,True
+2026-12-24T22:02:43+00:00,extract facts,34-herd-size-and-inbreeding/7 r2,20765,745,0,0.00676,True
+2026-12-24T22:02:43+00:00,probe: rate,23-growing-wheat 60,6339,566,0,0.00214,True
+2026-12-24T22:02:44+00:00,check facts,27-how-wrong-are-field-tests/5 r2,10298,550,0,0.00321,True
+2026-12-24T22:02:44+00:00,check facts,27-how-wrong-are-field-tests/1 r2,9940,550,0,0.00275,True
+2026-12-24T22:02:47+00:00,check facts,27-how-wrong-are-field-tests/9 r2,3660,550,0,0.00097,True
+2026-12-24T22:02:47+00:00,check facts,42-tools-that-make-tools/12 r2,10162,550,0,0.00291,True
+2026-12-24T22:02:48+00:00,check facts,34-herd-size-and-inbreeding/10 r2,7786,550,0,0.00208,True
+2026-12-24T22:02:48+00:00,check facts,42-tools-that-make-tools/11 r2,13596,550,0,0.00386,True
+2026-12-24T22:02:52+00:00,check facts,42-tools-that-make-tools/10 r2,12559,550,0,0.00387,True
+2026-12-24T22:02:52+00:00,extract facts,34-herd-size-and-inbreeding/9 r2,22902,745,0,0.0073,True
+2026-12-24T22:02:53+00:00,probe: rate,33-starting-poultry 0,6600,566,0,0.0022,True
+2026-12-24T22:02:53+00:00,extract facts,34-herd-size-and-inbreeding/8 r2,22746,745,0,0.00753,True
+2026-12-24T22:02:55+00:00,extract facts,27-how-wrong-are-field-tests/6 r2,27989,745,0,0.00969,True
+2026-12-24T22:02:56+00:00,extract facts,27-how-wrong-are-field-tests/7 r2,20011,745,0,0.00629,True
+2026-12-24T22:02:56+00:00,extract facts,27-how-wrong-are-field-tests/8 r2,20243,745,0,0.00633,True
+2026-12-24T22:02:59+00:00,check facts,34-herd-size-and-inbreeding/7 r2,12241,550,0,0.00357,True
+2026-12-24T22:03:02+00:00,probe: rate,42-tools-that-make-tools 0,5944,566,0,0.00191,True
+2026-12-24T22:03:03+00:00,probe: pick,38-land-and-labour-to-feed-us papers,6969,523,0,0.00175,True
+2026-12-24T22:03:04+00:00,check facts,34-herd-size-and-inbreeding/9 r2,8602,550,0,0.00254,True
+2026-12-24T22:03:04+00:00,check facts,27-how-wrong-are-field-tests/8 r2,10236,550,0,0.00252,True
+2026-12-24T22:03:05+00:00,extract facts,27-how-wrong-are-field-tests/10 r2,22899,14253,0,0.00641,True
+2026-12-24T22:03:05+00:00,check facts,27-how-wrong-are-field-tests/7 r2,5684,550,0,0.00179,True
+2026-12-24T22:03:06+00:00,probe: rate,33-starting-poultry 60,6944,566,0,0.00236,True
+2026-12-24T22:03:10+00:00,check facts,27-how-wrong-are-field-tests/6 r2,10931,550,0,0.00325,True
+2026-12-24T22:03:12+00:00,probe: rate,33-starting-poultry 120,3139,566,0,0.00099,True
+2026-12-24T22:03:12+00:00,extract facts,27-how-wrong-are-field-tests/12 r2,20804,745,0,0.0062,True
+2026-12-24T22:03:13+00:00,probe: rate,42-tools-that-make-tools 60,6370,566,0,0.0021,True
+2026-12-24T22:03:14+00:00,check facts,27-how-wrong-are-field-tests/10 r2,6475,550,0,0.0019,True
+2026-12-24T22:03:16+00:00,extract facts,27-how-wrong-are-field-tests/11 r2,21523,745,0,0.00687,True
+2026-12-24T22:03:16+00:00,check facts,34-herd-size-and-inbreeding/8 r2,14370,550,0,0.00455,True
+2026-12-24T22:03:19+00:00,probe: rate,42-tools-that-make-tools 120,2918,566,0,0.00089,True
+2026-12-24T22:03:22+00:00,probe: pick,35-when-imports-stopped papers,6002,523,0,0.00151,True
+2026-12-24T22:03:22+00:00,check facts,27-how-wrong-are-field-tests/12 r2,9220,550,0,0.00249,True
+2026-12-24T22:03:26+00:00,extract facts,27-how-wrong-are-field-tests/13 r2,18571,745,0,0.00543,True
+2026-12-24T22:03:29+00:00,probe: rate,34-herd-size-and-inbreeding 0,6849,566,0,0.00229,True
+2026-12-24T22:03:30+00:00,extract facts,27-how-wrong-are-field-tests/14 r2,20234,745,0,0.00598,True
+2026-12-24T22:03:30+00:00,check facts,27-how-wrong-are-field-tests/11 r2,13608,550,0,0.00375,True
+2026-12-24T22:03:34+00:00,check facts,27-how-wrong-are-field-tests/13 r2,8090,550,0,0.00212,True
+2026-12-24T22:03:39+00:00,probe: pick,29-group-size papers,6480,523,0,0.00158,True
+2026-12-24T22:03:41+00:00,check facts,27-how-wrong-are-field-tests/14 r2,9854,550,0,0.00272,True
+2026-12-24T22:03:42+00:00,probe: rate,34-herd-size-and-inbreeding 60,6754,566,0,0.00227,True
+2026-12-24T22:03:48+00:00,extract facts,41-keeping-records-a-hundred-years/2 r2,17244,745,0,0.00508,True
+2026-12-24T22:03:51+00:00,extract facts,41-keeping-records-a-hundred-years/3 r2,18027,745,0,0.00542,True
+2026-12-24T22:03:52+00:00,extract facts,41-keeping-records-a-hundred-years/6 r2,15863,6043,0,0.0051,True
+2026-12-24T22:03:54+00:00,probe: rate,27-how-wrong-are-field-tests 0,6945,566,0,0.00234,True
+2026-12-24T22:03:55+00:00,extract facts,41-keeping-records-a-hundred-years/5 r2,18983,745,0,0.00597,True

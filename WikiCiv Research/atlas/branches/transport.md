@@ -30,8 +30,9 @@ Which axle material, bushing and grease mix keeps a loaded wheel turning longest
 
 What frame dimensions and box size carry our target load safely on the terrain we actually cross?
 
-- **Handbook cover:** thin (0 mapped). Works found: 151, likely useful: 4 to 9.
+- **Handbook cover:** thin (1 mapped). Works found: 151, likely useful: 4 to 9.
 - **Needs first:** seasoned timber, bolts and iron straps, measuring tape and level
+- [A Practical Treatise on Coach-Building, James W. Burgess (1881)](https://archive.org/details/practicaltreatis00burg), 1881
 
 ## T060 Draft hitching for animals and people
 
@@ -101,9 +102,11 @@ At what chain and cassette wear measurement should a sprocket or chain be replac
 
 Which patch material and glue method holds longest on salvaged tubes, and which tire sizes can be reused?
 
-- **Handbook cover:** thin (1 mapped). Works found: 267, likely useful: 7 to 15.
+- **Handbook cover:** fair (3 mapped). Works found: 267, likely useful: 7 to 15.
 - **Needs first:** rubber patch stock, tire levers, water basin for leak check
 - [Automobile Troubles and Repairs, Welding-Vulcanizing: A Practical Guide (1916); author not shown in sample](https://archive.org/details/automobiletroub00cravgoog), 1916
+- [Repair Manual of the Goodrich Fabric Tire, B.F. Goodrich Rubber Company (Akron, Ohio), undated](https://archive.org/details/repairmanualforg00bfgo_0), no year. Leans on its drawings
+- [Tires and Vulcanizing: A Comprehensive and Practical Manual of Rubber Tires, Tire Repairing (1920)](https://archive.org/details/tiresandvulcani01tuffgoog), 1920
 
 ## T069 Brake repair for loaded rides
 
@@ -130,15 +133,17 @@ Which vehicles deserve scarce parts, fuel and labor, judged by use, fuel per kil
 
 Which voltage, hydrometer and load test results show a battery can still start an engine?
 
-- **Handbook cover:** thin (0 mapped). Works found: 17k, likely useful: 332 to 832.
+- **Handbook cover:** thin (1 mapped). Works found: 17k, likely useful: 332 to 832.
 - **Needs first:** hydrometer, multimeter, battery charger
+- [IS 15549: Stationary Valve Regulated Lead Acid Batteries, Specification (Bureau of Indian Standards, 2005)](https://archive.org/details/gov.in.is.15549.2005), 2005
 
 ## T073 Storing and filtering salvaged fuel
 
 Which container, settling and filter method keeps salvaged gasoline or diesel usable longest?
 
-- **Handbook cover:** thin (0 mapped). Works found: 1,031, likely useful: 20 to 49.
+- **Handbook cover:** thin (1 mapped). Works found: 1,031, likely useful: 20 to 49.
 - **Needs first:** clean sealed drums, fuel filter cloth, settling tank
+- [The Safe Use and Storage of Gasoline and Kerosene on the Farm, USDA Farmers' Bulletin 1678 (1932)](https://archive.org/details/CAT87204868), 1932. Careful: Recommends carbon tetrachloride extinguishers, now known toxic; do not use.
 
 ## T074 Compression testing and engine repair
 
@@ -155,24 +160,29 @@ Which compression and leak-down readings justify rebuilding an engine rather tha
 
 Which patch, glue and pressure methods hold longest on salvaged car and truck tires?
 
-- **Handbook cover:** fair (2 mapped). Works found: 248, likely useful: 16 to 31.
+- **Handbook cover:** fair (4 mapped). Works found: 248, likely useful: 16 to 31.
 - **Needs first:** patch kit, tire levers, hand air pump
 - [Automobile Troubles and Repairs, Welding-Vulcanizing: A Practical Guide (1916); author not shown in sample](https://archive.org/details/automobiletroub00cravgoog), 1916
 - [Automobile Troubles and Repairs: Welding-Vulcanizing, George W. Cravens (American Technical Society, 1917)](https://archive.org/details/automobiletroub01cravgoog), 1917. Careful: Acetylene welding and tire vulcanizing described without modern safety detail.
+- [Repair Manual of the Goodrich Fabric Tire, B.F. Goodrich Rubber Company (Akron, Ohio), undated](https://archive.org/details/repairmanualforg00bfgo_0), no year. Leans on its drawings
+- [Tires and Vulcanizing: A Comprehensive and Practical Manual of Rubber Tires, Tire Repairing (1920)](https://archive.org/details/tiresandvulcani01tuffgoog), 1920
 
 ## T076 Choosing a hull shape for local water
 
 Which hull shape suits our lakes, rivers or coast, and the materials we can actually salvage?
 
-- **Handbook cover:** thin (0 mapped). Works found: 2,357, likely useful: 47 to 117.
+- **Handbook cover:** thin (1 mapped). Works found: 2,357, likely useful: 47 to 117.
 - **Needs first:** local water survey, salvaged plank stock, full-size paper templates
+- [Boat-Building and Boating, Dan Beard (1911)](https://archive.org/details/boatbuildingboat00bear), 1911. Leans on its drawings. Careful: Old designs untested for modern load and stability; verify before use.
 
 ## T077 Selecting and seasoning boat timber
 
 Which local or salvaged woods resist rot, and how dry must they be before use?
 
-- **Handbook cover:** thin (0 mapped). Works found: 1,275, likely useful: 22 to 55.
+- **Handbook cover:** fair (2 mapped). Works found: 1,275, likely useful: 22 to 55.
 - **Needs first:** moisture meter, timber stock, covered drying space
+- [Seasoning Manzanita Wood, C. L. Hill, USDA Forest Service Technical Note No. 9 (1938)](https://archive.org/details/seasoningmanzani09hill), 1938. Careful: Recommends asbestine (asbestos-type talc) filler and hot pitch or lamp-black coatings; hazards.
+- [Timber Drying and the Behaviour of Seasoned Timber in Use, R. G. Bateson, 2nd ed. (1946; first published 1938)](https://archive.org/details/in.ernet.dli.2015.425263), 1938
 
 ## T078 Replacing rotted planks and frames
 
@@ -214,22 +224,28 @@ How many crew-hours per kilometre does clearing a blocked road take with hand to
 
 Which surface and ditch fixes keep a track passable through the wettest month? (Culverts excluded; see bridges topic.)
 
-- **Handbook cover:** thin (0 mapped). Works found: 1,687, likely useful: 81 to 127.
+- **Handbook cover:** fair (3 mapped). Works found: 1,687, likely useful: 81 to 127.
 - **Needs first:** shovels, rakes, hand tamper
+- [Manual for Design, Construction and Maintenance of Gravel Roads, IRC:SP:77-2008 (Indian Roads Congress)](https://archive.org/details/govlawircy2008sp77), 2008
+- [Engineer Field Manual, Parts I-VII (War Department, United States Army, 1917)](https://archive.org/details/engineerfieldma00deptgoog), 1917. Leans on its drawings. Careful: 1917 bridge and load standards are outdated; verify before any use.
+- [Development of the Unsurfaced Roads Rating Methodology, Special Report 88-5 (Robert A. Eaton, 1988)](https://archive.org/details/DTIC_ADA195837), 1988
 
 ## T084 Building small timber bridges and culverts
 
 Which span, material, and foundation keep a new crossing standing under expected loads and floods?
 
-- **Handbook cover:** thin (0 mapped). Works found: 1,590, likely useful: 35 to 83.
+- **Handbook cover:** fair (2 mapped). Works found: 1,590, likely useful: 35 to 83.
 - **Needs first:** salvaged beams or lumber, bow saw, rope and block-and-tackle
+- [Engineer Field Manual, Parts I-VII (War Department, United States Army, 1917)](https://archive.org/details/engineerfieldma00deptgoog), 1917. Leans on its drawings. Careful: 1917 bridge and load standards are outdated; verify before any use.
+- [TM 3-34.343 (FM 5-446) Military Nonstandard Fixed Bridging, Department of the Army (2002)](https://archive.org/details/ost-military-doctrine-fm3_34x343), 2002. Leans on its drawings. Careful: 2002 military design loads and timber stresses; verify before relying on them.
 
 ## T085 Inspecting and posting existing bridge limits
 
 What maximum load and speed should each surviving crossing carry, and how is that checked?
 
-- **Handbook cover:** thin (0 mapped). Works found: 34k, likely useful: 598 to 1,496.
+- **Handbook cover:** thin (1 mapped). Works found: 34k, likely useful: 598 to 1,496.
 - **Needs first:** measuring tape, spirit level, sacks of sand for known weights
+- [TM 3-34.343 (FM 5-446) Military Nonstandard Fixed Bridging, Department of the Army (2002)](https://archive.org/details/ost-military-doctrine-fm3_34x343), 2002. Leans on its drawings. Careful: 2002 military design loads and timber stresses; verify before relying on them.
 
 ## T086 Making natural fiber rope
 
@@ -242,14 +258,15 @@ Which local plant fiber makes rope strong enough for our loads, and how many str
 
 Which small set of knots will we tie correctly every time, and which of them hold under load without slipping?
 
-- **Handbook cover:** rich (10 mapped). Works found: 424, likely useful: 25 to 45.
+- **Handbook cover:** rich (12 mapped). Works found: 424, likely useful: 25 to 45.
 - **Needs first:** sample rope, tying practice time, knot chart
 - [The Ultimate Encyclopedia of Knots & Ropework, by Geoffrey Budworth](https://archive.org/details/the-ultimate-encyclopedia-of-knots-and-ropework), no year. Leans on its drawings. Careful: Climbing and abseil hitches shown; book itself urges training before risky use.
 - [Knots: More than 50 of the most useful knots for camping, sailing, fishing and climbing, by Peter Owen (1993)](https://archive.org/details/knots-more-than-50-of-the-most-useful), no year. Leans on its drawings
 - [Knots, Step by Step: A Practical Guide to Tying and Using over 100 Knots, Des Pawson (DK)](https://archive.org/details/knots-step-by-step-a-practical-guide-to-tying-and-using-over-100-knots), no year. Leans on its drawings
 - [Useful Knots and How To Tie Them (1946), Plymouth data book for rope](https://archive.org/details/useful-knots-2-3), 1946. Leans on its drawings
 - [The Ultimate Guide to Nautical Knots, Michel Diament (2018)](https://archive.org/details/the-ultimate-guide-to-nautical-knots), 2018. Leans on its drawings
-- [The Knot Bible: The Complete Guide To Knots And Their Uses (author not shown)](https://archive.org/details/knot-bible), no year. Leans on its drawings
+- [Boat-Building and Boating, Dan Beard (1911)](https://archive.org/details/boatbuildingboat00bear), 1911. Leans on its drawings. Careful: Old designs untested for modern load and stability; verify before use.
+- **Page built:** [Core knots for load and rigging](../../pages/transport/T087-core-knots-for-load-and-rigging.md)
 
 ## T088 Building pulley block and tackle
 
@@ -264,16 +281,18 @@ Which pulley arrangement gives the mechanical advantage we need, and how much do
 
 How do we estimate a load's weight, pick anchor points, and prevent tipping before anyone lifts it?
 
-- **Handbook cover:** thin (1 mapped). Works found: 106, likely useful: 3 to 6.
+- **Handbook cover:** fair (2 mapped). Works found: 106, likely useful: 3 to 6.
 - **Needs first:** timber for legs, anchor point, lifting crew
+- [TM 3-34.343 (FM 5-446) Military Nonstandard Fixed Bridging, Department of the Army (2002)](https://archive.org/details/ost-military-doctrine-fm3_34x343), 2002. Leans on its drawings. Careful: 2002 military design loads and timber stresses; verify before relying on them.
 - [Rescue Manual, Module 4 (Ohio State University Instructional Materials Lab, 1989; no author shown)](https://eric.ed.gov/?id=ED330878), 1989. Leans on its drawings. Careful: 1989 rescue methods may be outdated; life-safety rigging needs current training.
 
 ## T090 Inspecting and splicing salvaged rope
 
 Which salvaged rope is still safe to load, and how do we repair or join it with a splice we can trust?
 
-- **Handbook cover:** fair (4 mapped). Works found: 662, likely useful: 46 to 79.
+- **Handbook cover:** fair (5 mapped). Works found: 662, likely useful: 46 to 79.
 - **Needs first:** salvaged rope, fid or marlinspike, test weights
+- [Knots, Splices and Rope Work: A Practical Treatise, by A. Hyatt Verrill (1912)](https://archive.org/details/knotssplicesrope00verr), 1912. Leans on its drawings
 - [Rope Splicing, Wellington Puritan Mills, Inc. (1984)](https://archive.org/details/rope-splicing), 1984. Leans on its drawings
 - [Handbook of Knots and Splices and other work with hempen and wire ropes, Charles E. Gibson (1995)](https://archive.org/details/Handbook_of_Knots_Splices_-_Charles_Gibson), 1995. Leans on its drawings
 - [The Ashley Book of Knots, Clifford W. Ashley, 1944](https://archive.org/details/the-ashley-book-of-knots-clifford-ashley-1944), 1944. Leans on its drawings
@@ -298,8 +317,9 @@ What seat design and restraint keep children and pregnant women safe on rough ro
 
 What runner design and load per sledge work on each depth and type of snow?
 
-- **Handbook cover:** thin (0 mapped). Works found: 50, likely useful: 2 to 5.
+- **Handbook cover:** thin (1 mapped). Works found: 50, likely useful: 2 to 5.
 - **Needs first:** runner timber, lashing rope, snowshoes or skis
+- [Polar Manual, fourth edition (1965); foreword names Earland E. Hedblom](https://archive.org/details/DTIC_AD0634266), 1965. Careful: Advises heating pads on possibly frostbitten feet; risk of burns; outdated.
 
 ## T582 Water and rest stops on dry routes
 
@@ -319,21 +339,22 @@ Which waterproofing method keeps cargo dry through a week of rain without trappi
 
 Which crossing method is safe at each river depth, flow speed and season?
 
-- **Handbook cover:** thin (0 mapped). Works found: 192, likely useful: 9 to 16.
+- **Handbook cover:** thin (1 mapped). Works found: 192, likely useful: 9 to 16.
 - **Needs first:** strong rope, long lengths, pulleys or blocks, sounding pole for depth
+- [TM 3-34.343 (FM 5-446) Military Nonstandard Fixed Bridging, Department of the Army (2002)](https://archive.org/details/ost-military-doctrine-fm3_34x343), 2002. Leans on its drawings. Careful: 2002 military design loads and timber stresses; verify before relying on them.
 
 ## T651 Breaking and driving a horse or ox safely
 
 Which training steps and harness checks let a green animal pull a cart without injuring people?
 
-- **Handbook cover:** rich (6 mapped). Works found: 590, likely useful: 54 to 90.
+- **Handbook cover:** rich (7 mapped). Works found: 590, likely useful: 54 to 90.
 - **Needs first:** rope and leather halters, enclosed training paddock, experienced animal handler
+- [The Horse and How to Care for Him, C. T. Davies (1911)](https://archive.org/details/horsehowtocarefo00davi), 1911. Leans on its drawings. Careful: Old ailment remedies in chapter XI may be outdated; verify before use.
 - [Gleason's Horse Book, by Prof. Oscar R. Gleason (1892)](https://archive.org/details/gleasonshorseboo01glea), 1892. Leans on its drawings. Careful: Old remedies list corrosive sublimate and cautery; do not follow.
 - [Gleason's horse book: the only authorized work by America's king of horse tamers; history, breeding, training, breaking (1902). Author not shown in extract.](https://archive.org/details/cu31924003170168), 1902. Leans on its drawings. Careful: Revolver-shooting and horse-throwing methods are dangerous; shoeing and tooth-pulling advice is dated.
 - [Illustrated Horse-Breaking, M. Horace Hayes, third edition (1908)](https://archive.org/details/hayesillustrate00hayerich), 1908. Leans on its drawings. Careful: Head-and-tail tying, forced lying down, and twitches can injure horses; use caution.
 - [Gleason's horse book: the only authorized work by America's king of horse tamers (Sibley Press, copyright 1893, reprinted 1902)](https://archive.org/details/gleasonshorseboo02glea), 1902. Leans on its drawings. Careful: Revolver-over-back training and horse-throwing are dangerous; tooth-pulling and shoeing advice dated.
 - [Illustrated Horse-Breaking, M. Horace Hayes (1889, Thacker & Co.); library stamp shows Cummings School copy](https://openlibrary.org/works/OL4990872W), 1889
-- [The Book of the Horse, S. Sidney (1880)](https://archive.org/details/bookofhorsethoro00sidn), 1880. Careful: Docking, cropping and 1880 veterinary remedies are outdated and harmful.
 
 ## T652 Bicycle freight compared with animals and carts
 

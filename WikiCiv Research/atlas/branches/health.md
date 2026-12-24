@@ -6,32 +6,38 @@
 
 Which nearby spring, shallow aquifer, or surface source gives enough water through the dry season to use first?
 
-- **Handbook cover:** fair (4 mapped). Works found: 13k, likely useful: 190 to 390.
+- **Handbook cover:** rich (6 mapped). Works found: 13k, likely useful: 190 to 390.
 - **Needs first:** hand auger, notebook and map, bucket for flow timing
 - [Wells Construction: Hand Dug and Hand Drilled, Richard E. Brush, Peace Corps Manual M-9 (1982)](https://archive.org/details/ERIC_ED241770), 1982. Leans on its drawings. Careful: Appendix III covers dynamite use in wells; check safety text before use.
 - [Wells Construction: Hand Dug and Hand Drilled, Richard E. Brush, Peace Corps Manual M-9 (1982), second scan](https://archive.org/details/micro_IA41153448_0058), 1982. Leans on its drawings. Careful: Appendix III covers dynamite use in wells; check safety text before use.
 - [Wells Construction. Hand Dug and Hand Drilled (Peace Corps Manual M-9), Richard E. Brush, 1982](https://eric.ed.gov/?id=ED241770), 1982. Careful: Appendix III dynamite use in wells is hazardous; needs trained handlers, not improvised.
 - [Ranger Handbook SH 21-76, US Army Ranger Training Brigade (2000)](https://archive.org/details/rangerhandbook2000sh2176), no year
+- [TM 5-296 Ground Water Supply for Military Operations, War Department (1944)](https://archive.org/details/TM5-296), 1944
+- [Manual on Groundwater and Well-Sinking, D. V. Rao (1947)](https://archive.org/details/manualongroundwa030419mbp), 1947. Careful: 1947 explosives handling and firing instructions are dangerous and outdated.
 
 ## T482 Hand-digging and sealing wells and springs
 
 How deep to dig, how to line and cap the well or spring, and how far to keep it from latrines and animals?
 
-- **Handbook cover:** fair (3 mapped). Works found: 3,867, likely useful: 55 to 119.
+- **Handbook cover:** rich (7 mapped). Works found: 3,867, likely useful: 55 to 119.
 - **Needs first:** spades and shovels, lining rings or stone, clay or concrete for cap
 - [Wells Construction: Hand Dug and Hand Drilled, Richard E. Brush, Peace Corps Manual M-9 (1982)](https://archive.org/details/ERIC_ED241770), 1982. Leans on its drawings. Careful: Appendix III covers dynamite use in wells; check safety text before use.
 - [Wells Construction: Hand Dug and Hand Drilled, Richard E. Brush, Peace Corps Manual M-9 (1982), second scan](https://archive.org/details/micro_IA41153448_0058), 1982. Leans on its drawings. Careful: Appendix III covers dynamite use in wells; check safety text before use.
+- [Manual on Groundwater and Well-Sinking, D. V. Rao (1947)](https://archive.org/details/in.ernet.dli.2015.215641), 1947. Careful: Blasting and detonator instructions are 1947 practice; follow current safety rules.
 - [Wells Construction. Hand Dug and Hand Drilled (Peace Corps Manual M-9), Richard E. Brush, 1982](https://eric.ed.gov/?id=ED241770), 1982. Careful: Appendix III dynamite use in wells is hazardous; needs trained handlers, not improvised.
+- [TM 5-296 Ground Water Supply for Military Operations, War Department (1944)](https://archive.org/details/TM5-296), 1944
+- [Manual on Groundwater and Well-Sinking, D. V. Rao (1947)](https://archive.org/details/manualongroundwa030419mbp), 1947. Careful: 1947 explosives handling and firing instructions are dangerous and outdated.
 
 ## T483 Rainwater catchment and storage tanks
 
 What roof area and tank volume will cover household needs through the longest expected dry spell?
 
-- **Handbook cover:** fair (5 mapped). Works found: 424, likely useful: 6 to 16.
+- **Handbook cover:** rich (6 mapped). Works found: 424, likely useful: 6 to 16.
 - **Needs first:** gutters or sheet metal, storage tank or barrel, fine mesh screen
 - [The Texas Manual on Rainwater Harvesting, 3rd ed. (2005), Texas Water Development Board](https://archive.org/details/fa_Rainwater_Harvesting_Manual_3rdedition), no year
 - [City of Tucson Water Harvesting Guidance Manual (2003), ed. Ann Audrey Phillips](https://archive.org/details/fa_City_of_Tuscon_Rainwater_Harvesting_Guide), no year. Leans on its drawings
 - [The Texas Manual on Rainwater Harvesting, 3rd ed. (2005), Texas Water Development Board](https://archive.org/details/fa_Texas_Rainwater_Harvesting_Manual), no year
+- [Rural Water Supply in Nepal: Construction Design Course, Technical Training Manual No. 5 (UNICEF/Nepal; no author printed)](https://archive.org/details/fa_Rural_Water_Supply_in_Nepal-Construction_Design_Course), no year. Leans on its drawings
 - [Cosecha Agua: Sistema de cosecha de aguas lluvias, manual educativo y de mantenimiento (CRHIAM, Universidad de Concepción)](https://archive.org/details/manual-cosecha-de-aguas-lluvia), no year. Leans on its drawings
 - [Managing Water in the Home: Accelerated Health Gains from Improved Water Supply, Mark D. Sobsey (WHO/SDE/WSH/02.07, 2002)](https://iris.who.int/handle/10665/67319), 2002
 
@@ -39,12 +45,14 @@ What roof area and tank volume will cover household needs through the longest ex
 
 Which household method reliably kills pathogens given the fuel, sunlight, and bleach or chlorine available?
 
-- **Handbook cover:** fair (4 mapped). Works found: 21k, likely useful: 244 to 577.
+- **Handbook cover:** rich (7 mapped). Works found: 21k, likely useful: 244 to 577.
 - **Needs first:** clear PET bottles, cooking pot and fuel, household bleach or chlorine tablets
+- [Family Guide Emergency Health Care, American Medical Association (1963)](https://archive.org/details/familyguideemerg00unit), 1963. Careful: Dated 1963 fallout and food advice; verify before use.
+- [Essentials of Field Sanitation for the Medical Department, United States Army (1940)](https://archive.org/details/8305617.nlm.nih.gov), 1940. Leans on its drawings. Careful: Paris green arsenic larvicide and old disinfestor methods; verify modern safety before use.
 - [The Management and Prevention of Diarrhoea: Practical Guidelines, WHO (1993)](https://iris.who.int/handle/10665/37036), 1993
 - [The Texas Manual on Rainwater Harvesting, 3rd ed. (2005), Texas Water Development Board](https://archive.org/details/fa_Rainwater_Harvesting_Manual_3rdedition), no year
 - [The Texas Manual on Rainwater Harvesting, 3rd ed. (2005), Texas Water Development Board](https://archive.org/details/fa_Texas_Rainwater_Harvesting_Manual), no year
-- [Managing Water in the Home: Accelerated Health Gains from Improved Water Supply, Mark D. Sobsey (WHO/SDE/WSH/02.07, 2002)](https://iris.who.int/handle/10665/67319), 2002
+- [US Army Medical Course IN0487: Infantry Field Hygiene (subcourse, based on FM 21-11)](https://archive.org/details/US_Army_Medical_Course_Infantry_Field_Hygiene_IN0487), no year. Careful: Military-era guidance; check current water and insect control recommendations
 
 ## T485 Sand and gravel filters for cloudy water
 
@@ -59,9 +67,13 @@ Which filter design removes enough sediment and microbes to make disinfection wo
 
 Which simple tests for turbidity, pH, chlorine, and coliform bacteria are enough to decide a source is safe to drink?
 
-- **Handbook cover:** thin (1 mapped). Works found: 58k, likely useful: 853 to 1,759.
+- **Handbook cover:** fair (5 mapped). Works found: 58k, likely useful: 853 to 1,759.
 - **Needs first:** coliform test kit, chlorine test strips, clean sample bottles
+- [Manual on Groundwater and Well-Sinking, D. V. Rao (1947)](https://archive.org/details/in.ernet.dli.2015.215641), 1947. Careful: Blasting and detonator instructions are 1947 practice; follow current safety rules.
 - [Evaluation of the H2S Method for Detection of Fecal Contamination of Drinking Water, Sobsey and Pfaender, WHO (2002)](https://iris.who.int/handle/10665/205188), 2002
+- [MD0160 Military Water Supply, Subcourse Edition 100, US Army Medical Dept.](https://archive.org/details/md-0160-military-water-supply-edition-100), no year
+- [Water Quality: A Field-Based Quality Testing Program (1999), Massachusetts State Water Resources Authority](https://archive.org/details/ERIC_ED433223), 1999
+- [A Treatise on the Adulterations of Food, and Culinary Poisons, Frederick Accum (1820)](https://archive.org/details/treatiseonadulte00accurich), 1820. Careful: Old chemical tests use strong reagents and outdated toxin claims; verify before use.
 
 ## T487 Latrine siting and distance rules
 
@@ -75,9 +87,10 @@ How far must each latrine sit from wells, streams and houses, given soil and slo
 
 Which pit depth, lining and slab design can a community build safely with shovels and salvaged materials?
 
-- **Handbook cover:** thin (1 mapped). Works found: 528, likely useful: 4 to 13.
+- **Handbook cover:** fair (2 mapped). Works found: 528, likely useful: 4 to 13.
 - **Needs first:** shovels and picks, salvaged bricks or drums, tape measure and level
 - [A Guide to the Development of On-Site Sanitation, Franceys, Pickford and Reed, WHO (1992)](https://iris.who.int/handle/10665/39313), 1992. Leans on its drawings
+- [Essentials of Field Sanitation for the Medical Department, United States Army (1940)](https://archive.org/details/8305617.nlm.nih.gov), 1940. Leans on its drawings. Careful: Paris green arsenic larvicide and old disinfestor methods; verify modern safety before use.
 
 ## T489 Pit filling, rest time and emptying
 
@@ -91,8 +104,9 @@ How many months must a full pit rest before its contents are emptied, composted 
 
 Which ground spots can take household greywater without ponding, odour or mosquito breeding?
 
-- **Handbook cover:** fair (2 mapped). Works found: 1,951, likely useful: 29 to 59.
+- **Handbook cover:** fair (3 mapped). Works found: 1,951, likely useful: 29 to 59.
 - **Needs first:** gravel or rubble, shovels and picks, percolation test buckets
+- [Essentials of Field Sanitation for the Medical Department, United States Army (1940)](https://archive.org/details/8305617.nlm.nih.gov), 1940. Leans on its drawings. Careful: Paris green arsenic larvicide and old disinfestor methods; verify modern safety before use.
 - [Insect and rodent control through environmental management: a community action programme (WHO, 1991)](https://iris.who.int/handle/10665/38143), 1991. Leans on its drawings. Careful: Appendix 3 pesticide advice is dated; verify current chemical safety data first.
 - [City of Tucson Water Harvesting Guidance Manual (2003), ed. Ann Audrey Phillips](https://archive.org/details/fa_City_of_Tuscon_Rainwater_Harvesting_Guide), no year. Leans on its drawings
 
@@ -116,32 +130,38 @@ At which moments do people actually wash hands, and how many working stations pe
 
 Which net type and which standing-water sites cut biting counts and fever cases most for the effort spent?
 
-- **Handbook cover:** fair (3 mapped). Works found: 13k, likely useful: 188 to 396.
+- **Handbook cover:** rich (6 mapped). Works found: 13k, likely useful: 188 to 396.
 - **Needs first:** netting or fine cloth, wooden frame stakes, tally sheet
+- [Essentials of Field Sanitation for the Medical Department, United States Army (1940)](https://archive.org/details/8305617.nlm.nih.gov), 1940. Leans on its drawings. Careful: Paris green arsenic larvicide and old disinfestor methods; verify modern safety before use.
 - [Insect and rodent control through environmental management: a community action programme (WHO, 1991)](https://iris.who.int/handle/10665/38143), 1991. Leans on its drawings. Careful: Appendix 3 pesticide advice is dated; verify current chemical safety data first.
 - [City of Tucson Water Harvesting Guidance Manual (2003), ed. Ann Audrey Phillips](https://archive.org/details/fa_City_of_Tuscon_Rainwater_Harvesting_Guide), no year. Leans on its drawings
 - [The Disease-Breeding Power of House-Flies and the Best Methods of Prevention, Pennsylvania Department of Health, Bulletin (1909)](https://archive.org/details/pennsylvaniaheal0000penn), no year. Careful: Sulphur fumigation and 1909 remedies are dangerous or outdated; verify before use.
+- [Tropical Medicine, Hygiene, and Parasitology: a handbook for practitioners and students, 1908 (preface signed Gilbert E. Brooke)](https://archive.org/details/b21360200), 1908. Leans on its drawings. Careful: 1908 drug and dosing advice is outdated; verify before any use.
+- [US Army Medical Course IN0487: Infantry Field Hygiene (subcourse, based on FM 21-11)](https://archive.org/details/US_Army_Medical_Course_Infantry_Field_Hygiene_IN0487), no year. Careful: Military-era guidance; check current water and insect control recommendations
 
 ## T495 Delousing clothing and bedding
 
 What temperature and hold time kill lice and eggs in clothing and bedding, and how can we check it was done?
 
-- **Handbook cover:** thin (1 mapped). Works found: 287, likely useful: 3 to 7.
+- **Handbook cover:** fair (3 mapped). Works found: 287, likely useful: 3 to 7.
 - **Needs first:** thermometer, large pot or steam box, fuel
+- [Essentials of Field Sanitation for the Medical Department, United States Army (1940)](https://archive.org/details/8305617.nlm.nih.gov), 1940. Leans on its drawings. Careful: Paris green arsenic larvicide and old disinfestor methods; verify modern safety before use.
 - [Insect and rodent control through environmental management: a community action programme (WHO, 1991)](https://iris.who.int/handle/10665/38143), 1991. Leans on its drawings. Careful: Appendix 3 pesticide advice is dated; verify current chemical safety data first.
+- [FM 21-10 Basic Field Manual: Military Sanitation and First Aid (U.S. War Dept., 1940)](https://archive.org/details/FM2110), 1940
 
 ## T496 Fly control at latrines and kitchens
 
 Which trap or screen cuts fly counts at latrines and kitchens most, and how often must it be emptied or replaced?
 
-- **Handbook cover:** rich (10 mapped). Works found: 4,345, likely useful: 58 to 131.
+- **Handbook cover:** rich (11 mapped). Works found: 4,345, likely useful: 58 to 131.
 - **Needs first:** fine mesh screen, bait jars, tally sheet
 - [A Guide to the Development of On-Site Sanitation, Franceys, Pickford and Reed, WHO (1992)](https://iris.who.int/handle/10665/39313), 1992. Leans on its drawings
+- [Essentials of Field Sanitation for the Medical Department, United States Army (1940)](https://archive.org/details/8305617.nlm.nih.gov), 1940. Leans on its drawings. Careful: Paris green arsenic larvicide and old disinfestor methods; verify modern safety before use.
 - [Insect and rodent control through environmental management: a community action programme (WHO, 1991)](https://iris.who.int/handle/10665/38143), 1991. Leans on its drawings. Careful: Appendix 3 pesticide advice is dated; verify current chemical safety data first.
 - [The Disease-Breeding Power of House-Flies and the Best Methods of Prevention, Pennsylvania Department of Health, Bulletin (1909)](https://archive.org/details/pennsylvaniaheal0000penn), no year. Careful: Sulphur fumigation and 1909 remedies are dangerous or outdated; verify before use.
 - [The House Fly: How to Control It, USDA Leaflet No. 390 (1975), author not shown](https://archive.org/details/houseflyhowtocon390unit_6), 1975. Careful: Outdated insecticide advice (malathion, ronnel); pesticide use and mixing are hazardous.
 - [A Maggot Trap in Practical Use: An Experiment in House-Fly Control, USDA Bulletin 200 (1915), R. H. Hurcutson](https://archive.org/details/maggottrapinprac200hutc), 1915
-- [The house fly, disease carrier (L. O. Howard, 1911)](https://archive.org/details/houseflydiseasec00howarich), 1911. Careful: 1911 fly poisons and formalin methods are hazardous; do not copy.
+- **Page built:** [Fly control at latrines and kitchens](../../pages/health/T496-fly-control-at-latrines-and-kitchens.md)
 
 ## T497 Preventing scurvy with fresh vitamin C
 
@@ -179,14 +199,15 @@ Which local liver, eggs, or orange vegetables can reliably cover vitamin A for c
 
 Where should latrines and waste pits go so waste never reaches drinking water?
 
-- **Handbook cover:** rich (9 mapped). Works found: 24k, likely useful: 310 to 680.
+- **Handbook cover:** rich (12 mapped). Works found: 24k, likely useful: 310 to 680.
 - **Needs first:** shovels and digging bars, hydrated lime, water sample bottles
 - [A Guide to the Development of On-Site Sanitation, Franceys, Pickford and Reed, WHO (1992)](https://iris.who.int/handle/10665/39313), 1992. Leans on its drawings
+- [Essentials of Field Sanitation for the Medical Department, United States Army (1940)](https://archive.org/details/8305617.nlm.nih.gov), 1940. Leans on its drawings. Careful: Paris green arsenic larvicide and old disinfestor methods; verify modern safety before use.
+- [The Community Health Worker: Working Guide, Guidelines for Training, Guidelines for Adaptation (1987), WHO](https://archive.org/details/ERIC_ED281980), 1987. Leans on its drawings
 - [Manual de Adiestramiento sobre Terapia de Rehidratacion Oral y Control de las Enfermedades Diarreicas, Clark et al. (Peace Corps T-53, 1985)](https://archive.org/details/ERIC_ED307490), 1985
 - [Oral Rehydration Therapy and the Control of Diarrheal Diseases, Clark et al. (Peace Corps Training Manual T-34, 1985; ERIC ED289005)](https://archive.org/details/ERIC_ED289005), 1985
 - [Oral Rehydration Therapy and the Control of Diarrheal Diseases, Clark et al. (Peace Corps Training Manual T-34, 1985; same document as Book 4)](https://archive.org/details/micro_IA41153325_0216), 1985
-- [The Management and Prevention of Diarrhoea: Practical Guidelines, WHO (1993)](https://iris.who.int/handle/10665/37036), 1993
-- [Insect and rodent control through environmental management: a community action programme (WHO, 1991)](https://iris.who.int/handle/10665/38143), 1991. Leans on its drawings. Careful: Appendix 3 pesticide advice is dated; verify current chemical safety data first.
+- **Page built:** [Latrines and human waste disposal](../../pages/health/T502-latrines-and-human-waste-disposal.md)
 
 ## T503 Sick-room isolation and care
 
@@ -207,10 +228,14 @@ Which people are unprotected against measles, and which vaccine doses can we sto
 
 Which vector control step prevents the most disease for the least labor in our climate?
 
-- **Handbook cover:** fair (2 mapped). Works found: 3,880, likely useful: 120 to 180.
+- **Handbook cover:** rich (8 mapped). Works found: 3,880, likely useful: 120 to 180.
 - **Needs first:** fine mesh netting, wood ash, sealed grain storage
+- [Family Guide Emergency Health Care, American Medical Association (1963)](https://archive.org/details/familyguideemerg00unit), 1963. Careful: Dated 1963 fallout and food advice; verify before use.
+- [Essentials of Field Sanitation for the Medical Department, United States Army (1940)](https://archive.org/details/8305617.nlm.nih.gov), 1940. Leans on its drawings. Careful: Paris green arsenic larvicide and old disinfestor methods; verify modern safety before use.
+- [The Community Health Worker: Working Guide, Guidelines for Training, Guidelines for Adaptation (1987), WHO](https://archive.org/details/ERIC_ED281980), 1987. Leans on its drawings
 - [Insect and rodent control through environmental management: a community action programme (WHO, 1991)](https://iris.who.int/handle/10665/38143), 1991. Leans on its drawings. Careful: Appendix 3 pesticide advice is dated; verify current chemical safety data first.
 - [The Disease-Breeding Power of House-Flies and the Best Methods of Prevention, Pennsylvania Department of Health, Bulletin (1909)](https://archive.org/details/pennsylvaniaheal0000penn), no year. Careful: Sulphur fumigation and 1909 remedies are dangerous or outdated; verify before use.
+- [FM 21-10 Basic Field Manual: Military Sanitation and First Aid (U.S. War Dept., 1940)](https://archive.org/details/FM2110), 1940
 
 ## T506 Outbreak detection and case logs
 
@@ -223,45 +248,64 @@ What weekly count of similar illnesses should trigger a community alert and a re
 
 Which cleaning solution, volume and water source give the fewest infections in our cuts and grazes?
 
-- **Handbook cover:** fair (2 mapped). Works found: 2,090, likely useful: 30 to 64.
+- **Handbook cover:** rich (9 mapped). Works found: 2,090, likely useful: 30 to 64.
 - **Needs first:** boiled or filtered water, clean cloth, plain soap
+- [Handbook of First Aid (U.S. Office of Civilian Defense with American Red Cross, 1941)](https://archive.org/details/HandbookOfFirstAid), 1941. Leans on its drawings
+- [The Community Health Worker: Working Guide, Guidelines for Training, Guidelines for Adaptation (1987), WHO](https://archive.org/details/ERIC_ED281980), 1987. Leans on its drawings
 - [Emergency First Aid Safety Oriented Modular Course Workbook (St John Ambulance, 1995)](https://archive.org/details/St.JohnAmbulanceEmergencyFirstAidWorkbook), 1995. Careful: 1995 resuscitation and first aid steps are outdated; use current guidelines.
-- [Health and Sanitation Lessons (Africa), Appropriate Technologies for Development Reprint Series No. 27 (Peace Corps, (1978)); translated by Graeme Frelick](https://eric.ed.gov/?id=ED243818), 1978. Leans on its drawings
+- [The Surgions Mate (1617), John Woodall](https://archive.org/details/surgionsmateortr00wood), 1617. Careful: Historic recipes and remedies are unverified and some ingredients are unsafe by modern standards
+- [Course in Emergency Field Care of the Injured, for Air Raid Wardens and Auxiliary Police (1943), U.S. Office of Civilian Defense](https://archive.org/details/101703650.nlm.nih.gov), 1943. Careful: Outdated: original text advises tannic acid for burns; errata says avoid.
+- [FM 21-10 Basic Field Manual: Military Sanitation and First Aid (U.S. War Dept., 1940)](https://archive.org/details/FM2110), 1940
 
 ## T508 Stitching or leaving wounds open
 
 Which wounds should be stitched, and within what hours, to balance infection risk against healing?
 
-- **Handbook cover:** fair (2 mapped). Works found: 37k, likely useful: 592 to 1,167.
+- **Handbook cover:** fair (4 mapped). Works found: 37k, likely useful: 592 to 1,167.
 - **Needs first:** sterilized needle, suture thread, boiling pot
 - [Wound Closure Manual: Use and Handling of Sutures, Needles and Mechanical Wound Closure Devices, Ethicon (1985)](https://archive.org/details/sochara.woundclosuremanu0000unse), 1985. Leans on its drawings. Careful: Written for trained surgeons; untrained closure of contaminated wounds risks infection.
+- [Casualty Care Training Manual for Dental Personnel (NAVMED P-5073, 1962), U.S. Naval Dental School, Bethesda](https://archive.org/details/CasualtyCareTrainingManualForDentalPersonnel1962), 1962. Careful: Outdated 1962 military medicine; verify drug doses and airway steps against current guidance.
+- [Casualty Care Training Manual for Dental Personnel (NAVMED P-5073, revised 1965), U.S. Naval Dental Corps](https://archive.org/details/CasualtyCareTrainingManualForDentalPersonnel1965), 1965. Careful: Outdated 1965 military medicine; verify drug doses and airway steps against current guidance.
 - [Ethicon Wound Closure Manual (Ethicon, undated)](https://archive.org/details/EthiconWoundClosure), no year
 
 ## T509 Dressing materials and change schedule
 
 Which reusable dressing material and change interval keeps wounds moist, clean and free of odour?
 
-- **Handbook cover:** fair (2 mapped). Works found: 15k, likely useful: 239 to 476.
+- **Handbook cover:** rich (8 mapped). Works found: 15k, likely useful: 239 to 476.
 - **Needs first:** old linen or cotton, honey or sugar, washing supplies
+- [First Aid, FM 4-25.11 / NTRP 4-02.1.1 / AFMAN 44-163(1) / MCRP 3-02G (Dec 2002, Change 1 2004), US Army, Navy, Air Force, Marine Corps](https://archive.org/details/UsArmyFirstAidManualFm4-25.11), no year. Leans on its drawings
+- [Family Guide Emergency Health Care, American Medical Association (1963)](https://archive.org/details/familyguideemerg00unit), 1963. Careful: Dated 1963 fallout and food advice; verify before use.
+- [Handbook of First Aid (U.S. Office of Civilian Defense with American Red Cross, 1941)](https://archive.org/details/HandbookOfFirstAid), 1941. Leans on its drawings
 - [Emergency First Aid Safety Oriented Modular Course Workbook (St John Ambulance, 1995)](https://archive.org/details/St.JohnAmbulanceEmergencyFirstAidWorkbook), 1995. Careful: 1995 resuscitation and first aid steps are outdated; use current guidelines.
 - [Some Recent Advances in Methods of Wound Treatment, Lewis S. Pilcher (1884)](https://archive.org/details/101769827.nlm.nih.gov), 1884. Careful: Recommends corrosive sublimate (mercury chloride) antiseptic; toxic and obsolete, avoid.
+- [Course in Emergency Field Care of the Injured, for Air Raid Wardens and Auxiliary Police (1943), U.S. Office of Civilian Defense](https://archive.org/details/101703650.nlm.nih.gov), 1943. Careful: Outdated: original text advises tannic acid for burns; errata says avoid.
 
 ## T510 Burn first aid and triage
 
 How long should we cool a burn, and at what size or depth does it need urgent help?
 
-- **Handbook cover:** fair (2 mapped). Works found: 6,607, likely useful: 167 to 277.
+- **Handbook cover:** rich (10 mapped). Works found: 6,607, likely useful: 167 to 277.
 - **Needs first:** clean cool water, clean sheets, tape measure
+- [First Aid, FM 4-25.11 / NTRP 4-02.1.1 / AFMAN 44-163(1) / MCRP 3-02G (Dec 2002, Change 1 2004), US Army, Navy, Air Force, Marine Corps](https://archive.org/details/UsArmyFirstAidManualFm4-25.11), no year. Leans on its drawings
+- [Family Guide Emergency Health Care, American Medical Association (1963)](https://archive.org/details/familyguideemerg00unit), 1963. Careful: Dated 1963 fallout and food advice; verify before use.
+- [Handbook of First Aid (U.S. Office of Civilian Defense with American Red Cross, 1941)](https://archive.org/details/HandbookOfFirstAid), 1941. Leans on its drawings
+- [The Community Health Worker: Working Guide, Guidelines for Training, Guidelines for Adaptation (1987), WHO](https://archive.org/details/ERIC_ED281980), 1987. Leans on its drawings
 - [Emergency First Aid Safety Oriented Modular Course Workbook (St John Ambulance, 1995)](https://archive.org/details/St.JohnAmbulanceEmergencyFirstAidWorkbook), 1995. Careful: 1995 resuscitation and first aid steps are outdated; use current guidelines.
-- [Preventing Burns and Scalds: Injury Prevention for Young Children, Fischer and Walker (ERIC ED375977), 1994](https://archive.org/details/ERIC_ED375977), 1994
+- [Course in Emergency Field Care of the Injured, for Air Raid Wardens and Auxiliary Police (1943), U.S. Office of Civilian Defense](https://archive.org/details/101703650.nlm.nih.gov), 1943. Careful: Outdated: original text advises tannic acid for burns; errata says avoid.
 
 ## T511 Splinting fractures with improvised materials
 
 Which splint design and alignment checks prevent circulation loss and malunion in our fractures?
 
-- **Handbook cover:** thin (1 mapped). Works found: 5,516, likely useful: 250 to 335.
+- **Handbook cover:** rich (12 mapped). Works found: 5,516, likely useful: 250 to 335.
 - **Needs first:** straight wooden boards, strips of cloth, padding such as straw or rags
+- [First Aid, FM 4-25.11 / NTRP 4-02.1.1 / AFMAN 44-163(1) / MCRP 3-02G (Dec 2002, Change 1 2004), US Army, Navy, Air Force, Marine Corps](https://archive.org/details/UsArmyFirstAidManualFm4-25.11), no year. Leans on its drawings
+- [Family Guide Emergency Health Care, American Medical Association (1963)](https://archive.org/details/familyguideemerg00unit), 1963. Careful: Dated 1963 fallout and food advice; verify before use.
+- [Handbook of First Aid (U.S. Office of Civilian Defense with American Red Cross, 1941)](https://archive.org/details/HandbookOfFirstAid), 1941. Leans on its drawings
+- [The Community Health Worker: Working Guide, Guidelines for Training, Guidelines for Adaptation (1987), WHO](https://archive.org/details/ERIC_ED281980), 1987. Leans on its drawings
 - [Emergency First Aid Safety Oriented Modular Course Workbook (St John Ambulance, 1995)](https://archive.org/details/St.JohnAmbulanceEmergencyFirstAidWorkbook), 1995. Careful: 1995 resuscitation and first aid steps are outdated; use current guidelines.
+- [Course in Emergency Field Care of the Injured, for Air Raid Wardens and Auxiliary Police (1943), U.S. Office of Civilian Defense](https://archive.org/details/101703650.nlm.nih.gov), 1943. Careful: Outdated: original text advises tannic acid for burns; errata says avoid.
 
 ## T512 Sterilizing surgical instruments without electricity
 
@@ -281,11 +325,14 @@ Does honey dressing lower infection rates in our wounds compared with plain clea
 
 Which closure method and thread leave the fewest infections and reopenings in our patients?
 
-- **Handbook cover:** fair (3 mapped). Works found: 37k, likely useful: 588 to 1,152.
+- **Handbook cover:** fair (5 mapped). Works found: 37k, likely useful: 588 to 1,152.
 - **Needs first:** sterile thread, curved needle, lamp light
 - [Some Recent Advances in Methods of Wound Treatment, Lewis S. Pilcher (1884)](https://archive.org/details/101769827.nlm.nih.gov), 1884. Careful: Recommends corrosive sublimate (mercury chloride) antiseptic; toxic and obsolete, avoid.
 - [Wound Closure Manual: Use and Handling of Sutures, Needles and Mechanical Wound Closure Devices, Ethicon (1985)](https://archive.org/details/sochara.woundclosuremanu0000unse), 1985. Leans on its drawings. Careful: Written for trained surgeons; untrained closure of contaminated wounds risks infection.
+- [Casualty Care Training Manual for Dental Personnel (NAVMED P-5073, 1962), U.S. Naval Dental School, Bethesda](https://archive.org/details/CasualtyCareTrainingManualForDentalPersonnel1962), 1962. Careful: Outdated 1962 military medicine; verify drug doses and airway steps against current guidance.
+- [Casualty Care Training Manual for Dental Personnel (NAVMED P-5073, revised 1965), U.S. Naval Dental Corps](https://archive.org/details/CasualtyCareTrainingManualForDentalPersonnel1965), 1965. Careful: Outdated 1965 military medicine; verify drug doses and airway steps against current guidance.
 - [Ethicon Wound Closure Manual (Ethicon, undated)](https://archive.org/details/EthiconWoundClosure), no year
+- **Page built:** [Closing wounds with sutures](../../pages/health/T514-closing-wounds-with-sutures.md)
 
 ## T515 Willow bark dosing for pain
 
@@ -306,66 +353,82 @@ Which cold, splinting, or positioning methods cut patients' pain scores enough t
 
 Which clean-delivery steps (handwashing, boiled tools, clean surface, cord tying) most cut newborn infection in your community?
 
-- **Handbook cover:** thin (1 mapped). Works found: 6,974, likely useful: 92 to 201.
+- **Handbook cover:** fair (4 mapped). Works found: 6,974, likely useful: 92 to 201.
 - **Needs first:** clean water supply, boiling pot, soap
+- [Casualty Care Training Manual for Dental Personnel (NAVMED P-5073, 1962), U.S. Naval Dental School, Bethesda](https://archive.org/details/CasualtyCareTrainingManualForDentalPersonnel1962), 1962. Careful: Outdated 1962 military medicine; verify drug doses and airway steps against current guidance.
+- [Casualty Care Training Manual for Dental Personnel (NAVMED P-5073, revised 1965), U.S. Naval Dental Corps](https://archive.org/details/CasualtyCareTrainingManualForDentalPersonnel1965), 1965. Careful: Outdated 1965 military medicine; verify drug doses and airway steps against current guidance.
+- [A Nurse's Handbook of Obstetrics for Use in Training-Schools, Joseph Brown Cooke (1905)](https://archive.org/details/nurseshandbookof00cookuoft), 1905. Leans on its drawings. Careful: Ether anaesthesia, manual placenta removal, uterine sound and curettage are hospital-only; dangerous untrained.
 - [Health and Sanitation Lessons (Africa), Appropriate Technologies for Development Reprint Series No. 27 (Peace Corps, (1978)); translated by Graeme Frelick](https://eric.ed.gov/?id=ED243818), 1978. Leans on its drawings
 
 ## T518 Recognizing and stopping postpartum bleeding
 
 How quickly can trained helpers recognize and control heavy bleeding after birth, and when must a mother be moved?
 
-- **Handbook cover:** thin (1 mapped). Works found: 20k, likely useful: 753 to 1,066.
+- **Handbook cover:** fair (2 mapped). Works found: 20k, likely useful: 753 to 1,066.
 - **Needs first:** clean cloth, stored clean water, trained birth helper
+- [A Nurse's Handbook of Obstetrics for Use in Training-Schools, Joseph Brown Cooke (1905)](https://archive.org/details/nurseshandbookof00cookuoft), 1905. Leans on its drawings. Careful: Ether anaesthesia, manual placenta removal, uterine sound and curettage are hospital-only; dangerous untrained.
 - [Pregnancy, Childbirth, Postpartum and Newborn Care: A Guide for Essential Practice, 3rd ed. (WHO/UNFPA/UNICEF/World Bank, 2015)](https://iris.who.int/handle/10665/249580), 2015
 
 ## T519 Prenatal checks without a clinic
 
 Which simple measures (belly size, blood pressure, pallor, swelling) reliably flag risky pregnancies needing referral?
 
-- **Handbook cover:** thin (0 mapped). Works found: 35k, likely useful: 504 to 1,041.
+- **Handbook cover:** thin (1 mapped). Works found: 35k, likely useful: 504 to 1,041.
 - **Needs first:** measuring tape, cloth tape or string, blood pressure cuff
+- [A Nurse's Handbook of Obstetrics for Use in Training-Schools, Joseph Brown Cooke (1905)](https://archive.org/details/nurseshandbookof00cookuoft), 1905. Leans on its drawings. Careful: Ether anaesthesia, manual placenta removal, uterine sound and curettage are hospital-only; dangerous untrained.
 
 ## T520 Keeping newborns warm and breathing
 
 Which steps (drying, skin-to-skin contact, stimulation, bag-and-mask breaths) get the most newborns breathing and warm within minutes?
 
-- **Handbook cover:** fair (4 mapped). Works found: 1,350, likely useful: 40 to 62.
+- **Handbook cover:** rich (6 mapped). Works found: 1,350, likely useful: 40 to 62.
 - **Needs first:** dry clean cloths, warm room, bag-and-mask device
+- [Family Guide Emergency Health Care, American Medical Association (1963)](https://archive.org/details/familyguideemerg00unit), 1963. Careful: Dated 1963 fallout and food advice; verify before use.
 - [Emergency First Aid Safety Oriented Modular Course Workbook (St John Ambulance, 1995)](https://archive.org/details/St.JohnAmbulanceEmergencyFirstAidWorkbook), 1995. Careful: 1995 resuscitation and first aid steps are outdated; use current guidelines.
+- [A Nurse's Handbook of Obstetrics for Use in Training-Schools, Joseph Brown Cooke (1905)](https://archive.org/details/nurseshandbookof00cookuoft), 1905. Leans on its drawings. Careful: Ether anaesthesia, manual placenta removal, uterine sound and curettage are hospital-only; dangerous untrained.
 - [Pregnancy, Childbirth, Postpartum and Newborn Care: A Guide for Essential Practice, 3rd ed. (WHO/UNFPA/UNICEF/World Bank, 2015)](https://iris.who.int/handle/10665/249580), 2015
 - [Thermal Control of the Newborn: A Practical Guide (WHO, 1993)](https://iris.who.int/handle/10665/60042), 1993. Leans on its drawings. Careful: Dated 1993 guidance; verify against current WHO newborn care recommendations.
 - [Thermal Protection of the Newborn: a practical guide, WHO (1997)](https://iris.who.int/handle/10665/63986), 1997
+- **Page built:** [Keeping newborns warm and breathing](../../pages/health/T520-keeping-newborns-warm-and-breathing.md)
 
 ## T521 Feeding infants when mother cannot nurse
 
 Which feeding method (breastfeeding support, donor or wet nurse, safe substitute) keeps infants growing when formula is gone?
 
-- **Handbook cover:** thin (0 mapped). Works found: 7,141, likely useful: 203 to 315.
+- **Handbook cover:** fair (4 mapped). Works found: 7,141, likely useful: 203 to 315.
 - **Needs first:** clean cups, infant scale, nursing mothers
+- [Family Guide Emergency Health Care, American Medical Association (1963)](https://archive.org/details/familyguideemerg00unit), 1963. Careful: Dated 1963 fallout and food advice; verify before use.
+- [Infant feeding: a practical guide to the artificial feeding of infants (1909), Oxford Medical Manuals; author not shown in sample](https://archive.org/details/b21914199), 1909. Careful: Promotes proprietary foods and condensed milk; dated 1909 feeding recipes.
+- [A guide to the feeding of the infant during the first year, by J. W. Simpson, M.D. (1908)](https://archive.org/details/b28057028), 1908. Careful: Dated 1908 feeding advice; patent-food section reflects commercial-era recommendations.
+- [A Nurse's Handbook of Obstetrics for Use in Training-Schools, Joseph Brown Cooke (1905)](https://archive.org/details/nurseshandbookof00cookuoft), 1905. Leans on its drawings. Careful: Ether anaesthesia, manual placenta removal, uterine sound and curettage are hospital-only; dangerous untrained.
 
 ## T523 Treating child diarrhea with home rehydration
 
 What measured amounts of home-mixed salt and sugar solution keep children from dehydrating?
 
-- **Handbook cover:** fair (5 mapped). Works found: 7,406, likely useful: 252 to 371.
+- **Handbook cover:** rich (6 mapped). Works found: 7,406, likely useful: 252 to 371.
 - **Needs first:** clean boiled water, salt and sugar, measuring spoons
+- [The Community Health Worker: Working Guide, Guidelines for Training, Guidelines for Adaptation (1987), WHO](https://archive.org/details/ERIC_ED281980), 1987. Leans on its drawings
 - [Manual de Adiestramiento sobre Terapia de Rehidratacion Oral y Control de las Enfermedades Diarreicas, Clark et al. (Peace Corps T-53, 1985)](https://archive.org/details/ERIC_ED307490), 1985
 - [Oral Rehydration Therapy and the Control of Diarrheal Diseases, Clark et al. (Peace Corps Training Manual T-34, 1985; ERIC ED289005)](https://archive.org/details/ERIC_ED289005), 1985
 - [Oral Rehydration Therapy and the Control of Diarrheal Diseases, Clark et al. (Peace Corps Training Manual T-34, 1985; same document as Book 4)](https://archive.org/details/micro_IA41153325_0216), 1985
 - [The Management and Prevention of Diarrhoea: Practical Guidelines, WHO (1993)](https://iris.who.int/handle/10665/37036), 1993
 - [Health and Sanitation Lessons (Africa), Appropriate Technologies for Development Reprint Series No. 27 (Peace Corps, (1978)); translated by Graeme Frelick](https://eric.ed.gov/?id=ED243818), 1978. Leans on its drawings
+- **Page built:** [Treating child diarrhea with home rehydration](../../pages/health/T523-treating-child-diarrhea-with-home-rehydration.md)
 
 ## T525 Judging fever and danger signs in sick children
 
 Which danger signs in a feverish child mean he needs immediate higher care or transfer?
 
-- **Handbook cover:** fair (5 mapped). Works found: 11k, likely useful: 125 to 289.
+- **Handbook cover:** rich (6 mapped). Works found: 11k, likely useful: 125 to 289.
 - **Needs first:** thermometer, watch with second hand, written danger sign list
+- [The Community Health Worker: Working Guide, Guidelines for Training, Guidelines for Adaptation (1987), WHO](https://archive.org/details/ERIC_ED281980), 1987. Leans on its drawings
 - [Manual de Adiestramiento sobre Terapia de Rehidratacion Oral y Control de las Enfermedades Diarreicas, Clark et al. (Peace Corps T-53, 1985)](https://archive.org/details/ERIC_ED307490), 1985
 - [Oral Rehydration Therapy and the Control of Diarrheal Diseases, Clark et al. (Peace Corps Training Manual T-34, 1985; ERIC ED289005)](https://archive.org/details/ERIC_ED289005), 1985
 - [Oral Rehydration Therapy and the Control of Diarrheal Diseases, Clark et al. (Peace Corps Training Manual T-34, 1985; same document as Book 4)](https://archive.org/details/micro_IA41153325_0216), 1985
 - [The Management and Prevention of Diarrhoea: Practical Guidelines, WHO (1993)](https://iris.who.int/handle/10665/37036), 1993
 - [Health and Sanitation Lessons (Africa), Appropriate Technologies for Development Reprint Series No. 27 (Peace Corps, (1978)); translated by Graeme Frelick](https://eric.ed.gov/?id=ED243818), 1978. Leans on its drawings
+- **Page built:** [Judging fever and danger signs in sick children](../../pages/health/T525-judging-fever-and-danger-signs-in-sick-children.md)
 
 ## T526 Preventing childhood burns and poisonings at home
 
@@ -400,9 +463,10 @@ Which smoke, dust, and cold exposures should we remove first, and how will we me
 
 Which sleep, stress, and medicine-gap triggers should we track, and which hazards (water, heights, fire, tools) must each epileptic person avoid?
 
-- **Handbook cover:** thin (1 mapped). Works found: 2,265, likely useful: 24 to 60.
+- **Handbook cover:** fair (2 mapped). Works found: 2,265, likely useful: 24 to 60.
 - **Needs first:** padded sleeping mat, clock or watch, written seizure record sheet
 - [Emergency First Aid Safety Oriented Modular Course Workbook (St John Ambulance, 1995)](https://archive.org/details/St.JohnAmbulanceEmergencyFirstAidWorkbook), 1995. Careful: 1995 resuscitation and first aid steps are outdated; use current guidelines.
+- [The Soldier's First Aid Handbook (William D. Dietz, 1891)](https://archive.org/details/soldiersfirstaid00dietrich), 1891. Careful: Salt, tartar emetic and throat-tickling to induce vomiting: unsafe and outdated.
 
 ## T531 Patient register and follow-up schedule
 
@@ -415,8 +479,10 @@ Which fields (condition, medicine left, last check, next visit) must each regist
 
 Which cleaning method and sugar limit cut cavities and bleeding gums most in our community?
 
-- **Handbook cover:** thin (1 mapped). Works found: 5,493, likely useful: 60 to 149.
+- **Handbook cover:** fair (3 mapped). Works found: 5,493, likely useful: 60 to 149.
 - **Needs first:** twig brushes, boiled salt, cavity check log
+- [Tropical Medicine, Hygiene, and Parasitology: a handbook for practitioners and students, 1908 (preface signed Gilbert E. Brooke)](https://archive.org/details/b21360200), 1908. Leans on its drawings. Careful: 1908 drug and dosing advice is outdated; verify before any use.
+- [US Army Medical Course IN0487: Infantry Field Hygiene (subcourse, based on FM 21-11)](https://archive.org/details/US_Army_Medical_Course_Infantry_Field_Hygiene_IN0487), no year. Careful: Military-era guidance; check current water and insect control recommendations
 - [Oral health promotion toolkit for the Eastern Mediterranean Region: essential intervention protocols for primary health care facilities (WHO-EM, 2025)](https://iris.who.int/handle/10665/382075), 2025. Careful: Protocols are for staff with hands-on physician, dentist or nurse training
 
 ## T533 Dental abscess and tooth extraction decisions
@@ -448,14 +514,15 @@ Which lens strength matches each person's near-vision need, and how do we confir
 
 Which ear problems can be treated at home with gentle wax removal, and which need a helper's review?
 
-- **Handbook cover:** rich (6 mapped). Works found: 12k, likely useful: 159 to 340.
+- **Handbook cover:** rich (7 mapped). Works found: 12k, likely useful: 159 to 340.
 - **Needs first:** boiled water, bulb syringe, ear symptom log
+- [The Soldier's First Aid Handbook (William D. Dietz, 1891)](https://archive.org/details/soldiersfirstaid00dietrich), 1891. Careful: Salt, tartar emetic and throat-tickling to induce vomiting: unsafe and outdated.
 - [US Army Medical Department, Nursing Fundamentals II, Subcourse MD0906](https://archive.org/details/US_Army_Medical_Course_Nursing_Fundamentals_II_MD0906), no year
 - [Vision and hearing screening for school-age children: implementation handbook, WHO (2025)](https://iris.who.int/handle/10665/381486), 2025
 - [Primary ear and hearing care training manual (WHO, 2023)](https://iris.who.int/handle/10665/366334), 2023
 - [Primary Ear and Hearing Care Training Resource, Basic Level (WHO, 2006)](https://iris.who.int/handle/10665/43333), 2006
 - [Basic ear and hearing care resource (WHO, 2020)](https://iris.who.int/handle/10665/331171), 2020
-- [MD0547 Eye, Ear, and Nose Injuries, Edition 100 (US Army Medical Department)](https://archive.org/details/md-0547-eye-ear-and-nose-injuries-edition-100), no year. Careful: Military course; confirm eye irrigation and ear procedures against current practice
+- **Page built:** [Ear wax and ear infection care](../../pages/health/T536-ear-wax-and-ear-infection-care.md)
 
 ## T537 Workshop noise and hearing protection
 
@@ -477,8 +544,10 @@ Does a daily buddy check-in with named partners catch distress earlier than open
 
 Can trained lay members identify suicide warning signs and get people to a safe person within one hour, in practice drills?
 
-- **Handbook cover:** fair (2 mapped). Works found: 12k, likely useful: 137 to 336.
+- **Handbook cover:** fair (4 mapped). Works found: 12k, likely useful: 137 to 336.
 - **Needs first:** written warning-sign card, a supervised safe room, a designated night contact
+- [First Aid, FM 4-25.11 / NTRP 4-02.1.1 / AFMAN 44-163(1) / MCRP 3-02G (Dec 2002, Change 1 2004), US Army, Navy, Air Force, Marine Corps](https://archive.org/details/UsArmyFirstAidManualFm4-25.11), no year. Leans on its drawings
+- [Drug Dependence and Alcohol-Related Problems: A Manual for Community Health Workers with Guidelines for Trainers, World Health Organization (1986)](https://archive.org/details/micro_IA41153413_0706), 1986
 - [Psychological first aid: Guide for field workers (WHO, War Trauma Foundation, World Vision, 2011)](https://iris.who.int/handle/10665/44615), 2011
 - [Basic emergency care: approach to the acutely ill and injured, participant workbook (WHO/ICRC, 2018)](https://iris.who.int/handle/10665/275635), 2018
 
@@ -508,8 +577,9 @@ Does a fixed rotation of caregivers and rest days reduce self-reported exhaustio
 
 Can a community rule on home-brewed alcohol and shared medicines cut overdose and injury incidents, tracked monthly by the health volunteers?
 
-- **Handbook cover:** thin (1 mapped). Works found: 15k, likely useful: 456 to 690.
+- **Handbook cover:** fair (2 mapped). Works found: 15k, likely useful: 456 to 690.
 - **Needs first:** locked medicine store, incident log book, written sharing rules
+- [Drug Dependence and Alcohol-Related Problems: A Manual for Community Health Workers with Guidelines for Trainers, World Health Organization (1986)](https://archive.org/details/micro_IA41153413_0706), 1986
 - [Community management of opioid overdose (WHO, 2014)](https://iris.who.int/handle/10665/137462), 2014
 
 ## T544 Bedside care to prevent pressure sores
@@ -561,8 +631,9 @@ Which pulse, temperature and breathing readings mean a patient needs urgent care
 
 Which symptom patterns best separate malaria, typhoid and cholera well enough to choose a treatment?
 
-- **Handbook cover:** thin (0 mapped). Works found: 51k, likely useful: 680 to 1,503.
+- **Handbook cover:** thin (1 mapped). Works found: 51k, likely useful: 680 to 1,503.
 - **Needs first:** paper record forms, trained local observer, stored treatment supplies
+- [Tropical Medicine, Hygiene, and Parasitology: a handbook for practitioners and students, 1908 (preface signed Gilbert E. Brooke)](https://archive.org/details/b21360200), 1908. Leans on its drawings. Careful: 1908 drug and dosing advice is outdated; verify before any use.
 
 ## T551 Urine dipstick testing
 
@@ -575,15 +646,17 @@ Which dipstick results justify treating for infection or diabetes, and how often
 
 How many fields must a trained reader check before a blood smear is recorded as negative for malaria?
 
-- **Handbook cover:** thin (0 mapped). Works found: 11k, likely useful: 142 to 309.
+- **Handbook cover:** thin (1 mapped). Works found: 11k, likely useful: 142 to 309.
 - **Needs first:** light microscope, glass slides, Giemsa stain
+- [Tropical Medicine, Hygiene, and Parasitology: a handbook for practitioners and students, 1908 (preface signed Gilbert E. Brooke)](https://archive.org/details/b21360200), 1908. Leans on its drawings. Careful: 1908 drug and dosing advice is outdated; verify before any use.
 
 ## T553 Anemia screening methods
 
 Which hemoglobin cutoff, by age and sex, should trigger iron treatment or referral in this community?
 
-- **Handbook cover:** thin (1 mapped). Works found: 8,144, likely useful: 124 to 249.
+- **Handbook cover:** fair (2 mapped). Works found: 8,144, likely useful: 124 to 249.
 - **Needs first:** hemoglobin colour chart, iron tablets, record book
+- [US Army Medical Department, Hematology I, subcourse MD0853 (edition 100)](https://archive.org/details/US_Army_Medical_Course_Hematology_I_MD0853), no year. Leans on its drawings
 - [An evaluation of methods of screening for anaemia, Stone, Simmons, Jutsum & Gurney (1984, WHO Bulletin)](https://iris.who.int/handle/10665/265018), 1984
 
 ## T554 Judging expired stored medicines
@@ -621,62 +694,75 @@ How strong should a home-made herbal tea, tincture or decoction be, and how can 
 
 Which locally made honey, herbal or boiled-cloth dressing stays clean enough for wounds, and what simple test shows it?
 
-- **Handbook cover:** thin (1 mapped). Works found: 1,193, likely useful: 16 to 35.
+- **Handbook cover:** fair (2 mapped). Works found: 1,193, likely useful: 16 to 35.
 - **Needs first:** large cooking pot, clean cloth, sealed honey jars
+- [The Surgions Mate (1617), John Woodall](https://archive.org/details/surgionsmateortr00wood), 1617. Careful: Historic recipes and remedies are unverified and some ingredients are unsafe by modern standards
 - [The Herbal Apothecary: 100 Medicinal Herbs and How to Use Them, JJ Pursell as OCR reads it, photos by Shawn Linehan (2015)](https://archive.org/details/the-herbal-apothecary), 2015. Careful: Dosing given without visible toxicity or pregnancy cautions beyond one contraindication.
 
 ## T559 Identifying medicinal plants and toxic look-alikes
 
 Which field features reliably separate each medicinal plant from its toxic look-alike, and what checks confirm it before any use?
 
-- **Handbook cover:** fair (2 mapped). Works found: 26k, likely useful: 378 to 780.
+- **Handbook cover:** fair (5 mapped). Works found: 26k, likely useful: 378 to 780.
 - **Needs first:** field guide, hand lens, local plant list
 - [Medicinal Plants of the Pacific Northwest: A Visual Guide to Harvesting and Healing with 35 Common Species, Natalie Hammerquist (2024)](https://archive.org/details/medicinal-plants-of-the-pacific-northwest), 2024. Leans on its drawings. Careful: Tea dosing given; toxicity and pregnancy cautions not visible in sample.
 - [A Manual of Cherokee Herbal Remedies: History, Information, Identification, Medicinal Healing, Patricia D. Schafer, ERIC ED396878 (1993)](https://archive.org/details/ERIC_ED396878), 1993. Careful: Old remedy claims; no visible dosing or toxicity safety notes for risky plants.
+- [A Manual of Cherokee Herbal Remedies: History, Information, Identification, Medicinal Healing, Patricia D. Schafer (1993)](https://archive.org/details/micro_IA41153417_0610), 1993. Leans on its drawings. Careful: Historical uses (cancer poultice, childbirth decoction) presented without toxicity or dosing warnings.
+- [Tropical Medicine, Hygiene, and Parasitology: a handbook for practitioners and students, 1908 (preface signed Gilbert E. Brooke)](https://archive.org/details/b21360200), 1908. Leans on its drawings. Careful: 1908 drug and dosing advice is outdated; verify before any use.
+- [A Text-book of Botany and Pharmacognosy (1910), author not shown](https://archive.org/details/textbookofbotany00kraeuoft), 1910. Careful: Some listed plants are toxic; verify identification before any use.
 
 ## T560 Harvesting and drying medicinal herbs
 
 What harvest time, drying temperature and final moisture level keep each herb potent and mold-free for storage?
 
-- **Handbook cover:** fair (2 mapped). Works found: 4,366, likely useful: 178 to 248.
+- **Handbook cover:** fair (4 mapped). Works found: 4,366, likely useful: 178 to 248.
 - **Needs first:** drying rack, moisture meter or scale, airtight jars
 - [Medicinal Plants of the Pacific Northwest: A Visual Guide to Harvesting and Healing with 35 Common Species, Natalie Hammerquist (2024)](https://archive.org/details/medicinal-plants-of-the-pacific-northwest), 2024. Leans on its drawings. Careful: Tea dosing given; toxicity and pregnancy cautions not visible in sample.
 - [A Manual of Cherokee Herbal Remedies: History, Information, Identification, Medicinal Healing, Patricia D. Schafer, ERIC ED396878 (1993)](https://archive.org/details/ERIC_ED396878), 1993. Careful: Old remedy claims; no visible dosing or toxicity safety notes for risky plants.
+- [A Manual of Cherokee Herbal Remedies: History, Information, Identification, Medicinal Healing, Patricia D. Schafer (1993)](https://archive.org/details/micro_IA41153417_0610), 1993. Leans on its drawings. Careful: Historical uses (cancer poultice, childbirth decoction) presented without toxicity or dosing warnings.
+- [A Text-book of Botany and Pharmacognosy (1910), author not shown](https://archive.org/details/textbookofbotany00kraeuoft), 1910. Careful: Some listed plants are toxic; verify identification before any use.
 
 ## T561 Preparing teas, decoctions and salves
 
 Which preparation method (tea, decoction, oil or salve) extracts the target compound best with only pots, water and fat?
 
-- **Handbook cover:** fair (4 mapped). Works found: 1,283, likely useful: 20 to 40.
+- **Handbook cover:** rich (6 mapped). Works found: 1,283, likely useful: 20 to 40.
 - **Needs first:** clean pots, heat source, sterile jars
 - [Medicinal Plants of the Pacific Northwest: A Visual Guide to Harvesting and Healing with 35 Common Species, Natalie Hammerquist (2024)](https://archive.org/details/medicinal-plants-of-the-pacific-northwest), 2024. Leans on its drawings. Careful: Tea dosing given; toxicity and pregnancy cautions not visible in sample.
 - [Traditional Herbal Remedies for Primary Health Care, WHO SEARO (2010)](https://iris.who.int/handle/10665/206024), 2010. Careful: Large doses purge; no pregnancy or drug-interaction warnings visible.
 - [A Manual of Cherokee Herbal Remedies: History, Information, Identification, Medicinal Healing, Patricia D. Schafer, ERIC ED396878 (1993)](https://archive.org/details/ERIC_ED396878), 1993. Careful: Old remedy claims; no visible dosing or toxicity safety notes for risky plants.
 - [The Herbal Apothecary: 100 Medicinal Herbs and How to Use Them, JJ Pursell as OCR reads it, photos by Shawn Linehan (2015)](https://archive.org/details/the-herbal-apothecary), 2015. Careful: Dosing given without visible toxicity or pregnancy cautions beyond one contraindication.
+- [A Manual of Cherokee Herbal Remedies: History, Information, Identification, Medicinal Healing, Patricia D. Schafer (1993)](https://archive.org/details/micro_IA41153417_0610), 1993. Leans on its drawings. Careful: Historical uses (cancer poultice, childbirth decoction) presented without toxicity or dosing warnings.
+- [Galenic Pharmacy: A Practical Handbook to the Processes of the British Pharmacopoeia (1893), E. A. Cripps](https://archive.org/details/galenicpharmacyp00cripuoft), 1893. Careful: Outdated 1893 methods; flammable solvents and distillation hazards; verify before use.
 
 ## T563 Growing and propagating medicinal plants
 
 Which medicinal species can be grown from seed, cutting or division in local soil and season, and how much yield per plot?
 
-- **Handbook cover:** fair (3 mapped). Works found: 14k, likely useful: 597 to 809.
+- **Handbook cover:** fair (4 mapped). Works found: 14k, likely useful: 597 to 809.
 - **Needs first:** seed stock, garden plot, hand tools
 - [The Cultivation of American Ginseng, USDA Farmers' Bulletin 551 (1913)](https://archive.org/details/CAT87203211), 1913. Careful: Dated 1913 cultivation advice; verify against current practice before use.
+- [A Text-book of Botany and Pharmacognosy (1910), author not shown](https://archive.org/details/textbookofbotany00kraeuoft), 1910. Careful: Some listed plants are toxic; verify identification before any use.
 - [Drug Plants Under Cultivation, W. W. Stockberger, USDA Farmers' Bulletin 563 (1915)](https://archive.org/details/CAT87202858), 1915. Careful: 1915 archive; treat cultivation and remedy claims as historical only.
 - [Goldenseal Under Cultivation, Walter Van Fleet, USDA (1914)](https://archive.org/details/CAT87202709), 1914. Careful: 1914 cultivation advice; medicinal and commercial claims are outdated.
+- **Page built:** [Growing and propagating medicinal plants](../../pages/health/T563-growing-and-propagating-medicinal-plants.md)
 
 ## T564 Testing water sources for chemical toxins
 
 Which chemical contaminants can cheap kits detect reliably, and which water sources must we abandon?
 
-- **Handbook cover:** thin (0 mapped). Works found: 67k, likely useful: 1,004 to 2,044.
+- **Handbook cover:** fair (2 mapped). Works found: 67k, likely useful: 1,004 to 2,044.
 - **Needs first:** field test kits, sealed sample bottles, source logbook
+- [Water Quality: A Field-Based Quality Testing Program (1999), Massachusetts State Water Resources Authority](https://archive.org/details/ERIC_ED433223), 1999
+- [A Treatise on the Adulterations of Food, and Culinary Poisons, Frederick Accum (1820)](https://archive.org/details/treatiseonadulte00accurich), 1820. Careful: Old chemical tests use strong reagents and outdated toxin claims; verify before use.
 
 ## T565 Spotting toxic materials in salvage
 
 Which salvaged materials are unsafe to cut, burn or reuse, and how will we mark them?
 
-- **Handbook cover:** thin (0 mapped). Works found: 3,400, likely useful: 112 to 175.
+- **Handbook cover:** thin (1 mapped). Works found: 3,400, likely useful: 112 to 175.
 - **Needs first:** lead test swabs, dust masks, marking paint
+- [A Treatise on the Adulterations of Food, and Culinary Poisons, Frederick Accum (1820)](https://archive.org/details/treatiseonadulte00accurich), 1820. Careful: Old chemical tests use strong reagents and outdated toxin claims; verify before use.
 
 ## T566 Measuring and limiting radiation dose
 
@@ -705,12 +791,14 @@ What moisture level and visible mold extent mean grain must be discarded rather 
 
 Which heat or cold injuries occur locally, and which shelter, clothing and work-rest measures reduce them?
 
-- **Handbook cover:** fair (4 mapped). Works found: 2,059, likely useful: 73 to 107.
+- **Handbook cover:** rich (9 mapped). Works found: 2,059, likely useful: 73 to 107.
 - **Needs first:** thermometer with local records, warm clothing stock, shade and shelter
+- [First Aid, FM 4-25.11 / NTRP 4-02.1.1 / AFMAN 44-163(1) / MCRP 3-02G (Dec 2002, Change 1 2004), US Army, Navy, Air Force, Marine Corps](https://archive.org/details/UsArmyFirstAidManualFm4-25.11), no year. Leans on its drawings
+- [Family Guide Emergency Health Care, American Medical Association (1963)](https://archive.org/details/familyguideemerg00unit), 1963. Careful: Dated 1963 fallout and food advice; verify before use.
+- [Handbook of First Aid (U.S. Office of Civilian Defense with American Red Cross, 1941)](https://archive.org/details/HandbookOfFirstAid), 1941. Leans on its drawings
 - [Emergency First Aid Safety Oriented Modular Course Workbook (St John Ambulance, 1995)](https://archive.org/details/St.JohnAmbulanceEmergencyFirstAidWorkbook), 1995. Careful: 1995 resuscitation and first aid steps are outdated; use current guidelines.
 - [Manual of Naval Preventive Medicine, Chapter 3: Prevention of Heat and Cold Stress Injuries (NAVMED P-5010-3, 2009)](https://archive.org/details/NAVMEDP50103), 2009
 - [TB MED 507 / NAVMED P-5052-5 / AFP 160-1: Prevention, Treatment and Control of Heat Injury (US Army, Navy, Air Force, 1980)](https://archive.org/details/50525), 1980
-- [Ranger Handbook SH 21-76, US Army Ranger Training Brigade (2000)](https://archive.org/details/rangerhandbook2000sh2176), no year
 
 ## T626 Menstrual hygiene and reusable pads
 
@@ -730,10 +818,14 @@ Which natural and barrier methods can women and couples use reliably, and how wi
 
 Which venomous animals are locally common, and which pressure, immobilization and transport steps are safe?
 
-- **Handbook cover:** fair (2 mapped). Works found: 1,511, likely useful: 32 to 57.
+- **Handbook cover:** rich (7 mapped). Works found: 1,511, likely useful: 32 to 57.
 - **Needs first:** local animal survey, splint materials, carrying stretcher
+- [First Aid, FM 4-25.11 / NTRP 4-02.1.1 / AFMAN 44-163(1) / MCRP 3-02G (Dec 2002, Change 1 2004), US Army, Navy, Air Force, Marine Corps](https://archive.org/details/UsArmyFirstAidManualFm4-25.11), no year. Leans on its drawings
+- [The Community Health Worker: Working Guide, Guidelines for Training, Guidelines for Adaptation (1987), WHO](https://archive.org/details/ERIC_ED281980), 1987. Leans on its drawings
 - [Guidelines for the Clinical Management of Snake Bite in the South-East Asia Region (WHO SEARO, 2005)](https://iris.who.int/handle/10665/205171), 2005
 - [Ranger Handbook SH 21-76, US Army Ranger Training Brigade (2000)](https://archive.org/details/rangerhandbook2000sh2176), no year
+- [FM 21-10 Basic Field Manual: Military Sanitation and First Aid (U.S. War Dept., 1940)](https://archive.org/details/FM2110), 1940
+- [The Soldier's First Aid Handbook (William D. Dietz, 1891)](https://archive.org/details/soldiersfirstaid00dietrich), 1891. Careful: Salt, tartar emetic and throat-tickling to induce vomiting: unsafe and outdated.
 
 ## T629 Rabies and tetanus after bites and wounds
 
@@ -746,8 +838,9 @@ Which animal bites need rabies action, and which wounds need tetanus protection,
 
 How often should whole populations receive deworming and scabies treatment, and how is cure confirmed?
 
-- **Handbook cover:** thin (1 mapped). Works found: 6,361, likely useful: 85 to 184.
+- **Handbook cover:** fair (2 mapped). Works found: 6,361, likely useful: 85 to 184.
 - **Needs first:** deworming tablet stock, household census list, scabies treatment ointment
+- [Tropical Medicine, Hygiene, and Parasitology: a handbook for practitioners and students, 1908 (preface signed Gilbert E. Brooke)](https://archive.org/details/b21360200), 1908. Leans on its drawings. Careful: 1908 drug and dosing advice is outdated; verify before any use.
 - [Health and Sanitation Lessons (Africa), Appropriate Technologies for Development Reprint Series No. 27 (Peace Corps, (1978)); translated by Graeme Frelick](https://eric.ed.gov/?id=ED243818), 1978. Leans on its drawings
 
 ## T631 Tuberculosis detection and treatment limits
@@ -812,6 +905,7 @@ Can we make and fit eyeglasses and simple hearing aids well enough, and how will
 
 How can trained non-specialists give safe ether or ketamine anaesthesia, and what dose and monitoring limits apply?
 
-- **Handbook cover:** thin (1 mapped). Works found: 11k, likely useful: 178 to 349.
+- **Handbook cover:** fair (2 mapped). Works found: 11k, likely useful: 178 to 349.
 - **Needs first:** ether or ketamine supply, airway tools, pulse and breathing monitor
 - [A manual of etherization (1861), Chas. T. Jackson](https://archive.org/details/66940710R.nlm.nih.gov), 1861. Careful: Ether distillation near flame is explosive; 1861 anaesthesia methods unsafe today.
+- [A Nurse's Handbook of Obstetrics for Use in Training-Schools, Joseph Brown Cooke (1905)](https://archive.org/details/nurseshandbookof00cookuoft), 1905. Leans on its drawings. Careful: Ether anaesthesia, manual placenta removal, uterine sound and curettage are hospital-only; dangerous untrained.

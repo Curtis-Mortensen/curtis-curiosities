@@ -54,6 +54,7 @@ What heap size, carbon-to-nitrogen mix, and turning schedule reliably reach 55°
 - [Enriched Compost for Higher Yields, CTA Practical Guide Series No. 7 (2007)](https://cgspace.cgiar.org/handle/10568/51810), 2007
 - [The Preparation and Use of Compost, Agrodok 8, Inckel, de Smet, Tersmette and Veldkamp (2002)](https://cgspace.cgiar.org/handle/10568/52965), 2002
 - [Extension Agents Training Guide on Soil Health (2025; ICRISAT with IITA, northern Nigeria and Niger)](https://cgspace.cgiar.org/handle/10568/180963), 2025
+- **Page built:** [Hot compost heaps from farm and kitchen waste](../../pages/agriculture/T152-hot-compost-heaps-from-farm-and-kitchen-waste.md)
 
 ## T153 Safe use of human and animal manure
 
@@ -75,6 +76,7 @@ Which locally available legume fixes enough nitrogen before the main crop, and w
 - [Gardening Know How: The Complete Guide to Vegetable Gardening, Editors of GardeningKnowHow.com (2024)](https://archive.org/details/gardening-know-how-the-complete-guide-to-vegetable-gardening), 2024
 - [Leguminous Crops for Green Manuring, C. V. Piper, USDA Farmers' Bulletin 278 (1907)](https://archive.org/details/CAT87201691), 1907
 - [Green Manuring, C. V. Piper and A. J. (second name garbled in scan), Farmers' Bulletin 1250 (1922)](https://archive.org/details/CAT87203129), 1922
+- **Page built:** [Legume green manure and cover crops for nitrogen](../../pages/agriculture/T154-legume-green-manure-and-cover-crops-for-nitrogen.md)
 
 ## T155 Wood ash and mineral amendments from salvage
 
@@ -85,6 +87,7 @@ Which salvaged ash, lime, or rock dust corrects our soil's acidity or potassium 
 - [Enriched Compost for Higher Yields, CTA Practical Guide Series No. 7 (2007)](https://cgspace.cgiar.org/handle/10568/51810), 2007
 - [Ways of Making Southern Mountain Farms More Productive, Farmers' Bulletin 905, J. H. Arnold (1918)](https://archive.org/details/CAT87202601), 1918
 - [Standards and Guidelines for the Use of Wood Ash as a Liming Material for Agricultural Soils, Alberta Environment (2002)](https://openlibrary.org/works/OL24985679W), 2002
+- **Page built:** [Wood ash and mineral amendments from salvage](../../pages/agriculture/T155-wood-ash-and-mineral-amendments-from-salvage.md)
 
 ## T156 Field soil testing and yield records
 
@@ -124,6 +127,7 @@ At what moisture level can each grain type be stored without spoiling?
 - [Post Harvest Management Guide for Common Beans, Boaz Waswa et al., Alliance of Bioversity and CIAT (2024)](https://cgspace.cgiar.org/handle/10568/173617), 2024
 - [Handling and Storage of Food Grains in Tropical and Subtropical Areas, D.W. Hall, FAO](https://archive.org/details/Storage_of_Food_Grains_in_the_Tropics), no year. Careful: Fumigation with aluminium phosphide and methyl bromide: lethal, restricted, not community-safe.
 - [Small Farm Grain Storage, Appropriate Technologies for Development, Manual M-2, by Carl Lindblad and Laurel Druben (1976)](https://eric.ed.gov/?id=ED241766), 1976
+- **Page built:** [Drying grain to safe moisture](../../pages/agriculture/T159-drying-grain-to-safe-moisture.md)
 
 ## T160 Storage containers against grain pests
 
@@ -137,6 +141,7 @@ Which sealed container keeps grain free of weevils and mold for the longest time
 - [Handling and Storage of Food Grains in Tropical and Subtropical Areas, D.W. Hall, FAO](https://archive.org/details/Storage_of_Food_Grains_in_the_Tropics), no year. Careful: Fumigation with aluminium phosphide and methyl bromide: lethal, restricted, not community-safe.
 - [On-farm comparison of different postharvest storage technologies in a maize farming system of Tanzania Central Corridor, Abass et al., J. Stored Products Research 2018](https://cgspace.cgiar.org/handle/10568/92397), 2018
 - [Promotion in Mexico of the hermetic metal silo to minimize stored grain losses, Odjo et al., 2023](https://cgspace.cgiar.org/handle/10568/135038), 2023
+- **Page built:** [Storage containers against grain pests](../../pages/agriculture/T160-storage-containers-against-grain-pests.md)
 
 ## T161 Hand milling and flour extraction
 
@@ -171,6 +176,7 @@ What planting depth, row spacing and hilling schedule gives the highest yield wi
 - [Gardening Know How: The Complete Guide to Vegetable Gardening, Editors of GardeningKnowHow.com (2024)](https://archive.org/details/gardening-know-how-the-complete-guide-to-vegetable-gardening), 2024
 - [Model learning farm for potato producers: Guide for ware potato farmers training, CIP (2018)](https://cgspace.cgiar.org/handle/10568/99161), 2018
 - [Lasagna Gardening: An Introduction to No-Dig Vegetable Gardening Using Sheet Composting, James Paris (2015)](https://archive.org/details/lasagna-gardening-an-introduction-to-no-dig-vegetable-gardening-using-sheet-composting-james-paris), no year
+- **Page built:** [Planting depth, spacing and hilling](../../pages/agriculture/T163-planting-depth-spacing-and-hilling.md)
 
 ## T164 Late blight and beetle control in potatoes
 
@@ -230,6 +236,7 @@ Which legume rotation or cover crop restores soil nitrogen fastest on each of ou
 - [Green Manuring, C. V. Piper and A. J. (second name garbled in scan), Farmers' Bulletin 1250 (1922)](https://archive.org/details/CAT87203129), 1922
 - [Summer Crops for Green Manure and Soil Improvement, Roland McKee, Farmers' Bulletin 1750 (1935)](https://archive.org/details/CAT87204116), 1935
 - [A Simple Way to Increase Crop Yields, Farmers' Bulletin 924, H. A. Miller](https://archive.org/details/CAT87202577), 1918. Careful: Fertilizer prices and purchase advice date from 1917-1918; outdated.
+- **Page built:** [Legumes in crop rotation](../../pages/agriculture/T169-legumes-in-crop-rotation.md)
 
 ## T170 Hand threshing and winnowing pulses
 
@@ -270,6 +277,7 @@ Which plots have enough fertility and structure for vegetables, and what compost
 - [Lasagna Gardening: An Introduction to No-Dig Vegetable Gardening Using Sheet Composting, James Paris (2015)](https://archive.org/details/lasagna-gardening-an-introduction-to-no-dig-vegetable-gardening-using-sheet-composting-james-paris), no year
 - [The Complete Guide to No-Dig Gardening, Charlie Nardozzi (2020)](https://archive.org/details/the.complete.guide.to.no.dig.gardening), 2020
 - [How to Create a New Vegetable Garden, Charles Dowding (2015)](https://archive.org/details/how-to-create-a-new-vegetable-garden), 2015
+- **Page built:** [Testing and building garden soil](../../pages/agriculture/T173-testing-and-building-garden-soil.md)
 
 ## T174 Choosing crops by calories and season
 
@@ -299,6 +307,7 @@ Which pest or disease is actually costing the most harvest, and does the chosen 
 - [Good agricultural practices for seed potato production in Rwanda, CIP (2022), Visual Aid](https://cgspace.cgiar.org/handle/10568/125841), 2022
 - [Good agricultural practices for ware potato production in Rwanda, CIP (2022), Visual Aid](https://cgspace.cgiar.org/handle/10568/125838), 2022
 - [Manejo del psílido de la papa (Pérez, Gamarra, Andrade-Piedra, Kreuze; CIP, 2022)](https://cgspace.cgiar.org/handle/10568/128123), 2022
+- **Page built:** [Monitoring pests and diseases in vegetables](../../pages/agriculture/T176-monitoring-pests-and-diseases-in-vegetables.md)
 
 ## T177 Propagating fruit trees by grafting
 
@@ -312,6 +321,7 @@ Which grafting method gives the highest share of successful takes for each local
 - [Plant Propagation (Royal Horticultural Society; author not printed in sample; year not visible)](https://archive.org/details/plant-propagation), no year. Leans on its drawings
 - [Plants-a-Plenty: How to Multiply Outdoor and Indoor Plants... by Catharine Osgood Foster (1977)](https://archive.org/details/plants-a-plenty), no year. Leans on its drawings
 - [Tree-Fruit Production: An Instructional Unit for Teachers of Adult Vocational Education in Agriculture, by Robert C. O'Bryan and Maynard J. Iverson (1975)](https://eric.ed.gov/?id=ED112255), 1975
+- **Page built:** [Propagating fruit trees by grafting](../../pages/agriculture/T177-propagating-fruit-trees-by-grafting.md)
 
 ## T178 Choosing and planting orchard sites
 
@@ -334,6 +344,7 @@ Which pruning cuts restore fruit bearing in neglected trees without killing them
 - [The British Fruit-Gardener, and Art of Pruning, John Abercrombie (1779)](https://archive.org/details/10293478bsb), 1779
 - [Growing Peaches: Pruning, Renewal of Tops, Thinning, Interplanted Crops, and Special Practices, by H. P. Gould, USDA Farmers' Bulletin 632 (1915)](https://archive.org/details/CAT87202700), 1915. Leans on its drawings
 - [The Fruit Tree Handbook, Ben Pike (2011)](https://archive.org/details/The_Fruit_Tree_Handbook_by_Ben_Pike), 2011
+- **Page built:** [Restoring neglected trees by pruning](../../pages/agriculture/T179-restoring-neglected-trees-by-pruning.md)
 
 ## T180 Monitoring and controlling orchard pests
 
@@ -358,6 +369,7 @@ Which drying method reaches safe dryness and keeps fruit edible for the longest 
 - [The principles and practice of sun-drying fruit, by A. W. Christie and L. C. Barnard (1925, UC Agricultural Experiment Station Bulletin 388)](https://archive.org/details/principlespracti388chri), 1925. Careful: Costs and yields are 1925 California commercial figures, not current or hand-scale values.
 - [Sun-Drying Fruits, E. M. Mrak and H. J. Phaff (UC Berkeley Circular 392, 1949)](https://openlibrary.org/works/OL16720123W), 1949. Careful: 1949 spray-residue cleaning advice is dated; check current pesticide rules.
 - [Drying Agricultural Produce, CTA Rural Radio Resource Pack 08/01 (2008)](https://cgspace.cgiar.org/handle/10568/64794), 2008
+- **Page built:** [Drying and storing fruit safely](../../pages/agriculture/T181-drying-and-storing-fruit-safely.md)
 
 ## T182 Curing and storing nuts against mold
 
@@ -396,6 +408,7 @@ At what moisture level and cleaning method does each harvested seed lot dry safe
 - [Breed Your Own Vegetable Varieties, Carol Deppe (1990)](https://archive.org/details/breed.your.own.vegetable.varieties), 1990
 - [Saving Vegetable Seeds for the Home and Market Garden, USDA Farmers' Bulletin 884 (1917, Bureau of Plant Industry)](https://archive.org/details/CAT87202632), 1917. Careful: Historic fumigation advice for seed storage; check against current safety guidance first
 - [Saving Vegetable Seeds for the Home and Market Garden, USDA Farmers' Bulletin 884, revised 1922 (W. W. Tracy, Sr.)](https://archive.org/details/CAT85821286), 1922. Careful: Historic fumigation advice for seed storage; check against current safety guidance first
+- **Page built:** [Harvesting, cleaning and drying seed](../../pages/agriculture/T185-harvesting-cleaning-and-drying-seed.md)
 
 ## T186 Storing seed and testing germination
 
@@ -409,6 +422,7 @@ What container and storage place keeps each seed type viable, and what germinati
 - [Saving Vegetable Seeds for the Home and Market Garden, USDA Farmers' Bulletin 884 (1917, Bureau of Plant Industry)](https://archive.org/details/CAT87202632), 1917. Careful: Historic fumigation advice for seed storage; check against current safety guidance first
 - [Saving Vegetable Seeds for the Home and Market Garden, USDA Farmers' Bulletin 884, revised 1922 (W. W. Tracy, Sr.)](https://archive.org/details/CAT85821286), 1922. Careful: Historic fumigation advice for seed storage; check against current safety guidance first
 - [Seed Production Guide Curriculum for Malawi: A Farmer Field School Approach, by Vicki Morrone, Edward Mzumara and Hannah Livuza (2018)](https://cgspace.cgiar.org/handle/10568/93422), 2018
+- **Page built:** [Storing seed and testing germination](../../pages/agriculture/T186-storing-seed-and-testing-germination.md)
 
 ## T187 Keeping seed lines genetically healthy
 
@@ -479,6 +493,7 @@ Which local mulch material and depth suppresses weeds without rotting seedlings 
 - [Non-chemical crop protection, Agrodok 30, Scheepens & Hoevers (2007)](https://cgspace.cgiar.org/handle/10568/73101), 2007
 - [Weed Management for Organic Farmers, Iowa State University Extension](https://archive.org/details/Weed_Management_for_Organic_Farmers), no year
 - [The Complete Guide to No-Dig Gardening, Charlie Nardozzi (2020)](https://archive.org/details/the.complete.guide.to.no.dig.gardening), 2020
+- **Page built:** [Mulch and cover crops for weeds](../../pages/agriculture/T194-mulch-and-cover-crops-for-weeds.md)
 
 ## T195 Insect exclusion and trapping
 
@@ -512,6 +527,7 @@ What rotation length and residue removal best prevent blight or wilt returning t
 - [The European Corn Borer: Its Present Status and Methods of Control, Farmers' Bulletin 1546, D. J. Caffrey and L. H. Worthley (1927)](https://archive.org/details/CAT87205173), 1927. Careful: 1927 pest advice (burning stalks, disking); verify current recommendations first.
 - [Extension Agents Training Guide on Soil Health (2025; ICRISAT with IITA, northern Nigeria and Niger)](https://cgspace.cgiar.org/handle/10568/180963), 2025
 - [Hays and Hay Making in the Prairie Provinces, M. J. Tinline (1946)](https://archive.org/details/hayshaymakinginp00cana), 1946. Careful: Outdated 1946 seeding and curing advice; verify before use.
+- **Page built:** [Crop rotation and residue removal](../../pages/agriculture/T197-crop-rotation-and-residue-removal.md)
 
 ## T198 Seed selection and hot-water seed treatment
 
@@ -603,6 +619,7 @@ What drying method and final dryness level keep produce safe for a season, and h
 - [The principles and practice of sun-drying fruit, by A. W. Christie and L. C. Barnard (1925, UC Agricultural Experiment Station Bulletin 388)](https://archive.org/details/principlespracti388chri), 1925. Careful: Costs and yields are 1925 California commercial figures, not current or hand-scale values.
 - [Sun-Drying Fruits, E. M. Mrak and H. J. Phaff (UC Berkeley Circular 392, 1949)](https://openlibrary.org/works/OL16720123W), 1949. Careful: 1949 spray-residue cleaning advice is dated; check current pesticide rules.
 - [Drying Agricultural Produce, CTA Rural Radio Resource Pack 08/01 (2008)](https://cgspace.cgiar.org/handle/10568/64794), 2008
+- **Page built:** [Sun-drying fruit and vegetables](../../pages/agriculture/T209-sun-drying-fruit-and-vegetables.md)
 
 ## T210 Salt curing meat and fish
 
@@ -856,6 +873,7 @@ How many hens and meat birds can local feed and predator-proof housing support t
 - [Productive Poultry Husbandry, Harry R. Lewis (1919)](https://archive.org/details/poultryhusb00lewirich), 1919. Careful: 1919 disease, lice and sanitation methods are outdated; verify before use.
 - [Experiment Station Work, LXXII: Promoting Germination of Seed and other station notes, Farmers' Bulletin 517 (USDA, 1912); author not stated](https://archive.org/details/CAT87202031), 1912
 - [Productive Poultry Husbandry (1914), author not shown in sample](https://archive.org/details/productivepoultry00lewirich), 1914
+- **Page built:** [Keeping poultry for eggs and meat](../../pages/agriculture/T593-keeping-poultry-for-eggs-and-meat.md)
 
 ## T594 Dairy goats and milk processing
 
@@ -868,6 +886,7 @@ How many milking does can winter forage sustain, and which dairy products will t
 - [Raising Goats, D.D. Teoli Jr. (PDF collection, author and date as printed unclear)](https://archive.org/details/raising_goats_for_meat_and_milk), no year. Careful: Poultry litter as feed gives no pathogen or drug-residue caveats.
 - [Remote Areas Development Manual, Peace Corps Reprint R-36 (ERIC ED242881, 1981)](https://archive.org/details/ERIC_ED242881), 1981. Leans on its drawings. Careful: Uterine iodoform-oil treatment advice is outdated; consult a current veterinarian.
 - [Dairy Goats: Sustainable Production, Linda Coffey, Margo Hale, Paul Williams (ATTRA/NCAT, 2004)](https://archive.org/details/DairyGoatsSustainableProduction), no year
+- **Page built:** [Dairy goats and milk processing](../../pages/agriculture/T594-dairy-goats-and-milk-processing.md)
 
 ## T595 Hay making and stored fodder
 
@@ -981,3 +1000,4 @@ Does a greenhouse or hot bed add enough early harvest to justify the glass, fuel
 - [Lasagna Gardening: An Introduction to No-Dig Vegetable Gardening Using Sheet Composting, James Paris (2015)](https://archive.org/details/lasagna-gardening-an-introduction-to-no-dig-vegetable-gardening-using-sheet-composting-james-paris), no year
 - [Year-Round Edible Gardening: Growing Vegetables and Herbs, Inside or Outside, in Every Season, Lena Israelsson (Skyhorse, 2022)](https://archive.org/details/year-round-edible-gardening), 2022
 - [Protected cultivation: Construction, requirements and use of greenhouses in various climates, Ernst van Heurn and Kees van der Post (Agrodok 23, 2004)](https://cgspace.cgiar.org/handle/10568/73088), 2004
+- **Page built:** [Farming in greenhouses and hot beds](../../pages/agriculture/T642-farming-in-greenhouses-and-hot-beds.md)

@@ -6,16 +6,18 @@
 
 How many cords of wood can our woodlands yield each year without depleting them?
 
-- **Handbook cover:** thin (1 mapped). Works found: 3,474, likely useful: 36 to 91.
+- **Handbook cover:** fair (2 mapped). Works found: 3,474, likely useful: 36 to 91.
 - **Needs first:** measuring tape, bow saw, harvest tally records
 - [Small Scale Charcoal Making: A Manual for Trainers, Ed Karch et al., Peace Corps, 1982](https://eric.ed.gov/?id=ED243687), 1982
+- [TM 5-631 / NAVDOCKS P-52, Installations-General Woodland Management, Departments of the Army and Navy (1963)](https://archive.org/details/TM5-631), 1963
 
 ## T342 Building and running charcoal kilns
 
 What charcoal yield per tonne of wood does each kiln design reach in our conditions?
 
-- **Handbook cover:** thin (1 mapped). Works found: 2,016, likely useful: 23 to 56.
+- **Handbook cover:** fair (2 mapped). Works found: 2,016, likely useful: 23 to 56.
 - **Needs first:** steel drum, thermometer, weighing scale
+- [Charcoal Kiln Made of Cinder-Concrete Blocks, A. Richard Olson and Henry W. Hicock, Connecticut Agricultural Experiment Station Bulletin 494 (1946)](https://archive.org/details/charcoalkilnmade00olso), 1946
 - [Small Scale Charcoal Making: A Manual for Trainers, Ed Karch et al., Peace Corps, 1982](https://eric.ed.gov/?id=ED243687), 1982
 
 ## T343 Cookstove design and fuel efficiency testing
@@ -37,18 +39,21 @@ How much cooking gas per day does our manure and kitchen waste produce at our lo
 
 What litres per second and metres of fall does this stream give, and in which seasons?
 
-- **Handbook cover:** fair (2 mapped). Works found: 8,626, likely useful: 108 to 260.
+- **Handbook cover:** fair (4 mapped). Works found: 8,626, likely useful: 108 to 260.
 - **Needs first:** bucket and stopwatch, tape measure and stakes, notebook and string
 - [Stream Discharge Measurement Using a Modified Technique, Technical Note 372, Vito A. Ciliberti Jr., BLM, 1986](https://openlibrary.org/works/OL16491068W), 1986
 - [A Treatise on Hydraulics (1895); author not shown in sample](https://archive.org/details/atreatiseonhydr01bovegoog), 1895
+- [The Montana Renewable Energy Handbook, Montana Department of Natural Resources and Conservation (1980)](https://archive.org/details/handbookrenewable1980konirich), 1980
+- [Micro-Hydro Power, Intermediate Technology Development Group (undated; author not printed in sample)](https://archive.org/details/fe_micro_hydro_power), no year
 
 ## T346 Choosing the wheel type
 
 Which wheel type (overshot, breastshot, undershot or turbine) best suits this measured head and flow?
 
-- **Handbook cover:** thin (1 mapped). Works found: 2,183, likely useful: 90 to 134.
+- **Handbook cover:** fair (2 mapped). Works found: 2,183, likely useful: 90 to 134.
 - **Needs first:** head and flow measurements, sketch paper and rule, salvaged timber list
 - [A Treatise on Hydraulics (1895); author not shown in sample](https://archive.org/details/atreatiseonhydr01bovegoog), 1895
+- [Micro-Hydro Power, Intermediate Technology Development Group (undated; author not printed in sample)](https://archive.org/details/fe_micro_hydro_power), no year
 
 ## T347 Building the wheel and bearings
 
@@ -62,33 +67,41 @@ Can salvaged timber and iron make a wheel that runs true and turns on plain bear
 
 Which gear or belt ratio turns the wheel's slow turning into the speed the load needs?
 
-- **Handbook cover:** fair (2 mapped). Works found: 323, likely useful: 4 to 10.
+- **Handbook cover:** rich (7 mapped). Works found: 323, likely useful: 4 to 10.
 - **Needs first:** hand saw and chisels, files and rasp, leather or canvas belting
+- [Agricultural Engineering, J. B. Davidson (1913)](https://archive.org/details/agriculturalengi00davirich), 1913. Careful: Outdated 1913 acetylene and steam guidance; verify before following.
 - [Gears and Gear Cutting, Ivan Law (Argus Books, 1988)](https://archive.org/details/17gearsandgearcutting), no year. Leans on its drawings
 - [Gear Wheels and Gear Cutting, Alfred W. Marshall (1947; reprint 1994)](https://archive.org/details/gearwheelsandgearcuttingbya.w.marshall), no year. Leans on its drawings. Careful: Publisher says methods predate modern safety standards and are untested.
+- [Dudley's Handbook of Practical Gear Design and Manufacture, 2nd ed., Stephen P. Radzevich (CRC Press, 2012)](https://archive.org/details/PracticalGearDesignHandbook), no year
+- [Gears and Gear Cutting, Ivan Law, Argus Books Workshop Practice Series vol. 17, 1988](https://archive.org/details/Workshop_Practice_Series_Volume_17_Gears_Gear_Cutting), no year. Leans on its drawings
+- [The Mechanics' Handbook (steam engine), 1904; author not shown in sample](https://archive.org/details/mechanicshandbo00schogoog), 1904. Careful: 1904 boiler and steam practice; no modern pressure-vessel safety rules; verify before use.
 
 ## T349 Generator and load regulation
 
 Which generator and load controller hold voltage steady when stream flow rises and falls?
 
-- **Handbook cover:** thin (1 mapped). Works found: 13k, likely useful: 138 to 345.
+- **Handbook cover:** fair (2 mapped). Works found: 13k, likely useful: 138 to 345.
 - **Needs first:** copper wire and cable, multimeter, resistive heater as dump load
+- [Electrical Machinery: a practical study course on installation, operation and maintenance (McGraw-Hill, 1921)](https://archive.org/details/electricalmachin00anneuoft), 1921. Careful: 1921 practices and voltages are dated; verify modern safety rules before use.
 - [LTM Series MPPT Solar Charge Controller User Manual (2026), no author](https://archive.org/details/manuals-plus-ltm-series-mppt-solar-charge-controller-user-manual-837598f9), 2026
 
 ## T350 Intake, weir and flood protection
 
 How will the intake and weir survive floods and silt without daily labour, and what needs checking after each flood?
 
-- **Handbook cover:** thin (1 mapped). Works found: 85, likely useful: 1 to 2.
+- **Handbook cover:** fair (3 mapped). Works found: 85, likely useful: 1 to 2.
 - **Needs first:** stone and lime, timber for gates, shovels and baskets
 - [A Treatise on Hydraulics (1895); author not shown in sample](https://archive.org/details/atreatiseonhydr01bovegoog), 1895
+- [The practical draughtsman's book of industrial design, and machinist's and engineer's drawing companion (1857)](https://archive.org/details/practicaldraught02arme), 1857. Leans on its drawings. Careful: 1857 boiler, chimney and safety-valve rules are unsafe as current guidance.
+- [Micro-Hydro Power, Intermediate Technology Development Group (undated; author not printed in sample)](https://archive.org/details/fe_micro_hydro_power), no year
 
 ## T351 Wind Site Measurement and Selection
 
 Is the measured average wind speed over a full year high enough to justify building a turbine?
 
-- **Handbook cover:** thin (1 mapped). Works found: 50k, likely useful: 2,046 to 2,868.
+- **Handbook cover:** fair (2 mapped). Works found: 50k, likely useful: 2,046 to 2,868.
 - **Needs first:** anemometer, notebook, tall pole
+- [The Montana Renewable Energy Handbook, Montana Department of Natural Resources and Conservation (1980)](https://archive.org/details/handbookrenewable1980konirich), 1980
 - [Putting Wind Resource Atlases to Use, D. L. Elliott, Pacific Northwest Laboratory, 1982](https://ntrs.nasa.gov/citations/19830010966), 1982. Leans on its drawings. Careful: 1982 atlas maps are outdated; use current regional wind resource data
 
 ## T352 Salvaged Rotor Blades and Balance
@@ -125,39 +138,44 @@ At what wind speed must the turbine shed load or brake to prevent overspeed?
 
 Is the salvaged boiler shell thick and sound enough for the working pressure we plan to use?
 
-- **Handbook cover:** fair (2 mapped). Works found: 328, likely useful: 4 to 9.
+- **Handbook cover:** fair (3 mapped). Works found: 328, likely useful: 4 to 9.
 - **Needs first:** wall thickness gauge, water pump for testing, plugs for openings
 - [B.R. 77 Machinery Handbook (Admiralty, 1941)](https://archive.org/details/b.-r.-77-machinery-handbook), 1941. Careful: 1941 naval boiler procedures; do not copy without current pressure-vessel codes.
 - [A manual of the steam engine and other prime movers (1859), author not shown](https://archive.org/details/amanualsteameng03rankgoog), 1859. Leans on its drawings. Careful: 1859 boiler proving and safety valve practice is outdated; do not use to test boilers
+- [The Mechanics' Handbook (steam engine), 1904; author not shown in sample](https://archive.org/details/mechanicshandbo00schogoog), 1904. Careful: 1904 boiler and steam practice; no modern pressure-vessel safety rules; verify before use.
 
 ## T357 Boiler feedwater and scale control
 
 Which water source and treatment keep scale thin enough to protect the boiler shell from overheating?
 
-- **Handbook cover:** fair (3 mapped). Works found: 1,011, likely useful: 13 to 31.
+- **Handbook cover:** fair (4 mapped). Works found: 1,011, likely useful: 13 to 31.
 - **Needs first:** settling tank, sand and charcoal filter, water test kit
 - [B.R. 77 Machinery Handbook (Admiralty, 1941)](https://archive.org/details/b.-r.-77-machinery-handbook), 1941. Careful: 1941 naval boiler procedures; do not copy without current pressure-vessel codes.
 - [A manual of the steam engine and other prime movers (1859), author not shown](https://archive.org/details/amanualsteameng03rankgoog), 1859. Leans on its drawings. Careful: 1859 boiler proving and safety valve practice is outdated; do not use to test boilers
 - [Fuel Economy and CO2 Recorders: Engineers' Study Course, Power (1914, McGraw-Hill)](https://archive.org/details/fueleconomycorec00mauj), 1914. Careful: Dated 1914 boiler practice; caustic potash and acid tests need care.
+- [The Mechanics' Handbook (steam engine), 1904; author not shown in sample](https://archive.org/details/mechanicshandbo00schogoog), 1904. Careful: 1904 boiler and steam practice; no modern pressure-vessel safety rules; verify before use.
 
 ## T358 Safety relief valves and gauges
 
 At what pressure does our relief valve open, and does our gauge read true against a known reference?
 
-- **Handbook cover:** fair (2 mapped). Works found: 3,302, likely useful: 40 to 99.
+- **Handbook cover:** fair (3 mapped). Works found: 3,302, likely useful: 40 to 99.
 - **Needs first:** reference pressure gauge, spring steel stock, valve seat tools
 - [A manual of the steam engine and other prime movers (1859), author not shown](https://archive.org/details/amanualsteameng03rankgoog), 1859. Leans on its drawings. Careful: 1859 boiler proving and safety valve practice is outdated; do not use to test boilers
+- [The practical draughtsman's book of industrial design, and machinist's and engineer's drawing companion (1857)](https://archive.org/details/practicaldraught02arme), 1857. Leans on its drawings. Careful: 1857 boiler, chimney and safety-valve rules are unsafe as current guidance.
 - [Solahart / Rheem Streamline Closed Circuit Gas Boosted Solar Water Heater Owner's Manual and Installation Information, Solahart Industries](https://archive.org/details/manualsbase-id-594882), no year
 
 ## T359 Boiler firing rate and draft
 
 What fuel rate holds our working pressure without overheating the firebox or wasting wood?
 
-- **Handbook cover:** fair (3 mapped). Works found: 1,272, likely useful: 14 to 35.
+- **Handbook cover:** fair (5 mapped). Works found: 1,272, likely useful: 14 to 35.
 - **Needs first:** firebox grate bars, chimney stack, measured fuel stock
 - [B.R. 77 Machinery Handbook (Admiralty, 1941)](https://archive.org/details/b.-r.-77-machinery-handbook), 1941. Careful: 1941 naval boiler procedures; do not copy without current pressure-vessel codes.
 - [A manual of the steam engine and other prime movers (1859), author not shown](https://archive.org/details/amanualsteameng03rankgoog), 1859. Leans on its drawings. Careful: 1859 boiler proving and safety valve practice is outdated; do not use to test boilers
 - [Fuel Economy and CO2 Recorders: Engineers' Study Course, Power (1914, McGraw-Hill)](https://archive.org/details/fueleconomycorec00mauj), 1914. Careful: Dated 1914 boiler practice; caustic potash and acid tests need care.
+- [The Mechanics' Handbook (steam engine), 1904; author not shown in sample](https://archive.org/details/mechanicshandbo00schogoog), 1904. Careful: 1904 boiler and steam practice; no modern pressure-vessel safety rules; verify before use.
+- [The practical draughtsman's book of industrial design, and machinist's and engineer's drawing companion (1857)](https://archive.org/details/practicaldraught02arme), 1857. Leans on its drawings. Careful: 1857 boiler, chimney and safety-valve rules are unsafe as current guidance.
 
 ## T360 Steam engine cylinder overhaul
 
@@ -212,14 +230,15 @@ What carburetor mixing, ignition timing and power derating settings let a salvag
 
 Which compression, leak-down and bearing measurements show an engine is worth rebuilding with salvaged parts?
 
-- **Handbook cover:** rich (11 mapped). Works found: 12k, likely useful: 172 to 394.
+- **Handbook cover:** rich (13 mapped). Works found: 12k, likely useful: 172 to 394.
 - **Needs first:** compression gauge, micrometer or feeler gauges, hand tool set
 - [Replace the Carburetor Diaphragm. Pulsa-Jet Style with Automatic Choke. Fuel System. Student Manual 2 (1982), Pamela Hill](https://archive.org/details/micro_IA41153426_0703), 1982. Leans on its drawings
 - [Service the Carburetor Air Cleaner. Fuel System. Student Manual 1 (1982), Pamela Hill](https://archive.org/details/micro_IA41153426_0702), 1982. Leans on its drawings
 - [Service the Two-Piece Flo-Jet Carburetor. Fuel System. Student Manual 3 (1982), Pamela Hill](https://archive.org/details/micro_IA41153426_0704), 1982. Leans on its drawings
 - [G120F/G160F/G200F Shop manual, Loncin Motor Co., Ltd (not Honda; the list label says Honda GX160F and does not match the contents)](https://archive.org/details/gx-160-sm), 2023. Leans on its drawings
 - [How To Troubleshoot & Repair Any Small Gas Engine, by Paul K. Dempsey (1985, TAB Books)](https://archive.org/details/paul-k.-dempsey-how-to-troubleshoot-repair-any-small-gas-engine-1985-tab-books), no year
-- [Tractor and Small Engine Maintenance, 5th ed., Arlen D. Brown and R. Mack Strickland (1983)](https://archive.org/details/tractor-and-small-engine-maintenance), no year. Careful: Pre-2000 specs; verify fuel and ignition settings for modern engines.
+- [The Practical Gas and Oil Engine Handbook, by L. Elliott Brookes (1917)](https://archive.org/details/practicalgasoile00broouoft), 1917. Careful: 1917 antifreeze and backfire advice is dated; calcium chloride handling is hazardous.
+- **Page built:** [Checking and rebuilding worn small engines](../../pages/power-and-electricity/T365-checking-and-rebuilding-worn-small-engines.md)
 
 ## T367 Cleaning raw biogas of hydrogen sulfide
 
@@ -295,38 +314,42 @@ How much warmer does a glazed air collector make a room at typical winter midday
 
 Which cooker design reliably cooks the staple food within the local hours of usable sun?
 
-- **Handbook cover:** thin (1 mapped). Works found: 532, likely useful: 48 to 61.
+- **Handbook cover:** fair (2 mapped). Works found: 532, likely useful: 48 to 61.
 - **Needs first:** reflective foil, clear glass or plastic, dark cooking pots
+- [The Solar Cookery Book: Everything Under the Sun, Beth and Dan Halacy (Peace Press, microfiche)](https://archive.org/details/fe_The_Solar_Cookery_Book), no year
 - [Design, construction and experimental investigation of parabolic solar cooker performance (2024); Persian-language paper, authors printed in Persian: ناصر بهارلو, علی صادقی, سعید گلشادی](https://archive.org/details/32_20250509), 2024. Leans on its drawings
 
 ## T377 Testing salvaged lead-acid battery health
 
 Which simple tests (voltage, hydrometer, load test) reliably sort salvaged lead-acid batteries into usable, weak, and dead?
 
-- **Handbook cover:** fair (3 mapped). Works found: 32k, likely useful: 345 to 873.
+- **Handbook cover:** fair (4 mapped). Works found: 32k, likely useful: 345 to 873.
 - **Needs first:** hydrometer, multimeter, known test load
 - [Instructions for the Operation and Care of Gould Batteries in Starting and Lighting Systems, Gould Storage Battery Co. (1924)](https://archive.org/details/1924-gould-storage-battery-depew-ny), 1924
 - [How To Troubleshoot & Repair Any Small Gas Engine, by Paul K. Dempsey (1985, TAB Books)](https://archive.org/details/paul-k.-dempsey-how-to-troubleshoot-repair-any-small-gas-engine-1985-tab-books), no year
 - [Small Engine Mechanics, Second Edition, by William H. Crouse and Donald L. Anglin (1980, McGraw-Hill)](https://archive.org/details/small-engine-mechanics), no year
+- [Induction Coils: How to Make, Use, and Repair Them, including Ruhmkorff, Tesla, and medical coils, Roentgen radiography (1901); author not shown in pages](https://archive.org/details/inductioncoilsho00schn), 1901. Leans on its drawings. Careful: Old high-voltage and X-ray advice; no shock or radiation safety shown.
 
 ## T378 Reviving and maintaining lead-acid batteries
 
 Which low-cost care steps (topping up water, slow recharge, sulfation recovery) restore capacity, and how much does each add?
 
-- **Handbook cover:** fair (4 mapped). Works found: 664, likely useful: 7 to 18.
+- **Handbook cover:** fair (5 mapped). Works found: 664, likely useful: 7 to 18.
 - **Needs first:** distilled water, slow charger, hydrometer
 - [Instructions for the Operation and Care of Gould Batteries in Starting and Lighting Systems, Gould Storage Battery Co. (1924)](https://archive.org/details/1924-gould-storage-battery-depew-ny), 1924
 - [Minuteman MBK Series Uninterruptible Power Supplies User's Manual (Para Systems)](https://archive.org/details/radioshack_manual_ome95-0896), no year
 - [Yuasa NP sealed maintenance-free rechargeable batteries application manual, 5th ed. (with UC3906 charging note U-104)](https://archive.org/details/Batteries-YuasaNPSealedMaintenance-FreeRechargeableBatteries--ApplicationManualOCR), no year
 - [Small Engine Mechanics, Second Edition, by William H. Crouse and Donald L. Anglin (1980, McGraw-Hill)](https://archive.org/details/small-engine-mechanics), no year
+- [Induction Coils: How to Make, Use, and Repair Them, including Ruhmkorff, Tesla, and medical coils, Roentgen radiography (1901); author not shown in pages](https://archive.org/details/inductioncoilsho00schn), 1901. Leans on its drawings. Careful: Old high-voltage and X-ray advice; no shock or radiation safety shown.
 
 ## T379 Charge control to prevent battery damage
 
 What charging voltage limits and cutoffs should a community set so batteries are not overcharged or left flat?
 
-- **Handbook cover:** fair (3 mapped). Works found: 13k, likely useful: 142 to 354.
+- **Handbook cover:** fair (4 mapped). Works found: 13k, likely useful: 142 to 354.
 - **Needs first:** voltmeter, cutoff switch, charge source
 - [Yuasa NP sealed maintenance-free rechargeable batteries application manual, 5th ed. (with UC3906 charging note U-104)](https://archive.org/details/Batteries-YuasaNPSealedMaintenance-FreeRechargeableBatteries--ApplicationManualOCR), no year
+- [Induction Coils: How to Make, Use, and Repair Them, including Ruhmkorff, Tesla, and medical coils, Roentgen radiography (1901); author not shown in pages](https://archive.org/details/inductioncoilsho00schn), 1901. Leans on its drawings. Careful: Old high-voltage and X-ray advice; no shock or radiation safety shown.
 - [Solar 500 Watt Charge Controller, Item 68738, Harbor Freight Tools product manual (2011)](https://archive.org/details/manualzilla-id-7037462), no year
 - [LTM Series MPPT Solar Charge Controller User Manual (2026), no author](https://archive.org/details/manuals-plus-ltm-series-mppt-solar-charge-controller-user-manual-837598f9), 2026
 
@@ -334,9 +357,10 @@ What charging voltage limits and cutoffs should a community set so batteries are
 
 What cable gauge, fuse size, and series or parallel layout keeps a homemade battery bank safe at the expected load?
 
-- **Handbook cover:** fair (3 mapped). Works found: 136, likely useful: 5 to 9.
+- **Handbook cover:** fair (4 mapped). Works found: 136, likely useful: 5 to 9.
 - **Needs first:** copper cable, fuse holder, wire cutter
 - [Yuasa NP sealed maintenance-free rechargeable batteries application manual, 5th ed. (with UC3906 charging note U-104)](https://archive.org/details/Batteries-YuasaNPSealedMaintenance-FreeRechargeableBatteries--ApplicationManualOCR), no year
+- [Induction Coils: How to Make, Use, and Repair Them, including Ruhmkorff, Tesla, and medical coils, Roentgen radiography (1901); author not shown in pages](https://archive.org/details/inductioncoilsho00schn), 1901. Leans on its drawings. Careful: Old high-voltage and X-ray advice; no shock or radiation safety shown.
 - [Energizer Pure Sine Wave Inverter User Manual (EP1100, EP1500, EP2000, EP3000), 2026](https://archive.org/details/manuals-plus-energizer-pure-sine-wave-inverter-user-manual-ep1100-ep150-b21688bb), 2026
 - [Solar 500 Watt Charge Controller, Item 68738, Harbor Freight Tools product manual (2011)](https://archive.org/details/manualzilla-id-7037462), no year
 
@@ -368,23 +392,28 @@ How many turns and what wire size reproduce the original voltage and power on a 
 
 What shaft speed and load give steady, usable voltage from a salvaged motor run as a generator?
 
-- **Handbook cover:** thin (0 mapped). Works found: 16k, likely useful: 174 to 434.
+- **Handbook cover:** thin (1 mapped). Works found: 16k, likely useful: 174 to 434.
 - **Needs first:** salvaged motor, belt drive pulleys, voltmeter and load resistors
+- [Electrical Machinery: a practical study course on installation, operation and maintenance (McGraw-Hill, 1921)](https://archive.org/details/electricalmachin00anneuoft), 1921. Careful: 1921 practices and voltages are dated; verify modern safety rules before use.
 
 ## T385 Choosing and winding a transformer for voltage change
 
 What turns ratio and core size give the voltage change needed without overheating the transformer?
 
-- **Handbook cover:** thin (0 mapped). Works found: 3,381, likely useful: 36 to 90.
+- **Handbook cover:** fair (2 mapped). Works found: 3,381, likely useful: 36 to 90.
 - **Needs first:** iron core laminations, enameled copper wire, calipers
+- [Induction Coils: How to Make, Use, and Repair Them, including Ruhmkorff, Tesla, and medical coils, Roentgen radiography (1901); author not shown in pages](https://archive.org/details/inductioncoilsho00schn), 1901. Leans on its drawings. Careful: Old high-voltage and X-ray advice; no shock or radiation safety shown.
+- [Electrical Machinery: a practical study course on installation, operation and maintenance (McGraw-Hill, 1921)](https://archive.org/details/electricalmachin00anneuoft), 1921. Careful: 1921 practices and voltages are dated; verify modern safety rules before use.
 
 ## T386 Sizing salvaged cable for each circuit
 
 Which salvaged cable size is safe for each planned circuit's current and run length?
 
-- **Handbook cover:** fair (4 mapped). Works found: 521, likely useful: 7 to 16.
+- **Handbook cover:** rich (6 mapped). Works found: 521, likely useful: 7 to 16.
 - **Needs first:** multimeter, cable samples, list of loads
 - [PS Series Pure Sine Wave Inverter User's Manual, Newmar Power (January 2012)](https://archive.org/details/manualzilla-id-5815772), no year
+- [The Mechanics' Handbook (steam engine), 1904; author not shown in sample](https://archive.org/details/mechanicshandbo00schogoog), 1904. Careful: 1904 boiler and steam practice; no modern pressure-vessel safety rules; verify before use.
+- [IS 732: Code of Practice for Electrical Wiring Installations (Bureau of Indian Standards, 1989, third revision)](https://archive.org/details/gov.in.is.732.1989), 1989. Careful: 1989 edition, superseded; check the current IS 732 revision before use.
 - [COTEK ST Series Pure Sine Wave Power Inverter User's Manual (Matrix Software e13)](https://archive.org/details/manualsbase-id-649812), no year
 - [Energizer Pure Sine Wave Inverter User Manual (EP1100, EP1500, EP2000, EP3000), 2026](https://archive.org/details/manuals-plus-energizer-pure-sine-wave-inverter-user-manual-ep1100-ep150-b21688bb), 2026
 - [Solar 500 Watt Charge Controller, Item 68738, Harbor Freight Tools product manual (2011)](https://archive.org/details/manualzilla-id-7037462), no year
@@ -393,21 +422,23 @@ Which salvaged cable size is safe for each planned circuit's current and run len
 
 What fuse or breaker rating trips before each cable overheats but not during normal starting current?
 
-- **Handbook cover:** thin (1 mapped). Works found: 5,453, likely useful: 59 to 148.
+- **Handbook cover:** fair (2 mapped). Works found: 5,453, likely useful: 59 to 148.
 - **Needs first:** fuse wire stock, fuse holders, ammeter
 - [Minuteman MBK Series Uninterruptible Power Supplies User's Manual (Para Systems)](https://archive.org/details/radioshack_manual_ome95-0896), no year
+- [IS 732: Code of Practice for Electrical Wiring Installations (Bureau of Indian Standards, 1989, third revision)](https://archive.org/details/gov.in.is.732.1989), 1989. Careful: 1989 edition, superseded; check the current IS 732 revision before use.
 
 ## T388 Grounding and earth electrodes
 
 Does the earth electrode measure low enough resistance to clear a fault safely?
 
-- **Handbook cover:** fair (5 mapped). Works found: 5,158, likely useful: 223 to 323.
+- **Handbook cover:** rich (6 mapped). Works found: 5,158, likely useful: 223 to 323.
 - **Needs first:** copper rod or strip, earth resistance meter, bonding wire
 - [Getting Down to Earth: A Manual on Earth-Resistance Testing for the Practical Man, Biddle Instruments (1981, 4th ed.)](https://archive.org/details/GettingDownToEarthBiddleInstrumentsApril1981), 1981. Leans on its drawings. Careful: Dated 1981: NEC values and test methods superseded; check current code.
 - [Earth Grounding Pamphlet, CECOM TR-96-2, Burbelo and Tobias, US Army 1996 (DTIC ADA311375)](https://archive.org/details/DTIC_ADA311375), 1996
 - [Getting Down to Earth: A Manual on Earth-Resistance Testing, James G. Biddle Co., 1966](https://archive.org/details/TNM_Manual_on_earth-resistance_testing_-_James_G__20180125_0208), no year. Careful: 1966 NEC maximum values and instrument methods are outdated; verify current code.
 - [Minuteman MBK Series Uninterruptible Power Supplies User's Manual (Para Systems)](https://archive.org/details/radioshack_manual_ome95-0896), no year
 - [PS Series Pure Sine Wave Inverter User's Manual, Newmar Power (January 2012)](https://archive.org/details/manualzilla-id-5815772), no year
+- [IS 732: Code of Practice for Electrical Wiring Installations (Bureau of Indian Standards, 1989, third revision)](https://archive.org/details/gov.in.is.732.1989), 1989. Careful: 1989 edition, superseded; check the current IS 732 revision before use.
 
 ## T389 Small grid layout and load sharing
 
@@ -420,9 +451,10 @@ How should loads be split across sources so one fault does not black out the who
 
 Which belt material and pulley diameter ratio transmit needed power without slipping or overheating in our mill?
 
-- **Handbook cover:** thin (1 mapped). Works found: 963, likely useful: 11 to 27.
+- **Handbook cover:** fair (2 mapped). Works found: 963, likely useful: 11 to 27.
 - **Needs first:** belt stock (leather or rubber), salvaged pulley wheels, spring scale or tension gauge
 - [A Handbook of the Gas Engine (1911), author not shown](https://archive.org/details/ahandbookgaseng00huskgoog), 1911
+- [The Mechanics' Handbook (steam engine), 1904; author not shown in sample](https://archive.org/details/mechanicshandbo00schogoog), 1904. Careful: 1904 boiler and steam practice; no modern pressure-vessel safety rules; verify before use.
 
 ## T391 Roller chain and sprocket drives
 
@@ -435,10 +467,13 @@ Which salvaged chain and sprocket pairs stay within wear limits while carrying o
 
 Which salvaged gears share the same tooth pitch and centre distance so they mesh without binding?
 
-- **Handbook cover:** fair (2 mapped). Works found: 5,658, likely useful: 59 to 149.
+- **Handbook cover:** fair (5 mapped). Works found: 5,658, likely useful: 59 to 149.
 - **Needs first:** vernier or dial calipers, collection of salvaged gears, chalk or marking paint
 - [Gears and Gear Cutting, Ivan Law (Argus Books, 1988)](https://archive.org/details/17gearsandgearcutting), no year. Leans on its drawings
 - [Gear Wheels and Gear Cutting, Alfred W. Marshall (1947; reprint 1994)](https://archive.org/details/gearwheelsandgearcuttingbya.w.marshall), no year. Leans on its drawings. Careful: Publisher says methods predate modern safety standards and are untested.
+- [Dudley's Handbook of Practical Gear Design and Manufacture, 2nd ed., Stephen P. Radzevich (CRC Press, 2012)](https://archive.org/details/PracticalGearDesignHandbook), no year
+- [Gears and Gear Cutting, Ivan Law, Argus Books Workshop Practice Series vol. 17, 1988](https://archive.org/details/Workshop_Practice_Series_Volume_17_Gears_Gear_Cutting), no year. Leans on its drawings
+- [The practical draughtsman's book of industrial design, and machinist's and engineer's drawing companion (1857)](https://archive.org/details/practicaldraught02arme), 1857. Leans on its drawings. Careful: 1857 boiler, chimney and safety-valve rules are unsafe as current guidance.
 
 ## T393 Hand-cutting new gears with files
 
@@ -451,16 +486,18 @@ Can our hand-cut gears reach acceptable tooth spacing, and how many hours does e
 
 Which bearing metal and clearance let a shaft run cool and steady under our load without seizing?
 
-- **Handbook cover:** thin (1 mapped). Works found: 1,793, likely useful: 19 to 47.
+- **Handbook cover:** fair (2 mapped). Works found: 1,793, likely useful: 19 to 47.
 - **Needs first:** bearing scrap (bronze or babbitt), lathe or hand-turned shaft, tallow or oil lubricant
 - [Construction manual for a 100 Watt wind turbine (no author given)](https://archive.org/details/fe_100W_wind_turbine_manual), no year
+- [An Experimental Investigation of Babbitt Metal Bonding, Report 76-003, Michael G. Vassilaros (David W. Taylor Naval Ship R&D Center, 1976)](https://archive.org/details/DTIC_ADA024306), 1976
 
 ## T395 Jobs that justify electricity over hand labor
 
 Which specific jobs save enough labor or fuel to justify the power they use?
 
-- **Handbook cover:** thin (0 mapped). Works found: 30k, likely useful: 331 to 826.
+- **Handbook cover:** thin (1 mapped). Works found: 30k, likely useful: 331 to 826.
 - **Needs first:** hand tool timing log, appliance wattage list, work hours record
+- [Micro-Hydro Power, Intermediate Technology Development Group (undated; author not printed in sample)](https://archive.org/details/fe_micro_hydro_power), no year
 
 ## T396 Measuring daily output of generator or solar
 
@@ -506,8 +543,10 @@ Which lockout steps and first-aid response should every person doing power work 
 
 Which lamp and fuel gives the most safe light per unit of fuel and labor?
 
-- **Handbook cover:** thin (0 mapped). Works found: 492, likely useful: 11 to 25.
+- **Handbook cover:** fair (2 mapped). Works found: 492, likely useful: 11 to 25.
 - **Needs first:** tallow or vegetable oil, wicks, glass or tin lamps
+- [Agricultural Engineering, J. B. Davidson (1913)](https://archive.org/details/agriculturalengi00davirich), 1913. Careful: Outdated 1913 acetylene and steam guidance; verify before following.
+- [Acetylene: the principles of its generation and use (1910); author not shown in pages](https://archive.org/details/cu31924031240850), 1910. Careful: Old acetylene generator and explosion-risk advice; check current safety standards.
 
 ## T611 Power for medical and assistive devices
 
