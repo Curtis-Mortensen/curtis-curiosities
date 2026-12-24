@@ -66,8 +66,10 @@ def pick(probe, arm, count):
             order = ask("probe: pick", f"{probe['id']} {arm}", f"Choose the {count + 3} works most likely to hold steps, numbers, tests or cases that answer this question for a community with few tools. Best first.\nQUESTION: {probe['question']}\nPARTS: {'; '.join(p for p, _ in probe['parts'])}\n\n{listing}", PICKS)["best"]
             chosen = [found[n - 1] for n in order if 0 < n <= len(found)]
         kept = []
-        for work in chosen:  # some files are missing or empty, so go down the list until there are enough
-            text = fetch(work) if len(kept) < count else ""
+        with ThreadPoolExecutor(8) as pool:  # many publishers turn scripts away, and waiting for each in turn takes ages
+            texts = list(pool.map(fetch, chosen))
+        for work, text in zip(chosen, texts):  # some files are missing or empty, so go down the list until there are enough
+            text = text if len(kept) < count else ""
             if len(text) > 3000:
                 kept.append({"title": work["title"], "link": work["link"], "source": work["source"], "arm": arm, "text": gather.best_pieces(text, probe["parts"])})
         save(path, kept)

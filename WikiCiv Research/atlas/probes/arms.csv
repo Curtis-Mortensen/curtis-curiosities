@@ -1,0 +1,7 @@
+probe,arm,documents,facts,facts_scored_3,instructions,tests,data,hazards,rejected
+26-beans-in-seven-languages,papers,3,38,9,14,7,13,4,7
+26-beans-in-seven-languages,pt,3,35,10,19,1,13,2,6
+26-beans-in-seven-languages,es,3,32,9,14,1,15,2,8
+26-beans-in-seven-languages,fr,3,30,4,12,0,17,1,3
+26-beans-in-seven-languages,ru,3,21,0,4,0,17,0,3
+26-beans-in-seven-languages,de,2,20,0,7,1,10,2,2

@@ -43,7 +43,7 @@ Rules:
     publish(question["id"], found, kept)
     print(f"  {question['id']}: card written, {removed} untagged and {wrong} unsupported lines removed", flush=True)
 
-def publish(question_id, found, kept):
+def publish(question_id, found, kept, reviewed=True):
     """Save the card, listing only the sources and quotes that its lines really use."""
     kept = [line for n, line in enumerate(kept) if line or not (kept[n + 1:] and kept[n + 1].startswith("|--"))]  # no gap inside a table
     used = {f["source"] for f in found["facts"] if f["id"] in set(re.findall(r"F\d+", "\n".join(kept)))}
@@ -55,7 +55,7 @@ def publish(question_id, found, kept):
     (INDEX / "cards" / f"{question_id}.md").write_text(f"""# {found['question']}
 
 > Written by a small AI model from {len(used)} sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. A larger AI model then read the whole card and corrected it.
+> and a second model checked each line against its quotes. {"A larger AI model then read the whole card and corrected it." if reviewed else "No larger model has reviewed the whole card yet."}
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
 {chr(10).join(kept).strip()}

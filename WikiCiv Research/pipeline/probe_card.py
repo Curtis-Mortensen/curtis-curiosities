@@ -50,7 +50,7 @@ Kind of each source: {years}
         else:
             kept.append(line)
     kept, wrong = audit(probe, found, kept)
-    publish(probe["id"], found, kept)
+    publish(probe["id"], found, kept, reviewed=False)
     print(f"  {probe['id']}: card written, {removed} untagged and {wrong} unsupported lines removed", flush=True)
 
 if __name__ == "__main__":

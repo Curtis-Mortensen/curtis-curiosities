@@ -10,13 +10,14 @@
 import csv, re, sys
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
-from gather import best_pieces
+import gather
 from haiku import ask
 from handbooks import fetch
 from paths import ATLAS, CACHE, HERE, load, save
 
 PAGES = HERE.parent / "pages"
 WORKS = 7
+gather.PIECES = 7  # about 5,000 tokens of the best passages from each work
 CHOICE = {"type": "object", "required": ["sections"], "properties": {"sections": {"type": "array", "items": {"type": "object", "required": ["heading", "extracts"], "properties": {
     "heading": {"type": "string", "description": "2 to 7 plain words naming the subject, never advice"},
     "extracts": {"type": "array", "items": {"type": "object", "required": ["work", "first", "last"], "properties": {"work": {"type": "string"}, "first": {"type": "integer"}, "last": {"type": "integer"}}}}}}}}}
@@ -40,8 +41,8 @@ def paragraphs(text):
     out = []
     for block in re.split(r"\n\s*\n|\n\[\.\.\.\]\n|(?=\n=+ )", text):
         block = " ".join(re.sub(r"(\w)-\n\s*([a-z])", r"\1\2", block).split())
-        while len(block) > 900:  # scans often lose their blank lines, so cut long runs at a sentence end
-            cut = block.rfind(". ", 300, 900) + 1 or 900
+        while len(block) > 560:  # scans often lose their blank lines, so cut long runs at a sentence end
+            cut = block.rfind(". ", 180, 560) + 1 or 560
             out.append(block[:cut])
             block = block[cut:].strip()
         out.append(block)
@@ -69,7 +70,7 @@ def works_for(topic):
     new = [w for w in copy if w["year"] >= "1945"][:WORKS - 2 - len(old)]
     chosen = (old + new + encyclopedia)[:WORKS]
     for letter, w in zip("ABCDEFGHIJ", chosen):
-        w["letter"], w["parts"] = letter, paragraphs(best_pieces(w["text"], words))[:60]
+        w["letter"], w["parts"] = letter, paragraphs(gather.best_pieces(w["text"], words))[:95]
     return chosen, point[:8]
 
 def build(topic):

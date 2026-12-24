@@ -84,7 +84,8 @@ def candidates():
         books = sum(pool.map(manuals_for, TOPICS), [])
     branch = {t["id"]: t["branch"] for t in TOPICS}
     for path in sorted((CACHE / "manuals-thin").glob("*.json")):  # second hunt, from thin_topics.py
-        books += [{**r, "topic": path.stem, "branch": branch[path.stem]} for r in load(path)]
+        if branch[path.stem] not in ("Health", "Organization", "Agriculture"):  # a first taste of Health gave only 17% practical books, so the hunt keeps to the trades
+            books += [{**r, "topic": path.stem, "branch": branch[path.stem]} for r in load(path)[::3]]
     with open(ATLAS / "records.csv", newline="") as f:  # works the map already marked useful, if they can be downloaded and are books or manuals
         for r in csv.DictReader(f):
             if r["useful_0_to_2"] == "2" and r["full_text_address"] and r["library"] in ("Internet Archive", "WHO IRIS", "CGSpace", "ERIC", "Open Library", "OSTI", "NASA NTRS"):
