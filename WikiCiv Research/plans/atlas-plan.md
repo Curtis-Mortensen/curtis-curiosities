@@ -1,6 +1,6 @@
-# Plan: the atlas of practical knowledge (20M tokens)
+# Plan: the atlas of practical knowledge (30M tokens)
 
-> Draft for Curtis to approve, 2026-12-24. Nothing here has been run. It assumes 20M **new** tokens, on top of the 9.8M already used.
+> Approved 2026-12-24 with 30M **new** tokens, on top of the 9.8M already used. No review stop. This plan changes as we learn: see "What changed along the way" at the end.
 
 ## The goal
 
@@ -44,16 +44,17 @@ This is not a fair race. Papers were mostly used on the science-heavy questions,
 
 | Stage | What happens | Tokens |
 |---|---|---|
-| 1. Tools and topic tree | Repair the tools, list about 400 topics | 0.7M |
-| 2. First probes | 8 deep looks that test our assumptions | 2.0M |
-| 3. Source atlas | Grow 92 sources to about 400 and profile each | 3.0M |
-| 4. Count and sample | Scripts count everything, AI judges samples and contents pages | 5.5M |
-| **Review with Curtis** | **Look at the map, choose where to dig** | - |
-| 5. Second probes | 14 deep looks, chosen from the map | 3.5M |
-| 6. Follow the evidence | Kept open on purpose | 3.0M |
-| 7. Finish the atlas | Topic pages, cost map, next plan | 1.3M |
+| 1. Tools and topic tree | Repair the tools, list about 450 topics | 0.7M |
+| 2. First probes | Deep looks that test our assumptions | 2.5M |
+| 3. Source atlas | Grow 92 sources to about 400 and profile each | 3.5M |
+| 4. Count and sample | Scripts count everything, AI judges samples and contents pages | 10.0M |
+| 5. Second probes | About 28 deep looks, chosen from the map | 7.0M |
+| 6. Follow the evidence | Kept open on purpose | 3.5M |
+| 7. Finish the atlas | Topic pages, cost map, next plan | 1.8M |
 | Reserve | Failures and re-checks | 1.0M |
-| **Total** | | **20.0M** |
+| **Total** | | **30.0M** |
+
+The sections below give the first draft's figures, made for 20M. The table above replaces them.
 
 ### 1. Tools and topic tree (0.7M)
 - Fix known faults: mixed-up two-column PDFs, and one budget limit per stage so no stage can eat another's share.
@@ -88,9 +89,6 @@ This is the heart of the run.
 - **Count (almost free).** Scripts ask each catalog how much it holds on each topic, and collect up to a million titles.
 - **Sample (about 2.7M).** Haiku judges about 10,000 **randomly picked** records, not just the top search results. That lets us estimate how many useful ones exist, with a range. A second check on some of them measures how often Haiku is wrong.
 - **Read contents pages (about 2.8M).** For about 900 handbooks, read only the table of contents and sample pages. A large manual can be mapped to topics for about 3,000 tokens instead of 32,000. This also covers old books, which have no summary to screen.
-
-### Review with Curtis
-You see the map: which topics are rich, thin, locked away or empty. You choose what matters. About 7.5M is still unspent at this point.
 
 ### 5. Second probes (3.5M)
 Fourteen probes, chosen from the map. Likely ones:
@@ -142,7 +140,6 @@ Haiku's work on the last run took about 1¼ hours for 9.8M tokens. At that pace,
 - **Copyright.** The atlas can describe and link to protected works. It cannot copy them.
 - **No human expert** has checked any of it yet.
 
-## Decisions for Curtis
-1. **Is 20M new tokens right,** or 20M in total including the 9.8M used? In total would mean dropping stages 5 and 6 and trimming stage 4.
-2. **Internet Archive access.** Its books are served from many changing addresses, so the environment needs `*.archive.org` allowed in Settings. This is the most useful thing you could do before the run.
-3. **Gingery's bookstore,** which sells build-your-own-workshop books, was listed as closing on 31 December 2026. If you want those, buy them this week. https://gingerybookstore.com
+## What changed along the way
+
+- **Before starting:** raised from 20M to 30M and the review stop removed, at Curtis's request. Every website was allowed, which opened the Internet Archive's full books, Appropedia, Energypedia, Hesperian, MSF and USDA. HathiTrust's page viewer, OSHA, Gallica, the Biodiversity Heritage Library and a few others still refuse scripts.

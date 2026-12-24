@@ -2,7 +2,7 @@
 # No AI is involved, so downloads cost no tokens.
 # A run makes hundreds of requests, and a few always fail. A failure is written to
 # index/failed-downloads.csv and we move on, so one dead link cannot end the whole run.
-import csv, json, os, subprocess, tempfile, time, urllib.parse, urllib.request
+import csv, json, os, re, subprocess, tempfile, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from paths import INDEX
@@ -29,9 +29,17 @@ def get_json(url):
     raw = (download(url) or b"").strip()
     return json.loads(raw) if raw[:1] in (b"{", b"[") else {}
 
+def has_two_columns(text):
+    """True when most full lines have a wide gap near their middle and words on both sides."""
+    lines = [l for l in text.splitlines() if len(l) > 70][:3000]
+    return sum(bool(re.match(r".{25,70}[a-z,.-] {3,}[A-Za-z]", l)) for l in lines) > len(lines) * 0.45
+
 def pdf_to_text(raw):
-    """Turn PDF bytes into plain text. -layout keeps table columns lined up."""
-    text = subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True).stdout.decode("utf8", "ignore")
+    """Turn PDF bytes into plain text. -layout keeps table columns lined up, but it reads straight
+    across a two-column page and mixes the columns, so those are read again without it."""
+    read = lambda *how: subprocess.run(["pdftotext", *how, "-", "-"], input=raw, capture_output=True).stdout.decode("utf8", "ignore")
+    text = read("-layout")
+    text = read() if has_two_columns(text) else text
     pages = text.count("\f")  # pdftotext ends every page with this mark
     return text if len(text.strip()) > 200 * pages else read_scan(raw)
 

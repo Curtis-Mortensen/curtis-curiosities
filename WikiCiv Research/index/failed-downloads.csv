@@ -41,3 +41,133 @@ https://fao.org/docrep/008/y7223e/y7223e0a.htm,<urlopen error [Errno -2] Name or
 https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10104438/fullTextXML,HTTP Error 500: 
 https://semspub.epa.gov/work/02/113606.pdf,<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
 https://response.epa.gov/_healthsafetymanual/29-Welding.ppt,<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
+https://openknowledge.fao.org/server/api/discover/search/objects?query=%28horse+AND+harness%29+OR+%28draft+AND+collar%29&dsoType=item&size=4&page=0,HTTP Error 403: Forbidden
+https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22water+disinfection%22&sroffset=0&srlimit=4&format=json,HTTP Error 429: Too many requests (f061ab2)
+https://openknowledge.fao.org/server/api/discover/search/objects?query=%28horse+AND+harness%29+OR+%28draft+AND+collar%29&dsoType=item&size=4&page=10,HTTP Error 403: Forbidden
+https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22water+disinfection%22&sroffset=40&srlimit=4&format=json,HTTP Error 429: Too Many Requests
+https://openknowledge.fao.org/server/api/discover/search/objects?query=%28water+AND+disinfection%29+OR+%28chlorine+AND+residual%29&dsoType=item&size=4&page=0,HTTP Error 403: Forbidden
+https://openknowledge.fao.org/server/api/discover/search/objects?query=%28water+AND+disinfection%29+OR+%28chlorine+AND+residual%29&dsoType=item&size=4&page=10,HTTP Error 403: Forbidden
+https://openlibrary.org/search.json?q=bamboo+building+materials&offset=0&limit=3&fields=key%2Ctitle%2Csubtitle%2Csubject%2Cfirst_publish_year%2Cia%2Cpublic_scan_b,<urlopen error [Errno 104] Connection reset by peer>
+https://openlibrary.org/search.json?q=carbon+monoxide+poisoning&offset=0&limit=3&fields=key%2Ctitle%2Csubtitle%2Csubject%2Cfirst_publish_year%2Cia%2Cpublic_scan_b,<urlopen error [Errno 104] Connection reset by peer>
+https://openlibrary.org/search.json?q=emergency+shelter+siting&offset=4&limit=4&fields=key%2Ctitle%2Csubtitle%2Csubject%2Cfirst_publish_year%2Cia%2Cpublic_scan_b,<urlopen error [Errno 104] Connection reset by peer>
+http://soil.geodata.cn,<urlopen error [Errno -2] Name or service not known>
+https://cyberleninka.ru,HTTP Error 403: Forbidden
+https://www.fips.ru,HTTP Error 403: Forbidden
+https://www.agridata.cn,HTTP Error 403: Forbidden
+https://gallica.bnf.fr,HTTP Error 403: Forbidden
+https://www.scielo.br,HTTP Error 403: Forbidden
+https://mits.nims.go.jp/en,<urlopen error [Errno -2] Name or service not known>
+https://www.bonares.de,HTTP Error 401: Unauthorized
+https://pss-system.cponline.cnipa.gov.cn,HTTP Error 412: Precondition Failed
+https://grdc.com.au/resources-and-publications,HTTP Error 403: Forbidden
+https://www.bioeconomyscience.co.nz,HTTP Error 403: Forbidden
+https://repair.wiki/w/Main_Page,HTTP Error 403: Forbidden
+https://doaj.org,HTTP Error 403: Forbidden
+https://www.hathitrust.org/hathifiles,HTTP Error 403: Forbidden
+https://www.iso.org/open-data.html,HTTP Error 403: Forbidden
+https://www.matweb.com,HTTP Error 403: Forbidden
+https://canada150.usask.ca/beyond-campus/agricultural-extension-bulletins.php,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://openlibrary.org/search.json?q=small+boat+stability&offset=0&limit=3&fields=key%2Ctitle%2Csubtitle%2Csubject%2Cfirst_publish_year%2Cia%2Cpublic_scan_b,<urlopen error [Errno 104] Connection reset by peer>
+https://oac.cdlib.org/findaid/ark:/13030/kt3779s24f/entire_text/,HTTP Error 429: Too Many Requests
+https://www.loc.gov/collections/south-asian-digital-collection/about-this-collection/,HTTP Error 403: Forbidden
+https://library.au.int/agricultural-extension,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://lucknowdl.informaticsglobal.ai/publication-tag/agriculture,"<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'lucknowdl.informaticsglobal.ai'. (_ssl.c:1035)>"
+https://www.echocommunity.org/hi/publications/by_language/64/sw,HTTP Error 403: Forbidden
+https://www.kppsc.gov.pk/library/subject/11650_132_CASJKAS,HTTP Error 404: Not Found
+https://core.ac.uk/works/51441959,HTTP Error 403: Forbidden
+https://wellcomecollection.org/concepts/us78terb,HTTP Error 404: Not Found
+https://www.loc.gov/collections/chinese-rare-books/about-this-collection/,HTTP Error 403: Forbidden
+https://www.ccdrc.pt/pt/servicos/bibliotecadigital/,"HTTP Error 307: The HTTP server returned a redirect error that would lead to an infinite loop.
+The last 30x error message was:
+Temporary Redirect"
+https://www.echocommunity.org/vi/resources/tagged/Asia?pager=73,HTTP Error 403: Forbidden
+https://library.au.int/agricultural-extension?page=1,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://echocommunity.org/id/resources/by_language/pt,HTTP Error 403: Forbidden
+https://library.au.int/vietnam-0?page=2,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://www.aciar.gov.au/publication/books-and-manuals?page=11,HTTP Error 403: Forbidden
+https://www.loc.gov/collections/persian-language-rare-materials/about-this-collection/,HTTP Error 403: Forbidden
+https://china-bibliographie.univie.ac.at/tag/agriculture,HTTP Error 403: Bad Behavior
+https://yukon.ca/en/seed-saving-resource-guide,HTTP Error 403: Forbidden
+https://www.echocommunity.org/azb/resources/f2d5f7cb-0e59-4148-b33b-c2d93e1486b1,HTTP Error 403: Forbidden
+https://openlibrary.org/search.json?q=gravel+road+maintenance&offset=16&limit=4&fields=key%2Ctitle%2Csubtitle%2Csubject%2Cfirst_publish_year%2Cia%2Cpublic_scan_b,<urlopen error [Errno 104] Connection reset by peer>
+https://openlibrary.org/search.json?q=bridge+load+testing&offset=12&limit=4&fields=key%2Ctitle%2Csubtitle%2Csubject%2Cfirst_publish_year%2Cia%2Cpublic_scan_b,<urlopen error [Errno 104] Connection reset by peer>
+https://www.nrcs.usda.gov/resources/data-and-reports/soil-survey-geographic-database-ssurgo,HTTP Error 403: Forbidden
+https://ncei.noaa.gov/access/search,<urlopen error [Errno -2] Name or service not known>
+https://www.nrcs.usda.gov/resources/data-and-reports/soil-landscapes-of-the-united-states-solus,HTTP Error 403: Forbidden
+https://www.omafra.gov.on.ca/IPM/english/apples/soil-diagnostics/tools-for-soil-diagnostics.html,HTTP Error 502: Bad Gateway
+https://digital.library.cornell.edu/collections/bees,HTTP Error 403: Forbidden
+https://new.millsarchive.org/library,HTTP Error 403: Forbidden
+https://foodstandards.gov.au/science-data/monitoringnutrients/afcd/australian-food-composition-database-download-excel-files,HTTP Error 404: Not Found
+https://www.sfsa.org/item-tag/plan/,HTTP Error 403: Forbidden
+https://www.elibrary.ru,<urlopen error [Errno 104] Connection reset by peer>
+https://www.model-engineer.co.uk/763/machine-tool-manuals-a-library/,HTTP Error 403: Forbidden
+https://www.sfsa.org/item-tag/pdf/,HTTP Error 403: Forbidden
+https://www.model-engineer.co.uk/?p=3314,HTTP Error 403: Forbidden
+https://www.tapatalk.com/groups/thetinkersguild/machine-manuals-t51316.html,HTTP Error 403: Forbidden
+https://www.kipris.or.kr,<urlopen error [Errno 104] Connection reset by peer>
+https://www.ebay.com/str/industriallibrary,HTTP Error 403: Forbidden
+https://www.digitalcollections.manchester.ac.uk/collections/persian,<urlopen error [Errno 104] Connection reset by peer>
+https://matesta.nims.go.jp/category4/4585,HTTP Error 404: Not Found
+https://sapfm.org/articles/manuals-and-publications,HTTP Error 404: Not Found
+https://ganj.irandoc.ac.ir,<urlopen error [Errno 104] Connection reset by peer>
+https://www.tkdl.res.in,<urlopen error [Errno 104] Connection reset by peer>
+https://www.woodworkersuk.co.uk/old-joinery-books-woodworking-plans/,HTTP Error 403: Forbidden
+https://www.infobooks.org/free-masonry-books-pdf,HTTP Error 404: Not Found
+https://www.mgedata.cn,<urlopen error [Errno 104] Connection reset by peer>
+https://digital-collections-portal.library.cornell.edu/docs/hearth/clothing.pdf,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://sid.ir/about/en,<urlopen error [Errno 104] Connection reset by peer>
+https://isavetractors.com/service-manuals/,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://web.mit.edu/urbanupgrading/waterandsanitation/resources/tools.html,HTTP Error 404: Not Found
+https://www.ariens.com/en-ca/manuals,HTTP Error 403: Forbidden
+https://discmaster.textfiles.com/view/4522/QRZ Ham Radio Callsign Database - December 1993.iso/arrl/manuals,URL can't contain control characters. '/view/4522/QRZ Ham Radio Callsign Database - December 1993.iso/arrl/manuals' (found at least ' ')
+https://web.eecs.umich.edu/~srs/Antiques/scheminv.html,HTTP Error 404: Not Found
+https://build-a-gasifier.com/what-is-available,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://sites.google.com/view/fieldmanuals/start/about,HTTP Error 404: Not Found
+https://build-a-gasifier.com/gasifier-stove-design,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://vva.vietnam.ttu.edu/repositories/2/resources/18,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>
+https://digital.library.cornell.edu/collections/fallout,HTTP Error 403: Forbidden
+https://www.ruralheritage.com/new_rh_website/resources/oxen/oxen_main_green.shtml,HTTP Error 404: Not Found
+https://telephonecollectors.info/index.php/browse/document-repository/catalogs-manuals-educational-docs-by-company/western-electric-bell-system/civil-defense,HTTP Error 409: Conflict
+https://biodiversitylibrary.org/subject/Pharmacopoeias,HTTP Error 403: Forbidden
+https://sri.cals.cornell.edu/extmats/index.html,<urlopen error [Errno 104] Connection reset by peer>
+https://store.hesperian.org/ctgy/hhg.html,HTTP Error 404: Not Found
+https://store.hesperian.org/ctgy/basic_health_care.html,HTTP Error 404: Not Found
+https://www.nsf.org/knowledge-library/drinking-water-testing,HTTP Error 403: Forbidden
+https://public.websites.umich.edu/~pfs/tool/tools.html,HTTP Error 403: Forbidden
+https://dcp-production-container.library.cornell.edu/collections/srilanka,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://seslibrary.asu.edu/case?page=1,HTTP Error 404: Not Found
+https://acl.design.upenn.edu/?p=62,HTTP Error 404: Not Found
+https://seslibrary.asu.edu/case/search,HTTP Error 404: Not Found
+https://www.communityarchives.org.uk/?p=29583,HTTP Error 403: Forbidden
+https://www.archives.norfolk.gov.uk/article/30945/About-the-toolkit,HTTP Error 403: Forbidden
+https://www.communityarchives.org.uk/?p=20426,HTTP Error 403: Forbidden
+https://www.nationalarchives.gov.uk/archives-sector/advice-and-guidance/resources-by-archive-type/charity-archives-development-plan/outputs/digital-record-keeping-in-the-voluntary-sector/,<urlopen error [Errno -2] Name or service not known>
+https://www.nationalarchives.gov.uk/archives-sector/advice-and-guidance/resources-by-archive-type/charity-archives-development-plan/outputs/case-studies/introduction/,<urlopen error [Errno -2] Name or service not known>
+https://theindex.nawcc.org/OnlineBooks&Articles.php,HTTP Error 403: Forbidden
+https://compleatsurveyor.com/eReferenceBooks/eRefBooks.html,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>
+https://d7.westerncape.gov.za/general-publication/guide-community-archives,HTTP Error 404: Not Found
+https://ilovemicroplastics.github.io/ribbit-archive,HTTP Error 404: Not Found
+https://idiaspora.org/en/learn/resources/research-and-studies/humanitarian-library-shelter-and-settlement-resources,HTTP Error 403: Forbidden
+https://sri.ciifad.cornell.edu/extmats/index.html,<urlopen error [Errno 104] Connection reset by peer>
+https://alloy-artifacts.org/selected-patents.html,"<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'alloy-artifacts.org'. (_ssl.c:1035)>"
+https://pressbooks.com/digital-publishing/open-textbooks-for-the-trades/,HTTP Error 403: Forbidden
+https://anvilfire.com/eBooks,<urlopen error [Errno 104] Connection reset by peer>
+https://ahecdata.utah.edu/stated/data-bank/Military%20Technical%20Manuals%20Online/context?x=GY6N7O,<urlopen error [Errno 104] Connection reset by peer>
+https://re.emsd.gov.hk/english/wind/small/small_lit.html,<urlopen error [Errno 104] Connection reset by peer>
+https://raptor.cs.arizona.edu/patterns/weaving/books.html,HTTP Error 502: Bad Gateway
+https://openlibrary.org/search.json?q=domestic+rabbit+husbandry&offset=0&limit=4&fields=key%2Ctitle%2Csubtitle%2Csubject%2Cfirst_publish_year%2Cia%2Cpublic_scan_b,<urlopen error [Errno 104] Connection reset by peer>
+https://en.oho.wiki/wiki/Realised_Projects,<urlopen error [Errno 104] Connection reset by peer>
+https://openlibrary.org/search.json?q=crossbreeding+livestock+genetic&offset=0&limit=3&fields=key%2Ctitle%2Csubtitle%2Csubject%2Cfirst_publish_year%2Cia%2Cpublic_scan_b,<urlopen error [Errno 104] Connection reset by peer>
+https://openlibrary.org/search.json?q=soil+texture+analysis&offset=0&limit=4&fields=key%2Ctitle%2Csubtitle%2Csubject%2Cfirst_publish_year%2Cia%2Cpublic_scan_b,<urlopen error [Errno 104] Connection reset by peer>
+https://openlibrary.org/search.json?q=hermetic+grain+storage&offset=0&limit=3&fields=key%2Ctitle%2Csubtitle%2Csubject%2Cfirst_publish_year%2Cia%2Cpublic_scan_b,<urlopen error [Errno 104] Connection reset by peer>
+https://openlibrary.org/search.json?q=cooking+stove+efficiency&offset=0&limit=4&fields=key%2Ctitle%2Csubtitle%2Csubject%2Cfirst_publish_year%2Cia%2Cpublic_scan_b,<urlopen error [Errno 104] Connection reset by peer>
+https://openlibrary.org/search.json?q=charcoal+kiln+construction&offset=4&limit=4&fields=key%2Ctitle%2Csubtitle%2Csubject%2Cfirst_publish_year%2Cia%2Cpublic_scan_b,<urlopen error [Errno 104] Connection reset by peer>
+https://openlibrary.org/search.json?q=spark+testing+steel&offset=4&limit=4&fields=key%2Ctitle%2Csubtitle%2Csubject%2Cfirst_publish_year%2Cia%2Cpublic_scan_b,<urlopen error [Errno 104] Connection reset by peer>
+https://openlibrary.org/search.json?q=limits+and+fits&offset=0&limit=3&fields=key%2Ctitle%2Csubtitle%2Csubject%2Cfirst_publish_year%2Cia%2Cpublic_scan_b,<urlopen error [Errno 104] Connection reset by peer>
+https://openlibrary.org/search.json?q=treadle+lathe&offset=0&limit=3&fields=key%2Ctitle%2Csubtitle%2Csubject%2Cfirst_publish_year%2Cia%2Cpublic_scan_b,<urlopen error [Errno 104] Connection reset by peer>
+https://openlibrary.org/search.json?q=machine+tool+alignment&offset=0&limit=3&fields=key%2Ctitle%2Csubtitle%2Csubject%2Cfirst_publish_year%2Cia%2Cpublic_scan_b,<urlopen error [Errno 104] Connection reset by peer>
+https://openlibrary.org/search.json?q=wood+ash+lye&offset=0&limit=3&fields=key%2Ctitle%2Csubtitle%2Csubject%2Cfirst_publish_year%2Cia%2Cpublic_scan_b,<urlopen error [Errno 104] Connection reset by peer>
+https://openlibrary.org/search.json?q=hydraulic+lime+mortar&offset=0&limit=3&fields=key%2Ctitle%2Csubtitle%2Csubject%2Cfirst_publish_year%2Cia%2Cpublic_scan_b,<urlopen error [Errno 104] Connection reset by peer>
+https://openlibrary.org/search.json?q=backstrap+loom+weaving&offset=0&limit=4&fields=key%2Ctitle%2Csubtitle%2Csubject%2Cfirst_publish_year%2Cia%2Cpublic_scan_b,<urlopen error [Errno 104] Connection reset by peer>
+https://openlibrary.org/search.json?q=wind+turbine+blades&offset=16&limit=4&fields=key%2Ctitle%2Csubtitle%2Csubject%2Cfirst_publish_year%2Cia%2Cpublic_scan_b,<urlopen error [Errno 104] Connection reset by peer>
+https://openlibrary.org/search.json?q=wind+turbine+braking&offset=0&limit=4&fields=key%2Ctitle%2Csubtitle%2Csubject%2Cfirst_publish_year%2Cia%2Cpublic_scan_b,<urlopen error [Errno 104] Connection reset by peer>

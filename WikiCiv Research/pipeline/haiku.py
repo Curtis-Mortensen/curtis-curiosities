@@ -4,17 +4,17 @@
 # It does three jobs:
 #   1. Starts one Haiku helper through the "claude" command and hands back its answer.
 #   2. Writes down how many tokens that helper used in index/token-ledger.csv.
-#   3. Refuses to start another helper once the token budget is spent (5 million for round 1, 10 million
-#      in total once round 2 was approved).
+#   3. Refuses to start another helper once the token budget is spent. Rounds 1 and 2 used 9,812,796
+#      tokens. The atlas run was then given 30 million more.
 #
 # What counts toward the budget: text sent in, text saved to the cache, and text written.
 # Re-reading cached text ("cache reads") is recorded too, but not counted, because the
 # figures the plan was built from did not include it.
-import csv, json, subprocess, tempfile, threading
+import csv, json, subprocess, tempfile, threading, time
 from datetime import datetime, timezone
 from paths import INDEX
 
-BUDGET = 10_000_000
+BUDGET = 9_812_796 + 30_000_000
 ROOM_TO_FINISH = 150_000  # helpers already running still finish, so we stop starting new ones early
 LEDGER = INDEX / "token-ledger.csv"
 lock = threading.Lock()  # stops two helpers from writing to the ledger at the same moment
@@ -67,10 +67,18 @@ def ask(stage, job, prompt, schema=None, search=False, effort="low"):
         command += ["--allowedTools", "WebSearch"]
     if schema:
         command += ["--json-schema", json.dumps(schema)]
-    # An empty folder keeps the helper from picking up this repo's own instructions.
-    with tempfile.TemporaryDirectory() as empty_folder:
-        done = subprocess.run(command, input=prompt, capture_output=True, text=True, cwd=empty_folder)
-    reply = json.loads(done.stdout)
-    record(stage, job, reply)
-    print(f"  {stage}/{job}: total {spent():,} tokens", flush=True)
-    return reply.get("structured_output") if schema else reply["result"]
+    # With dozens of helpers at once, a few always trip over a busy server, so each gets three tries.
+    for wait in (20, 90, 0):
+        # An empty folder keeps the helper from picking up this repo's own instructions.
+        with tempfile.TemporaryDirectory() as empty_folder:
+            done = subprocess.run(command, input=prompt, capture_output=True, text=True, cwd=empty_folder)
+        reply = json.loads(done.stdout) if done.stdout.startswith("{") else {"is_error": True, "result": done.stdout + done.stderr}
+        if "modelUsage" in reply:
+            record(stage, job, reply)
+        answer = reply.get("structured_output") if schema else reply.get("result")
+        if answer and not reply["is_error"]:
+            print(f"  {stage}/{job}: total {spent():,} tokens", flush=True)
+            return answer
+        print(f"  {stage}/{job} failed: {str(reply.get('result'))[:150]}", flush=True)
+        time.sleep(wait)
+    raise RuntimeError(f"{stage}/{job} failed three times")

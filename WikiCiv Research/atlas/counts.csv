@@ -1,0 +1,7 @@
+topic,branch,name,OpenAlex,Internet Archive,Open Library,WHO IRIS,CGSpace,OSTI,NASA NTRS,ERIC,DataCite data sets,Appropedia,Energypedia,WikiCiv,OpenAlex es,OpenAlex pt,OpenAlex fr,OpenAlex de,OpenAlex ru,OpenAlex zh
+T001,Buildings,Flood and groundwater risk on a site,10425,8,39,,,0,18,0,2,4,0,0,20,128,107,2,0,0
+T002,Buildings,Soil bearing strength and composition,38158,53,47,,,,15,4,23,46,0,0,449,705,185,146,27,102
+T003,Buildings,"Slope, erosion and landslide risk",10328,11,64,,,0,43,1,20,3,0,0,338,146,42,0,14,100
+T004,Buildings,"Sun, wind and building orientation",16909,79,293,,,52,186,117,8,268,0,1,202,8,39,5,0,74
+T005,Buildings,Ground contamination screening,15620,59,41,,,,21,4,0,87,0,0,1689,1906,521,4,46,274
+T006,Buildings,Choosing a safe building site,8719,23,5,,,0,0,1,24,7,0,0,29,39,73,1,0,5

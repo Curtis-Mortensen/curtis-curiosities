@@ -520,3 +520,222 @@ time_utc,stage,job,counted_tokens,cache_reads,web_searches,list_price_usd,ok
 2026-12-24T20:52:20+00:00,audit cards,18-small-boilers,4182,608,0,0.00152,True
 2026-12-24T20:52:25+00:00,audit cards,14-wounds-and-childbirth,8810,608,0,0.00314,True
 2026-12-24T20:52:28+00:00,audit cards,21-feeding-people,7679,608,0,0.00274,True
+2026-12-24T21:18:18+00:00,probe planted errors,spoil 6,5389,555,0,0.00192,True
+2026-12-24T21:18:19+00:00,probe planted errors,spoil 5,5766,0,0,0.00194,True
+2026-12-24T21:18:19+00:00,topic tree,"harness, saddles and pack animals",4060,1006,0,0.00162,True
+2026-12-24T21:18:19+00:00,topic tree,choosing a site and testing the ground,4242,1006,0,0.00171,True
+2026-12-24T21:18:19+00:00,topic tree,bicycles and hand carts,4330,1006,0,0.00175,True
+2026-12-24T21:18:19+00:00,topic tree,foundations and drainage,4230,1006,0,0.0017,True
+2026-12-24T21:18:19+00:00,probe planted errors,spoil 4,5776,555,0,0.0021,True
+2026-12-24T21:18:19+00:00,topic tree,"carts, wagons and wheels",4224,1006,0,0.0017,True
+2026-12-24T21:18:20+00:00,topic tree,"buildings that survive earthquake, flood",4399,1006,0,0.00178,True
+2026-12-24T21:18:20+00:00,topic tree,"stone, brick and block masonry",4462,1006,0,0.00182,True
+2026-12-24T21:18:20+00:00,probe planted errors,spoil 7,5814,555,0,0.00213,True
+2026-12-24T21:18:20+00:00,topic tree,"earth building: adobe, cob, rammed earth",4500,1006,0,0.00184,True
+2026-12-24T21:18:21+00:00,probe planted errors,spoil 9,6617,0,0,0.00236,True
+2026-12-24T21:18:21+00:00,probe planted errors,spoil 0,6796,0,0,0.00247,True
+2026-12-24T21:18:21+00:00,topic tree,"barns, grain stores, cold stores and wor",4806,1006,0,0.00199,True
+2026-12-24T21:18:21+00:00,topic tree,timber and bamboo framing,5886,0,0,0.00222,True
+2026-12-24T21:18:21+00:00,topic tree,roofs and weatherproofing,4746,1006,0,0.00196,True
+2026-12-24T21:18:22+00:00,probe planted errors,spoil 8,6891,0,0,0.00247,True
+2026-12-24T21:18:22+00:00,topic tree,"heating, chimneys, stoves and ventilatio",4877,1006,0,0.00202,True
+2026-12-24T21:18:22+00:00,probe planted errors,spoil 3,6999,0,0,0.00258,True
+2026-12-24T21:18:22+00:00,probe planted errors,spoil 2,6904,0,0,0.00254,True
+2026-12-24T21:18:23+00:00,probe planted errors,spoil 1,7279,0,0,0.00273,True
+2026-12-24T21:18:23+00:00,topic tree,inspecting and repairing existing buildi,6102,0,0,0.00233,True
+2026-12-24T21:18:26+00:00,topic tree,quick emergency shelter,5528,1006,0,0.00235,True
+2026-12-24T21:18:29+00:00,probe planted errors,check 0,5842,550,0,0.00171,True
+2026-12-24T21:18:29+00:00,probe planted errors,check 6,6620,550,0,0.0021,True
+2026-12-24T21:18:30+00:00,probe planted errors,check 5,6741,550,0,0.00219,True
+2026-12-24T21:18:32+00:00,probe planted errors,check 4,7020,550,0,0.00228,True
+2026-12-24T21:18:32+00:00,probe planted errors,check 7,6937,550,0,0.00222,True
+2026-12-24T21:18:33+00:00,topic tree,"roads, tracks and small bridges",4451,1006,0,0.00181,True
+2026-12-24T21:18:33+00:00,topic tree,building and repairing small boats,4493,1006,0,0.00183,True
+2026-12-24T21:18:33+00:00,topic tree,poultry,4326,1006,0,0.00175,True
+2026-12-24T21:18:34+00:00,topic tree,dairy and beef cattle,4376,1006,0,0.00178,True
+2026-12-24T21:18:34+00:00,topic tree,animal disease and first aid,3849,1006,0,0.00151,True
+2026-12-24T21:18:34+00:00,topic tree,"ropes, knots, pulleys and lifting heavy ",4531,1006,0,0.00185,True
+2026-12-24T21:18:34+00:00,probe planted errors,check 8,6977,550,0,0.00229,True
+2026-12-24T21:18:34+00:00,topic tree,"sheep, goats and wool",4228,1006,0,0.0017,True
+2026-12-24T21:18:35+00:00,topic tree,"working horses, donkeys and mules",4700,1006,0,0.00194,True
+2026-12-24T21:18:35+00:00,topic tree,pigs,4291,1006,0,0.00174,True
+2026-12-24T21:18:35+00:00,probe planted errors,check 9,7246,550,0,0.00247,True
+2026-12-24T21:18:35+00:00,topic tree,"bees, rabbits and other small stock",4464,1006,0,0.00182,True
+2026-12-24T21:18:36+00:00,topic tree,oxen and draught cattle,5015,1006,0,0.00209,True
+2026-12-24T21:18:36+00:00,topic tree,"keeping cars, trucks and tractors runnin",5408,1006,0,0.00229,True
+2026-12-24T21:18:39+00:00,topic tree,fish farming,4979,1006,0,0.00208,True
+2026-12-24T21:18:40+00:00,probe planted errors,check 2,7761,550,0,0.00271,True
+2026-12-24T21:18:41+00:00,probe planted errors,check 3,8479,550,0,0.00305,True
+2026-12-24T21:18:41+00:00,topic tree,"breeding, herd size and genetic diversit",4760,1006,0,0.00197,True
+2026-12-24T21:18:42+00:00,probe planted errors,check 1,8802,550,0,0.00316,True
+2026-12-24T21:18:44+00:00,topic tree,"pasture, hay and animal feed",3764,1006,0,0.00147,True
+2026-12-24T21:18:47+00:00,topic tree,saving and breeding seed,4137,1006,0,0.00166,True
+2026-12-24T21:18:47+00:00,topic tree,soil testing and mapping,4538,1006,0,0.00186,True
+2026-12-24T21:18:47+00:00,topic tree,vegetables and kitchen gardens,4409,1006,0,0.00179,True
+2026-12-24T21:18:48+00:00,topic tree,"wheat, maize, rice and other grains",4585,1006,0,0.00188,True
+2026-12-24T21:18:48+00:00,topic tree,"irrigation, wells and field drainage",4048,1006,0,0.00161,True
+2026-12-24T21:18:49+00:00,topic tree,"beans, peas and oil crops",4617,1006,0,0.0019,True
+2026-12-24T21:18:49+00:00,topic tree,soil fertility without factory fertilize,4741,1006,0,0.00196,True
+2026-12-24T21:18:51+00:00,topic tree,potatoes and root crops,4819,1006,0,0.002,True
+2026-12-24T21:18:51+00:00,topic tree,storing grain and roots,4240,1006,0,0.00171,True
+2026-12-24T21:18:52+00:00,topic tree,"fruit, nuts and orchards",5350,1006,0,0.00226,True
+2026-12-24T21:18:54+00:00,topic tree,hand and animal-drawn farm tools,5181,1006,0,0.00218,True
+2026-12-24T21:18:56+00:00,topic tree,"preserving food by drying, salting, smok",4670,1006,0,0.00192,True
+2026-12-24T21:19:00+00:00,topic tree,"milling, baking and cooking",4343,1006,0,0.00176,True
+2026-12-24T21:19:00+00:00,topic tree,"weeds, insects and crop disease without ",6743,1006,0,0.00296,True
+2026-12-24T21:19:02+00:00,topic tree,melting and casting metal,4245,1006,0,0.00171,True
+2026-12-24T21:19:03+00:00,topic tree,farming on ground with fallout or pollut,4819,1006,0,0.002,True
+2026-12-24T21:19:03+00:00,topic tree,"farming in cold, dim or drought years",4743,1006,0,0.00196,True
+2026-12-24T21:19:04+00:00,topic tree,making iron and steel from ore,4551,1006,0,0.00186,True
+2026-12-24T21:19:04+00:00,topic tree,identifying salvaged metal,4920,1006,0,0.00205,True
+2026-12-24T21:19:05+00:00,topic tree,"wild food, hunting, trapping and fishing",5109,1006,0,0.00214,True
+2026-12-24T21:19:05+00:00,topic tree,heat treating and testing steel,4379,1006,0,0.00178,True
+2026-12-24T21:19:06+00:00,topic tree,blacksmithing,4829,1006,0,0.002,True
+2026-12-24T21:19:08+00:00,topic tree,"welding, brazing and soldering",4825,1006,0,0.002,True
+2026-12-24T21:19:09+00:00,topic tree,"forestry, coppice and firewood lots",6079,1006,0,0.00263,True
+2026-12-24T21:19:09+00:00,topic tree,lathes and other machine tools,4843,1006,0,0.00201,True
+2026-12-24T21:19:11+00:00,topic tree,"lime, plaster and cement",2645,1006,0,0.00091,True
+2026-12-24T21:19:11+00:00,topic tree,"measuring tools, screw threads and accur",4547,1006,0,0.00186,True
+2026-12-24T21:19:15+00:00,topic tree,glass,4199,1006,0,0.00169,True
+2026-12-24T21:19:16+00:00,topic tree,"salt, sugar, alcohol and vinegar",3654,1006,0,0.00141,True
+2026-12-24T21:19:17+00:00,topic tree,"spinning, weaving and clothing",4674,1006,0,0.00192,True
+2026-12-24T21:19:17+00:00,topic tree,"pottery, brick and refractory clay",5234,1006,0,0.0022,True
+2026-12-24T21:19:18+00:00,topic tree,"soap, lye, acids and basic chemicals",4325,1006,0,0.00175,True
+2026-12-24T21:19:18+00:00,topic tree,"paper, ink and printing",4431,1006,0,0.0018,True
+2026-12-24T21:19:18+00:00,topic tree,woodworking tools and joints,5136,1006,0,0.00216,True
+2026-12-24T21:19:19+00:00,topic tree,tanning and leather,4618,1006,0,0.0019,True
+2026-12-24T21:19:21+00:00,topic tree,"glue, paint, rubber, tar and plastics",4411,1006,0,0.00179,True
+2026-12-24T21:19:23+00:00,topic tree,"firewood, charcoal and fuel",4451,1006,0,0.00181,True
+2026-12-24T21:19:24+00:00,topic tree,"grease, oil and bearings",5045,1006,0,0.00211,True
+2026-12-24T21:19:26+00:00,topic tree,"finding and mining clay, stone, coal and",4955,1006,0,0.00206,True
+2026-12-24T21:19:29+00:00,topic tree,water wheels and small hydro,5074,1006,0,0.00212,True
+2026-12-24T21:19:29+00:00,topic tree,windmills and wind turbines,5408,1006,0,0.00229,True
+2026-12-24T21:19:31+00:00,topic tree,"petrol, diesel and wood gas engines",4702,1006,0,0.00194,True
+2026-12-24T21:19:31+00:00,topic tree,boilers and steam engines,5245,1006,0,0.00221,True
+2026-12-24T21:19:31+00:00,topic tree,batteries,4560,1006,0,0.00187,True
+2026-12-24T21:19:32+00:00,topic tree,"motors, generators and transformers",4548,1006,0,0.00186,True
+2026-12-24T21:19:32+00:00,topic tree,"wiring, protection and small grids",4636,1006,0,0.0019,True
+2026-12-24T21:19:33+00:00,topic tree,solar panels and solar heat,4998,1006,0,0.00209,True
+2026-12-24T21:19:33+00:00,topic tree,biogas and plant oil fuels,4818,1006,0,0.002,True
+2026-12-24T21:19:35+00:00,topic tree,how small groups work and fall apart,3982,1006,0,0.00158,True
+2026-12-24T21:19:37+00:00,topic tree,"belts, gears and mechanical power",5368,1006,0,0.00227,True
+2026-12-24T21:19:37+00:00,topic tree,deciding when electricity is worth it,4969,1006,0,0.00207,True
+2026-12-24T21:19:41+00:00,topic tree,settling disputes and simple law,4627,1006,0,0.0019,True
+2026-12-24T21:19:42+00:00,topic tree,"property, shared land and shared water",4148,1006,0,0.00166,True
+2026-12-24T21:19:44+00:00,topic tree,"records, archives and libraries",4158,1006,0,0.00167,True
+2026-12-24T21:19:45+00:00,topic tree,"leadership, succession and limits on pow",5744,1006,0,0.00246,True
+2026-12-24T21:19:46+00:00,topic tree,"families, children and care of the old",4523,1006,0,0.00185,True
+2026-12-24T21:19:46+00:00,topic tree,"work sharing, money, trade and markets",5065,1006,0,0.00212,True
+2026-12-24T21:19:48+00:00,topic tree,"calendars, time and weather forecasting",4478,1006,0,0.00183,True
+2026-12-24T21:19:49+00:00,topic tree,radio and long distance messages,4837,1006,0,0.00201,True
+2026-12-24T21:19:49+00:00,topic tree,teaching and apprenticeship,5392,1006,0,0.00228,True
+2026-12-24T21:19:49+00:00,topic tree,"languages, translation and writing",5296,1006,0,0.00224,True
+2026-12-24T21:19:50+00:00,topic tree,keeping computers and digital data alive,4331,1006,0,0.00175,True
+2026-12-24T21:19:50+00:00,topic tree,"maps, surveying and navigation",5238,1006,0,0.00221,True
+2026-12-24T21:19:52+00:00,topic tree,repairing electronics,5203,1006,0,0.00219,True
+2026-12-24T21:19:53+00:00,topic tree,community safety and fire fighting,4805,1006,0,0.00199,True
+2026-12-24T21:19:54+00:00,topic tree,how societies recovered from collapse an,4302,1006,0,0.00174,True
+2026-12-24T21:19:59+00:00,topic tree,"toilets, waste and drains",4421,1006,0,0.0018,True
+2026-12-24T21:20:00+00:00,topic tree,"hygiene, soap use and insects that sprea",4824,1006,0,0.002,True
+2026-12-24T21:20:00+00:00,topic tree,"finding, treating and testing water",5465,1006,0,0.00232,True
+2026-12-24T21:20:02+00:00,topic tree,"wounds, burns and fractures",4639,1006,0,0.00191,True
+2026-12-24T21:20:02+00:00,topic tree,nutrition and deficiency diseases,5111,1006,0,0.00214,True
+2026-12-24T21:20:02+00:00,topic tree,"pregnancy, birth and newborn care",4222,1006,0,0.0017,True
+2026-12-24T21:20:06+00:00,topic tree,infectious disease and outbreaks,5618,1006,0,0.0024,True
+2026-12-24T21:20:06+00:00,topic tree,surgery and pain relief with few resourc,5325,1006,0,0.00225,True
+2026-12-24T21:20:07+00:00,topic tree,child health,5277,1006,0,0.00223,True
+2026-12-24T21:20:07+00:00,topic tree,"long-term illness: diabetes, heart, lung",5103,1006,0,0.00214,True
+2026-12-24T21:20:08+00:00,topic tree,"nursing care, disability and rehabilitat",4741,1006,0,0.00196,True
+2026-12-24T21:20:08+00:00,topic tree,mental health and grief,4947,1006,0,0.00206,True
+2026-12-24T21:20:10+00:00,topic tree,simple diagnosis and laboratory tests,5032,1006,0,0.0021,True
+2026-12-24T21:20:11+00:00,topic tree,"stored, expired and locally made medicin",4073,1006,0,0.00162,True
+2026-12-24T21:20:11+00:00,topic tree,"teeth, eyes and ears",5988,1006,0,0.00258,True
+2026-12-24T21:20:13+00:00,topic tree,medicinal plants,4269,1006,0,0.00172,True
+2026-12-24T21:20:16+00:00,topic tree,"poisoning, radiation and toxic exposure",4913,1006,0,0.00204,True
+2026-12-24T21:20:47+00:00,topic tree,missing in Livestock,9813,1006,0,0.00408,True
+2026-12-24T21:20:49+00:00,topic tree,missing in Health,11346,1006,0,0.00453,True
+2026-12-24T21:20:50+00:00,topic tree,missing in Agriculture,11459,1006,0,0.00453,True
+2026-12-24T21:20:54+00:00,topic tree,missing in Buildings,11211,1006,0,0.00471,True
+2026-12-24T21:20:54+00:00,topic tree,missing in Power and electricity,11781,1006,0,0.005,True
+2026-12-24T21:20:57+00:00,topic tree,missing in Organization,12785,1006,0,0.00537,True
+2026-12-24T21:21:01+00:00,topic tree,missing in Tools and materials,13814,1006,0,0.0057,True
+2026-12-24T21:21:05+00:00,topic tree,missing in Transport,13310,1006,0,0.00594,True
+2026-12-24T21:22:30+00:00,judge records,T001,28144,0,0,0.00864,True
+2026-12-24T21:22:42+00:00,judge records,T004,34194,0,0,0.01082,True
+2026-12-24T21:23:44+00:00,source atlas: hunt,farm advice libraries in Kenya Ethiopia,52103,3378,3,0.03783,True
+2026-12-24T21:23:46+00:00,source atlas: hunt,seed banks crop variety trial results a,47305,4503,3,0.03725,True
+2026-12-24T21:23:46+00:00,source atlas: hunt,farm and small industry manuals in Spani,53955,4524,3,0.03826,True
+2026-12-24T21:23:48+00:00,source atlas: hunt,fish farming beekeeping forestry and w,52380,4505,3,0.03803,True
+2026-12-24T21:23:49+00:00,source atlas: hunt,government farm advice (extension) bulle,54189,4515,3,0.03843,True
+2026-12-24T21:23:49+00:00,source atlas: hunt,farm craft and engineering books or dat,46852,4507,3,0.03737,True
+2026-12-24T21:23:49+00:00,source atlas: hunt,farm craft and engineering manuals in F,55734,4515,3,0.03887,True
+2026-12-24T21:23:49+00:00,source atlas: hunt,livestock poultry working animal and v,55945,3364,3,0.03905,True
+2026-12-24T21:23:50+00:00,source atlas: hunt,farm advice libraries in India Pakistan,61129,4511,4,0.04934,True
+2026-12-24T21:23:50+00:00,source atlas: hunt,farm and small industry manuals in Portu,58400,4512,3,0.03948,True
+2026-12-24T21:23:50+00:00,source atlas: hunt,soil maps soil test methods and climate,54397,4503,3,0.03873,True
+2026-12-24T21:23:51+00:00,source atlas: hunt,farm health and craft manuals in Arabic,49375,4526,3,0.038,True
+2026-12-24T21:23:51+00:00,source atlas: hunt,farm craft and engineering books free o,51143,4506,3,0.03845,True
+2026-12-24T21:23:53+00:00,source atlas: hunt,farm craft and engineering books or dat,53528,4512,3,0.0388,True
+2026-12-24T21:24:01+00:00,source atlas: hunt,small scale chemical soap paper salt ,55447,4507,3,0.0378,True
+2026-12-24T21:24:02+00:00,source atlas: hunt,food preservation milling baking and n,52103,4502,3,0.03822,True
+2026-12-24T21:24:02+00:00,source atlas: hunt,public-domain blacksmithing foundry ma,52134,4509,3,0.0381,True
+2026-12-24T21:24:03+00:00,source atlas: hunt,pottery glass lime cement brick and ,50400,4507,3,0.03761,True
+2026-12-24T21:24:05+00:00,source atlas: hunt,bicycle car truck tractor and small e,61382,4508,4,0.04893,True
+2026-12-24T21:24:05+00:00,source atlas: hunt,earth bamboo timber and stone building,66281,4511,3,0.03936,True
+2026-12-24T21:24:06+00:00,source atlas: hunt,spinning weaving dyeing shoemaking an,61012,4507,3,0.03899,True
+2026-12-24T21:24:06+00:00,source atlas: hunt,solar battery motor transformer and r,53605,4510,3,0.03808,True
+2026-12-24T21:24:07+00:00,source atlas: hunt,roads small bridges water supply and s,54214,4512,3,0.03821,True
+2026-12-24T21:24:08+00:00,source atlas: hunt,micro-hydro small wind biogas wood ga,53879,4510,3,0.03835,True
+2026-12-24T21:24:08+00:00,source atlas: hunt,hobby machinist home foundry steam eng,54779,4512,3,0.03871,True
+2026-12-24T21:24:09+00:00,source atlas: hunt,metal alloy wood and material property,57066,4502,3,0.03915,True
+2026-12-24T21:24:10+00:00,source atlas: hunt,woodworking carpentry wheelwright coo,54732,4515,3,0.03883,True
+2026-12-24T21:24:11+00:00,source atlas: hunt,army navy and civil defence technical m,56492,4500,3,0.03881,True
+2026-12-24T21:24:17+00:00,source atlas: hunt,medicinal plant databases and official m,53581,4509,3,0.03787,True
+2026-12-24T21:24:18+00:00,source atlas: hunt,midwifery child health dental eye me,50349,4513,3,0.03791,True
+2026-12-24T21:24:20+00:00,source atlas: hunt,radiation protection fallout toxic scr,56534,4509,3,0.0386,True
+2026-12-24T21:24:22+00:00,source atlas: hunt,medical handbooks for places without doc,53451,4510,3,0.03859,True
+2026-12-24T21:24:22+00:00,source atlas: hunt,history and anthropology databases about,52490,4507,3,0.03811,True
+2026-12-24T21:24:22+00:00,source atlas: hunt,cooperative commons village governance,51851,4506,3,0.03792,True
+2026-12-24T21:24:23+00:00,source atlas: hunt,maps navigation surveying timekeeping,51359,4509,3,0.03798,True
+2026-12-24T21:24:25+00:00,source atlas: hunt,disaster relief and refugee camp handboo,63014,4502,3,0.03932,True
+2026-12-24T21:24:27+00:00,source atlas: hunt,offline library projects: Kiwix Interne,55711,4526,3,0.03864,True
+2026-12-24T21:24:27+00:00,source atlas: hunt,teaching literacy record keeping arch,52157,4506,3,0.03865,True
+2026-12-24T21:24:28+00:00,source atlas: hunt,open hardware appropriate technology an,53526,4506,3,0.03861,True
+2026-12-24T21:24:30+00:00,source atlas: hunt,free patents standards and trade school,51235,4503,3,0.03845,True
+2026-12-24T21:26:15+00:00,source atlas: profile,from 128,12469,0,0,0.00347,True
+2026-12-24T21:26:16+00:00,source atlas: profile,from 200,12491,940,0,0.00355,True
+2026-12-24T21:26:18+00:00,source atlas: profile,from 71,11471,940,0,0.00337,True
+2026-12-24T21:26:18+00:00,source atlas: profile,from 141,13292,940,0,0.00377,True
+2026-12-24T21:26:18+00:00,source atlas: profile,from 20,12544,940,0,0.00363,True
+2026-12-24T21:26:18+00:00,source atlas: profile,from 174,11422,940,0,0.00339,True
+2026-12-24T21:26:18+00:00,source atlas: profile,from 82,13606,0,0,0.00387,True
+2026-12-24T21:26:19+00:00,source atlas: profile,from 94,12692,940,0,0.00376,True
+2026-12-24T21:26:20+00:00,source atlas: profile,from 188,13543,0,0,0.00399,True
+2026-12-24T21:26:20+00:00,source atlas: profile,from 1,16950,940,0,0.00464,True
+2026-12-24T21:26:21+00:00,source atlas: profile,from 56,13081,0,0,0.00394,True
+2026-12-24T21:26:22+00:00,source atlas: profile,from 160,14437,0,0,0.00431,True
+2026-12-24T21:26:24+00:00,source atlas: profile,from 113,15907,940,0,0.00476,True
+2026-12-24T21:26:26+00:00,source atlas: profile,from 42,14023,940,0,0.00456,True
+2026-12-24T21:26:34+00:00,source atlas: profile,from 303,12096,940,0,0.00353,True
+2026-12-24T21:26:35+00:00,source atlas: profile,from 273,12848,940,0,0.0038,True
+2026-12-24T21:26:35+00:00,source atlas: profile,from 288,13047,940,0,0.0038,True
+2026-12-24T21:26:36+00:00,source atlas: profile,from 216,13774,940,0,0.00417,True
+2026-12-24T21:26:38+00:00,source atlas: profile,from 246,13234,940,0,0.00404,True
+2026-12-24T21:26:38+00:00,source atlas: profile,from 342,11170,940,0,0.00345,True
+2026-12-24T21:26:40+00:00,source atlas: profile,from 361,12487,940,0,0.00384,True
+2026-12-24T21:26:42+00:00,source atlas: profile,from 234,15106,940,0,0.00478,True
+2026-12-24T21:26:42+00:00,source atlas: profile,from 326,14740,940,0,0.00444,True
+2026-12-24T21:26:42+00:00,source atlas: profile,from 372,12272,940,0,0.00383,True
+2026-12-24T21:26:42+00:00,source atlas: profile,from 385,11954,940,0,0.00362,True
+2026-12-24T21:26:43+00:00,source atlas: profile,from 314,14967,940,0,0.00465,True
+2026-12-24T21:26:44+00:00,source atlas: profile,from 258,15427,940,0,0.0049,True
+2026-12-24T21:26:44+00:00,source atlas: profile,from 397,12640,940,0,0.00378,True
+2026-12-24T21:27:12+00:00,topic tree,added to Buildings,2449,1006,0,0.0008,True
+2026-12-24T21:27:17+00:00,topic tree,added to Livestock,3724,1006,0,0.00143,True
+2026-12-24T21:27:18+00:00,topic tree,added to Power and electricity,4125,1006,0,0.00163,True
+2026-12-24T21:27:19+00:00,topic tree,added to Tools and materials,4252,1006,0,0.00168,True
+2026-12-24T21:27:23+00:00,topic tree,added to Agriculture,5187,1006,0,0.00213,True
+2026-12-24T21:27:23+00:00,topic tree,added to Transport,5097,1006,0,0.00211,True
+2026-12-24T21:27:26+00:00,topic tree,added to Health,6056,1006,0,0.00258,True
+2026-12-24T21:27:28+00:00,topic tree,added to Organization,6880,1006,0,0.00297,True
+2026-12-24T21:28:25+00:00,topic tree,repeats,29713,0,0,0.01092,True
