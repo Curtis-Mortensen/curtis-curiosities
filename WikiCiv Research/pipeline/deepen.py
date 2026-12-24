@@ -24,7 +24,7 @@ Parts of the question:
 {parts}
 
 From the document below, pull out up to 16 facts a person with few tools could act on: amounts, temperatures, times, sizes, steps, signs to look for, dangers. Skip history, policy and general remarks. Prefer facts that give a number or a clear step, and spread them over the parts the document covers.
-- claim: one plain sentence that makes sense by itself, keeping units and conditions. Say what to do or what is true, not what the document discusses.
+- claim: one plain sentence in English that makes sense by itself, keeping units and conditions. Say what to do or what is true, not what the document discusses.
 - quote: copied character for character from ONE continuous place in the document, 6 to 45 words. It must contain the numbers used in the claim. For a table, copy the row, and put the table title, headings and units in context_quote.
 - limits: where or when it applies.
 Return an empty list if nothing helps. Do not use outside knowledge.
@@ -42,7 +42,7 @@ DOCUMENT: {document['title']}
             tops = [p for p in re.split(r"[|;:.()\[\]]", f["context_quote"]) if len(squash(p)) > 15 and squash(p) in haystack]
             items.append(f"{n} CLAIM: {f['claim']}\nQUOTE: {f['quote']}\nPASSAGE: {surroundings(document['text'], f['quote'], 400, 400)}"
                          + (f"\nTABLE TOP: {surroundings(document['text'], tops[0], 0, 700)}" if tops else ""))
-        result["rejected"] = ask("check facts", f"{question['id']}/{number} r2", f"""These claims were taken from "{document['title']}". For each, decide whether the QUOTE, read with its PASSAGE and TABLE TOP, supports the CLAIM. Reject it if a number, unit, material, crop, direction or condition differs, if a table value is matched to the wrong column or you cannot tell which column it belongs to, if scanning errors make the number doubtful, or if the claim leaves out a warning or condition that changes whether it is safe. List only the rejected ids, with a reason under 20 words.
+        result["rejected"] = ask("check facts", f"{question['id']}/{number} r2", f"""These claims were taken from "{document['title']}". For each, decide whether the QUOTE, read with its PASSAGE and TABLE TOP, supports the CLAIM. Reject it if a number, unit, material, crop, direction or condition differs, if a table value is matched to the wrong column or you cannot tell which column it belongs to, if scanning errors make the number doubtful, or if the claim leaves out a warning or condition that changes whether it is safe: look near the quote for words like only, unless, except, after, do not. List only the rejected ids, with a reason under 20 words.
 
 """ + "\n\n".join(items), VERDICTS, effort="medium")["rejected"]
         gone = {re.sub(r"\D", "", r["id"]) for r in result["rejected"]}

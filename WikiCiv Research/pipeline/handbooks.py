@@ -3,7 +3,7 @@
 # reads the table of contents and one page from the middle. That maps a 400-page book for a tenth of
 # the cost of reading it. The result says which book covers which topic, and how good it looks.
 # Saves atlas/handbooks.csv. The downloaded text stays in the cache, ready for the deep probes.
-import csv, re, sys
+import csv, re, sys, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 from fetch_text import to_text
 from haiku import ask
@@ -37,12 +37,21 @@ def manuals_for(topic):
 def name_of(address):
     return re.sub(r"\W+", "-", address)[-110:] + ".txt"
 
+def archive_text(address):
+    """Most Archive books name their text file after the book. When not, ask the Archive for its real name."""
+    item = address.split("/")[4]
+    text = to_text(address)
+    if len(text) < 500:
+        names = [f["name"] for f in get_json("https://archive.org/metadata/" + item).get("files", []) if f["name"].endswith("_djvu.txt")]
+        text = to_text(f"https://archive.org/download/{item}/{urllib.parse.quote(names[0])}") if names else ""
+    return text
+
 def fetch(book):
     """Keep the whole text on disk so later steps never download it twice."""
     path = CACHE / "books" / name_of(book["fulltext"])
     path.parent.mkdir(parents=True, exist_ok=True)
     if not path.exists():
-        path.write_text(to_text(book["fulltext"]))
+        path.write_text((archive_text if "archive.org/download" in book["fulltext"] else to_text)(book["fulltext"]))
     return path.read_text()
 
 def front_matter(text):
@@ -60,7 +69,7 @@ def read_contents(group):
     texts = [fetch(b) for b in group]
     kept = [(b, t) for b, t in zip(group, texts) if len(t) > 8000]
     if not kept:
-        return save(path, [])
+        return save(path, {"tried": [b["fulltext"] for b in group], "books": []})
     listing = "\n\n".join(f"BOOK {n}: {b['title'][:120]} ({b['year']})\n{front_matter(t)}" for n, (b, t) in enumerate(kept, 1))
     topics = "; ".join(f"{t['id']} {t['name']}" for t in TOPICS if t["branch"] == group[0]["branch"])
     answer = ask("handbook contents", f"{group[0]['branch'][:9]} {group[0]['topic']}", f"""We are mapping which handbooks cover which topics for a community rebuilding with salvage and hand tools. For each BOOK, use its contents and sample page to fill in the form. Only list a topic when a chapter or section really treats it. A book that is off subject, a catalogue, a novel or a theory text gets practical 0 or 1 and usually no topics.
@@ -68,7 +77,7 @@ def read_contents(group):
 TOPICS: {topics}
 
 {listing}""", MAPPED)["books"]
-    save(path, [{**kept[m["n"] - 1][0], **m, "words": len(kept[m["n"] - 1][1].split())} for m in answer if 0 < m["n"] <= len(kept)])
+    save(path, {"tried": [b["fulltext"] for b in group], "books": [{**kept[m["n"] - 1][0], **m, "words": len(kept[m["n"] - 1][1].split())} for m in answer if 0 < m["n"] <= len(kept)]})
 
 def candidates():
     with ThreadPoolExecutor(10) as pool:
@@ -86,14 +95,13 @@ if __name__ == "__main__":
     print(len(books), "candidate books", flush=True)
     if "count" in sys.argv:
         raise SystemExit
+    tried = {u for p in (CACHE / "contents").glob("*.json") for u in load(p)["tried"]}
+    books = [b for b in books if b["fulltext"] not in tried]  # running this again only reads what is new
     limit = int(sys.argv[1]) if len(sys.argv) > 1 else len(books)
-    with ThreadPoolExecutor(12) as pool:  # downloads run ahead of the readers
-        list(pool.map(fetch, books[:limit]))
-    print("downloaded", flush=True)
     groups = [g[i:i + 5] for b in dict.fromkeys(b["branch"] for b in books) for g in [[x for x in books[:limit] if x["branch"] == b]] for i in range(0, len(g), 5)]
-    with ThreadPoolExecutor(14) as pool:
+    with ThreadPoolExecutor(18) as pool:  # each helper waits for its own five downloads
         list(pool.map(read_contents, groups))
-    rows = sum((load(p) for p in sorted((CACHE / "contents").glob("*.json"))), [])
+    rows = sum((load(p)["books"] for p in sorted((CACHE / "contents").glob("*.json"))), [])
     columns = ["real_title", "year", "source", "link", "fulltext", "words", "practical", "scan", "pictures", "topics", "also_covers", "warning", "branch", "licence"]
     with open(ATLAS / "handbooks.csv", "w", newline="") as f:
         out = csv.writer(f)

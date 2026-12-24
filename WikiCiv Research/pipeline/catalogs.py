@@ -57,7 +57,7 @@ def wiki(name, api, page):
 def osti(searches, start, rows):
     request = urllib.request.Request(link("https://www.osti.gov/api/v1/records", title=searches[0], has_fulltext="true", rows=rows, page=start // rows + 1), headers={"User-Agent": "Mozilla/5.0"})
     reply = urllib.request.urlopen(request, timeout=45)
-    works = json.loads(reply.read() or b"[]")  # OSTI answers "nothing found" with a blank page
+    works = json.loads(reply.read().strip() or b"[]")  # OSTI answers "nothing found" with a blank page
     return int(reply.headers.get("X-Total-Count") or 0), [record("OSTI", d["title"], d.get("description"), d.get("publication_date"), f"https://www.osti.gov/biblio/{d['osti_id']}", f"https://www.osti.gov/servlets/purl/{d['osti_id']}") for d in works]
 
 def ntrs(searches, start, rows):

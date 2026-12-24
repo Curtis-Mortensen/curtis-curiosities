@@ -15,16 +15,17 @@ from datetime import datetime, timezone
 from paths import INDEX
 
 BUDGET = 9_812_796 + 30_000_000
+PAGES_BUDGET = 5_000_000  # a separate purse for Sonnet, a stronger model, which chooses extracts for pages
 ROOM_TO_FINISH = 150_000  # helpers already running still finish, so we stop starting new ones early
 LEDGER = INDEX / "token-ledger.csv"
 lock = threading.Lock()  # stops two helpers from writing to the ledger at the same moment
 
-def spent():
-    """Add up every token counted so far, including earlier runs."""
+def spent(pages=False):
+    """Add up every token counted so far, including earlier runs. Pages have a purse of their own."""
     if not LEDGER.exists():
         return 0
     with open(LEDGER, newline="") as f:
-        return sum(int(row["counted_tokens"]) for row in csv.DictReader(f))
+        return sum(int(row["counted_tokens"]) for row in csv.DictReader(f) if row["stage"].startswith("pages") == pages)
 
 def record(stage, job, reply):
     """Add one line to the ledger for one finished helper."""
@@ -46,17 +47,18 @@ def record(stage, job, reply):
                 writer.writeheader()
             writer.writerow(row)
 
-def ask(stage, job, prompt, schema=None, search=False, effort="low"):
+def ask(stage, job, prompt, schema=None, search=False, effort="low", model="haiku"):
     """Send one prompt to Haiku. With a schema the answer is a dictionary, otherwise text.
 
     Helpers that read web pages get no tools at all, so a page that contains sneaky
     instructions has nothing it can make the helper do. Only search=True adds a tool,
     and that tool is web search.
     """
-    if spent() >= BUDGET - ROOM_TO_FINISH:
-        raise SystemExit(f"Budget reached: {spent():,} tokens. Stopping before {stage}/{job}.")
+    pages = stage.startswith("pages")
+    if spent(pages) >= (PAGES_BUDGET if pages else BUDGET) - ROOM_TO_FINISH:
+        raise SystemExit(f"Budget reached: {spent(pages):,} tokens. Stopping before {stage}/{job}.")
     command = [
-        "claude", "-p", "--model", "haiku", "--effort", effort, "--output-format", "json",
+        "claude", "-p", "--model", model, "--effort", effort, "--output-format", "json",
         "--tools", "WebSearch" if search else "",
         "--strict-mcp-config", "--setting-sources", "", "--disable-slash-commands",
         "--no-session-persistence", "--system-prompt",
@@ -77,7 +79,7 @@ def ask(stage, job, prompt, schema=None, search=False, effort="low"):
             record(stage, job, reply)
         answer = reply.get("structured_output") if schema else reply.get("result")
         if answer and not reply["is_error"]:
-            print(f"  {stage}/{job}: total {spent():,} tokens", flush=True)
+            print(f"  {stage}/{job}: total {spent(pages):,} tokens", flush=True)
             return answer
         print(f"  {stage}/{job} failed: {str(reply.get('result'))[:150]}", flush=True)
         time.sleep(wait)

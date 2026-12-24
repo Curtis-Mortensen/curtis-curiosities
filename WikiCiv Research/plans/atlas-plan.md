@@ -143,3 +143,8 @@ Haiku's work on the last run took about 1¼ hours for 9.8M tokens. At that pace,
 ## What changed along the way
 
 - **Before starting:** raised from 20M to 30M and the review stop removed, at Curtis's request. Every website was allowed, which opened the Internet Archive's full books, Appropedia, Energypedia, Hesperian, MSF and USDA. HathiTrust's page viewer, OSHA, Gallica, the Biodiversity Heritage Library and a few others still refuse scripts.
+- **Topic tree:** 682 topics instead of 400, 20 of them marked as repeats. The helpers missed growing grain and the history of recovery, so the supervising model added 50 topics by hand.
+- **Checker probe:** the second Haiku caught 87 of 95 planted errors (92%). It was weakest where a condition or warning had been dropped: 15 of 18. The checker is now told to look for words like only, unless and do not. It also turned down 11 of 105 true facts, mostly because the quote really was too short.
+- **Handbooks beat catalogs for cost.** Reading a contents page and one middle page costs about 3,300 tokens a book. Tokens saved elsewhere go here first.
+- **Wikipedia** limits searches, so articles come from its free bulk download instead. No limits and no tokens.
+- **Pages:** Curtis added 5M Sonnet tokens for pages made only of extracts. Sonnet picks paragraph numbers and a script copies the text, so nothing on a page is written by an AI except headings.
