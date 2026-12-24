@@ -2,3 +2,5 @@ node_modules/
 data/batch_*.txt
 data/audit.txt
 data/sample.json
+pipeline/cache/
+__pycache__/

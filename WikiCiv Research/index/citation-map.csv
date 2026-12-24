@@ -1,0 +1,126 @@
+domain,rank,cited_by_how_many_of_top_200,total_citations,year,title,link
+farming,1,21,3429,1998,"Two Transcription Factors, DREB1 and DREB2, with an EREBP/AP2 DNA Binding Domain Separate Two Cellular Signal Transduction Pathways in Drought- and Low-Temperature-Responsive Gene Expression, Respectively, in Arabidopsis",https://doi.org/10.2307/3870648
+farming,2,19,5396,2002,S ALT AND D ROUGHT S TRESS S IGNAL T RANSDUCTION IN P LANTS,https://doi.org/10.1146/annurev.arplant.53.091401.143329
+farming,3,18,2344,1999,"Improving plant drought, salt, and freezing tolerance by gene transfer of a single stress-inducible transcription factor",https://doi.org/10.1038/7036
+farming,4,15,2248,1999,Salt Tolerance Conferred by Overexpression of a Vacuolar Na + /H + Antiport in Arabidopsis,https://doi.org/10.1126/science.285.5431.1256
+farming,5,14,13608,2004,"REACTIVE OXYGEN SPECIES: Metabolism, Oxidative Stress, and Signal Transduction",https://doi.org/10.1146/annurev.arplant.55.031903.141701
+farming,6,14,12322,2002,"Oxidative stress, antioxidants and stress tolerance",https://doi.org/10.1016/s1360-1385(02)02312-9
+farming,7,14,1523,2000,Arabidopsis basic leucine zipper transcription factors involved in an abscisic acid-dependent signal transduction pathway under drought and high-salinity conditions,https://doi.org/10.1073/pnas.190309197
+farming,8,13,5770,2006,Roles of glycine betaine and proline in improving plant abiotic stress resistance,https://doi.org/10.1016/j.envexpbot.2005.12.006
+farming,9,13,2587,1996,THE MOLECULAR BASIS OF DEHYDRATION TOLERANCE IN PLANTS,https://doi.org/10.1146/annurev.arplant.47.1.377
+farming,10,13,1367,2000,"ABFs, a Family of ABA-responsive Element Binding Factors",https://doi.org/10.1074/jbc.275.3.1723
+farming,11,13,1859,2000,The Arabidopsis thaliana salt tolerance gene SOS1 encodes a putative Na + /H + antiporter,https://doi.org/10.1073/pnas.120170197
+farming,12,13,4454,2003,"Plant responses to drought, salinity and extreme temperatures: towards genetic engineering for stress tolerance",https://doi.org/10.1007/s00425-003-1105-5
+farming,13,12,1735,2000,Functional analysis of oxidative stress-activated mitogen-activated protein kinase cascade in plants,https://doi.org/10.1073/pnas.97.6.2940
+farming,14,12,1483,2002,Trehalose accumulation in rice plants confers high tolerance levels to different abiotic stresses,https://doi.org/10.1073/pnas.252637799
+farming,15,11,1556,1995,Overexpression of [delta]-Pyrroline-5-Carboxylate Synthetase Increases Proline Production and Confers Osmotolerance in Transgenic Plants,https://doi.org/10.1104/pp.108.4.1387
+farming,16,11,5479,2000,P LANT C ELLULAR AND M OLECULAR R ESPONSES TO H IGH S ALINITY,https://doi.org/10.1146/annurev.arplant.51.1.463
+farming,17,11,16270,2008,Mechanisms of Salinity Tolerance,https://doi.org/10.1146/annurev.arplant.59.032607.092911
+farming,18,10,2011,1997,"Arabidopsis thaliana CBF1 encodes an AP2 domain-containing transcriptional activator that binds to the C-repeat/DRE, a cis-acting DNA regulatory element that stimulates transcription in response to low temperature and water deficit",https://doi.org/10.1073/pnas.94.3.1035
+farming,19,10,1913,1998,Arabidopsis CBF1 Overexpression Induces COR Genes and Enhances Freezing Tolerance,https://doi.org/10.1126/science.280.5360.104
+farming,20,10,1120,2002,Enhancement of tolerance of abiotic stress by metabolic engineering of betaines and other compatible solutes,https://doi.org/10.1016/s1369-5266(02)00255-8
+farming,21,10,1275,2001,Monitoring the Expression Pattern of 1300 Arabidopsis Genes under Drought and Cold Stresses by Using a Full-Length cDNA Microarray,https://doi.org/10.2307/3871153
+farming,22,10,1276,2001,Transgenic salt-tolerant tomato plants accumulate salt in foliage but not in fruit,https://doi.org/10.1038/90824
+farming,23,10,928,2000,The Arabidopsis SOS2 protein kinase physically interacts with and is activated by the calcium-binding protein SOS3,https://doi.org/10.1073/pnas.97.7.3735
+farming,24,10,7635,2002,Comparative physiology of salt and water stress,https://doi.org/10.1046/j.0016-8025.2001.00808.x
+farming,25,9,4207,2001,Plant salt tolerance,https://doi.org/10.1016/s1360-1385(00)01838-0
+materials,1,12,5584,2016,Additive manufacturing of metals,https://doi.org/10.1016/j.actamat.2016.07.019
+materials,2,10,3641,2012,"Laser additive manufacturing of metallic components: materials, processes and mechanisms",https://doi.org/10.1179/1743280411y.0000000014
+materials,3,10,3224,2017,3D printing of high-strength aluminium alloys,https://doi.org/10.1038/nature23894
+materials,4,9,2152,2012,Fine-structured aluminium products with controllable texture by selective laser melting of pre-alloyed AlSi10Mg powder,https://doi.org/10.1016/j.actamat.2012.11.052
+materials,5,9,7228,2014,Metal Additive Manufacturing: A Review,https://doi.org/10.1007/s11665-014-0958-z
+materials,6,8,883,2013,Microstructure and mechanical properties of Al–12Si produced by selective laser melting: Effect of heat treatment,https://doi.org/10.1016/j.msea.2013.10.023
+materials,7,8,1383,2014,Selective laser melting of AlSi10Mg alloy: Process optimisation and mechanical properties development,https://doi.org/10.1016/j.matdes.2014.09.044
+materials,8,8,2824,2017,Additively manufactured hierarchical stainless steels with high strength and ductility,https://doi.org/10.1038/nmat5021
+materials,9,8,931,2007,A review of processes and technologies for the recycling of lithium-ion secondary batteries,https://doi.org/10.1016/j.jpowsour.2007.11.074
+materials,10,7,703,2015,A selective laser melting and solution heat treatment refined Al–12Si alloy with a controllable ultrafine eutectic microstructure and 25% tensile ductility,https://doi.org/10.1016/j.actamat.2015.05.017
+materials,11,7,1992,2015,"A review on selective laser sintering/melting (SLS/SLM) of aluminium alloy powders: Processing, microstructure, and properties",https://doi.org/10.1016/j.pmatsci.2015.03.002
+materials,12,7,772,2014,On the fatigue crack growth behavior in 316L stainless steel manufactured by selective laser melting,https://doi.org/10.1016/j.engfracmech.2014.03.008
+materials,13,7,1325,2011,"Additive manufactured AlSi10Mg samples using Selective Laser Melting (SLM): Microstructure, high cycle fatigue, and fracture behavior",https://doi.org/10.1016/j.matdes.2011.07.067
+materials,14,7,611,2016,"Selective laser melting of high strength Al–Cu–Mg alloys: Processing, microstructure and mechanical properties",https://doi.org/10.1016/j.msea.2015.12.101
+materials,15,7,684,2011,Microstructure and mechanical properties of Selective Laser Melted 18Ni-300 steel,https://doi.org/10.1016/j.phpro.2011.03.033
+materials,16,7,853,2014,Hardened austenite steel with columnar sub-grain structure formed by laser melting,https://doi.org/10.1016/j.msea.2014.12.018
+materials,17,7,847,2015,Intragranular cellular segregation network structure strengthening 316L stainless steel prepared by selective laser melting,https://doi.org/10.1016/j.jnucmat.2015.12.034
+materials,18,7,1972,2016,Metal Additive Manufacturing: A Review of Mechanical Properties,https://doi.org/10.1146/annurev-matsci-070115-032024
+materials,19,7,1047,2017,"Additive manufacturing of metals: a brief review of the characteristic microstructures and properties of steels, Ti-6Al-4V and high-entropy alloys",https://doi.org/10.1080/14686996.2017.1361305
+materials,20,7,441,2003,Reductive leaching of cathodic active materials from lithium ion battery wastes,https://doi.org/10.1016/s0304-386x(02)00167-6
+materials,21,7,466,2001,A laboratory-scale lithium-ion battery recycling process,https://doi.org/10.1016/s0378-7753(00)00523-1
+materials,22,7,338,2007,Hydrometallurgical process for recovery of cobalt from waste cathodic active material generated during manufacturing of lithium ion batteries,https://doi.org/10.1016/j.jpowsour.2007.02.046
+materials,23,6,425,2015,"A Study on the Laser Spatter and the Oxidation Reactions During Selective Laser Melting of 316L Stainless Steel, Al-Si10-Mg, and Ti-6Al-4V",https://doi.org/10.1007/s11661-015-2882-8
+materials,24,6,2789,2015,Review of selective laser melting: Materials and applications,https://doi.org/10.1063/1.4935926
+materials,25,6,592,2013,Highly Anisotropic Steel Processed by Selective Laser Melting,https://doi.org/10.1007/s11663-013-9875-z
+medicine,1,7,494,2006,Scaling up of highly active antiretroviral therapy in a rural district of Malawi: an effectiveness assessment,https://doi.org/10.1016/s0140-6736(06)68580-2
+medicine,2,6,445,2002,Cryptococcal infection in a cohort of HIV-1-infected Ugandan adults,https://doi.org/10.1097/00002030-200205030-00009
+medicine,3,6,294,2007,"Fungal Burden, Early Fungicidal Activity, and Outcome in Cryptococcal Meningitis in Antiretroviral-Naive or Antiretroviral-Experienced Patients Treated with Amphotericin B or Fluconazole",https://doi.org/10.1086/518607
+medicine,4,6,673,2006,Requirements for high impact diagnostics in the developing world,https://doi.org/10.1038/nature05448
+medicine,5,6,361,2005,Efficacy of Antiretroviral Therapy Programs in Resource‐Poor Settings: A Meta‐analysis of the Published Literature,https://doi.org/10.1086/431199
+medicine,6,5,2333,2009,Estimation of the current global burden of cryptococcal meningitis among persons living with HIV/AIDS,https://doi.org/10.1097/qad.0b013e328322ffac
+medicine,7,5,336,2009,Screening for Cryptococcal Antigenemia in Patients Accessing an Antiretroviral Treatment Program in South Africa,https://doi.org/10.1086/597262
+medicine,8,5,510,2004,Combination antifungal therapies for HIV-associated cryptococcal meningitis: a randomised trial,https://doi.org/10.1016/s0140-6736(04)16301-0
+medicine,9,5,10258,2012,"Disability-adjusted life years (DALYs) for 291 diseases and injuries in 21 regions, 1990–2010: a systematic analysis for the Global Burden of Disease Study 2010",https://doi.org/10.1016/s0140-6736(12)61689-4
+medicine,10,5,800,2010,Community-acquired bloodstream infections in Africa: a systematic review and meta-analysis,https://doi.org/10.1016/s1473-3099(10)70072-4
+medicine,11,5,277,2005,Viability and effectiveness of large-scale HIV treatment initiatives in sub-Saharan Africa: experience from western Kenya,https://doi.org/10.1097/01.aids.0000196177.65551.ea
+medicine,12,5,1271,2006,Mortality of HIV-1-infected patients in the first year of antiretroviral therapy: comparison between low-income and high-income countries,https://doi.org/10.1016/s0140-6736(06)68337-2
+medicine,13,5,16322,2012,Global and regional mortality from 235 causes of death for 20 age groups in 1990 and 2010: a systematic analysis for the Global Burden of Disease Study 2010,https://doi.org/10.1016/s0140-6736(12)61728-0
+medicine,14,5,32551,2014,"Cancer incidence and mortality worldwide: Sources, methods and major patterns in GLOBOCAN 2012",https://doi.org/10.1002/ijc.29210
+medicine,15,5,404,2005,Early mortality among adults accessing a community-based antiretroviral service in South Africa: implications for programme design,https://doi.org/10.1097/01.aids.0000194802.89540.e1
+medicine,16,4,41,2003,Systematic Screening of Cryptococcal Antigenemia in HIV-Positive Adults in Uganda,https://doi.org/10.1097/00126334-200307010-00019
+medicine,17,4,261,2000,"Impact of HIV infection on meningitis in Harare, Zimbabwe: a prospective study of 406 predominantly adult patients",https://doi.org/10.1097/00002030-200007070-00013
+medicine,18,4,224,2006,Long-term outcome of AIDS-associated cryptococcosis in the era of combination antiretroviral therapy,https://doi.org/10.1097/01.aids.0000252060.80704.68
+medicine,19,4,143,1998,Combination Therapy with Fluconazole and Flucytosine for Cryptococcal Meningitis in Ugandan Patients with AIDS,https://doi.org/10.1086/516372
+medicine,20,4,217,2007,Asymptomatic serum cryptococcal antigenemia and early mortality during antiretroviral therapy in rural Uganda,https://doi.org/10.1111/j.1365-3156.2007.01874.x
+medicine,21,4,132,2004,Discontinuation of Maintenance Therapy for Cryptococcal Meningitis in Patients with AIDS Treated with Highly Active Antiretroviral Therapy: An International Observational Study,https://doi.org/10.1086/381261
+medicine,22,4,227,2008,Dose Response Effect of High‐Dose Fluconazole for HIV‐Associated Cryptococcal Meningitis in Southwestern Uganda,https://doi.org/10.1086/593194
+medicine,23,4,520,2003,"The Changing Epidemiology of Cryptococcosis: An Update from Population‐Based Active Surveillance in 2 Large Metropolitan Areas, 1992–2000",https://doi.org/10.1086/368091
+medicine,24,4,960,2005,Bacteremia among Children Admitted to a Rural Hospital in Kenya,https://doi.org/10.1056/nejmoa040275
+medicine,25,4,327,2004,Multiple Validated Measures of Adherence Indicate High Levels of Adherence to Generic HIV Antiretroviral Therapy in a Resource-Limited Setting,https://doi.org/10.1097/00126334-200408150-00014
+power,1,9,500,1993,Ash deposition during biomass and coal combustion: A mechanistic approach,https://doi.org/10.1016/0961-9534(93)90031-x
+power,2,8,822,2008,Distributed multi-generation: A comprehensive view,https://doi.org/10.1016/j.rser.2007.11.014
+power,3,6,537,1996,Boiler deposits from firing biomass fuels,https://doi.org/10.1016/0961-9534(95)00067-4
+power,4,5,211,2000,Influence of deposit formation on corrosion at a straw-fired boiler,https://doi.org/10.1016/s0378-3820(00)00063-1
+power,5,5,280,1998,Deposition and high temperature corrosion in a 10 MW straw fired boiler,https://doi.org/10.1016/s0378-3820(97)00062-3
+power,6,5,774,1998,The behavior of inorganic material in biomass-fired power boilers: field and laboratory experiences,https://doi.org/10.1016/s0378-3820(97)00060-x
+power,7,5,2496,1998,Combustion properties of biomass,https://doi.org/10.1016/s0378-3820(97)00059-3
+power,8,5,2122,2009,A review of computer tools for analysing the integration of renewable energy into various energy systems,https://doi.org/10.1016/j.apenergy.2009.09.026
+power,9,5,802,2012,From electricity smart grids to smart energy systems – A market operation based approach and understanding,https://doi.org/10.1016/j.energy.2012.04.003
+power,10,5,138,2004,Combined heat-and-power plants and district heating in a deregulated electricity market,https://doi.org/10.1016/s0306-2619(03)00098-9
+power,11,4,1073,2003,"Combustion and Co-combustion of Biomass: Fundamentals, Technologies, and Primary Measures for Emission Reduction",https://doi.org/10.1021/ef030031q
+power,12,4,648,2000,"Biomass cofiring: the technology, the experience, the combustion consequences",https://doi.org/10.1016/s0961-9534(00)00049-0
+power,13,4,900,2000,The implications of chlorine-associated corrosion on the operation of biomass-fired boilers,https://doi.org/10.1016/s0360-1285(00)00003-4
+power,14,4,267,2004,"Utilizing biomass and waste for power production—a decade of contributing to the understanding, interpretation and analysis of deposits and corrosion products",https://doi.org/10.1016/j.fuel.2004.08.026
+power,15,4,390,2000,Mercury transformations in coal combustion flue gas,https://doi.org/10.1016/s0378-3820(99)00102-2
+power,16,4,390,1994,Trace elements from combustion and gasification of coal—An equilibrium approach,https://doi.org/10.1016/0360-1285(94)90007-8
+power,17,4,196,1997,Properties of Danish biofuels and the requirements for power production,https://doi.org/10.1016/s0961-9534(96)00072-4
+power,18,4,133,1997,Deposition Investigation in Straw-Fired Boilers,https://doi.org/10.1021/ef960154t
+power,19,4,64,1996,Alkali deposits found in biomass boilers: The behavior of inorganic material in biomass-fired power boilers -- Field and laboratory experiences. Volume 2,https://doi.org/10.2172/251289
+power,20,4,602,2004,Large-scale integration of wind power into different energy systems,https://doi.org/10.1016/j.energy.2004.11.001
+power,21,4,985,2003,Status review of mercury control options for coal-fired power plants,https://doi.org/10.1016/s0378-3820(03)00059-6
+power,22,4,311,2006,Control of Mercury Emissions from Coal-Fired Electric Utility Boilers,https://doi.org/10.1021/es062639u
+power,23,4,86,2003,Optimal Operations Management and Network Planning of a District Heating System with a Combined Heat and Power Plant,https://doi.org/10.1023/a:1023334615090
+power,24,3,199,1999,Sulfation of Potassium Chloride at Combustion Conditions,https://doi.org/10.1021/ef990057a
+power,25,3,128,1993,Gaseous emissions from circulating fluidized bed combustion of wood,https://doi.org/10.1016/0961-9534(93)90055-9
+electronics,1,12,1383,2003,Mechanical recycling of waste electric and electronic equipment: a review,https://doi.org/10.1016/s0304-3894(03)00061-x
+electronics,2,12,2250,2005,Global perspectives on e-waste,https://doi.org/10.1016/j.eiar.2005.04.001
+electronics,3,10,52790,1958,Nonparametric Estimation from Incomplete Observations,https://doi.org/10.1080/01621459.1958.10501452
+electronics,4,10,2167,2008,Metallurgical recovery of metals from electronic waste: A review,https://doi.org/10.1016/j.jhazmat.2008.02.001
+electronics,5,9,2223,2009,E-waste: An assessment of global production and environmental impacts,https://doi.org/10.1016/j.scitotenv.2009.09.044
+electronics,6,7,7641,2002,"Collaborative meta-analysis of randomised trials of antiplatelet therapy for prevention of death, myocardial infarction, and stroke in high risk patients",https://doi.org/10.1136/bmj.324.7329.71
+electronics,7,7,274,2005,Recovery of precious metals from electronic scrap by hydrometallurgical processing routes,https://doi.org/10.1007/bf03403191
+electronics,8,7,290,2002,"Leaching and electrochemical recovery of copper, lead and tin from scrap printed circuit boards",https://doi.org/10.1002/jctb.575
+electronics,9,7,506,2011,Recycling of WEEE: Characterization of spent printed circuit boards from mobile phones and computers,https://doi.org/10.1016/j.wasman.2011.07.006
+electronics,10,7,933,2011,Aqueous metal recovery techniques from e-scrap: Hydrometallurgy in recycling,https://doi.org/10.1016/j.mineng.2011.09.019
+electronics,11,6,6963,2001,Effects of Clopidogrel in Addition to Aspirin in Patients with Acute Coronary Syndromes without ST-Segment Elevation,https://doi.org/10.1056/nejmoa010746
+electronics,12,6,195,2007,An integrated approach to electronic waste (WEEE) recycling,https://doi.org/10.1108/03056120710750256
+electronics,13,6,309,2007,Recovery of gold from computer circuit board scrap using aqua regia,https://doi.org/10.1177/0734242x07076946
+electronics,14,6,49939,1972,Regression Models and Life-Tables,https://doi.org/10.1111/j.2517-6161.1972.tb00899.x
+electronics,15,6,419,2005,Does WEEE recycling make sense from an environmental perspective?,https://doi.org/10.1016/j.eiar.2005.04.003
+electronics,16,6,703,2015,Waste Printed Circuit Boards recycling: an extensive assessment of current status,https://doi.org/10.1016/j.jclepro.2015.02.024
+electronics,17,6,408,2013,Study on the influence of various factors in the hydrometallurgical processing of waste printed circuit boards for copper and gold recovery,https://doi.org/10.1016/j.wasman.2013.01.003
+electronics,18,6,597,2008,Recovery of high purity precious metals from printed circuit boards,https://doi.org/10.1016/j.jhazmat.2008.09.043
+electronics,19,6,287,2013,Evaluation of gold and silver leaching from printed circuit board of cellphones,https://doi.org/10.1016/j.wasman.2013.10.032
+electronics,20,6,265,2011,Selective recovery of gold from waste mobile phone PCBs by hydrometallurgical process,https://doi.org/10.1016/j.jhazmat.2011.10.034
+electronics,21,6,703,2012,"Handling e-waste in developed and developing countries: Initiatives, practices, and consequences",https://doi.org/10.1016/j.scitotenv.2012.06.088
+electronics,22,5,4435,1993,An International Randomized Trial Comparing Four Thrombolytic Strategies for Acute Myocardial Infarction,https://doi.org/10.1056/nejm199309023291001
+electronics,23,5,3154,1994,Indications for fibrinolytic therapy in suspected acute myocardial infarction: collaborative overview of early mortality and major morbidity results from all randomised trials of more than 1000 patients,https://doi.org/10.1016/s0140-6736(94)91161-4
+electronics,24,5,1387,2002,"Comparison of Angioplasty with Stenting, with or without Abciximab, in Acute Myocardial Infarction",https://doi.org/10.1056/nejmoa013404
+electronics,25,5,3543,1988,"RANDOMISED TRIAL OF INTRAVENOUS STREPTOKINASE, ORAL ASPIRIN, BOTH, OR NEITHER AMONG 17 187 CASES OF SUSPECTED ACUTE MYOCARDIAL INFARCTION: ISIS-2",https://doi.org/10.1016/s0140-6736(88)92833-4
