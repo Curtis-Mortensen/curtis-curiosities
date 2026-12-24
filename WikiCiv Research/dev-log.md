@@ -47,3 +47,10 @@
 - `catalog.py`, which would grow the source list from 92 to 150, was written but never run. It needs about 1M tokens. The money went to better cards instead.
 - Weak cards: 01 scrap metals, 07 seed banks, 10 crop models. Card 02 still lacks cylinders and asbestos removal.
 - No human expert has checked any card.
+
+## 2026-12-24: planned the atlas run (awaiting approval)
+
+- Wrote `plans/atlas-plan.md`, a 20M token plan. Nothing in it has been run.
+- **Correction:** the entry above says 1,941 screened papers gave few practical facts. That was not a fair conclusion. Only titles and summaries were screened, 505 looked useful, and only 31 of those were read. Papers that were read gave the most test methods per document. The new plan tests papers against handbooks fairly.
+- User preference: the broad index matters most, meaning where the practical knowledge is and what it would cost to compile. Deep probes should test assumptions and steer later research.
+- Assumption: 20M means new tokens on top of the 9.8M used.
