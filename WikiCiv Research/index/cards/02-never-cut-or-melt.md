@@ -1,13 +1,14 @@
 # Which salvaged items must never be cut or melted?
 
-> Written by a small AI model from 8 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. That does not prove the source is right or that a method works. Have an expert check anything dangerous.
+> Written by a small AI model from 13 sources. Every quote was found word for word in its source,
+> and a second model checked each line against its quotes. A larger AI model then read the whole card and corrected it.
+> No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
 ## Short answer
 
 - **Never melt or shred an orphan radioactive source.** Melting contaminates recycled metal and waste; shredding an undetected source may cause environmental contamination [F1, F7, F20].
 - **Never touch a suspected source.** Move as far away as possible (guidance: at least 5 m in most cases), secure the area, and notify police and rescue services [F31, F32, F33, F40].
-- **Never put holes in a fuel tank to drain it** [F50].
+- **Never cut or weld a closed drum, barrel or tank as you find it.** Clean it thoroughly first, so nothing is left that could burn, explode or give off poison when heated [F901]. US construction rules also allow filling it with water instead [F902]. Never put holes in a fuel tank to drain it [F50].
 - **Do not heat or weld depleted uranium (DU).** Its oxides can be inhaled [F25]. Pyrophoric DU and thorium chips must be treated without igniting [F15].
 - **Remove lead battery connectors, wheel weights and mercury switches before crushing or shredding a vehicle** [F44, F55, F56].
 
@@ -69,6 +70,11 @@
 
 ## Closed containers
 
+- A barrel or tank that is or was storing flammables or combustibles must be identified as a hazardous location before hot work begins [F57].
+- Before cutting, clean it thoroughly. Under US construction rules, filling it with water is an allowed alternative [F901, F902].
+- Keep a fire watch for 30 minutes after hot work ends [F58]. During the work, have fire extinguishers within 30 feet [F60].
+- Never enter a tank after someone found unconscious in it without breathing equipment and a helper [F76].
+
 - Do not put holes in a fuel tank to drain it [F50].
 - Remove gasoline outside the dismantling area, in a well-ventilated place [F51].
 - Use drip pans at all times to catch dripping fluids [F52].
@@ -80,6 +86,9 @@
 |---|---|---|
 | Lead battery connectors | Remove before the vehicle hulk is crushed or shredded [F55] | F55 |
 | Wheel weights | Remove before the hulk is crushed or shredded [F55] | F55 |
+| Zinc, and galvanized (zinc-coated) steel | Do not heat past zinc's melting point: the fumes are very poisonous | [F78] |
+| Brass and bronze | White smoke means zinc is burning off. Take the heat away at once | [F79] |
+| Lead and its compounds | Poisonous when they get into the body | [F82] |
 | Mercury switches (ABS brakes, convenience lighting) | Remove before the hulk is crushed or shredded [F44, F56] | F44, F56 |
 | Mercury switches in storage | Never place in aluminum or tin containers [F45] | F45 |
 
@@ -91,12 +100,21 @@
 4. Stack waste batteries no more than two high [F54].
 5. Lead-acid batteries may keep their cable ends for recycling [F48].
 
+**Old transformers and large capacitors (PCB oil):**
+- Never burn or strongly heat them. PCBs then give off very toxic fumes and can form highly toxic dibenzofurans [F86, F87].
+- Soot from such a fire is also poisonous. Do not touch, swallow or breathe it [F88, F89].
+- Leaking: put the rest in a clean, empty, labelled drum with a tight lid. Sweep up spills with sawdust, sand or earth (moisten first if powder) [F91, F92].
+- Store them locked, ventilated, and away from children, food and animal feed [F93].
+
+**Asbestos:**
+- Old asbestos left in a building can deteriorate over time and create exposure [F100].
+
 ## Still unknown
 
-- Which items besides fuel tanks must never be cut, and whether cutting radioactive sources is safe.
+- How to clean each kind of container well enough to cut it safely.
 - Handling rules for cylinders, drums, tyres and shock absorbers.
-- Handling rules for cadmium, zinc and beryllium scrap.
-- Handling rules for capacitors with PCB oil, asbestos, and wet or hollow scrap in a furnace.
+- Handling rules for cadmium and beryllium scrap.
+- How to remove asbestos safely, and the danger of wet or hollow scrap in a furnace.
 
 ## Sources
 
@@ -110,6 +128,11 @@
 | S10 | [IAEA Nuclear Security Series No. 5: Identification of Radioactive Sources and Devices (Technical Guidance Reference Manual, STI/PUB/1278)](https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1278_web.pdf) | not stated |
 | S11 | [EPA Scrap Metal Merchants Sector guidance (mercury switches, batteries)](https://www.epa.gov/sites/default/files/2016-04/documents/scrap_metal_final_v4.pdf) | not stated |
 | S12 | [EPA Processing End-of-Life Vehicles: A Guide for Environmental Protection, Safety (EPA-530-R-15-007)](https://www.epa.gov/sites/default/files/2020-10/documents/eol_vehicle_guide_final_english.pdf) | not stated |
+| S13 | [Sandia National Laboratories: Hot Work Permit Process](https://www.osti.gov/servlets/purl/1724208) | not stated |
+| S14 | [EPA Vessel Safety Manual (2012)](https://www.epa.gov/sites/default/files/2016-03/documents/epa-vessel-safety-manual-2012.pdf) | not stated |
+| S15 | [Oxy-Acetylene Welding and Cutting](https://www.gutenberg.org/ebooks/7969) | not stated |
+| S16 | [Polychlorinated biphenyls,polychlorinated terphenyls (PCBs and PCTs : health and safety guide](https://iris.who.int/handle/10665/39892) | not stated |
+| S17 | [Chrysotile asbestos](https://iris.who.int/handle/10665/42104) | not stated |
 
 ## Quotes behind each fact
 
@@ -163,6 +186,23 @@
 - **F54** (S12): "Stack no more than two batteries high."
 - **F55** (S12): "Lead (battery connectors and wheel weights)."
 - **F56** (S12): "Mercury switches [found in anti-lock brakes (ABS)"
+- **F57** (S13): "Tanks or containers which are or were storing"
+- **F58** (S13): "Fire watch continued 30 minutes after conclusion of work"
+- **F60** (S13): "Have fire extinguishers within 30 feet"
+- **F76** (S14): "if a person is observed to be unconscious in any space, no one is to enter that space without appropriate respiratory protective equipment and a backup assistant."
+- **F78** (S15): "Zinc melts at low temperatures, and when heated beyond the melting point gives off very poisonous fumes."
+- **F79** (S15): "The emission of white smoke indicates that the zinc contained in these alloys is being burned away and the heat should immediately be turned away or reduced."
+- **F82** (S15): "It should be remembered that lead and all its compounds are poisonous when received into the system."
+- **F86** (S16): "With sufficient burning or external heat, PCBs will decompose, emitting very toxic fumes."
+- **F87** (S16): "Fires may lead to the formation of highly toxic polychlorinated dibenzofurans (PCDFs)."
+- **F88** (S16): "concentrations of 8000 mg PCBs/kg soot have been found."
+- **F89** (S16): "skin contamination with soot is possible, and ingestion or inhalation of soot particles may occur and result in serious exposures of personnel."
+- **F91** (S16): "Empty any product remaining in damaged or leaking containers into a clean empty drum, which should then be tightly closed and suitably labelled."
+- **F92** (S16): "Sweep up spillage with sawdust, sand, or earth (moisten for powders), and dispose of safely."
+- **F93** (S16): "Products should be stored in well ventilated, locked buildings, out of the reach of children and unauthorized personnel. Do not store near foodstuffs or animal feed."
+- **F100** (S17): "Minerals in place have the potential to deteriorate and create exposues."
+- **F901** (S13): "such as barrels or tanks, have been thoroughly cleaned to remove materials, that when heated, may cause fire, explosion, or release of toxic materials"
+- **F902** (S13): "Construction regulations also allow barrels or tanks to be filled with water as an alternative to cleaning"
 
 ## Worth reading next
 

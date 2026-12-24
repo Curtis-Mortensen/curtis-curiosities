@@ -1,6 +1,6 @@
 {
  "question": "How is safe drinking water made and checked?",
- "quotes_not_found": 42,
+ "quotes_not_found": 57,
  "rejected_by_checker": [
   {
    "id": "F84",
@@ -53,6 +53,10 @@
   {
    "id": "S16/11",
    "why": "Source says boiling or disinfection will not 'destroy' these contaminants; the claim says 'remove', a different claim."
+  },
+  {
+   "id": "S17/3",
+   "why": "Source says the label 'may say' 6 or 8.25%; 'usually' overstates how common these strengths are."
   }
  ],
  "sources": [
@@ -183,6 +187,22 @@
    "found_through": "web search",
    "licence": "not stated",
    "facts_kept": 9
+  },
+  {
+   "id": "S17",
+   "title": "EPA: Emergency Disinfection of Drinking Water (Sept 2017)",
+   "link": "https://www.epa.gov/sites/default/files/2017-09/documents/emergency_disinfection_of_drinking_water_sept2017.pdf",
+   "found_through": "gap filling",
+   "licence": "not stated",
+   "facts_kept": 8
+  },
+  {
+   "id": "S18",
+   "title": "WHO/WEDC Technical Note 5: Emergency treatment of drinking water at the point of use",
+   "link": "https://cdn.who.int/media/docs/default-source/wash-documents/who-tn-05-emergency-treatment-of-drinking-water-at-the-point-of-use.pdf?sfvrsn=99f943f6_4",
+   "found_through": "gap filling",
+   "licence": "not stated",
+   "facts_kept": 2
   }
  ],
  "facts": [
@@ -1614,6 +1634,142 @@
    "kind": "data",
    "limits": "Boiling water as a disinfection method",
    "part": 4
+  },
+  {
+   "id": "F154",
+   "source": "S17",
+   "claim": "To disinfect water with regular unscented bleach, add 8 drops of 6% bleach or 6 drops of 8.25% bleach to each gallon of water.",
+   "quote": "Use the table on the next page as a guide to decide how much bleach you should add to the water, for example, add 8 drops of 6 % bleach or 6 drops of 8.25% bleach to each gallon of water.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Emergency disinfection of clear water when boiling is not possible; use regular unscented chlorine bleach only.",
+   "part": 1
+  },
+  {
+   "id": "F155",
+   "source": "S17",
+   "claim": "Double the amount of bleach added to water that is cloudy, colored, or very cold.",
+   "quote": "Double the amount of bleach if the water is cloudy, colored, or very cold.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Bleach disinfection of cloudy, colored or very cold water.",
+   "part": 1
+  },
+  {
+   "id": "F156",
+   "source": "S17",
+   "claim": "Use only liquid chlorine bleach that is fresh, meaning stored at room temperature for less than one year.",
+   "quote": "Locate a fresh liquid chlorine bleach or liquid chlorine bleach that is stored at room temperatures for less than one year.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Liquid chlorine bleach used for emergency disinfection.",
+   "part": 1
+  },
+  {
+   "id": "F157",
+   "source": "S17",
+   "claim": "Use a clean dropper from your medicine cabinet or emergency supply kit to measure the bleach.",
+   "quote": "Locate a clean dropper from your medicine cabinet or emergency supply kit.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Emergency bleach disinfection.",
+   "part": 1
+  },
+  {
+   "id": "F158",
+   "source": "S17",
+   "claim": "If the water is cloudy, let it settle, then filter it through a clean cloth, paper towel, or coffee filter before disinfecting.",
+   "quote": "If water is cloudy, let it settle and filter it through a clean cloth, paper towel, or coffee filter.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Cloudy water before disinfection.",
+   "part": 1
+  },
+  {
+   "id": "F159",
+   "source": "S17",
+   "claim": "After adding bleach, stir and let the water stand for 30 minutes; it should have a slight chlorine odor, and if it does not, repeat the dosage and let it stand 15 more minutes before use.",
+   "quote": "Stir and let stand for 30 minutes. The water should have a slight chlorine odor. If it doesn't, repeat the dosage and let stand for another 15 minutes before use.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Bleach-treated water; the slight chlorine odor is the check.",
+   "part": 5
+  },
+  {
+   "id": "F160",
+   "source": "S17",
+   "claim": "If the chlorine taste is too strong, pour the water from one clean container to another and let it stand for a few hours before use.",
+   "quote": "If the chlorine taste is too strong, pour the water from one clean container to another and let it stand for a few hours before use.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Water treated with bleach or chlorine solution with an overly strong taste.",
+   "part": 1
+  },
+  {
+   "id": "F161",
+   "source": "S17",
+   "claim": "Handle granular calcium hypochlorite following the label, since it is a very powerful oxidant.",
+   "quote": "CAUTION: HTH is a very powerful oxidant.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Granular calcium hypochlorite (HTH) handling and storage.",
+   "part": 4
+  },
+  {
+   "id": "F162",
+   "source": "S18",
+   "claim": "If the water is dirty, filter it through cloth, then add 2 chlorine tablets to the container, close it and wait 30 minutes.",
+   "quote": "Filter the water  Put 2 tablets  Close container",
+   "context_quote": "Figure 5.5. How to treat water with chlorine tablets (adapted from IFRC, Geneva)",
+   "kind": "instructions",
+   "limits": "Chlorine tablets for dirty water, per the figure's flow; the figure's dosing is per the container size and tablet strength note below",
+   "part": 1
+  },
+  {
+   "id": "F163",
+   "source": "S18",
+   "claim": "The number of chlorine tablets needed depends on container size and the percentage of active chlorine in the tablets, so check the manufacturer's instructions before dosing.",
+   "quote": "* The required number of chlorine tablets depends on size of container and % of active chlorine in tablets. Before dosing consult with manufacturer’s instructions.",
+   "context_quote": "Figure 5.5. How to treat water with chlorine tablets (adapted from IFRC, Geneva)",
+   "kind": "instructions",
+   "limits": "Chlorine tablets; applies to all tablet dosing",
+   "part": 1
+  },
+  {
+   "id": "F901",
+   "source": "S17",
+   "claim": "Add 2 drops of 6% or 8.25% bleach to 1 quart or litre of water.",
+   "quote": "1 quart/liter 2 drops 2 drops",
+   "context_quote": "",
+   "limits": "clear water; plain unscented bleach",
+   "kind": "found by reviewer"
+  },
+  {
+   "id": "F902",
+   "source": "S17",
+   "claim": "Add five drops of 2% tincture of iodine to each quart or litre of water.",
+   "quote": "Add five drops of 2% tincture of iodine to each quart or liter of water",
+   "context_quote": "",
+   "limits": "clear water; double for cloudy or coloured water",
+   "kind": "found by reviewer"
+  },
+  {
+   "id": "F903",
+   "source": "S17",
+   "claim": "If the water is cloudy or coloured, add 10 drops of iodine, stir and wait at least 30 minutes.",
+   "quote": "add 10 drops of iodine. Stir and let the water stand for at least 30 minutes before use",
+   "context_quote": "",
+   "limits": "2% tincture of iodine, per quart or litre",
+   "kind": "found by reviewer"
+  },
+  {
+   "id": "F904",
+   "source": "S18",
+   "claim": "In areas near the equator, 24 hours is likely sufficient on a sunny day, or 48 hours for a cloudy day.",
+   "quote": "In areas near the equator, on a sunny day 24 hours is likely sufficient or 48 hours for a cloudy day",
+   "context_quote": "",
+   "limits": "clear water in one- or two-litre transparent containers; near the equator; time varies with sun, container and water",
+   "kind": "found by reviewer"
   }
  ],
  "parts": [

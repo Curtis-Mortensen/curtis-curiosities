@@ -1,7 +1,8 @@
 # What grows in salty or waterlogged ground?
 
 > Written by a small AI model from 8 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. That does not prove the source is right or that a method works. Have an expert check anything dangerous.
+> and a second model checked each line against its quotes. A larger AI model then read the whole card and corrected it.
+> No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
 ## Short answer
 

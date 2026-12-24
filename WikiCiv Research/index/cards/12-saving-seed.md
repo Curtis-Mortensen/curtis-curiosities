@@ -1,7 +1,8 @@
 # How do we save seed that stays true and alive?
 
 > Written by a small AI model from 7 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. That does not prove the source is right or that a method works. Have an expert check anything dangerous.
+> and a second model checked each line against its quotes. A larger AI model then read the whole card and corrected it.
+> No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
 ## Short answer
 - For long-term storage, dry high-value seed to 7–8% moisture, then seal it in tins with a desiccant or freeze it. Don't dry below about 4%. [F84, F2]

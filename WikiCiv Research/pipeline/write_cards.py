@@ -29,26 +29,34 @@ Rules:
 {listing}""", effort="medium")
     real = {f["id"] for f in found["facts"]}
     kept, removed, section = [], 0, ""
-    for line in draft.splitlines():
+    lines = draft.splitlines()
+    for line, below in zip(lines, lines[1:] + [""]):
         if line.startswith("#"):
             section = line
-        is_statement = re.match(r"\s*([-*]|\d+\.)\s", line) or (line.startswith("|") and re.search(r"\d", line))
+        is_statement = re.match(r"\s*([-*]|\d+\.)\s", line) or (line.startswith("|") and re.search(r"\d", line) and not below.startswith("|--"))  # a table's heading row needs no tag
         tags = set(re.findall(r"F\d+", line))
         if is_statement and "Still unknown" not in section and (not tags or not tags <= real):
             removed += 1
         else:
             kept.append(line)
     kept, wrong = audit(question, found, kept)
+    publish(question["id"], found, kept)
+    print(f"  {question['id']}: card written, {removed} untagged and {wrong} unsupported lines removed", flush=True)
+
+def publish(question_id, found, kept):
+    """Save the card, listing only the sources and quotes that its lines really use."""
+    kept = [line for n, line in enumerate(kept) if line or not (kept[n + 1:] and kept[n + 1].startswith("|--"))]  # no gap inside a table
     used = {f["source"] for f in found["facts"] if f["id"] in set(re.findall(r"F\d+", "\n".join(kept)))}
     rows = "\n".join(f"| {s['id']} | [{s['title'].replace('|', '/')}]({s['link']}) | {s['licence'].replace('|', '/')[:120]} |" for s in found["sources"] if s["id"] in used)
     quotes = "\n".join(f"- **{f['id']}** ({f['source']}): \"{' '.join(f['quote'].split())}\"" for f in found["facts"] if f["id"] in "\n".join(kept).replace(",", " ").replace("]", " ").replace("[", " ").split())
-    screened = CACHE / "screened" / f"{question['id']}.json"  # only round 1 questions have one
+    screened = CACHE / "screened" / f"{question_id}.json"  # only round 1 questions have one
     unread = [r for r in (load(screened) if screened.exists() else []) if r["score"] == "2" and not r["fulltext"]][:15]
     more = unread and "\n## Worth reading next\n\nScored useful from the title or summary, but the full text was not available here.\n\n" + "\n".join(f"- [{r['title']}]({r['link']}) ({r['source']}, {r['year']})" for r in unread)
-    card.write_text(f"""# {question['question']}
+    (INDEX / "cards" / f"{question_id}.md").write_text(f"""# {found['question']}
 
 > Written by a small AI model from {len(used)} sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. That does not prove the source is right or that a method works. Have an expert check anything dangerous.
+> and a second model checked each line against its quotes. A larger AI model then read the whole card and corrected it.
+> No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
 {chr(10).join(kept).strip()}
 
@@ -63,13 +71,12 @@ Rules:
 {quotes}
 {more or ""}
 """)
-    print(f"  {question['id']}: card written, {removed} untagged and {wrong} unsupported lines removed", flush=True)
 
 AUDIT = {"type": "object", "required": ["problems"], "properties": {"problems": {"type": "array", "items": {
     "type": "object", "required": ["id", "why", "corrected_line"], "properties": {"id": {"type": "string"}, "why": {"type": "string"},
         "corrected_line": {"type": "string", "description": "the full line rewritten to say only what its facts support, same format and tags; empty if it cannot be saved"}}}}}}
 
-def audit(question, found, lines):
+def audit(question, found, lines, note=""):
     """Ask a fresh Haiku to compare each tagged line with its quotes, and fix or drop the bad ones."""
     facts = {f["id"]: f for f in found["facts"]}
     tagged = {n: line for n, line in enumerate(lines) if re.search(r"F\d+", line)}
@@ -88,7 +95,7 @@ For each LINE, compare it with the facts and quotes under it. Report the line if
                 # A correction is only accepted when it cites facts the line already had.
                 tags, new = set(re.findall(r"F\d+", tagged[n])), problem["corrected_line"].strip()
                 new = new if set(re.findall(r"F\d+", new)) and set(re.findall(r"F\d+", new)) <= tags else ""
-                csv.writer(f).writerow([question["id"], tagged[n], new or "(removed)", problem["why"]])
+                csv.writer(f).writerow([question["id"], tagged[n], new or "(removed)", (note + ": " if note else "") + problem["why"]])
                 lines[n] = new or None
                 fixed += bool(new)
     return [line for line in lines if line is not None], f"{fixed} corrected, {len(problems) - fixed}"

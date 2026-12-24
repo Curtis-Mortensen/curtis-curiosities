@@ -17,6 +17,14 @@
   {
    "id": "S7/12",
    "why": "Quote says 'seldom longer than a minute'; claim turns it into 'never longer than a minute', a stricter absolute."
+  },
+  {
+   "id": "S8/2",
+   "why": "Source makes checking fire conditional on being too hot to draw, not on low water; claim adds unsourced condition."
+  },
+  {
+   "id": "S8/14",
+   "why": "Source says 'best usually' and treats very violent foaming separately (check draft, cover fires); claim drops hedge and warning."
   }
  ],
  "sources": [
@@ -74,6 +82,14 @@
    "link": "https://www.gutenberg.org/files/43867/43867-h/43867-h.htm",
    "found_through": "web search",
    "licence": "not stated (the excerpt has a Project Gutenberg eBook header but no licence terms)",
+   "facts_kept": 14
+  },
+  {
+   "id": "S8",
+   "title": "Maxims and Instructions for the Boiler Room",
+   "link": "https://www.gutenberg.org/ebooks/53139",
+   "found_through": "gap filling",
+   "licence": "not stated",
    "facts_kept": 14
   }
  ],
@@ -1087,6 +1103,155 @@
    "kind": "hazard",
    "limits": "low water in an overheated boiler",
    "part": 5
+  },
+  {
+   "id": "F102",
+   "source": "S8",
+   "claim": "If the water has fallen too low and there is danger, draw the fires.",
+   "quote": "fail to draw the fires _when there is danger_ from the water having fallen too low",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "boiler whose water has fallen too low and is in danger",
+   "part": 5
+  },
+  {
+   "id": "F103",
+   "source": "S8",
+   "claim": "When the fire is checked, open the furnace doors and close the ash-pit doors at the same time.",
+   "quote": "open the doors of the furnace and close the ash-pit doors at the time the fire is checked",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "at the time the fire is checked",
+   "part": 5
+  },
+  {
+   "id": "F104",
+   "source": "S8",
+   "claim": "Never decrease the steam pressure by feeding in water or by suddenly blowing off steam.",
+   "quote": "decrease the steam pressure by feeding in water or suddenly blowing off steam",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "boiler attendant handling steam pressure",
+   "part": 5
+  },
+  {
+   "id": "F105",
+   "source": "S8",
+   "claim": "Never touch the safety-valve, even if it has been opened or closed.",
+   "quote": "touch the safety-valve, even if it be opened or closed",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "boiler safety-valve",
+   "part": 2
+  },
+  {
+   "id": "F106",
+   "source": "S8",
+   "claim": "Check every day that the safety-valve moves freely and is tight.",
+   "quote": "forget daily to see that the safety-valve moves freely and is tight",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "boiler safety-valve, daily",
+   "part": 2
+  },
+  {
+   "id": "F107",
+   "source": "S8",
+   "claim": "Do not increase the load on the safety-valve beyond the pressure allowed by the inspector.",
+   "quote": "increase the load on the safety-valve beyond the pressure allowed by the inspector",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "boiler safety-valve; pressure set by the inspector",
+   "part": 2
+  },
+  {
+   "id": "F108",
+   "source": "S8",
+   "claim": "Have the steam gauge tested at least once every three months.",
+   "quote": "have your steam-gauge tested at least once in three months",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "boiler steam gauge; interval of three months",
+   "part": 2
+  },
+  {
+   "id": "F109",
+   "source": "S8",
+   "claim": "Do not use a wire or metallic rod as a handle to a swab when cleaning the glass tube of a water-gauge.",
+   "quote": "use a wire or metallic rod as a handle to a swab in cleaning the glass tube of a water-gauge",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "cleaning the glass tube of a water-gauge",
+   "part": 2
+  },
+  {
+   "id": "F110",
+   "source": "S8",
+   "claim": "Do not pump cold water into a hot boiler.",
+   "quote": "pump cold water into a hot boiler",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "boiler that is hot",
+   "part": 3
+  },
+  {
+   "id": "F111",
+   "source": "S8",
+   "claim": "Do not empty the boiler while the brickwork is hot.",
+   "quote": "empty the boiler when the brick work is hot",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "boiler with hot brickwork",
+   "part": 4
+  },
+  {
+   "id": "F112",
+   "source": "S8",
+   "claim": "Empty the boiler and refill it with fresh water every week or two.",
+   "quote": "empty the boiler every week or two and re-fill it with fresh water",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "boiler feed water maintenance",
+   "part": 4
+  },
+  {
+   "id": "F113",
+   "source": "S8",
+   "claim": "Keep an eye out for leaks and have them repaired immediately, no matter how small.",
+   "quote": "keep an eye out for leaks and have them repaired immediately, no matter how small",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "boiler and steam fittings",
+   "part": 4
+  },
+  {
+   "id": "F114",
+   "source": "S8",
+   "claim": "In very violent foaming, check the draft and cover the fires.",
+   "quote": "In cases of very violent foaming it is imperative to check the draft and cover the fires",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "very violent foaming of the boiler",
+   "part": 5
+  },
+  {
+   "id": "F115",
+   "source": "S8",
+   "claim": "Do not forget that negligence causes great loss and danger.",
+   "quote": "forget that negligence causes great loss and danger",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "boiler attendance generally",
+   "part": 5
+  },
+  {
+   "id": "F901",
+   "source": "S8",
+   "claim": "When the water has fallen too low: draw the fires; if too hot to draw, check them with fresh coal, damp ashes, clinkers or soil; open the furnace doors and close the ash-pit doors; do not lower the pressure by feeding in water or suddenly blowing off steam; do not touch the safety valve; leave a working feed and an open throttle as they are for a short time.",
+   "quote": "fail to draw the fires _when there is danger_ from the water having fallen too low. 29. =_Don’t_= fail to check the fire—if too hot to draw, do it with fresh coal, damp ashes, clinkers or soil; _and_ 30. =_Don’t_= fail to open the doors of the furnace and close the ash-pit doors at the time the fire is checked—_and_ 31. =_Don’t_= decrease the steam pressure by feeding in water or suddenly blowing off steam, _and_ 32. =_Don’t_= touch the safety-valve, even if it be opened or closed, _and_ 33. =_Don’t_= change the feed apparatus if it is working, or the throttle-valve be open; let them both remain as they are for a short time",
+   "context_quote": "",
+   "limits": "boiler whose water has fallen too low",
+   "kind": "found by reviewer"
   }
  ],
  "parts": [

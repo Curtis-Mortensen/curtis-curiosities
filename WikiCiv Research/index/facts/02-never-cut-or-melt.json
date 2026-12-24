@@ -1,6 +1,6 @@
 {
  "question": "Which salvaged items must never be cut or melted?",
- "quotes_not_found": 3,
+ "quotes_not_found": 6,
  "rejected_by_checker": [
   {
    "id": "F13",
@@ -13,6 +13,34 @@
   {
    "id": "S11/5",
    "why": "Claim adds 'before recycling them', a sequencing condition absent from the quote, which only says to test whether batteries can be reused or sold."
+  },
+  {
+   "id": "S13/5",
+   "why": "Source reads 'discontinued more than hour' with the duration missing; the threshold cannot be verified."
+  },
+  {
+   "id": "S13/6",
+   "why": "Same missing duration ('more than hour'); the claim's time threshold is unverifiable from the quote."
+  },
+  {
+   "id": "S14/1",
+   "why": "Source exempts acetylene cylinders from hydrostatic testing (not corrosive); the claim applies that requirement to acetylene too."
+  },
+  {
+   "id": "S14/4",
+   "why": "Source says minimum distance 'in excess of 20 feet' (more than 20); the claim's 'at least 20 feet' is looser and includes exactly 20."
+  },
+  {
+   "id": "S15/2",
+   "why": "Quote covers only brass and bronze welding; the claim extends the warning to cutting, which the source does not state."
+  },
+  {
+   "id": "S15/6",
+   "why": "Source does not advise avoiding these baths; it also lists their advantages, which the claim omits."
+  },
+  {
+   "id": "S17/3",
+   "why": "Source says 'In-place building materials may also pose risk'; claim drops 'may' and restates the hedged possibility as a certainty."
   }
  ],
  "sources": [
@@ -111,6 +139,46 @@
    "found_through": "web search",
    "licence": "not stated",
    "facts_kept": 8
+  },
+  {
+   "id": "S13",
+   "title": "Sandia National Laboratories: Hot Work Permit Process",
+   "link": "https://www.osti.gov/servlets/purl/1724208",
+   "found_through": "gap filling",
+   "licence": "not stated",
+   "facts_kept": 9
+  },
+  {
+   "id": "S14",
+   "title": "EPA Vessel Safety Manual (2012)",
+   "link": "https://www.epa.gov/sites/default/files/2016-03/documents/epa-vessel-safety-manual-2012.pdf",
+   "found_through": "gap filling",
+   "licence": "not stated",
+   "facts_kept": 12
+  },
+  {
+   "id": "S15",
+   "title": "Oxy-Acetylene Welding and Cutting",
+   "link": "https://www.gutenberg.org/ebooks/7969",
+   "found_through": "gap filling",
+   "licence": "not stated",
+   "facts_kept": 5
+  },
+  {
+   "id": "S16",
+   "title": "Polychlorinated biphenyls,polychlorinated terphenyls (PCBs and PCTs : health and safety guide",
+   "link": "https://iris.who.int/handle/10665/39892",
+   "found_through": "gap filling",
+   "licence": "not stated",
+   "facts_kept": 14
+  },
+  {
+   "id": "S17",
+   "title": "Chrysotile asbestos",
+   "link": "https://iris.who.int/handle/10665/42104",
+   "found_through": "gap filling",
+   "licence": "not stated",
+   "facts_kept": 5
   }
  ],
  "facts": [
@@ -634,6 +702,474 @@
    "kind": "hazard",
    "limits": "Mercury switches in ABS brakes and convenience lighting; mercury is toxic to people and wildlife",
    "part": 3
+  },
+  {
+   "id": "F57",
+   "source": "S13",
+   "claim": "Tanks or containers that are or were storing flammables or combustibles must be identified as hazardous locations before hot work begins.",
+   "quote": "Tanks or containers which are or were storing",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Permit process hazard identification, before hot work",
+   "part": 2
+  },
+  {
+   "id": "F58",
+   "source": "S13",
+   "claim": "A fire watch must stay on duty for 30 minutes after the hot work ends.",
+   "quote": "Fire watch continued 30 minutes after conclusion of work",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Hot work permit process, after conclusion of work",
+   "part": 2
+  },
+  {
+   "id": "F59",
+   "source": "S13",
+   "claim": "Multiple fire watches are required when areas where hot work is done are not visible.",
+   "quote": "Multiple fire watches required when areas of",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Hot work where the work area is not visible from one watch position",
+   "part": 2
+  },
+  {
+   "id": "F60",
+   "source": "S13",
+   "claim": "The hot work operator must have fire extinguishers within 30 feet.",
+   "quote": "Have fire extinguishers within 30 feet",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Hot work operator position during work",
+   "part": 2
+  },
+  {
+   "id": "F61",
+   "source": "S13",
+   "claim": "A WCBC permit is issued for up to one year.",
+   "quote": "WCBC permit issued for up to one year",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "SNL welding, cutting and brazing control permit",
+   "part": 2
+  },
+  {
+   "id": "F62",
+   "source": "S13",
+   "claim": "If conditions change after hot work begins, a new hot work permit and a new WCBC permit are required.",
+   "quote": "If conditions change after work begins, a new hot work and WCBC permit required",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "After work has started",
+   "part": 2
+  },
+  {
+   "id": "F63",
+   "source": "S13",
+   "claim": "Mechanical ventilation must be provided, per the WCBC permit, when there is less than 10,000 cu ft of space per welding operator.",
+   "quote": "10,000 cu ft of space per WCB operator",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Enclosed work spaces; per WCB operator",
+   "part": 2
+  },
+  {
+   "id": "F64",
+   "source": "S13",
+   "claim": "Toxic preservative surfaces must be removed at least 4 inches away from the area of heat application, or suitable respiratory protection must be provided and used.",
+   "quote": "least 4 inches away from the area of heat",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Surfaces with toxic preservatives before welding or cutting",
+   "part": 3
+  },
+  {
+   "id": "F65",
+   "source": "S13",
+   "claim": "A booth or screened area used for welding should have at least 2 feet of space at the bottom to allow air circulation at floor level.",
+   "quote": "Recommended min.2 feet of space at",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Booths and screens for welding; recommended minimum",
+   "part": 3
+  },
+  {
+   "id": "F66",
+   "source": "S14",
+   "claim": "Store oxygen and acetylene cylinders upright and secured in a permanent rack so they cannot shift or topple.",
+   "quote": "Cylinders shall be stowed upright and secured in a permanent rack to prevent shifting and toppling.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "EPA vessels; oxygen and acetylene cylinders in storage.",
+   "part": 2
+  },
+  {
+   "id": "F67",
+   "source": "S14",
+   "claim": "Keep valve protection caps secured on cylinders at all times while they are in storage, except small portable oxygen or acetylene cylinders.",
+   "quote": "Valve protection caps shall be secured in place at all times while cylinders are in storage.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "EPA vessels; stored oxygen and acetylene cylinders. Small portable welding or medical oxygen cylinders and small portable acetylene cylinders do not require caps.",
+   "part": 2
+  },
+  {
+   "id": "F68",
+   "source": "S14",
+   "claim": "Protect cylinders from heat sources so their outside ambient temperature does not exceed 130°F.",
+   "quote": "Cylinders must be protected from all heat sources to ensure the outside ambient temperature does not exceed 130°F.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "EPA vessels; oxygen and acetylene cylinder storage.",
+   "part": 2
+  },
+  {
+   "id": "F69",
+   "source": "S14",
+   "claim": "Do not operate spark-producing tools or electrical appliances in cylinder storage areas, and keep wood, rags, paper and oily materials away from them.",
+   "quote": "Spark-producing tools and electrical appliances should not be operated in cylinder storage areas.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "EPA vessels; cylinder storage areas. Combustibles such as wood, rags and paper, especially if soaked in grease or oil, must not be present near cylinder storage.",
+   "part": 2
+  },
+  {
+   "id": "F70",
+   "source": "S14",
+   "claim": "Install backflow or flashback valves in all lines of gas welding and cutting equipment, preferably at the regulator end.",
+   "quote": "Backflow or flashback valves shall be installed in all lines of gas welding and cutting equipment.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "EPA vessels; gas welding and cutting equipment.",
+   "part": 2
+  },
+  {
+   "id": "F71",
+   "source": "S14",
+   "claim": "Obtain permission from the captain/master or a designated responsible person before any hot work begins, under a welding permit system.",
+   "quote": "Before any hot work operations commence, workers shall require permission from the captain/master or a responsible person designated by the captain/master.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "EPA Class B or C vessels; also used for Class A welding per the manual.",
+   "part": 2
+  },
+  {
+   "id": "F72",
+   "source": "S14",
+   "claim": "Notify the chief engineer before any hot work on a bulkhead, deck or overhead next to a fuel oil or contaminated holding tank or other space with flammable or potentially explosive atmosphere.",
+   "quote": "The chief engineer is notified before any hot work on a bulkhead, deck or overhead adjacent to a space containing flammable or potentially explosive atmospheres (such as a fuel oil or contaminated holding tank).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "EPA vessels; hot work adjacent to flammable or potentially explosive spaces such as fuel oil or contaminated holding tanks.",
+   "part": 2
+  },
+  {
+   "id": "F73",
+   "source": "S14",
+   "claim": "Notify the chief engineer before entering any unventilated, unoccupied space designated for hazardous or toxic materials, or any sealed space.",
+   "quote": "The chief engineer is notified before entry into any unventilated, unoccupied space that has been designated to store hazardous or toxic materials, or any sealed space.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "EPA vessels; sealed or unventilated spaces.",
+   "part": 2
+  },
+  {
+   "id": "F74",
+   "source": "S14",
+   "claim": "Before entering a confined space, confirm the space was checked by a competent person and matches the gas-free certificates and permits posted outside it.",
+   "quote": "The space was checked by a competent person prior to entry, and it complies with the gas-free engineering certificates and permits that are posted outside the space.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "EPA vessels; confined or permit spaces, including tanks.",
+   "part": 2
+  },
+  {
+   "id": "F75",
+   "source": "S14",
+   "claim": "Equip anyone entering a confined space with a harness and lifeline, and keep at least one attendant immediately outside the entry point.",
+   "quote": "Individuals entering a confined space will be equipped with a harness and lifeline to facilitate rescue in the event of a mishap. At least one person will remain immediately outside the entry point to man the lifeline and communication system.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "EPA vessels; confined space entry.",
+   "part": 2
+  },
+  {
+   "id": "F76",
+   "source": "S14",
+   "claim": "If a person is seen unconscious in any space, nobody enters without appropriate respiratory protection and a backup assistant.",
+   "quote": "if a person is observed to be unconscious in any space, no one is to enter that space without appropriate respiratory protective equipment and a backup assistant.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "EPA vessels; any space, including confined spaces and tanks.",
+   "part": 2
+  },
+  {
+   "id": "F77",
+   "source": "S14",
+   "claim": "If a space is changed, retest and recertify it before doing any more work in it.",
+   "quote": "If a space is changed, it shall be retested and recertified prior to any additional work in the space.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "EPA vessels; confined spaces after alteration.",
+   "part": 2
+  },
+  {
+   "id": "F78",
+   "source": "S15",
+   "claim": "Do not heat zinc beyond its melting point, because it then gives off very poisonous fumes.",
+   "quote": "Zinc melts at low temperatures, and when heated beyond the melting point gives off very poisonous fumes.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Zinc metal and zinc-bearing metals, such as galvanized (zinc-coated) steel, when heated past their melting point",
+   "part": 3
+  },
+  {
+   "id": "F79",
+   "source": "S15",
+   "claim": "If white smoke appears while working brass or bronze, turn the heat away or reduce it immediately, because the zinc is burning away.",
+   "quote": "The emission of white smoke indicates that the zinc contained in these alloys is being burned away and the heat should immediately be turned away or reduced.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Brass and bronze containing zinc, during heating or welding",
+   "part": 3
+  },
+  {
+   "id": "F80",
+   "source": "S15",
+   "claim": "Hold the small blue-white cone of the flame one-fourth to one-half inch above the surface of brass or bronze work, using a nozzle one size larger than for the same thickness of steel.",
+   "quote": "the small blue-white cone should be held from one-fourth to one-half inch above the surface of the work",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Preheating and welding brass or bronze with an oxy-acetylene torch",
+   "part": 3
+  },
+  {
+   "id": "F81",
+   "source": "S15",
+   "claim": "Take care with a mercury quench bath, because the fumes that arise from it are poisonous.",
+   "quote": "Care should be used with the mercury bath, as the fumes that arise are poisonous.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Cooling steel in a bath of mercury for extra hardness",
+   "part": 3
+  },
+  {
+   "id": "F82",
+   "source": "S15",
+   "claim": "Remember that lead and all its compounds are poisonous when taken into the body.",
+   "quote": "It should be remembered that lead and all its compounds are poisonous when received into the system.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Lead metal and all lead compounds",
+   "part": 3
+  },
+  {
+   "id": "F83",
+   "source": "S16",
+   "claim": "Fires involving PCBs should be extinguished with alcohol-resistant foam, carbon dioxide, or powder.",
+   "quote": "Fires should be extinguished with alcohol-resistant foam, carbon dioxide, or powder.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Fires involving PCB-containing products such as transformers and capacitors",
+   "part": 4
+  },
+  {
+   "id": "F84",
+   "source": "S16",
+   "claim": "Fire-fighters dealing with PCB fires should wear self-contained breathing apparatus, eye protection, and full protective clothing.",
+   "quote": "Fire-fighters should be equipped with self-contained breathing apparatus, eye protection, and full protective clothing.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Fires involving PCBs",
+   "part": 4
+  },
+  {
+   "id": "F85",
+   "source": "S16",
+   "claim": "Water sprays at a PCB fire should be used only to cool unaffected stock, to avoid polluted run-off from the site.",
+   "quote": "The use of water sprays should be confined to the cooling of unaffected stock, thus avoiding the accumulation of polluted run-otT from the site.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Fires involving PCBs",
+   "part": 4
+  },
+  {
+   "id": "F86",
+   "source": "S16",
+   "claim": "With enough burning or external heat, PCBs decompose and emit very toxic fumes.",
+   "quote": "With sufficient burning or external heat, PCBs will decompose, emitting very toxic fumes.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "PCBs exposed to fire or strong heat",
+   "part": 4
+  },
+  {
+   "id": "F87",
+   "source": "S16",
+   "claim": "Fires involving PCBs may form highly toxic polychlorinated dibenzofurans (PCDFs).",
+   "quote": "Fires may lead to the formation of highly toxic polychlorinated dibenzofurans (PCDFs).",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Fires involving PCB-containing equipment",
+   "part": 4
+  },
+  {
+   "id": "F88",
+   "source": "S16",
+   "claim": "Soot from PCB fires or explosions can contain very high PCB levels, with soot concentrations of 8000 mg PCBs per kg having been found.",
+   "quote": "concentrations of 8000 mg PCBs/kg soot have been found.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Soot from fires and/or explosions involving PCBs",
+   "part": 4
+  },
+  {
+   "id": "F89",
+   "source": "S16",
+   "claim": "After a PCB accident, skin contact with soot, and swallowing or breathing soot particles, can cause serious exposure of personnel.",
+   "quote": "skin contamination with soot is possible, and ingestion or inhalation of soot particles may occur and result in serious exposures of personnel.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Emergency situations with PCB soot",
+   "part": 4
+  },
+  {
+   "id": "F90",
+   "source": "S16",
+   "claim": "PCBs have a fairly high flash point of 170-380 °C.",
+   "quote": "and have a fairly high t1ash-point (170-380 °C}",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Commercial PCB mixtures",
+   "part": 4
+  },
+  {
+   "id": "F91",
+   "source": "S16",
+   "claim": "Empty any PCB product remaining in a damaged or leaking container into a clean empty drum, then close the drum tightly and label it suitably.",
+   "quote": "Empty any product remaining in damaged or leaking containers into a clean empty drum, which should then be tightly closed and suitably labelled.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Leaking or damaged PCB containers in store",
+   "part": 2
+  },
+  {
+   "id": "F92",
+   "source": "S16",
+   "claim": "Sweep up PCB spillage with sawdust, sand, or earth, and moisten the material first if it is a powder.",
+   "quote": "Sweep up spillage with sawdust, sand, or earth (moisten for powders), and dispose of safely.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "PCB spillage",
+   "part": 4
+  },
+  {
+   "id": "F93",
+   "source": "S16",
+   "claim": "Store PCB products in well ventilated, locked buildings, out of reach of children and unauthorized personnel, and not near foodstuffs or animal feed.",
+   "quote": "Products should be stored in well ventilated, locked buildings, out of the reach of children and unauthorized personnel. Do not store near foodstuffs or animal feed.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Storage of PCB products",
+   "part": 4
+  },
+  {
+   "id": "F94",
+   "source": "S16",
+   "claim": "Under workplace conditions, skin rash may appear a few hours after acute exposure to PCBs.",
+   "quote": "skin rash may occur a few hours after acute exposure.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Occupational exposure to PCBs",
+   "part": 4
+  },
+  {
+   "id": "F95",
+   "source": "S16",
+   "claim": "Workers regularly exposed to PCBs should have a complete medical history and physical examination every year, with attention to the skin and liver function.",
+   "quote": "A complete medical history and physical examination of workers regularly exposed to PCBs should be made annually.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Workers regularly exposed to PCBs",
+   "part": 4
+  },
+  {
+   "id": "F96",
+   "source": "S16",
+   "claim": "Transformers and large capacitors containing PCBs are considered closed systems.",
+   "quote": "as dielectrics in transformers and large capacitors (considered to be closed systems);",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "PCB use as dielectric in transformers and large capacitors",
+   "part": 4
+  },
+  {
+   "id": "F97",
+   "source": "S17",
+   "claim": "Control chrysotile asbestos exposure to levels generally below 0.5 fibres/ml, which industries with applied control technologies have shown is feasible.",
+   "quote": "Data from industries where control technologies have been applied have demonstrated the feasibility of confrolling exposure to levels generally below 0.5 fibres/ml.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Occupational exposure to chrysotile asbestos, using engineering controls and work practices",
+   "part": 4
+  },
+  {
+   "id": "F98",
+   "source": "S17",
+   "claim": "Use personal protective equipment to further reduce individual asbestos exposure when engineering controls and work practices are insufficient.",
+   "quote": "Personal protective equipment can further reduce individual exposure where engineering controls and work practices prove insufficient.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Occupational exposure to chrysotile asbestos",
+   "part": 4
+  },
+  {
+   "id": "F99",
+   "source": "S17",
+   "claim": "Do not use friable asbestos-containing products, which have high exposure potential.",
+   "quote": "These uses include friable products with high exposure potential.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Products containing chrysotile asbestos; the document says chrysotile use in these circumstances is not recommended",
+   "part": 4
+  },
+  {
+   "id": "F100",
+   "source": "S17",
+   "claim": "Asbestos minerals left in place can deteriorate over time and create exposure.",
+   "quote": "Minerals in place have the potential to deteriorate and create exposues.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Asbestos minerals already in place in buildings",
+   "part": 4
+  },
+  {
+   "id": "F101",
+   "source": "S17",
+   "claim": "People who have been exposed to asbestos can substantially reduce their lung cancer risk by avoiding smoking.",
+   "quote": "Those who have been exposed to asbestos can substantially reduce their lung cancer risk by avoiding smoking.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "People previously exposed to asbestos; smoking and asbestos interact to greatly increase lung cancer risk",
+   "part": 4
+  },
+  {
+   "id": "F901",
+   "source": "S13",
+   "claim": "Before welding or cutting barrels or tanks, clean them thoroughly to remove materials that could cause fire, explosion or toxic release when heated.",
+   "quote": "such as barrels or tanks, have been thoroughly cleaned to remove materials, that when heated, may cause fire, explosion, or release of toxic materials",
+   "context_quote": "",
+   "limits": "containers that are to be welded or cut",
+   "kind": "found by reviewer"
+  },
+  {
+   "id": "F902",
+   "source": "S13",
+   "claim": "Construction rules also allow barrels or tanks to be filled with water instead of cleaning them.",
+   "quote": "Construction regulations also allow barrels or tanks to be filled with water as an alternative to cleaning",
+   "context_quote": "",
+   "limits": "US construction rules, as noted in a laboratory hot work checklist",
+   "kind": "found by reviewer"
   }
  ],
  "parts": [

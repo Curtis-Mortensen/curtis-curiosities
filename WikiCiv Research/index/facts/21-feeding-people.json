@@ -1,6 +1,6 @@
 {
  "question": "What do people need to eat, and which crops feed the most people?",
- "quotes_not_found": 0,
+ "quotes_not_found": 2,
  "rejected_by_checker": [
   {
    "id": "S1/1",
@@ -41,6 +41,14 @@
   {
    "id": "S5/16",
    "why": "Omits that transfusion is restricted to Hb <30 g/l or heart failure where HIV/hepatitis testing is unavailable; this changes safety."
+  },
+  {
+   "id": "S6/7",
+   "why": "Quote says 'not necessarily true' under drying condition; claim drops the hedge and omits the fresh-cassava toxicity warning, overstating safety."
+  },
+  {
+   "id": "S6/11",
+   "why": "Quote calls the soup an 'excellent supplement' traditionally in Africa; claim adds 'best' and complete missing-nutrient coverage."
   }
  ],
  "sources": [
@@ -83,6 +91,14 @@
    "found_through": "hand-picked",
    "licence": "The World Health Organization welcomes requests for permission to reproduce or translate its publications, in part or in full. (Document is a WHO publication, 1999.)",
    "facts_kept": 17
+  },
+  {
+   "id": "S6",
+   "title": "FAO: Roots, tubers, plantains and bananas in human nutrition, chapter 4",
+   "link": "https://www.fao.org/4/t0207e/T0207E04.htm",
+   "found_through": "gap filling",
+   "licence": "not stated",
+   "facts_kept": 9
   }
  ],
  "facts": [
@@ -785,6 +801,123 @@
    "kind": "instructions",
    "limits": "Malnourished children; vitamin mix as listed in Appendix 4",
    "part": 3
+  },
+  {
+   "id": "F71",
+   "source": "S6",
+   "claim": "Rice (paddy) gives about 49 thousand kcal of edible energy and 0.9 kg of edible protein per hectare per day, with a growth duration of 145 days.",
+   "quote": "Rice, paddy | \n 145\n | \n 18\n | \n 49\n | \n 0.9",
+   "context_quote": "TABLE 4.1 - Comparison average energy and protein production of selected food crops In developing countries (per hectare and per day) | Crop | Growth duration (days) | Dry matter (kg/ha/day) | Edible energy ('000 kcal/ha/day) | Edible protein (kg/ha/day) | Production value (US$/ ha/day",
+   "kind": "data",
+   "limits": "Average values for developing countries, per hectare per day",
+   "part": 2
+  },
+  {
+   "id": "F72",
+   "source": "S6",
+   "claim": "Sweet potato gives about 70 thousand kcal of edible energy and 1.0 kg of edible protein per hectare per day, with a growth duration of 180 days.",
+   "quote": "Sweet potato | \n 180\n | \n 22\n | \n 70\n | \n 1.0",
+   "context_quote": "TABLE 4.1 - Comparison average energy and protein production of selected food crops In developing countries (per hectare and per day) | Crop | Growth duration (days) | Dry matter (kg/ha/day) | Edible energy ('000 kcal/ha/day) | Edible protein (kg/ha/day) | Production value (US$/ ha/day",
+   "kind": "data",
+   "limits": "Average values for developing countries, per hectare per day",
+   "part": 2
+  },
+  {
+   "id": "F73",
+   "source": "S6",
+   "claim": "Cassava gives about 27 thousand kcal of edible energy but only 0.1 kg of edible protein per hectare per day, with a growth duration of 272 days.",
+   "quote": "Cassava | \n 272\n | \n 13\n | \n 27\n | \n 0.1",
+   "context_quote": "TABLE 4.1 - Comparison average energy and protein production of selected food crops In developing countries (per hectare and per day) | Crop | Growth duration (days) | Dry matter (kg/ha/day) | Edible energy ('000 kcal/ha/day) | Edible protein (kg/ha/day) | Production value (US$/ ha/day",
+   "kind": "data",
+   "limits": "Average values for developing countries, per hectare per day",
+   "part": 2
+  },
+  {
+   "id": "F74",
+   "source": "S6",
+   "claim": "Groundnut in shell gives about 36 thousand kcal of edible energy and 1.7 kg of edible protein per hectare per day, with a growth duration of 115 days.",
+   "quote": "Groundnut in shell | \n 115\n | \n 8\n | \n 36\n | \n 1.7",
+   "context_quote": "TABLE 4.1 - Comparison average energy and protein production of selected food crops In developing countries (per hectare and per day) | Crop | Growth duration (days) | Dry matter (kg/ha/day) | Edible energy ('000 kcal/ha/day) | Edible protein (kg/ha/day) | Production value (US$/ ha/day",
+   "kind": "data",
+   "limits": "Average values for developing countries, per hectare per day",
+   "part": 2
+  },
+  {
+   "id": "F75",
+   "source": "S6",
+   "claim": "Sweet potato plantation yields usually do not exceed 20 t/ha, although experimental plots have reached up to 85 t/ha.",
+   "quote": "up to 85 t/ha have been recorded on experimental plots,\nthough most plantation yields do not exceed 20 t/ha.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Sweet potato; experimental plots versus plantation yields",
+   "part": 2
+  },
+  {
+   "id": "F76",
+   "source": "S6",
+   "claim": "Tuber energy per gram is about one-third of an equal weight of grain such as rice or wheat, because tubers hold a lot of water.",
+   "quote": "This energy is about one-third of that of an\nequivalent weight of grain, such as rice or wheat, because tubers\nhave a high water content.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Wet basis, root crops compared with grains",
+   "part": 2
+  },
+  {
+   "id": "F77",
+   "source": "S6",
+   "claim": "Composite flours made from root crops and cereals can go into baby food formulas if they are appropriately supplemented.",
+   "quote": "Composite flours prepared from root\ncrops and cereals could be used in baby food formulas, if\nappropriately supplemented.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Baby food formulas with root crop and cereal flours",
+   "part": 4
+  },
+  {
+   "id": "F78",
+   "source": "S6",
+   "claim": "Adding germinated (malted) cereals to cassava flour raises the energy density of the gruel made from it.",
+   "quote": "The addition of germinated (malted)\ncereals to cassava flour increases the energy density of gruels\nprepared from it,",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Cassava flour gruels for infants",
+   "part": 4
+  },
+  {
+   "id": "F79",
+   "source": "S6",
+   "claim": "Do not give fresh cassava products as infant weaning food, because of probable toxicity, low protein and low energy density.",
+   "quote": "the use of fresh cassava products\nas infant weaning foods should be discouraged, because of\nprobable toxicity, low protein content and energy density.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Infant weaning foods; fresh cassava products",
+   "part": 4
+  },
+  {
+   "id": "F901",
+   "source": "S6",
+   "claim": "Potato gives about 54 thousand kcal and 1.5 kg of edible protein per hectare per day over 130 days.",
+   "quote": "Potato | 130 | 18 | 54 | 1.5",
+   "context_quote": "",
+   "limits": "average yields in developing countries, 1981-83; columns are days, dry matter, thousand kcal, kg protein",
+   "kind": "found by reviewer"
+  },
+  {
+   "id": "F902",
+   "source": "S6",
+   "claim": "Wheat gives about 40 thousand kcal and 1.6 kg of edible protein per hectare per day over 115 days.",
+   "quote": "Wheat | 115 | 14 | 40 | 1.6",
+   "context_quote": "",
+   "limits": "average yields in developing countries, 1981-83; columns are days, dry matter, thousand kcal, kg protein",
+   "kind": "found by reviewer"
+  },
+  {
+   "id": "F903",
+   "source": "S6",
+   "claim": "Lentil gives about 23 thousand kcal and 1.6 kg of edible protein per hectare per day over 105 days.",
+   "quote": "Lentil | 105 | 6 | 23 | 1.6",
+   "context_quote": "",
+   "limits": "average yields in developing countries, 1981-83; columns are days, dry matter, thousand kcal, kg protein",
+   "kind": "found by reviewer"
   }
  ],
  "parts": [

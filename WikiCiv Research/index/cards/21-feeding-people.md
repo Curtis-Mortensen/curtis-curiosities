@@ -1,9 +1,11 @@
 # What do people need to eat, and which crops feed the most people?
 
-> Written by a small AI model from 5 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. That does not prove the source is right or that a method works. Have an expert check anything dangerous.
+> Written by a small AI model from 6 sources. Every quote was found word for word in its source,
+> and a second model checked each line against its quotes. A larger AI model then read the whole card and corrected it.
+> No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
 ## Short answer
+- **Best food per hectare among these seven crops:** sweet potato (about 70 thousand kcal per hectare per day), potato (54) and paddy rice (49) beat wheat (40) and cassava (27). Groundnut in shell, wheat, lentil and potato give the most protein among them [F72, F901, F71, F902, F73, F74, F903].
 
 - Fats and oils should supply about 20% of energy (minimum 15%, maximum 30%) [F1].
 - Protein: about 45–72 g per person per day, which is 9–14% of energy [F2].
@@ -29,6 +31,18 @@
 | Niacin, reference woman at 2300 kcal | About 15.2 niacin equivalents | F30 |
 
 ## Food energy per hectare of potatoes, maize, wheat, rice, beans
+
+Average yields in developing countries, 1981–83, per hectare per day of growth. Your own yields may rank differently:
+
+| Crop | Growing days | Food energy (thousand kcal) | Protein (kg) | Facts |
+|---|---|---|---|---|
+| Sweet potato | 180 | 70 | 1.0 | [F72] |
+| Potato | 130 | 54 | 1.5 | [F901] |
+| Rice (paddy) | 145 | 49 | 0.9 | [F71] |
+| Wheat | 115 | 40 | 1.6 | [F902] |
+| Groundnut in shell | 115 | 36 | 1.7 | [F74] |
+| Cassava | 272 | 27 | 0.1 | [F73] |
+| Lentil | 105 | 23 | 1.6 | [F903] |
 
 Nutrient content per food, for choosing crops:
 
@@ -89,13 +103,16 @@ Nutrient content per food, for choosing crops:
 
 1. Feed F-75 every 2–3 hours, day and night, at first, then every 4 hours as the child takes more [F11, F55].
 2. Give 80–100 kcal per kg per day [F59]. Keep the volume at 130 ml/kg per day, spread across six 4-hourly feeds [F60].
-3. If the child is conscious or can be roused and can drink, give 50 ml of 10% glucose or sucrose, or F-75, whichever is fastest [F54].
+3. For low blood sugar in a severely malnourished child: if the child is conscious or can be roused and can drink, give 50 ml of 10% glucose or sucrose, or F-75 diet by mouth, whichever is available most quickly [F54].
 4. If rectal temperature is below 35.5 °C or underarm below 35.0 °C, warm the child. Do not use fluorescent lamps or hot-water bottles [F56, F57].
 5. Feed with a cup and spoon, or a dropper or syringe for very weak children. Never use a feeding bottle [F62].
 6. If severely dehydrated, give 15 ml/kg of IV fluid over 1 hour, if a listed IV fluid is available, and watch for overhydration [F58].
 7. Give folic acid 5 mg orally on day 1, then 1 mg daily [F67].
 8. Do not use diuretics for oedema [F68].
 
+F-75 volumes to reach 100 kcal per kg per day:
+
+| Child's weight | Every 2 hours | Every 3 hours | Every 4 hours | Facts |
 |---|---|---|---|---|
 | 5.0 kg | 55 ml per feed | 80 ml per feed | 110 ml per feed | F13 |
 | 7.0 kg | 75 ml per feed | Not given | Not given | F61 |
@@ -116,8 +133,7 @@ Nutrient content per food, for choosing crops:
 
 ## Still unknown
 
-- Which crops feed the most people.
-- Energy per hectare for potatoes, maize, wheat, rice and beans.
+- Energy per hectare for maize and beans.
 - Nutrient content of maize and wheat.
 - Vitamin A dose for children, and goitre-specific guidance.
 
@@ -130,6 +146,7 @@ Nutrient content per food, for choosing crops:
 | S3 | [Pellagra and its prevention and control in major emergencies](https://iris.who.int/handle/10665/66704) | The document states it may be freely reviewed, abstracted, quoted, reproduced or translated, in part or in whole, but no |
 | S4 | [Thiamine deficiency and its prevention and control in major emergencies](https://iris.who.int/handle/10665/66139) | WHO copyright notice: "all rights are reserved by the Organization. The document may, however, be freely reviewed, abstr |
 | S5 | [Management of severe malnutrition : a manual for physicians and other senior health workers](https://iris.who.int/handle/10665/41999) | The World Health Organization welcomes requests for permission to reproduce or translate its publications, in part or in |
+| S6 | [FAO: Roots, tubers, plantains and bananas in human nutrition, chapter 4](https://www.fao.org/4/t0207e/T0207E04.htm) | not stated |
 
 ## Quotes behind each fact
 
@@ -199,4 +216,11 @@ Nutrient content per food, for choosing crops:
 - **F67** (S5): "All malnourished children should receive 5 mg of folic acid orally on day 1 and then 1 mg orally per day thereafter."
 - **F68** (S5): "Diuretics should never be used to reduce oedema in malnourished children."
 - **F69** (S5): "Adults with a BMI below 16.0 or with oedematous malnutrition should be admitted to hospital."
+- **F71** (S6): "Rice, paddy | 145 | 18 | 49 | 0.9"
+- **F72** (S6): "Sweet potato | 180 | 22 | 70 | 1.0"
+- **F73** (S6): "Cassava | 272 | 13 | 27 | 0.1"
+- **F74** (S6): "Groundnut in shell | 115 | 8 | 36 | 1.7"
+- **F901** (S6): "Potato | 130 | 18 | 54 | 1.5"
+- **F902** (S6): "Wheat | 115 | 14 | 40 | 1.6"
+- **F903** (S6): "Lentil | 105 | 6 | 23 | 1.6"
 

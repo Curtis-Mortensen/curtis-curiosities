@@ -39,3 +39,5 @@ https://www.cdc.gov/niosh/idlh/7440439.html,HTTP Error 403: Forbidden
 https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=1232,<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
 https://fao.org/docrep/008/y7223e/y7223e0a.htm,<urlopen error [Errno -2] Name or service not known>
 https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10104438/fullTextXML,HTTP Error 500: 
+https://semspub.epa.gov/work/02/113606.pdf,<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
+https://response.epa.gov/_healthsafetymanual/29-Welding.ppt,<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>

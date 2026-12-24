@@ -1,11 +1,12 @@
 # How is grain and other food stored safely through the year?
 
-> Written by a small AI model from 6 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. That does not prove the source is right or that a method works. Have an expert check anything dangerous.
+> Written by a small AI model from 8 sources. Every quote was found word for word in its source,
+> and a second model checked each line against its quotes. A larger AI model then read the whole card and corrected it.
+> No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
 ## Short answer
 
-- Dry grain to about 6 to 15 percent moisture, depending on grain type. For paddy, dry to 14 percent or less (wet basis), or below 12 percent for storage over six months. [F25, F32, F33]
+- Dry maize, wheat, sorghum, millet and rice to 13% moisture, paddy to 14%, beans and cowpeas to 15%, and groundnuts to 7% [F60, F61, F62, F63]. For paddy stored over six months, go below 12% [F33].
 - Test dryness by shaking a grain sample with dry salt in a clean, dry glass jar for several minutes. A clear jar means the grain is dry enough; salt sticking to the sides means it is too moist. [F26, F27]
 - Keep store air below 65 percent relative humidity. Above that, mould and storage insects can develop. [F28]
 - Close all holes in the store and use containers with no large or small openings. [F24, F40]
@@ -26,7 +27,9 @@
 
 | Grain | Target or limit | Fact |
 |---|---|---|
-| Grain in general | About 6 to 15% moisture, depending on grain type | [F25] |
+| Maize, wheat, sorghum, millet, rice | 13% | [F60, F61, F62, F63] |
+| Beans, cowpeas | 15% | [F60] |
+| Groundnuts | 7% | [F61] |
 | Paddy (rice) | 14% or less, wet basis; less fungal infestation and germination kept | [F32, F34] |
 | Paddy, storage over 6 months | Below 12% moisture | [F33] |
 | Newly harvested paddy | Dry within 24 hours; hold at 18% or less for up to 2 weeks if drying capacity is limited | [F35] |
@@ -96,6 +99,13 @@ Drying:
 - Kill insects in sun-dried food by heating it at 150°F for 30 minutes in the oven, or keep packaged dried food in a home freezer for 48 hours. [F4, F5]
 - Pack dried food as tightly as possible, without crushing, into clean, dry, insect-proof containers such as glass jars or heavy plastic bags. [F6]
 
+Fish:
+
+1. Dry small fish whole. Split medium and large fish lengthwise [F70].
+2. Add salt to sea-water until the fish start to float. Leave the cleaned fish in it for 2 to 6 hours, longer for longer storage [F71].
+3. Dry in a sunny, windy place on wire mesh or hung up, for 3 to 5 days [F73].
+4. Store in clean, dry plastic containers or tightly wrapped dry banana leaves [F75].
+
 Pickling:
 
 - Use cider or white distilled vinegar of 4 to 6% acidity for pickles. [F16]
@@ -108,9 +118,8 @@ Fermenting:
 
 ## Still unknown
 
-- Safe storage moisture levels for maize, wheat, sorghum and other grains beyond the ranges above.
 - How to recognise ergot on millet heads, or test for it without a kit.
-- How to preserve meat or fish by salting, including salt amounts and timing.
+- How to preserve meat by salting.
 - Where to obtain aflatoxin field test kits and how to use them.
 
 ## Sources
@@ -123,6 +132,8 @@ Fermenting:
 | S5 | [Appropriate Seed and Grain Storage Systems for Small-scale Farmers: Key Practices for DRR Implementers (FAO)](https://openknowledge.fao.org/server/api/core/bitstreams/a0b28a0c-0d9b-431f-9716-c9d78ee9ebfd/content) | © FAO, 2014. FAO encourages the use, reproduction and dissemination of material in this information product. Except wher |
 | S6 | [RICE Post-harvest Operations, Post-harvest Compendium (FAO)](https://www.fao.org/fileadmin/user_upload/inpho/docs/Post_Harvest_Compendium_-_RICE.pdf) | not stated |
 | S7 | [MILLET Post-harvest Operations, Post-harvest Compendium (FAO)](https://www.fao.org/fileadmin/user_upload/inpho/docs/Post_Harvest_Compendium_-_MILLET.pdf) | not stated |
+| S8 | [FAO: Manual of the prevention of post-harvest grain losses, the fundamentals of storage](https://www.fao.org/4/x5065e/x5065e04.htm) | not stated |
+| S9 | [FAO: Fish leaflet, preserving by salting and drying](https://openknowledge.fao.org/server/api/core/bitstreams/ab807772-086a-448c-bde4-efdd671aaa12/content/x5425e0h.htm) | not stated |
 
 ## Quotes behind each fact
 
@@ -144,7 +155,6 @@ Fermenting:
 - **F16** (S1): "Use cider or white distilled vinegar of 4% to 6% acidity (40 to 60 grain)."
 - **F23** (S2): "No, oven canning is dangerous. Jars may explode."
 - **F24** (S3): "Close all holes in doors, roof, etc. where pests can enter."
-- **F25** (S5): "The moisture content of dry grain ranges from 6 to 15 percent depending on the type of grain."
 - **F26** (S5): "Another simple method is to shake a sample of grain with dry salt in a clean dry glass jar for several minutes."
 - **F27** (S5): "If the jar surface is clear of salt, it means the grain is dry enough to be put in storage."
 - **F28** (S5): "If the relative humidity exceeds 65 percent, mould and storage insects can develop and stored grain and seed are susceptible to deterioration."
@@ -178,4 +188,12 @@ Fermenting:
 - **F57** (S7): "It is prepared by soaking whole grain in water at room temperature for two or three days, and the steeped grain is washed and crushed in a slurry of water and sieved through a thin cloth to remove bran."
 - **F58** (S7): "Injera preparation starts by fermenting the flour for about 48 hours."
 - **F59** (S7): "the flour is soured and fermented for at least 18 hours before cooking, resulting in a fermented porridge"
+- **F60** (S8): "maize | 13% | cowpeas, beans | 15%"
+- **F61** (S8): "wheat | 13% | groundnuts | 7% | millet | 13%"
+- **F62** (S8): "cocoa | 7% | sorghum | 13% | copra | 7%"
+- **F63** (S8): "paddy | 14% | palm kernels | 5% | rice | 13% | coffee | 13%"
+- **F70** (S9): "Small fish can be left whole. Medium-sized or large fish should be split in half length-wise through the stomach and head."
+- **F71** (S9): "Fill a basin with sea-water and then add more salt until the fish start to float in the water. Leave the cleaned fish in the salt water for 2 - 6 hours, depending how long you want to store them."
+- **F73** (S9): "The fish should be put out to dry in a sunny, windy spot. Either lay them on a wire mesh or hang them up. Drying will take 3 - 5 days."
+- **F75** (S9): "After drying, store in clean, dry plastic containers or tightly-wrapped dry banana leaves till required."
 

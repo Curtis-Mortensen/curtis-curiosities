@@ -1,14 +1,15 @@
 # How do I test soil pH, salt and potassium by hand?
 
-> Written by a small AI model from 12 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. That does not prove the source is right or that a method works. Have an expert check anything dangerous.
+> Written by a small AI model from 13 sources. Every quote was found word for word in its source,
+> and a second model checked each line against its quotes. A larger AI model then read the whole card and corrected it.
+> No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
 ## Short answer
 
 - **Soil pH, quick strip method:** Use 2–3 teaspoons of soil in about 500 mL of water. Shake for 3–5 minutes, let it settle, dip indicator paper into the liquid, and compare its colour with the chart. The result is approximate [F31, F7]. **Kit-stick alternative:** Mix 1 part soil with 2 parts water, stir for 30 minutes, settle for 2 hours, dip a stick for a few seconds, and read the pH scale [F23, F24, F25].
 - **Reading pH:** Below 7 is acidic and above 7 is alkaline [F1]. Most crops grow well at pH 5.5–6.5 [F18].
 - **Salt, with an EC meter:** Mix soil and water at a 1:1 mass-to-volume ratio, for example 50 g soil with 50 mL water. Let it settle for about 20 minutes, then read the EC of the clear liquid above the sediment [F52, F53, F54]. This needs an EC meter calibrated with a standard salt solution, and it cannot be carried out in the field [F60]. **Without a meter:** patchy crop growth, bare soil, salt crystals, or light grey or white soil surface may suggest salinity, but this is not very accurate and may be too late when visible [F37].
-- **Potassium:** This document gives no hand test for potassium; it refers to a separate soil testing kit for NPK methods. Available K is extracted with neutral 1 M ammonium acetate and measured on a flame photometer [F38, F97].
+- **Potassium:** No hand test was found in these sources. The laboratory way extracts it with neutral 1 M ammonium acetate and reads it on a flame photometer [F38, F97]. In cereals, brown dead edges on older leaves and a wilted plant point to a shortage [F116].
 - **Lime:** About 10 bags per acre raise pH by one unit [F26]. A buffer at pH 6.0 needs 11.42 t/ha of CaCO3 to reach pH 6.4 [F99].
 
 ## Dangers
@@ -52,6 +53,7 @@ At soil pH 5.0, top 15 cm:
 
 Buffer-test results (rates are not converted between units):
 
+| Test | Lime as CaCO3 (tonnes per hectare) | Facts |
 |---|---|---|
 | Shoemaker, buffer pH 6.0, target pH 6.4 | 11.42 | [F99] |
 | Shoemaker, buffer pH 6.0, target pH 6.8 | 13.12 | [F99] |
@@ -63,6 +65,18 @@ Buffer-test results (rates are not converted between units):
 - For onions, apply lime one month before planting if pH is below the minimum [F138].
 
 ## Telling soil type and drainage by hand
+
+**Ball and ribbon test:**
+
+1. Wet a handful (about 25 g) and knead it until it moulds. Add dry soil if too wet, or water if too dry [F157].
+2. Roll a ball about 3 cm across [F158]. Then squeeze it between thumb and finger to try to form a ribbon [F160].
+
+| What happens | Soil | Facts |
+|---|---|---|
+| Will not form a ball | Sandy | [F159] |
+| Forms a ball but no ribbon | Loamy sand | [F160] |
+| Ribbon breaks at 2.5 cm or less | Loam | [F161] |
+| Ribbon grows longer than 5 cm | Clayey | [F162] |
 
 Texture depends on the proportions of sand, silt and clay [F121]. Particle size classes:
 
@@ -82,7 +96,7 @@ Texture depends on the proportions of sand, silt and clay [F121]. Particle size 
 ## Still unknown
 
 - The size of a "bag" in the ten-bags-per-acre lime rate [F26].
-- A hand method for potassium, or a feel test for texture [F38, F121].
+- A hand method for potassium.
 - Lime rates for soils other than those at pH 5.0 and for other buffer conditions [F134, F98].
 - The salinity threshold for your crop. The only threshold given is for root-zone ECe [F61].
 
@@ -102,6 +116,7 @@ Texture depends on the proportions of sand, silt and clay [F121]. Particle size 
 | S14 | [Irrigation Manual Module 3: Agronomic Aspects of Irrigated Crop Production (crop visual indicators table)](https://openknowledge.fao.org/server/api/core/bitstreams/614dd18f-5d69-42cc-9e02-2894497c7ca2/content) | not stated |
 | S15 | [FAO home-garden nutrient deficiency table (x3996e, chapter 19)](https://www.fao.org/4/x3996e/x3996e19.htm) | not stated |
 | S16 | [Soil and plant testing and analysis as a basis of fertilizer recommendations (FAO Soils Bulletin 38/2)](https://www.fao.org/4/ar118e/ar118e.pdf) | not stated |
+| S17 | [FAO Global Soil Doctors: Texture by ribbon](https://www.fao.org/fileadmin/user_upload/GSP/GSDP/Field_exercises/New_format_EN/P01b-Texture-Ribbon-EN.pdf) | not stated |
 
 ## Quotes behind each fact
 
@@ -162,6 +177,12 @@ Texture depends on the proportions of sand, silt and clay [F121]. Particle size 
 - **F153** (S16): "and 12 milligrams Mg are equivalent with 39 milligrams K."
 - **F154** (S16): "sampling may be done at the time at which the symptoms are observed."
 - **F156** (S16): "Sandy : Good : Flat . ' Loamy : Medium : Sloping Clayey : Poor : Rolling"
+- **F157** (S17): "Take a handful of soil, around 25 grams, wet the soil and start mixing until the soil feels moldable. If too wet, add some dry soil and if too dry, add some more water."
+- **F158** (S17): "Form a ball of about 3 cm in diameter."
+- **F159** (S17): "Can the soil form a ball? If not, then the texture is Sandy (Coarse textured)."
+- **F160** (S17): "Can the soil form a ribbon? If not, then the texture is Loamy sand (Coarse textured)"
+- **F161** (S17): "If the ribbon breaks at 2.5 cm or below, the soil is a type of loam (L)."
+- **F162** (S17): "If it reaches over 5 cm ,then it is a type of clayey soil (C)."
 
 ## Worth reading next
 

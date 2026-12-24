@@ -1,6 +1,6 @@
 {
  "question": "Which essential medicines can be made or preserved locally?",
- "quotes_not_found": 55,
+ "quotes_not_found": 61,
  "rejected_by_checker": [
   {
    "id": "F2",
@@ -183,6 +183,22 @@
    "found_through": "web search",
    "licence": "Copyright World Health Orgaization, 2013. Licence: CC BY-NC-SA 3.0 IGO",
    "facts_kept": 6
+  },
+  {
+   "id": "S17",
+   "title": "The treatment of diarrhoea : a manual for physicians and other senior health workers",
+   "link": "https://iris.who.int/handle/10665/43209",
+   "found_through": "gap filling",
+   "licence": "not stated",
+   "facts_kept": 11
+  },
+  {
+   "id": "S18",
+   "title": "WHO: Guide to Local Production: WHO-recommended Handrub Formulations",
+   "link": "https://www.who.int/docs/default-source/documents/guidelines/guide-to-local-production.pdf",
+   "found_through": "gap filling",
+   "licence": "not stated",
+   "facts_kept": 2
   }
  ],
  "facts": [
@@ -1389,6 +1405,181 @@
    "kind": "hazard",
    "limits": "Potential barriers noted in the document's lessons learnt; not yet investigated",
    "part": 2
+  },
+  {
+   "id": "F134",
+   "source": "S17",
+   "claim": "A home-made diarrhoea drink is 3 g/l of table salt (one level teaspoonful) and 18 g/l of common sugar (sucrose), which is effective but is not generally recommended because the recipe is often forgotten and too little may be given.",
+   "quote": "A home-made solution containing 3g/l of table salt (one level teaspoonful) and 18g/l of common sugar (sucrose) is effective but is not generally recommended",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Home-made fluid for treating diarrhoea; the document does not state a volume or time limit for it",
+   "part": 1
+  },
+  {
+   "id": "F135",
+   "source": "S17",
+   "claim": "A salted drink or soup can be made for a child with diarrhoea by adding about 3 g of salt per litre to an unsalted drink or soup.",
+   "quote": "add salt (about 3g/l) to an unsalted drink or soup during diarrhoea is also possible",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Mothers who need teaching; requires a sustained educational effort",
+   "part": 1
+  },
+  {
+   "id": "F136",
+   "source": "S17",
+   "claim": "Avoid sugar-sweetened drinks during diarrhoea, such as commercial carbonated beverages, commercial fruit juices and sweetened tea, because they can cause osmotic diarrhoea and hypernatraemia.",
+   "quote": "Especially important are drinks sweetened with sugar, which can cause osmotic diarrhoea and hypernatraemia.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Fluids given during diarrhoea in children and adults",
+   "part": 1
+  },
+  {
+   "id": "F137",
+   "source": "S17",
+   "claim": "Give as much fluid as the child or adult wants until the diarrhoea stops.",
+   "quote": "The general rule is: give as much fluid as the child or adult wants until diarrhoea stops.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Fluid replacement during diarrhoea",
+   "part": 1
+  },
+  {
+   "id": "F138",
+   "source": "S17",
+   "claim": "After each loose stool, give a child under 2 years of age 50-100 ml (a quarter to half a large cup) of fluid.",
+   "quote": "children under 2 years of age: 50-100 ml (a quarter to half a large cup) of fluid;",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Children under 2 years old, per loose stool",
+   "part": 1
+  },
+  {
+   "id": "F139",
+   "source": "S17",
+   "claim": "After each loose stool, give a child aged 2 up to 10 years 100-200 ml (a half to one large cup) of fluid.",
+   "quote": "children aged 2 up to 10 years: 100-200 ml (a half to one large cup);",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Children aged 2 up to 10 years, per loose stool",
+   "part": 1
+  },
+  {
+   "id": "F140",
+   "source": "S17",
+   "claim": "Give the child supplemental zinc of 10-20 mg every day for 10 to 14 days.",
+   "quote": "Rule 2: Give supplemental zinc (10 - 20 mg) to the child, every day for 10 to 14 days",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Children with diarrhoea; syrup or dispersible tablets, whichever is available and affordable",
+   "part": 1
+  },
+  {
+   "id": "F141",
+   "source": "S17",
+   "claim": "Start zinc as soon as diarrhoea starts, because this shortens and lessens the episode and lowers the risk of dehydration.",
+   "quote": "By giving zinc as soon as diarrhoea starts, the duration and severity of the episode as well as the risk of dehydration will be",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Children with diarrhoea",
+   "part": 1
+  },
+  {
+   "id": "F142",
+   "source": "S17",
+   "claim": "Continuing zinc for 10 to 14 days reduces the risk of new diarrhoea episodes in the following 2 to 3 months.",
+   "quote": "By continuing zinc supplementation for 10 to 14 days, the zinc lost during diarrhoea is fully replaced and",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Children after a diarrhoea episode",
+   "part": 1
+  },
+  {
+   "id": "F143",
+   "source": "S17",
+   "claim": "Never withhold food from a child with diarrhoea, and do not dilute the child's usual foods.",
+   "quote": "Food should never be withheld and the child's usual foods should not be diluted.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Children with diarrhoea",
+   "part": 1
+  },
+  {
+   "id": "F144",
+   "source": "S17",
+   "claim": "Breastfeeding should always be continued during diarrhoea.",
+   "quote": "Food should never be withheld and the child's usual foods should not be diluted. Breastfeeding should always be continued.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Breastfed children with diarrhoea",
+   "part": 1
+  },
+  {
+   "id": "F145",
+   "source": "S18",
+   "claim": "For a 10-litre batch of Formulation 1, add 417 ml of hydrogen peroxide 3% and 145 ml of glycerol 98%.",
+   "quote": "Hydrogen peroxide 3%: 417 ml",
+   "context_quote": "Recommended amounts of products: FORMULATION 1 FORMULATION 2",
+   "kind": "data",
+   "limits": "10-litre preparation of WHO Formulation 1",
+   "part": 2
+  },
+  {
+   "id": "F146",
+   "source": "S18",
+   "claim": "For a 10-litre batch of Formulation 2, pour in 7515 ml of isopropyl alcohol 99.8%.",
+   "quote": "Isopropyl alcohol 99.8%: 7515 ml",
+   "context_quote": "Recommended amounts of products: FORMULATION 1 FORMULATION 2",
+   "kind": "data",
+   "limits": "10-litre preparation of WHO Formulation 2",
+   "part": 2
+  },
+  {
+   "id": "F901",
+   "source": "S18",
+   "claim": "For 10 litres of Formulation 2, use 7515 ml isopropyl alcohol 99.8%, 417 ml hydrogen peroxide 3% and 145 ml glycerol 98%.",
+   "quote": "7515 ml • Hydrogen peroxide 3%: 417 ml • Hydrogen peroxide 3%: 417 ml • Glycerol 98%: 145 ml • Glycerol 98%: 145 ml",
+   "context_quote": "",
+   "limits": "10-litre batch",
+   "kind": "found by reviewer"
+  },
+  {
+   "id": "F902",
+   "source": "S18",
+   "claim": "Top up to the 10-litre mark with sterile distilled or cold boiled water.",
+   "quote": "topped up to the 10-litre mark with sterile distilled or cold boiled water",
+   "context_quote": "",
+   "limits": "10-litre batch of either formulation",
+   "kind": "found by reviewer"
+  },
+  {
+   "id": "F903",
+   "source": "S18",
+   "claim": "Keep the filled bottles in quarantine for 72 hours before use, so spores can be destroyed.",
+   "quote": "in quarantine for 72 hours before use",
+   "context_quote": "",
+   "limits": "both formulations",
+   "kind": "found by reviewer"
+  },
+  {
+   "id": "F904",
+   "source": "S18",
+   "claim": "Ethanol 80% and isopropyl alcohol 75% have flash points of 17.5 C and 19 C, so they can catch fire at room temperature.",
+   "quote": "The flash points of ethanol 80% (v/v) and isopropyl alcohol 75% (v/v) are 17.5°C and 19°C",
+   "context_quote": "",
+   "limits": "finished hand rub",
+   "kind": "found by reviewer"
+  },
+  {
+   "id": "F905",
+   "source": "S18",
+   "claim": "Open flames and smoking must be strictly prohibited where hand rub is made and stored.",
+   "quote": "Open flames and smoking must be strictly prohibited",
+   "context_quote": "",
+   "limits": "production and storage areas",
+   "kind": "found by reviewer"
   }
  ],
  "parts": [

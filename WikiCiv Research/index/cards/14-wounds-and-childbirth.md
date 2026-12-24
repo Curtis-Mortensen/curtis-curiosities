@@ -1,13 +1,14 @@
 # How are wounds and births kept free of infection with basic supplies?
 
-> Written by a small AI model from 5 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. That does not prove the source is right or that a method works. Have an expert check anything dangerous.
+> Written by a small AI model from 7 sources. Every quote was found word for word in its source,
+> and a second model checked each line against its quotes. A larger AI model then read the whole card and corrected it.
+> No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
 ## Short answer
 
 - Wash hands and forearms with soap for at least 10 seconds per hand, rinse with clean water, and dry with a clean one-use towel [F49].
 - Deliver cleanly: clean hands (sterile gloves in health facilities), clean perineum, clean delivery surface, and nothing unclean introduced into the vagina [F34].
-- Autoclave instruments at 121°C–132°C for 20 minutes, or 30 minutes for wrapped packs, after cleaning them first [F19]. Where no autoclave or steam sterilizer exists, boil heat-resistant items for 20 minutes to kill VHF viruses [F45].
+- Autoclave instruments at 121°C–132°C for 20 minutes, or 30 minutes for wrapped packs, after cleaning them first [F19]. With no autoclave or steam sterilizer, boil heat-resistant items for 20 minutes to kill VHF viruses such as Ebola [F45]. Boiling is not reliable sterilization [F20].
 - Give a uterotonic within one minute after birth. When no second baby is present, give oxytocin 10 units IM immediately after birth [F11, F12].
 - Evaluate any temperature of 38°C or more after surgery [F14]. Watch for sepsis for up to ten days after delivery [F27].
 
@@ -19,6 +20,16 @@
 - Boiling is unreliable as routine hospital sterilization [F20].
 
 ## Cleaning and dressing a wound, and when not to close it
+
+**Dirty wound, first treatment:**
+
+1. Scrub the skin around it with soap. Flush the wound with saline. Put antiseptic on the skin, not inside the wound [F66].
+2. Cut away dead tissue. It does not bleed when cut, and dead muscle is dark, soft and does not contract when pinched [F67]. Remove only a very thin margin of skin [F68].
+3. Repeat the cutting and flushing until the wound is completely clean [F69].
+4. Leave it open, pack it lightly with damp saline gauze and cover with a dry dressing. Change daily, or sooner if the outer dressing gets damp [F70].
+5. A clean-contaminated wound: irrigate it, pack it open with damp saline gauze, then close it with sutures at 2 days (delayed primary closure) [F65].
+
+**Later care:**
 
 1. If a dressing comes loose, reinforce it with more tape instead of removing it [F1].
 2. Do not touch an open wound directly with bare, unsterilized hands [F51].
@@ -65,7 +76,7 @@ When not to close:
 | Autoclave, district hospital | 121°C–132°C for 20 min; 30 min for wrapped packs; clean instruments first | [F19] |
 | Autoclave, district hospital (alternate specification) | Steam at 100.0 kPa above atmospheric, 120°C for 15 min; 30 min for packs; use indicators every time | [F57] |
 | Pack check after autoclaving | No wet spots on the outside; retained moisture must not raise weight by more than 3% | [F58] |
-| Boiling, no autoclave or steam sterilizer (VHF) | 20 min for heat-resistant items | [F45] |
+| Boiling, no autoclave or steam sterilizer (to kill viral haemorrhagic fever viruses, such as Ebola) | 20 min for heat-resistant items | [F45] |
 | Boiling, routine hospital practice | Unreliable; do not use as routine | [F20, F59] |
 | Chlorhexidine soak, autoclave failed | Towels and drapes 1 h in aqueous chlorhexidine, wrung out, laid moist on skin | [F21, F55] |
 | Gauze packs and swabs, normal sterilization failed | Rinse in 1:1000 diluted chlorhexidine | [F56] |
@@ -88,12 +99,14 @@ Other points:
 - Urinary sepsis with urethral obstruction: fever, dehydration and tachycardia [F28].
 - Dangerous newborn signs: temperature instability, poor feeding, hypotonia or irritability, weight loss, vomiting or diarrhoea, apnoeic spells, fast breathing over 60/min, and nasal flaring or chest indrawing [F39].
 - Newborn with suspected sepsis: start antibiotics immediately, without waiting for culture results [F40].
-- Tetanus: always give tetanus toxoid for facial wounds [F62].
+- Tetanus first signs: stiffness and pain in the jaw (lockjaw), neck, shoulders or belly [F78]. Touch, loud noise and bright light set off spasms [F79]. It usually starts 3 to 21 days after the wound, about 7 on average [F76]. Even trivial wounds have caused it [F90].
+- Tetanus care: Clean the wound [F81]. If available, give tetanus immunoglobulin 500 units and tetanus vaccine at a separate site [F82, F83], and metronidazole 500 mg every six hours for adults [F84].
+- Always give tetanus toxoid for facial wounds [F62].
 
 ## Still unknown
 
 - Dry-heat sterilization method and timing.
-- Signs of tetanus, and treatment beyond toxoid for facial wounds.
+- Tetanus spasm drugs and breathing support, which need trained staff.
 - Antibiotic choice and dose for sepsis in mothers and adults.
 - Chlorine strength for disinfecting linen.
 
@@ -106,6 +119,8 @@ Other points:
 | S3 | [Essential newborn care and breastfeeding : training modules](https://iris.who.int/handle/10665/107481) | not stated |
 | S4 | [Infection control for viral haemorrhagic fevers in the African health care setting](https://iris.who.int/handle/10665/65012) | The material in this manual is in the public domain. It may be used and reprinted without permission. The source should  |
 | S5 | [General surgery at the district hospital](https://iris.who.int/handle/10665/38534) | © World Health Organization 1988. Reproduction or translation in part or in toto requires application to the WHO Office  |
+| S6 | [Surgical care at the district hospital](https://iris.who.int/handle/10665/42564) | not stated |
+| S7 | [Current recommendations for treatment of tetanus during humanitarian emergencies: WHO technical note, January 2010](https://iris.who.int/handle/10665/70219) | not stated |
 
 ## Quotes behind each fact
 
@@ -162,4 +177,18 @@ Other points:
 - **F60** (S5): "If you are using formaldehyde, carefully clean the equipment and then expose it to vapour from paraformaldehyde tablets in a closed container for 48 hours."
 - **F61** (S5): "In an emergency, instruments may be sterilized by immersion in 70% ethanol for 1 hour."
 - **F62** (S5): "Always administer tetanus toxoid. Cellulitis, a potentially serious complication,"
+- **F65** (S6): "Irrigate clean contaminated wounds; then pack them open with damp saline gauze. Close the wounds with sutures at 2 days."
+- **F66** (S6): "After scrubbing the skin with soap and irrigating the wound with saline, prep the skin with antiseptic. Do not use antiseptics within the wound."
+- **F67** (S6): "Dead or devitalized muscle is dark in colour, soft, easily damaged and does not contract when pinched."
+- **F68** (S6): "During debridement, excise only a very thin margin of skin from the wound edge (Figure 5.1)."
+- **F69** (S6): "Continue the cycle of surgical debridement and saline irrigation until the wound is completely clean."
+- **F70** (S6): "Leave the wound open after debridement to allow healing by secondary intention. Pack it lightly with damp saline gauze and cover the packed wound with a dry dressing. Change the packing and dressing daily or more often if the outer dressing becomes damp with blood or other body fluids."
+- **F76** (S7): "The incubation period of tetanus is usually between three and 21 days (median 7 days)."
+- **F78** (S7): "stiffness and pain often begin in the jaw muscles (trismus or “lock jaw”)"
+- **F79** (S7): "Early in the disease course, spasms are triggered by sensory stimuli such as touch, loud noises and bright lights."
+- **F81** (S7): "All wounds should be cleaned and debrided as indicated."
+- **F82** (S7): "administer human TIG 500 units by intramuscular injection or intravenously (depending on the available preparation) as soon as possible"
+- **F83** (S7): "age-appropriate TT-containing vaccine, 0.5 cc by intramuscular injection at a separate site."
+- **F84** (S7): "metronidazole is preferred (500 mg every six hours intravenously or by mouth)"
+- **F90** (S7): "Cases have resulted from wounds that were considered too trivial to warrant medical attention."
 

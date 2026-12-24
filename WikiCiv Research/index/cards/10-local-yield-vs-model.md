@@ -1,7 +1,8 @@
 # How do I check New Zealand-style local yields against a model?
 
 > Written by a small AI model from 8 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. That does not prove the source is right or that a method works. Have an expert check anything dangerous.
+> and a second model checked each line against its quotes. A larger AI model then read the whole card and corrected it.
+> No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
 ## Short answer
 
@@ -11,6 +12,9 @@
 - Validate on data not used for calibration. Local land races are likely to have a lower HIo than default crop-file values. [F44, F4]
 
 ## Dangers
+
+**Our own test for New Zealand.** A free crop model (WOFOST) was run with weather records for 19 irrigated wheat trials and compared with the real harvests. The trials averaged 12.5 t/ha. The model missed by about 2.6 t/ha (21%). Simply guessing the average of the other trials missed by only 1.9 t/ha (15%). The model was not tuned for New Zealand, and this covers three seasons of one crop. Until it is tuned, trust local trial records over the model. Numbers: [nz-model-test.csv](../nz-model-test.csv).
+
 
 - A 4 km grid may miss fine-scale soil and management variability, which limits field-scale checks. [F18, F73]
 - Regional empirical or statistical models are scale-dependent and cannot reliably predict sub-regional responses. [F43]

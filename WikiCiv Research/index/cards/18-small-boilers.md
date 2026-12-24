@@ -1,9 +1,11 @@
 # How do we keep a low-pressure boiler from killing someone?
 
-> Written by a small AI model from 7 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. That does not prove the source is right or that a method works. Have an expert check anything dangerous.
+> Written by a small AI model from 8 sources. Every quote was found word for word in its source,
+> and a second model checked each line against its quotes. A larger AI model then read the whole card and corrected it.
+> No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
 ## Short answer
+- **If the water is too low, do not add water and do not touch the safety valve.** Draw the fire. If it is too hot to draw, smother it with fresh coal, damp ashes, clinkers or soil. Open the furnace doors and close the ash-pit doors. Do not blow off steam suddenly. If the feed is already working, or the throttle is open, leave it as it is for a short time [F901].
 - Keep the water at or above the safe level, about 2.5 inches above the top row of flues, and blow out the water gauge every time you come in front of the boiler. [F93, F50]
 - Test a new boiler with water at 200 pounds per square inch (psi) before accepting it. During inspection, keep steam at no more than two-thirds of the test pressure, about 133 psi for a 200 psi test. [F21, F22]
 - Examine boilers and fittings at least once every fourteen months under the Factory Act of 1895 [F81]. Another source says twice a year [F95].
@@ -18,7 +20,10 @@
 - Leaving the blow-off cock open can let water fall low enough to rupture a tube. [F41]
 
 ## Wall thickness formula, safety factor and seam strength
+
+**Reviewer's note: these are rules from books printed around 1890 to 1920. Modern codes are stricter. Use them to understand a boiler, not to certify one.**
 - Tubular boiler safe working pressure = (1/6 × plate tensile strength × plate thickness) ÷ (one-half the boiler diameter). [F88]
+- Reviewer's note, not from a source: that formula does not allow for weak seams: a riveted seam is weaker than the plate, and old, thin or unknown steel is weaker still. Treat its answer as an upper limit.
 - Shell plates: 1/2-inch steel with tensile strength of at least 65,000 lbs. [F18]
 - Plates for caulked seams must be no thinner than 1/4 inch. [F66]
 - Build the boiler six times as strong as needed for everyday working pressure. [F17, F64]
@@ -106,7 +111,7 @@
 
 ## Still unknown
 - The diameter, plate thickness and tensile strength of your boiler, which you need to apply the pressure formula.
-- Whether a cold-water test is acceptable; the test temperatures given are for warm water only.
+- The right water temperature for a pressure test. The books say warm water, never steam.
 - The units for the 340° and 288° plate temperatures.
 - Which inspection interval and test pressure your local rules require, since the facts give several.
 
@@ -121,6 +126,7 @@
 | S5 | [Maxims and Instructions for the Boiler Room, by N. Hawkins (Project Gutenberg)](https://www.gutenberg.org/files/53139/53139-h/53139-h.htm) | not stated (the excerpt shows only the Project Gutenberg eBook header and start marker, not a licence statement) |
 | S6 | [How It Works, by Archibald Williams (Project Gutenberg)](https://www.gutenberg.org/files/28553/28553-h/28553-h.htm) | The text includes a Project Gutenberg notice: "You may copy it, give it away or re-use it under the terms of the Project |
 | S7 | [Farm Engines and How to Run Them, by James H. Stephenson (Project Gutenberg)](https://www.gutenberg.org/files/43867/43867-h/43867-h.htm) | not stated (the excerpt has a Project Gutenberg eBook header but no licence terms) |
+| S8 | [Maxims and Instructions for the Boiler Room](https://www.gutenberg.org/ebooks/53139) | not stated |
 
 ## Quotes behind each fact
 
@@ -204,4 +210,5 @@
 - **F99** (S7): "let the water blow out less than a minute, till the water drops out of sight in the water gauges, or about two and one-half inches."
 - **F100** (S7): "Never blow off more than one gauge of water at a time while running."
 - **F101** (S7): "Again, do not open the safety valve, for that also, by relieving some of the pressure on the superheated water, might cause it to burst suddenly into steam and so cause an explosion."
+- **F901** (S8): "fail to draw the fires _when there is danger_ from the water having fallen too low. 29. =_Don’t_= fail to check the fire—if too hot to draw, do it with fresh coal, damp ashes, clinkers or soil; _and_ 30. =_Don’t_= fail to open the doors of the furnace and close the ash-pit doors at the time the fire is checked—_and_ 31. =_Don’t_= decrease the steam pressure by feeding in water or suddenly blowing off steam, _and_ 32. =_Don’t_= touch the safety-valve, even if it be opened or closed, _and_ 33. =_Don’t_= change the feed apparatus if it is working, or the throttle-valve be open; let them both remain as they are for a short time"
 

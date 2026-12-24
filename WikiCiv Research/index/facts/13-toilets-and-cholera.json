@@ -1,6 +1,6 @@
 {
  "question": "How do we dispose of human waste and stop cholera or dysentery spreading?",
- "quotes_not_found": 34,
+ "quotes_not_found": 37,
  "rejected_by_checker": [
   {
    "id": "S1/9",
@@ -41,6 +41,22 @@
   {
    "id": "S6/1",
    "why": "Omits required condition: pit bottom must be at least 1.5 m above water table, else groundwater contamination risk."
+  },
+  {
+   "id": "S8/11",
+   "why": "Adds a 'before disposal' timing condition not in the source, which only says stools and vomit can be mixed with disinfectant."
+  },
+  {
+   "id": "S8/12",
+   "why": "Drops conditions on sun-drying: source says 'thoroughly' and 'before and after normal washing'."
+  },
+  {
+   "id": "S9/3",
+   "why": "The LRV 1.16 applies only to bacteria, from six of ten studies. The claim drops this scope condition."
+  },
+  {
+   "id": "S9/4",
+   "why": "Claim omits the source's last-resort exception for health emergencies with no soap, water, or ABHR, making the prohibition absolute."
   }
  ],
  "sources": [
@@ -99,6 +115,22 @@
    "found_through": "web search",
    "licence": "not stated",
    "facts_kept": 2
+  },
+  {
+   "id": "S8",
+   "title": "Cholera outbreak : assessing the outbreak response and improving preparedness",
+   "link": "https://iris.who.int/handle/10665/43017",
+   "found_through": "gap filling",
+   "licence": "not stated",
+   "facts_kept": 13
+  },
+  {
+   "id": "S9",
+   "title": "Guidelines on hand hygiene in community settings",
+   "link": "https://iris.who.int/handle/10665/383649",
+   "found_through": "gap filling",
+   "licence": "not stated",
+   "facts_kept": 11
   }
  ],
  "facts": [
@@ -641,6 +673,255 @@
    "kind": "instructions",
    "limits": "Where deep pits are not possible or the water table is high",
    "part": 1
+  },
+  {
+   "id": "F55",
+   "source": "S8",
+   "claim": "To make 1 litre of 1% chlorine stock solution from bleaching powder (35% available chlorine), use 30 g made up to 1 litre with water.",
+   "quote": "Bleaching powder  35  30 g  2 heaped tablespoons",
+   "context_quote": "Appendix 7 – Preparation and use of 1% chlorine solution / 1. PREPARATION OF 1% CHLORINE STOCK SOLUTION / Chemical source | % available chlorine | Quantity required | Approximate measures",
+   "kind": "data",
+   "limits": "To make 1 litre of 1% stock solution in a glass, plastic, or wooden container; use bleaching powder of 35% available chlorine.",
+   "part": 3
+  },
+  {
+   "id": "F56",
+   "source": "S8",
+   "claim": "To make 1 litre of 1% chlorine stock solution from stabilized or tropical bleach (25% available chlorine), use 40 g made up to 1 litre with water.",
+   "quote": "Stabilized/tropical  25  40 g  3 heaped tablespoons",
+   "context_quote": "Appendix 7 – Preparation and use of 1% chlorine solution / 1. PREPARATION OF 1% CHLORINE STOCK SOLUTION / Chemical source | % available chlorine | Quantity required | Approximate measures",
+   "kind": "data",
+   "limits": "To make 1 litre of 1% stock solution; use stabilized/tropical bleach of 25% available chlorine.",
+   "part": 3
+  },
+  {
+   "id": "F57",
+   "source": "S8",
+   "claim": "To make 1 litre of 1% chlorine stock solution from high-test hypochlorite (70% available chlorine), use 14 ml made up to 1 litre with water.",
+   "quote": "High-test hypochlorite  70  14 ml  1 tablespoon solution",
+   "context_quote": "Appendix 7 – Preparation and use of 1% chlorine solution / 1. PREPARATION OF 1% CHLORINE STOCK SOLUTION / Chemical source | % available chlorine | Quantity required | Approximate measures",
+   "kind": "data",
+   "limits": "To make 1 litre of 1% stock solution; use high-test hypochlorite of 70% available chlorine.",
+   "part": 3
+  },
+  {
+   "id": "F58",
+   "source": "S8",
+   "claim": "To make 1 litre of 1% chlorine stock solution from liquid laundry bleach (5% available chlorine), use 200 ml made up to 1 litre with water.",
+   "quote": "Liquid laundry bleach  5  200 ml  1 teacup or 6-oz tin",
+   "context_quote": "Appendix 7 – Preparation and use of 1% chlorine solution / 1. PREPARATION OF 1% CHLORINE STOCK SOLUTION / Chemical source | % available chlorine | Quantity required | Approximate measures",
+   "kind": "data",
+   "limits": "To make 1 litre of 1% stock solution; use liquid laundry bleach of 5% available chlorine.",
+   "part": 3
+  },
+  {
+   "id": "F59",
+   "source": "S8",
+   "claim": "Make the 1% chlorine stock solution fresh every day.",
+   "quote": "This stock solution should be fresh, i.e. made up every day and",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "The 1% chlorine stock solution used to disinfect water.",
+   "part": 3
+  },
+  {
+   "id": "F60",
+   "source": "S8",
+   "claim": "Avoid skin contact with the chlorine chemical sources and the stock solution, and avoid inhaling chlorine fumes.",
+   "quote": "Avoid skin contact with any of the chemical sources or the stock",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "When handling chlorine chemical sources and 1% stock solution.",
+   "part": 3
+  },
+  {
+   "id": "F61",
+   "source": "S8",
+   "claim": "To disinfect water with the 1% stock solution, aim for a free residual chlorine concentration of 0.4-0.5 mg/litre after 30 minutes.",
+   "quote": "To produce an initial chlorine concentration sufficient to leave a free",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Water disinfection using 1% chlorine stock solution; residual measured after 30 minutes.",
+   "part": 3
+  },
+  {
+   "id": "F62",
+   "source": "S8",
+   "claim": "For water disinfection with the 1% stock, put 10 litres of water into each of 4 non-metallic containers, such as 20-litre plastic buckets.",
+   "quote": "Take 4 non-metallic water containers (e.g. 20-litre plastic buckets)",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Water disinfection test using 1% stock solution; containers must be non-metallic.",
+   "part": 3
+  },
+  {
+   "id": "F63",
+   "source": "S8",
+   "claim": "After waiting 30 minutes, measure the residual free chlorine and choose the sample containing 0.4-0.5 mg/litre.",
+   "quote": "4. Wait for 30 minutes, then use a comparator or test strip to measure",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Water disinfection with 1% stock solution, using a comparator or test strip.",
+   "part": 3
+  },
+  {
+   "id": "F64",
+   "source": "S8",
+   "claim": "To disinfect gloved hands, bare hands, floors, clothing, equipment or bedding, prepare a 0.05% chlorine solution by adding 100 ml of bleach to 9.9 litres of water.",
+   "quote": "Add 100 ml of bleach to 9.9 litres of water",
+   "context_quote": "Appendix 4 – Chlorine dilution according to use (table row for 0.05% available chlorine solution, household bleach 5% active chlorine)",
+   "kind": "data",
+   "limits": "Household bleach (5% active chlorine); for disinfecting gloved hands, bare hands and skin, floors, clothing and equipment, and bedding.",
+   "part": 3
+  },
+  {
+   "id": "F65",
+   "source": "S8",
+   "claim": "Heat all parts of food, especially raw fish, shellfish and vegetables, to at least 70 °C before eating.",
+   "quote": "at least 70 °C. Do not eat uncooked foods unless they can be",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Food preparation to prevent cholera; applies to fish, shellfish and vegetables.",
+   "part": 3
+  },
+  {
+   "id": "F66",
+   "source": "S8",
+   "claim": "Cool cooked food to below 7 °C as soon as possible and store it in a refrigerator or icebox below 7 °C.",
+   "quote": "be sure to cool them to below 7 °C as soon as possible and",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Cooked food that is prepared in advance or kept as leftovers.",
+   "part": 3
+  },
+  {
+   "id": "F67",
+   "source": "S8",
+   "claim": "Wash your hands after taking care of patients, touching them, their stools, vomit, or clothes.",
+   "quote": "Wash your hands after taking care of patients, touching",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Care of cholera patients.",
+   "part": 3
+  },
+  {
+   "id": "F68",
+   "source": "S9",
+   "claim": "Alcohol-based hand rub should contain at least 60% alcohol to be effective as a disinfectant.",
+   "quote": "ABHR should contain at least 60% alcohol to ensure disinfectant efficacy (5).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Alcohol-based hand rub (ABHR) used for hand hygiene in community settings",
+   "part": 2
+  },
+  {
+   "id": "F69",
+   "source": "S9",
+   "claim": "When soap is unavailable, washing hands with water alone is better than not washing hands at all, although it does not reach the effectiveness threshold.",
+   "quote": "The use of water alone to wash hands is preferable to no handwashing at all.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Community settings where soap is unavailable; water alone gives a summary log reduction value of only 1.16",
+   "part": 2
+  },
+  {
+   "id": "F70",
+   "source": "S9",
+   "claim": "Ash that is sterile when freshly burned from wood can become contaminated if it is stored in or around the home.",
+   "quote": "even if ash is sterile, from freshly burned wood, and then stored in or around the home, it can become contaminated.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Ash used for handwashing in low-resource households",
+   "part": 2
+  },
+  {
+   "id": "F71",
+   "source": "S9",
+   "claim": "Ash, soil and sand are less effective than soap and do not count as soap.",
+   "quote": "Ash, soil and sand are less effective and do not count as soap.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Definition of soap for hand hygiene in community settings",
+   "part": 2
+  },
+  {
+   "id": "F72",
+   "source": "S9",
+   "claim": "Sand, soil or ash may be used for hand cleaning only as a last resort in a health emergency with heightened infection risk and no access to soap and water or alcohol-based hand rub.",
+   "quote": "they may be used as a last resort during health emergency situations where there is heightened risk of infectious disease transmission and no access to soap and water or ABHR.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Health emergencies only, when there is no access to soap and water or ABHR",
+   "part": 2
+  },
+  {
+   "id": "F73",
+   "source": "S9",
+   "claim": "Non-alcohol-based antiseptics such as chlorine can irritate and damage skin, and they degrade when exposed to sunlight or heat.",
+   "quote": "Non-alcohol-based antiseptics such as chlorine may cause skin irritation and damage, and are subject to degradation when exposed to sunlight or heat (39)",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Non-alcohol-based antiseptics used for hand hygiene",
+   "part": 2
+  },
+  {
+   "id": "F74",
+   "source": "S9",
+   "claim": "Wet hands with water, apply enough soap to cover all hand surfaces, rub vigorously, rinse with water, dry thoroughly with a single-use towel, and use the towel to turn off the tap.",
+   "quote": "Rinse hands with water and dry thoroughly with a single-use towel. Use the towel to turn off the tap.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Handwashing with soap and water in community settings",
+   "part": 2
+  },
+  {
+   "id": "F75",
+   "source": "S9",
+   "claim": "When using alcohol-based hand rub, apply a palmful of product that covers all surfaces of both hands, rub until dry.",
+   "quote": "When using ABHR, apply a palmful of product (the amount needed to cover all surfaces of both hands) and cover all surfaces of the hands. Rub hands until dry.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Alcohol-based hand rub in community settings",
+   "part": 2
+  },
+  {
+   "id": "F76",
+   "source": "S9",
+   "claim": "Dry hands with clean, single-use paper towels, or by shaking them dry, because drying with your own clothes can recontaminate hands.",
+   "quote": "Clean, single-use paper towels are recommended, with consideration for how these can be recycled to minimize their environmental impact. Alternatively, manual air drying by shaking is effective.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Hand drying after washing in community settings",
+   "part": 2
+  },
+  {
+   "id": "F77",
+   "source": "S9",
+   "claim": "Do not dry hands on your own clothes, because this can recontaminate them.",
+   "quote": "Hand drying using one’s own clothes can lead to recontamination of hands and is not recommended (43).",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Hand drying after washing in community settings",
+   "part": 2
+  },
+  {
+   "id": "F78",
+   "source": "S9",
+   "claim": "In households and most institutional settings, soap and water should be available and are the preferred option for hand hygiene.",
+   "quote": "In households and most institutional settings, soap and water should be available, and they are the preferred option for hand hygiene.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Households and most institutional settings; ABHR is preferred only where water and soap are unavailable or difficult to access",
+   "part": 2
+  },
+  {
+   "id": "F901",
+   "source": "S8",
+   "claim": "For a 0.5% chlorine solution, add 1 litre of household bleach (5% active chlorine) to 9 litres of water.",
+   "quote": "Household bleach Add 1 litre of bleach",
+   "context_quote": "",
+   "limits": "household bleach with 5% active chlorine, for excreta, cadavers and body fluids; the next lines read '(5% active chlorine) to 9 litres of water (1:10 solution)'",
+   "kind": "found by reviewer"
   }
  ],
  "parts": [

@@ -1,7 +1,8 @@
 # How do we make charcoal and judge furnace heat?
 
 > Written by a small AI model from 6 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. That does not prove the source is right or that a method works. Have an expert check anything dangerous.
+> and a second model checked each line against its quotes. A larger AI model then read the whole card and corrected it.
+> No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
 ## Short answer
 - Make charcoal by slowly burning wood under a sealed earth cover in a mound or pit, or in a metal or oil-drum kiln. A village mound is about 4 m across and 1 to 1.5 m high [F37]. A small pit may measure 3 m × 1.2 m × 1.2 m [F28].

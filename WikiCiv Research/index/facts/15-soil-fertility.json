@@ -29,6 +29,14 @@
   {
    "id": "S7/10",
    "why": "Source says nutrients flush after excessive rainfall, not before heavy rain."
+  },
+  {
+   "id": "S8/7",
+   "why": "Source says low-grade steamed bone is probably adulterated and advises buying on guaranteed analysis. It never says to avoid them."
+  },
+  {
+   "id": "S8/9",
+   "why": "Source gives price per ton as the reason to slake at home. The 32 per cent is the water weight the farmer supplies, not the reason."
   }
  ],
  "sources": [
@@ -87,6 +95,14 @@
    "found_through": "web search",
    "licence": "© World Health Organization 2006. All rights reserved. The rights notice is cut off in the excerpt, so the full terms are not shown.",
    "facts_kept": 10
+  },
+  {
+   "id": "S8",
+   "title": "Crops and Methods for Soil Improvement",
+   "link": "https://www.gutenberg.org/ebooks/23682",
+   "found_through": "gap filling",
+   "licence": "not stated",
+   "facts_kept": 7
   }
  ],
  "facts": [
@@ -1038,6 +1054,76 @@
    "context_quote": "",
    "kind": "data",
    "limits": "Mined phosphate used in agriculture, global context",
+   "part": 4
+  },
+  {
+   "id": "F96",
+   "source": "S8",
+   "claim": "Unleached, clean, dry hard-wood ash contains potash that averages about 4 per cent.",
+   "quote": "Their content of potash, which is variable and averages about 4 per cent, formerly was given all the credit",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Unleached, clean and dry hard-wood ashes",
+   "part": 4
+  },
+  {
+   "id": "F97",
+   "source": "S8",
+   "claim": "When no analysis has been made, estimate the value of wood ash on no more than 30 to 40 per cent carbonate of lime.",
+   "quote": "when no analysis has been made, the estimate of value should not be based on more than 30 to 40 per cent of carbonate of lime",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Wood ashes with no laboratory analysis; ash lime content varies with moisture and dirt",
+   "part": 4
+  },
+  {
+   "id": "F98",
+   "source": "S8",
+   "claim": "Pure marl that is quite pure contains 90 or more per cent carbonate of lime.",
+   "quote": "When quite pure, they contain 90 or more per cent of carbonate of lime",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Marl that is quite pure; marls vary widely in composition",
+   "part": 4
+  },
+  {
+   "id": "F99",
+   "source": "S8",
+   "claim": "A good quality raw bone may contain about 4 per cent nitrogen and 20 to 25 per cent phosphoric acid.",
+   "quote": "A good quality of raw bone may contain 4 per cent of nitrogen, while the phosphoric-acid content is 20 to 25 per cent.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Good quality raw bone (bone-meal or coarse ground bone); older animals' bone is lower in nitrogen",
+   "part": 4
+  },
+  {
+   "id": "F100",
+   "source": "S8",
+   "claim": "Buy raw bone and steamed bone only on guaranteed analysis, because their composition varies widely.",
+   "quote": "the purchase of raw bone should be made on guaranteed analysis just as surely as the purchase of bone that has been treated",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Raw bone and treated bone products",
+   "part": 4
+  },
+  {
+   "id": "F101",
+   "source": "S8",
+   "claim": "Steamed bone can have as little as 1 per cent nitrogen and as much as 30 per cent phosphoric acid.",
+   "quote": "The nitrogen in steamed bone may run as low as 1 per cent, and the phosphoric acid may go up to 30 per cent.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Steamed bone; composition varies widely",
+   "part": 4
+  },
+  {
+   "id": "F102",
+   "source": "S8",
+   "claim": "Untreated rock phosphate for direct application is usually selected at a grade of 28 per cent phosphoric acid or less.",
+   "quote": "a grade running 28 per cent phosphoric acid, or less, usually is selected, the higher grades being reserved for treatment",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rock phosphate pulverized for direct use on land without sulphuric acid treatment",
    "part": 4
   }
  ],

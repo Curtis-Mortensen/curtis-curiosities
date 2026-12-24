@@ -33,6 +33,18 @@
   {
    "id": "S5/11",
    "why": "Omits that dry heat is a poor alternative, suitable only for metal instruments and a few suture materials."
+  },
+  {
+   "id": "S6/2",
+   "why": "Drops the source's condition that appearance must be important; makes the face alone the trigger for early suture removal."
+  },
+  {
+   "id": "S6/11",
+   "why": "The quoted text and shown passage lack the 6-hour debridement and no-referral-delay content; that comes from item 12's passage."
+  },
+  {
+   "id": "S7/13",
+   "why": "Omits the overdose warning: monitor patellar reflex, since areflexia signals the upper therapeutic limit and dose reduction is needed."
   }
  ],
  "sources": [
@@ -75,6 +87,22 @@
    "found_through": "hand-picked",
    "licence": "© World Health Organization 1988. Reproduction or translation in part or in toto requires application to the WHO Office of Publications, Geneva.",
    "facts_kept": 13
+  },
+  {
+   "id": "S6",
+   "title": "Surgical care at the district hospital",
+   "link": "https://iris.who.int/handle/10665/42564",
+   "found_through": "gap filling",
+   "licence": "not stated",
+   "facts_kept": 13
+  },
+  {
+   "id": "S7",
+   "title": "Current recommendations for treatment of tetanus during humanitarian emergencies: WHO technical note, January 2010",
+   "link": "https://iris.who.int/handle/10665/70219",
+   "found_through": "gap filling",
+   "licence": "not stated",
+   "facts_kept": 15
   }
  ],
  "facts": [
@@ -698,6 +726,286 @@
    "kind": "instructions",
    "limits": "Primary care of facial wounds",
    "part": 5
+  },
+  {
+   "id": "F63",
+   "source": "S6",
+   "claim": "Leave skin sutures in place for 5 days, or longer if healing is expected to be slow because of the blood supply of the location or the patient's condition.",
+   "quote": "Leave skin sutures in place for 5 days; leave the sutures in longer if healing is expected to be slow due to the blood supply of a particular location or the patient's condition",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Skin sutures in a closed wound",
+   "part": 1
+  },
+  {
+   "id": "F64",
+   "source": "S6",
+   "claim": "Close deep wounds in layers using absorbable sutures for the deep layers, and place a latex drain in deep oozing wounds to prevent haematoma formation.",
+   "quote": "Close deep wounds in layers, using absorbable sutures for the deep\n  layers. Place a latex drain in deep oozing wounds to prevent haematoma\n  formation.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Deep wounds; deep oozing wounds for the drain",
+   "part": 1
+  },
+  {
+   "id": "F65",
+   "source": "S6",
+   "claim": "For a clean contaminated wound, irrigate it, pack it open with damp saline gauze, and close it with sutures at 2 days (delayed primary closure).",
+   "quote": "Irrigate clean contaminated wounds; then pack them open with damp saline\n  gauze. Close the wounds with sutures at 2 days.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Clean contaminated wounds, delayed primary closure",
+   "part": 1
+  },
+  {
+   "id": "F66",
+   "source": "S6",
+   "claim": "Before debridement, scrub the skin with soap, irrigate the wound with saline, and prep the skin with antiseptic, but do not put antiseptic inside the wound.",
+   "quote": "After scrubbing the skin with soap and irrigating the\n  wound with saline, prep the skin with antiseptic. Do not use antiseptics\n  within the wound.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Wound toilet before debridement",
+   "part": 1
+  },
+  {
+   "id": "F67",
+   "source": "S6",
+   "claim": "Dead tissue does not bleed when cut, and dead or devitalized muscle is dark, soft, easily damaged and does not contract when pinched; remove it.",
+   "quote": "Dead or devitalized muscle is dark in colour, soft, easily damaged and does\n  not contract when pinched.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Identifying dead tissue during wound debridement",
+   "part": 1
+  },
+  {
+   "id": "F68",
+   "source": "S6",
+   "claim": "During debridement, excise only a very thin margin of skin from the wound edge.",
+   "quote": "During debridement, excise only a very thin margin of skin from the wound edge (Figure 5.1).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Skin edge during wound debridement",
+   "part": 1
+  },
+  {
+   "id": "F69",
+   "source": "S6",
+   "claim": "Continue the cycle of surgical debridement and saline irrigation until the wound is completely clean.",
+   "quote": "Continue the cycle\n  of surgical debridement and saline irrigation until the wound is completely clean.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Wound toilet of dirty or contaminated wounds",
+   "part": 1
+  },
+  {
+   "id": "F70",
+   "source": "S6",
+   "claim": "After debridement, leave the wound open, pack it lightly with damp saline gauze, cover it with a dry dressing, and change the packing and dressing daily or more often if the outer dressing becomes damp.",
+   "quote": "Leave the wound open after debridement to allow healing by secondary\n  intention. Pack it lightly with damp saline gauze and cover the packed\n  wound with a dry dressing. Change the packing and dressing daily or\n  more often if the outer dressing becomes damp with blood or other body\n  fluids.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Wounds healing by secondary intention",
+   "part": 1
+  },
+  {
+   "id": "F71",
+   "source": "S6",
+   "claim": "Control residual bleeding during wound debridement with compression, ligation or cautery, and handle tissues gently to minimise bleeding.",
+   "quote": "During wound debridement, gentle handling of tissues minimizes bleeding.\n  Control residual bleeding with compression, ligation or cautery.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Bleeding during wound debridement; not postpartum bleeding",
+   "part": 1
+  },
+  {
+   "id": "F72",
+   "source": "S6",
+   "claim": "Perform surgical debridement of an open fracture within 6 hours and do not delay for referral.",
+   "quote": "Perform the debridement within\n  6 hours and do not delay for referral.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Open fractures",
+   "part": 1
+  },
+  {
+   "id": "F73",
+   "source": "S6",
+   "claim": "Close facial animal bite wounds primarily, but close extremity wounds and wounds older than 6 hours by delayed primary or secondary closure.",
+   "quote": "Close facial wounds primarily; close extremity wounds and wounds\n  older than 6 hours by delayed primary or secondary closure.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Animal and human bite wounds",
+   "part": 1
+  },
+  {
+   "id": "F74",
+   "source": "S6",
+   "claim": "First aid for an animal bite includes washing the wound, applying a sterile dressing, and giving antibiotics and tetanus prophylaxis.",
+   "quote": "First aid includes washing the wound to remove toxins, a sterile dressing,\nantibiotic and tetanus prophylaxis.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Animal bites",
+   "part": 5
+  },
+  {
+   "id": "F75",
+   "source": "S6",
+   "claim": "Sepsis commonly develops up to ten days after septic abortion, ectopic pregnancy, and normal or operative delivery, so watch for it in that period.",
+   "quote": "Patients frequently develop sepsis up\n\n\n\n13–30\n  Resuscitation and preparation for anaesthesia and surgery\n\n\n\n\n  13\nto ten days following septic abortion, ectopic pregnancy and normal or\noperative delivery.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Obstetric patients up to ten days after the event",
+   "part": 5
+  },
+  {
+   "id": "F76",
+   "source": "S7",
+   "claim": "Tetanus incubation is usually three to 21 days, with a median of about 7 days.",
+   "quote": "The incubation period of tetanus is usually between three and 21 days (median 7 days).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Tetanus after a wound, injury or injection; general",
+   "part": 5
+  },
+  {
+   "id": "F77",
+   "source": "S7",
+   "claim": "An incubation period under 7 days, and delays in seeking treatment, are associated with fatal outcomes.",
+   "quote": "Shorter incubation periods (<7 days) along with delays in seeking treatment are associated with fatal outcomes.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Tetanus cases; general",
+   "part": 5
+  },
+  {
+   "id": "F78",
+   "source": "S7",
+   "claim": "Early tetanus often starts as stiffness and pain in the jaw (trismus, or lock jaw) and/or neck, shoulder and abdominal muscles.",
+   "quote": "stiffness and pain often begin in the jaw muscles (trismus or “lock jaw”)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Generalized tetanus, the most common form",
+   "part": 5
+  },
+  {
+   "id": "F79",
+   "source": "S7",
+   "claim": "In early tetanus, spasms are triggered by touch, loud noises and bright lights.",
+   "quote": "Early in the disease course, spasms are triggered by sensory stimuli such as touch, loud noises and bright lights.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Early in the disease course",
+   "part": 5
+  },
+  {
+   "id": "F80",
+   "source": "S7",
+   "claim": "A WHO adult tetanus diagnosis needs at least one of: trismus, risus sardonicus, or painful muscular contractions.",
+   "quote": "The WHO definition of adult tetanus requires at least one of the following signs: trismus (inability to open the mouth) or risus sardonicus (sustained spasm of the facial muscles); or painful muscular contractions.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Adults; diagnosis is clinical only, with no confirmatory lab test",
+   "part": 5
+  },
+  {
+   "id": "F81",
+   "source": "S7",
+   "claim": "All wounds should be cleaned and debrided as indicated when treating a tetanus patient.",
+   "quote": "All wounds should be cleaned and debrided as indicated.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Patients with tetanus",
+   "part": 1
+  },
+  {
+   "id": "F82",
+   "source": "S7",
+   "claim": "Give human tetanus immunoglobulin (TIG) 500 units by intramuscular or intravenous injection as soon as possible, if available.",
+   "quote": "administer human TIG 500 units by intramuscular injection or intravenously (depending on the available preparation) as soon as possible",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Where TIG is available; route depends on preparation",
+   "part": 5
+  },
+  {
+   "id": "F83",
+   "source": "S7",
+   "claim": "Give an age-appropriate tetanus toxoid-containing vaccine of 0.5 cc by intramuscular injection at a separate site.",
+   "quote": "age-appropriate TT-containing vaccine, 0.5 cc by intramuscular injection at a separate site.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Tetanus patients, given with TIG",
+   "part": 5
+  },
+  {
+   "id": "F84",
+   "source": "S7",
+   "claim": "Metronidazole is the preferred antibiotic, at 500 mg every six hours intravenously or by mouth.",
+   "quote": "metronidazole is preferred (500 mg every six hours intravenously or by mouth)",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Adults with tetanus; dose as stated in the document",
+   "part": 5
+  },
+  {
+   "id": "F85",
+   "source": "S7",
+   "claim": "Penicillin G can be given at 100,000–200,000 IU/kg/day intravenously, in 2–4 divided doses.",
+   "quote": "Penicillin G (100,000–200,000 IU/kg/day intravenously, given in 2–4 divided doses)",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Tetanus antibiotic alternative; weight-based",
+   "part": 5
+  },
+  {
+   "id": "F86",
+   "source": "S7",
+   "claim": "For adults, intravenous diazepam can be given in 5 mg increments, or lorazepam in 2 mg increments, titrated to spasm control without excessive sedation.",
+   "quote": "For adults, intravenous diazepam can be given in increments of 5 mg, or lorazepam in 2 mg increments, titrating to achieve spasm control",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Adults; titrate to avoid hypoventilation",
+   "part": 5
+  },
+  {
+   "id": "F87",
+   "source": "S7",
+   "claim": "For children, start benzodiazepine doses at 0.1–0.2 mg/kg every 2–6 hours and titrate upward as needed.",
+   "quote": "for children, start with doses of 0.1–0.2 mg/kg every 2–6 hours, titrating upward as needed",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Children; weight-based",
+   "part": 5
+  },
+  {
+   "id": "F88",
+   "source": "S7",
+   "claim": "When giving magnesium sulphate, monitor the patellar reflex, because its absence (areflexia) signals the upper end of the therapeutic range and an overdose risk; reduce the dose if it develops.",
+   "quote": "To avoid overdose, monitor patellar reflex as areflexia (absence of patellar reflex) occurs at the upper end of the therapeutic range (4mmol/L).",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Patients receiving magnesium sulphate",
+   "part": 5
+  },
+  {
+   "id": "F89",
+   "source": "S7",
+   "claim": "Without the ability to provide ventilatory support, tetanus deaths are usually due to respiratory failure.",
+   "quote": "In the absence of the ability to provide ventilatory support, death is usually due to respiratory failure.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Tetanus without mechanical ventilation",
+   "part": 5
+  },
+  {
+   "id": "F90",
+   "source": "S7",
+   "claim": "Cases of tetanus have followed wounds that seemed too trivial to need medical attention.",
+   "quote": "Cases have resulted from wounds that were considered too trivial to warrant medical attention.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Any wound, including minor ones",
+   "part": 1
   }
  ],
  "parts": [

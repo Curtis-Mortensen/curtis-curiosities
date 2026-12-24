@@ -25,6 +25,14 @@
   {
    "id": "S7/7",
    "why": "Overstates hedged source ('may not be too much of a problem', 'may keep away'); garbled underground/drum sentence."
+  },
+  {
+   "id": "S8/7",
+   "why": "Source says ventilate by store air/relative humidity; claim adds \"outside\" RH, a condition the quote does not state."
+  },
+  {
+   "id": "S9/3",
+   "why": "Mislabels the method as 'dry salting'; the source describes a salt-and-water mixture (brine), not dry salt."
   }
  ],
  "sources": [
@@ -83,6 +91,22 @@
    "found_through": "web search",
    "licence": "not stated",
    "facts_kept": 14
+  },
+  {
+   "id": "S8",
+   "title": "FAO: Manual of the prevention of post-harvest grain losses, the fundamentals of storage",
+   "link": "https://www.fao.org/4/x5065e/x5065e04.htm",
+   "found_through": "gap filling",
+   "licence": "not stated",
+   "facts_kept": 10
+  },
+  {
+   "id": "S9",
+   "title": "FAO: Fish leaflet, preserving by salting and drying",
+   "link": "https://openknowledge.fao.org/server/api/core/bitstreams/ab807772-086a-448c-bde4-efdd671aaa12/content/x5425e0h.htm",
+   "found_through": "gap filling",
+   "licence": "not stated",
+   "facts_kept": 13
   }
  ],
  "facts": [
@@ -674,6 +698,236 @@
    "context_quote": "",
    "kind": "instructions",
    "limits": "Fermented millet porridge in Botswana and Sudan",
+   "part": 5
+  },
+  {
+   "id": "F60",
+   "source": "S8",
+   "claim": "Dry maize to a safe storage moisture content of 13%, and cowpeas or beans to 15%, for storage.",
+   "quote": "maize | 13% | cowpeas, beans | 15%",
+   "context_quote": "Produce | Safe moisture content",
+   "kind": "data",
+   "limits": "Safe moisture content for stored produce as listed in the FAO table; table values are percentages.",
+   "part": 1
+  },
+  {
+   "id": "F61",
+   "source": "S8",
+   "claim": "Dry wheat and millet to a safe storage moisture content of 13%, and groundnuts to 7%.",
+   "quote": "wheat | 13% | groundnuts | 7% | millet | 13%",
+   "context_quote": "Produce | Safe moisture content",
+   "kind": "data",
+   "limits": "Safe moisture content for long-term storage as listed in the FAO table.",
+   "part": 1
+  },
+  {
+   "id": "F62",
+   "source": "S8",
+   "claim": "Dry sorghum to a safe storage moisture content of 13%, and cocoa and copra to 7%.",
+   "quote": "cocoa | 7% | sorghum | 13% | copra | 7%",
+   "context_quote": "Produce | Safe moisture content",
+   "kind": "data",
+   "limits": "Safe moisture content for long-term storage as listed in the FAO table.",
+   "part": 1
+  },
+  {
+   "id": "F63",
+   "source": "S8",
+   "claim": "Dry paddy to 14%, rice and coffee to 13%, and palm kernels to 5% before storing them.",
+   "quote": "paddy | 14% | palm kernels | 5% | rice | 13% | coffee | 13%",
+   "context_quote": "Produce | Safe moisture content",
+   "kind": "data",
+   "limits": "Safe moisture content for long-term storage as listed in the FAO table.",
+   "part": 1
+  },
+  {
+   "id": "F64",
+   "source": "S8",
+   "claim": "For long-term storage of foodstuffs, keep the produce at an equilibrium relative humidity of 65-70% or lower.",
+   "quote": "The safe moisture contents for foodstuffs for long-term storage are therefore those which provide an equilibrium at a r.h. of 65-70%.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Long-term storage of foodstuffs; equilibrium relative humidity of the surrounding store air.",
+   "part": 1
+  },
+  {
+   "id": "F65",
+   "source": "S8",
+   "claim": "A water activity of 0.70 corresponds to an equilibrium relative humidity of 70%.",
+   "quote": "Thus a water activity of 0.70 corresponds to an equilibrium relative humidity of 70%.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Conversion between water activity and equilibrium relative humidity.",
+   "part": 1
+  },
+  {
+   "id": "F66",
+   "source": "S8",
+   "claim": "Keep stores out of the 28-33C and 60-80% relative humidity range, where stored-product pests develop fastest.",
+   "quote": "Stored product pests generally find the best conditions for development at temperatures between 28 and 33C and relative humidities between 60 and 80%.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Stored product pests generally; temperature and relative humidity of the store.",
+   "part": 3
+  },
+  {
+   "id": "F67",
+   "source": "S8",
+   "claim": "Insects will leave a grain hot spot that passes 40C and move to cooler surroundings, so the hot spot spreads.",
+   "quote": "If the temperature in one of these \"hot spots\" passes 40C, it becomes too hot for the insects and they will move to cooler surroundings.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Hot spots forming within stored grain.",
+   "part": 3
+  },
+  {
+   "id": "F68",
+   "source": "S8",
+   "claim": "Mould begins to develop in stored produce at a relative humidity of 65-70%.",
+   "quote": "Mould will begin to develop at a relative humidity of 65-70%.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Stored produce; relative humidity of the surrounding air.",
+   "part": 4
+  },
+  {
+   "id": "F69",
+   "source": "S8",
+   "claim": "Fungus infestation can release highly toxic mycotoxins, so mouldy stored produce is a poisoning hazard.",
+   "quote": "the emission of highly toxic metabolic products, known as mycotoxins, which can be observed in connection with fungus infestation",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Stored produce with fungus infestation; the document does not give a specific toxin level.",
+   "part": 4
+  },
+  {
+   "id": "F70",
+   "source": "S9",
+   "claim": "Small fish can be dried whole, but medium or large fish should be split in half lengthwise through the stomach and head before salting and drying.",
+   "quote": "Small fish can be left whole. Medium-sized or large fish should be split in half length-wise through the stomach and head.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Fish preparation before salting and drying",
+   "part": 5
+  },
+  {
+   "id": "F71",
+   "source": "S9",
+   "claim": "For brine salting, add salt to sea-water until the fish start to float, then leave the cleaned fish in it for 2 to 6 hours, longer for longer storage.",
+   "quote": "Fill a basin with sea-water and then add more salt until the fish start to float in the water. Leave the cleaned fish in the salt water for 2 - 6 hours, depending how long you want to store them.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Method 1, sea-water brine; fish cleaned beforehand",
+   "part": 5
+  },
+  {
+   "id": "F72",
+   "source": "S9",
+   "claim": "After the 1 to 2 hour salt soak, wash the salted fish in fresh water.",
+   "quote": "Leave for 1 - 2 hours, depending on the amount of salt used. Then wash in fresh water.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Method 2 salting",
+   "part": 5
+  },
+  {
+   "id": "F73",
+   "source": "S9",
+   "claim": "Dry salted fish in a sunny, windy place, laid on wire mesh or hung up, for 3 to 5 days.",
+   "quote": "The fish should be put out to dry in a sunny, windy spot. Either lay them on a wire mesh or hang them up. Drying will take 3 - 5 days.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Sun and wind drying of salted fish",
+   "part": 5
+  },
+  {
+   "id": "F74",
+   "source": "S9",
+   "claim": "When smoking fish, hang it about 1 metre (3 feet) above a low fire so it dries slowly without cooking, with smoke but no flame.",
+   "quote": "hang them about 3 feet (1 metre) above the fire. The fire should be kept low so that the fish dries slowly but does not cook. There should be smoke, but no flame.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Smoking after soaking in salt water; fish threaded on wire or bamboo",
+   "part": 5
+  },
+  {
+   "id": "F75",
+   "source": "S9",
+   "claim": "Store dried fish in clean, dry plastic containers or tightly wrapped dry banana leaves until needed.",
+   "quote": "After drying, store in clean, dry plastic containers or tightly-wrapped dry banana leaves till required.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Dried or smoked fish",
+   "part": 5
+  },
+  {
+   "id": "F76",
+   "source": "S9",
+   "claim": "Cut fish flesh into thin strips about 5 mm (1/4 inch) thick before marinating for drying as snacks.",
+   "quote": "Cut thin slices of flesh along the length of the fillet (about ¼ inch or 5 mm in thickness).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Soy-marinated fish snacks",
+   "part": 5
+  },
+  {
+   "id": "F77",
+   "source": "S9",
+   "claim": "Marinate fish strips in the soy, lemon and salt mixture kept cold in a refrigerator or on ice for about 12 hours, mixing occasionally.",
+   "quote": "Cover and place in a refrigerator or on a bed of ice to keep cool for approximately 12 hours. Mix occasionally.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Soy-marinated fish snacks",
+   "part": 5
+  },
+  {
+   "id": "F78",
+   "source": "S9",
+   "claim": "Dry marinated fish strips either on a wire tray in the sun for 1 to 2 days, or in a warm oven at 100°F (40°C) for two hours, turning them regularly until completely dry.",
+   "quote": "Lay the fish pieces out to dry, either on a clean wire-mesh tray in a sunny place for 1 to 2 days, or in a warm oven for two hours (100°F or 40°C) until flesh is completely dry. Turn strips over regularly.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Soy-marinated fish snacks; oven at 100°F (40°C)",
+   "part": 5
+  },
+  {
+   "id": "F79",
+   "source": "S9",
+   "claim": "Fish snacks are done when the flesh is dry and has a tough, chewy texture.",
+   "quote": "The fish snacks are ready when the flesh is dry and has a tough and chewy texture.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Soy-marinated fish snacks",
+   "part": 5
+  },
+  {
+   "id": "F80",
+   "source": "S9",
+   "claim": "Keep fish in a refrigerator below 4°C (40°F), covered, and away from other foods to avoid contamination.",
+   "quote": "When fish is stored in a refrigerator, make sure the temperature is kept below 40°F or 4°C (in a chiller). Keep fish away from other foods, to avoid contamination.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Fresh fish storage before use",
+   "part": 5
+  },
+  {
+   "id": "F81",
+   "source": "S9",
+   "claim": "Cover fish and protect it from flies while it is stored before use.",
+   "quote": "Make sure the fish is covered and protected from flies.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Fresh fish storage before use",
+   "part": 5
+  },
+  {
+   "id": "F82",
+   "source": "S9",
+   "claim": "Do not refreeze fish once it has gone soft or thawed; use it straight away.",
+   "quote": "Once soft or thawed out, do not refreeze it again; use it straight away.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Previously frozen fish",
    "part": 5
   }
  ],

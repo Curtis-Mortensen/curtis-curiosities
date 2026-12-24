@@ -1,13 +1,15 @@
 # How is safe drinking water made and checked?
 
-> Written by a small AI model from 12 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. That does not prove the source is right or that a method works. Have an expert check anything dangerous.
+> Written by a small AI model from 14 sources. Every quote was found word for word in its source,
+> and a second model checked each line against its quotes. A larger AI model then read the whole card and corrected it.
+> No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
 ## Short answer
 - Free chlorine at a few mg/l for about 30 minutes inactivates over 99.99% of enteric bacteria and viruses in clear water [F1, F102].
+- **Bleach dose for clear water:** 2 drops of plain household bleach (6% or 8.25%) per litre. Double it if the water is cloudy, coloured or very cold. Stir and wait 30 minutes; it should smell slightly of chlorine. If not, repeat the dose and wait 15 more minutes [F901, F155, F159].
 - For effective disinfection, use pH below 8 with a residual of at least 0.5 mg/L and a minimum 30-minute contact time [F16].
 - Clear the water first: turbidity below 1 NTU, or below 5 NTU if 1 NTU cannot be reached [F13, F14].
-- Boil at a rolling boil for at least 1 minute, or 3 minutes above 5,000 ft (1,000 m) [F150].
+- Boil at a rolling boil for at least 1 minute, or 3 minutes at high altitude [F150]. The source says "5,000 feet (1,000 meters)", which do not match (5,000 ft is about 1,500 m). Reviewer's advice: to be safe, use 3 minutes above 1,000 m.
 - Keep a residual of at least 0.2 mg/L up to delivery to the consumer [F17].
 
 ## Dangers
@@ -17,6 +19,16 @@
 
 ## Bleach or chlorine dose
 
+| Water | 6% bleach | 8.25% bleach | Facts |
+|---|---|---|---|
+| 1 litre or quart | 2 drops | 2 drops | [F901] |
+| 1 US gallon (3.8 litres) | 8 drops | 6 drops | [F154] |
+
+No bleach? Use 5 drops of 2% tincture of iodine per litre, or 10 drops if the water is cloudy or coloured, and wait at least 30 minutes [F902, F903].
+
+To make a 1% chlorine stock solution:
+
+| Bleach strength | Amount | Facts |
 |---|---|---|
 | 5% | 200 ml, made up to 1 litre | [F93] |
 | 7% | 145 ml, made up to 1 litre | [F94] |
@@ -30,11 +42,12 @@
 7. Tablets: the number depends on container size and % active chlorine, so check the manufacturer's instructions before dosing [F39]. A figure gives 1 tablet for clear water and 2 for dirty water, with a 30-minute wait [F143]. For solid chlorine, make a paste with a little water first [F144].
 
 ## Boiling and sunlight (SODIS)
-1. Bring to a rolling boil for at least 1 minute, or 3 minutes above 5,000 ft (1,000 m) [F150]. Boiling is less reliable at high altitudes [F98, F103].
+1. Bring to a rolling boil for at least 1 minute, or 3 minutes at high altitude (reviewer's advice: above 1,000 m) [F150]. Boiling is less reliable at high altitudes [F98, F103].
 2. Boiling kills bacteria, viruses and protozoa [F153]. Let it cool naturally and store it in a clean, covered container [F151].
 3. Pour treated water from the container rather than scooping it, and use it as soon as possible, preferably the same day [F81].
 4. SODIS: use only relatively clear water in clear plastic bottles [F99, F100].
 5. Clean the bottle, fill it three-quarters full, shake it 20 times, then fill it completely [F99].
+6. SODIS time: for clear water in 1-2 litre transparent containers near the equator, 24 hours is likely enough on a sunny day, or 48 hours on a cloudy day. Time varies with sun, container and water [F904].
 
 ## Slow sand (biosand) filter
 
@@ -102,9 +115,7 @@ Turbidity alone does not show that a filter removes pathogens [F142].
 5. Temperature changes results. In Lima, 9 of 20 samples were flagged at 35 °C but only 6 of 20 at 22 °C [F124].
 
 ## Still unknown
-- How much bleach or chlorine to add per litre for clear and cloudy water. Only stock recipes and a test-dose method are given.
-- How well chlorine works on cloudy water, and what dose to use.
-- How long to leave SODIS bottles in sunlight.
+- How long SODIS takes far from the equator or in winter.
 - How to measure turbidity in the field, and whether the H2S test works on your own water.
 
 ## Sources
@@ -123,6 +134,8 @@ Turbidity alone does not show that a filter removes pathogens [F142].
 | S14 | [WHO/WEDC Technical Notes TN-05: Emergency treatment of drinking water at the point of use](https://cdn.who.int/media/docs/default-source/wash-documents/who-tn-05-emergency-treatment-of-drinking-water-at-the-point-of-use.pdf?sfvrsn=99f943f6_4) | © World Health Organization 2013. All rights reserved. (The document also disclaims warranty and says the responsibility |
 | S15 | [WHO/WEDC Technical Notes TN-11: Measuring chlorine levels in water supplies](https://cdn.who.int/media/docs/default-source/wash-documents/who-tn-11-measuring-chlorine-levels-in-water-supplies.pdf?sfvrsn=616c5e2a_4) | © World Health Organization 2013. All rights reserved. (Document footer; the source is distributed without warranty.) |
 | S16 | [EPA: Emergency Disinfection of Drinking Water (Sept 2017)](https://www.epa.gov/sites/default/files/2017-09/documents/emergency_disinfection_of_drinking_water_sept2017.pdf) | not stated |
+| S17 | [EPA: Emergency Disinfection of Drinking Water (Sept 2017)](https://www.epa.gov/sites/default/files/2017-09/documents/emergency_disinfection_of_drinking_water_sept2017.pdf) | not stated |
+| S18 | [WHO/WEDC Technical Note 5: Emergency treatment of drinking water at the point of use](https://cdn.who.int/media/docs/default-source/wash-documents/who-tn-05-emergency-treatment-of-drinking-water-at-the-point-of-use.pdf?sfvrsn=99f943f6_4) | not stated |
 
 ## Quotes behind each fact
 
@@ -198,6 +211,13 @@ Turbidity alone does not show that a filter removes pathogens [F142].
 - **F150** (S16): "Bring water to a rolling boil for at least one minute. At altitudes above 5,000 feet (1,000 meters), boil water for three minutes."
 - **F151** (S16): "Let water cool naturally and store it in clean containers with covers."
 - **F153** (S16): "Boiling is sufficient to kill pathogenic bacteria, viruses and protozoa (WHO, 2015)."
+- **F154** (S17): "Use the table on the next page as a guide to decide how much bleach you should add to the water, for example, add 8 drops of 6 % bleach or 6 drops of 8.25% bleach to each gallon of water."
+- **F155** (S17): "Double the amount of bleach if the water is cloudy, colored, or very cold."
+- **F159** (S17): "Stir and let stand for 30 minutes. The water should have a slight chlorine odor. If it doesn't, repeat the dosage and let stand for another 15 minutes before use."
+- **F901** (S17): "1 quart/liter 2 drops 2 drops"
+- **F902** (S17): "Add five drops of 2% tincture of iodine to each quart or liter of water"
+- **F903** (S17): "add 10 drops of iodine. Stir and let the water stand for at least 30 minutes before use"
+- **F904** (S18): "In areas near the equator, on a sunny day 24 hours is likely sufficient or 48 hours for a cloudy day"
 
 ## Worth reading next
 

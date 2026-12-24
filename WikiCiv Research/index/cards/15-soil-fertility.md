@@ -1,7 +1,8 @@
 # How do we keep soil fertile without factory fertilizer?
 
-> Written by a small AI model from 7 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. That does not prove the source is right or that a method works. Have an expert check anything dangerous.
+> Written by a small AI model from 8 sources. Every quote was found word for word in its source,
+> and a second model checked each line against its quotes. A larger AI model then read the whole card and corrected it.
+> No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
 ## Short answer
 
@@ -116,8 +117,11 @@ Other systems:
 
 ## Phosphorus and potassium from bones, ash and rock
 
+- Raw bone: about 4% nitrogen and 20–25% phosphoric acid [F99]. Steamed bone: as little as 1% nitrogen, up to 30% phosphoric acid [F101].
+- Clean, dry, unleached hardwood ash: about 4% potash [F96]. With no lab analysis, estimate its lime value on no more than 30–40% carbonate of lime [F97].
+
 - Natural rock phosphate typically contains 12–15% phosphorus, or 27–34% phosphoric acid. Have its content guaranteed [F25].
-- Grind it so at least 90% passes through a 10,000-mesh sieve [F24].
+- Grind it so at least 90% passes a sieve with 10,000 openings to the square inch, which is 100 each way [F24].
 - Ohio, sixteen-year comparison: 320 lb raw rock phosphate with manure on clover sod gave 8.4 bu more corn per acre than manure alone [F23].
 - Illinois, five years: $1 per acre per year of fine-ground rock phosphate gave 16 bu more corn, 23 bu more oats and 1 ton more clover than unphosphated land [F29].
 - Where manure is limited: apply one ton of phosphate and 600 lb kainit together. Turn them under with organic matter, add ground limestone if needed, then sow clover [F27].
@@ -130,7 +134,7 @@ Other systems:
 
 ## Still unknown
 
-- How to use bone meal or wood ash, including their nutrient content and rates.
+- How much bone meal or wood ash to spread per acre.
 - Lime rate needed for a given acid soil.
 - Rock phosphate application rate for local rock phosphate.
 - Potash rate for ordinary fields that are not manure mixes or peaty swamp soils.
@@ -146,6 +150,7 @@ Other systems:
 | S5 | [FAO: The role of legumes in farming systems of sub-Saharan Africa](https://openknowledge.fao.org/server/api/core/bitstreams/42a0657b-1c44-4d6f-b992-e60355293103/content/x5488e0e.htm) | not stated |
 | S6 | [FAO: Pulses, soils and nitrogen (openknowledge PDF)](https://openknowledge.fao.org/server/api/core/bitstreams/083a0b41-703e-4977-b50f-6cf870d22538/content) | © FAO, 2016. Material may be copied, downloaded and printed for private study, research and teaching purposes, or for us |
 | S7 | [WHO Guidelines for the safe use of wastewater, excreta and greywater, Volume I](https://iris.who.int/server/api/core/bitstreams/76cf2efb-cf50-4a3f-9be4-f0d5363ddc40/content) | © World Health Organization 2006. All rights reserved. The rights notice is cut off in the excerpt, so the full terms ar |
+| S8 | [Crops and Methods for Soil Improvement](https://www.gutenberg.org/ebooks/23682) | not stated |
 
 ## Quotes behind each fact
 
@@ -219,4 +224,8 @@ Other systems:
 - **F92** (S7): "Use of personal protective equipment is recommended when the urine is applied to the fields."
 - **F93** (S7): "When diluted, it is assumed that the urine mixture has a pH of at least 8.8 and a nitrogen concentration of at least 1 g/l."
 - **F94** (S7): "when consumers wash and rinse their food products with clean water prior to consumption"
+- **F96** (S8): "Their content of potash, which is variable and averages about 4 per cent, formerly was given all the credit"
+- **F97** (S8): "when no analysis has been made, the estimate of value should not be based on more than 30 to 40 per cent of carbonate of lime"
+- **F99** (S8): "A good quality of raw bone may contain 4 per cent of nitrogen, while the phosphoric-acid content is 20 to 25 per cent."
+- **F101** (S8): "The nitrogen in steamed bone may run as low as 1 per cent, and the phosphoric acid may go up to 30 per cent."
 

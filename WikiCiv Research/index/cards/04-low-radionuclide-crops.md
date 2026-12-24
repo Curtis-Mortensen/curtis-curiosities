@@ -1,7 +1,8 @@
 # Which crops take up the least radioactive caesium and strontium?
 
 > Written by a small AI model from 10 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. That does not prove the source is right or that a method works. Have an expert check anything dangerous.
+> and a second model checked each line against its quotes. A larger AI model then read the whole card and corrected it.
+> No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
 ## Short answer
 
@@ -37,6 +38,7 @@
 
 Transfer factors (dimensionless), standard conditions:
 
+| Crop | Soil | Caesium-134/137 | Strontium-89/90 | Facts |
 |---|---|---|---|---|
 | Cereals | Sandy | 0.016 | — | [F7] |
 | Cereals | Loamy | 0.014 | 0.19 | [F9] |
@@ -66,6 +68,7 @@ Central Europe post-Chernobyl estimate, Cs-137 (Bq/kg): cereals 1.6, potatoes an
 
 SPADE model, 30 MBq/m² spike, Cs-137 (fresh weight):
 
+| Crop | Harvested after (days) | Year 1 | Year 2 | Year 3 | Facts |
 |---|---|---|---|---|---|
 | Cereals (MBq/kg) | 120 | 4.8 | 0.4 | 0.2 | [F22] |
 | Leafy green vegetables (MBq/kg) | 200 | 2.6 | 0.006 | 0.008 | [F23] |

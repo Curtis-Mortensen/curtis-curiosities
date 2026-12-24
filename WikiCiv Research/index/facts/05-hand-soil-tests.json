@@ -1,6 +1,6 @@
 {
  "question": "How do I test soil pH, salt and potassium by hand?",
- "quotes_not_found": 11,
+ "quotes_not_found": 15,
  "rejected_by_checker": [
   {
    "id": "F36",
@@ -183,6 +183,14 @@
    "found_through": "web search",
    "licence": "not stated",
    "facts_kept": 8
+  },
+  {
+   "id": "S17",
+   "title": "FAO Global Soil Doctors: Texture by ribbon",
+   "link": "https://www.fao.org/fileadmin/user_upload/GSP/GSDP/Field_exercises/New_format_EN/P01b-Texture-Ribbon-EN.pdf",
+   "found_through": "gap filling",
+   "licence": "not stated",
+   "facts_kept": 7
   }
  ],
  "facts": [
@@ -1621,6 +1629,76 @@
    "context_quote": "Sample entrance form; columns: Soil texture | Drainage | Slope",
    "kind": "instructions",
    "limits": "Field observation recorded on the laboratory sample entrance form; the form gives categories, not hand-test procedures.",
+   "part": 4
+  },
+  {
+   "id": "F157",
+   "source": "S17",
+   "claim": "Take a handful of soil, about 25 grams, wet it and keep mixing until it feels moldable; add dry soil if it is too wet, or water if it is too dry.",
+   "quote": "Take a handful of soil, around 25 grams, wet the soil and start mixing until the soil feels moldable. If too wet, add some dry soil and if too dry, add some more water.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Hand texture test on a moist sample, using a trowel and water",
+   "part": 4
+  },
+  {
+   "id": "F158",
+   "source": "S17",
+   "claim": "Shape the moistened soil into a ball about 3 cm in diameter.",
+   "quote": "Form a ball of about 3 cm in diameter.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Ribbon texture method, first step",
+   "part": 4
+  },
+  {
+   "id": "F159",
+   "source": "S17",
+   "claim": "If the soil cannot form a compact ball, its texture is sandy (coarse textured) and no further squeezing is needed.",
+   "quote": "Can the soil form a ball? If not, then the texture is Sandy (Coarse textured).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Ribbon texture method, moist soil ball test",
+   "part": 4
+  },
+  {
+   "id": "F160",
+   "source": "S17",
+   "claim": "Squeeze the soil between thumb and index finger to try forming a ribbon; if no ribbon forms, the texture is loamy sand (coarse textured).",
+   "quote": "Can the soil form a ribbon? If not, then the texture is Loamy sand (Coarse textured)",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Ribbon texture method, soil that formed a ball",
+   "part": 4
+  },
+  {
+   "id": "F161",
+   "source": "S17",
+   "claim": "If the ribbon breaks at 2.5 cm or below, the soil is a loam (L).",
+   "quote": "If the ribbon breaks at 2.5 cm or below, the soil is a type of loam (L).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Ribbon method, ribbon length measured when it breaks",
+   "part": 4
+  },
+  {
+   "id": "F162",
+   "source": "S17",
+   "claim": "If the ribbon reaches over 5 cm long, the soil is a clayey soil (C).",
+   "quote": "If it reaches over 5 cm ,then it is a type of clayey soil (C).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Ribbon method, ribbon length measured when it reaches its longest",
+   "part": 4
+  },
+  {
+   "id": "F163",
+   "source": "S17",
+   "claim": "Wet a sample, rub it in the palm of your hand, and note whether it feels gritty, smooth, or neither; use that feel with Table 1 to name the loam, clay loam or clay type.",
+   "quote": "Take some of the soil, wet it, handle at the palm of your hand, and determine whether the soil feels gritty, smooth or neither gritty nor smooth.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Texture by feel, after the ribbon test, using Table 1",
    "part": 4
   }
  ],

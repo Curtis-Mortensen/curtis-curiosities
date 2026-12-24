@@ -1,14 +1,15 @@
 # How do we dispose of human waste and stop cholera or dysentery spreading?
 
-> Written by a small AI model from 7 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. That does not prove the source is right or that a method works. Have an expert check anything dangerous.
+> Written by a small AI model from 9 sources. Every quote was found word for word in its source,
+> and a second model checked each line against its quotes. A larger AI model then read the whole card and corrected it.
+> No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
 ## Short answer
 
 - Dig a simple pit, which may be 2 m or more in depth. Raise the slab above the surrounding ground so surface water cannot enter the pit [F1, F2].
 - In rural and low-density urban areas, start a second pit when the one in use is filled to within 0.5 m of the slab. Use each twin pit for two years, rest it for two years, then empty it and reuse it [F7, F10].
 - Dose water with chlorine so 0.4–0.5 mg/litre free residual chlorine remains after 30 minutes. Give oral rehydration salts in safe water to people with diarrhoea [F13, F14].
-- Rub soapy hands and forearms for at least 10 seconds. Disinfect gloved hands, skin, floors and bedding with a 0.05% solution: 100 ml bleach in 9.9 litres of water [F15, F32].
+- Rub soapy hands and forearms for at least 10 seconds [F32]. Disinfect gloved hands, skin, floors and bedding with a 0.05% chlorine solution: 100 ml of household bleach (5% active chlorine) in 9.9 litres of water [F64].
 - Store treated excreta (suggested by Strauss & Blumenthal, 1990): one year at 28–30 °C or 18 months at 17–20 °C. For fertilizer use (not wastewater irrigation), wait at least one month before harvest [F21, F22].
 
 ## Dangers
@@ -42,6 +43,10 @@ Borehole options:
 
 ## Handwashing when soap is scarce
 
+- No soap: water alone is better than not washing at all, though it does not reach the effectiveness threshold [F69].
+- Ash, soil and sand are less effective than soap [F71]. Use them only as a last resort in a health emergency with heightened infection risk, when there is no access to soap and water or alcohol rub [F72]. Stored ash can become contaminated [F70].
+- Do not dry hands on your clothes [F77].
+
 - Where soap is limited to cake soap, rub soapy hands and forearms vigorously for at least 10 seconds before moving the soap to the other hand [F32].
 
 ## What to do in a cholera outbreak: water, isolation, disinfecting, rehydration
@@ -52,6 +57,15 @@ Water:
 
 Rehydration:
 3. People with diarrhoea drink oral rehydration salts dissolved in safe (boiled or chlorinated) water and go to the health centre immediately [F13].
+
+
+Chlorine solutions from household bleach (5% active chlorine):
+
+| Strength | Use | Mix | Facts |
+|---|---|---|---|
+| 0.5% | Excreta, bodies of the dead, body fluids | 1 litre bleach + 9 litres water | [F901] |
+| 0.05% | Gloved hands, skin, floors, clothing, bedding | 100 ml bleach + 9.9 litres water | [F64] |
+| 1% stock | For disinfecting water in measured doses. See the safe water card | 200 ml bleach made up to 1 litre | [F58] |
 
 Disinfecting:
 4. For gloved hands, skin, floors, clothing, equipment and bedding, use a 0.05% solution made from 100 ml bleach and 9.9 litres of water [F15].
@@ -94,9 +108,7 @@ Produce washing and cooking:
 ## Still unknown
 
 - How to isolate cholera patients.
-- How to make the 0.5% chlorine solution for corpses and the 1% chlorine stock for water. Only the 0.05% bleach recipe is known.
 - How to find the depth of the water table, needed to check the 1.5 m rule.
-- How to clean hands when there is no soap at all.
 
 ## Sources
 
@@ -109,6 +121,8 @@ Produce washing and cooking:
 | S5 | [A Guide to the Development of On-Site Sanitation (Franceys, Pickford, Reed; WHO 1992), table of contents and content PDF](https://iris.who.int/server/api/core/bitstreams/3f23ccf4-2ee8-44c5-a313-663a88697ea1/content) | A Guide to the Development of on-site Sanitation, © WHO, 1992 |
 | S6 | [WHO sanitation system fact sheet 1: dry or flush toilet with onsite disposal](https://cdn.who.int/media/docs/default-source/wash-documents/sanitation/sanitation-system-fact-sheets/fact-sheet-1---dry-or-flush-toilet-with-onsite-disposal.pdf?sfvrsn=b6e899d6_2) | not stated |
 | S7 | [WHO sanitation system fact sheet 5: dry or flush toilet with pit, effluent infiltration and offsite treatment of faecal sludge](https://cdn.who.int/media/docs/default-source/wash-documents/sanitation/sanitation-system-fact-sheets/fact-sheet-5---dry-or-flush-toilet-with-pit-effluent-infiltration-and-offsite-treatment-of-faecal-sludge.pdf?sfvrsn=ef1860ca_2) | not stated |
+| S8 | [Cholera outbreak : assessing the outbreak response and improving preparedness](https://iris.who.int/handle/10665/43017) | not stated |
+| S9 | [Guidelines on hand hygiene in community settings](https://iris.who.int/handle/10665/383649) | not stated |
 
 ## Quotes behind each fact
 
@@ -157,4 +171,12 @@ Produce washing and cooking:
 - **F52** (S6): "The tree should not be planted in raw excreta but into the soil filling on top of the pit contents"
 - **F53** (S7): "the bottom of the pit should be at least 1.5m above the water table"
 - **F54** (S7): "the shallow pit can be extended by building the pit upwards with the use of concrete rings or blocks."
+- **F58** (S8): "Liquid laundry bleach 5 200 ml 1 teacup or 6-oz tin"
+- **F64** (S8): "Add 100 ml of bleach to 9.9 litres of water"
+- **F69** (S9): "The use of water alone to wash hands is preferable to no handwashing at all."
+- **F70** (S9): "even if ash is sterile, from freshly burned wood, and then stored in or around the home, it can become contaminated."
+- **F71** (S9): "Ash, soil and sand are less effective and do not count as soap."
+- **F72** (S9): "they may be used as a last resort during health emergency situations where there is heightened risk of infectious disease transmission and no access to soap and water or ABHR."
+- **F77** (S9): "Hand drying using one’s own clothes can lead to recontamination of hands and is not recommended (43)."
+- **F901** (S8): "Household bleach Add 1 litre of bleach"
 

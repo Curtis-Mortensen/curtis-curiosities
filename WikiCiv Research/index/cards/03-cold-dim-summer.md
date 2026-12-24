@@ -1,7 +1,8 @@
 # Which crops still yield in a cold, dim summer?
 
 > Written by a small AI model from 10 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. That does not prove the source is right or that a method works. Have an expert check anything dangerous.
+> and a second model checked each line against its quotes. A larger AI model then read the whole card and corrected it.
+> No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
 ## Short answer
 - Potato is particularly suited to cool climates. Tuber soil optimum is 15–18 °C, with suggested day air of 25–32 °C and night air of 12–18 °C [F1, F3]
@@ -88,6 +89,9 @@ In the simulation, colder temperatures caused larger losses than changes in sunl
 | Urban plots | Sugar beet + spinach | 326 m² + 18 m² per person (yields assumed not reduced for sunlight) | [F112] |
 | Urban, if beet and spinach excluded | Turnips + chicory | 417 m² + 316 m² per person | [F113] |
 
+How many people city plots could feed in Palmerston North, New Zealand (about 91,800 people):
+
+| Scenario | Crops and land | People fed | Facts |
 |---|---|---|---|
 | 5 Tg nuclear winter | Sugar beet + spinach on 75% of potential UA land | 14,617 (15.9%) | [F115] |
 | 150 Tg nuclear winter | Turnips + chicory on 75% of potential UA land | 2,921 (3.2%) | [F114] |

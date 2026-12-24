@@ -1,16 +1,21 @@
 # Which essential medicines can be made or preserved locally?
 
-> Written by a small AI model from 12 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. That does not prove the source is right or that a method works. Have an expert check anything dangerous.
+> Written by a small AI model from 14 sources. Every quote was found word for word in its source,
+> and a second model checked each line against its quotes. A larger AI model then read the whole card and corrected it.
+> No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
 ## Short answer
 
 - **Oral rehydration salts (ORS)** are glucose and salts dissolved in drinking water. The new formula per litre is 2.6 g sodium chloride, 13.5 g anhydrous glucose, 1.5 g potassium chloride and 2.9 g trisodium citrate dihydrate [F1, F14].
+- **No ORS packets?** Stir one level teaspoon of salt (3 g) and 18 g of common sugar into 1 litre of safe water. It is effective but not generally recommended because the recipe is often forgotten and too little may be given. Measure carefully [F134].
 - **Alcohol hand rub:** a 1000 ml WHO Formulation II batch uses 751.5 ml of 99.8% isopropyl alcohol [F126].
 - **Antiseptic eye drops:** 0.5% povidone iodine is 5.0 ml of 10% solution made up to 100 ml with sterile saline [F87].
 - **Expired medicines** often keep most of their potency. Albuterol kept 98% of its active drug 20–30 years past expiry [F48]. Shelf-life extension needs analytical capacity [F26].
 
 ## Dangers
+
+- Avoid sugar-sweetened drinks during diarrhoea, such as fizzy drinks, commercial fruit juice and sweetened tea. They can make the diarrhoea worse and cause too much sodium in the blood [F136].
+- Hand rub catches fire easily: its flash point is about 17–19 °C, below normal room temperature. Allow no flames or smoking where it is made or stored [F904, F905].
 
 - Standard WHO ORS is unsuitable for severely malnourished children, who need less sodium and more potassium [F102].
 - Glucose monohydrate with trisodium citrate can liquefy the mixture in hot, humid conditions with prolonged exposure. Use anhydrous glucose only [F5, F45].
@@ -19,6 +24,20 @@
 - Discard any eye drop showing visible particles, and any leaking bottle [F95].
 
 ## Home sugar-salt drink for diarrhoea: safe recipe and dangers
+
+**The home drink:** 1 litre of safe water, 3 g table salt (one level teaspoon) and 18 g common sugar. Effective, but not generally recommended because recipes get forgotten or too little is given [F134].
+
+**How much to give after each loose stool:**
+
+| Age | Amount | Facts |
+|---|---|---|
+| Under 2 years | 50–100 ml | [F138] |
+| 2 up to 10 years | 100–200 ml | [F139] |
+| Everyone | As much as they want until the diarrhoea stops | [F137] |
+
+Keep feeding, and never stop breastfeeding [F143, F144].
+
+**Rice-based ORS (used in clinical studies, needs the ORS salts):**
 
 1. Cook rice powder at 50–80 g per litre of water for at least 10 minutes [F15].
 2. Add salts at the same concentrations as WHO ORS [F15].
@@ -35,11 +54,12 @@
 
 | WHO formulation | Ingredients | Facts |
 |---|---|---|
-| Formulation I, 1000 ml | 41.7 ml 3% H2O2 and 14.5 ml 98% glycerol into the flask | [F125] |
-| Formulation 1, 10-litre batch | 8333 ml ethanol 96% | [F82] |
-| Formulation II, 1000 ml | 751.5 ml isopropyl alcohol, 99.8% purity | [F126] |
+| Formulation 1, 10 litres | 8333 ml ethanol 96%, 417 ml hydrogen peroxide 3%, 145 ml glycerol 98% | [F82, F145] |
+| Formulation 2, 10 litres | 7515 ml isopropyl alcohol 99.8%, 417 ml hydrogen peroxide 3%, 145 ml glycerol 98% | [F901] |
 
 1. Use pharmacopoeial-quality reagents, not technical grade [F127].
+2. Top up to the 10-litre mark with sterile distilled or cold boiled water [F902].
+3. Bottle it, then keep the bottles for 72 hours before use [F903].
 2. Soak heat-resistant reusable bottles in boiling water before refilling [F83, F124].
 3. For 0.5% povidone iodine eye drops, mix 5.0 ml of 10% solution and make up to 100 ml with sterile saline [F87].
 4. Povidone iodine does not need sterilisation [F116].
@@ -73,7 +93,6 @@ No method, concentration or safety steps for this are available.
 - Expired epinephrine loses potency and becomes discoloured. No harmful degradation products have been found in expired epinephrine solution [F59].
 - Naloxone degradation product nornaloxone appeared after more than 20 years, but not in clinically significant amounts [F60].
 - During EpiPen shortages in Canada, Health Canada advised that for anaphylaxis with only an expired EpiPen, use it immediately and seek emergency medical care [F57].
-- For acute heart attack when only 162 mg expired aspirin is available, the chewed dose range is 160–325 mg. A non-expired 162 mg dose may be considered when it becomes available [F56].
 
 | Eye drop | Rule |
 |---|---|
@@ -85,8 +104,6 @@ No method, concentration or safety steps for this are available.
 ## Still unknown
 
 - The method, concentrations and safety steps for making chlorine disinfectant from salt and electricity.
-- Amounts for a home ORS made with ordinary household salt and sugar.
-- The ethanol quantity for a 1000 ml Formulation I hand rub batch.
 - Whether a particular expired medicine still works, since testing needs analytical capacity.
 
 ## Sources
@@ -105,6 +122,8 @@ No method, concentration or safety steps for this are available.
 | S14 | [Guide to Local Production: WHO-recommended Handrub Formulations (2010 PDF)](https://www.who.int/docs/default-source/documents/guidelines/guide-to-local-production.pdf) | not stated (the document carries only a WHO disclaimer of warranty) |
 | S15 | [WHO Guidelines on Hand Hygiene in Health Care (2009), PDF](https://iris.who.int/server/api/core/bitstreams/b7cdc469-d662-4958-adfd-949a750e5ad9/content) | © World Health Organization 2009. All rights reserved. Requests to reproduce or translate should be addressed to WHO Pre |
 | S16 | [Local production of WHO-recommended alcohol-based handrubs: feasibility, advantages, barriers and costs](https://www.who.int/publications-detail-redirect/local-production-of-who-recommended-alcohol-based-handrubs-feasibility-advantages-barriers-and-costs) | Copyright World Health Orgaization, 2013. Licence: CC BY-NC-SA 3.0 IGO |
+| S17 | [The treatment of diarrhoea : a manual for physicians and other senior health workers](https://iris.who.int/handle/10665/43209) | not stated |
+| S18 | [WHO: Guide to Local Production: WHO-recommended Handrub Formulations](https://www.who.int/docs/default-source/documents/guidelines/guide-to-local-production.pdf) | not stated |
 
 ## Quotes behind each fact
 
@@ -129,7 +148,6 @@ No method, concentration or safety steps for this are available.
 - **F52** (S5): "In a study by Zilker et al., 7 albuterol was found to retain almost 100 % of its original active drug after more than 20 years past its expiration dating."
 - **F53** (S5): "Expiration dates of all lots of evaluated naloxone were extended by the FDA for an additional 5 years."
 - **F55** (S5): "Expiration dates typically range up to three years, however, many medications may retain >90 % of their base potency well beyond this expiration period."
-- **F56** (S5): "administration of a non-expired 162 mg dose may be considered when it becomes available if only 162 mg of expired aspirin was initially used."
 - **F57** (S5): "In light of shortages, Health Canada has recommended that if you are experiencing an anaphylactic reaction and only have an expired EpiPen, you should use it immediately and seek emergency medical care."
 - **F59** (S5): "These studies demonstrated that, over time, epinephrine loses potency and becomes discolored, but there has been no evidence of harmful degradation products found in expired epinephrine solution."
 - **F60** (S5): "One potentially harmful degradation product of naloxone, nornaloxone (noroxymorphone), was detected in samples of naloxone that had been stored >20 years past their expiration dates, though this product was not found in clinically significant amounts."
@@ -161,12 +179,24 @@ No method, concentration or safety steps for this are available.
 - **F121** (S13): "Store protected from light. IF SOLUTION BECOMES CLOUDY - DISCARD"
 - **F122** (S13): "AUTOCLAVING IS NOT RECOMMENDED. Excessive heat destroys Dexamethasone."
 - **F124** (S14): "If heat-resistant, thermally disinfect bottles by boiling in water."
-- **F125** (S15): "b) H2O2 3%, 41.7 ml c) glycerol 98% ,14.5 ml"
 - **F126** (S15): "a) isopropyl alcohol (with a purity of 99.8%), 751.5 ml"
 - **F127** (S15): "Only pharmacopoeial quality reagents should be used (e.g. The International Pharmacopoeia) and not technical grade products."
 - **F128** (S16): "Local production of one of the WHO formulations was feasible in every participating site."
 - **F129** (S16): "Twenty-one (54%) of the sites had replaced a previously used ABH with one of the WHO formulations."
 - **F132** (S16): "Barriers to local production included difficulty in identifying staff with adequate skills, the need for staff training, and constraints in ingredient and dispenser procurement."
+- **F134** (S17): "A home-made solution containing 3g/l of table salt (one level teaspoonful) and 18g/l of common sugar (sucrose) is effective but is not generally recommended"
+- **F136** (S17): "Especially important are drinks sweetened with sugar, which can cause osmotic diarrhoea and hypernatraemia."
+- **F137** (S17): "The general rule is: give as much fluid as the child or adult wants until diarrhoea stops."
+- **F138** (S17): "children under 2 years of age: 50-100 ml (a quarter to half a large cup) of fluid;"
+- **F139** (S17): "children aged 2 up to 10 years: 100-200 ml (a half to one large cup);"
+- **F143** (S17): "Food should never be withheld and the child's usual foods should not be diluted."
+- **F144** (S17): "Food should never be withheld and the child's usual foods should not be diluted. Breastfeeding should always be continued."
+- **F145** (S18): "Hydrogen peroxide 3%: 417 ml"
+- **F901** (S18): "7515 ml • Hydrogen peroxide 3%: 417 ml • Hydrogen peroxide 3%: 417 ml • Glycerol 98%: 145 ml • Glycerol 98%: 145 ml"
+- **F902** (S18): "topped up to the 10-litre mark with sterile distilled or cold boiled water"
+- **F903** (S18): "in quarantine for 72 hours before use"
+- **F904** (S18): "The flash points of ethanol 80% (v/v) and isopropyl alcohol 75% (v/v) are 17.5°C and 19°C"
+- **F905** (S18): "Open flames and smoking must be strictly prohibited"
 
 ## Worth reading next
 
