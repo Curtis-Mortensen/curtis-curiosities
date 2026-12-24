@@ -1,0 +1,1085 @@
+{
+ "question": "How do we save seed that stays true and alive?",
+ "quotes_not_found": 0,
+ "rejected_by_checker": [
+  {
+   "id": "S2/4",
+   "why": "Omits that ambient storage applies only to some longer-lived species with controlled relative humidity (Standard 4.2.2)."
+  },
+  {
+   "id": "S3/12",
+   "why": "Quote's 'in all cases' sits in Step 2 constant-temperature tests after Step 1 fails; the claim broadens it to all unknown species."
+  },
+  {
+   "id": "S3/15",
+   "why": "Source says a lot 'can be considered unsuitable' above 5% infection; the claim makes rejection mandatory."
+  },
+  {
+   "id": "S5/8",
+   "why": "The one- or two-node selection criterion appears in neither the quote nor the passage; only the microstake sprouting part is supported."
+  },
+  {
+   "id": "S5/9",
+   "why": "Source gives 40–70 g as the optimum range, not a minimum; the claim's 'at least' misstates it."
+  },
+  {
+   "id": "S5/10",
+   "why": "Source says benefits diminish above 70 g, not that they stop growing; 'stop' misstates the effect."
+  },
+  {
+   "id": "S5/14",
+   "why": "Source concerns isolation for Xanthosoma and Colocasia; garlic is not part of this field inspection."
+  },
+  {
+   "id": "S5/17",
+   "why": "Source says seed potatoes are stored and transported in new bags, not planted in them."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "SEEDS TOOLKIT Module 6: Seed storage",
+   "link": "https://openknowledge.fao.org/server/api/core/bitstreams/cecaae8f-e7fd-4204-82cf-b79c2cdb39f8/content",
+   "found_through": "web search",
+   "licence": "CC BY-NC-SA 3.0 IGO (stated in the document: \"Licence: CC BY-NC-SA 3.0 IGO.\")",
+   "facts_kept": 11
+  },
+  {
+   "id": "S2",
+   "title": "Genebank Standards for Plant Genetic Resources for Food and Agriculture",
+   "link": "https://www.fao.org/4/mf804e/mf804e.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 15
+  },
+  {
+   "id": "S3",
+   "title": "Handbooks for Genebanks No. 8 Manual of Seed Handling in Genebanks",
+   "link": "https://www.fao.org/3/ah803e/ah803e.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 14
+  },
+  {
+   "id": "S4",
+   "title": "FAO Plant Production and Protection Paper 202",
+   "link": "https://www.fao.org/4/i1816e/i1816e00.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 15
+  },
+  {
+   "id": "S5",
+   "title": "Quality declared planting material - protocol and standards for vegetatively propagated crops",
+   "link": "https://www.fao.org/4/i1195e/i1195e00.pdf",
+   "found_through": "web search",
+   "licence": "All rights reserved. Reproduction and dissemination for educational or other non-commercial purposes are authorized without prior written permission provided the source is fully acknowledged (FAO, © FAO 2010).",
+   "facts_kept": 13
+  },
+  {
+   "id": "S6",
+   "title": "Quality declared planting material",
+   "link": "https://openknowledge.fao.org/server/api/core/bitstreams/42f533f8-a2e4-4848-9158-2d459f878cf6/content",
+   "found_through": "web search",
+   "licence": "All rights reserved. Reproduction and dissemination of material in this information product for educational or other non-commercial purposes are authorized without any prior written permission from the copyright holders provided the source is fully acknowledged. (FAO, © FAO 2010)",
+   "facts_kept": 15
+  },
+  {
+   "id": "S7",
+   "title": "SEEDS TOOLKIT Module 3: Seed quality assurance",
+   "link": "https://openknowledge.fao.org/server/api/core/bitstreams/b601435e-9c03-4ca5-8927-9f712418ec38/content",
+   "found_through": "web search",
+   "licence": "FAO encourages use, reproduction and dissemination of material in this information product. Except where otherwise indicated, material may be copied, downloaded and printed for private study, research and teaching purposes, or for use in non-commercial products or services, provided that appropriate acknowledgement of FAO as the source and copyright holder is given and that FAO's endorsement of users' views, products or services is not implied in any way.",
+   "facts_kept": 15
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "source": "S1",
+   "claim": "Cereal seed harvested above 13% moisture content must be handled with great care, because mould can grow and heating may occur.",
+   "quote": "At MC ≥ 13%, mould can grow and heating may occur.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Cereal seed, from harvest through transport, threshing and processing",
+   "part": 1
+  },
+  {
+   "id": "F2",
+   "source": "S1",
+   "claim": "Avoid drying seed below about 4% moisture content, because very low moisture content causes extreme desiccation and damage to seeds.",
+   "quote": "very low moisture content (MC < 4%) can result in extreme desiccation",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Seed in storage; general guidance",
+   "part": 1
+  },
+  {
+   "id": "F3",
+   "source": "S1",
+   "claim": "Tomato seed held at about 25 °C and 30% relative humidity reaches an equilibrium moisture content of about 6.3%.",
+   "quote": "Tomato  3.2  5.0  6.3  7.8  9.2  11.1  12.0",
+   "context_quote": "Table 2. Equilibrium moisture content of vegetable seeds at various relative humidity levels and approximately 25 °C (wb) | Moisture content at indicated relative humidity (%) | Vegetable 10 20 30 45 60 75 80 (columns: relative humidity %)",
+   "kind": "data",
+   "limits": "Approximately 25 °C, wet-bulb basis; indicative values only, not exact",
+   "part": 1
+  },
+  {
+   "id": "F4",
+   "source": "S1",
+   "claim": "Maize seed held at about 25 °C and 45% relative humidity reaches an equilibrium moisture content of about 10.4%.",
+   "quote": "Maize  6.6  8.4  10.4  12.9  14.7  18.9  24.6",
+   "context_quote": "Table 3. Equilibrium moisture content of cereal seeds at various relative humidity levels and approximately 25 °C (wb) | Moisture content at indicated relative humidity (%) | Cereal 15 30 45 60 75 90 100 (columns: relative humidity %)",
+   "kind": "data",
+   "limits": "Approximately 25 °C, wet-bulb basis; indicative values only, not exact",
+   "part": 1
+  },
+  {
+   "id": "F5",
+   "source": "S1",
+   "claim": "Gene bank seed is usually held under conditioned storage at –18 °C.",
+   "quote": "Seeds are normally held under conditioned storage, usually at –18 °C in foil",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Gene bank long-term storage of plant genetic resources; not a farm method",
+   "part": 1
+  },
+  {
+   "id": "F6",
+   "source": "S1",
+   "claim": "Gene bank seed collections should be tested for viability every 5–10 years.",
+   "quote": "tested for viability every 5–10 years.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Gene bank long-term storage collections",
+   "part": 1
+  },
+  {
+   "id": "F7",
+   "source": "S1",
+   "claim": "Recalcitrant seed can usually be stored only a few weeks or months before its viability is lost.",
+   "quote": "seeds can only be stored for a few weeks or months before viability is lost.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Recalcitrant seeds, mostly trees and shrubs such as mango and cacao",
+   "part": 1
+  },
+  {
+   "id": "F8",
+   "source": "S1",
+   "claim": "Recalcitrant seed can be treated with fungicide and placed in thin polythene bags while moist for short-term storage.",
+   "quote": "The seeds are treated with fungicide and placed in thin polythene bags in a moist,",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Recalcitrant seeds; short-term storage only",
+   "part": 1
+  },
+  {
+   "id": "F9",
+   "source": "S1",
+   "claim": "Carry over only high-quality seed for future planting seasons.",
+   "quote": "It is, therefore, important to carry over only high-quality seed for future",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Choosing seed lots to keep for the next planting season",
+   "part": 3
+  },
+  {
+   "id": "F10",
+   "source": "S1",
+   "claim": "Store early-generation seed in air-conditioned facilities.",
+   "quote": "Early-generation seed should be stored in air-conditioned facilities.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Early-generation seed, including potato seed stock; air-conditioning may be needed especially in tropical areas",
+   "part": 5
+  },
+  {
+   "id": "F11",
+   "source": "S1",
+   "claim": "Potato minitubers produced through tissue culture need air-conditioned storage until they are used to produce certified seed potato stocks.",
+   "quote": "minitubers of potato produced through tissue culture require air-conditioned storage until they are needed for the production",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Potato minitubers from tissue culture, before production of disease-free certified seed potato",
+   "part": 5
+  },
+  {
+   "id": "F12",
+   "source": "S2",
+   "claim": "Most-original and safety duplicate samples should be stored long-term (base collection) at -18 ± 3 °C and 15 ± 3 percent relative humidity.",
+   "quote": "Most-original-samples and safety duplicate samples should be stored under long-term conditions (base collections) at a temperature of -18 ± 3°C and relative humidity of 15 percent ± 3percent.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Base collections, long-term storage; the document's recommended conditions",
+   "part": 1
+  },
+  {
+   "id": "F13",
+   "source": "S2",
+   "claim": "Samples for medium-term storage (active collection) should be kept refrigerated at 5-10 °C and 15 ± 3 percent relative humidity.",
+   "quote": "For medium-term conditions (active collection) samples should be stored under refrigeration at 5-10 °C and relative humidity of 15 percent ± 3percent.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Active collections, medium-term storage",
+   "part": 1
+  },
+  {
+   "id": "F14",
+   "source": "S2",
+   "claim": "Seed kept in short-term storage is expected to stay high quality for at least eight years.",
+   "quote": "Short-term storage is expected to provide high quality seed for at least eight years and may be accomplished at ambient temperatures",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Short-term storage; ambient storage is suitable for some longer-lived species only if relative humidity is controlled according to Standard 4.2.2",
+   "part": 1
+  },
+  {
+   "id": "F15",
+   "source": "S2",
+   "claim": "Genebanks should dry seeds to the critical moisture level to get the full benefit of refrigerated or freezer storage, since drying below that level adds no longevity.",
+   "quote": "To realize the full benefit of refrigerated or freezer storage, it is recommended that genebanks dry seeds to the critical moisture level.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Seeds before refrigerated or freezer storage",
+   "part": 1
+  },
+  {
+   "id": "F16",
+   "source": "S2",
+   "claim": "For long-term stored seeds, keep storage temperature within ±3 °C of the set point and let out-of-range fluctuations last less than one week per year.",
+   "quote": "For long-term stored seeds, all attempts should be made to maintain storage temperatures within ±3 °C of the set temperature and to limit the total duration of fluctuations outside this range to less than one week per year.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Long-term storage",
+   "part": 1
+  },
+  {
+   "id": "F17",
+   "source": "S2",
+   "claim": "Glass or metal-foil laminate containers that are thick enough and well sealed can keep seed moisture at the desired level for up to 40 years, depending on local relative humidity and seal quality.",
+   "quote": "either glass containers that are sufficiently thick to avoid breakage or laminate packaging with a metal foil layer of adequate thickness will maintain desired moisture levels for up to 40 years",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Depends on ambient relative humidity at the storage location and the quality of the seal",
+   "part": 1
+  },
+  {
+   "id": "F18",
+   "source": "S2",
+   "claim": "Put a sachet of self-indicating silica gel, equilibrated to the drying environment, alongside the seeds in clear containers; a colour change means moisture has entered after a seal failure.",
+   "quote": "A change in colour of the silica gel inside the sachet (stored alongside the seeds) will indicate moisture ingress if the container seal fails.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Clear containers using perforated transparent plastic sachets",
+   "part": 1
+  },
+  {
+   "id": "F19",
+   "source": "S2",
+   "claim": "For short-lived seeds from cold temperate species, consider retesting viability at intervals of as few as three years and duplicating them into cryo-storage as a precaution.",
+   "quote": "For the latter, retesting intervals of as few as three years should be considered as well as duplication into cryo-storage as a precautionary measure.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Wild species from cold, temperate regions expected to be short-lived",
+   "part": 1
+  },
+  {
+   "id": "F20",
+   "source": "S2",
+   "claim": "For the initial germination test, use 200 seeds as a general guideline.",
+   "quote": "As a general guideline 200 seeds are recommended to be used for initial germination tests (ISTA, 2008).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Genebank germination tests following ISTA standard protocols",
+   "part": 4
+  },
+  {
+   "id": "F21",
+   "source": "S2",
+   "claim": "If initial germination is below 90 percent, use the sequential testing procedure of Ellis et al. (1985) to save seed in later tests during storage.",
+   "quote": "If the initial germination is less than 90 percent, the sequential testing procedure proposed by Ellis et al. (1985) can help to save seed in subsequent germination tests during storage.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Initial germination below 90 percent",
+   "part": 4
+  },
+  {
+   "id": "F22",
+   "source": "S2",
+   "claim": "Measure germination at two different times so you can see how fast and how slowly seeds germinate, and record abnormal seedlings.",
+   "quote": "It is recommended that germination be measured at two different times so as to have an idea of fast and slow germinating seeds.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Germination tests in genebanks; abnormal germinations are also recorded",
+   "part": 4
+  },
+  {
+   "id": "F23",
+   "source": "S2",
+   "claim": "Cut-test the seeds that did not germinate: firm, fresh ones are probably dormant and should be counted as viable.",
+   "quote": "Non-germinated seeds remaining at the end of a germination test should be cut-tested to assess whether they are dead or dormant. Seeds with firm, fresh tissue are likely to be dormant and should be counted as viable seeds.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Seeds left ungerminated at the end of a germination test",
+   "part": 4
+  },
+  {
+   "id": "F24",
+   "source": "S2",
+   "claim": "Regenerate out-crossing species in isolation, using special facilities and protection against weeds, pests and diseases.",
+   "quote": "Regeneration of accessions of out-crossing species should be made in isolation using special facilities and protection for weeds, pests and diseases.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Regeneration of out-crossing species in a genebank",
+   "part": 2
+  },
+  {
+   "id": "F25",
+   "source": "S2",
+   "claim": "Harvest in several passes during the fruiting season so the seed lot does not mix very different maturities.",
+   "quote": "In order to avoid differences in seed maturity in a seed sample, multiple harvests should be carried out during the fruiting season.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Seed regeneration and harvest of a genebank accession",
+   "part": 3
+  },
+  {
+   "id": "F26",
+   "source": "S2",
+   "claim": "Propagate only from true-to-type, healthy plant material.",
+   "quote": "Propagation should be done using true to type and healthy plant material.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Propagation of genebank accessions, including vegetatively propagated material",
+   "part": 5
+  },
+  {
+   "id": "F27",
+   "source": "S3",
+   "claim": "Store base-collection seed for long periods at -18° to -20°C to maintain viability.",
+   "quote": "Base collections are stored for long periods at below 0°C—usually at -18° to -20°C—to maintain seed viability.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Base collections (long-term security stores), not active collections",
+   "part": 1
+  },
+  {
+   "id": "F28",
+   "source": "S3",
+   "claim": "Keep active-collection seed in conditions that ensure at least 65% viability for 10–20 years.",
+   "quote": "These accessions are accessed frequently and maintained in conditions that ensure at least 65% viability for 10–20 years (FAO/IPGRI, 1994).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Active collections, i.e. accessions available for distribution",
+   "part": 1
+  },
+  {
+   "id": "F29",
+   "source": "S3",
+   "claim": "Close the seed container immediately after removing seeds so it does not take up moisture from the air.",
+   "quote": "Close the container immediately after removing the seeds for distribution to prevent uptake of moisture from ambient air.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "When drawing seeds from a container for distribution",
+   "part": 1
+  },
+  {
+   "id": "F30",
+   "source": "S3",
+   "claim": "Run the first viability monitoring test after ten years for base-collection seed stored at -18°C with over 90% initial germination.",
+   "quote": "should be conducted after ten years for seeds stored in base collections under preferred conditions (-18°C) with high initial viability (>90% germination).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Base collections under preferred conditions with high initial viability; poorer-longevity species and lower-viability lots need more frequent monitoring",
+   "part": 1
+  },
+  {
+   "id": "F31",
+   "source": "S3",
+   "claim": "Potato is mainly cross-pollinated by insects, so regenerate it using isolation or bagging.",
+   "quote": "Potato  Solanum tuberosum  Mainly CP  Insects  Isolation; bagging",
+   "context_quote": "Table title (truncated in source): \"haviour and pollination control mechanisms for regeneration of important crops.\" Column headings: Crop | Species | Pollination behaviour (crossing rate) | Pollination mechanism | Method of regeneration",
+   "kind": "instructions",
+   "limits": "Regenerating potato accessions; CP = cross-pollinating",
+   "part": 2
+  },
+  {
+   "id": "F32",
+   "source": "S3",
+   "claim": "Bag selected flower clusters with pollen-proof or pollinator-proof bags of linen or paper to block alien pollen.",
+   "quote": "bagging selected inflorescences with pollen-proof or pollinator-proof bags made of linen or paper and erecting temporary",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Out-breeding species where pollination control is needed",
+   "part": 2
+  },
+  {
+   "id": "F33",
+   "source": "S3",
+   "claim": "Rogue plants only when it is absolutely clear they are genuine mixtures of other accessions or varieties.",
+   "quote": "Roguing must be undertaken with caution and only when it is absolutely clear that the rogue plants are genuine mixtures of other accessions or varieties.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "During regeneration, when verifying accession identity",
+   "part": 3
+  },
+  {
+   "id": "F34",
+   "source": "S3",
+   "claim": "Avoid thinning regeneration plants; if thinning is required, thin plants at random.",
+   "quote": "Thinning should normally not be undertaken—if required, thin plants at random.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Regeneration plots",
+   "part": 3
+  },
+  {
+   "id": "F35",
+   "source": "S3",
+   "claim": "Pre-chill seeds on a moistened germination substrate at 3° to 5°C in a refrigerator for seven days before germinating them.",
+   "quote": "Seeds are placed in containers on a moistened germination substrate and kept at 3° to 5°C in a refrigerator for seven days.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Dormant seeds needing cold stratification; up to 14 days for more dormant seeds",
+   "part": 4
+  },
+  {
+   "id": "F36",
+   "source": "S3",
+   "claim": "For light-requiring species at constant temperature, illuminate the germination test for at least eight hours of every 24-hour cycle.",
+   "quote": "When using constant temperatures for germination of species where light is required, the tests should be illuminated for at least eight hours of every 24-hour cycle.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Species where light is required for germination",
+   "part": 4
+  },
+  {
+   "id": "F37",
+   "source": "S3",
+   "claim": "Use light intensity of 750–1250 lux from cool, white lamps for germination tests that need light.",
+   "quote": "Light intensity should be 750–1250 lux from cool, white lamps.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Germination tests where light is required",
+   "part": 4
+  },
+  {
+   "id": "F38",
+   "source": "S3",
+   "claim": "Moisten germination test paper with a 0.05% gibberellic acid solution made by dissolving 500 mg of GA3 in 1 l water.",
+   "quote": "Germination test paper is moistened with a 0.05% solution of gibberellic acid (GA3), prepared by dissolving 500 mg of GA3 in 1 l water.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Dormancy-breaking treatment for germination tests of species that need it",
+   "part": 4
+  },
+  {
+   "id": "F39",
+   "source": "S3",
+   "claim": "Good germination paper should let water rise at least 30 mm in two minutes when a 10-mm strip is held with about 20 mm immersed.",
+   "quote": "The minimum standard is a 30 mm rise in two minutes.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Moisture absorption test of germination paper using 10-mm wide strips with about 20 mm immersed in water",
+   "part": 4
+  },
+  {
+   "id": "F40",
+   "source": "S3",
+   "claim": "Examine a sample of 400 seeds, in replicates of 100 seeds each, to check seed health.",
+   "quote": "Usually, a sample of 400 seeds in replication of 100 seeds each is drawn for examination.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Seed-health standard; sample can be smaller for small seed lots",
+   "part": 5
+  },
+  {
+   "id": "F41",
+   "source": "S4",
+   "claim": "Each 5 °C drop in storage temperature roughly doubles the storage life of seed.",
+   "quote": "the rule of thumb for temperature during storage is that with every 5 °C reduction in storage temperature, the storage life of the seed is doubled.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "seed in storage; a rule of thumb, not a fixed value",
+   "part": 1
+  },
+  {
+   "id": "F42",
+   "source": "S4",
+   "claim": "Seed moisture percentage can be checked with a laboratory or portable moisture tester when the seed is bought.",
+   "quote": "be used to verify the moisture percentage of seed when it is purchased",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "seed purchased or kept in storage; the document gives no target moisture percentage",
+   "part": 1
+  },
+  {
+   "id": "F43",
+   "source": "S4",
+   "claim": "If relative humidity is high, seed moisture content rises and the seed deteriorates rapidly.",
+   "quote": "If the relative humidity is high, then the seed moisture content will be high and the seed will rapidly deteriorate.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "seed storage in humid conditions, such as tropical climates",
+   "part": 1
+  },
+  {
+   "id": "F44",
+   "source": "S4",
+   "claim": "Cross-pollinated crops can cross-pollinate between fields up to half a kilometre apart or more.",
+   "quote": "even up to a distance of half a kilometre or more.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "cross-pollinated crops; self-pollinated crops need less isolation",
+   "part": 2
+  },
+  {
+   "id": "F45",
+   "source": "S4",
+   "claim": "Rice, wheat, beans and tomatoes are self-pollinated crops, so they need less isolation from other varieties to keep seed pure.",
+   "quote": "Examples of self-pollinated crops are rice, wheat, beans and tomatoes.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "crop examples given in the document",
+   "part": 2
+  },
+  {
+   "id": "F46",
+   "source": "S4",
+   "claim": "After field inspection, remove undesirable plants (roguing) from a seed crop during its growing period to protect varietal purity.",
+   "quote": "Field inspection followed by roguing (removal of undesirable plants) during the growing period of the seed crop is",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "seed crops in the field; the document gives no number of plants to keep",
+   "part": 3
+  },
+  {
+   "id": "F47",
+   "source": "S4",
+   "claim": "Farmers can select plants for seed at harvest to keep some control over the next generation of seed.",
+   "quote": "Through selection of plants for seed at harvest, farmers can maintain a degree of control over the next generation of seed.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "cross-pollinated crops kept by farmers; the document gives no number of plants to select",
+   "part": 3
+  },
+  {
+   "id": "F48",
+   "source": "S4",
+   "claim": "Test at least 400 seeds, in replications of 100 seeds, for an accurate germination result.",
+   "quote": "In germination test procedures, call for testing of at least 400 seeds in replications of 100 seeds in order to have accurate and representative results.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "germination test of crop seed",
+   "part": 4
+  },
+  {
+   "id": "F49",
+   "source": "S4",
+   "claim": "Most seed germinates best at an alternating temperature between 20 °C and 30 °C, which ambient temperatures in most places can supply.",
+   "quote": "Most kinds of seed have an optimum germination temperature alternating between 20 °C and 30 °C (refer to ISTA rules).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "most crop seeds; ISTA rules give exact settings",
+   "part": 4
+  },
+  {
+   "id": "F50",
+   "source": "S4",
+   "claim": "Keep the germination test out of direct sunlight and in a room or shaded area, because direct sun heats the containers.",
+   "quote": "Containers with germinating seed should not be exposed to direct sunlight because of the occurrence of heating.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "germination tests done by hand in containers",
+   "part": 4
+  },
+  {
+   "id": "F51",
+   "source": "S4",
+   "claim": "Keep the germination substrate moist but not wet, and do not let it dry out.",
+   "quote": "It is important to maintain a moist seed environment, but not excessively wet.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "germination tests on paper, cloth or sand substrates",
+   "part": 4
+  },
+  {
+   "id": "F52",
+   "source": "S4",
+   "claim": "Check each germination test daily, check moisture levels, and remove any mouldy seed.",
+   "quote": "All germination tests should be checked daily to monitor moisture levels and remove mouldy seed.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "germination tests by hand",
+   "part": 4
+  },
+  {
+   "id": "F53",
+   "source": "S4",
+   "claim": "Report germination as the percentage of normal seedlings, averaged over four replications of 100 seeds.",
+   "quote": "total germination percentage of normal seedlings, based on the average of the four replications of 100 seeds;",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "laboratory germination tests following ISTA-style counts",
+   "part": 4
+  },
+  {
+   "id": "F54",
+   "source": "S4",
+   "claim": "Seed potato is often sourced from temperate areas because it is hard to produce in tropical areas.",
+   "quote": "The most important crop exception may be seed potato which, because of production difficulties in tropical areas, is often sourced from temperate sources.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "seed potato in emergency supply",
+   "part": 5
+  },
+  {
+   "id": "F55",
+   "source": "S4",
+   "claim": "For vegetative planting material such as potato tubers, field inspection or certification is an important way to check quality.",
+   "quote": "As a result, inspection or certification in the field is an important means of checking on quality.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "vegetative planting material, which cannot be tested like true seed in a lab",
+   "part": 5
+  },
+  {
+   "id": "F56",
+   "source": "S5",
+   "claim": "Store garlic bulbs in well-ventilated rooms at 1–2 °C and 60–70 percent relative humidity.",
+   "quote": "they are stored in well-ventilated rooms at\n  1–2oC and 60–70 percent RH",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Garlic bulbs for planting material, storage after curing",
+   "part": 1
+  },
+  {
+   "id": "F57",
+   "source": "S5",
+   "claim": "Do not let stored garlic bulbs stay above 70 percent relative humidity, because fungi can infect them.",
+   "quote": "Any garlic bulbs stored above 70 percent RH may be infected by\n  fungi and show disease.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Garlic bulbs in storage",
+   "part": 1
+  },
+  {
+   "id": "F58",
+   "source": "S5",
+   "claim": "Garlic bulb shelf life in the recommended storage environment is 90 to 210 days.",
+   "quote": "The shelf life in this environment could be from\n  90 to 210 days.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Garlic bulbs stored at 1–2 °C and 60–70 percent RH",
+   "part": 1
+  },
+  {
+   "id": "F59",
+   "source": "S5",
+   "claim": "Store cloves at 4 °C only for short periods, because they may start shooting at that temperature.",
+   "quote": "Cloves may start shooting when stored at 4oC, which\n  means their storage at this temperature should be for short periods.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Garlic cloves in storage",
+   "part": 1
+  },
+  {
+   "id": "F60",
+   "source": "S5",
+   "claim": "Cure garlic bulbs under hot air at 27 °C and 60 to 75 percent RH for about 48 hours.",
+   "quote": "The curing could\n  also be under hot air at 27oC and 60 to 75 percent RH for approximately 48\n  hours.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Garlic bulbs after harvest",
+   "part": 1
+  },
+  {
+   "id": "F61",
+   "source": "S5",
+   "claim": "For Xanthosoma seed stock, store in a fully ventilated place away from direct sunlight at 20–23 °C and 60 percent relative humidity, for no more than 45 days.",
+   "quote": "temperature should between 20–23 ºC with 60 percent relative humidity;\n  r storage of the seeds should not exceed 45 days;",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Xanthosoma/cocoyam planting material storage",
+   "part": 1
+  },
+  {
+   "id": "F62",
+   "source": "S5",
+   "claim": "Inspect stored cocoyam planting material every 15 days and remove any with disease, pest or post-harvest damage.",
+   "quote": "stock of seeds should be inspected every 15 days, all those with symptoms\n  of diseases, pests or post-harvest damage and infections should be eliminated",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Cocoyam (Xanthosoma) stored planting material",
+   "part": 1
+  },
+  {
+   "id": "F63",
+   "source": "S5",
+   "claim": "Rogue any plant with symptoms of virus, bacterial or fungal disease from a clone, and eliminate the whole clone, while keeping clones whose plants all grow vigorously and disease free.",
+   "quote": "In the event that any\n  plant of a clone shows any virus, bacterial or fungal disease or any undesirable\n  character, all the plants of the clone are eliminated (negative selection). Conversely,\n  if all the plants grow vigorously and disease free, the plants of the clone are\n  maintained",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Andean tubers (oca, ulluco, mashua) clone multiplication, rows of about 10 plants per clone",
+   "part": 3
+  },
+  {
+   "id": "F64",
+   "source": "S5",
+   "claim": "Plant each clone's seed tubers in separate rows of about 10 plants per clone in the following season.",
+   "quote": "the seed tubers of each clone are multiplied by\n  planting them in separated rows of about 10 plants per clone.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Andean tubers clone multiplication",
+   "part": 3
+  },
+  {
+   "id": "F65",
+   "source": "S5",
+   "claim": "Take sprout cuttings from healthy tubers by exposing them to diffuse light at room temperature, then detach sprouts of 3–8 cm long by an anticlockwise movement.",
+   "quote": "When the sprouts are about 3–8 cm long, they\nare detached from the tubers by an anticlockwise movement to minimize damage",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Andean tubers rapid multiplication",
+   "part": 4
+  },
+  {
+   "id": "F66",
+   "source": "S5",
+   "claim": "Clean and disinfect cocoyam corms and cormels by sectioning them into 15–25 gram segments before planting in trays or sand beds.",
+   "quote": "Section material in segments between 15–25 grams.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Cocoyam fast multiplication from in vitro-derived corms and cormels",
+   "part": 3
+  },
+  {
+   "id": "F67",
+   "source": "S5",
+   "claim": "For garlic, use bulbs of at least 2.5 cm diameter and 25 g weight as propagules for the next planting season, with varietal purity of at least 99.8 percent.",
+   "quote": "The bulbs to be used as propagules for the next planting\nseason should not be less than 2.5 cm diameter and 25 g weight.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Garlic planting material",
+   "part": 3
+  },
+  {
+   "id": "F68",
+   "source": "S5",
+   "claim": "Destroy potato haulm 3–4 weeks after the second inspection, or within one to two weeks if aphids are present and tubers have bulked.",
+   "quote": "In general, the haulm should be destroyed\n3–4 weeks after the second inspection. This\ncould be reduced to two or even one week\nif aphids are present and the tubers have\nbulked to sufficient size.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Potato seed crop in the field",
+   "part": 5
+  },
+  {
+   "id": "F69",
+   "source": "S6",
+   "claim": "Store cocoyam (Xanthosoma) planting material at 20–23 ºC and 60 percent relative humidity, fully ventilated and away from direct sunlight.",
+   "quote": "temperature should between 20–23 ºC with 60 percent relative humidity;",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Cocoyam (Xanthosoma) planting material held in storage; the document says no solid walls are needed but the material must be fully ventilated and kept away from direct sunlight",
+   "part": 1
+  },
+  {
+   "id": "F70",
+   "source": "S6",
+   "claim": "Do not keep cocoyam planting material in storage for more than 45 days.",
+   "quote": "storage of the seeds should not exceed 45 days;",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Cocoyam (Xanthosoma) planting material in storage",
+   "part": 1
+  },
+  {
+   "id": "F71",
+   "source": "S6",
+   "claim": "Store garlic bulbs in well-ventilated rooms at 1–2 °C and 60–70 percent relative humidity.",
+   "quote": "they are stored in well-ventilated rooms at 1–2oC and 60–70 percent RH.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Garlic bulbs in storage",
+   "part": 1
+  },
+  {
+   "id": "F72",
+   "source": "S6",
+   "claim": "Garlic bulbs stored above 70 percent relative humidity may become infected by fungi and show disease.",
+   "quote": "Any garlic bulbs stored above 70 percent RH may be infected by fungi and show disease.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Garlic bulbs in storage",
+   "part": 1
+  },
+  {
+   "id": "F73",
+   "source": "S6",
+   "claim": "Garlic cloves stored at 4 °C may start to sprout, so keep them at that temperature only for short periods.",
+   "quote": "Cloves may start shooting when stored at 4oC, which means their storage at this temperature should be for short periods.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Garlic cloves in storage",
+   "part": 1
+  },
+  {
+   "id": "F74",
+   "source": "S6",
+   "claim": "Garlic bulbs kept in the stated storage environment have a shelf life of about 90 to 210 days.",
+   "quote": "The shelf life in this environment could be from 90 to 210 days.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Garlic bulbs stored at 1–2 °C and 60–70 percent RH",
+   "part": 1
+  },
+  {
+   "id": "F75",
+   "source": "S6",
+   "claim": "Use garlic bulbs as propagules for the next season only if they are at least 2.5 cm in diameter and 25 g in weight.",
+   "quote": "The bulbs to be used as propagules for the next planting season should not be less than 2.5 cm diameter and 25 g weight.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Garlic bulbs selected for planting",
+   "part": 3
+  },
+  {
+   "id": "F76",
+   "source": "S6",
+   "claim": "Section cocoyam corms or cormels into pieces of 15–25 grams for fast multiplication.",
+   "quote": "Section material in segments between 15–25 grams.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Cocoyam corms and cormels from in vitro plants used for fast multiplication",
+   "part": 3
+  },
+  {
+   "id": "F77",
+   "source": "S6",
+   "claim": "Potato seed of 40–70 g gives the best returns overall, and seed larger than 80 g raises seed costs.",
+   "quote": "Overall, seed size of 40–70 g will provide optimum returns.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Potato seed tubers for planting; the second sentence of the same passage notes seeds larger than 80 g increase seed costs",
+   "part": 3
+  },
+  {
+   "id": "F78",
+   "source": "S6",
+   "claim": "Microtubers of at least 0.5 g can be planted just below the surface at 3 cm depth in the field.",
+   "quote": "microtubers of at least 0.5 g can be planted superficially at 3 cm depth in the field.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Potato microtubers used as seed",
+   "part": 3
+  },
+  {
+   "id": "F79",
+   "source": "S6",
+   "claim": "Garlic mites tolerate high temperatures but cannot survive below 11 °C, and mechanical damage to bulbs should be avoided because it lets them in.",
+   "quote": "Mites tolerate high temperatures but cannot survive temperatures below 11oC.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Garlic bulbs and cloves infested by Rhizoglyphus mites",
+   "part": 5
+  },
+  {
+   "id": "F80",
+   "source": "S6",
+   "claim": "Inspect cocoyam seed stock every 15 days and remove all material showing disease, pest or post-harvest damage or infection.",
+   "quote": "stock of seeds should be inspected every 15 days, all those with symptoms of diseases, pests or post-harvest damage and infections should be eliminated",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Cocoyam (Xanthosoma) planting material in storage",
+   "part": 5
+  },
+  {
+   "id": "F81",
+   "source": "S6",
+   "claim": "In cocoyam, remove plants with virus symptoms one month after planting for in vitro plants and plantlets, and two months after planting for corms or cormels.",
+   "quote": "make negative selections (roguing) to eliminate plants with virus symptoms, one month after planting in the case of in vitro plants and plantlets and two months in the case of corms or cormels;",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Cocoyam (Xanthosoma) crop grown for planting material",
+   "part": 5
+  },
+  {
+   "id": "F82",
+   "source": "S6",
+   "claim": "Destroy the potato haulm generally 3–4 weeks after the second field inspection.",
+   "quote": "In general, the haulm should be destroyed 3–4 weeks after the second inspection.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Potato seed crop; can be shortened to one or two weeks if aphids are present and tubers have bulked",
+   "part": 5
+  },
+  {
+   "id": "F83",
+   "source": "S6",
+   "claim": "Store and transport seed potatoes in new, unused bags.",
+   "quote": "Seed potatoes should be stored and transported in new and unused bags.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Potato seed tubers",
+   "part": 5
+  },
+  {
+   "id": "F84",
+   "source": "S7",
+   "claim": "Dry seed for long-term storage to 7–8% moisture content, then place it in tins with a desiccant and seal them watertight, or store it in a freezer.",
+   "quote": "The moisture content of samples for long-term storage must be lowered to 7–8%. These samples are then placed in appropriate tins containing a desiccant agent and sealed with a watertight seal or stored in a freezer.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "High-value samples such as pre-basic seed, research seed, hybrids, certain vegetable seeds and germplasm, kept for long-term storage",
+   "part": 1
+  },
+  {
+   "id": "F85",
+   "source": "S7",
+   "claim": "Store seed in a room with controlled temperature and humidity, since moisture content can change a lot if the storage room's conditions vary.",
+   "quote": "Moisture content can dramatically increase or decrease during storage, depending on the temperature and humidity of the storage room.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Seed samples held after receipt and before testing or during storage",
+   "part": 1
+  },
+  {
+   "id": "F86",
+   "source": "S7",
+   "claim": "Keep retained seed samples for at least one year after analysis so they can be retested for audit.",
+   "quote": "After analysis, the samples should be kept for ≥ 1 year to allow for audit retesting.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Seed samples after laboratory analysis",
+   "part": 1
+  },
+  {
+   "id": "F87",
+   "source": "S7",
+   "claim": "For self-pollinated crops, separate fields by about 2–3 m around the edges to prevent contamination, but cross-pollinated crops need much more, for example 400–500 m for maize.",
+   "quote": "For self-pollinated crops, 2–3 m around the edges of the field are sufficient to prevent contamination, but for cross-pollinated crops, a greater distance is required (e.g. for maize, 400–500 m).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Seed fields kept to maintain genetic identity; distances depend on species and seed class",
+   "part": 2
+  },
+  {
+   "id": "F88",
+   "source": "S7",
+   "claim": "Most countries require at least 2 m of isolation for self-pollinated crops such as cereals, and a permanent hedge or fence may replace the 2 m gap.",
+   "quote": "In most countries, for self-pollinated crops (e.g. cereals), the minimum isolation distance is 2 m, but greater distances may be required depending on the crop and grade.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Seed production fields under certification; the certifying authority sets the final requirement",
+   "part": 2
+  },
+  {
+   "id": "F89",
+   "source": "S7",
+   "claim": "Rogue off-type plants from the seed field at least once, preferably twice (before and after flowering), and remove them before they shed pollen.",
+   "quote": "Practise roguing at least once (but preferably twice – before and after flowering), and ensure that off-type plants are removed before they shed pollen.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Seed production fields; roguing removes off-types, other-crop plants and diseased plants",
+   "part": 3
+  },
+  {
+   "id": "F90",
+   "source": "S7",
+   "claim": "A seed lot with 99.9% varietal purity is rejected if 9 or more off-type plants are found among 4 000 plants observed.",
+   "quote": "the rejection rule (i.e. 9 or more off-type plants out of a sample of 4 000 plants observed)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Control plot or field counts of plants, not ears; for ears a different table applies",
+   "part": 3
+  },
+  {
+   "id": "F91",
+   "source": "S7",
+   "claim": "For a germination test, take 400 seeds at random from well-mixed pure seed, without choosing seeds by hand.",
+   "quote": "Take a sample of 400 seeds at random from well-mixed pure seed.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Top-of-paper germination test on pure seed",
+   "part": 4
+  },
+  {
+   "id": "F92",
+   "source": "S7",
+   "claim": "Sow four replicates of 100 seeds each in the germination test, spaced so that seedlings do not crowd each other.",
+   "quote": "Use four replicates of 100 seeds to ensure adequate spacing.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Top-of-paper germination test",
+   "part": 4
+  },
+  {
+   "id": "F93",
+   "source": "S7",
+   "claim": "Split the replicates to 50 seeds, or even 25 seeds when seed-borne pathogens or saprophytes are present, to reduce the effect of neighbouring seeds.",
+   "quote": "Split replicates of 50 seeds (or even 25, particularly where there are seed-borne pathogens or saprophytes present) to minimize the effect of adjacent seeds on seedling development.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Germination test replicates on paper substrate",
+   "part": 4
+  },
+  {
+   "id": "F94",
+   "source": "S7",
+   "claim": "For sand or organic medium, plant seeds on a level layer of moist medium and cover them with 10–20 mm of loose substrate, depending on seed size.",
+   "quote": "seeds are planted on a level layer of moist sand or organic growing medium and covered with 10–20 mm of uncompressed substrate, depending on the size of the seed.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Sand (S) or organic growing medium (O) germination tests",
+   "part": 4
+  },
+  {
+   "id": "F95",
+   "source": "S7",
+   "claim": "Keep the seed moist throughout the germination test period.",
+   "quote": "Keep the seed moist throughout the test period.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Germination test on any substrate",
+   "part": 4
+  },
+  {
+   "id": "F96",
+   "source": "S7",
+   "claim": "Use sand as the germination medium only if at least 90% of its particles pass through a 2.0 mm sieve.",
+   "quote": "Sand used as growing media must have ≥ 90% of the particles able to pass through a sieve with holes 2.0 mm wide.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Sand used as germination growing medium",
+   "part": 4
+  },
+  {
+   "id": "F97",
+   "source": "S7",
+   "claim": "To check viability by hand, soak maize seed 18 hours in water at 20 °C, cut it through the embryo and three-quarters of the endosperm, then stain in 1% tetrazolium solution for 2 hours at 30 °C.",
+   "quote": "the seeds are soaked for 18 hours in water at 20 °C, then cut longitudinally through the embryo and ¾ of the endosperm before staining in 1% tetrazolium solution for 2 hours at 30 °C.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Tetrazolium viability test for maize; other species need the timings in the ISTA Rules",
+   "part": 4
+  },
+  {
+   "id": "F98",
+   "source": "S7",
+   "claim": "For an accelerated ageing check, place seed on a dry wire mesh over 40 ml of distilled water in a sealed box and age it at 41 ± 0.3 °C for 72 hours.",
+   "quote": "Close the containers and place in the ageing chamber at 41 ± 0.3 °C for 72 hours.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Accelerated ageing test for soybean and similar seed, requires an ageing chamber",
+   "part": 4
+  }
+ ],
+ "parts": [
+  "How dry and cool seed must be, and how long each kind lasts",
+  "Which crops cross, and how far apart to grow them",
+  "How many plants to save from, and how to choose them",
+  "Germination test by hand",
+  "Keeping potato seed healthy"
+ ]
+}

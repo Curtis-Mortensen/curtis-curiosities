@@ -29,3 +29,13 @@ https://applications.emro.who.int/dsaf/dsa605.pdf,<urlopen error Tunnel connecti
 https://stacks.cdc.gov/view/cdc/11825/cdc_11825_DS1.pdf,HTTP Error 403: Forbidden
 https://stacks.cdc.gov/view/cdc/153527/cdc_153527_DS1.pdf,HTTP Error 403: Forbidden
 https://stacks.cdc.gov/view/cdc/41390/cdc_41390_DS1.pdf,HTTP Error 403: Forbidden
+https://www.nrcs.usda.gov/sites/default/files/2024-06/340-nhcp-cps-cover-crop-2024.pdf,HTTP Error 403: Forbidden
+https://www.cdc.gov/niosh/face/stateface/ak/98ak021.html,HTTP Error 403: Forbidden
+https://stacks.cdc.gov/view/cdc/166594/cdc_166594_DS1.pdf,HTTP Error 403: Forbidden
+https://www.cdc.gov/niosh/docs/2004-101/pdfs/2004-101_Welding-Cutting-Brazing-General-Requirements.pdf,HTTP Error 403: Forbidden
+https://stacks.cdc.gov/view/cdc/163898,HTTP Error 403: Forbidden
+https://stacks.cdc.gov/view/cdc/19474/cdc_19474_DS1.pdf,HTTP Error 403: Forbidden
+https://www.cdc.gov/niosh/idlh/7440439.html,HTTP Error 403: Forbidden
+https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=1232,<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
+https://fao.org/docrep/008/y7223e/y7223e0a.htm,<urlopen error [Errno -2] Name or service not known>
+https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10104438/fullTextXML,HTTP Error 500: 

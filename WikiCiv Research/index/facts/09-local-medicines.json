@@ -1,6 +1,6 @@
 {
  "question": "Which essential medicines can be made or preserved locally?",
- "quotes_not_found": 21,
+ "quotes_not_found": 55,
  "rejected_by_checker": [
   {
    "id": "F2",
@@ -21,6 +21,38 @@
   {
    "id": "F75",
    "why": "Quote only says no cross-country vaccine comparison exists; it does not support a claim about other essential medicines."
+  },
+  {
+   "id": "S11/3",
+   "why": "Omits the warning that these drops must not be used the week after surgery or in a perforating eye injury."
+  },
+  {
+   "id": "S11/9",
+   "why": "The 12-month shelf-life belongs to the adjacent Tetracaine formula; no atropine section is in the passage."
+  },
+  {
+   "id": "S11/15",
+   "why": "Omits the warning that phenylmercuric nitrate is not generally recommended due to allergy and mercury toxicity risks."
+  },
+  {
+   "id": "S11/16",
+   "why": "The quoted 12-month expiry is stated only for benzalkonium chloride; the PMN section shows no expiry."
+  },
+  {
+   "id": "S12/10",
+   "why": "Omits that if IV glucose cannot be given immediately, the NG dose is given first, changing the safe sequence."
+  },
+  {
+   "id": "S13/12",
+   "why": "Omits the 'once opened, use within 1 month' limit in the same shelf-life block, which is stricter and safety-relevant."
+  },
+  {
+   "id": "S13/18",
+   "why": "Omits the rule that once the stock bottle is opened, the remainder must be used within 1 month or re-sterilized."
+  },
+  {
+   "id": "S16/5",
+   "why": "Omits the caveat that barriers including quality control 'require further investigation'; local production safety is unproven."
   }
  ],
  "sources": [
@@ -95,6 +127,62 @@
    "found_through": "WHO IRIS",
    "licence": "not stated",
    "facts_kept": 5
+  },
+  {
+   "id": "S10",
+   "title": "Guide to local production: WHO-recommended handrub formulations",
+   "link": "https://iris.who.int/handle/10665/332005",
+   "found_through": "hand-picked",
+   "licence": "© World Health Organization, 2010. All rights reserved.",
+   "facts_kept": 2
+  },
+  {
+   "id": "S11",
+   "title": "The Local small-scale preparation of eye drops",
+   "link": "https://iris.who.int/handle/10665/60981",
+   "found_through": "hand-picked",
+   "licence": "All rights are reserved by the World Health Organization (WHO). The document may not be reviewed, abstracted, quoted, reproduced or translated, in part or in whole, without the prior written permission of WHO.",
+   "facts_kept": 12
+  },
+  {
+   "id": "S12",
+   "title": "Management of severe malnutrition : a manual for physicians and other senior health workers",
+   "link": "https://iris.who.int/handle/10665/41999",
+   "found_through": "hand-picked",
+   "licence": "© World Health Organization 1999. All rights reserved. Permission to reproduce or translate is requested from WHO's Office of Publications (stated in the document).",
+   "facts_kept": 12
+  },
+  {
+   "id": "S13",
+   "title": "The local small-scale preparation of eye drops : eye drop update 2002",
+   "link": "https://iris.who.int/handle/10665/67840",
+   "found_through": "hand-picked",
+   "licence": "All rights reserved by WHO. The document states it is not issued to the general public and may not be reviewed, abstracted, quoted, reproduced or translated without WHO's prior written permission.",
+   "facts_kept": 16
+  },
+  {
+   "id": "S14",
+   "title": "Guide to Local Production: WHO-recommended Handrub Formulations (2010 PDF)",
+   "link": "https://www.who.int/docs/default-source/documents/guidelines/guide-to-local-production.pdf",
+   "found_through": "web search",
+   "licence": "not stated (the document carries only a WHO disclaimer of warranty)",
+   "facts_kept": 1
+  },
+  {
+   "id": "S15",
+   "title": "WHO Guidelines on Hand Hygiene in Health Care (2009), PDF",
+   "link": "https://iris.who.int/server/api/core/bitstreams/b7cdc469-d662-4958-adfd-949a750e5ad9/content",
+   "found_through": "web search",
+   "licence": "© World Health Organization 2009. All rights reserved. Requests to reproduce or translate should be addressed to WHO Press.",
+   "facts_kept": 3
+  },
+  {
+   "id": "S16",
+   "title": "Local production of WHO-recommended alcohol-based handrubs: feasibility, advantages, barriers and costs",
+   "link": "https://www.who.int/publications-detail-redirect/local-production-of-who-recommended-alcohol-based-handrubs-feasibility-advantages-barriers-and-costs",
+   "found_through": "web search",
+   "licence": "Copyright World Health Orgaization, 2013. Licence: CC BY-NC-SA 3.0 IGO",
+   "facts_kept": 6
   }
  ],
  "facts": [
@@ -781,6 +869,533 @@
    "context_quote": "",
    "kind": "data",
    "limits": "In-use stability of multi-dose products after the container is opened; specific pharmacy dosing regimes."
+  },
+  {
+   "id": "F82",
+   "source": "S10",
+   "claim": "For a 10-litre batch of Formulation 1, pour in 8333 ml of ethanol 96%.",
+   "quote": "• Ethanol 96%: 8333 ml  • Isopropyl alcohol 99.8%:",
+   "context_quote": "Recommended amounts of products: FORMULATION 1 / FORMULATION 2",
+   "kind": "data",
+   "limits": "10-litre preparations of WHO handrub Formulation 1 (ethanol 96% as starting alcohol)",
+   "part": 2
+  },
+  {
+   "id": "F83",
+   "source": "S10",
+   "claim": "Soak heat-resistant reusable bottles in boiling water to thermally disinfect them before refilling.",
+   "quote": "3. If heat-resistant, thermally disinfect bottles by boiling in water.",
+   "context_quote": "Cleansing and disinfection process for reusable handrub bottles",
+   "kind": "instructions",
+   "limits": "Reusable handrub bottles; thermal disinfection preferred over chemical",
+   "part": 2
+  },
+  {
+   "id": "F84",
+   "source": "S11",
+   "claim": "Autoclave eye drops at 121-124°C for 15 minutes at 200 kPa (about 15 psi, one atmosphere above atmospheric pressure).",
+   "quote": "Autoclaving at 121-124°C for 15 minutes at 200 kPa (15 psi or 1 atmosphere above",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Sterilizing eye drop preparations in an autoclave; most eye drops in this document",
+   "part": 4
+  },
+  {
+   "id": "F85",
+   "source": "S11",
+   "claim": "Start counting sterilization time only from when the required temperature and pressure are reached.",
+   "quote": "from the time at which the required temperature and pressure are reached.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Autoclave sterilization of eye drops",
+   "part": 4
+  },
+  {
+   "id": "F86",
+   "source": "S11",
+   "claim": "Sterile 0.9% sodium chloride for diluting eye drops can be taken from an intravenous solution pack.",
+   "quote": "sodium chloride 0.9% solution from an intravenous solution pack.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Polyvidone iodine 0.5% eye drop preparation",
+   "part": 4
+  },
+  {
+   "id": "F87",
+   "source": "S11",
+   "claim": "To prepare 0.5% polyvidone iodine eye drops, mix 5.0 ml of 10% polyvidone iodine solution and make it up to 100 ml with sterile saline.",
+   "quote": "Mix 5.0 ml of polyvidone iodine 10% solution, making it up to 100 ml with sterile",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Polyvidone iodine 0.5% eye drops used as a topical antimicrobial",
+   "part": 2
+  },
+  {
+   "id": "F88",
+   "source": "S11",
+   "claim": "Polyvidone iodine eye drops kept at ambient temperature should be prepared freshly each month.",
+   "quote": "If kept at ambient temperatures, prepare freshly each month.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Polyvidone iodine 0.5% eye drops",
+   "part": 2
+  },
+  {
+   "id": "F89",
+   "source": "S11",
+   "claim": "Polyvidone iodine eye drops kept in a refrigerator at 2°C-8°C can be used for 6 months.",
+   "quote": "If kept in refrigerator (2°C-8°C): 6 months.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Polyvidone iodine 0.5% eye drops",
+   "part": 2
+  },
+  {
+   "id": "F90",
+   "source": "S11",
+   "claim": "Do not keep stocks of starting materials for longer than 5 years unless their quality can be checked.",
+   "quote": "It is, however, good practice not to keep stocks for longer than 5 years, unless their quality can be checked.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Initial stock of starting materials for eye drop preparation",
+   "part": 5
+  },
+  {
+   "id": "F91",
+   "source": "S11",
+   "claim": "Chloramphenicol 0.5% eye drops kept protected from light below 25°C should be used within 4 months.",
+   "quote": "If kept protected from light below 25°C, use within 4 months.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Chloramphenicol 0.5% eye drops; refrigerator storage preferred",
+   "part": 5
+  },
+  {
+   "id": "F92",
+   "source": "S11",
+   "claim": "Once opened, chloramphenicol eye drops must be used within 2 weeks.",
+   "quote": "Once opened, use within 2 weeks.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Chloramphenicol 0.5% eye drops",
+   "part": 5
+  },
+  {
+   "id": "F93",
+   "source": "S11",
+   "claim": "Gentamicin 0.3% eye drops kept at room temperature below 25°C should be used within 3 months.",
+   "quote": "If kept at room temperature (below 25°C), use within 3 months.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Gentamicin 0.3% eye drops; refrigerated storage at 2°C-8°C allows 12 months",
+   "part": 5
+  },
+  {
+   "id": "F94",
+   "source": "S11",
+   "claim": "Tropicamide eye drops must not be kept in a refrigerator; store them preferably at 15°C-20°C.",
+   "quote": "THESE DROPS MUST NOT BE KEPT IN A REFRIGERATOR, but stored preferably at 15°C-20°C, and",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Tropicamide 0.5% and 1.0% eye drops",
+   "part": 5
+  },
+  {
+   "id": "F95",
+   "source": "S11",
+   "claim": "Discard eye drops that show visible particles, and discard any leaking bottle.",
+   "quote": "If there is particulate matter, the eye drops should be discarded.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "All eye drops after inspection in a viewing box",
+   "part": 5
+  },
+  {
+   "id": "F96",
+   "source": "S12",
+   "claim": "To make ReSoMal at home, dilute one packet of standard WHO ORS in 2 litres of water and add 50 g of sucrose and 40 ml of mineral mix solution.",
+   "quote": "ReSoMal can also be made by diluting one packet of the standard WHO-recommended ORS in 2 litres of water, instead of 1 litre, and adding 50 g of sucrose (25 g/l) and 40 ml (20 ml/l) of mineral mix solution",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "For severely malnourished children; the mineral mix solution is the one described in Appendix 4.",
+   "part": 1
+  },
+  {
+   "id": "F97",
+   "source": "S12",
+   "claim": "Usually 70–100 ml of ReSoMal per kg of body weight is enough to restore normal hydration.",
+   "quote": "Between 70 and 100 ml of ReSoMal per kg of body weight is usually enough to restore normal hydration.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Severely malnourished children being rehydrated with ReSoMal.",
+   "part": 1
+  },
+  {
+   "id": "F98",
+   "source": "S12",
+   "claim": "Start ReSoMal at 5 ml/kg every 30 minutes for the first 2 hours, then give 5–10 ml/kg per hour.",
+   "quote": "starting with 5 ml/kg every 30 minutes for the first 2 hours orally or by NG tube, and then 5–10 ml/kg per hour.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Severely malnourished children; the slower rate is used because these children are not like those who are not malnourished.",
+   "part": 1
+  },
+  {
+   "id": "F99",
+   "source": "S12",
+   "claim": "Stop ReSoMal if breathing and pulse rates increase, jugular veins become engorged, or oedema increases.",
+   "quote": "ReSoMal should be stopped if: — the respiratory and pulse rates increase;",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "During ReSoMal rehydration of severely malnourished children; these are signs of overhydration.",
+   "part": 1
+  },
+  {
+   "id": "F100",
+   "source": "S12",
+   "claim": "After each loose stool, give older children 100–200 ml of ReSoMal, and continue until diarrhoea stops.",
+   "quote": "after each loose stool, while older children should receive 100–200 ml.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Replacement of ongoing stool losses; children under 2 years receive 50–100 ml after each loose stool instead.",
+   "part": 1
+  },
+  {
+   "id": "F101",
+   "source": "S12",
+   "claim": "Fast breathing means 50 or more breaths per minute at 2 to 12 months of age, or 40 or more per minute at 12 months to 5 years.",
+   "quote": "Fast breathing is defined here as 50 breaths per minute or more if the child is aged 2 months up to 12 months and 40 breaths per minute or more if the child is aged 12 months up to 5 years.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Children under 5 years in this manual; fast breathing is a reason to give ReSoMal by NG tube.",
+   "part": 1
+  },
+  {
+   "id": "F102",
+   "source": "S12",
+   "claim": "Standard WHO ORS is unsuitable for severely malnourished children, whose ORS should contain less sodium and more potassium.",
+   "quote": "Because severely malnourished children are deficient in potassium and have abnormally high levels of sodium, the oral rehydration salts (ORS) solution should contain less sodium and more potassium than the standard WHO-recommended solution.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Severely malnourished children; ordinary ORS may harm them because of their electrolyte imbalance.",
+   "part": 1
+  },
+  {
+   "id": "F103",
+   "source": "S12",
+   "claim": "IV fluid easily causes overhydration and heart failure, so use it only when there are definite signs of shock.",
+   "quote": "IV infusion easily causes overhydration and heart failure and should be used only when there are definite signs of shock.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Severely malnourished children needing rehydration.",
+   "part": 1
+  },
+  {
+   "id": "F104",
+   "source": "S12",
+   "claim": "When only 50% glucose is available for hypoglycaemia, dilute one part of it with four parts of sterile water.",
+   "quote": "If only 50% glucose solution is available, dilute one part to four parts of sterile water.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Treatment of hypoglycaemia in severely malnourished children when 50% glucose is the only solution at hand.",
+   "part": 4
+  },
+  {
+   "id": "F105",
+   "source": "S12",
+   "claim": "Treat as hypoglycaemia when blood glucose is below 54 mg/dl (3 mmol/l).",
+   "quote": "All severely malnourished children are at risk of developing hypoglycaemia (blood glucose <54 mg/dl or <3 mmol/l)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Severely malnourished children; treat without laboratory confirmation if suspected.",
+   "part": 4
+  },
+  {
+   "id": "F106",
+   "source": "S12",
+   "claim": "Feed a severely malnourished child at least every 2 or 3 hours, day and night, to prevent hypoglycaemia.",
+   "quote": "To prevent hypoglycaemia the child should be fed at least every 2 or 3 hours day and night",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Severely malnourished children, including during travel to hospital.",
+   "part": 4
+  },
+  {
+   "id": "F107",
+   "source": "S12",
+   "claim": "Warm a severely malnourished child if rectal temperature is below 35.5 °C or underarm temperature is below 35.0 °C.",
+   "quote": "If the rectal temperature is below 35.5 °C (95.9 °F) or the underarm temperature is below 35.0 °C (95.0 °F), the child should be warmed.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Severely malnourished children, especially infants under 12 months, children with marasmus, large areas of damaged skin or serious infections.",
+   "part": 4
+  },
+  {
+   "id": "F108",
+   "source": "S13",
+   "claim": "To sterilize sealed eye drop bottles without an autoclave, steam them in a water bath at 100°C for 30 minutes, or as near that temperature as possible depending on altitude.",
+   "quote": "The simplest way to sterilize the drops, once dispensed and sealed in the bottles, is by the use of a WATER BATH - which involves steaming the bottles at 100°C for 30 minutes (or as near this temperature as possible, depending on altitude).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Eye drops in sealed bottles; water-bath steaming at sea level; adjust time for altitude per the document's table",
+   "part": 4
+  },
+  {
+   "id": "F109",
+   "source": "S13",
+   "claim": "Autoclave the standard eye drop stock solutions for 15 minutes at 121–124°C at 200 kPa (15 psi, 1 atmosphere above atmospheric pressure).",
+   "quote": "Autoclave for 15 minutes at 121-124°C at 200 kPa (15 psi or 1 atmosphere above",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Autoclave with steam; applies to cetrimide and benzalkonium stock preservatives and tetracaine, lidocaine and gentamicin drops that tolerate autoclaving",
+   "part": 4
+  },
+  {
+   "id": "F110",
+   "source": "S13",
+   "claim": "Before autoclaving, let steam vent freely from the open air exhaust valve for about 5 minutes so that all air is pushed out of the sterilizer.",
+   "quote": "Wait until air exhaust valve has been venting steam freely, for about 5 minutes.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Pressure autoclave with air exhaust valve",
+   "part": 4
+  },
+  {
+   "id": "F111",
+   "source": "S13",
+   "claim": "Start the 15-minute autoclave timing only after the target pressure has been reached and is steady, and allow the autoclave to cool slowly before opening.",
+   "quote": "IT IS MOST IMPORTANT NOT TO START TIMING until the desired pressure has been reached and is steady.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Pressure autoclave at 15 psi",
+   "part": 4
+  },
+  {
+   "id": "F112",
+   "source": "S13",
+   "claim": "Turn the water still on at least two hours before eye drop preparation starts so freshly distilled water is available.",
+   "quote": "This means that the water still has to be turned on TWO HOURS before eye drop preparation starts,",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Water still used to make eye drops",
+   "part": 4
+  },
+  {
+   "id": "F113",
+   "source": "S13",
+   "claim": "Freshly distilled water is only fresh on the day it is distilled; water kept until the next day may be used only for washing and rinsing, not for making the drops.",
+   "quote": "\"FRESHLY\" distilled water is, by definition, only fresh the day it is distilled.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Distilled water for preparing eye drops",
+   "part": 4
+  },
+  {
+   "id": "F114",
+   "source": "S13",
+   "claim": "When the water still is running correctly, distilled water should start to flow after about 10 minutes, and it must not be so hot that it carries steam.",
+   "quote": "The distilled water should start to flow after approximately 10 minutes, and MUST NOT BE",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Electric water still during startup",
+   "part": 4
+  },
+  {
+   "id": "F115",
+   "source": "S13",
+   "claim": "Make povidone iodine eye drops up to full volume with 0.9% sodium chloride (normal saline) solution, using standard IV normal saline if available.",
+   "quote": "Make up to full volume with Sodium Chloride 0.9% solution, using standard IV normal saline, if available",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Povidone iodine 1% and 5% eye drops",
+   "part": 2
+  },
+  {
+   "id": "F116",
+   "source": "S13",
+   "claim": "Povidone iodine does not need sterilization because it is a strong antiseptic with a wide antimicrobial spectrum.",
+   "quote": "This is such a strong antiseptic that it DOES NOT REQUIRE STERILIZATION.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Povidone iodine eye drops made at village level",
+   "part": 2
+  },
+  {
+   "id": "F117",
+   "source": "S13",
+   "claim": "Povidone iodine can be prepared from the widely available 10% aqueous solution sold as Betadine, and the drops stay stable at ambient temperatures even in the tropics.",
+   "quote": "It is prepared either from povidone powder or from the 10% aqueous solution widely available as 'Betadine’.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Povidone iodine eye drops",
+   "part": 2
+  },
+  {
+   "id": "F118",
+   "source": "S13",
+   "claim": "Povidone iodine eye drops kept at room temperature (below 25°C) should be prepared freshly each month.",
+   "quote": "Ifkept at room temperature (below 25°C), prepare freshly each month",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Povidone iodine 1% eye drops stored below 25°C",
+   "part": 5
+  },
+  {
+   "id": "F119",
+   "source": "S13",
+   "claim": "Discard gentamicin 0.3% eye drops if they become discoloured.",
+   "quote": "If drops become discoloured — DISCARD",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Gentamicin 0.3% eye drops",
+   "part": 5
+  },
+  {
+   "id": "F120",
+   "source": "S13",
+   "claim": "Discard phenylephrine 10% eye drops if a red discoloration develops.",
+   "quote": "If a RED discoloration develops, DISCARD",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Phenylephrine HCl 10% eye drops, stored in the dark in a refrigerator",
+   "part": 5
+  },
+  {
+   "id": "F121",
+   "source": "S13",
+   "claim": "Discard tetracaine 0.5% eye drops if the solution becomes cloudy, and protect them from light.",
+   "quote": "Store protected from light. IF SOLUTION BECOMES CLOUDY - DISCARD",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Tetracaine (amethocaine) 0.5% eye drops",
+   "part": 5
+  },
+  {
+   "id": "F122",
+   "source": "S13",
+   "claim": "Dexamethasone 0.1% eye drops must not be autoclaved, because excessive heat destroys dexamethasone; they are steamed at 100°C for 30 minutes instead.",
+   "quote": "AUTOCLAVING IS NOT RECOMMENDED. Excessive heat destroys Dexamethasone.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Dexamethasone sodium phosphate 0.1% eye drops",
+   "part": 4
+  },
+  {
+   "id": "F123",
+   "source": "S13",
+   "claim": "Once opened, the cetrimide 0.5% stock preservative must be used within one month, then discarded.",
+   "quote": "ONCE OPENED USE WITHIN ONE MONTH, THEN DISCARD",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Cetrimide 0.5% stock solution",
+   "part": 5
+  },
+  {
+   "id": "F124",
+   "source": "S14",
+   "claim": "Reusable handrub bottles can be thermally disinfected by boiling in water if they are heat-resistant.",
+   "quote": "If heat-resistant, thermally disinfect bottles by boiling in water.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Reusable handrub bottles that are heat-resistant; thermal disinfection is preferred",
+   "part": 2
+  },
+  {
+   "id": "F125",
+   "source": "S15",
+   "claim": "For the first WHO handrub formulation, add 41.7 ml of 3% H2O2 and 14.5 ml of 98% glycerol to the 1000 ml flask.",
+   "quote": "b) H2O2 3%, 41.7 ml c) glycerol 98% ,14.5 ml",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Local production of WHO handrub Formulation I, 1000 ml batch",
+   "part": 2
+  },
+  {
+   "id": "F126",
+   "source": "S15",
+   "claim": "For the second WHO handrub formulation, pour 751.5 ml of isopropyl alcohol with 99.8% purity into a 1000 ml graduated flask.",
+   "quote": "a) isopropyl alcohol (with a purity of 99.8%), 751.5 ml",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Local production of WHO handrub Formulation II, 1000 ml batch",
+   "part": 2
+  },
+  {
+   "id": "F127",
+   "source": "S15",
+   "claim": "Use only pharmacopoeial-quality reagents for handrub production, not technical-grade products.",
+   "quote": "Only pharmacopoeial quality reagents should be used (e.g. The International Pharmacopoeia) and not technical grade products.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Raw materials for local production of WHO handrub formulations",
+   "part": 2
+  },
+  {
+   "id": "F128",
+   "source": "S16",
+   "claim": "Local production of one of the WHO alcohol-based handrub formulations was feasible at every participating site.",
+   "quote": "Local production of one of the WHO formulations was feasible in every participating site.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "2011 online survey of 34 health-care facilities and 5 private companies in 29 countries",
+   "part": 2
+  },
+  {
+   "id": "F129",
+   "source": "S16",
+   "claim": "In 21 sites (54%), a previously used alcohol-based handrub was replaced with one of the WHO formulations.",
+   "quote": "Twenty-one (54%) of the sites had replaced a previously used ABH with one of the WHO formulations.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "2011 online survey of 34 health-care facilities and 5 private companies in 29 countries",
+   "part": 2
+  },
+  {
+   "id": "F130",
+   "source": "S16",
+   "claim": "In 32 sites, the locally produced WHO formulation was well tolerated and accepted by health-care workers.",
+   "quote": "In 32 sites, the WHO formulation that had been produced was well tolerated and accepted by health-care workers.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Sites that produced the WHO formulation in the 2011 survey",
+   "part": 2
+  },
+  {
+   "id": "F131",
+   "source": "S16",
+   "claim": "The WHO alcohol-based handrub formulations are less expensive than marketed alcohol-based handrubs.",
+   "quote": "The WHO formulations were found to be less expensive than marketed ABHs.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Cost comparison reported in the 2011 survey; no specific amounts given in the document",
+   "part": 2
+  },
+  {
+   "id": "F132",
+   "source": "S16",
+   "claim": "Local production of these handrubs is hindered by difficulty finding staff with adequate skills, the need for staff training, and limited procurement of ingredients and dispensers.",
+   "quote": "Barriers to local production included difficulty in identifying staff with adequate skills, the need for staff training, and constraints in ingredient and dispenser procurement.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Barriers reported in the 2011 survey of health-care facilities and private companies",
+   "part": 2
+  },
+  {
+   "id": "F133",
+   "source": "S16",
+   "claim": "The smell of the WHO formulations, along with ingredient and dispenser procurement and quality control, are potential barriers to local production that the document says require further investigation.",
+   "quote": "Potential barriers to their local production – such as their smell and problems in the procurement of ingredients and dispensers and in performing quality control – require further investigation.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Potential barriers noted in the document's lessons learnt; not yet investigated",
+   "part": 2
   }
+ ],
+ "parts": [
+  "Home sugar-salt drink for diarrhoea: safe recipe and dangers",
+  "Alcohol hand rub and antiseptics made locally",
+  "Making chlorine disinfectant from salt and electricity",
+  "Sterile water and saline: what it takes",
+  "Which stored drugs last past expiry and which turn dangerous"
  ]
 }

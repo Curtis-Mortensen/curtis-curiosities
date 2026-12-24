@@ -1,6 +1,6 @@
 {
  "question": "How do I test soil pH, salt and potassium by hand?",
- "quotes_not_found": 4,
+ "quotes_not_found": 11,
  "rejected_by_checker": [
   {
    "id": "F36",
@@ -13,6 +13,46 @@
   {
    "id": "F80",
    "why": "Source says measurements could potentially have been impacted by evaporation; the claim states it affected results."
+  },
+  {
+   "id": "S10/11",
+   "why": "Source gives only the 2-hour timing; it never says the 2-hour reading gives clay content."
+  },
+  {
+   "id": "S11/8",
+   "why": "Source calls the STPB method accurate and simple, so 'not a simple field test' is unsupported and conflicts with the stated simplicity."
+  },
+  {
+   "id": "S12/5",
+   "why": "Source says composite sample of 'specific plant parts', not leaves. The claim narrows the plant part to leaf without support."
+  },
+  {
+   "id": "S12/6",
+   "why": "Source's lime limits are 'the general advice' specifically 'In Europe'. The claim drops that regional scope and applies it generally."
+  },
+  {
+   "id": "S13/7",
+   "why": "Claim puts grinding before oven drying; passage says air drying, then oven drying at 70 °C, then grinding."
+  },
+  {
+   "id": "S13/12",
+   "why": "Passage gives these limits as general advice for Europe; claim drops the 'In Europe' condition and generalizes."
+  },
+  {
+   "id": "S13/13",
+   "why": "Passage says a special acidity test is recommended to avoid unwanted damage; claim omits this safety warning."
+  },
+  {
+   "id": "S16/2",
+   "why": "Source says 'little justification' for other tests; the claim turns this into an absolute 'test only' instruction, dropping the hedge and the attribution to Doll & Lucas."
+  },
+  {
+   "id": "S16/7",
+   "why": "Source's timing rule applies 'for many plants'; the claim drops that scope qualifier and presents it as universal."
+  },
+  {
+   "id": "S16/10",
+   "why": "Claim omits that salt-solution pH values are normally lower than pH-H2O, so they are not interchangeable with water readings."
   }
  ],
  "sources": [
@@ -87,6 +127,62 @@
    "found_through": "Europe PMC",
    "licence": "cc by",
    "facts_kept": 12
+  },
+  {
+   "id": "S10",
+   "title": "Guide to laboratory establishment for plant nutrient analysis (FAO Fertilizer and Plant Nutrition Bulletin 19), full PDF",
+   "link": "https://www.fao.org/4/i0131e/i0131e00.pdf",
+   "found_through": "web search",
+   "licence": "All rights reserved. Reproduction and dissemination of material in this information product for educational or other non-commercial purposes are authorized without any prior written permission from the copyright holders provided the source is fully acknowledged. (FAO, © FAO 2008)",
+   "facts_kept": 12
+  },
+  {
+   "id": "S11",
+   "title": "Guide to laboratory establishment for plant nutrient analysis, Chapter 5: Water analysis (salts in irrigation water)",
+   "link": "https://www.fao.org/4/i0131e/i0131e01.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 7
+  },
+  {
+   "id": "S12",
+   "title": "FAO Fertilizer and Plant Nutrition Bulletin 16: Plant nutrition for food security (N, P, K deficiency symptoms)",
+   "link": "https://www.fao.org/4/a0443e/a0443e.pdf",
+   "found_through": "web search",
+   "licence": "All rights reserved. Reproduction and dissemination of material in this information product for educational or other non-commercial purposes are authorized without any prior written permission from the copyright holders provided the source is fully acknowledged. Reproduction for resale or other commercial purposes is prohibited without written permission. © FAO 2006",
+   "facts_kept": 9
+  },
+  {
+   "id": "S13",
+   "title": "FAO Fertilizer and Plant Nutrition Bulletin 16: Plant nutrition for food security (OpenKnowledge copy)",
+   "link": "https://openknowledge.fao.org/server/api/core/bitstreams/b66da618-027b-4124-a5c7-f870cd671484/content",
+   "found_through": "web search",
+   "licence": "All rights reserved. Reproduction and dissemination of material in this information product for educational or other non-commercial purposes are authorized without any prior written permission from the copyright holders provided the source is fully acknowledged. Reproduction for resale or other commercial purposes is prohibited without written permission. (© FAO 2006)",
+   "facts_kept": 10
+  },
+  {
+   "id": "S14",
+   "title": "Irrigation Manual Module 3: Agronomic Aspects of Irrigated Crop Production (crop visual indicators table)",
+   "link": "https://openknowledge.fao.org/server/api/core/bitstreams/614dd18f-5d69-42cc-9e02-2894497c7ca2/content",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 10
+  },
+  {
+   "id": "S15",
+   "title": "FAO home-garden nutrient deficiency table (x3996e, chapter 19)",
+   "link": "https://www.fao.org/4/x3996e/x3996e19.htm",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 4
+  },
+  {
+   "id": "S16",
+   "title": "Soil and plant testing and analysis as a basis of fertilizer recommendations (FAO Soils Bulletin 38/2)",
+   "link": "https://www.fao.org/4/ar118e/ar118e.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 8
   }
  ],
  "facts": [
@@ -926,6 +1022,612 @@
    "context_quote": "",
    "kind": "data",
    "limits": "Derived from a single-year, contrast-selected dataset in southern Xinjiang; not validated externally and not physiological thresholds."
+  },
+  {
+   "id": "F97",
+   "source": "S10",
+   "claim": "Plant-available potassium is extracted from soil with neutral 1 molar ammonium acetate and then measured on a flame photometer.",
+   "quote": "Potassium present in the soil is extracted with neutral ammonium acetate of 1 molarity. This is considered as plant-available K in the soils. It is estimated with the help of a flame photometer",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Laboratory method for available soil K; the document gives no simple hand test for potassium",
+   "part": 1
+  },
+  {
+   "id": "F98",
+   "source": "S10",
+   "claim": "For a soil whose buffer-solution pH is 6.0, about 12.00 tonnes/ha of CaCO3 is needed to reduce acidity.",
+   "quote": "6.0  12.00  9.36  14.40  18.00  13.08",
+   "context_quote": "TABLE 5 Lime required to reduce soil acidity; columns: pH (after buffer), CaCO3, Ca(OH)2, Marl, Limestone, Dolomite (tonnes/ha)",
+   "kind": "data",
+   "limits": "Buffer method (Woodruff's buffer, used when soil pH is below 5.0); values are tonnes per hectare for each liming material",
+   "part": 3
+  },
+  {
+   "id": "F99",
+   "source": "S10",
+   "claim": "For a soil buffer-suspension pH of 6.0, the lime needed as CaCO3 is 11.42 tonnes/ha to reach pH 6.4 and 13.12 tonnes/ha to reach pH 6.8.",
+   "quote": "6.2  7.52  8.93  10.21\n  6.1  8.50  10.21  11.66\n  6.0  9.48  11.42  13.12",
+   "context_quote": "TABLE 6 Lime requirement for different pH targets; Measured pH of soil buffer suspension | Lime requirement as CaCO3 for bringing soil pH to 6.0, 6.4, 6.8 (tonnes/ha)",
+   "kind": "data",
+   "limits": "Shoemaker buffer method; lime requirement also depends on soil type and CEC",
+   "part": 3
+  },
+  {
+   "id": "F100",
+   "source": "S10",
+   "claim": "For the Shoemaker method, place 5.0 g of soil in a 50-ml beaker, add 5 ml distilled water and 10 ml extractant buffer, then shake continuously for 10 minutes before reading pH.",
+   "quote": "Shake continuously for 10 minutes (or intermittently for 20 minutes), and\n  read the pH of the soil buffer suspension with a glass electrode.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Shoemaker buffer method, using a pH meter with a glass electrode",
+   "part": 3
+  },
+  {
+   "id": "F101",
+   "source": "S10",
+   "claim": "For practical purposes, do not raise the pH of acid soils beyond 6.4–6.5 when liming.",
+   "quote": "For practical purposes, the pH of acid soils should not be raised beyond\n6.4–6.5.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Acid soils treated with lime using the Shoemaker buffer method",
+   "part": 3
+  },
+  {
+   "id": "F102",
+   "source": "S10",
+   "claim": "Soils with a pH of 6.6–7.5 are nearly neutral and do not need lime or gypsum.",
+   "quote": "soils with a pH value of 6.6–7.5 are considered\nnearly neutral. Such soils do not need treating with lime or gypsum.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Practical guide for the pH range 6.6–7.5",
+   "part": 3
+  },
+  {
+   "id": "F103",
+   "source": "S10",
+   "claim": "For a quick salt (EC) test, mix soil and water in a 1:2 soil-to-water suspension.",
+   "quote": "Generally, a 1:2 soil/water suspension is used.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Soil electrical conductivity (salinity) test; the saturated paste method needs 400–500 g of soil and is not used by hand",
+   "part": 3
+  },
+  {
+   "id": "F104",
+   "source": "S10",
+   "claim": "To make a 0.01 M KCl standard for the EC meter, dry AR-grade KCl at 60 °C for 2 hours, weigh 0.7456 g and dissolve it in distilled water to make 1 litre.",
+   "quote": "dry a small quantity of AR-grade potassium chloride at 60 °C for 2 hours. Weigh 0.7456 g of it, dissolve it in freshly prepared distilled water, and make the volume up to 1 litre.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Calibration solution for EC meter; gives 1.412 mS/cm at 25 °C",
+   "part": 3
+  },
+  {
+   "id": "F105",
+   "source": "S10",
+   "claim": "For texture by hydrometer, weigh 50 g of oven-dried fine-textured soil, or 100 g of coarse-textured soil.",
+   "quote": "Weigh 50 g of oven-dried, fine-textured soil (100 g for coarse-textured soil)",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Bouyoucos hydrometer method; sodium hexametaphosphate dispersant, 10 ml per sample",
+   "part": 4
+  },
+  {
+   "id": "F106",
+   "source": "S10",
+   "claim": "In the hydrometer test, insert the hydrometer 20 seconds after placing the cylinder down and read it at 40 seconds.",
+   "quote": "After 20 seconds, carefully\n  insert the hydrometer and read the hydrometer at the end of 40 seconds.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Bouyoucos hydrometer method; the 40-second reading gives silt plus clay",
+   "part": 4
+  },
+  {
+   "id": "F107",
+   "source": "S10",
+   "claim": "Correct each hydrometer reading by adding 0.36 for every degree Celsius above 20 °C, and subtracting 0.36 for every degree below 20 °C.",
+   "quote": "For each degree above 20 °C,\n  add 0.36 to the hydrometer reading; for each degree below 20 °C, subtract\n  0.36 from the hydrometer reading.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Bouyoucos hydrometer method; suspension temperature measured with a thermometer",
+   "part": 4
+  },
+  {
+   "id": "F108",
+   "source": "S10",
+   "claim": "Soil particles are classed as clay below 0.002 mm, silt 0.02–0.002 mm, fine sand 0.2–0.02 mm and coarse sand 2.0–0.2 mm.",
+   "quote": "coarse sand (2.0–0.2 mm); fine sand (0.2–0.02 mm); silt (0.02–0.002 mm); and clay\n(< 0.002 mm).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Size classes used for soil texture; the document gives no field drainage test",
+   "part": 4
+  },
+  {
+   "id": "F109",
+   "source": "S11",
+   "claim": "Irrigation water is considered ideal when its electrical conductivity is below 0.75 mS/cm.",
+   "quote": "The ideal value is less than 0.75 mS/cm (Richards, 1954).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Irrigation water salinity, judged by EC; not a soil test",
+   "part": 4
+  },
+  {
+   "id": "F110",
+   "source": "S11",
+   "claim": "For a soil with 10–20% clay, semi-tolerant crops have an upper permissible irrigation water EC of 6.0 dS/m and tolerant crops 8.0 dS/m.",
+   "quote": "10–20% clay  6.0  8.0  20  25  4  5  2  3",
+   "context_quote": "TABLE 18\nSuitability of irrigation water for semi-tolerant and tolerant crops in different soil types\n  Texture  Upper permissible limit\n  EC  SAR  RSC  B\n  (dS/m)  (me/litre)  (μg/ml)\n\n  ST  T  ST  T  ST  T  ST  T",
+   "kind": "data",
+   "limits": "Irrigation water limits for soils of this clay content; uses clay texture class as a field guide",
+   "part": 4
+  },
+  {
+   "id": "F111",
+   "source": "S11",
+   "claim": "For a soil with more than 30% clay, semi-tolerant crops have an upper permissible irrigation water EC of 1.5 dS/m and tolerant crops 2.0 dS/m.",
+   "quote": "> 30% clay  1.5  2.0  10  15  2  3  2  3",
+   "context_quote": "TABLE 18\nSuitability of irrigation water for semi-tolerant and tolerant crops in different soil types\n  Texture  Upper permissible limit\n  EC  SAR  RSC  B\n  (dS/m)  (me/litre)  (μg/ml)\n\n  ST  T  ST  T  ST  T  ST  T",
+   "kind": "data",
+   "limits": "Irrigation water limits for heavy clay soils; uses clay texture class as a field guide",
+   "part": 4
+  },
+  {
+   "id": "F112",
+   "source": "S11",
+   "claim": "On the soil sample information sheet, record drainage as Good, Moderate or Poor.",
+   "quote": "Years of cultivation:  Never cultivated  Drainage: Good",
+   "context_quote": "Annex 11 Soil sample information sheet, FIGURE A11.1 Soil sample information sheet form",
+   "kind": "instructions",
+   "limits": "Field sampling form; drainage category is an observed rating",
+   "part": 4
+  },
+  {
+   "id": "F113",
+   "source": "S11",
+   "claim": "Bromothymol blue changes from yellow to blue across pH 6.0 to 7.6.",
+   "quote": "Bromothymol blue  Yellow  6.0  7.6  Blue",
+   "context_quote": "TABLE A12.1\nColour changes owing to pH changes in the presence of pH indicators\n  pH indicator  pH transition intervals\n  Name  Colour  pH  pH  Colour",
+   "kind": "data",
+   "limits": "Indicator colour change for judging pH of a solution, usable as a field pH guide before applying lime",
+   "part": 3
+  },
+  {
+   "id": "F114",
+   "source": "S11",
+   "claim": "Methyl red changes from red to yellow-orange across pH 4.4 to 6.2.",
+   "quote": "Methyl red  Red  4.4  6.2  Yellow-orange",
+   "context_quote": "TABLE A12.1\nColour changes owing to pH changes in the presence of pH indicators\n  pH indicator  pH transition intervals\n  Name  Colour  pH  pH  Colour",
+   "kind": "data",
+   "limits": "Indicator colour change for pH judgement in a solution",
+   "part": 3
+  },
+  {
+   "id": "F115",
+   "source": "S11",
+   "claim": "Bromocresol green changes from yellow to blue across pH 3.8 to 5.4.",
+   "quote": "Bromocresol green  Yellow  3.8  5.4  Blue",
+   "context_quote": "TABLE A12.1\nColour changes owing to pH changes in the presence of pH indicators\n  pH indicator  pH transition intervals\n  Name  Colour  pH  pH  Colour",
+   "kind": "data",
+   "limits": "Indicator colour change for pH judgement in a solution",
+   "part": 3
+  },
+  {
+   "id": "F116",
+   "source": "S12",
+   "claim": "In cereals, potassium deficiency appears first on older leaves as brown necrotic leaf margins and a wilted appearance of the plant.",
+   "quote": "leaves with brown necrotic margins, wilted appearance of plant: K;",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Cereals; symptoms appearing first on older leaves",
+   "part": 2
+  },
+  {
+   "id": "F117",
+   "source": "S12",
+   "claim": "In cereals, nitrogen deficiency appears first on older leaves as chlorosis starting at the leaf tips, with later leaves turning yellowish-brown.",
+   "quote": "chlorosis starting from leaf tips, later leaves turn yellowish-brown: N;",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Cereals; symptoms appearing first on older leaves",
+   "part": 2
+  },
+  {
+   "id": "F118",
+   "source": "S12",
+   "claim": "In cereals, phosphorus deficiency appears first on older leaves as reddish discoloration on green leaves or stalks.",
+   "quote": "reddish discoloration on green leaves or stalks: P;",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Cereals; symptoms appearing first on older leaves",
+   "part": 2
+  },
+  {
+   "id": "F119",
+   "source": "S12",
+   "claim": "Before taking corrective measures for a suspected nutrient deficiency, seek professional help and plant analysis as needed, since leaf colour photos alone are not enough.",
+   "quote": "Even with these, farmers are advised to seek professional help and plant analysis as needed before taking corrective measures.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Visual diagnosis of nutrient deficiency symptoms",
+   "part": 2
+  },
+  {
+   "id": "F120",
+   "source": "S12",
+   "claim": "For the top 20 cm of soil, each 1 meq H/100 g of acidity requires 0.84 tonnes/ha of CaO.",
+   "quote": "1 meq H/100 g = 0.84 tonnes/ha CaO for top 20 cm of soil weighing",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Top 20 cm of soil weighing about 3 000 tonnes/ha",
+   "part": 3
+  },
+  {
+   "id": "F121",
+   "source": "S12",
+   "claim": "Soil texture depends on the proportions of sand, silt and clay, which sort soils into classes such as sandy, loamy or clay soils.",
+   "quote": "Based on the relative proportions of these components, soils are classified",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Mineral fraction of fine soil (particles under 2 mm)",
+   "part": 4
+  },
+  {
+   "id": "F122",
+   "source": "S12",
+   "claim": "Free-draining soils become waterlogged less readily, so the risk of waterlogging losses is greatest on high-clay, fine-textured soils.",
+   "quote": "As free-draining soils become waterlogged less readily, this risk is greatest on the high clay fine-textured soils.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Upland soils with waterlogging from heavy rain or excess irrigation",
+   "part": 4
+  },
+  {
+   "id": "F123",
+   "source": "S12",
+   "claim": "Potassium can be lost by leaching from coarse-textured (sandy) soils under heavy rainfall or flood irrigation.",
+   "quote": "K can be lost through leaching from coarse-textured soils under heavy rainfall or flood irrigation.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Coarse-textured soils under heavy rain or flood irrigation",
+   "part": 4
+  },
+  {
+   "id": "F124",
+   "source": "S12",
+   "claim": "Fertile soil should have a rooting zone of about 1 m deep for annual crops and about 2 m deep for tree crops.",
+   "quote": "about 1 m for annual crops and 2 m for tree crops.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Ideal minimum rooting depth for fertile soils, free of stony or compacted layers",
+   "part": 4
+  },
+  {
+   "id": "F125",
+   "source": "S13",
+   "claim": "In cereals, nitrogen deficiency shows first on the older leaves, as chlorosis starting at the leaf tips, and later the leaves turn yellowish-brown.",
+   "quote": "chlorosis starting from leaf tips, later leaves turn yellowish-brown: N;",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Cereals; symptoms appearing first on older leaves",
+   "part": 2
+  },
+  {
+   "id": "F126",
+   "source": "S13",
+   "claim": "In cereals, phosphorus deficiency shows first on older leaves as reddish discoloration on green leaves or stalks.",
+   "quote": "reddish discoloration on green leaves or stalks: P;",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Cereals; symptoms appearing first on older leaves",
+   "part": 2
+  },
+  {
+   "id": "F127",
+   "source": "S13",
+   "claim": "In cereals, potassium deficiency shows first on older leaves as brown necrotic margins on the leaves and a wilted appearance of the plant.",
+   "quote": "leaves with brown necrotic margins, wilted appearance of plant: K;",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Cereals; symptoms appearing first on older leaves",
+   "part": 2
+  },
+  {
+   "id": "F128",
+   "source": "S13",
+   "claim": "Necrosis is a brownish dark colour where tissue is irreversibly destroyed, so it can be told apart from a light green-yellow tinge where tissue is still intact.",
+   "quote": "Necrosis means a brownish dark colour with irreversibly destroyed tissue.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Visual diagnosis of leaf symptoms",
+   "part": 2
+  },
+  {
+   "id": "F129",
+   "source": "S13",
+   "claim": "The easiest way to visually diagnose nutrient deficiency is to compare the symptoms with good-quality colour photographs of the specific crop, and farmers should seek professional help and plant analysis as needed.",
+   "quote": "The easiest way of visually diagnosing nutrient deficiency symptoms is their identification with good-quality colour photographs of the specific crops.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Visual diagnosis of nutrient deficiency in crops",
+   "part": 2
+  },
+  {
+   "id": "F130",
+   "source": "S13",
+   "claim": "For plant analysis, collect a composite sample of about 200–500 g fresh weight from representative plant parts.",
+   "quote": "The composite sample should be about 200–500 g fresh weight.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Plant analysis sampling; representative sampling at the growth stage closest to critical values",
+   "part": 2
+  },
+  {
+   "id": "F131",
+   "source": "S13",
+   "claim": "Fine soil particles are classed as fine sand from 0.2 to 0.02 mm, silt from 0.02 to 0.002 mm, and clay below 0.002 mm.",
+   "quote": "fine sand (0.2–0.02 mm);\n  ¾ silt (0.02–0.002 mm);\n  ¾ clay (< 0.002 mm).",
+   "context_quote": "International size units used to classify soil particles in terms of their mean diameter",
+   "kind": "data",
+   "limits": "Fine soil (particles under 2 mm) in soil texture classification",
+   "part": 4
+  },
+  {
+   "id": "F132",
+   "source": "S13",
+   "claim": "The topsoil should be at least 20 cm deep, because it is rich in humus and is the main feeding area for roots.",
+   "quote": "the topsoil, which is rich in humus and soil life and the main feeding area for the roots, should be at least 20 cm deep.",
+   "context_quote": "Soil depth",
+   "kind": "instructions",
+   "limits": "Fertile soils; topsoil depth",
+   "part": 4
+  },
+  {
+   "id": "F133",
+   "source": "S13",
+   "claim": "A fertile soil's rooting zone should be at least about 1 m deep for annual crops and about 2 m deep for tree crops.",
+   "quote": "Fertile soils generally have a deep rooting zone, which ideally is a minimum of about 1 m for annual crops and 2 m for tree crops.",
+   "context_quote": "Soil depth",
+   "kind": "instructions",
+   "limits": "Fertile soils; rooting depth",
+   "part": 4
+  },
+  {
+   "id": "F134",
+   "source": "S13",
+   "claim": "At soil pH 5.0, the lime needed for the top 15 cm is 5 550 kg/ha on sandy loam, 6 000 kg/ha on loam and 6 450 kg/ha on clay loam.",
+   "quote": "5.0  5 550  6 000  6 450\n  5.2  4 650  5 100  5 500",
+   "context_quote": "TABLE 38 An example of the relation of soil pH and texture with the lime requirement | Lime needed in soils of different texture | Soil pH | Sandy loam Loam Clay loam | (kg/ha)",
+   "kind": "data",
+   "limits": "Acid soils; top 15 cm of soil; sandy loam, loam and clay loam",
+   "part": 3
+  },
+  {
+   "id": "F135",
+   "source": "S14",
+   "claim": "Nitrogen-short plants are spindly, lack vigour and may be dwarfed, with the oldest leaves turning yellow or brown first.",
+   "quote": "are spindly, lack vigour and may be dwarfed",
+   "context_quote": "Table 7\nNutrient deficiencies and toxicities: generalized symptoms and circumstances (Source: Stocking and Murnaghan, 2000)\nEssential Nutrient | Deficiency/Toxicity Symptoms | Typical Conditions\nNitrogen (N) | Leaves (first older ones) turn yellow/ brown, plants are spindly, lack vigour and may be dwarfed | Sandy soils under high rainfall conditions and soils low in organic matter, where leaching occurs",
+   "kind": "data",
+   "limits": "Visual sign in crops generally; general symptom table, not crop-specific",
+   "part": 2
+  },
+  {
+   "id": "F136",
+   "source": "S14",
+   "claim": "In maize, small whitish-yellow spots on the leaves, together with a poor root system and weak plants, signal potassium shortage.",
+   "quote": "Small whitish-yellow spots on leaves.",
+   "context_quote": "Table 8\nExamples of deficiencies in several tropical crops (Source: Stocking and Murnaghan, 2000)\nMaize | Beans | Cabbage\nPotassium row: Small whitish-yellow spots on leaves. Poor root system, plants are weak and may be blown down",
+   "kind": "data",
+   "limits": "Maize, tropical crops",
+   "part": 2
+  },
+  {
+   "id": "F137",
+   "source": "S14",
+   "claim": "Where phosphorus deficiency is severe, the plant is stunted, the leaves take on a purplish tint and the stem turns reddish.",
+   "quote": "leaves will take on a purplish tint and the stem",
+   "context_quote": "Table 7\nNutrient deficiencies and toxicities: generalized symptoms and circumstances (Source: Stocking and Murnaghan, 2000)\nEssential Nutrient | Deficiency/Toxicity Symptoms | Typical Conditions\nPhosphorus (P) | Not easily detected from appearance. Where deficiency is severe plant will be stunted, the leaves will take on a purplish tint and the stem will be reddish in colour | Acid soils rich in iron and aluminium oxides (i.e. red tropical soils)",
+   "kind": "data",
+   "limits": "Severe phosphorus deficiency; phosphorus is hard to see in early stages",
+   "part": 2
+  },
+  {
+   "id": "F138",
+   "source": "S14",
+   "claim": "For onions, when soil pH falls below the minimum level, apply lime a month before planting.",
+   "quote": "pH falls below the minimum level, apply lime a month before planting",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Onion; applies when pH is below the minimum; the document gives no lime quantity",
+   "part": 3
+  },
+  {
+   "id": "F139",
+   "source": "S14",
+   "claim": "For potatoes, the optimum soil pH is 5-5.5, and lime should not be applied to the potato crop itself because it may cause potato scab.",
+   "quote": "Optimum soil acidity is pH 5-5.5. Avoid applying lime to a potato crop",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Potato; lime should be applied to other crops before potatoes; the document gives no lime quantity",
+   "part": 3
+  },
+  {
+   "id": "F140",
+   "source": "S14",
+   "claim": "Paprika grows best in well-drained fertile soils with a pH of 5.5-7.5, and it is very sensitive to waterlogging.",
+   "quote": "Well-drained fertile soils with a pH range of 5.5-7.5. The crop is very sensitive to waterlogging.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Paprika",
+   "part": 3
+  },
+  {
+   "id": "F141",
+   "source": "S14",
+   "claim": "Okra grows well in well-drained sandy loam with an optimum pH of 6-6.8, and does not grow well on clay, waterlogged or acidic soils.",
+   "quote": "Okra grows well in soils that are well-drained, sandy loam, with an optimum pH of 6-6.8.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Okra",
+   "part": 3
+  },
+  {
+   "id": "F142",
+   "source": "S14",
+   "claim": "On heavier soils, avocado trees can suffer severe die-back from phytophthora rot.",
+   "quote": "On heavier soils, die back due to phytophthora rot can",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Avocado; heavier soils; the sentence continues to say the rot can be severe",
+   "part": 4
+  },
+  {
+   "id": "F143",
+   "source": "S14",
+   "claim": "Heavy clay soils can become hard and produce misshapen potato tubers, although yield can be high.",
+   "quote": "Heavy clays can become hard, producing misshapen tubers, although yield can be",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Potato; heavy clay soils",
+   "part": 4
+  },
+  {
+   "id": "F144",
+   "source": "S14",
+   "claim": "Potassium deficiency is more frequent on light soils, because potassium is concentrated in the clay fraction of soils.",
+   "quote": "More frequent on light soils (as K is concentrated",
+   "context_quote": "Table 7\nNutrient deficiencies and toxicities: generalized symptoms and circumstances (Source: Stocking and Murnaghan, 2000)\nEssential Nutrient | Deficiency/Toxicity Symptoms | Typical Conditions\nPotassium (K) | Yellow/brown spots appear on older leaves and/or necrosis of edges | More frequent on light soils (as K is concentrated in the clay fraction of soils)",
+   "kind": "data",
+   "limits": "Soil type: light soils; general",
+   "part": 4
+  },
+  {
+   "id": "F145",
+   "source": "S15",
+   "claim": "Pale green or yellow leaves, poor growth, leaf fall and pest problems indicate that a plant lacks nitrogen.",
+   "quote": "Pale green or yellow leaves, poor growth, leaf fall and pest problems are indications of nitrogen deficiency in plants.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Home-garden plants showing nitrogen deficiency; a visual check only, not a soil test",
+   "part": 2
+  },
+  {
+   "id": "F146",
+   "source": "S15",
+   "claim": "Stunted growth and poor flower and shoot development indicate that a plant lacks phosphorus.",
+   "quote": "Phosphorus deficiency symptoms are stunted growth and poor flower and shoot development.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Home-garden plants showing phosphorus deficiency; a visual check only, not a soil test",
+   "part": 2
+  },
+  {
+   "id": "F147",
+   "source": "S15",
+   "claim": "Poor plant growth and uneven ripening of fruits and seeds indicate that a plant lacks potassium.",
+   "quote": "Poor plant growth and uneven ripening of fruits and seeds are symptoms of potassium deficiency.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Home-garden plants showing potassium deficiency; a visual check only, not a soil test",
+   "part": 2
+  },
+  {
+   "id": "F148",
+   "source": "S15",
+   "claim": "Chicken manure is strong and must be composted or diluted before it is applied to the soil.",
+   "quote": "Chicken manure is a good source of phosphorus, nitrogen and potassium, but it is quite strong and must be composted or diluted before application.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Applies to chicken manure used as a fertilizer source; the document gives no dilution ratio or composting time",
+   "part": 2
+  },
+  {
+   "id": "F149",
+   "source": "S16",
+   "claim": "Potassium read on a flame photometer uses a wavelength of 768 nm, with an analytical range of 0 to 25 ppm in the solution (0 to 500 ppm in the soil).",
+   "quote": "potassium  768  0  - 25  0 - 500",
+   "context_quote": "3. Experimental conditions for flame-photometric determination of Ca, K and Na",
+   "kind": "test method",
+   "limits": "Flame photometer required; this is instrument-based, not a simple hand test. The document gives no hand test for potassium.",
+   "part": 1
+  },
+  {
+   "id": "F150",
+   "source": "S16",
+   "claim": "Crush soil aggregates in a mortar and pass the soil through a 2 mm sieve before the analysis.",
+   "quote": "Soil aggregates are crumbled in a porcellan or agate mortar and passed through a 2 mm sieve.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Sample preparation before pH, cation and salt tests; the fine fraction (<2 mm) is the part used.",
+   "part": 1
+  },
+  {
+   "id": "F151",
+   "source": "S16",
+   "claim": "Air-dry the soil samples at a temperature between 25 and 35 degrees.",
+   "quote": "dried at a temperature between 25' to 35, using plastic scales",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Air-drying before testing. The source's degree symbol is garbled, so the unit is inferred as degrees.",
+   "part": 1
+  },
+  {
+   "id": "F152",
+   "source": "S16",
+   "claim": "Mix at least 20, and preferably 40, soil cores taken from one parcel to make one representative sample.",
+   "quote": "Minimum 20 and preferably 40 carrots of soil from one parcel must be mixed",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Soil sampling from one parcel. The OCR text reads 'carrots', which is most likely 'cores'.",
+   "part": 1
+  },
+  {
+   "id": "F153",
+   "source": "S16",
+   "claim": "When calculating the K/Mg ratio, convert to milli-equivalents first, since 12 mg Mg is equivalent to 39 mg K.",
+   "quote": "and 12 milligrams Mg are equivalent with 39 milligrams K.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Calculating the potassium to magnesium ratio from soil test results.",
+   "part": 1
+  },
+  {
+   "id": "F154",
+   "source": "S16",
+   "claim": "When a nutrient disorder is suspected, sample the leaves at the time the symptoms are seen.",
+   "quote": "sampling may be done at the time at which the symptoms are observed.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Plant sampling when a nutrient deficiency is suspected. The document gives no leaf-symptom descriptions for potassium, nitrogen or phosphorus.",
+   "part": 2
+  },
+  {
+   "id": "F155",
+   "source": "S16",
+   "claim": "The theoretical lime need is y x 168 kg CaO per hectare, where y is the millilitres of 0.1 N NaOH titrated.",
+   "quote": "Since 1 mg/100 g soil corresponds with 30 ko/ha  :  y x 168 kg CaO are theoretically needed per Ha.",
+   "context_quote": "2.6.1. Calculation of lime requirement from exchange acidity determination",
+   "kind": "data",
+   "limits": "Exchange-acidity method using 1 N KCl extraction. Source text is OCR-garbled and the figure is theoretical; a conversion coefficient mentioned in the source is not legible here.",
+   "part": 3
+  },
+  {
+   "id": "F156",
+   "source": "S16",
+   "claim": "On the sample form, rate soil texture as sandy, loamy or clayey, drainage as good, medium or poor, and slope as flat, sloping or rolling.",
+   "quote": "Sandy  :  Good  :  Flat  . '\n\n\n\n\nLoamy  :  Medium  :  Sloping\n  Clayey  :  Poor  :  Rolling",
+   "context_quote": "Sample entrance form; columns: Soil texture | Drainage | Slope",
+   "kind": "instructions",
+   "limits": "Field observation recorded on the laboratory sample entrance form; the form gives categories, not hand-test procedures.",
+   "part": 4
   }
+ ],
+ "parts": [
+  "Simple chemical test for potassium",
+  "Leaf signs that show a crop lacks potassium, nitrogen or phosphorus",
+  "How much lime to add for a given pH and soil type",
+  "Telling soil type and drainage by hand"
  ]
 }

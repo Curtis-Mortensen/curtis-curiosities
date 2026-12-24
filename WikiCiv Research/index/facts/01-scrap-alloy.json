@@ -1,7 +1,32 @@
 {
- "question": "What alloy is this scrap, and is it safe to handle?",
- "quotes_not_found": 26,
- "rejected_by_checker": [],
+ "question": "What metal is this scrap?",
+ "quotes_not_found": 32,
+ "rejected_by_checker": [
+  {
+   "id": "S11/2",
+   "why": "Source says HCl readily dissolves aluminum, with no 'cold' condition or identification use; both are added."
+  },
+  {
+   "id": "S11/4",
+   "why": "Specific gravity 3.32 is supported, but the Al-Cu 2.6–2.9 comparison range is absent from the passage."
+  },
+  {
+   "id": "S12/12",
+   "why": "The quote supports the purifier part only. The 'does not make it an alloy steel' part is absent from the quote and passage."
+  },
+  {
+   "id": "S13/1",
+   "why": "Passage says 2.0% is the dividing line, but notes some special steels exceed it and remain steels; the claim omits this."
+  },
+  {
+   "id": "S15/4",
+   "why": "Source gives only the common 2% thorium oxide composition of thoriated electrodes; it does not say scrap can be recognised by that content."
+  },
+  {
+   "id": "S16/1",
+   "why": "Quote says particles come from the part; 'scrap piece' is an unsupported addition not in the source."
+  }
+ ],
  "sources": [
   {
    "id": "S1",
@@ -74,6 +99,62 @@
    "found_through": "Europe PMC",
    "licence": "cc by",
    "facts_kept": 12
+  },
+  {
+   "id": "S10",
+   "title": "Physical Properties of Materials (Bureau of Standards Circular 101)",
+   "link": "https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular101.pdf",
+   "found_through": "hand-picked",
+   "licence": "not stated",
+   "facts_kept": 9
+  },
+  {
+   "id": "S11",
+   "title": "Aluminum and Its Light Alloys (Bureau of Standards Circular 76)",
+   "link": "https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular76.pdf",
+   "found_through": "hand-picked",
+   "licence": "not stated",
+   "facts_kept": 6
+  },
+  {
+   "id": "S12",
+   "title": "A few secrets of the metallurgist simply told",
+   "link": "https://www.gutenberg.org/ebooks/75326",
+   "found_through": "hand-picked",
+   "licence": "Project Gutenberg License. The text states it is for use by anyone in the United States and most other parts of the world at no cost, may be copied, given away or re-used under the Project Gutenberg License at www.gutenberg.org.",
+   "facts_kept": 11
+  },
+  {
+   "id": "S13",
+   "title": "Heat Treatment and Properties of Iron and Steel (NBS Monograph 88)",
+   "link": "https://nvlpubs.nist.gov/nistpubs/Legacy/MONO/nbsmonograph88.pdf",
+   "found_through": "hand-picked",
+   "licence": "not stated",
+   "facts_kept": 5
+  },
+  {
+   "id": "S14",
+   "title": "U.S. Department of Commerce Bureau of Standards Research Paper RP605 (spark test of commercial steels)",
+   "link": "https://nvlpubs.nist.gov/nistpubs/jres/11/jresv11n4p527_A2b.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 11
+  },
+  {
+   "id": "S15",
+   "title": "USGS Open-File Report 2005-1028: Flow studies for recycling metal commodities in the United States (scrap sorting by color, shape, weight, spark test)",
+   "link": "https://pubs.usgs.gov/of/2005/1028/2005-1028.pdf",
+   "found_through": "web search",
+   "licence": "Although this report is in the public domain, permission must be secured from the individual copyright owners to reproduce any copyrighted material contained within this report.",
+   "facts_kept": 6
+  },
+  {
+   "id": "S16",
+   "title": "NASA SP-3079 Nondestructive Evaluation Technique Guide (lists spark, file and magnet tests)",
+   "link": "https://ntrs.nasa.gov/api/citations/19730022709/downloads/19730022709.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 9
   }
  ],
  "facts": [
@@ -562,6 +643,583 @@
    "context_quote": "",
    "kind": "hazard",
    "limits": "Industrial remelting and casting of aluminium scrap; the study's furnace was held at 740 °C"
+  },
+  {
+   "id": "F55",
+   "source": "S10",
+   "claim": "For Brinell hardness testing of steel, use a load of 3000 kg; for softer metals, use 500 kg.",
+   "quote": "The loads used are 3000 kg for steel and 500 kg for softer metals",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Brinell hardness test with a 10 mm hardened steel ball, as described by the Bureau of Standards in 1921",
+   "part": 1
+  },
+  {
+   "id": "F56",
+   "source": "S10",
+   "claim": "On very soft metals, use a magnifier hammer for Shore scleroscope readings and multiply the reading by 4/7 to convert it to the universal hammer value.",
+   "quote": "values may be converted to the corresponding “ universal ” value by multiplying the reading by 4/7.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Shore scleroscope hardness test on very soft metals",
+   "part": 1
+  },
+  {
+   "id": "F57",
+   "source": "S10",
+   "claim": "On the Shore scleroscope scale, average martensitic high-carbon steel is assigned a hardness of 100.",
+   "quote": "The hardness is measured on an empirical scale on which the average hardness of martensitic high-carbon steel equals 100.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Shore scleroscope hardness scale",
+   "part": 1
+  },
+  {
+   "id": "F58",
+   "source": "S10",
+   "claim": "Simple copper-zinc alloys are called brasses.",
+   "quote": "simple copper zinc alloys as brasses",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Naming convention for copper alloys as used in this Bureau circular",
+   "part": 1
+  },
+  {
+   "id": "F59",
+   "source": "S10",
+   "claim": "Simple copper-tin alloys are called bronzes.",
+   "quote": "all simple copper-tin alloys as bronzes",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Naming convention for copper alloys as used in this Bureau circular",
+   "part": 1
+  },
+  {
+   "id": "F60",
+   "source": "S10",
+   "claim": "In the S.A.E. steel numbering, the first figure gives the class, with 1 for a carbon steel and 2 for a nickel steel.",
+   "quote": "thus, 1 indicates a carbon steel, 2 nickel steel, etc.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "S.A.E. steel numbering scheme as used in this circular",
+   "part": 2
+  },
+  {
+   "id": "F61",
+   "source": "S10",
+   "claim": "In the S.A.E. steel numbering, the last two figures give the average carbon content in hundredths of 1 per cent.",
+   "quote": "The last two figures indicate the average carbon content in hundredths",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "S.A.E. steel numbering scheme as used in this circular",
+   "part": 2
+  },
+  {
+   "id": "F62",
+   "source": "S10",
+   "claim": "Cast steel's ultimate strength is about 10 to 15 per cent higher than that of the same-composition steel in the annealed condition, while its P limit and ductility are slightly lower.",
+   "quote": "The P limit and ductility of cast steel average slightly lower, and the ultimate strength averages 10 to 15 per cent higher than the values shown for the same composition steel in the annealed condition.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Cast steel compared with annealed steel of the same composition",
+   "part": 5
+  },
+  {
+   "id": "F63",
+   "source": "S10",
+   "claim": "Room-temperature test data in these tables were determined at about 20° C (68° F).",
+   "quote": "All data shown in these tables were determined at ordinary room temperature, averaging 20° C (68° F).",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Mechanical test values in the circular; higher or lower temperatures give different values",
+   "part": 1
+  },
+  {
+   "id": "F64",
+   "source": "S11",
+   "claim": "Cold concentrated or dilute nitric acid attacks aluminum only very slowly, so a cold nitric acid drop test gives little visible reaction on aluminum.",
+   "quote": "Cold concentrated or dilute nitric acid (HN 0 3 ) attack aluminum only very slowly.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Cold nitric acid at ordinary temperature; 1919 Bureau of Standards observations",
+   "part": 4
+  },
+  {
+   "id": "F65",
+   "source": "S11",
+   "claim": "A solution of a mercury salt attacks aluminum, so aluminum parts must be kept away from mercury salts.",
+   "quote": "A solution of a mercury salt attacks aluminum.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Aluminum in contact with mercury salt solutions",
+   "part": 4
+  },
+  {
+   "id": "F66",
+   "source": "S11",
+   "claim": "A magnalium alloy containing 5 per cent magnesium has a specific gravity of 2.63 and melts between 625 and 450 °C.",
+   "quote": "A “ magnalium ” used at one time by the Westinghouse Electric & Manufacturing Co. (371) contains 5 per cent of magnesium.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Magnalium alloy with 5 per cent magnesium; specific gravity value from the same passage",
+   "part": 5
+  },
+  {
+   "id": "F67",
+   "source": "S11",
+   "claim": "Magnalium alloys have a melting range of 625 to 450 °C.",
+   "quote": "4.  Magnalium: Melting range, 625 to 450° C.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Magnalium casting alloys; melting range of the alloy",
+   "part": 5
+  },
+  {
+   "id": "F68",
+   "source": "S11",
+   "claim": "Pour aluminum alloy castings at the lowest temperature that fills the mold, and no higher than 700 °C.",
+   "quote": "Pouring should be done at the lowest temperature at which it will completely fill the mold. A temperature of 700° C or below is satisfactory.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Aluminum and aluminum alloy castings; pouring temperature",
+   "part": 5
+  },
+  {
+   "id": "F69",
+   "source": "S11",
+   "claim": "Pure aluminum with a silicon content shows a thermal arrest (eutectic) at 560 °C, which can be used to recognize that melting temperature.",
+   "quote": "and the aluminum-silicon eutectic at 560° C.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Aluminum with silicon impurity; thermal analysis of 99.6 per cent aluminum",
+   "part": 5
+  },
+  {
+   "id": "F70",
+   "source": "S12",
+   "claim": "Irons and steels lose their attraction to a magnet completely at or above the critical range, so a magnet test is only valid below that temperature.",
+   "quote": "Irons and steels are usually the most magnetic materials, but the attraction of the magnet is completely lost at or above the critical range.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Steels and irons heated to or above the critical (recalescence) range, not at room temperature",
+   "part": 1
+  },
+  {
+   "id": "F71",
+   "source": "S12",
+   "claim": "Self-hardening (austenitic) steels, whose critical temperature is below room temperature, are non-magnetic.",
+   "quote": "Thus, self-hardening steels are non-magnetic.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Steels in the austenitic condition at atmospheric temperature",
+   "part": 1
+  },
+  {
+   "id": "F72",
+   "source": "S12",
+   "claim": "Steel containing five to 14% manganese is non-magnetic and a poor conductor of electricity.",
+   "quote": "Five per cent to 14% manganese renders the steel non-magnetic as well as a poor conductor of electricity.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Steels with 5 to 14% manganese",
+   "part": 1
+  },
+  {
+   "id": "F73",
+   "source": "S12",
+   "claim": "A steel made as manganese steel with 10 to 20% manganese behaves quite differently from the same steel without the manganese.",
+   "quote": "containing 10 to 20% manganese, the material then has properties quite different from the same steel without the manganese",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Manganese steel with 10 to 20% manganese; not ordinary steel with under 1.50% manganese",
+   "part": 1
+  },
+  {
+   "id": "F74",
+   "source": "S12",
+   "claim": "To test hardness with a file, a file that easily cuts a steel before hardening should have almost no effect once the steel is hardened.",
+   "quote": "with which we could easily have made a deep ridge before we attempted the heating operation and to our surprise the file has as little effect as if it had been made of wood.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Hardened tool steel compared with the same piece before heating; file test",
+   "part": 1
+  },
+  {
+   "id": "F75",
+   "source": "S12",
+   "claim": "On a scleroscope-style test, a higher ball rebound means the piece is harder.",
+   "quote": "The higher the rebound, the harder the piece.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Dropped hardened steel ball on the test piece",
+   "part": 1
+  },
+  {
+   "id": "F76",
+   "source": "S12",
+   "claim": "A sharp point of carbon steel with 0.90% carbon, quenched, will almost scratch glass.",
+   "quote": "If the steel contains nine-tenths of one per cent (.90%) of carbon, a sharp point so quenched will almost scratch glass.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Carbon steel with 0.90% carbon, sharp point after quenching",
+   "part": 1
+  },
+  {
+   "id": "F77",
+   "source": "S12",
+   "claim": "Carbon steel with 1.00% carbon reaches nearly its limit of hardness.",
+   "quote": "With one per cent (1.00%) of carbon it reaches nearly its limit of hardness.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Plain carbon steel, after quenching",
+   "part": 1
+  },
+  {
+   "id": "F78",
+   "source": "S12",
+   "claim": "The best high speed steel has about 18.00% tungsten and about 0.65% carbon.",
+   "quote": "The best grade of High Speed Steel ought to have a tungsten content of about 18.00% and a carbon content of about 0.65%.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Best grade high speed steel",
+   "part": 1
+  },
+  {
+   "id": "F79",
+   "source": "S12",
+   "claim": "Chromium kept between 2 and 5% lets the carbon be lowered without undue brittleness.",
+   "quote": "although if kept down to between 2 to 5% it seems to allow the lowering of the carbon element",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Chromium in steel, 2 to 5%; more causes brittleness",
+   "part": 1
+  },
+  {
+   "id": "F80",
+   "source": "S12",
+   "claim": "Vanadium at only 0.10 to 0.15% in steel gives very noticeable effects.",
+   "quote": "it is only necessary to use from 0.10 to 0.15% in order to obtain very noticeable results.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Vanadium additions in steel",
+   "part": 1
+  },
+  {
+   "id": "F81",
+   "source": "S13",
+   "claim": "Temper a hardened steel for at least 1/2 hour, preferably 1 to 2 hours, at the tempering temperature.",
+   "quote": "at least 1/2 hr (or, preferably, 1 to 2 hr) at",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Tempering of fully hardened carbon steel; short tempering periods are described as undesirable.",
+   "part": 1
+  },
+  {
+   "id": "F82",
+   "source": "S13",
+   "claim": "Avoid tempering Group I (martensitic) chromium stainless steels in the 700 °F to 1000 °F range.",
+   "quote": "The tempering range of 700 ° to 1000 °F. should be",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Group I hardenable chromium stainless steels; the document says this range promotes temper brittleness.",
+   "part": 1
+  },
+  {
+   "id": "F83",
+   "source": "S13",
+   "claim": "Anneal semi-austenitic precipitation-hardenable stainless steels within 1850 to 1950 °F, then air cool to room temperature.",
+   "quote": "temperature range of 1850 to 1950 °F and air",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Semi-austenitic precipitation-hardenable stainless steels; large sections may be water quenched.",
+   "part": 1
+  },
+  {
+   "id": "F84",
+   "source": "S13",
+   "claim": "Brine for quenching is usually a 5 to 10 percent solution of salt (sodium chloride) in water.",
+   "quote": "Brine usually is made of a 5- to 10-percent solution of salt (sodium chloride) in water.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Quenching of heat-treated steel; brine cools faster than water, which cools faster than oil.",
+   "part": 4
+  },
+  {
+   "id": "F85",
+   "source": "S13",
+   "claim": "The rate of cooling is fastest in brine, somewhat slower in water, and slow in oil during quenching.",
+   "quote": "The rate of cooling is relatively rapid during quenching in brine, somewhat less rapid in water, and",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Quenching media for steel; the document notes brine is also the more severe quench.",
+   "part": 4
+  },
+  {
+   "id": "F86",
+   "source": "S14",
+   "claim": "Run the abrasive grinding wheel at a working peripheral speed of about 5,000 feet per minute when spark testing.",
+   "quote": "The working peripheral speed of the wheel was about 5,000 fpm.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Alundum wheel of the RP605 spark test set-up; the document gives no other wheel speeds.",
+   "part": 2
+  },
+  {
+   "id": "F87",
+   "source": "S14",
+   "claim": "Wear colored glasses when watching spark streams, because looking at them with an unprotected eye is harmful.",
+   "quote": "Colored glasses should be worn, as constant observation of spark streams with the unprotected eye is harmful.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Any grinder spark test of steel.",
+   "part": 2
+  },
+  {
+   "id": "F88",
+   "source": "S14",
+   "claim": "Expect a true series spark burst from steel containing approximately 0.15 percent carbon or more.",
+   "quote": "The true \"series burst\" typical of this type of steel first appeared in steels containing approximately 0.15 percent carbon.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Plain carbon steel spark streams under the grinding-wheel test described in RP605.",
+   "part": 2
+  },
+  {
+   "id": "F89",
+   "source": "S14",
+   "claim": "Look for a carbon burst shown as a terminal forked tongue, which appears in steel with as little as 0.10 percent carbon.",
+   "quote": "In steels containing as little as 0.10 percent carbon, the carbon burst was distinctly visible, usually as a terminal forked tongue.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Low-carbon steels and open hearth iron in the RP605 test.",
+   "part": 2
+  },
+  {
+   "id": "F90",
+   "source": "S14",
+   "claim": "The longest spark tongues come from steel with about 0.30 percent carbon, and the longest bursts from steel with about 0.45 percent carbon.",
+   "quote": "The maximum tongue length was obtained in steel containing about 0.30 percent carbon, and the maximum length of burst at 0.45 percent carbon.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Plain carbon steels in the RP605 grinding-wheel test.",
+   "part": 2
+  },
+  {
+   "id": "F91",
+   "source": "S14",
+   "claim": "The nickel spark is easy to see in steel with 0.15 percent carbon and is practically unobservable by 0.35 percent carbon.",
+   "quote": "The characteristic nickel spark was readily observed in the steels low in carbon (0.15 percent) but became progressively fainter with increasing carbon content until, at 0.35 percent, it was practically unobservable.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Nickel steels containing about 3 to 3.6 percent nickel in the RP605 test.",
+   "part": 2
+  },
+  {
+   "id": "F92",
+   "source": "S14",
+   "claim": "Expect almost no spark stream from a steel containing 20 percent tungsten or more.",
+   "quote": "Steels containing 20 percent tungsten or more showed almost no spark stream.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Tungsten steels in the RP605 grinding-wheel test.",
+   "part": 2
+  },
+  {
+   "id": "F93",
+   "source": "S14",
+   "claim": "Pellets collected from chromium steel are rough and light gray in color.",
+   "quote": "The pellets of chromium steels were rough and light gray in color.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Metal pellets collected from the spark stream of chromium steels; supplementary to the spark test.",
+   "part": 2
+  },
+  {
+   "id": "F94",
+   "source": "S14",
+   "claim": "Pellets collected from molybdenum steel are very smooth and jet black.",
+   "quote": "Those from molybdenum steel were very smooth and jet black.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Metal pellets collected from the spark stream of molybdenum steels; supplementary to the spark test.",
+   "part": 2
+  },
+  {
+   "id": "F95",
+   "source": "S14",
+   "claim": "Sieve the collected pellets and keep those that do not pass a 100-mesh screen for microscope examination at x 35.",
+   "quote": "All of the pellets which did not pass a 100-mesh screen were collected and examined under the microscope (x 35, fig. 28).",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Pellet test procedure from the spark stream dust described in RP605.",
+   "part": 2
+  },
+  {
+   "id": "F96",
+   "source": "S14",
+   "claim": "Do not rely on the spark test alone to identify an unknown steel; it can only sort steels into groups of similar composition.",
+   "quote": "The spark test may be depended upon as a means for classifying steels into groups of similar composition, but cannot be successfully used as a means of identifying an unknown steel.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Spark test by grinding wheel as described in RP605; the document says identification needs chemical analysis.",
+   "part": 2
+  },
+  {
+   "id": "F97",
+   "source": "S15",
+   "claim": "Skilled sorters first sort scrap roughly by colour, shape and weight before running any further tests.",
+   "quote": "Skilled sorters did a preliminary sort on the basis of color, shape (object recognition), and weight of the scrap items.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Scrap metal processors sorting solid alloy and tungsten-bearing scrap; the document gives no numeric thresholds for colour, shape or weight.",
+   "part": 1
+  },
+  {
+   "id": "F98",
+   "source": "S15",
+   "claim": "If the rough sort is not enough, test the item by spark pattern on an abrasive wheel, by chemical or physical analysis, or by checking its response to a magnet.",
+   "quote": "If necessary, the items were then tested with one or more of the following methods: analysis of the spark pattern generated when the alloy was ground on an abrasive wheel, chemical or physical analysis by various methods, or response to a magnet",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Used only when the preliminary sort by colour, shape and weight is inconclusive; the document names these methods but does not describe how to perform them.",
+   "part": 1
+  },
+  {
+   "id": "F99",
+   "source": "S15",
+   "claim": "Grind a suspect alloy on an abrasive wheel and read the spark pattern it produces to help identify it.",
+   "quote": "analysis of the spark pattern generated when the alloy was ground on an abrasive wheel",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Alloy scrap; the document does not describe what any particular spark pattern looks like.",
+   "part": 2
+  },
+  {
+   "id": "F100",
+   "source": "S15",
+   "claim": "Treat thoriated tungsten scrap with care because thorium in it is radioactive.",
+   "quote": "Because thorium is radioactive, thoriated tungsten scrap posed special environmental challenges when recycled",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Thoriated tungsten electrodes and lamp parts; the document gives no dose or handling figures.",
+   "part": 1
+  },
+  {
+   "id": "F101",
+   "source": "S15",
+   "claim": "Cemented carbide parts usually contain cobalt and/or nickel powder as a binder holding the tungsten carbide grains together.",
+   "quote": "In making these parts, cobalt and/or nickel metal powder is used as a binder to hold together the tungsten carbide grains.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Cemented carbides (hardmetals) used as cutting tools and wear parts; the document gives no test for the binder.",
+   "part": 1
+  },
+  {
+   "id": "F102",
+   "source": "S15",
+   "claim": "Heavy metal alloys are high-tungsten alloys that also contain copper, iron and/or nickel.",
+   "quote": "Heavy metal alloys are alloys that contain high levels of tungsten with copper, iron, and/or nickel.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Tungsten heavy metal alloys; the document gives no percentages for these elements.",
+   "part": 1
+  },
+  {
+   "id": "F103",
+   "source": "S16",
+   "claim": "The chemical spot test requires a special kit of prepared reagents.",
+   "quote": "Special chemical kit of prepared reagents",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Chemical spot test technique in this document",
+   "part": 4
+  },
+  {
+   "id": "F104",
+   "source": "S16",
+   "claim": "The chemical spot test identifies approximately 150 metals and alloys.",
+   "quote": "Approximately 150 metals and alloys identified",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Chemical spot test technique in this document; stated as an approximate count",
+   "part": 4
+  },
+  {
+   "id": "F105",
+   "source": "S16",
+   "claim": "Spot-test results assume the particles taken are representative of the entire part.",
+   "quote": "Assumes particles taken are representative of entire part",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Chemical spot test technique in this document",
+   "part": 4
+  },
+  {
+   "id": "F106",
+   "source": "S16",
+   "claim": "With the chemical spot test, quantitative values of the constituents are difficult to establish because only a minute amount of material is removed.",
+   "quote": "Difficult to establish quantitative values of constituents detected; minute amount of material removed",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Chemical spot test technique in this document",
+   "part": 4
+  },
+  {
+   "id": "F107",
+   "source": "S16",
+   "claim": "The spark test is covered under the chemical spot test entry on page 51 of this guide.",
+   "quote": "Spark test (see chemical spot test), 51",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Index of this NASA guide",
+   "part": 2
+  },
+  {
+   "id": "F108",
+   "source": "S16",
+   "claim": "Electrolytic probe chemical identification may be ambiguous, and the technique is not well developed for solids.",
+   "quote": "Chemical identification may be ambiguous",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Electrolytic probe technique (p. 52), not the chemical spot test",
+   "part": 4
+  },
+  {
+   "id": "F109",
+   "source": "S16",
+   "claim": "Magnetic-property inspection covers polarization, permeability, ferromagnetism and cohesive force.",
+   "quote": "Polarization, permeability, ferromagnetism, and cohesive force",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Magnetic properties as listed in the attribute table of this guide",
+   "part": 1
+  },
+  {
+   "id": "F110",
+   "source": "S16",
+   "claim": "Metallurgical-content inspection covers alloy identification, verification, and sorting.",
+   "quote": "Variation; alloy identification, verification, and sorting",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Metallurgical content attribute in this guide",
+   "part": 5
+  },
+  {
+   "id": "F111",
+   "source": "S16",
+   "claim": "Eddy current is used in process control for feedback sorting of materials and parts, and applies to metals and alloys.",
+   "quote": "Feedback control for sorting materials and parts",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Eddy current technique (p. 30); materials are metals, alloys and electroconductors",
+   "part": 5
   }
+ ],
+ "parts": [
+  "Telling metals apart by magnet, colour, weight and file",
+  "Spark test: what each steel, cast iron and alloy looks like on a grinder",
+  "Density of common metals and alloys, to compare with weighing in water",
+  "Chemical spot tests with common acids or lye",
+  "Sorting aluminum from magnesium and zinc castings, and wrought from cast"
  ]
 }

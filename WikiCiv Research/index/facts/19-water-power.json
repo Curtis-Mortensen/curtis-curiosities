@@ -1,0 +1,698 @@
+{
+ "question": "How do we size a small water wheel or turbine?",
+ "quotes_not_found": 0,
+ "rejected_by_checker": [
+  {
+   "id": "S1/7",
+   "why": "Source limits the half-to-three-fourths spring runoff to 'in many instances'; the claim generalizes it without that qualifier."
+  },
+  {
+   "id": "S1/8",
+   "why": "Source says back-up has 'little tendency' and notes back-water during freshets; the claim omits this and says it does not back up."
+  },
+  {
+   "id": "S2/10",
+   "why": "Source says impulse wheels are 'ordinarily' not used under 20 ft. The claim drops that qualifier and makes it absolute, which conflicts with the source's low-head multi-nozzle use down to 10 ft."
+  },
+  {
+   "id": "S2/14",
+   "why": "Source says the wheels are made of 'thin metal'; it never says steel, so the claimed material is unsupported."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Water Power for the Farm and Country Home",
+   "link": "https://www.gutenberg.org/ebooks/62117",
+   "found_through": "hand-picked",
+   "licence": "The text says: \"You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org.\" Public-domain eBook (Project Gutenberg #62117).",
+   "facts_kept": 14
+  },
+  {
+   "id": "S2",
+   "title": "Electricity for the farm",
+   "link": "https://www.gutenberg.org/ebooks/27257",
+   "found_through": "hand-picked",
+   "licence": "Project Gutenberg eBook #27257: the header says it may be copied, given away or re-used under the Project Gutenberg License at no cost with almost no restrictions (outside the US, check local law).",
+   "facts_kept": 14
+  },
+  {
+   "id": "S3",
+   "title": "DOE micro-hydro head and flow guidance (OSTI 6051651): rough head cutoff and reading power from a chart",
+   "link": "https://www.osti.gov/servlets/purl/6051651",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 17
+  },
+  {
+   "id": "S4",
+   "title": "Manual on pumps used as turbines (OSTI 6511461): pump-as-turbine selection charts",
+   "link": "https://www.osti.gov/etdeweb/biblio/6511461",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 0
+  },
+  {
+   "id": "S5",
+   "title": "Microhydropower Handbook Vol. 1, INEL 1983 (OSTI 6266651): record only, no full text found",
+   "link": "https://www.osti.gov/biblio/6266651",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 0
+  },
+  {
+   "id": "S6",
+   "title": "Micro hydro-electric power stations (OSTI 5915495): stream power assessment and turbine type selection",
+   "link": "https://www.osti.gov/biblio/5915495",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 0
+  },
+  {
+   "id": "S7",
+   "title": "PowerSpout selection chart (LA-UR-20-29942, OSTI 1734688): operating head ranges by turbine type",
+   "link": "https://www.osti.gov/servlets/purl/1734688",
+   "found_through": "web search",
+   "licence": "Document header states \"Approved for public release; distribution is unlimited.\" (LA-UR-20-29942). PowerSpout pages carry \"Notice of Copyright Copyright © 2013 All rights reserved\" and \"© 2014 EcoInnovation Ltd (NZ)\".",
+   "facts_kept": 16
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "source": "S1",
+   "claim": "One theoretical horsepower needs about one cubic foot of water per second falling through a height of ten feet.",
+   "quote": "It requires about one cubic foot of water per second, falling through a height of ten feet, to make available one theoretical horsepower.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Theoretical power only, as stated by the document; real output is lower after wheel losses.",
+   "part": 2
+  },
+  {
+   "id": "F2",
+   "source": "S1",
+   "claim": "A waterwheel probably has an efficiency of about eighty per cent, so expect about 80% of the falling water's theoretical energy to become useful power.",
+   "quote": "The waterwheel probably has an efficiency of about eighty per cent, that is, it will probably develop about eighty per cent of the theoretical energy of the falling water.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Estimate for the turbine at the Oriskany creek power house described in the document.",
+   "part": 2
+  },
+  {
+   "id": "F3",
+   "source": "S1",
+   "claim": "A 12.5-kilowatt generator is equivalent to about 17 horsepower.",
+   "quote": "was placed an electric generator, or dynamo, rated at 12½ kilowatts, which is equivalent to about 17 horsepower.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Conversion stated in the document for that generator.",
+   "part": 2
+  },
+  {
+   "id": "F4",
+   "source": "S1",
+   "claim": "To reach full turbine capacity at the Oriskany creek site, the flow needed is about 2900 cubic feet per minute.",
+   "quote": "the flow required to drive the turbine to full capacity is about 2900 cubic feet per minute.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Oriskany creek site with about fourteen square miles of tributary drainage area; flow is lower in the driest seasons.",
+   "part": 1
+  },
+  {
+   "id": "F5",
+   "source": "S1",
+   "claim": "In New York State, large streams can be counted on to give one-twentieth to one-quarter of a cubic foot per second per square mile of drainage area in the driest period.",
+   "quote": "large streams may be depended upon to produce from one-twentieth to one-quarter of a cubic foot of water per second per square mile of tributary drainage area, during the driest period.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "General average for New York State large streams; small streams with one or two square miles of drainage can dry up entirely.",
+   "part": 1
+  },
+  {
+   "id": "F6",
+   "source": "S1",
+   "claim": "Check whether the minimum flow of the driest season of a dry year is enough for the power you need.",
+   "quote": "First—Will the minimum flow of the stream—that is, the flow which occurs in the driest season of a dry year—be sufficient to furnish the amount of power required?",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "When power is needed fairly constant all year.",
+   "part": 1
+  },
+  {
+   "id": "F7",
+   "source": "S1",
+   "claim": "Cover the wheel-box opening with a coarse screen to keep leaves and debris out of the wheel while water still flows through.",
+   "quote": "This opening is covered with a coarse screen to prevent leaves or other debris from entering the wheel, but the water flows through it readily.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Wheel-box open to a forebay in the Oriskany creek installation.",
+   "part": 1
+  },
+  {
+   "id": "F8",
+   "source": "S1",
+   "claim": "Put a 20-inch pulley on the wheel shaft and a 4-inch pulley on the machine shaft to run the machine at five times the wheel speed.",
+   "quote": "a pulley of comparatively small size, say four inches in diameter, is placed on the shaft to be driven, and a pulley of five times the diameter, or twenty inches, is placed on the shaft of the waterwheel.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Belt-drive example from the document; the driven shaft turns five times faster than the wheel.",
+   "part": 4
+  },
+  {
+   "id": "F9",
+   "source": "S1",
+   "claim": "If the pulley speed-up needed is more than about six times, add a countershaft with another set of pulleys instead of using very large or very small pulleys.",
+   "quote": "If the speed of the waterwheel is to be magnified more than about six times, it usually requires the installation of a countershaft and another series of pulleys",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Belt-driven setups from a waterwheel shaft.",
+   "part": 4
+  },
+  {
+   "id": "F10",
+   "source": "S1",
+   "claim": "With a pulley ratio of about nine to one, the generator turns about nine times for each turn of the wheel shaft.",
+   "quote": "Since the driving pulley on the generator shaft is so much smaller than the pulley on the wheel shaft, there are about nine revolutions of the generator shaft for every revolution of the wheel shaft.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Oriskany creek installation with a 76-inch wheel pulley and an 8-inch generator pulley.",
+   "part": 4
+  },
+  {
+   "id": "F11",
+   "source": "S1",
+   "claim": "For an overshot wheel, feed the water in at the top, just off the center.",
+   "quote": "The water is fed into the wheel at the top, just off the center.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Overshot wheel, which runs mainly on the weight of water in its buckets.",
+   "part": 4
+  },
+  {
+   "id": "F12",
+   "source": "S1",
+   "claim": "A turbine suits low heads and large volumes of water, while an impulse wheel suits a high head and a small amount of water.",
+   "quote": "In general, the turbine type of wheel is best adapted to low heads, or falls, and the use of comparatively large volumes of water",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "General guidance; intermediate conditions need a study of local conditions.",
+   "part": 3
+  },
+  {
+   "id": "F13",
+   "source": "S1",
+   "claim": "Use an impulse wheel for a comparatively high head and a small amount of water.",
+   "quote": "the impulse wheel is best adapted to the use of a comparatively high head, or fall, and a comparatively small amount of water.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "General guidance on impulse wheels versus turbines.",
+   "part": 3
+  },
+  {
+   "id": "F14",
+   "source": "S1",
+   "claim": "A nine-inch upright turbine in a wooden case was set to get the most benefit of a fifteen-foot head on a small stream.",
+   "quote": "I installed a nine-inch upright turbine in an upright wooden case, building the case myself, where it would get the most benefit of the fifteen-foot head.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Single farm example on a small stream with an existing dam.",
+   "part": 3
+  },
+  {
+   "id": "F15",
+   "source": "S2",
+   "claim": "For a rough estimate with a weir, each square inch of water flowing through the opening means about one cubic foot of flow per minute.",
+   "quote": "With this weir, every square inch of water flowing through the opening indicates roughly one cubic foot of water a minute.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rough weir estimate for small streams; the document calls this a very rough approximation",
+   "part": 1
+  },
+  {
+   "id": "F16",
+   "source": "S2",
+   "claim": "Measure the water depth over a weir a short distance back of the opening, where the water is nearly level and moving slowly, not at the opening itself.",
+   "quote": "The depth should be measured not at the opening itself, but a short distance back of the opening, where the water is setting at a dead level and is moving very slowly.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Rectangular weir used to measure a small stream",
+   "part": 1
+  },
+  {
+   "id": "F17",
+   "source": "S2",
+   "claim": "For a 1-inch-wide opening with 6-1/4 inches of water depth, the discharge is 6.298 cubic feet per minute.",
+   "quote": "6 5.925 6.298 6.681 7.071",
+   "context_quote": "TABLE OF WEIRS; headings: Inches 0 1/4 1/2 3/4; values are discharge in cubic feet per minute for openings one inch wide",
+   "kind": "data",
+   "limits": "Weir table based on the Francis formula; depth in inches, column in fractions of an inch",
+   "part": 1
+  },
+  {
+   "id": "F18",
+   "source": "S2",
+   "claim": "Multiply the table value for one inch of width by the weir width in inches to get total flow; for a 30-inch weir at 6.298 per inch, the flow is about 189 cubic feet per minute.",
+   "quote": "Since the weir is 30 inches wide, multiply 6.298 x 30 = 188.94--or, say, 189 cubic feet per minute.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Weir with a 30-inch opening and 6-1/4-inch depth",
+   "part": 1
+  },
+  {
+   "id": "F19",
+   "source": "S2",
+   "claim": "For a stream with no weir, time floating chips over a measured length, multiply the average surface speed by 0.80 to get the mean velocity.",
+   "quote": "Multiply the average of several such tests by 0.80, which will give very nearly the mean velocity.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Larger streams where a weir is difficult; channel straight for 100 or 200 feet with nearly constant depth and width",
+   "part": 1
+  },
+  {
+   "id": "F20",
+   "source": "S2",
+   "claim": "One horsepower equals 33,000 foot-pounds of work per minute.",
+   "quote": "Since 33,000 foot-pounds exerted in one minute is one horsepower",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Unit conversion used for the horsepower formula in this document",
+   "part": 2
+  },
+  {
+   "id": "F21",
+   "source": "S2",
+   "claim": "Water weighs 62.5 pounds per cubic foot, which is used in the horsepower calculation.",
+   "quote": "One hundred and eighty-nine cubic feet of water weighs 189 x 62.5 pounds = 11,812.5 pounds.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Fresh water as used in the document's horsepower formula",
+   "part": 2
+  },
+  {
+   "id": "F22",
+   "source": "S2",
+   "claim": "For small water wheels, subtract about 25 percent for friction to get the actual horsepower to count on.",
+   "quote": "it is customary, with small water wheels, to figure 25 per cent loss through friction, etc.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Small water wheels; theoretical horsepower reduced by 25 percent",
+   "part": 2
+  },
+  {
+   "id": "F23",
+   "source": "S2",
+   "claim": "A modern impulse wheel operates at about 80 percent efficiency or more, while old undershot, overshot and breast wheels were less efficient.",
+   "quote": "A modern impulse wheel, on the other hand, operates at an efficiency of 80 per cent and over.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Modern impulse wheels; figure from the document",
+   "part": 2
+  },
+  {
+   "id": "F24",
+   "source": "S2",
+   "claim": "Do not use a reaction turbine under heads above 100 feet under ordinary circumstances, because its speed becomes excessive; it can work under falls as low as two feet.",
+   "quote": "The reaction turbine is best adapted to low heads, with a large supply of water. It is not advisable, under ordinary circumstances, to use it under heads exceeding 100 feet, as its speed is then excessive.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Reaction turbines; low heads with a large water supply",
+   "part": 3
+  },
+  {
+   "id": "F25",
+   "source": "S2",
+   "claim": "For low heads down to 10 feet on an impulse wheel with plenty of water, use several nozzles, sometimes five, instead of one.",
+   "quote": "in order to use this wheel under low heads--down to 10 feet--a number of nozzles are used, sometimes five, where the water supply is plentiful.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Impulse wheel under low head with a plentiful water supply",
+   "part": 3
+  },
+  {
+   "id": "F26",
+   "source": "S2",
+   "claim": "In a small low-head installation with a penstock, make the penstock at least six times the nozzle capacity to avoid losing effective head to friction.",
+   "quote": "In small installations of low head, such as above a penstock at least six times the nozzle capacity should be used, to avoid losing effective head from friction.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Small installations of low head with a penstock",
+   "part": 3
+  },
+  {
+   "id": "F27",
+   "source": "S2",
+   "claim": "Deliver water to overshoot buckets through a trough or pipe with a suitable spout and gate, at a point two feet above the crown of the wheel.",
+   "quote": "In practice it is usual to deliver water to the buckets by means of a trough or pipe, through a suitable spout and gate, at a point two feet above the crown of the wheel.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Overshoot wheels of steel",
+   "part": 4
+  },
+  {
+   "id": "F28",
+   "source": "S2",
+   "claim": "Larger impulse and turbine wheels typically turn at about 150 to 400 revolutions per minute, which is slow for a small dynamo.",
+   "quote": "the speed of the water wheel will vary from 150 revolutions per minute, to 400, which is slow speed for a small dynamo.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Larger impulse wheels or turbines under their usual head; direct-connected drive",
+   "part": 4
+  },
+  {
+   "id": "F29",
+   "source": "S3",
+   "claim": "Measure the stream's cross-sectional area by multiplying the width by the average depth, for example 8 feet wide and 1.2 feet deep gives 9.6 square feet.",
+   "quote": "the width at the point of\n  making the depth measurements was 8 feet, then the\n  cross-sectional area (A) is\n  A =  w X d\n  A = 8 feP.t X 1.2 fP.et\n  A = 9.6 square feet",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "stream cross-section measurement; example values from the document",
+   "part": 1
+  },
+  {
+   "id": "F30",
+   "source": "S3",
+   "claim": "Measure float velocity by marking two points at least 30 feet apart on a straight, unobstructed stretch, timing a float on a windless day, and averaging several runs.",
+   "quote": "choosing a strai·ght stretch\nof \\1/uter< at least 30 feet long with the sides approximately parallel\nand the bed unobstructed by rocks, branches or other obstacles.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "stream velocity measurement with a float on a straight stretch, windless day",
+   "part": 1
+  },
+  {
+   "id": "F31",
+   "source": "S3",
+   "claim": "Multiply the float velocity by a correction factor between 0.6 (rocky hill stream) and 0.85 (very smooth bed and sides) to estimate average stream velocity.",
+   "quote": "This correction\nfactor can vary from 0.6 for a rocky hill stream, to 0.85 for a stream\nwith very smooth bed and sides.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "float-method stream velocity; rocky hill stream 0.6, smooth stream 0.85",
+   "part": 1
+  },
+  {
+   "id": "F32",
+   "source": "S3",
+   "claim": "Calculate stream flow by multiplying cross-sectional area by average stream velocity, then multiply by the fraction of flow you can use to get usable flow.",
+   "quote": "The flow rate of the stream can now be calculated by multiplying the\ncross-sectional area of the stream (A) by the stream velocity (V).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "float method; usable flow is stream flow times the usable portion",
+   "part": 1
+  },
+  {
+   "id": "F33",
+   "source": "S3",
+   "claim": "A weir with a 30-inch notch reading 6.25 inches of depth gives 6.28 cfm per inch of notch width, so total flow is 188.4 cfm.",
+   "quote": "On the Weir Table, read opposite 6.25 inches to the flow\nrate of 6.28 cfm per inch of notch width. The flm.,r\nrate of the total stream is then\n6.28 cfm X 30 in.\nor  188.4 cfm",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "weir method; example notch width 30 inches at 6.25 inches depth",
+   "part": 1
+  },
+  {
+   "id": "F34",
+   "source": "S3",
+   "claim": "Check a weir's sides and bottom frequently for watertightness if it will be used for an extended period.",
+   "quote": "If you are going to use the Heir for any extended period\nof time, it is important to frequently ensure the watertightness of\nthe sides and bottom.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "weir in extended use",
+   "part": 1
+  },
+  {
+   "id": "F35",
+   "source": "S3",
+   "claim": "If your head is less than 25 feet, you need very precise measurements, so consider hiring a surveyor.",
+   "quote": "If _your 1head is less\n. than 25 feet, you .need -.very precise .measurements, so a surveyor may be\nadv.isable.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "head measurement; heads under 25 feet",
+   "part": 1
+  },
+  {
+   "id": "F36",
+   "source": "S3",
+   "claim": "Calculate theoretical power in kilowatts as usable flow in cfm times net head in feet, divided by 709.",
+   "quote": "Pth = 62.4 Q X h  X 0.745\n  33,000\n  = QXh\n  709",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Q in cubic feet per minute, h net head in feet, result in kW",
+   "part": 2
+  },
+  {
+   "id": "F37",
+   "source": "S3",
+   "claim": "For a flow of 5 cfm and a net head of 100 feet, the theoretical power is about 0.7 kW (700 watts).",
+   "quote": "Using a flow rate (Q) of 5 cfm and a net head (h)\n  of 100 feet, the theoretical power, in Kilowatts, is",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "worked example at 5 cfm and 100 ft head",
+   "part": 2
+  },
+  {
+   "id": "F38",
+   "source": "S3",
+   "claim": "Use typical efficiencies: undershot wheel 25-45%, breast 35-65%, Poncelet 40-60%, overshot 60-75%, reaction turbine about 80%, impulse 80-85%, crossflow 60-80%.",
+   "quote": "Typi ca 1 Efficiency Ranges for Sma 11 ~~ater\n  Wheels and Turbines\n  Prime ~lover  Efficiency Range\n  Water Wheels·- Undershot  25 - 45%",
+   "context_quote": "Typical Efficiency Ranges for Small Water Wheels and Turbines (columns: Prime Mover, Efficiency Range)",
+   "kind": "data",
+   "limits": "small water wheels and turbines; typical values",
+   "part": 2
+  },
+  {
+   "id": "F39",
+   "source": "S3",
+   "claim": "Use belt drive efficiency of 95 to 97% per belt, gearbox 95% or higher, and alternator or generator 80%, lowering these slightly for second-hand equipment.",
+   "quote": "Belt drives are\n95 to 97% efficient for each belt; gear boxe$ 95% and higher; alternators\nand generators 80%.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "power transmission losses to generator",
+   "part": 2
+  },
+  {
+   "id": "F40",
+   "source": "S3",
+   "claim": "Typical overall efficiency of an electrical generation system ranges from 50 to 70%, while water wheel systems are usually well under 50%.",
+   "quote": "Typical overall efficiencies for electrical generation systems can vary\nfrom 50 to 70%, with the higher overall effici",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "overall electrical generation systems; water wheel systems lower",
+   "part": 2
+  },
+  {
+   "id": "F41",
+   "source": "S3",
+   "claim": "Calculate useful power by multiplying theoretical power by each machine's efficiency in the chain between the wheel or turbine and the output unit.",
+   "quote": "Calculate the useful power available by multiplying Pth by the\n  efficiency, of each piece of machinery linked into the system between\n  arid including the water wheel or turbine and the unit giving out the\n  useful po'.'Jer.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "each drivetrain component from wheel or turbine to output",
+   "part": 2
+  },
+  {
+   "id": "F42",
+   "source": "S3",
+   "claim": "Overshot wheels can operate on any head above 10 feet and are generally the most efficient water wheels, with the practical upper head limit around 30 feet.",
+   "quote": "They can operate on any.head above 10 feet. Today, the upper limit\n  on the head is around 30 feet because of the cost of constructing a\n  wheel of that diameter.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "overshot wheel head range",
+   "part": 3
+  },
+  {
+   "id": "F43",
+   "source": "S3",
+   "claim": "Undershot wheels have an optimum head range of 6 to 15 feet, with minimum wheel diameter about 15 feet.",
+   "quote": "The optimum head range is 6 to 15 feet, with\n  minimum wheel diameter being about 15 feet.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "undershot wheel",
+   "part": 3
+  },
+  {
+   "id": "F44",
+   "source": "S3",
+   "claim": "Ossberger crossflow turbines have been installed successfully with only 39 inches (1 meter) of head, and crossflows suit low head applications.",
+   "quote": "Ossberger has, in fact, installed them successfully in\nsituations with only 39 inches (1 meter) of head.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "crossflow turbine, low-head example",
+   "part": 3
+  },
+  {
+   "id": "F45",
+   "source": "S3",
+   "claim": "Pelton wheels suit high head and low flow installations, with operating efficiencies in the 80% range common.",
+   "quote": "Because the power developed by a\n  Pelton Wheel is largely dependent on the velocity of the water, it is\n  well suited for high head/low flow installations. Operating effici-\n  encies in the 80% range are common",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Pelton wheel",
+   "part": 3
+  },
+  {
+   "id": "F46",
+   "source": "S7",
+   "claim": "Leak-test the whole water system for watertightness before any operation.",
+   "quote": "A leak test to verify water tightness of the system should be conducted prior to any operations.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Modular pumped hydro teaching unit, before any operation",
+   "part": 1
+  },
+  {
+   "id": "F47",
+   "source": "S7",
+   "claim": "Locate the turbine assembly slightly above the lower tank so water can drain back into it.",
+   "quote": "The turbine assembly must be located slightly above the lower tank to allow for drainage of water.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "SFCC modular pumped hydro layout with lower tank T1 and PowerSpout turbine",
+   "part": 1
+  },
+  {
+   "id": "F48",
+   "source": "S7",
+   "claim": "Set the lower tank's exit fitting as low as possible so most of the tank volume can be used.",
+   "quote": "The exit fitting for the lower tank should be located as low as possible to allow maximum use of the tank volume.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Lower tank outlet in the SFCC teaching unit layout",
+   "part": 1
+  },
+  {
+   "id": "F49",
+   "source": "S7",
+   "claim": "A 1.5 hp pump moving 72 gpm up 45 feet fills the 6000-gallon upper tank in about 1.4 hours.",
+   "quote": "The 1.5 hp, 115 ACV pump is sized to pump 72 gpm for 45 feet elevation head to the upper tank, with a fill duration of approximately 1.4 hours.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Dayton pump at 72 gpm against 45 ft head, 6000-gallon upper tank",
+   "part": 1
+  },
+  {
+   "id": "F50",
+   "source": "S7",
+   "claim": "Plan the turbine to run for 2 hours at 50 gpm flow from the upper tank.",
+   "quote": "The turbine will be operated for 2 hours at 50 gpm flow",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Single PowerSpout turbine, 6000-gallon upper tank, 2 jets",
+   "part": 1
+  },
+  {
+   "id": "F51",
+   "source": "S7",
+   "claim": "Expect about 115 W at 84 VDC from the turbine generator when running at 50 gpm.",
+   "quote": "and is estimated to produce 115 W at 84 DCV out of the generator",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Estimate for the SFCC design; the source notes calculator results may be conservative by up to 20%",
+   "part": 2
+  },
+  {
+   "id": "F52",
+   "source": "S7",
+   "claim": "Use a pipe run of 1.5 in Schedule 40 for the pump main and 2 in Schedule 40 for the run down to the turbine.",
+   "quote": "Main runs out of the pump are 1.5\" Schedule 40, and down to the turbine are 2\" schedule 40.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "PVC piping in the SFCC modular pumped hydro design",
+   "part": 2
+  },
+  {
+   "id": "F53",
+   "source": "S7",
+   "claim": "For standard PowerSpout turbines, plan on no more than 0.7 W per rpm, or 1.0 W per rpm for high power versions with MPPT.",
+   "quote": "Watt/rpm  Up to 0.7 W/rpm standard, up to1.0 W/rpm high power versions with MPPT",
+   "context_quote": "PowerSpout Specifications",
+   "kind": "data",
+   "limits": "PowerSpout turbines, all models",
+   "part": 2
+  },
+  {
+   "id": "F54",
+   "source": "S7",
+   "claim": "Assume a PowerSpout generator efficiency above 70%, reaching up to 80% only in ideal conditions.",
+   "quote": "Generator efficiency  > 70% and up to 80% in ideal conditions",
+   "context_quote": "PowerSpout Specifications",
+   "kind": "data",
+   "limits": "PowerSpout 270 mm permanent magnet generator",
+   "part": 2
+  },
+  {
+   "id": "F55",
+   "source": "S7",
+   "claim": "If the chart reading at your site is below 100 W, hydro generation is often not viable.",
+   "quote": "Below 100W hydro generation is often not viable.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "PowerSpout model selection chart reading for head and flow",
+   "part": 2
+  },
+  {
+   "id": "F56",
+   "source": "S7",
+   "claim": "A Pelton (PLT) PowerSpout suits heads of 3 to 130 m and flows of 0.1 to 10 l/s.",
+   "quote": "PowerSpout PLT (Pelton)  3 – 130  0.1 – 10",
+   "context_quote": "Version  Head (m)  Flow (l/s)",
+   "kind": "data",
+   "limits": "PowerSpout range; the table gives no separate title",
+   "part": 3
+  },
+  {
+   "id": "F57",
+   "source": "S7",
+   "claim": "A Turgo (TRG) PowerSpout suits heads of 2 to 30 m and flows of 8 to 16 l/s.",
+   "quote": "PowerSpout TRG (Turgo)  2 – 30  8 – 16",
+   "context_quote": "Version  Head (m)  Flow (l/s)",
+   "kind": "data",
+   "limits": "PowerSpout range; the table gives no separate title",
+   "part": 3
+  },
+  {
+   "id": "F58",
+   "source": "S7",
+   "claim": "A low-head (LH) PowerSpout suits heads of 1 to 5 m and flows of 25 to 56 l/s.",
+   "quote": "PowerSpout LH (Low Head)  1–5  25 – 56",
+   "context_quote": "Version  Head (m)  Flow (l/s)",
+   "kind": "data",
+   "limits": "PowerSpout range; the table gives no separate title",
+   "part": 3
+  },
+  {
+   "id": "F59",
+   "source": "S7",
+   "claim": "A site with 20 m head and 10 l/s flow can produce about 1000 W with either one TRG or two PLT turbines.",
+   "quote": "For example a site with a 20m head and flow of 10l/s can generate about 1000 W with 1 TRG or 2 PLT turbines.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Worked example read from the PowerSpout selection chart",
+   "part": 3
+  },
+  {
+   "id": "F60",
+   "source": "S7",
+   "claim": "Do not expect a Turgo (TRG) to run below about 8 l/s; at lower flow a Pelton (PLT) may be the better choice.",
+   "quote": "Minimum flow/turbine  8 l/s (127 gpm) - less possible, PLT turbine may be better suited",
+   "context_quote": "PowerSpout TRG specifications",
+   "kind": "instructions",
+   "limits": "PowerSpout TRG turbine",
+   "part": 3
+  },
+  {
+   "id": "F61",
+   "source": "S7",
+   "claim": "Protect people from electricity, water pressure and general construction hazards, following local codes and a responsible engineer's guidance.",
+   "quote": "Appropriate measures must be followed to protect people from hazards such as electricity, water pressure, and general construction.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Building an actual unit, under a responsible engineer or owner",
+   "part": 4
+  }
+ ],
+ "parts": [
+  "Measuring the fall and flow of a stream",
+  "Power formula and real efficiencies",
+  "Choosing overshot, undershot, crossflow, Pelton or a pump as turbine",
+  "Building an overshot wheel: size, speed and buckets"
+ ]
+}

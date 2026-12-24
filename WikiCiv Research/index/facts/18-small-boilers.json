@@ -1,0 +1,1099 @@
+{
+ "question": "How do we keep a low-pressure boiler from killing someone?",
+ "quotes_not_found": 0,
+ "rejected_by_checker": [
+  {
+   "id": "S3/10",
+   "why": "Omits warning that casings hide corrosion from inspection, letting dangers stay hidden, a documented explosion cause."
+  },
+  {
+   "id": "S3/12",
+   "why": "Source says blister is raised slightly from the iron, not lifted off the plate; it's a supposition."
+  },
+  {
+   "id": "S7/11",
+   "why": "Source gives weekly cleaning for daily blowdown, not 'when water is poor'; poor-water condition is invented."
+  },
+  {
+   "id": "S7/12",
+   "why": "Quote says 'seldom longer than a minute'; claim turns it into 'never longer than a minute', a stricter absolute."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Steam, Its Generation and Use",
+   "link": "https://www.gutenberg.org/ebooks/22657",
+   "found_through": "hand-picked",
+   "licence": "Project Gutenberg License: \"You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org.\"",
+   "facts_kept": 16
+  },
+  {
+   "id": "S2",
+   "title": "Maxims and Instructions for the Boiler Room",
+   "link": "https://www.gutenberg.org/ebooks/53139",
+   "found_through": "hand-picked",
+   "licence": "Project Gutenberg License: \"You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org.\"",
+   "facts_kept": 16
+  },
+  {
+   "id": "S3",
+   "title": "Records of Steam Boiler Explosions",
+   "link": "https://www.gutenberg.org/ebooks/47762",
+   "found_through": "hand-picked",
+   "licence": "The text states: \"You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org.\"",
+   "facts_kept": 14
+  },
+  {
+   "id": "S4",
+   "title": "The Stoker's Catechism",
+   "link": "https://www.gutenberg.org/ebooks/24441",
+   "found_through": "hand-picked",
+   "licence": "The document carries the Project Gutenberg License: it may be copied and re-used under the Project Gutenberg License included with the eBook, subject to its terms.",
+   "facts_kept": 17
+  },
+  {
+   "id": "S5",
+   "title": "Maxims and Instructions for the Boiler Room, by N. Hawkins (Project Gutenberg)",
+   "link": "https://www.gutenberg.org/files/53139/53139-h/53139-h.htm",
+   "found_through": "web search",
+   "licence": "not stated (the excerpt shows only the Project Gutenberg eBook header and start marker, not a licence statement)",
+   "facts_kept": 16
+  },
+  {
+   "id": "S6",
+   "title": "How It Works, by Archibald Williams (Project Gutenberg)",
+   "link": "https://www.gutenberg.org/files/28553/28553-h/28553-h.htm",
+   "found_through": "web search",
+   "licence": "The text includes a Project Gutenberg notice: \"You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org\"",
+   "facts_kept": 8
+  },
+  {
+   "id": "S7",
+   "title": "Farm Engines and How to Run Them, by James H. Stephenson (Project Gutenberg)",
+   "link": "https://www.gutenberg.org/files/43867/43867-h/43867-h.htm",
+   "found_through": "web search",
+   "licence": "not stated (the excerpt has a Project Gutenberg eBook header but no licence terms)",
+   "facts_kept": 14
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "source": "S1",
+   "claim": "A number 10 gauge tube (0.134 inch) used at pressures up to 210 pounds has a safe working pressure of 870 pounds per square inch.",
+   "quote": "the safe working pressure for the tubes is 870 pounds per square inch",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Babcock & Wilcox water-tube boiler tubes, under the same allowable stress used for Table 1",
+   "part": 1
+  },
+  {
+   "id": "F2",
+   "source": "S1",
+   "claim": "During regular operation, check the safety valve and steam gauge every day.",
+   "quote": "In regular operation the safety valve and steam gauge should be checked daily.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Boiler room operation, regular running",
+   "part": 2
+  },
+  {
+   "id": "F3",
+   "source": "S1",
+   "claim": "Blow down the water column thoroughly at least once on every shift, and check the water height shown by the glass against the gauge cocks.",
+   "quote": "The water column should be blown down thoroughly at least once on every shift and the height of water indicated by the glass checked by the gauge cocks.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Boilers in regular operation",
+   "part": 2
+  },
+  {
+   "id": "F4",
+   "source": "S1",
+   "claim": "Open the bottom blow-offs at least once a day to blow sediment from the mud drum and reduce concentration.",
+   "quote": "These should be opened at least once daily to blow from the mud drum any sediment that may have collected",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Boilers with a mud drum, bottom blow-off",
+   "part": 2
+  },
+  {
+   "id": "F5",
+   "source": "S1",
+   "claim": "In a small plant, raise the steam pressure until the safety valves blow, and confirm the steam gauge reads the valve's known set pressure.",
+   "quote": "In small plants the steam pressure should be raised sufficiently to cause the safety valves to blow",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Small plants; large plants check gauges and valves when the boiler is cut out",
+   "part": 2
+  },
+  {
+   "id": "F6",
+   "source": "S1",
+   "claim": "In a large plant, open each safety valve by hand with the valve lever every day to keep it from sticking.",
+   "quote": "the valves being assured of not sticking by daily instantaneous opening through manipulation by hand of the valve lever.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Large plants",
+   "part": 2
+  },
+  {
+   "id": "F7",
+   "source": "S1",
+   "claim": "If the water is low, put the fire out as fast as possible, best by playing a heavy hose stream of water on the fire where practicable.",
+   "quote": "this is best accomplished by the playing of a heavy stream of water from a hose on the fire",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Low water in a boiler, where practicable",
+   "part": 2
+  },
+  {
+   "id": "F8",
+   "source": "S1",
+   "claim": "After a low-water event, cut the boiler out of line and inspect it thoroughly for damage before putting it back in service.",
+   "quote": "A boiler so treated should be cut out of line after such an occurrence and a thorough inspection made",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Boiler that has run low on water",
+   "part": 2
+  },
+  {
+   "id": "F9",
+   "source": "S1",
+   "claim": "Before placing a new boiler in service, examine the pressure parts and the setting carefully and thoroughly.",
+   "quote": "Before placing a new boiler in service, a careful and thorough examination should be made of the pressure parts and the setting.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "New boiler, before first firing",
+   "part": 3
+  },
+  {
+   "id": "F10",
+   "source": "S1",
+   "claim": "Open the boiler stop valve very slowly until it is fully open when cutting a boiler into the steam line.",
+   "quote": "The boiler stop valve should be opened very slowly until it is fully opened.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Boiler being cut into a line with other boilers; pressure inside should be close to steam main pressure first",
+   "part": 3
+  },
+  {
+   "id": "F11",
+   "source": "S1",
+   "claim": "A scale layer of only one-eighth inch can cut heat transfer efficiency by about 25 per cent.",
+   "quote": "It is said that an incrustation of only one-eighth inch will cause a loss of 25 per cent in efficiency",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Boiler heating surface incrusted with scale; stated as said to be within the truth in many cases",
+   "part": 4
+  },
+  {
+   "id": "F12",
+   "source": "S1",
+   "claim": "To remove oil from a new boiler, put soda ash and water in it, simmer slowly for twelve hours, let it cool slowly, then open and wash it out thoroughly.",
+   "quote": "After twelve hours of slow simmering, the fire should be allowed to die out, the boiler cooled slowly and then opened and washed out thoroughly.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "New boiler with oil or paint inside, filled to normal level",
+   "part": 4
+  },
+  {
+   "id": "F13",
+   "source": "S1",
+   "claim": "For a boiler idle up to three months, clean it, fill it with water with five or six pails of soda ash added, and start a slow fire to drive out air.",
+   "quote": "It should then be filled with water, to which five or six pails of soda ash have been added, a slow fire started to drive the air from the boiler",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Boiler laid off for not more than three months",
+   "part": 4
+  },
+  {
+   "id": "F14",
+   "source": "S1",
+   "claim": "For a boiler idle more than three months, empty and drain it and dry it thoroughly after cleaning.",
+   "quote": "If the boiler is to be out of service for more than three months, it should be emptied, drained and thoroughly dried after being cleaned.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Boiler out of service for more than three months",
+   "part": 4
+  },
+  {
+   "id": "F15",
+   "source": "S1",
+   "claim": "Let a boiler stand for twenty-four hours after the fire is drawn before opening it, and do not hurry cooling with cold air through the setting.",
+   "quote": "when possible, be allowed to stand for twenty-four hours after the fire is drawn before opening.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Boiler taken out of service for cleaning or repair, when possible",
+   "part": 4
+  },
+  {
+   "id": "F16",
+   "source": "S1",
+   "claim": "Most explosions are caused by strain from unequal expansion, so keep all parts at a nearly uniform temperature through good water circulation.",
+   "quote": "By far the most prolific cause of explosions is this same strain from unequal expansions.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Steam boilers generally; circulation is the remedy described",
+   "part": 5
+  },
+  {
+   "id": "F17",
+   "source": "S2",
+   "claim": "Inspectors adopt a safety factor of six, so a boiler must be built six times as strong as it needs to be for everyday working pressure.",
+   "quote": "_a safety factor_ of six has been adopted by inspectors, _i.e._, the boiler must be made six times as strong as needed in every day working practice.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Strength of steam boilers in general, as stated in the document",
+   "part": 1
+  },
+  {
+   "id": "F18",
+   "source": "S2",
+   "claim": "Shell plates should be 1/2-inch thick steel with a tensile strength of at least 65,000 lbs.",
+   "quote": "Shell plates to be 1/2-inch thick of homogeneous steel of uniform quality having a tensile strength of not less than 65,000 lbs.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Specification for the boiler shell plates given in the document",
+   "part": 1
+  },
+  {
+   "id": "F19",
+   "source": "S2",
+   "claim": "Riveting should use 3/4-inch rivets throughout, with all girth seams double riveted.",
+   "quote": "Boilers to be riveted with 3/4-inch rivet throughout. All girth seams to be double riveted.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Boiler construction specification given in the document",
+   "part": 1
+  },
+  {
+   "id": "F20",
+   "source": "S2",
+   "claim": "A circle (circumferential) seam carries one-half the strain of a longitudinal seam at the same pressure and metal thickness.",
+   "quote": "A simple mathematical deduction shows that a circle seam has just one-half the strain to carry as a longitudinal seam, under the same pressure and with the same thickness of metal",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Riveted boiler seams at the same pressure and plate thickness",
+   "part": 1
+  },
+  {
+   "id": "F21",
+   "source": "S2",
+   "claim": "A new boiler should be tested with water at 200 lbs. per square inch before it is accepted.",
+   "quote": "Boilers to be tested with a water pressure of 200 lbs. per square inch",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Boiler specification given in the document for new boilers",
+   "part": 3
+  },
+  {
+   "id": "F22",
+   "source": "S2",
+   "claim": "When preparing a boiler for inspection, allow steam pressure no higher than two-thirds of the hydrostatic (water) test pressure.",
+   "quote": "Steam allowed two-thirds amount of hydrostatic pressure.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Preparing a boiler for steam-boiler inspection",
+   "part": 3
+  },
+  {
+   "id": "F23",
+   "source": "S2",
+   "claim": "Do not test new boilers under steam pressure; use the hot-water expansion test instead.",
+   "quote": "Testing new boilers _under steam pressure_ is both dangerous and unwise—the hot water expansion test is just as efficient, less costly and safe in every respect",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Testing new boilers",
+   "part": 3
+  },
+  {
+   "id": "F24",
+   "source": "S2",
+   "claim": "When blowing water out of a boiler with steam, keep the steam pressure at or below ten pounds.",
+   "quote": "It is best that steam pressure should not exceed ten pounds if used to blow water out.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Preparing a boiler for inspection, when emptying it with steam",
+   "part": 4
+  },
+  {
+   "id": "F25",
+   "source": "S2",
+   "claim": "Mount the glass water gauge so its lowest point is about two inches above the highest part of the fire line, giving a visible glass length of eighteen inches.",
+   "quote": "at such height that its lowest portion is about two inches above the highest part of the fire line of the boiler, and its centre, nine inches above that, making the total visible portion of glass eighteen inches long.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Position of the glass water gauge on the boiler",
+   "part": 2
+  },
+  {
+   "id": "F26",
+   "source": "S2",
+   "claim": "Test the gauge cocks many times each day: the top cock should give steam and the bottom cock should give water.",
+   "quote": "The gauge or cocks should be tested many times each day, and when opened the top one should always give _steam_ and the bottom one _water_.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Water gauge cocks on a boiler",
+   "part": 2
+  },
+  {
+   "id": "F27",
+   "source": "S2",
+   "claim": "A fusible plug gives warning of low water in the boiler.",
+   "quote": "and a fusible plug to give warning in case of “low water.”",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Boiler fixtures",
+   "part": 2
+  },
+  {
+   "id": "F28",
+   "source": "S2",
+   "claim": "A low-water safety valve opens when the float drops with the falling water level, letting steam escape as an alarm.",
+   "quote": "When through any neglect, the water sinks below its proper level the float sinks also, causing the valve to open, thus allowing steam to escape and giving an alarm.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Boilers fitted with a float-operated low-water safety valve",
+   "part": 2
+  },
+  {
+   "id": "F29",
+   "source": "S2",
+   "claim": "Even 1/16 inch of scale causes an average fuel loss of about 13 per cent.",
+   "quote": "1/16 inch of scale causes a loss of 13 per cent. of fuel.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Average from the document's experiments on scale in boilers",
+   "part": 4
+  },
+  {
+   "id": "F30",
+   "source": "S2",
+   "claim": "Half an inch (1/2 inch) of scale causes an average fuel loss of about 60 per cent.",
+   "quote": "1/2 inch of scale causes a loss of 60 per cent. of fuel.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Average from the document's experiments on scale in boilers",
+   "part": 4
+  },
+  {
+   "id": "F31",
+   "source": "S2",
+   "claim": "Overheating of the plates from shortness of water is one listed cause of boiler explosion.",
+   "quote": "5. Overheating of the plates, caused by shortness of water.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Boilers in general, as listed in the document",
+   "part": 5
+  },
+  {
+   "id": "F32",
+   "source": "S2",
+   "claim": "Do not enter a boiler that has been idle for weeks or months until it is ventilated by removing its manhole and handhole plates and throwing water into it.",
+   "quote": "no one should attempt it until it has been thoroughly ventilated by taking off all the man hole and hand-hole plates and throwing water into it.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Boilers that have stood idle for a few weeks or months",
+   "part": 5
+  },
+  {
+   "id": "F33",
+   "source": "S3",
+   "claim": "Check plate thickness regularly, because a plate corroded down to 1/8th inch can blow out.",
+   "quote": "the thickness of the plate at that part had been reduced to 1/8th inch by corrosion in about 1-1/2 years",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Steam boiler shell plates corroded by leakage at seams; Sheffield 1865 example",
+   "part": 1
+  },
+  {
+   "id": "F34",
+   "source": "S3",
+   "claim": "A plate corroded to 1/16 inch, or less, is quite unfit for the ordinary working pressure.",
+   "quote": "The plates along the line of rupture were corroded to 1/16 inch, and in some places much less, so that the boiler was quite unfit for the ordinary working pressure.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Steam boiler plates at the line of rupture; Nuneaton example",
+   "part": 1
+  },
+  {
+   "id": "F35",
+   "source": "S3",
+   "claim": "Seams repaired with bolts instead of rivets leak, and the leakage corrodes the plate.",
+   "quote": "which had been caused by leakage at the seams from inefficient repair with bolts instead of rivets",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Boiler seams repaired with bolts; Sheffield 1865 example",
+   "part": 1
+  },
+  {
+   "id": "F36",
+   "source": "S3",
+   "claim": "A tube without strengthening rings can collapse from end to end under pressure.",
+   "quote": "Left hand tube collapsed from end to end owing to its weakness without strengthening rings.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Two-tube Cornish boilers with unstrengthened furnace tubes",
+   "part": 1
+  },
+  {
+   "id": "F37",
+   "source": "S3",
+   "claim": "Keep the water at its proper level: when it was 8 or 9 inches low, the furnace crowns overheated and could not bear working pressure.",
+   "quote": "The water was 8 or 9 inches below its proper level, allowing the furnace crowns to become overheated and unable to bear the working pressure.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Boiler with two internal furnaces; Manchester 1866 example",
+   "part": 2
+  },
+  {
+   "id": "F38",
+   "source": "S3",
+   "claim": "Check that the glass water gauge is set at the correct level, because a gauge set unusually low can mislead the attendant about the water.",
+   "quote": "as the glass gauge was set unusually low, the man in charge may have been deceived.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Boiler fitted with a glass water gauge; Halifax 1866 example",
+   "part": 2
+  },
+  {
+   "id": "F39",
+   "source": "S3",
+   "claim": "Operate the safety valve regularly so it does not stick; a fast valve did not release pressure.",
+   "quote": "The safety valve never being used, it had become fast, and as a little more steam than usual had accumulated, the bottom gave way",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Balloon or haystack boiler at low pressure; Bilston 1866 example",
+   "part": 2
+  },
+  {
+   "id": "F40",
+   "source": "S3",
+   "claim": "Do not rely on a fusible plug alone, since the fusible plugs fitted at Manchester proved inefficient.",
+   "quote": "Each furnace had been fitted with a fusible plug, but they proved inefficient.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Boiler with two internal furnaces; Manchester example",
+   "part": 2
+  },
+  {
+   "id": "F41",
+   "source": "S3",
+   "claim": "Never leave the blow-off cock open, because the water can fall low enough to overheat and rupture the tube.",
+   "quote": "The blow-off cock was left open until the water was so low as to allow the tube to be overheated.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Two-tube Cornish boiler; Warrington example",
+   "part": 2
+  },
+  {
+   "id": "F42",
+   "source": "S3",
+   "claim": "Covering a boiler with ashes can thin its top to a dangerous extent in less than two years.",
+   "quote": "thinned the tops of the boilers to a dangerous extent in less than two years",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Boilers covered with ashes, with rain and leakage beneath the covering",
+   "part": 4
+  },
+  {
+   "id": "F43",
+   "source": "S3",
+   "claim": "When a boiler is emptied, look for scale blisters, since they fill with corrosive water once the boiler is back in work.",
+   "quote": "When the boiler is again put to work, this blister becomes filled with the corrosive water, which is held there without circulation and causes corrosion.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Boilers where scale cracked on cooling for cleaning",
+   "part": 4
+  },
+  {
+   "id": "F44",
+   "source": "S3",
+   "claim": "Do not raise a boiler above its original pressure rating; one built for 20 lbs was later worked at 45 lbs.",
+   "quote": "originally made to work at 20 lbs. pressure, but working lately at 45 lbs.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Breeches tube boiler; Hull 1866 example",
+   "part": 5
+  },
+  {
+   "id": "F45",
+   "source": "S3",
+   "claim": "Never raise steam with too little water in the boiler, because the tube overheats and can rupture.",
+   "quote": "Steam was being raised with too little water in the boiler, so that the tube became overheated and incapable of bearing pressure",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Tubulous boiler at 100 lbs pressure; Nottingham example",
+   "part": 5
+  },
+  {
+   "id": "F46",
+   "source": "S3",
+   "claim": "Never run a boiler without a safety valve; kitchen boilers burst when frozen supply pipes stopped steam from escaping.",
+   "quote": "Kitchen Boiler. Fire had been out some days, and the boiler burst soon after re-kindling it and did much damage, because the supply pipes were stopped by frost, and there was no safety valve for escape of steam.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Small kitchen boilers with no safety valve in freezing weather",
+   "part": 5
+  },
+  {
+   "id": "F47",
+   "source": "S4",
+   "claim": "Do not weight the safety valve to more than the certified safe working pressure; a valve loaded to twice that pressure is no longer a safety valve.",
+   "quote": "it is weighted to twice the amount the boiler is certified to be worked at safely",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Any boiler with a spring or lever safety valve; applies to the certified working pressure",
+   "part": 5
+  },
+  {
+   "id": "F48",
+   "source": "S4",
+   "claim": "If the safety valve does not lift at the pressure it should lift at, the valve is sticking, so lift the lever by hand to let steam out.",
+   "quote": "if I find that the safety-valve does not lift at the pressure it ought to lift at I know that the valve is sticking, and I lift the lever and let the steam out",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "When the boiler has steam and the pressure gauge shows the valve is not lifting",
+   "part": 2
+  },
+  {
+   "id": "F49",
+   "source": "S4",
+   "claim": "Do not lift the safety valve by hand while the boiler holds steam and then drop it again, because this is a dangerous practice.",
+   "quote": "By lifting the safety-valve while steam is in the boiler and dropping it down again is a dangerous practice",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Boiler under steam pressure, especially just after cleaning",
+   "part": 2
+  },
+  {
+   "id": "F50",
+   "source": "S4",
+   "claim": "Blow out the water gauge every time you come in front of the boiler.",
+   "quote": "Hence the necessity for the stoker to blow out his water gauge every time he comes in front of his boiler",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Any boiler in service",
+   "part": 2
+  },
+  {
+   "id": "F51",
+   "source": "S4",
+   "claim": "If water enters the gauge glass slowly or sluggishly, clear the gauge cocks of the partial stoppage so the water enters with a rush.",
+   "quote": "if the water enters the glass in a sluggish or dilatory way the cocks need to be cleared of the partial stoppage, and let the water enter the glass with a rush",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Water gauge glass on a working boiler",
+   "part": 2
+  },
+  {
+   "id": "F52",
+   "source": "S4",
+   "claim": "When replacing a broken gauge glass, warm the new glass slowly with the steam cock before opening the water cock fully.",
+   "quote": "open the steam cock a shade to warm the glass, and when it is hot enough, open it more and commence closing the blow-out cock",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Replacing a water gauge glass on a boiler that has steam",
+   "part": 2
+  },
+  {
+   "id": "F53",
+   "source": "S4",
+   "claim": "To prevent a vacuum when raising steam, open one side gauge cock and keep it open until steam comes out of it.",
+   "quote": "When getting steam up, I always open one of the side gauge cocks and keep it open until steam issues from it",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "When getting steam up in a boiler",
+   "part": 5
+  },
+  {
+   "id": "F54",
+   "source": "S4",
+   "claim": "Avoid letting cold water into a hot boiler, since this is the main cause of a vacuum; the hotter the boiler, the stronger the vacuum.",
+   "quote": "The vacuum is mostly caused by letting cold water into a hot boiler, the hotter the boiler the stronger the vacuum",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Filling a boiler that is still hot",
+   "part": 5
+  },
+  {
+   "id": "F55",
+   "source": "S4",
+   "claim": "Fill the boiler with water to about four inches over the crown of the fire-tube before lighting the fire.",
+   "quote": "Having filled the boiler with water to the usual height, that is to say, about four inches over the crown of the fire-tube",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Getting steam up in a boiler",
+   "part": 4
+  },
+  {
+   "id": "F56",
+   "source": "S4",
+   "claim": "After filling the boiler with clean water, put in the usual quantity of anti-corrosion liquid or powder before lighting the fire.",
+   "quote": "fill the boiler with clean water, put in the boiler the usual quantity of Naenaires Anti-Corrosion liquid, or the powder",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Returning a boiler to work after cleaning or inspection",
+   "part": 4
+  },
+  {
+   "id": "F57",
+   "source": "S4",
+   "claim": "Draw clinkers and ashes a few inches forward from the front of the boiler before quenching them, so water does not drip onto the blow-out cock and pipe.",
+   "quote": "instead of drawing them forward a few inches from the front",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Stokehold where the blow-out cock is at the bottom front of the boiler",
+   "part": 4
+  },
+  {
+   "id": "F58",
+   "source": "S4",
+   "claim": "After blowing out a boiler, shut the blow-off cock before filling it, so water cannot siphon back out of the boiler.",
+   "quote": "when the stoker blows out his boiler he must shut the cock before he can fill her",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Boiler with blow-off pipe at the bottom",
+   "part": 5
+  },
+  {
+   "id": "F59",
+   "source": "S4",
+   "claim": "Build the bridge about nine inches from the crown of the fire-tube to keep the draught right.",
+   "quote": "The bridge should be about nine inches from the crown of the fire-tube",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Furnace bridge in a boiler with a fire-tube",
+   "part": 4
+  },
+  {
+   "id": "F60",
+   "source": "S4",
+   "claim": "Score the glass to a depth of one-sixteenth of an inch with a three-cornered file, then break it off on a solid edge when cutting a gauge glass.",
+   "quote": "I run it round this circle to a depth of the 16th of an inch, and break it off on the edge of the vice",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Cutting a water gauge glass to length",
+   "part": 2
+  },
+  {
+   "id": "F61",
+   "source": "S4",
+   "claim": "When cleaning a fire on a single boiler, the whole job should take no more than about ten minutes, done quickly while steam is kept up.",
+   "quote": "This performance from first to last need not take more than ten minutes",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Cleaning the fire on a boiler that is still making steam",
+   "part": 5
+  },
+  {
+   "id": "F62",
+   "source": "S4",
+   "claim": "Never try to remove a manhole cover while the boiler still has pressure in it; in one case fifteen pounds was still in the boiler.",
+   "quote": "showing that fifteen lb. pressure was in the boiler while I was trying to knock the manhole cover in",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Boiler not properly blown out before opening",
+   "part": 5
+  },
+  {
+   "id": "F63",
+   "source": "S4",
+   "claim": "Foreign matter that sticks and bakes on the fire-tube can make its sides bulge inward; in one case by nearly twelve inches.",
+   "quote": "After a few days the sides of the fire-tube bulged inwards nearly twelve inches",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Boiler fed with water containing oatmeal or other sticky material",
+   "part": 4
+  },
+  {
+   "id": "F64",
+   "source": "S5",
+   "claim": "Inspectors use a safety factor of six, so the boiler must be six times as strong as needed for everyday working practice.",
+   "quote": "a safety factor of six has been adopted by inspectors, i.e. , the boiler must be made six times as strong as needed in every day working practice.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Boiler strength as adopted by inspectors, per the document",
+   "part": 1
+  },
+  {
+   "id": "F65",
+   "source": "S5",
+   "claim": "For a double-riveted seam, add twenty per centum to the allowable pressure found by the safe internal pressure rule.",
+   "quote": "the result will be the pressure allowable per square inch of surface for single riveting, to which add twenty per centum for double riveting.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Cylindrical boiler shells, using the U.S. Board of Supervising Inspectors rule",
+   "part": 1
+  },
+  {
+   "id": "F66",
+   "source": "S5",
+   "claim": "Do not use boiler plate thinner than one-fourth of an inch.",
+   "quote": "The thinnest plate which should be used in a boiler is one-fourth of an inch, on account of the almost impossibility of caulking the seams of thinner plates.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Boiler plates whose seams are to be caulked",
+   "part": 1
+  },
+  {
+   "id": "F67",
+   "source": "S5",
+   "claim": "A circular seam carries one-half the strain of a longitudinal seam at the same pressure and plate thickness.",
+   "quote": "A simple mathematical deduction shows that a circle seam has just one-half the strain to carry as a longitudinal seam, under the same pressure and with the same thickness of metal",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Same pressure and same metal thickness",
+   "part": 1
+  },
+  {
+   "id": "F68",
+   "source": "S5",
+   "claim": "Test hydrostatically at 150 pounds per square inch for every 100 pounds per square inch of allowed working pressure.",
+   "quote": "The hydrostatic pressure applied, under this table and rule, must be in the proportion of one hundred and fifty pounds to the square inch, to one hundred pounds to the square inch of the working pressure allowed.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Cylindrical shells, under the table and rule in the document",
+   "part": 3
+  },
+  {
+   "id": "F69",
+   "source": "S5",
+   "claim": "Test new boilers with the hot water expansion test instead of under steam pressure.",
+   "quote": "Testing new boilers under steam pressure is both dangerous and unwise—the hot water expansion test is just as efficient, less costly and safe in every respect—hence, there is no occasion for a steam test.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "New boilers being tested",
+   "part": 3
+  },
+  {
+   "id": "F70",
+   "source": "S5",
+   "claim": "During inspection, let steam pressure reach only two-thirds of the hydrostatic test pressure.",
+   "quote": "Steam allowed two-thirds amount of hydrostatic pressure.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Preparing a boiler for inspection",
+   "part": 3
+  },
+  {
+   "id": "F71",
+   "source": "S5",
+   "claim": "Mount the glass water gauge so its lowest visible point is about two inches above the highest part of the fire line, giving about eighteen inches of visible glass.",
+   "quote": "at such height that its lowest portion is about two inches above the highest part of the fire line of the boiler, and its centre, nine inches above that, making the total visible portion of glass eighteen inches long.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Glass water gauge on the boiler front",
+   "part": 2
+  },
+  {
+   "id": "F72",
+   "source": "S5",
+   "claim": "Set the lowest try cock about three inches above the highest point of the fire line of the boiler.",
+   "quote": "one will blow only steam, one at the working level of the water, and the third at the lowest water level or say three inches above the highest point of the fire line of the boiler.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Water gauge try cocks on the boiler front",
+   "part": 2
+  },
+  {
+   "id": "F73",
+   "source": "S5",
+   "claim": "Test the gauge cocks many times each day: the top one should give steam and the bottom one should give water.",
+   "quote": "The gauge or cocks should be tested many times each day, and when opened the top one should always give steam and the bottom one water",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Gauge cocks and try cocks",
+   "part": 2
+  },
+  {
+   "id": "F74",
+   "source": "S5",
+   "claim": "A fusible plug gives warning of low water.",
+   "quote": "and a fusible plug to give warning in case of “low water.”",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Boiler fixtures",
+   "part": 2
+  },
+  {
+   "id": "F75",
+   "source": "S5",
+   "claim": "Remove any globe valves between the safety valve and the boiler at once.",
+   "quote": "Are there any globe valves between the safety-valve and the boiler? They should be taken out at once, if there are.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Safety valve piping on a boiler",
+   "part": 2
+  },
+  {
+   "id": "F76",
+   "source": "S5",
+   "claim": "Keep scale and mud off the heating surfaces, because they stop water reaching the plate and cause seams to leak and the crown sheet to bulge.",
+   "quote": "By accumulation of scale, mud, or other deposit, which prevents the water gaining access to the iron. This causes the seams to leak, the crown-sheet to bulge or come down.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Boiler heating surfaces and feed water deposits",
+   "part": 4
+  },
+  {
+   "id": "F77",
+   "source": "S5",
+   "claim": "When blowing water out of a boiler with steam, keep steam pressure at or below ten pounds.",
+   "quote": "It is best that steam pressure should not exceed ten pounds if used to blow water out.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Blowing water out of a boiler before inspection",
+   "part": 4
+  },
+  {
+   "id": "F78",
+   "source": "S5",
+   "claim": "Check that steam gauges are accurate and safety valves work, because defective gauges or stuck safety valves allow excessive pressure that causes explosions.",
+   "quote": "By excessive pressure, caused by the recklessness of the engineer, or by defective steam-gauges or inoperative safety-valves.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Causes of boiler explosion",
+   "part": 5
+  },
+  {
+   "id": "F79",
+   "source": "S5",
+   "claim": "Water poured on a red-hot plate stays off the surface above 340° and touches it again when the temperature falls to about 288° (no unit is given in the document).",
+   "quote": "It assumes this state above 340°; when the temperature falls to about 288° it touches the surface and commences boiling.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Overheated plates caused by shortness of water; temperatures as given in the document",
+   "part": 5
+  },
+  {
+   "id": "F80",
+   "source": "S6",
+   "claim": "Every factory or workshop boiler where the Act applies must have a proper safety-valve, steam-gauge, and water-gauge.",
+   "quote": "every boiler for generating steam in a factory or workshop where the Act applies must have a proper safety-valve, steam-gauge, and water-gauge",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Factory Act of 1895, in force throughout the British Isles, for factories or workshops where the Act applies",
+   "part": 2
+  },
+  {
+   "id": "F81",
+   "source": "S6",
+   "claim": "Boilers and their fittings must be examined by a competent person at least once every fourteen months.",
+   "quote": "boilers and fittings must be examined by a competent person at least once in every fourteen months",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Boilers in factories or workshops where the Factory Act of 1895 applies",
+   "part": 2
+  },
+  {
+   "id": "F82",
+   "source": "S6",
+   "claim": "A lever safety-valve's weight must be placed at the marked position that matches the pressure, in pounds per square inch, at which the valve should act.",
+   "quote": "The figures indicate the positions at which the weight should be placed for the valve to act when the pressure rises to that number of pounds per square inch.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Lever safety-valve with a weight on the lever (Fig. 11)",
+   "part": 2
+  },
+  {
+   "id": "F83",
+   "source": "S6",
+   "claim": "Spring-loaded safety valves should be set to a certain tension and locked so that they cannot be tampered with.",
+   "quote": "set to a certain tension, and locked up so that they cannot be tampered with",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Spring-loaded safety valves on boilers",
+   "part": 2
+  },
+  {
+   "id": "F84",
+   "source": "S6",
+   "claim": "The engineer must constantly check the water-gauge, because if the water gets too low, exposed pipes and surfaces can burn through.",
+   "quote": "The engineer must continually consult his gauge, for if the water gets too low, pipes and other surfaces exposed to the furnace flames may burn through",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Boilers fitted with a water-gauge showing the water level",
+   "part": 2
+  },
+  {
+   "id": "F85",
+   "source": "S6",
+   "claim": "Too much water in a boiler causes bad steaming, so the water level must not be allowed to rise too high.",
+   "quote": "while, on the other hand, too much water will cause bad steaming",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Boilers fitted with a water-gauge",
+   "part": 2
+  },
+  {
+   "id": "F86",
+   "source": "S6",
+   "claim": "Boilers are tested by filling them quite full, then either heating the water or forcing in additional water with a powerful pump.",
+   "quote": "Boilers are tested by filling the boilers quite full and (1) by heating the water, which expands slightly, but with great pressure; (2) by forcing in additional water with a powerful pump.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Boiler pressure testing as described in the document; the document does not describe a cold-water test",
+   "part": 3
+  },
+  {
+   "id": "F87",
+   "source": "S6",
+   "claim": "A single boiler that is too weak for its work can burst and its flying fragments can explode neighbouring boilers.",
+   "quote": "twelve out of fifteen boilers ranged side by side burst, through one proving too weak for its work",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Example of the Redcar Iron Works, Yorkshire, June 1895, where boilers were ranged side by side",
+   "part": 5
+  },
+  {
+   "id": "F88",
+   "source": "S7",
+   "claim": "For tubular boilers, safe working pressure is one-sixth of the plate's tensile strength multiplied by the plate thickness, divided by one-half the boiler diameter.",
+   "quote": "One-sixth of tensile strength of plate multiplied by thickness of plate and divided by one-half the diameter of boiler gives safe working pressure for tubular boilers.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "tubular boilers; uses the one-sixth factor of safety from the text",
+   "part": 1
+  },
+  {
+   "id": "F89",
+   "source": "S7",
+   "claim": "A double-riveted seam is 16 to 20 per cent stronger than a single-riveted seam.",
+   "quote": "Double riveting is from sixteen to twenty per cent stronger than single.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "boiler riveted seams",
+   "part": 1
+  },
+  {
+   "id": "F90",
+   "source": "S7",
+   "claim": "Raise the safety valve by hand twice a day and check that it is in good order.",
+   "quote": "To raise it twice a day and see that it is in good order.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "boiler safety valve, in daily operation",
+   "part": 2
+  },
+  {
+   "id": "F91",
+   "source": "S7",
+   "claim": "Allow three square feet of grate surface per square inch of area for spring-loaded safety valves, or two square feet per square inch for common lever valves.",
+   "quote": "Three square feet of grate surface is allowed for one inch area of spring loaded valves; or two square feet of grate surface to one inch area of common lever valves.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "sizing safety valves for boilers",
+   "part": 2
+  },
+  {
+   "id": "F92",
+   "source": "S7",
+   "claim": "Place the lowest gauge cock about an inch and a half above the top row of flues.",
+   "quote": "The lowest gauge cock ought to be placed about an inch and a half above the top row of flues.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "boiler water gauge cocks",
+   "part": 2
+  },
+  {
+   "id": "F93",
+   "source": "S7",
+   "claim": "A safe water level is about two and a half inches above the top row of flues.",
+   "quote": "A safe water level is about two and a half inches over top row of flues.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "boiler water level",
+   "part": 2
+  },
+  {
+   "id": "F94",
+   "source": "S7",
+   "claim": "Do not rely on the fusible plug; act at all times as if there were no fusible plug, because its top can be coated with lime and become worthless.",
+   "quote": "You should act at all times precisely as if there were no fusible plug.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "boilers fitted with a fusible plug",
+   "part": 2
+  },
+  {
+   "id": "F95",
+   "source": "S7",
+   "claim": "Boilers should be thoroughly examined and tested twice a year.",
+   "quote": "Q. How often ought boilers to be thoroughly examined and tested? A. Twice a year.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "boilers in service",
+   "part": 3
+  },
+  {
+   "id": "F96",
+   "source": "S7",
+   "claim": "Test boilers with a hammer and a hydrostatic test using warm water.",
+   "quote": "A. With hammer and with hydrostatic test, using warm water.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "boiler examination; the source specifies warm water, not cold",
+   "part": 3
+  },
+  {
+   "id": "F97",
+   "source": "S7",
+   "claim": "Cold water on hot boiler plates will fracture them, so do not fill a hot boiler with cold water.",
+   "quote": "Q. What effect has cold water on hot boiler plates? A. It will fracture them.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "hot boiler plates",
+   "part": 3
+  },
+  {
+   "id": "F98",
+   "source": "S7",
+   "claim": "Blow off mud or sediment only when the pressure is not over 15 or 20 pounds.",
+   "quote": "Mud or sediment can be blown off by opening the valve from the mud drum or the firebox at the bottom of the boiler when the pressure is not over 15 or 20 pounds",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "bottom blow-off valve",
+   "part": 4
+  },
+  {
+   "id": "F99",
+   "source": "S7",
+   "claim": "When blowing down the boiler, let the water run out for less than a minute, until it drops out of sight in the water gauges (about two and one-half inches).",
+   "quote": "let the water blow out less than a minute, till the water drops out of sight in the water gauges, or about two and one-half inches.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "boiler cooled to low pressure, bottom blow-off",
+   "part": 4
+  },
+  {
+   "id": "F100",
+   "source": "S7",
+   "claim": "While the boiler is running, never blow off more than one gauge of water at a time, and never leave the blow-off valve.",
+   "quote": "Never blow off more than one gauge of water at a time while running.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "boiler under steam while running",
+   "part": 4
+  },
+  {
+   "id": "F101",
+   "source": "S7",
+   "claim": "Do not open the safety valve when water is low and the crown sheet is hot, because it can cause the superheated water to burst into steam and explode.",
+   "quote": "Again, do not open the safety valve, for that also, by relieving some of the pressure on the superheated water, might cause it to burst suddenly into steam and so cause an explosion.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "low water in an overheated boiler",
+   "part": 5
+  }
+ ],
+ "parts": [
+  "Wall thickness formula, safety factor and seam strength",
+  "Safety valve, water gauge and fusible plug",
+  "Pressure testing with cold water before use",
+  "Feed water, scale and corrosion",
+  "What causes explosions"
+ ]
+}

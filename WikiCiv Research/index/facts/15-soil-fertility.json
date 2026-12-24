@@ -1,0 +1,1050 @@
+{
+ "question": "How do we keep soil fertile without factory fertilizer?",
+ "quotes_not_found": 0,
+ "rejected_by_checker": [
+  {
+   "id": "S1/8",
+   "why": "Omits the stated condition that bedding must be used in sufficient amount to absorb urine; the 3x figure assumes this."
+  },
+  {
+   "id": "S1/15",
+   "why": "The 17-18% phosphoric acid figure is supported, but the 'soils not rich in lime' usefulness condition is not in the visible text."
+  },
+  {
+   "id": "S1/16",
+   "why": "The quote supports the ~4% potash average only; the 30-40% carbonate-of-lime valuation appears nowhere in the quote or passage."
+  },
+  {
+   "id": "S5/9",
+   "why": "Source says up-to-10-year woody bush fallow is current practice, contrasted with traditional slash-and-burn; 'traditional' mislabels it."
+  },
+  {
+   "id": "S6/15",
+   "why": "'Can be sown' (possibility) became 'commonly sown' (prevalence); the source does not state commonness."
+  },
+  {
+   "id": "S7/2",
+   "why": "Omits footnote e: raw-eaten crops need one-month withholding and incorporation; 'all crops' is conditional."
+  },
+  {
+   "id": "S7/10",
+   "why": "Source says nutrients flush after excessive rainfall, not before heavy rain."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Crops and Methods for Soil Improvement",
+   "link": "https://www.gutenberg.org/ebooks/23682",
+   "found_through": "hand-picked",
+   "licence": "The document states: \"You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org.\"",
+   "facts_kept": 13
+  },
+  {
+   "id": "S2",
+   "title": "The Farm That Won't Wear Out",
+   "link": "https://www.gutenberg.org/ebooks/4525",
+   "found_through": "hand-picked",
+   "licence": "The document states: \"You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org.\"",
+   "facts_kept": 16
+  },
+  {
+   "id": "S3",
+   "title": "FAO: Application of nitrogen-fixing systems in soil management (ar126e.pdf)",
+   "link": "https://www.fao.org/4/ar126e/ar126e.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 16
+  },
+  {
+   "id": "S4",
+   "title": "FAO Technical paper 2: Biological nitrogen fixation",
+   "link": "https://openknowledge.fao.org/server/api/core/bitstreams/b447cf68-d3f5-4733-940c-f33591e0588a/content/x5546e05.htm",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 16
+  },
+  {
+   "id": "S5",
+   "title": "FAO: The role of legumes in farming systems of sub-Saharan Africa",
+   "link": "https://openknowledge.fao.org/server/api/core/bitstreams/42a0657b-1c44-4d6f-b992-e60355293103/content/x5488e0e.htm",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 10
+  },
+  {
+   "id": "S6",
+   "title": "FAO: Pulses, soils and nitrogen (openknowledge PDF)",
+   "link": "https://openknowledge.fao.org/server/api/core/bitstreams/083a0b41-703e-4977-b50f-6cf870d22538/content",
+   "found_through": "web search",
+   "licence": "© FAO, 2016. Material may be copied, downloaded and printed for private study, research and teaching purposes, or for use in non-commercial products or services, provided FAO is acknowledged as the source and copyright holder (quoted from the document's copyright statement).",
+   "facts_kept": 14
+  },
+  {
+   "id": "S7",
+   "title": "WHO Guidelines for the safe use of wastewater, excreta and greywater, Volume I",
+   "link": "https://iris.who.int/server/api/core/bitstreams/76cf2efb-cf50-4a3f-9be4-f0d5363ddc40/content",
+   "found_through": "web search",
+   "licence": "© World Health Organization 2006. All rights reserved. The rights notice is cut off in the excerpt, so the full terms are not shown.",
+   "facts_kept": 10
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "source": "S1",
+   "claim": "After two tons of well-cured clover hay are harvested in June, 45 to 50 pounds of nitrogen (out of about 80 pounds removed) are left for the soil.",
+   "quote": "When two tons of well-cured clover hay are harvested in June, removing about 80 pounds of nitrogen, 45 to 50 pounds are left for the soil.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Two tons of well-cured clover hay cut in June",
+   "part": 1
+  },
+  {
+   "id": "F2",
+   "source": "S1",
+   "claim": "Roots and stubble of a clover crop hold 35 to 40 per cent of its nitrogen.",
+   "quote": "Van Slyke states that about one third of the entire plant-food value is contained in the roots, while 35 to 40 per cent of the nitrogen is found in the roots and stubble.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Clover crops; the document's estimate for red clover and similar legumes",
+   "part": 1
+  },
+  {
+   "id": "F3",
+   "source": "S1",
+   "claim": "Remove the top 3 inches of soil from a field where the legume has grown well, and take the next layer for inoculating a new field.",
+   "quote": "The surface soil is removed to a depth of three inches, and the next layer of soil is taken, as it contains the highest percentage of bacteria.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Soil taken from a field that has grown the legume successfully; for a legume new to the region",
+   "part": 1
+  },
+  {
+   "id": "F4",
+   "source": "S1",
+   "claim": "Broadcast 200 pounds per acre of pulverized inoculation soil; use 500 pounds if it is near at hand and inexpensive.",
+   "quote": "The soil is pulverized and applied at the rate of 200 pounds per acre broadcast. If the inoculated soil is near at hand and inexpensive, 500 pounds should be used",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Inoculating a new legume seeding",
+   "part": 1
+  },
+  {
+   "id": "F5",
+   "source": "S1",
+   "claim": "Spread inoculation soil when the sun is not hot and harrow it in at once, because drying harms its vitality.",
+   "quote": "The soil should be spread when the sun's rays are not hot, and covered at once with a harrow, as drying injures vitality.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Inoculating a new legume seeding",
+   "part": 1
+  },
+  {
+   "id": "F6",
+   "source": "S1",
+   "claim": "Root nodules may appear on young inoculated legume plants before they are four weeks old.",
+   "quote": "nodules may be seen in some instances before the plants are four weeks old.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Young legume plants grown in inoculated soil",
+   "part": 1
+  },
+  {
+   "id": "F7",
+   "source": "S1",
+   "claim": "One ton of average mixed stable manure, including bedding, holds about 10 pounds of nitrogen, 5 pounds of phosphoric acid and 10 pounds of potash.",
+   "quote": "He estimates that one ton of average mixed stable manure, inclusive of absorbents, contains approximately 10 pounds of nitrogen, 5 pounds of phosphoric acid, and 10 pounds of potash.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Average mixed stable manure including absorbents; an estimate",
+   "part": 2
+  },
+  {
+   "id": "F8",
+   "source": "S1",
+   "claim": "A covered manure shed loses about 10 per cent of the manure under the best conditions.",
+   "quote": "there is a loss estimated at 10 per cent under the best conditions",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Covered shed or yard for rotting manure",
+   "part": 2
+  },
+  {
+   "id": "F9",
+   "source": "S1",
+   "claim": "Add water to stored manure from time to time, because without it hot fermentation replaces the harmless kind.",
+   "quote": "If no water is added from time to time, hot fermentation replaces the harmless kind because air can penetrate through the bed of manure.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Manure kept under a roof, especially when livestock is moved to pasture in spring",
+   "part": 2
+  },
+  {
+   "id": "F10",
+   "source": "S1",
+   "claim": "Mix 30 pounds of acid phosphate into each 100 pounds of poultry manure, giving about 1 pound nitrogen, 3 pounds phosphoric acid and 0.4 pound potash.",
+   "quote": "Thirty pounds of acid phosphate to each 100 pounds of the manure gives a mixture containing one pound of nitrogen, three pounds of phosphoric acid, and two fifths of a pound of potash.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Poultry manure, with acid phosphate added in the poultry house",
+   "part": 2
+  },
+  {
+   "id": "F11",
+   "source": "S1",
+   "claim": "Add 4 pounds of muriate of potash to the poultry manure mixture and apply 500 to 1000 pounds per acre.",
+   "quote": "The addition of four pounds of muriate of potash makes the mixture a well-balanced and effective fertilizer when used at the rate of 500 to 1000 pounds per acre.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Poultry manure mixture with acid phosphate; for general manure use",
+   "part": 2
+  },
+  {
+   "id": "F12",
+   "source": "S1",
+   "claim": "Removing 151 pounds of nitrogen in clover hay in one year left the soil able to grow 50 per cent more grain the next year, in one reported experiment.",
+   "quote": "the removal of 151 pounds of nitrogen in the clover hay in one year left the soil enough richer than land by its side to produce 50 per cent more grain the next year.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rothamsted experiment in England, as reported by Hall",
+   "part": 3
+  },
+  {
+   "id": "F13",
+   "source": "S1",
+   "claim": "Muriate of potash contains about 50 per cent actual potash.",
+   "quote": "The content of actual potash is about 50 per cent.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Commercial muriate of potash",
+   "part": 4
+  },
+  {
+   "id": "F14",
+   "source": "S2",
+   "claim": "Legumes grown on soils of normal productive capacity get about two-thirds of their total nitrogen from the air and one-third from the soil.",
+   "quote": "When grown on soils of normal productive capacity legumes secure about two-thirds of their total nitrogen from the air and one-third from the soil.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Legumes grown on soils of normal productive capacity",
+   "part": 1
+  },
+  {
+   "id": "F15",
+   "source": "S2",
+   "claim": "Hay made from common legumes contains about 40 pounds of nitrogen per ton.",
+   "quote": "Hay made from our common legumes contains about 40 pounds of nitrogen per ton.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Common legume hay (clover, alfalfa and similar), per ton of hay",
+   "part": 1
+  },
+  {
+   "id": "F16",
+   "source": "S2",
+   "claim": "Clover grown in a rotation on the example farm secured about 180 pounds of nitrogen from the air in 4-1/2 tons of clover.",
+   "quote": "he can thus secure from the air about 180 pounds of nitrogen in the 4-1/2 tons of clover.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Example four-year grain rotation with clover; the author's illustrative farm",
+   "part": 1
+  },
+  {
+   "id": "F17",
+   "source": "S2",
+   "claim": "Producing 100 pounds of grain takes about 3 pounds of nitrogen: about 2 pounds stay in the grain and 1 pound in the straw or stalks.",
+   "quote": "To produce 100 pounds of grain requires about 3 pounds of nitrogen, of which 2 pounds are deposited in the grain itself and 1 pound in the straw or stalks.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Grain crops on soils of normal productive capacity",
+   "part": 1
+  },
+  {
+   "id": "F18",
+   "source": "S2",
+   "claim": "In livestock farming, about three-fourths of the nitrogen in feed may be returned to the land in excrements if they are saved without loss.",
+   "quote": "In live-stock farming one-fourth of the nitrogen in the food consumed is retained in the animal products--meat, milk, wool, and so on--and three-fourths may be returned to the land in the excrements if saved without loss.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Livestock feeding; only if excrements are saved without loss",
+   "part": 2
+  },
+  {
+   "id": "F19",
+   "source": "S2",
+   "claim": "Average farm manure contains about 16 pounds of nitrogen per ton.",
+   "quote": "(6) Average farm manure contains 16 pounds of nitrogen per ton.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Average farm manure, per ton",
+   "part": 2
+  },
+  {
+   "id": "F20",
+   "source": "S2",
+   "claim": "At Rothamsted, wheat averaged 35.9 bushels an acre over 1852 to 1881 where all five essential elements were supplied, versus 13.6 bushels on unfertilized land.",
+   "quote": "Where these five elements were supplied regularly to land on the Rothamsted Experiment Station the average yield of wheat for the thirty years, 1852 to 1881, was 35.9 bushels an acre, while 13.6 was the average yield of similar unfertilized land",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rothamsted Experiment Station, England; thirty-year average",
+   "part": 3
+  },
+  {
+   "id": "F21",
+   "source": "S2",
+   "claim": "A four-year rotation of turnips, barley, clover or beans, and wheat is a tested system, used at Rothamsted since 1848.",
+   "quote": "a four-year crop rotation of turnips, barley, clover (or beans) and wheat has been practiced since 1848",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Rothamsted experiment field; four-year rotation",
+   "part": 3
+  },
+  {
+   "id": "F22",
+   "source": "S2",
+   "claim": "Corn Belt land typically yields about 40 bushels of corn an acre, but a six-year average of 90 bushels has been produced with proper soil treatment.",
+   "quote": "The average Corn-Belt land is producing only 40 bushels of corn to the acre; while a six-year average yield of 90 bushels has been produced on the common Corn-Belt land with proper and profitable soil treatment.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Common Corn Belt land in Illinois with proper, profitable soil treatment",
+   "part": 3
+  },
+  {
+   "id": "F23",
+   "source": "S2",
+   "claim": "Applying 320 pounds of raw rock phosphate with manure on clover sod produced 8.4 more bushels of corn per acre than manure alone in Ohio trials.",
+   "quote": "320 pounds of raw phosphate applied with manure on clover sod produced 8.4 bushels more corn, 4.7 bushels more wheat, and 0.49 ton more hay per acre than where manure alone was used",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Ohio Agricultural Experiment Station; applied with manure on clover sod; sixteen-year comparison",
+   "part": 4
+  },
+  {
+   "id": "F24",
+   "source": "S2",
+   "claim": "Natural rock phosphate should be ground so that at least 90 per cent passes through a sieve with 10,000 meshes to the square inch.",
+   "quote": "If the natural rock is used it should be ground so that at least 90 per cent will pass through a sieve with 10,000 meshes to the square inch",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Natural (raw) ground rock phosphate",
+   "part": 4
+  },
+  {
+   "id": "F25",
+   "source": "S2",
+   "claim": "Natural rock phosphate typically contains 12 to 15 per cent phosphorus, or 27 to 34 per cent phosphoric acid, and its content should be guaranteed.",
+   "quote": "its content of phosphorus (from 12 to 15 per cent) or of so-called \"phosphoric acid\" (from 27 to 34 per cent) should also be guaranteed",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Natural (raw) rock phosphate",
+   "part": 4
+  },
+  {
+   "id": "F26",
+   "source": "S2",
+   "claim": "On his own farm, the author applies about one ton of raw rock phosphate per acre once every six years, adding at least 250 pounds of phosphorus for under $8.",
+   "quote": "On my own farm I use about one ton per acre of raw phosphate once every six years, thus adding at least 250 pounds of phosphorus at a cost of less than $8",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Author's own farm practice with raw rock phosphate; cost at the time",
+   "part": 4
+  },
+  {
+   "id": "F27",
+   "source": "S2",
+   "claim": "When organic manure is limited, start raw phosphate by applying one ton of phosphate and 600 pounds of kainit together, turning them under with organic matter, adding ground limestone if needed, then sowing clover.",
+   "quote": "In beginning the use of raw phosphate where the supply of organic manures is limited, I apply one ton of phosphate and 600 pounds of kainit in intimate connection, turn them under, preferably with organic matter, then add ground limestone if needed, and thus prepare to grow clover.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Where supply of organic manure is limited; author's method",
+   "part": 4
+  },
+  {
+   "id": "F28",
+   "source": "S2",
+   "claim": "On peaty swamp soil poor in potassium, adding potassium raised corn yields by 20.7 bushels an acre in 1902 and 36.8 bushels in 1905 at Manito, Illinois.",
+   "quote": "increased the yield by 20.7 bushels more corn to the acre in 1902, by 23.5 in 1903, by 29 in 1904 and by 36.8 in 1905",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Peaty swamp or bog soils, University of Illinois field near Manito, Mason county; average of triplicate tests",
+   "part": 4
+  },
+  {
+   "id": "F29",
+   "source": "S2",
+   "claim": "Spending $1 an acre a year on fine-ground natural rock phosphate gave 16 more bushels of corn, 23 more bushels of oats and 1 more ton of clover than unphosphated land.",
+   "quote": "It cost him only $1 an acre a year in fine-ground natural rock phosphate to produce increased yields of 16 bushels more corn, 23 bushels more oats and 1 ton more clover than the average yields secured without adding phosphorus.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Mr. Frank I. Mann's farm near Gilman, Illinois; five-year period",
+   "part": 4
+  },
+  {
+   "id": "F30",
+   "source": "S3",
+   "claim": "Pigeon pea (Cajanus cajan) fixes an average of 224 kg N/ha per year, with a range of 168 to 280 kg N/ha/yr.",
+   "quote": "Cajanus cajan (pigeon pea)  224  168-280",
+   "context_quote": "Table 10 NITROGEN FIXED BY PULSES, FORAGE, GREEN MANURE AND SHADE TREES (kg N/ha/yr; Nutman, 1976) | P L A N T | Average | Ranges",
+   "kind": "data",
+   "limits": "Pulse crop averages from Nutman (1976); amounts are kg N per hectare per year and vary with the crop and growing conditions.",
+   "part": 1
+  },
+  {
+   "id": "F31",
+   "source": "S3",
+   "claim": "Under Egyptian conditions, a single cut of Berseem (Fahl) clover fixed 67 kg N/ha.",
+   "quote": "Berseem Fahl  Single cut  67  17",
+   "context_quote": "Table 11 NITROGEN FIXED BY DIFFERENT LEGUMES UNDER EGYPTIAN CONDITIONS (after Rizk, 1968) | Crop | Stage of growth | Nitrogen fixed kg/ha | g/kg dry wt.",
+   "kind": "data",
+   "limits": "Egyptian field conditions, Rizk (1968); values in kg/ha converted from kg/feddan.",
+   "part": 1
+  },
+  {
+   "id": "F32",
+   "source": "S3",
+   "claim": "Legumes harvested for their leaves, such as clovers, sweet clover and lucerne, increase soil nitrogen, whereas legumes harvested for seed, such as peas, field beans, soybeans and groundnuts, tend to reduce it.",
+   "quote": "Leguminous crops grown for seed (peas, field beans, soybeans and groundnuts) show a tendency to reduce the nitrogen content of the soil, whereas legumes grown for their leaf (clovers, sweet clover, and lucerne) increase the nitrogen content.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "General observation from Russell (1961) and Rizk (1968) on legume-cereal rotations.",
+   "part": 1
+  },
+  {
+   "id": "F33",
+   "source": "S3",
+   "claim": "In a two-year legume-cereal rotation, the nitrogen fixed by the legumes ranged from 79 to 505 kg/ha.",
+   "quote": "The amount of nitrogen fixed varies from 79 to 505 kg/ha.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Two-year legume-cereal rotation with rye or barley, reported by Russell (1961).",
+   "part": 1
+  },
+  {
+   "id": "F34",
+   "source": "S3",
+   "claim": "Incorporating Crotalaria juncea as green manure before planting gave a field bean grain yield of 800 kg/ha, the highest of the green manures tested.",
+   "quote": "Crotalaria juncea  57.797  800\n  Cajanus cajan  25.026  637",
+   "context_quote": "Table 16 EFFECT OF GREEN MANURE INCORPORATED IMMEDIATELY BEFORE PLANTING ON THE YIELD OF FIELD BEANS (PHASEOLUS VULGARIS) IN SAO PAULO STATE, BRAZIL. | Green manure | Fresh weight incorporated | Grain yield kg/ha",
+   "kind": "data",
+   "limits": "Field beans (Phaseolus vulgaris) in Sao Paulo State, Brazil; Dobereiner and Campelo (1976).",
+   "part": 3
+  },
+  {
+   "id": "F35",
+   "source": "S3",
+   "claim": "In tropical conditions, green manure residue decomposes quickly, so its residual nitrogen effect usually lasts only about one year.",
+   "quote": "decomposition of the plant residues is too fast, and the residual effect is generally short-lived (and not much beyond one year).",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Tropical agriculture; contrasted with temperate conditions.",
+   "part": 3
+  },
+  {
+   "id": "F36",
+   "source": "S3",
+   "claim": "Green manuring maize with Crotalaria juncea, Canavalia ensiformis or Stizolobium deeringianum was equal to adding 60 kg N/ha per year of fertilizer nitrogen.",
+   "quote": "corresponded to the addition of 60 kg N/ha/yr of fertilizer N",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Maize green manuring in tropical trials; economics did not favour this over mineral nitrogen.",
+   "part": 3
+  },
+  {
+   "id": "F37",
+   "source": "S3",
+   "claim": "Rice planted after clover reached its maximum yield at 24 kg N/ha of added nitrogen, so it needs less added nitrogen than rice after non-legumes.",
+   "quote": "the yield of paddy after clover reached its maximum at 24 kg N/ha.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Paddy rice in Egypt (Serry et al, 1970); rice after non-legumes responded up to 96 kg/ha.",
+   "part": 3
+  },
+  {
+   "id": "F38",
+   "source": "S3",
+   "claim": "Azolla applied at 40 kg N/ha gave about the same rice yield response as 50 kg N/ha applied as ammonium sulphate.",
+   "quote": "40 kg N/ha added as azolla produced almost the same yield response from rice as 50 kg N/ha added as ammonium sulphate.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Azolla filiculoides and A. mexicana trials in the United States (Rains and Talley, 1978).",
+   "part": 3
+  },
+  {
+   "id": "F39",
+   "source": "S3",
+   "claim": "Azolla grown to a thick layer contains about 4-5% nitrogen by dry weight, or 0.2 to 0.3% on a fresh weight basis.",
+   "quote": "A thick layer of azolla ensured about 30-40 kg/N/ha because it contained 4-5% N on a dry weight basis (0.2 to 0.3% on a fresh weight basis).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Azolla in Chinese and Indian field practice as reported in the bulletin; applies to azolla, not manure or compost.",
+   "part": 2
+  },
+  {
+   "id": "F40",
+   "source": "S3",
+   "claim": "In experiments, 10 tonnes of compost material generally increased rice yield by 470 kg/ha.",
+   "quote": "10 tonnes of comnpost mazerial generally increase rice yield by 470 kg/ha.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rice; source text has OCR errors in the word 'compost material'.",
+   "part": 2
+  },
+  {
+   "id": "F41",
+   "source": "S3",
+   "claim": "Spread fresh azolla on standing water 5-10 cm deep at a rate of 1 000 kg fresh weight per hectare.",
+   "quote": "Fresh azolla should be spread on the surface of standing water (5-10 cm deep) at a rate of 1 000 kg fresh weight/ha",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Indian farmer method for rice paddies, as outlined by Singh (1979).",
+   "part": 2
+  },
+  {
+   "id": "F42",
+   "source": "S3",
+   "claim": "When azolla covers the whole field, which takes 10-20 days, incorporate it into the soil with a rotary hoe or similar implement, then transplant the rice seedlings.",
+   "quote": "Between 10-20 days, when azolla covers the whole field, the plant should be incorporated into the soil with a rotary hoe or other implement",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Flooded rice fields; azolla dies gradually if left on the surface.",
+   "part": 2
+  },
+  {
+   "id": "F43",
+   "source": "S3",
+   "claim": "Setting aside about 5-10% of the land for azolla can produce enough organic matter to fertilize the whole area in 2-3 months.",
+   "quote": "About 5-10% of the land will produce enough organic matter to fertilize the entire area in 2-3 months.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Where water is insufficient to irrigate a large area; plots are harvested weekly, leaving inoculum for regrowth.",
+   "part": 2
+  },
+  {
+   "id": "F44",
+   "source": "S3",
+   "claim": "Azolla insect pests are low when the morning water temperature stays below 20°C.",
+   "quote": "insect occurence is low when the morning water temperature remains below 20°C.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Azolla in flooded paddies; pests are mainly Chironomus, Pyralis and Nymphulus larvae.",
+   "part": 3
+  },
+  {
+   "id": "F45",
+   "source": "S3",
+   "claim": "Azolla that lacks phosphorus stops growing or slows down, turns red and develops curled roots.",
+   "quote": "Azolla grown in a phosphorus-deficient solution decreased or ceased growth, became red in colour and developed curled roots",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Nutrient solution experiments with A. filiculoides and A. mexicana (Watanabe and Espinas, 1976).",
+   "part": 4
+  },
+  {
+   "id": "F46",
+   "source": "S4",
+   "claim": "Legumes working with rhizobia can fix more than 250 kg of nitrogen per hectare, though the amount varies considerably in time and place.",
+   "quote": "Legumes can fix more than 250 kg N ha- -1 .",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Legume-rhizobia symbiosis under the conditions described in FAO Technical paper 2; amounts vary with site and season.",
+   "part": 1
+  },
+  {
+   "id": "F47",
+   "source": "S4",
+   "claim": "If a relative effectiveness (RE) value calculated from unfertilized and fertilized dry weights is more than 5, the legume does not need rhizobia inoculation.",
+   "quote": "If the value of RE is more than 5, the inoculation is not required.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Relative effectiveness trial where legumes are grown with and without fertilizer N and other limiting factors are controlled; RE = dry weight of unfertilized plants × 100 / dry weight of fertilized plants.",
+   "part": 1
+  },
+  {
+   "id": "F48",
+   "source": "S4",
+   "claim": "Low doses below 30 kg N per hectare of fertilizer N can help early legume growth, whereas large amounts of fertilizer N reduce nitrogen fixation.",
+   "quote": "Application of large quantities of fertilizer N inhibits N 2 fixation, but low doses (<30 kg N ha -1 ) of fertilizer N can stimulate early growth of legumes and increase their overall N 2 fixation.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Legumes grown in soils with mineral nitrogen; the starter amount must be set relative to available soil N.",
+   "part": 1
+  },
+  {
+   "id": "F49",
+   "source": "S4",
+   "claim": "Cut open a root nodule: red or brown inside means it is actively fixing nitrogen, while white, or green when the globin has degraded, means it is not.",
+   "quote": "It is responsible for the red or brown color of active (i.e., N 2 -fixing) nodules. Non-N 2 -fixing nodules have a white nodule content, or a green content when the globine has degenerated.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Root nodules of legumes; colour check only, not a measure of amount fixed.",
+   "part": 1
+  },
+  {
+   "id": "F50",
+   "source": "S4",
+   "claim": "On a young uninoculated legume in low-nitrogen soil, absent or sparse nodules together with nitrogen-deficiency signs indicate that rhizobia inoculation is probably needed.",
+   "quote": "Are nodules absent or sparse on an uninoculated young plant growing in a low-N soil? (This is normally accompanied by plant N deficiencies).",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Simple field check for young plants in low-N soil; the document calls it a simple test, not a full effectiveness trial.",
+   "part": 1
+  },
+  {
+   "id": "F51",
+   "source": "S4",
+   "claim": "Temperatures above 35°C or below 25°C are the ranges where legume-rhizobia systems differ in how well they tolerate heat or cold.",
+   "quote": "However, there are differences between symbiotic systems in their ability to tolerate high (>35°C) and low (<25°C) temperatures.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Legume-rhizobia symbioses; thresholds as stated in this document.",
+   "part": 1
+  },
+  {
+   "id": "F52",
+   "source": "S4",
+   "claim": "For an acetylene reduction test, place detached nodules, detopped roots or whole plants in a closed vessel containing 10% acetylene.",
+   "quote": "The acetylene reduction assay (ARA) is carried out on detached nodules, detopped roots, or whole plants in a closed vessel containing 10% acetylene.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Needs a gas chromatograph to measure ethylene; gives nitrogenase activity, not necessarily nitrogen fixed.",
+   "part": 1
+  },
+  {
+   "id": "F53",
+   "source": "S4",
+   "claim": "The common 3:1 ratio of acetylene reduced to nitrogen fixed is not always valid, so acetylene test readings cannot be read directly as nitrogen amounts.",
+   "quote": "The commonly used ratio of 3:1 for acetylene reduced per N 2 fixed is not always valid.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Acetylene reduction assay estimates of nitrogen fixation.",
+   "part": 1
+  },
+  {
+   "id": "F54",
+   "source": "S4",
+   "claim": "Liming can remove soil acidity and aluminium and manganese toxicity that impair nodulation and nitrogen fixation.",
+   "quote": "Liming can eliminate soil acidity, and Al and Mn toxicities.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Acid soils where aluminium and manganese toxicity affect legumes.",
+   "part": 1
+  },
+  {
+   "id": "F55",
+   "source": "S4",
+   "claim": "Seed inoculation with peat-based inoculant is the most commonly used way to introduce rhizobia to a legume.",
+   "quote": "Seed inoculation using peat inoculant is the most commonly used method.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Legume seed when rhizobia are absent or in low numbers; follow the inoculant maker's instructions.",
+   "part": 1
+  },
+  {
+   "id": "F56",
+   "source": "S4",
+   "claim": "Organically bound soil phosphorus makes up 95 to 99% of the total phosphate in soils.",
+   "quote": "organically bound soil P (which constitutes 95 - 99% of the total phosphate in soils)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "General soil phosphorus pool as stated in this document; not specific to any site.",
+   "part": 4
+  },
+  {
+   "id": "F57",
+   "source": "S4",
+   "claim": "Local rock phosphate is recommended, especially in acid soils, as an inexpensive source of phosphorus.",
+   "quote": "The use of local rock phosphate has been recommended, particularly in acid soils, as an inexpensive source of P.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Particularly acid soils; document gives no application rate.",
+   "part": 4
+  },
+  {
+   "id": "F58",
+   "source": "S4",
+   "claim": "Adding phosphorus-solubilizing microbes such as Bacillus, Penicillium and Aspergillus can release phosphorus from rock phosphate and organically bound soil phosphorus.",
+   "quote": "The addition of P-solubilizing microorganisms, particularly of the general Psemdamaias, Bacillus, Penicillium, and Aspergillus can solubilize rock phosphate and organically bound soil P",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "One genus name is garbled in the source text ('Psemdamaias') and its correct name is not given; the document says this use is not widespread.",
+   "part": 4
+  },
+  {
+   "id": "F59",
+   "source": "S4",
+   "claim": "In low-phosphorus soils, inoculating legumes with both effective rhizobia and mycorrhizal fungi gives synergistic gains in nodulation and nitrogen fixation.",
+   "quote": "Dual inoculation with effective rhizobia and mycorrhizal fungi shows synergistic effects on nodulation and N 2 fixation in low P soils",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Low-phosphorus soils; no quantities given in the document.",
+   "part": 4
+  },
+  {
+   "id": "F60",
+   "source": "S4",
+   "claim": "When non-legume companion plants deplete mineral nitrogen in the legume's root zone, the legume's nitrogen fixation may increase.",
+   "quote": "when mineral N is depleted in the root zone of the legume component by the non-leguminous intercrops, N 2 fixation of legumes may be promoted.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Legume-cereal or other intercrops; the document notes that intercropping can also compete for water and nutrients.",
+   "part": 3
+  },
+  {
+   "id": "F61",
+   "source": "S4",
+   "claim": "Including nitrogen-fixing legumes in a cropping system increases the nitrogen inputs to the farm.",
+   "quote": "It is evident that inclusion of N 2 -fixing components in cropping systems will increase N inputs in agrisystems.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Agricultural cropping systems in general; no yields or rotation schedules are given in the document.",
+   "part": 3
+  },
+  {
+   "id": "F62",
+   "source": "S5",
+   "claim": "Expect tropical forage legumes in sub-Saharan Africa to fix anywhere from 34 to 395 kg N/ha, with four species averaging over 200 kg/ha.",
+   "quote": "These values range from 34 to 395 kg N/ha, with four species averaging over 200 kg/ha.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Tropical forage legumes in sub-Saharan Africa; wide range depending on environment, nutrition, biology and genetics",
+   "part": 1
+  },
+  {
+   "id": "F63",
+   "source": "S5",
+   "claim": "A fodder bank of pure Stylosanthes on fallow land may release an estimated 45-60 kg N/year to a following crop.",
+   "quote": "Mohamed-Saleem (1985) estimated that a fodder bank releases 45-60 kg N/year to a subsequent crop.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Fodder banks of Stylosanthes guianensis or S. hamata grown on fallow land; an estimate",
+   "part": 1
+  },
+  {
+   "id": "F64",
+   "source": "S5",
+   "claim": "After several years of forage legume cropping, expect about 40-100 kg N/ha to be released to the soil.",
+   "quote": "Hague and Jutzi (1984) report several studies giving values of 40-100 kg N/ha released following several years of forage legume cropping.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Forage legume cropping over several years; values reported from several studies",
+   "part": 1
+  },
+  {
+   "id": "F65",
+   "source": "S5",
+   "claim": "A grazed Stylosanthes humilis-Heteropogon cortortus pasture in the tropics fixed about 30 kg N/ha per year over a 10-year period.",
+   "quote": "30 kg N/ha per year over a 10-year period on a grazed Stylosanthes humilis-Heteropogon cortortus pasture in the tropics",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Grazed tropical pasture; 10-year period",
+   "part": 1
+  },
+  {
+   "id": "F66",
+   "source": "S5",
+   "claim": "Centrosema pubescens grown in sand culture in Malaysia fixed 280 kg N/ha in 4 months.",
+   "quote": "280 kg N/ha in 4 months from Centrosema pubescent in sand culture in Malaysia.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Sand culture in Malaysia, not field soil; shows potential rather than typical field results",
+   "part": 1
+  },
+  {
+   "id": "F67",
+   "source": "S5",
+   "claim": "Delaying a legume's sowing or spontaneous regrowth 3 to 6 weeks after the cereal crop is sown keeps its effect on that crop's yield very small.",
+   "quote": "if the sowing or spontaneous regenerative growth of the legume is delayed by 3 - 6 weeks after the crop is sown, the legume has very little effect on the crop yield",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Subhumid zone (approx. 900-1200 mm rainfall); legume intercropped with a crop; Mohamed-Saleem 1985 work",
+   "part": 3
+  },
+  {
+   "id": "F68",
+   "source": "S5",
+   "claim": "A legume intercrop sown after the crop, with the 3-6 week delay, may raise crop yield in subsequent years by 10%.",
+   "quote": "while the yield of the crop in subsequent years may be increased by 10%",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Subhumid zone intercropping; the increase is reported as a possibility, not a guaranteed result",
+   "part": 3
+  },
+  {
+   "id": "F69",
+   "source": "S5",
+   "claim": "In alley farming, plant Leucaena or Gliricidia in rows 5 metres apart and grow crops between the rows.",
+   "quote": "In this system the browse species L. leucocephala and Gliricidia sepium are grown in rows 5 metres apart with crops planted between the rows.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Alley farming in the humid zone (IITA/ILCA system)",
+   "part": 3
+  },
+  {
+   "id": "F70",
+   "source": "S5",
+   "claim": "Leucaena planted on Imperata grassland shades out the grass after about 3 years, and soil fertility then begins to recover.",
+   "quote": "After 3 years the Imperata is shaded out and soil fertility is on the way to being restored.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Degraded Imperata-invaded land in Southeast Asia, as described for the humid tropics",
+   "part": 3
+  },
+  {
+   "id": "F71",
+   "source": "S5",
+   "claim": "On low-phosphorus pasture, animals need supplementary P and S provided as salt-lick minerals to perform adequately.",
+   "quote": "the animals must be provided with supplementary minerals, such as P and S. in salt-lick form",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Legume pastures on low-P soils in Australia; this is an animal mineral supplement, not a soil amendment",
+   "part": 4
+  },
+  {
+   "id": "F72",
+   "source": "S6",
+   "claim": "Dry beans can derive up to about 50 percent of their nitrogen requirement from biological fixation, peas and lentils up to 80 percent, and fababeans up to 90 percent.",
+   "quote": "For instance, dry beans can derive up to about 50 percent of their requirement, peas and lentils can derive up to 80 percent, and fababeans up to 90 percent.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Pulse crops grown with their specific rhizobia; percentages are of each crop's own nitrogen requirement",
+   "part": 1
+  },
+  {
+   "id": "F73",
+   "source": "S6",
+   "claim": "Estimated nitrogen fixed by alfalfa is 100-300 kg N per hectare, chickpea 23-97 kg N per hectare, and clover 100-150 kg N per hectare.",
+   "quote": "Alfalfa  100-300\n\n  Chickpea  23-97\n\n  Clover  100-150",
+   "context_quote": "Table 8 | Estimates of nitrogen fixed by legumes; Crop | Nitrogen fixation (kg ha-1)",
+   "kind": "data",
+   "limits": "Literature estimates (Wani and Lee, 1992; Peoples and Crasswell, 1992); actual fixation varies with environment and management",
+   "part": 1
+  },
+  {
+   "id": "F74",
+   "source": "S6",
+   "claim": "Estimated nitrogen fixed is 46 kg N per hectare for pea, 45-450 kg N per hectare for soybean, and 9-125 kg N per hectare for cowpea.",
+   "quote": "Pea  46\n\n  Soybean  45-450\n\n  Cowpea  9-125",
+   "context_quote": "Table 8 | Estimates of nitrogen fixed by legumes; Crop | Nitrogen fixation (kg ha-1)",
+   "kind": "data",
+   "limits": "Literature estimates (Wani and Lee, 1992; Peoples and Crasswell, 1992); actual fixation varies with environment and management",
+   "part": 1
+  },
+  {
+   "id": "F75",
+   "source": "S6",
+   "claim": "Pulse leaf litter contributes about 8-15 kg N, 2.5-5.0 kg P and 8-24 kg K per hectare to the soil.",
+   "quote": "the nutrient contribution by these leaf litters varies between 8-15 kg N, 2.5-5.0 kg P and 8-24 kg K per hectare (see Box 13).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Average values for leaf litter of pulses as reported in the document",
+   "part": 2
+  },
+  {
+   "id": "F76",
+   "source": "S6",
+   "claim": "When a pulse green manure is cut at 30 days old, it releases 41-43 percent of its biomass nitrogen within 15 days of incorporation.",
+   "quote": "At 30 days old, PGM mineralizes within 15 days to yield 41-43 percent biomass N, while at 45 days old a PGM crop took 30 days to mineralize the same amount of biomass N.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Pulse green manure (PGM) incorporated into soil; timing depends on residue traits such as lignin content and C:N ratio",
+   "part": 2
+  },
+  {
+   "id": "F77",
+   "source": "S6",
+   "claim": "A pulse green manure incorporated at 60 days old releases 20-30 percent of its biomass nitrogen after 15 days and 26-30 percent after 30 days.",
+   "quote": "A 60 day old PGM crop, when incorporated, released 20-30 percent of biomass N after 15 days and 26-30 percent after 30 days.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Pulse green manure (PGM) incorporated into soil",
+   "part": 2
+  },
+  {
+   "id": "F78",
+   "source": "S6",
+   "claim": "Pulse green manure has a C:N ratio of 14-15 at 30 days old and 18-19 at 60 days old.",
+   "quote": "The pulse green manure (PGM) crops have C:N ratios of 14-15 at 30 days and 18-19 at 60 days (Table 13).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Pulse green manure crops as reported in the document",
+   "part": 2
+  },
+  {
+   "id": "F79",
+   "source": "S6",
+   "claim": "Green gram green manure supplies about 29-36 kg N per hectare (mean 33) and cowpea green manure about 38-50 kg N per hectare (mean 42) before rice.",
+   "quote": "Greengram  29-36  33  3.1-4.0  3.6  20-22  22  19.5  6.39\n\n  Cowpea  38-50  42  3.5-3.8  3.7  29-35  31  19.0  6.34",
+   "context_quote": "Table 13 | Phytomass/grain production and nutrient contributions by pre-kharif green manures (2003 - 2007). ; Nutrient Contribution and Rice Grain yield (t ha-1); Green manure | N (kg ha-1) Range/Mean | P (kg ha-1) Range/Mean | K (kg ha-1) Range/Mean | C:N ratio | Grain Yield (t ha-1) (headings partly truncated in source)",
+   "kind": "data",
+   "limits": "Pre-kharif green manures in a rice-based system, 2003-2007 (Rao et al., 2009)",
+   "part": 2
+  },
+  {
+   "id": "F80",
+   "source": "S6",
+   "claim": "Incorporating pulse crop residues increased soil available nitrogen by 24.6 percent, phosphorus by 11.5 percent and potassium by 18.5 percent compared with initial fertility levels.",
+   "quote": "Residue incorporation also resulted in higher soil available N (24.6 %), P (11.5 %), and K (18.5 %) compared to the initial fertility levels.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Pulse residue incorporation in the studied cropping system as reported in the document",
+   "part": 2
+  },
+  {
+   "id": "F81",
+   "source": "S6",
+   "claim": "Pulses in rotation give cereals that follow them about 0.5-1.5 t ha-1 more yield than cereals following cereals grown without nitrogen fertilizer.",
+   "quote": "The yield of cereals grown after pulses is usually 0.5–1.5 t ha-1 higher than that of cereals grown after cereals without N-fertilizer, see Table 18 (FAO, 2015).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Cereal crops following pulses in rotation",
+   "part": 3
+  },
+  {
+   "id": "F82",
+   "source": "S6",
+   "claim": "To reach the same yield in a cereal-after-cereal sequence, apply 40-100 kg of fertilizer nitrogen per hectare.",
+   "quote": "To generate equivalent yields in the cereal-cereal sequence, 40–100 kg fertilizer N ha-1 needs to be applied.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Cereal-cereal sequences compared with pulse-cereal rotations",
+   "part": 3
+  },
+  {
+   "id": "F83",
+   "source": "S6",
+   "claim": "Fertilizer nitrogen credit after a preceding pulse is 60 kg N per hectare for maize after chickpea, 40 kg N per hectare for rice after chickpea, and 40 kg N per hectare for wheat after pigeonpea.",
+   "quote": "Chickpea  Maize  60\n\n  Chickpea  Rice  40\n\n  Pigeonpea  Wheat  40",
+   "context_quote": "Table 17 | Nitrogen economy due to inclusion of pulses in sequential cropping (Subbarao, 1988).; Preceding pulse crop | Following cereal | Fertilizer N-equivalent (kg N ha-1)",
+   "kind": "data",
+   "limits": "Sequential cropping in the cited study; values are fertilizer N equivalents",
+   "part": 3
+  },
+  {
+   "id": "F84",
+   "source": "S6",
+   "claim": "In a rice fallow, sow peas in the third week of November after harvesting paddy rice in the second week of November, to use residual soil moisture.",
+   "quote": "paddy rice is harvested during the second week of November and peas are sown on the third week of November in order to make use of the residual soil moisture.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Rice-pea rotation in the studied region (Vishwakarma et al., 2006); depends on soil type and depth",
+   "part": 3
+  },
+  {
+   "id": "F85",
+   "source": "S6",
+   "claim": "Incorporating mungbean crop residues in a rice-wheat system added 100 kg N per hectare to the soil.",
+   "quote": "incorporation of mungbean crop residues in a rice-wheat system not only added 100 kg N ha-1 to the soil",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rekhi and Meelu (1983) study as reported in the document",
+   "part": 3
+  },
+  {
+   "id": "F86",
+   "source": "S7",
+   "claim": "For community urine systems, store urine for one to six months before use, depending on the crops, ambient temperature and storage temperature; individual systems do not need this storage period.",
+   "quote": "urine needs to be stored for between one and six months prior to use for community systems but not for individual ones",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Urine used as fertilizer; community systems only, not individual household systems",
+   "part": 2
+  },
+  {
+   "id": "F87",
+   "source": "S7",
+   "claim": "Urine mixture stored at 4 °C for at least 1 month may still contain viruses and protozoa, so it should only be used on food and fodder crops that will be processed.",
+   "quote": "4  ≥1  Viruses, protozoa  Food and fodder crops that are to be",
+   "context_quote": "Table 5.3 Recommended storage times for urine mixturea based on estimated pathogen contentb and recommended crops for larger systemsc | Headings: Storage temperature (°C) | Storage time (months) | Possible pathogens in the urine mixture after storage | Recommended crops",
+   "kind": "data",
+   "limits": "Larger systems; urine or urine and water mixture",
+   "part": 2
+  },
+  {
+   "id": "F88",
+   "source": "S7",
+   "claim": "For food crops eaten raw, apply urine at least one month before harvest, and dig it into the ground if the edible parts grow above the soil surface.",
+   "quote": "For food crops that are consumed raw, it is recommended that the urine be applied at least one month before harvesting and that it be incorporated into the ground if the edible parts grow above the soil surface.",
+   "context_quote": "Footnote e to Table 5.3 Recommended storage times for urine mixture",
+   "kind": "instructions",
+   "limits": "Urine used as fertilizer on food crops eaten raw",
+   "part": 2
+  },
+  {
+   "id": "F89",
+   "source": "S7",
+   "claim": "Leave a withholding time of one month between applying treated excreta as fertilizer and harvesting the crop.",
+   "quote": "a recommended withholding time of one month between the moment of application of the treated excreta as a fertilizer and the time of crop harvest",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "All types of treated excreta used as fertilizer",
+   "part": 2
+  },
+  {
+   "id": "F90",
+   "source": "S7",
+   "claim": "Store urine in a sealed tank or container to reduce its health risks to a very low level.",
+   "quote": "The risks can be reduced to a very low level by storing the urine in a sealed tank or container.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Source-separated urine used in agriculture",
+   "part": 2
+  },
+  {
+   "id": "F91",
+   "source": "S7",
+   "claim": "Keep faeces out of urine, because most health risks from urine come from cross-contamination with faecal material.",
+   "quote": "Most health risks associated with the use of urine have their roots in cross-contamination with faecal material.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Source-separated urine used in agriculture",
+   "part": 2
+  },
+  {
+   "id": "F92",
+   "source": "S7",
+   "claim": "Wear personal protective equipment when applying urine to fields.",
+   "quote": "Use of personal protective equipment is recommended when the urine is applied to the fields.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Urine application to fields",
+   "part": 2
+  },
+  {
+   "id": "F93",
+   "source": "S7",
+   "claim": "A diluted urine mixture used for storage planning is assumed to have a pH of at least 8.8 and a nitrogen concentration of at least 1 g/l.",
+   "quote": "When diluted, it is assumed that the urine mixture has a pH of at least 8.8 and a nitrogen concentration of at least 1 g/l.",
+   "context_quote": "Footnote a to Table 5.3 Recommended storage times for urine mixture",
+   "kind": "data",
+   "limits": "Urine or urine and water mixture, when diluted; assumption behind the storage table",
+   "part": 2
+  },
+  {
+   "id": "F94",
+   "source": "S7",
+   "claim": "Consumers should wash and rinse food products with clean water before eating them.",
+   "quote": "when consumers wash and rinse their food products with clean water prior to consumption",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Food crops fertilized or irrigated with excreta or wastewater",
+   "part": 2
+  },
+  {
+   "id": "F95",
+   "source": "S7",
+   "claim": "About 25% of mined phosphorus ends up in aquatic environments, landfills or other sinks rather than in crops.",
+   "quote": "Approximately 25% of the mined phosphorus ends up in aquatic environments or is buried in landfills or other sinks.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Mined phosphate used in agriculture, global context",
+   "part": 4
+  }
+ ],
+ "parts": [
+  "How much nitrogen each legume adds",
+  "Nutrient content and safe use of manure, compost and urine",
+  "Crop rotations that work, with yields",
+  "Phosphorus and potassium from bones, ash and rock"
+ ]
+}

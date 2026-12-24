@@ -1,10 +1,18 @@
 {
  "question": "Which salvaged items must never be cut or melted?",
- "quotes_not_found": 0,
+ "quotes_not_found": 3,
  "rejected_by_checker": [
   {
    "id": "F13",
    "why": "Claim says both the low-energy gamma and the steel housing are shielded; the source says only the steel housing shields."
+  },
+  {
+   "id": "S10/14",
+   "why": "The 37 kBq (1 µCi) activity figure is absent from the quote and passage; only the size is supported."
+  },
+  {
+   "id": "S11/5",
+   "why": "Claim adds 'before recycling them', a sequencing condition absent from the quote, which only says to test whether batteries can be reused or sold."
   }
  ],
  "sources": [
@@ -79,6 +87,30 @@
    "found_through": "Europe PMC",
    "licence": "cc by-nc-sa",
    "facts_kept": 0
+  },
+  {
+   "id": "S10",
+   "title": "IAEA Nuclear Security Series No. 5: Identification of Radioactive Sources and Devices (Technical Guidance Reference Manual, STI/PUB/1278)",
+   "link": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1278_web.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 13
+  },
+  {
+   "id": "S11",
+   "title": "EPA Scrap Metal Merchants Sector guidance (mercury switches, batteries)",
+   "link": "https://www.epa.gov/sites/default/files/2016-04/documents/scrap_metal_final_v4.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 5
+  },
+  {
+   "id": "S12",
+   "title": "EPA Processing End-of-Life Vehicles: A Guide for Environmental Protection, Safety (EPA-530-R-15-007)",
+   "link": "https://www.epa.gov/sites/default/files/2020-10/documents/eol_vehicle_guide_final_english.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 8
   }
  ],
  "facts": [
@@ -342,6 +374,272 @@
    "context_quote": "",
    "kind": "instructions",
    "limits": "Disposal of DU at national or international level"
+  },
+  {
+   "id": "F31",
+   "source": "S10",
+   "claim": "If a radioactive source, device or transport package is found, do not touch it and evacuate the immediate area and secure it.",
+   "quote": "— Do not touch the object. — Evacuate the immediate area and prevent access (secure the area).",
+   "context_quote": "WHAT TO DO IF A POTENTIALLY DANGEROUS RADIOACTIVE SOURCE, DEVICE OR TRANSPORT PACKAGE IS FOUND",
+   "kind": "instructions",
+   "limits": "Any suspected radioactive source, device or transport package that is found",
+   "part": 1
+  },
+  {
+   "id": "F32",
+   "source": "S10",
+   "claim": "Move people as far away from a found radioactive object as possible; retreating at least 5 m greatly reduces the radiation dose rate and danger in most cases.",
+   "quote": "Maximize the distance that people are from the object (for guidance, the radiation dose rate and danger is significantly reduced in most cases by retreating a distance of at least 5 m).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Suspected radioactive source, device or transport package that has been found",
+   "part": 1
+  },
+  {
+   "id": "F33",
+   "source": "S10",
+   "claim": "After finding a suspected radioactive item, notify civil authorities and emergency services (rescue services, police).",
+   "quote": "Notify civil authorities, emergency services (rescue services, police)",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Suspected radioactive source, device or transport package that has been found",
+   "part": 1
+  },
+  {
+   "id": "F34",
+   "source": "S10",
+   "claim": "A heavy container with the trefoil symbol indicates a possibly dangerous source.",
+   "quote": "A heavy container with the trefoil symbol.",
+   "context_quote": "INDICATIONS OF A DANGEROUS SOURCE",
+   "kind": "data",
+   "limits": "Items that may hold a dangerous radioactive source",
+   "part": 1
+  },
+  {
+   "id": "F35",
+   "source": "S10",
+   "claim": "An item with transport UN numbers or markings such as Type IP, A, B or C indicates a possibly dangerous transport package.",
+   "quote": "An item with transport UN numbers or markings (a package marked Type IP, A, B, C,) [3].",
+   "context_quote": "INDICATIONS OF A DANGEROUS SOURCE",
+   "kind": "data",
+   "limits": "Transport packages and items carrying such markings",
+   "part": 1
+  },
+  {
+   "id": "F36",
+   "source": "S10",
+   "claim": "Sealed radioactive sources are usually welded stainless steel cylinders with no connectors, most with a diameter up to 10 mm and a length up to 30 mm, though some are considerably larger.",
+   "quote": "Sealed sources are usually welded stainless steel cylinders with no connectors. Most are cylindrical, with a diameter up to 10 mm and a length up to 30 mm; some are considerably larger.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Typical sealed sources; some are larger",
+   "part": 1
+  },
+  {
+   "id": "F37",
+   "source": "S10",
+   "claim": "Radioactive sources should carry a trefoil symbol or an engraved word 'radioactive', but this marking may be too small to see.",
+   "quote": "Radioactive sources should have a trefoil symbol, or the word ‘radio-active’ engraved, but this may be too small to see.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Sealed radioactive sources",
+   "part": 1
+  },
+  {
+   "id": "F38",
+   "source": "S10",
+   "claim": "An unshielded radioactive source open to view may be extremely hazardous, so do not approach it.",
+   "quote": "An unshielded radioactive source, open to view, may be extremely hazardous. DO NOT APPROACH.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Unshielded radioactive source open to view",
+   "part": 1
+  },
+  {
+   "id": "F39",
+   "source": "S10",
+   "claim": "Holding or carrying a dangerous source, for example in a pocket, for just a few minutes can cause severe deterministic health effects.",
+   "quote": "severe deterministic health effects have resulted from holding or carrying (e.g. in a pocket) a dangerous source for just a few minutes.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Dangerous radioactive sources under uncontrolled conditions",
+   "part": 1
+  },
+  {
+   "id": "F40",
+   "source": "S10",
+   "claim": "Never attempt to touch a radioactive source.",
+   "quote": "No attempt be made to touch a radioactive source.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Any radioactive source",
+   "part": 1
+  },
+  {
+   "id": "F41",
+   "source": "S10",
+   "claim": "When a source or device is identified, leave the area immediately to minimize radiation exposure time.",
+   "quote": "When sources or devices are identified, it is important to leave the area immediately, in order to minimize time and thus radiation exposure.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Uncontrolled source or device that has been identified",
+   "part": 1
+  },
+  {
+   "id": "F42",
+   "source": "S10",
+   "claim": "Limited periods of a few minutes spent near a very dangerous source, for example for life saving, should not result in severe deterministic health effects.",
+   "quote": "limited periods of time (a few minutes) spent near a very dangerous source,2 for example, for life saving purposes, should not result in severe deterministic health effects",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Very dangerous source; time spent near it",
+   "part": 1
+  },
+  {
+   "id": "F43",
+   "source": "S10",
+   "claim": "Many harmless objects, such as smoke detectors, tritium signs and watches with illuminated dials, also carry the radiation warning symbol, so the symbol alone does not show danger.",
+   "quote": "Many objects that are not dangerous have the radiation warning symbol, for example, portable moisture density gauges, smoke detectors, tritium signs, watches and compasses with illuminated dials.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Objects with the radiation warning symbol",
+   "part": 1
+  },
+  {
+   "id": "F44",
+   "source": "S11",
+   "claim": "Remove mercury switches from a vehicle before it is crushed so mercury is not released into the surroundings.",
+   "quote": "Remove the mercury switches before a vehicle is crushed so that mercury is not released into the surroundings.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Vehicles being crushed; mercury switches",
+   "part": 3
+  },
+  {
+   "id": "F45",
+   "source": "S11",
+   "claim": "Do not place mercury switches in aluminum or tin containers.",
+   "quote": "Switches should not be placed in aluminum or tin containers because mercury can combine with these materials and seep through.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Mercury switches being stored or handled",
+   "part": 3
+  },
+  {
+   "id": "F46",
+   "source": "S11",
+   "claim": "Remove batteries from vehicles as soon as possible so they are not crushed along with the vehicle.",
+   "quote": "Remove batteries from vehicles as soon as possible so that it does not get crushed along with the vehicle.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Vehicle batteries before crushing",
+   "part": 4
+  },
+  {
+   "id": "F47",
+   "source": "S11",
+   "claim": "Place a layer of cardboard between batteries to absorb liquids that have leaked.",
+   "quote": "Place a layer of cardboard between batteries to absorb liquids that have leaked.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Stored batteries that may leak",
+   "part": 4
+  },
+  {
+   "id": "F48",
+   "source": "S11",
+   "claim": "Lead battery cable ends can be left on batteries for recycling.",
+   "quote": "Lead battery cable ends can be left on batteries for recycling.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Lead-acid batteries with cable ends attached",
+   "part": 4
+  },
+  {
+   "id": "F49",
+   "source": "S12",
+   "claim": "Expect to drain about 19 liters of fluids per vehicle.",
+   "quote": "around 19 liters per vehicle. The table below shows the",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Discarded vehicles being drained before dismantling or crushing; estimate only",
+   "part": 2
+  },
+  {
+   "id": "F50",
+   "source": "S12",
+   "claim": "Do not put holes in a fuel tank to drain it.",
+   "quote": "Do not put holes in a tank to drain.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Collection of waste fuel from vehicles",
+   "part": 2
+  },
+  {
+   "id": "F51",
+   "source": "S12",
+   "claim": "Remove gasoline outside the dismantling area in a well-ventilated area.",
+   "quote": "Remove gasoline outside the dismantling area in a",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Removing gasoline from vehicles, to prevent fume buildup and fire or explosion risk",
+   "part": 2
+  },
+  {
+   "id": "F52",
+   "source": "S12",
+   "claim": "Use drip pans at all times to catch fluids dripping from vehicles.",
+   "quote": "Use drip pans at all times to catch fluids dripping",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Dismantling operations where fluids are drained",
+   "part": 2
+  },
+  {
+   "id": "F53",
+   "source": "S12",
+   "claim": "Remove the battery first to de-energize the vehicle before handling other parts.",
+   "quote": "1. Remove the battery to de-energize the vehicle.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Order of removal for dismantling workers",
+   "part": 4
+  },
+  {
+   "id": "F54",
+   "source": "S12",
+   "claim": "Stack waste batteries no more than two batteries high.",
+   "quote": "Stack no more than two batteries high.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Stockpiling waste batteries on pallets",
+   "part": 4
+  },
+  {
+   "id": "F55",
+   "source": "S12",
+   "claim": "Remove lead battery connectors and wheel weights before the vehicle hulk is crushed or shredded.",
+   "quote": "Lead (battery connectors and wheel weights).",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Lead parts removed from vehicles before crushing; lead is toxic to people",
+   "part": 3
+  },
+  {
+   "id": "F56",
+   "source": "S12",
+   "claim": "Remove mercury switches from the vehicle before the hulk is crushed or shredded.",
+   "quote": "Mercury switches [found in anti-lock brakes (ABS)",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Mercury switches in ABS brakes and convenience lighting; mercury is toxic to people and wildlife",
+   "part": 3
   }
+ ],
+ "parts": [
+  "Radioactive sources: which devices hold them, what they look like, what to do if found",
+  "Closed containers: cylinders, drums, tanks, tyres, shock absorbers",
+  "Metals and coatings that give poisonous fumes: cadmium, zinc, lead, beryllium, mercury",
+  "Batteries, capacitors with PCB oil, asbestos, wet or hollow scrap in a furnace"
  ]
 }

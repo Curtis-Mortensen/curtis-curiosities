@@ -13,6 +13,26 @@
   {
    "id": "F80",
    "why": "Source gives 29%, not 29.3%; the added decimal is not in the source."
+  },
+  {
+   "id": "S11/7",
+   "why": "Omits that the RDI guidelines hold only under certain assumptions on water restriction levels; the claim drops this condition."
+  },
+  {
+   "id": "S13/4",
+   "why": "Source gives only \"/m²\" density, not plants; the claim adds \"plants\" and drops the farming-practice and use dependence."
+  },
+  {
+   "id": "S13/7",
+   "why": "Source says 650 mm per year with adequate rainfall and moderate temperatures; the claim adds \"about\" and omits the temperature condition."
+  },
+  {
+   "id": "S14/4",
+   "why": "Passage's 'respectively' lists 150 Tg first, implying 0.921 for 150 Tg; this contradicts the claim's mapping, and table ordering is unclear."
+  },
+  {
+   "id": "S14/9",
+   "why": "Source gives a biodiesel requirement per hectare, not diesel. The fuel type differs from the claim."
   }
  ],
  "sources": [
@@ -87,6 +107,46 @@
    "found_through": "OpenAlex",
    "licence": "cc-by",
    "facts_kept": 12
+  },
+  {
+   "id": "S10",
+   "title": "FAO Irrigation and Drainage Paper 66: Crop yield response to water (full PDF)",
+   "link": "https://www.fao.org/4/i2800e/i2800e00.pdf",
+   "found_through": "web search",
+   "licence": "All rights reserved. FAO encourages reproduction and dissemination of material in this information product. Non-commercial uses will be authorized free of charge, upon request. Reproduction for resale or other commercial purposes, including educational purposes, may incur fees. © FAO 2012",
+   "facts_kept": 0
+  },
+  {
+   "id": "S11",
+   "title": "FAO Irrigation and Drainage Paper 66: Crop yield response to water (chapter PDF, i2800e10)",
+   "link": "https://www.fao.org/4/i2800e/i2800e10.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 8
+  },
+  {
+   "id": "S12",
+   "title": "FAO Irrigation and Drainage Paper 66: Crop yield response to water (chapter PDF, i2800e02)",
+   "link": "https://www.fao.org/4/i2800e/i2800e02.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 0
+  },
+  {
+   "id": "S13",
+   "title": "FAO agribusiness handbook: Barley, Malt, Beer",
+   "link": "https://www.fao.org/4/i1003e/i1003e00.pdf",
+   "found_through": "web search",
+   "licence": "All rights reserved. Reproduction and dissemination of material in this information product for educational or other non-commercial purposes are authorized without any prior written permission from the copyright holders provided the source is fully acknowledged. Reproduction for resale or other commercial purposes is prohibited without written permission. Copyright line: © FAO 2009.",
+   "facts_kept": 12
+  },
+  {
+   "id": "S14",
+   "title": "Resilience to abrupt global catastrophic risks disrupting trade: urban and near-urban agriculture case study",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12057863/",
+   "found_through": "web search",
+   "licence": "Creative Commons Attribution License (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/ (\"This is an open access article distributed under the terms of the Creative Commons Attribution License\"); the document also states pmc-license-ref CC BY.",
+   "facts_kept": 13
   }
  ],
  "facts": [
@@ -872,6 +932,343 @@
    "context_quote": "",
    "kind": "data",
    "limits": "Ophir, Central Otago, New Zealand; estimates from the 1980s"
+  },
+  {
+   "id": "F91",
+   "source": "S11",
+   "claim": "Send questions about the AquaCrop model to the AquaCrop help desk at AquaCrop@fao.org.",
+   "quote": "Questions and request for assistance regarding the model should be directed to the AquaCrop help-desk at its dedicated e-mail address (AquaCrop@fao.org).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Questions about the AquaCrop model only",
+   "part": 5
+  },
+  {
+   "id": "F92",
+   "source": "S11",
+   "claim": "Check the AquaCrop web page at www.fao.org/nr/water/aquacrop.html for updated crop parameters rather than relying only on the crop file.",
+   "quote": "check the AquaCrop web-page (www.fao.org/nr/water/aquacrop.html) for update of the crop parameters",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Users of AquaCrop",
+   "part": 5
+  },
+  {
+   "id": "F93",
+   "source": "S11",
+   "claim": "Accurate local weather data, soil water characteristics and cultivar phenology are required for high-quality AquaCrop simulation results.",
+   "quote": "A well-calibrated crop and accurate local parameters, particularly the weather data, soil water characteristics, and phenology of the cultivar, are prerequisite for high-quality simulation results.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "AquaCrop simulations",
+   "part": 5
+  },
+  {
+   "id": "F94",
+   "source": "S11",
+   "claim": "AquaCrop applies only to herbaceous crops, not to tree crops or vines.",
+   "quote": "The use of AquaCrop (Chapter 3) is confined to herbaceous crops only",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "AquaCrop model use",
+   "part": 5
+  },
+  {
+   "id": "F95",
+   "source": "S11",
+   "claim": "The original FAO water production function is mostly suitable for a quick first approximation of yield reduction from water limitation, not for accurate estimates.",
+   "quote": "This empirical approach is mostly suitable when a quick and first approximation of yield reduction related to water limitation is needed.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Yield estimates under water limitation at regional or national scale",
+   "part": 5
+  },
+  {
+   "id": "F96",
+   "source": "S11",
+   "claim": "For many perennial fruit and vine crops, the maximum net economic return is reached at irrigation levels below those needed for maximum yield.",
+   "quote": "as the maximum net economic return is achieved at irrigation levels below those needed for maximum yield",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Perennial fruit and vine crops under irrigation",
+   "part": 5
+  },
+  {
+   "id": "F97",
+   "source": "S11",
+   "claim": "AquaCrop can help choose crop, cultivar, planting time and irrigation schedule for a given soil-climate combination where water is limiting.",
+   "quote": "It can be used to optimize the cropping system in terms of crop and cultivar choice, planting time, and irrigation schedule for a given soil-climate combination where water is limiting.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Water-limited conditions with a given soil-climate combination",
+   "part": 5
+  },
+  {
+   "id": "F98",
+   "source": "S11",
+   "claim": "The tree and vine guidelines in Chapter 4 cover perennial crops that are mostly grown in temperate zones.",
+   "quote": "The perennial crops tackled in Chapter 4 are mostly grown in the temperate zones",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Tree and vine crops covered by Chapter 4",
+   "part": 5
+  },
+  {
+   "id": "F99",
+   "source": "S13",
+   "claim": "Winter barley varieties need a cumulative temperature of 1,900–2,000°C to complete their development cycle, while spring varieties need only 1,500–1,700°C.",
+   "quote": "Winter varieties complete their development cycle with a cumulative temperature of 1,900–2,000°C, while spring varieties need only 1,500–1,700°C.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Barley varieties as described in the FAO handbook; winter versus spring types",
+   "part": 1
+  },
+  {
+   "id": "F100",
+   "source": "S13",
+   "claim": "Plant winter barley from mid-September to October and spring barley from March to April.",
+   "quote": "The planting period runs from mid-September to October for winter barley, while spring barley is generally planted in March to April.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Planting window for winter and spring barley as stated in the handbook; regional climate not specified",
+   "part": 1
+  },
+  {
+   "id": "F101",
+   "source": "S13",
+   "claim": "Harvest winter barley from the end of June to mid-July and spring barley in August.",
+   "quote": "Harvesting usually takes place from the end of June to mid-July for winter barley and in August for spring barley.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Typical harvest timing for winter and spring barley as stated in the handbook",
+   "part": 1
+  },
+  {
+   "id": "F102",
+   "source": "S13",
+   "claim": "Barley yields can range from 0.8 to 7.5 tonnes per hectare depending on climate, variety and technology.",
+   "quote": "barley yields can range from 0.8 to 7.5 tons/ha.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Depends on climate, variety, technology and other conditions; irrigation raises output in dry regions",
+   "part": 4
+  },
+  {
+   "id": "F103",
+   "source": "S13",
+   "claim": "Winter barley varieties are at risk from freezing winter temperatures and from overheating during grain maturation.",
+   "quote": "The main risk factors for winter varieties are freezing winter temperatures and over-heating during grain maturation.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Winter barley varieties",
+   "part": 2
+  },
+  {
+   "id": "F104",
+   "source": "S13",
+   "claim": "Malting barley must reach at least 97% germination after 3 days, with a germination index of at least 6.0.",
+   "quote": "Germination %: min. 97% after 3 days",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Malting barley quality specification in the handbook",
+   "part": 4
+  },
+  {
+   "id": "F105",
+   "source": "S13",
+   "claim": "Malting barley should have a water content of 12.0% and no more than 13.0%.",
+   "quote": "Water content: 12.0 %, max. 13.0 %",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Malting barley quality specification",
+   "part": 4
+  },
+  {
+   "id": "F106",
+   "source": "S13",
+   "claim": "Malting barley should have protein content above 9.0% and below 11.5%.",
+   "quote": "Protein content: > 9.0 % and < 11.5 %",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Malting barley quality specification",
+   "part": 4
+  },
+  {
+   "id": "F107",
+   "source": "S13",
+   "claim": "Maltsters should source barley with a minimum germination of 98%, because the grain must be capable of germinating to make malt.",
+   "quote": "for malt to be made, the barley must be capable of germination, so maltsters source barley with a minimum germination of 98%.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Barley intended for malting",
+   "part": 4
+  },
+  {
+   "id": "F108",
+   "source": "S13",
+   "claim": "Incoming grain for malting should arrive at moisture levels of 10 to 12%.",
+   "quote": "Incoming grain is received at moisture levels of between 10 and 12%.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Grain received at the malting plant intake",
+   "part": 4
+  },
+  {
+   "id": "F109",
+   "source": "S13",
+   "claim": "The malting process takes about 9 days in total.",
+   "quote": "The processing cycle is completed in approximately 9 days.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Standard European malting plant",
+   "part": 4
+  },
+  {
+   "id": "F110",
+   "source": "S13",
+   "claim": "Produce 100 kg of malt from about 120 to 130 kg of screened barley.",
+   "quote": "Approximately 120 to 130 kg of screened barley are necessary to obtain 100 kg of malt",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Depends on grain quality and purity; average ratio used is 1.267",
+   "part": 4
+  },
+  {
+   "id": "F111",
+   "source": "S14",
+   "claim": "In a nuclear winter scenario, the optimal near-urban frost-resistant crops for feeding one person need about 219 m2 of wheat plus 7 m2 of carrots.",
+   "quote": "the optimized near-urban frost-resistant crops were a mix of wheat (219 m 2 ) plus carrots (7 m 2 )",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Near-urban industrial cropping in the nuclear winter scenario, for a temperate city modelled on Palmerston North, New Zealand; land area per person as calculated in the study.",
+   "part": 5
+  },
+  {
+   "id": "F112",
+   "source": "S14",
+   "claim": "In a nuclear winter scenario, the optimal urban and meso-urban frost-resistant crops for feeding one person need about 326 m2 of sugar beet plus 18 m2 of spinach.",
+   "quote": "the optimized micro- and meso- area frost-resistant crops were a mix of sugar beet (326 m 2 ) plus spinach (18 m 2 )",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Urban (micro- and meso-UA) plots in the nuclear winter scenario, Palmerston North, New Zealand; normal yields not reduced for sunlight.",
+   "part": 5
+  },
+  {
+   "id": "F113",
+   "source": "S14",
+   "claim": "If sugar beet and spinach are excluded, the next best nuclear winter urban frost-resistant crops need about 417 m2 of turnips plus 316 m2 of chicory per person.",
+   "quote": "the next optimized frost-resistant crop was turnips (417 m 2 ) plus chicory (316 m 2 )",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Urban (micro- and meso-UA) plots in the nuclear winter scenario, Palmerston North, New Zealand; the study's land-per-person measure.",
+   "part": 5
+  },
+  {
+   "id": "F114",
+   "source": "S14",
+   "claim": "Under a 150 Tg nuclear winter with turnips and chicory grown on 75% of potential urban agriculture land, urban agriculture would feed 2,921 people, or 3.2% of the population.",
+   "quote": "Turnips & chicory (Yield as per 150 Tg nuclear winter) | 2921 (3.2%) | 1947 (2.1%) | 974 (1.1%)",
+   "context_quote": "Table 3. Potential for UA to meet combined protein and food energy needs of the palmerston North population. Number of people fed (% of population) | Crop scenario * | 75% of potential UA area used | 50% | 25%",
+   "kind": "data",
+   "limits": "Palmerston North (about 91,800 people); 150 Tg nuclear winter yields; 75% of potential UA space.",
+   "part": 5
+  },
+  {
+   "id": "F115",
+   "source": "S14",
+   "claim": "Under a 5 Tg nuclear winter with sugar beet and spinach grown on 75% of potential urban agriculture land, urban agriculture would feed 14,617 people, or 15.9% of the population.",
+   "quote": "Sugar beet & spinach (Yield as per a sunlight reducing and precipitation reducing 5 Tg nuclear winter) | 14,617 (15.9%) | 9744 (10.6%) | 4872 (5.3%)",
+   "context_quote": "Table 3. Potential for UA to meet combined protein and food energy needs of the palmerston North population. Number of people fed (% of population) | Crop scenario * | 75% of potential UA area used | 50% | 25%",
+   "kind": "data",
+   "limits": "Palmerston North (about 91,800 people); 5 Tg nuclear winter yields; 75% of potential UA space.",
+   "part": 5
+  },
+  {
+   "id": "F116",
+   "source": "S14",
+   "claim": "Under a 150 Tg nuclear winter with turnips and chicory, about 6,274 ha of near-urban land is needed to supply the shortfall when 75% of urban agriculture space is used.",
+   "quote": "Turnip & chicory (UA) +  Sugar beet (near-urban) (Yield as per 150 Tg winter) | 6274 | 6343 | 6411",
+   "context_quote": "Table 4. Additional near-urban land area (ha) required for industrial cropping to feed remainder of population (i.e., in addition to UA detailed in Table 3). Additional near-urban land area that needs to be cultivated | Crop scenario | 75% of potential UA area used | 50% | 25%",
+   "kind": "data",
+   "limits": "Palmerston North; 150 Tg nuclear winter yields; the near-urban crop is sugar beet.",
+   "part": 5
+  },
+  {
+   "id": "F117",
+   "source": "S14",
+   "claim": "Under a 5 Tg nuclear winter with sugar beet and spinach in urban areas, about 1,894 ha of near-urban wheat and carrot land is needed when 75% of urban agriculture space is used.",
+   "quote": "Sugar beet & spinach (UA) +  Wheat & carrot (near-urban) (Yield as per 5 Tg winter) | 1894 | 2014 | 2133",
+   "context_quote": "Table 4. Additional near-urban land area (ha) required for industrial cropping to feed remainder of population (i.e., in addition to UA detailed in Table 3). Additional near-urban land area that needs to be cultivated | Crop scenario | 75% of potential UA area used | 50% | 25%",
+   "kind": "data",
+   "limits": "Palmerston North; 5 Tg nuclear winter yields.",
+   "part": 5
+  },
+  {
+   "id": "F118",
+   "source": "S14",
+   "claim": "Canola grown for biofuel yields about 1,228 litres of biodiesel per hectare.",
+   "quote": "Biofuel yield (L) from canola crop | 1228 L/ha",
+   "context_quote": "Table 2 (variables and sources; table title not shown in the extract). Row: Biofuel yield (L) from canola crop | 1228 L/ha | NZ scenario [ 11 ]",
+   "kind": "data",
+   "limits": "New Zealand scenario.",
+   "part": 5
+  },
+  {
+   "id": "F119",
+   "source": "S14",
+   "claim": "About 110 hectares of canola can supply the biodiesel needed to run farm machinery without fuel trade in the base scenario.",
+   "quote": "Another 110 hectares of biofuel feedstock like canola (rapeseed) could provide biodiesel to run agricultural machinery without fuel trade.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Base scenario for Palmerston North (normal climate, potatoes and peas, 75% of urban space); an extra 5–15% of canola area is needed to grow the canola itself.",
+   "part": 5
+  },
+  {
+   "id": "F120",
+   "source": "S14",
+   "claim": "Dried peas can be stored for at least 6 to 12 months.",
+   "quote": "The optimal UA crop (peas) can be dried and stored for long periods (at least 6–12 months).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Peas dried for storage as the optimal urban agriculture crop in the study.",
+   "part": 5
+  },
+  {
+   "id": "F121",
+   "source": "S14",
+   "claim": "To reduce contamination risk when growing food on urban soil, use compost and peel vegetables.",
+   "quote": "Use of compost can help mitigate potential contamination (e.g., from microbes and toxins in commercial waste), along with peeling vegetables",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Urban soils and vegetables grown in cities.",
+   "part": 5
+  },
+  {
+   "id": "F122",
+   "source": "S14",
+   "claim": "Urban soil in developed countries may be contaminated by leaded gasoline use that lasted until around 1980.",
+   "quote": "Much urban soil is contaminated, in part due to leaded gasoline use until around 1980 in developed countries.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Urban soils in developed countries.",
+   "part": 5
+  },
+  {
+   "id": "F123",
+   "source": "S14",
+   "claim": "On an average residential lot in Palmerston North, about 149.8 m2 (20.3% of the lot) is potentially available for urban agriculture.",
+   "quote": "potentially available for UA was 149.8 m 2 , (sd 115.7; 95% CI: 126.7–172.9) which was 20.3% of overall lot area.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Mean of 96 sampled residential lots in Palmerston North, measured with Google Earth; standard deviation 115.7 m2.",
+   "part": 5
   }
+ ],
+ "parts": [
+  "Lowest temperature at which each crop grows and sets seed",
+  "Frost temperatures that kill or damage each crop, by growth stage",
+  "Yield loss of cereals and potatoes when light is reduced",
+  "What fed people in real cold years and cold countries",
+  "Crop choices worked out for nuclear or volcanic winter"
  ]
 }

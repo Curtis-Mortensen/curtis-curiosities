@@ -1,0 +1,796 @@
+{
+ "question": "What do people need to eat, and which crops feed the most people?",
+ "quotes_not_found": 0,
+ "rejected_by_checker": [
+  {
+   "id": "S1/1",
+   "why": "Energy row shows five values for four type headers, so the four-type framing and column mapping cannot be verified."
+  },
+  {
+   "id": "S1/5",
+   "why": "Source says 'at least 20-40 ppm'; the claim drops the minimum qualifier and presents 20-40 as a target range."
+  },
+  {
+   "id": "S1/14",
+   "why": "Modified ORS recipe is for severely malnourished children in the feeding phase; the claim generalizes it to any dehydrated child."
+  },
+  {
+   "id": "S2/16",
+   "why": "Omits condition that all family members consume the blend; 120 mg adequacy depends on it."
+  },
+  {
+   "id": "S3/10",
+   "why": "The 100 mg per 20 g ratio applies only to bean meal; the maize fortification level is not given in the quote or passage."
+  },
+  {
+   "id": "S4/2",
+   "why": "Presents WHO 1967's 0.4 mg/1000 kcal as the general recommendation; omits attribution and the NRC 1989 figure of 0.5 mg and 1.0 mg daily floor."
+  },
+  {
+   "id": "S4/6",
+   "why": "Omits that about 45% of thiamine is lost in washing and cooking, so cooked rice falls to 0.6 mg, which changes whether it covers requirements."
+  },
+  {
+   "id": "S4/8",
+   "why": "Omits the passage's caveat that preparation and cooking losses were not calculated, so 1.1 mg is a theoretical figure."
+  },
+  {
+   "id": "S4/9",
+   "why": "Overstates the source: two volumes usually leave no water, and the passage adds that cooking water should not be discarded in any case."
+  },
+  {
+   "id": "S5/16",
+   "why": "Omits that transfusion is restricted to Hb <30 g/l or heart failure where HIV/hepatitis testing is unavailable; this changes safety."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "The Management of nutrition in major emergencies",
+   "link": "https://iris.who.int/handle/10665/42085",
+   "found_through": "hand-picked",
+   "licence": "© World Health Organization 2000. All rights reserved. WHO welcomes requests for permission to reproduce or translate its publications in part or in full.",
+   "facts_kept": 13
+  },
+  {
+   "id": "S2",
+   "title": "Scurvy and its prevention and control in major emergencies  / prepared by Zita Weise Prinzo",
+   "link": "https://iris.who.int/handle/10665/66962",
+   "found_through": "hand-picked",
+   "licence": "WHO copyright notice: \"The document may, however, be freely reviewed, abstracted, quoted, reproduced or translated, in part or in whole, but not for sale or for use in conjunction with commercial purposes.\"",
+   "facts_kept": 15
+  },
+  {
+   "id": "S3",
+   "title": "Pellagra and its prevention and control in major emergencies",
+   "link": "https://iris.who.int/handle/10665/66704",
+   "found_through": "hand-picked",
+   "licence": "The document states it may be freely reviewed, abstracted, quoted, reproduced or translated, in part or in whole, but not for sale or for use in conjunction with commercial purposes.",
+   "facts_kept": 14
+  },
+  {
+   "id": "S4",
+   "title": "Thiamine deficiency and its prevention and control in major emergencies",
+   "link": "https://iris.who.int/handle/10665/66139",
+   "found_through": "hand-picked",
+   "licence": "WHO copyright notice: \"all rights are reserved by the Organization. The document may, however, be freely reviewed, abstracted, quoted, reproduced or translated, in part or in whole, but not for sale or for use in conjunction with commercial purposes.\"",
+   "facts_kept": 11
+  },
+  {
+   "id": "S5",
+   "title": "Management of severe malnutrition : a manual for physicians and other senior health workers",
+   "link": "https://iris.who.int/handle/10665/41999",
+   "found_through": "hand-picked",
+   "licence": "The World Health Organization welcomes requests for permission to reproduce or translate its publications, in part or in full. (Document is a WHO publication, 1999.)",
+   "facts_kept": 17
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "source": "S1",
+   "claim": "About 20% of daily energy should come from fats and oils (minimum 15%, maximum 30%).",
+   "quote": "Ideally about 20% (minimum 15%, maximum 30%) of daily energy requirements should be supplied in the form of fats and oils.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "General diet planning in emergency rations for a population",
+   "part": 1
+  },
+  {
+   "id": "F2",
+   "source": "S1",
+   "claim": "The example full rations supply about 45 g to 72 g of protein per person per day, which is 9% to 14% of energy.",
+   "quote": "Protein (g; % of energy) 58g; 11% 60g; 11% 72g; 14% 45g; 9% 519; 10%",
+   "context_quote": "Table 21 Examples of adequate full rations providing 2100kcal, per person per day for an emergency-affected population entirely reliant on food assistance; Approx. food value",
+   "kind": "data",
+   "limits": "Example full rations providing 2100 kcal per person per day; the 519 entry is printed as shown in the source",
+   "part": 1
+  },
+  {
+   "id": "F3",
+   "source": "S1",
+   "claim": "Iodized salt should be provided at about 5 g per person per day in the example full rations.",
+   "quote": "Sugar 15 _ 20 lodized salt 5 5 5",
+   "context_quote": "Table 21 Examples of adequate full rations providing 2100kcal, per person per day for an emergency-affected population entirely reliant on food assistance; Rations (g) Type 1 Type 2 Type 3 Type 4",
+   "kind": "data",
+   "limits": "Example full rations for an emergency-affected population entirely reliant on food assistance",
+   "part": 1
+  },
+  {
+   "id": "F4",
+   "source": "S1",
+   "claim": "The recommended mean daily vitamin C intake per person is 28 mg.",
+   "quote": "Vitamin C (ascorbic acid) 28mg lodine 150 uo",
+   "context_quote": "Table 1 Recommended mean daily per capita nutrient intakes for a typical population requiring emergency food aid in a developing country; Nutrient Recommended daily intake",
+   "kind": "data",
+   "limits": "Typical population requiring emergency food aid in a developing country; preventing scurvy",
+   "part": 3
+  },
+  {
+   "id": "F5",
+   "source": "S1",
+   "claim": "The recommended mean daily thiamine intake per person is 0.9 mg.",
+   "quote": "Vitamin D 3.8 ug Thiamine (vitamin B,) 0.9mg",
+   "context_quote": "Table 1 Recommended mean daily per capita nutrient intakes for a typical population requiring emergency food aid in a developing country; Nutrient Recommended daily intake",
+   "kind": "data",
+   "limits": "Typical population requiring emergency food aid in a developing country; prevention of beriberi",
+   "part": 3
+  },
+  {
+   "id": "F6",
+   "source": "S1",
+   "claim": "Where rations are given to people without ready access to fresh foods for more than a month, the rations must contain appropriate quantities of vitamin A, thiamine, riboflavin, vitamin C, iron, iodine and folic acid.",
+   "quote": "for more than a month, it is essential to ensure that they contain appropriate quantities of vitamin A, thiamine, riboflavin",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Populations relying on rations without access to other foods, including fresh foods",
+   "part": 3
+  },
+  {
+   "id": "F7",
+   "source": "S1",
+   "claim": "A population depending entirely on a limited range of food items for more than 2 months is at risk of deficiencies such as scurvy and pellagra.",
+   "quote": "A population that has to depend entirely on such a limited range of food items for more than 2 months runs the risk of developing nutritional deficiencies, especially scurvy",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Emergency food supplies of three or four basic items that do not normally include fresh foods",
+   "part": 3
+  },
+  {
+   "id": "F8",
+   "source": "S1",
+   "claim": "Pregnant women and breastfeeding women need extra calories and protein, and pregnant women need iron supplements.",
+   "quote": "Pregnant women and women who are breast-feeding need extra calories and protein, and pregnant women need iron supplements.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Nutritionally vulnerable groups in emergencies",
+   "part": 3
+  },
+  {
+   "id": "F9",
+   "source": "S1",
+   "claim": "Breast milk should be the sole food for infants during the first 4 to 6 months.",
+   "quote": "should be the sole food for the first 4-6 months",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Infants and young children; breast milk continues as part of the diet up to 2 years or beyond",
+   "part": 4
+  },
+  {
+   "id": "F10",
+   "source": "S1",
+   "claim": "For a malnourished infant under 6 months, the mother rather than the infant should be included in the feeding programme, because the infant should be exclusively breastfed.",
+   "quote": "For malnourished infants under 6 months, it is the mothers who should be included in the programme, not the infants (who should be exclusively breast-fed).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Selective feeding programmes; malnourished infants under 6 months",
+   "part": 4
+  },
+  {
+   "id": "F11",
+   "source": "S1",
+   "claim": "In the acute phase of severe malnutrition treatment, F-75 liquid formula should be given day and night every 2 to 3 hours at first, then every 4 hours as the child takes more.",
+   "quote": "In the acute phase, F-75 liquid formula should be given throughout the day and night, every 2-3 hours at first, then 4-hourly as the child starts to take more.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Acute phase treatment of severely malnourished children; breast-feeding should continue",
+   "part": 4
+  },
+  {
+   "id": "F12",
+   "source": "S1",
+   "claim": "During rehabilitation, F-100 formula can be increased by 10 ml at each feed, starting 2 days after F-75 is replaced.",
+   "quote": "After 2 days the quantities of F-100 formula can be increased (by 10ml at each feed)",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Rehabilitation phase of severely malnourished children, once appetite has returned",
+   "part": 4
+  },
+  {
+   "id": "F13",
+   "source": "S1",
+   "claim": "A child weighing 5.0 kg should receive 55 ml of F-75 per feed every 2 hours, 80 ml every 3 hours, or 110 ml every 4 hours, to reach 100 kcal per kg per day.",
+   "quote": "5.0 55 80 110 5.2 55 85 115",
+   "context_quote": "Table 25 Volumes of F-75 diet to give at each feed to achieve a daily intake of 100kcal,,/kg; Weight of child (kg) Volume of F-75 per feed (ml)*; Every 2 hours (12 feeds) Every 3 hours (8 feeds) Every 4 hours (6 feeds)",
+   "kind": "data",
+   "limits": "Acute phase feeding of severely malnourished children; table row for 5.0 kg child",
+   "part": 4
+  },
+  {
+   "id": "F14",
+   "source": "S2",
+   "claim": "A daily dose of 10 mg of vitamin C was reported to prevent scurvy for as long as 424 days and to cure scurvy once it had appeared.",
+   "quote": "It was also stated that a daily dose of 10 mg of vitamin C was sufficient to prevent scurvy for as long as 424 days and that the same dose was enough to cure scurvy once it had appeared.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Experimental scurvy studies on deficient diets; the document reports this as a statement, not a tested field protocol",
+   "part": 3
+  },
+  {
+   "id": "F15",
+   "source": "S2",
+   "claim": "The recommended intake of 30 mg of vitamin C per day for adults is covered by half an orange or 50 ml of citrus fruit juice.",
+   "quote": "The recommended intake of 30 mg of vitamin C per day would be covered by half an orange or 50 ml of citrus fruit juice;",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Adults and children over 13 (FAO/WHO allowance); depends on storage and cooking methods",
+   "part": 3
+  },
+  {
+   "id": "F16",
+   "source": "S2",
+   "claim": "Eating a large helping of 120 g of potatoes also covers the 30 mg daily vitamin C intake, depending on storage and cooking.",
+   "quote": "or by a large helping (120 g) of potatoes, depending, of course, on the storage and cooking methods used (WHO, 1974).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Adults; amount depends on storage and cooking methods",
+   "part": 3
+  },
+  {
+   "id": "F17",
+   "source": "S2",
+   "claim": "A single cooked serving of potatoes can provide 5–40 mg of vitamin C per day.",
+   "quote": "Even when cooked, a single serving can contribute 5–40 mg of vitamin C daily (Carpenter, 1986).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Potato servings in northern Europe diets; the range is as reported by the source",
+   "part": 3
+  },
+  {
+   "id": "F18",
+   "source": "S2",
+   "claim": "Newly harvested potatoes lose their vitamin C over storage, falling from about 30 mg/100 g to virtually nil after about 10–11 months.",
+   "quote": "Newly harvested potatoes have a vitamin C content of about 30 mg/100 g; this figure falls rapidly to about 8 mg/100 g after 8–9 months storage and to virtually nil after another 2 months",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Potatoes stored under domestic conditions",
+   "part": 3
+  },
+  {
+   "id": "F19",
+   "source": "S2",
+   "claim": "Green vegetables kept at room temperature lose practically all their vitamin C within a few days, so store them at 0 °C where possible to lose less.",
+   "quote": "Green vegetables stored at room temperature lose practically all their vitamin C after only a few days, though losses are lower when stored at 0oC.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Green vegetables; storage conditions",
+   "part": 3
+  },
+  {
+   "id": "F20",
+   "source": "S2",
+   "claim": "Vitamin C is most stable in water when the pH is between 3 and 5.5.",
+   "quote": "The pH of the water is also important, the vitamin being most stable when the pH is 3–5.5.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Vitamin C dissolved in water, such as in fortified water supplies",
+   "part": 3
+  },
+  {
+   "id": "F21",
+   "source": "S2",
+   "claim": "Populations relying entirely on a limited range of staples such as cereals, oil and pulses for more than two months risk developing scurvy.",
+   "quote": "Populations depending entirely on such a limited range of foods for more than two months run the risk of developing scurvy.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Emergency food rations with no fresh foods; refugee and displaced populations",
+   "part": 3
+  },
+  {
+   "id": "F22",
+   "source": "S2",
+   "claim": "Providing vitamin C supplements in tablet form at least weekly is one way to prevent scurvy in an emergency.",
+   "quote": "Providing vitamin C supplements in the form of tablets at least weekly.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Emergency feeding operations, especially the initial phase; daily dosing is ideal but hard to sustain",
+   "part": 3
+  },
+  {
+   "id": "F23",
+   "source": "S2",
+   "claim": "Early signs of mild vitamin C deficiency include lassitude, fatigue, anorexia, muscular weakness and increased susceptibility to infection.",
+   "quote": "The signs are lassitude, fatigue, anorexia, muscular weakness and increased susceptibility to infection.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Mild or marginal vitamin C deficiency in adults",
+   "part": 3
+  },
+  {
+   "id": "F24",
+   "source": "S2",
+   "claim": "Severe vitamin C deficiency causes scurvy about 2–3 months after eating a diet lacking vitamin C.",
+   "quote": "Severe vitamin C deficiency causes scurvy, a disease that manifests itself 2-3 months after consuming a diet lacking in vitamin C.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Diets with no vitamin C; onset timing in adults",
+   "part": 3
+  },
+  {
+   "id": "F25",
+   "source": "S2",
+   "claim": "For infants without specific data, an intake of 25 mg of vitamin C per day is recommended, based on breast milk content.",
+   "quote": "In the absence of specific information about the body pool and turnover rate for infants, an intake of 25 mg per day was recommended based on the vitamin C content of breast milk.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Infants; recommendation based on breast milk vitamin C content",
+   "part": 4
+  },
+  {
+   "id": "F26",
+   "source": "S2",
+   "claim": "Lactating women should get an extra 25 mg of vitamin C per day during the first 6 months after giving birth.",
+   "quote": "For lactating women, a daily increment of 25 mg was recommended during the first 6 months postpartum.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Breastfeeding women, first 6 months postpartum",
+   "part": 4
+  },
+  {
+   "id": "F27",
+   "source": "S2",
+   "claim": "Pregnant women should add 5 mg of vitamin C per day in the second trimester and 10 mg per day in the third trimester.",
+   "quote": "For pregnant women, daily 5 mg and 10 mg increments in the maternal RDA for vitamin C were recommended during the second and third trimesters of pregnancy",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Pregnant women, second and third trimesters",
+   "part": 4
+  },
+  {
+   "id": "F28",
+   "source": "S2",
+   "claim": "Adult women need about 30 mg of vitamin C per day, and adult men about 40 mg per day.",
+   "quote": "Because of variations in body size, and therefore body pools of vitamin C, the RDA for adult women was set at 30 mg/day.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Healthy adults; men's figure is a suggestion from Olson and Hodges (1987)",
+   "part": 3
+  },
+  {
+   "id": "F29",
+   "source": "S3",
+   "claim": "Adults of all ages should get 6.6 niacin equivalents per 1000 kcal per day, and not less than 13 niacin equivalents when intake is under 2000 kcal.",
+   "quote": "The niacin recommendation for adults of all ages is 6.6 niacin equivalents per 1000 kcal and not less than 13 niacin equivalents at caloric intakes of less than 2000 kcal",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Adults; niacin equivalents (1 mg niacin or 60 mg tryptophan); from WHO 1967 / US NRC 1989 as cited",
+   "part": 1
+  },
+  {
+   "id": "F30",
+   "source": "S3",
+   "claim": "A reference woman at 2300 kcal per day needs about 15.2 niacin equivalents per day.",
+   "quote": "21.1 niacin equivalents for the \"reference man\" (3200 kcal) and 15.2 niacin equivalents for the \"reference woman\" (2300 kcal)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Adult women, reference woman at 2300 kcal; reference man at 3200 kcal needs 21.1",
+   "part": 1
+  },
+  {
+   "id": "F31",
+   "source": "S3",
+   "claim": "Tryptophan converts to niacin at about 60 mg of tryptophan to 1 mg of nicotinic acid.",
+   "quote": "It has been shown that 60 mg of tryptophan can be converted by the human body into approximately 1 mg of nicotinic acid",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Human body conversion, as cited in the document",
+   "part": 1
+  },
+  {
+   "id": "F32",
+   "source": "S3",
+   "claim": "An average intake of 15 to 20 mg of niacin per person per day prevents pellagra in all age groups.",
+   "quote": "An average intake of 15–20 mg of niacin per person daily prevents pellagra for all age groups.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "All age groups; average daily intake per person",
+   "part": 3
+  },
+  {
+   "id": "F33",
+   "source": "S3",
+   "claim": "Niacin given as treatment for pellagra should be 300 mg of nicotinamide per day in divided doses, for 3 to 4 weeks.",
+   "quote": "The daily recommended dose is 300 mg of nicotinamide in divided doses, and treatment should continue for 3–4 weeks.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Treatment of clinical pellagra; nicotinamide form preferred over nicotinic acid",
+   "part": 3
+  },
+  {
+   "id": "F34",
+   "source": "S3",
+   "claim": "Give a vitamin B complex preparation or a yeast product alongside niacin treatment, because pellagra patients often lack other B vitamins.",
+   "quote": "It is also recommended to administer a vitamin B complex preparation or a yeast product since patients with pellagra very often have a deficiency of other B vitamin compounds.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Patients with pellagra",
+   "part": 3
+  },
+  {
+   "id": "F35",
+   "source": "S3",
+   "claim": "Niacin must be taken every day in food or supplements, because the body does not store it and mass one-off dosing is not practical.",
+   "quote": "Mass administration of niacin as a preventive measure is not practical as niacin, like all water-soluble vitamins, is not stored in the body and would only be effective if administered daily.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Preventive niacin for populations",
+   "part": 3
+  },
+  {
+   "id": "F36",
+   "source": "S3",
+   "claim": "Large doses of nicotinic acid can cause indigestion, nausea, vomiting and diarrhoea.",
+   "quote": "Gastrointestinal side effects may include indigestion, nausea, vomiting and diarrhoea.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Large doses of nicotinic acid (the document cites 1000 mg or more per day)",
+   "part": 3
+  },
+  {
+   "id": "F37",
+   "source": "S3",
+   "claim": "Pellagra skin rash appears on two or more sun-exposed areas of skin.",
+   "quote": "dermatitis (rash on two or more different areas of the skin exposed to sunlight)",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Clinical signs of pellagra, as seen in Malawi 1989/1990",
+   "part": 3
+  },
+  {
+   "id": "F38",
+   "source": "S3",
+   "claim": "Distributing fortified blended foods such as corn-soy blend in the general ration can completely eradicate pellagra.",
+   "quote": "Provision of fortified blended foods in the general ration, e.g. corn–soy blend (CSB), can completely eradicate pellagra.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Food-aid populations, e.g. the Nepal rice-eating camp outbreak",
+   "part": 3
+  },
+  {
+   "id": "F39",
+   "source": "S3",
+   "claim": "For infants up to 6 months, breastfeeding by a well-nourished mother supplies adequate niacin at 8 niacin equivalents per 1000 kcal.",
+   "quote": "For infants up to 6 months, it is accepted that breastfeeding by well-nourished mothers will supply adequate niacin equivalents to fulfil the needs of this age group, i.e. 8 niacin equivalents/1000 kcal (WHO, 1967).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Infants 0-6 months breastfed by well-nourished mothers",
+   "part": 4
+  },
+  {
+   "id": "F40",
+   "source": "S3",
+   "claim": "Children aged 6 months or older should get 6.6 niacin equivalents per 1000 kcal per day.",
+   "quote": "The recommended intake of 6.6 niacin equivalents per 1000 kcal daily is accepted for children of 6 months or older.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Children from 6 months of age",
+   "part": 4
+  },
+  {
+   "id": "F41",
+   "source": "S3",
+   "claim": "Pregnant women should add 2 niacin equivalents per day to cover the extra 300 kcal per day of energy needed.",
+   "quote": "An absolute increase of 2 niacin equivalents daily is recommended on the basis of an increased energy requirement of 300 kcal/day",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Pregnancy; increased energy requirement of 300 kcal/day",
+   "part": 4
+  },
+  {
+   "id": "F42",
+   "source": "S3",
+   "claim": "Lactating women may need an extra 5.0 niacin equivalents per day, according to the US National Research Council.",
+   "quote": "The United States National Research Council, however, recommend an additional 5.0 niacin equivalents daily for lactating women",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Lactating women; US National Research Council recommendation, not the WHO/FAO figure",
+   "part": 4
+  },
+  {
+   "id": "F43",
+   "source": "S4",
+   "claim": "An adult man eating 3200 kcal a day needs about 1.3 mg thiamine daily, and a woman eating 2300 kcal needs about 0.9 mg.",
+   "quote": "An adult man consuming 3200 kcal daily would therefore need a daily intake of 1.3 mg thiamine, whereas a woman consuming an average of 2300 kcal would require an intake of 0.9 mg thiamine daily.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Adults; WHO (1967) recommended intake of 0.4 mg per 1000 kcal",
+   "part": 1
+  },
+  {
+   "id": "F44",
+   "source": "S4",
+   "claim": "Infants need at least about 0.17 mg of thiamine per day from breast milk to protect against deficiency.",
+   "quote": "Studies of the thiamine content of human milk suggest that the minimum daily requirement to protect against deficiency is approximately 0.17 mg/day.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Breastfed infants; estimate based on about 750 ml of breast milk per day",
+   "part": 4
+  },
+  {
+   "id": "F45",
+   "source": "S4",
+   "claim": "Pulses contain about 0.40 to 0.80 mg of thiamine per 100 g.",
+   "quote": "Pulses contain about 0.40–0.80 mg thiamine/100 g.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Pulses as a food group; values per 100 g",
+   "part": 2
+  },
+  {
+   "id": "F46",
+   "source": "S4",
+   "claim": "Fresh potatoes contain about 0.10 mg of thiamine per 100 g.",
+   "quote": "Fresh potatoes contain 0.10 mg of thiamine/100 g but since their water content is about 80%",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Fresh potatoes, per 100 g fresh weight (about 80% water)",
+   "part": 2
+  },
+  {
+   "id": "F47",
+   "source": "S4",
+   "claim": "Cooked polished rice keeps only about 0.6 mg of thiamine per kilo, and about 0.38 mg if chlorinated water is used.",
+   "quote": "If the rice is cooked it would however only contain about 0.6 mg thiamine, and if chlorinated water is used, the thiamine content of the cooked rice would only be 0.38 mg.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Polished rice cooked from one kilo of raw rice",
+   "part": 2
+  },
+  {
+   "id": "F48",
+   "source": "S4",
+   "claim": "Wash rice as few times as possible, because washing with large amounts of water removes much of its thiamine.",
+   "quote": "Washing the rice grains with large quantities of water leaches out a large percentage of the thiamine present.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Polished rice before cooking",
+   "part": 3
+  },
+  {
+   "id": "F49",
+   "source": "S4",
+   "claim": "Delay drinking tea or other tannin-containing drinks until after a meal, because they reduce thiamine absorption.",
+   "quote": "delay the consumption of tea or other tannin-containing products after a meal",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "People eating thiamine-containing meals",
+   "part": 3
+  },
+  {
+   "id": "F50",
+   "source": "S4",
+   "claim": "Thiamine deficiency can develop within 8 weeks on an intake of 0.20 mg per 1000 kcal or less.",
+   "quote": "Foltz and others (1944) reported that thiamine deficiency occurred within 8 weeks in the majority of humans kept on an intake of 0.20 mg thiamine/1000 kcal or less",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Adults in a controlled study; intake below about 0.6 mg thiamine per day",
+   "part": 4
+  },
+  {
+   "id": "F51",
+   "source": "S4",
+   "claim": "In infants, infantile cardiac beriberi is easily confused with typhoid, malaria, pneumonia and septicaemia.",
+   "quote": "Easily confused with: typhoid, malaria, pneumonia and septicaemia",
+   "context_quote": "Summary of major symptoms of thiamine deficiency in infants: Infantile acute cardiac beriberi (peak prevalence in breastfed babies of 1-3 months of age)",
+   "kind": "hazard",
+   "limits": "Infants; infantile acute cardiac beriberi",
+   "part": 4
+  },
+  {
+   "id": "F52",
+   "source": "S4",
+   "claim": "Infants with oedema, cyanosis and breathlessness and signs of heart failure may die of thiamine deficiency, so treat them urgently.",
+   "quote": "oedema, cyanosis and breathlessness with signs of heart failure leading to death",
+   "context_quote": "Summary of major symptoms of thiamine deficiency in infants: Infantile acute cardiac beriberi",
+   "kind": "hazard",
+   "limits": "Infants; infantile acute cardiac beriberi",
+   "part": 4
+  },
+  {
+   "id": "F53",
+   "source": "S4",
+   "claim": "Thiamine is lost from rice when it is washed and when the cooking water is thrown away.",
+   "quote": "Thiamine is water soluble and heat-labile and most of the vitamin is lost when the rice is washed and when the cooking water is discarded.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Rice preparation; no numbers given",
+   "part": 3
+  },
+  {
+   "id": "F54",
+   "source": "S5",
+   "claim": "If a severely malnourished child is conscious or can be roused and is able to drink, give 50 ml of 10% glucose or sucrose, or F-75 diet by mouth, whichever is available most quickly.",
+   "quote": "If the patient is conscious or can be roused and is able to drink, give 50 ml of 10% glucose or sucrose, or give F-75 diet by mouth (see section 4.5), whichever is available most quickly.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Suspected hypoglycaemia in severely malnourished children, when the child is conscious or can be roused and can drink",
+   "part": 4
+  },
+  {
+   "id": "F55",
+   "source": "S5",
+   "claim": "To prevent hypoglycaemia, feed a severely malnourished child at least every 2 or 3 hours, day and night.",
+   "quote": "To prevent hypoglycaemia the child should be fed at least every 2 or 3 hours day and night (see section 4.5).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Severely malnourished children during initial treatment",
+   "part": 4
+  },
+  {
+   "id": "F56",
+   "source": "S5",
+   "claim": "If a child's rectal temperature is below 35.5 °C (95.9 °F), or underarm temperature is below 35.0 °C (95.0 °F), the child should be warmed.",
+   "quote": "If the rectal temperature is below 35.5 °C (95.9 °F) or the underarm temperature is below 35.0 °C (95.0 °F), the child should be warmed.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Severely malnourished children; infants under 12 months and children with marasmus, large areas of damaged skin or serious infections are most at risk",
+   "part": 3
+  },
+  {
+   "id": "F57",
+   "source": "S5",
+   "claim": "Do not use fluorescent lamps or hot-water bottles to warm a hypothermic malnourished child, because fluorescent lamps do nothing and hot-water bottles are dangerous.",
+   "quote": "Fluorescent lamps are of no use and hot-water bottles are dangerous.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Warming a severely malnourished child with hypothermia",
+   "part": 4
+  },
+  {
+   "id": "F58",
+   "source": "S5",
+   "claim": "Begin rehydration of a severely dehydrated malnourished child by giving 15 ml/kg IV over 1 hour, and monitor carefully for overhydration.",
+   "quote": "Give 15 ml/kg IV over 1 hour and monitor the child carefully for signs of overhydration.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Severely malnourished children with dehydration or septic shock, using a listed IV fluid",
+   "part": 4
+  },
+  {
+   "id": "F59",
+   "source": "S5",
+   "claim": "Give a severely malnourished child at least 80 kcal (336 kJ) per kg per day, but no more than 100 kcal (420 kJ) per kg per day, during the initial phase of treatment.",
+   "quote": "The child should be given at least 80 kcalth or 336 kJ/kg, but no more than 100 kcalth or 420 kJ/kg per day.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "F-75 diet during the initial phase of treatment in severely malnourished children",
+   "part": 1
+  },
+  {
+   "id": "F60",
+   "source": "S5",
+   "claim": "During the initial phase of treatment, keep the F-75 feed volume at 130 ml/kg per day while gradually spacing feeds out to 4-hourly, which is 6 feeds per day.",
+   "quote": "maintain the volume of F-75 feed at 130 ml/kg per day, but gradually decrease the frequency of feeding and increase the volume of each feed until you are giving the child feeds 4-hourly (6 feeds per day).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Initial phase of treatment with F-75 diet in severely malnourished children",
+   "part": 4
+  },
+  {
+   "id": "F61",
+   "source": "S5",
+   "claim": "For a 7.0 kg child fed F-75 every 2 hours, each feed should be 75 ml.",
+   "quote": "For example, if a child weighing 7.0 kg is given the F-75 diet every 2 hours, each feed should be 75 ml.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Worked example for F-75 feeding to reach 100 kcal/kg per day",
+   "part": 4
+  },
+  {
+   "id": "F62",
+   "source": "S5",
+   "claim": "Never feed a malnourished infant or child with a feeding bottle, because bottles are an important source of infection; use a cup and spoon, or a dropper or syringe for very weak children.",
+   "quote": "The child should be fed from a cup and spoon; feeding bottles should never be used, even for very young infants, as they are an important source of infection.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Feeding severely malnourished children in hospital, including very young infants",
+   "part": 4
+  },
+  {
+   "id": "F63",
+   "source": "S5",
+   "claim": "Remove the nasogastric tube when the child takes three-quarters of the day’s diet by mouth, or takes two consecutive feeds fully by mouth.",
+   "quote": "The NG tube should be removed when the child is taking three-quarters of the day’s diet orally, or takes two consecutive feeds fully by mouth.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Children fed by nasogastric tube during initial treatment",
+   "part": 4
+  },
+  {
+   "id": "F64",
+   "source": "S5",
+   "claim": "In rehabilitation, increase the amount of F-100 at each feed by 10 ml until the child refuses to finish the feed.",
+   "quote": "Transition to the rehabilitation phase involves increasing the amount of diet given at each feed by 10 ml (e.g. if the first feed is 60 ml, the second should be 70 ml, the third 80 ml, and so on) until the child refuses to finish the feed.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Rehabilitation phase feeding of children under 24 months with F-100",
+   "part": 4
+  },
+  {
+   "id": "F65",
+   "source": "S5",
+   "claim": "A child is ready for transfer to a nutrition rehabilitation centre only when gaining weight at more than 5 g/kg of body weight per day for 3 successive days, among other criteria.",
+   "quote": "Gaining weight: >5 g/kg of body weight per day for 3 successive days",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Criteria for transfer from hospital to a nutrition rehabilitation centre; one of several criteria that must all be met",
+   "part": 4
+  },
+  {
+   "id": "F66",
+   "source": "S5",
+   "claim": "Give adolescents and adults with severe malnutrition a single oral dose of 200 000 IU of vitamin A, except pregnant women.",
+   "quote": "except for pregnant women, a single dose of 200 000 IU of vitamin A orally (6).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Adolescents and adults with severe malnutrition; not pregnant women",
+   "part": 3
+  },
+  {
+   "id": "F67",
+   "source": "S5",
+   "claim": "Give all malnourished children 5 mg of folic acid orally on day 1, then 1 mg orally per day thereafter.",
+   "quote": "All malnourished children should receive 5 mg of folic acid orally on day 1 and then 1 mg orally per day thereafter.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Malnourished children during treatment",
+   "part": 3
+  },
+  {
+   "id": "F68",
+   "source": "S5",
+   "claim": "Do not use diuretics to reduce oedema in a malnourished child.",
+   "quote": "Diuretics should never be used to reduce oedema in malnourished children.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Severely malnourished children with oedema",
+   "part": 4
+  },
+  {
+   "id": "F69",
+   "source": "S5",
+   "claim": "Admit adults with a BMI below 16.0 or with oedematous malnutrition to hospital.",
+   "quote": "Adults with a BMI below 16.0 or with oedematous malnutrition should be admitted to hospital.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Adults (malnutrition classification by body mass index)",
+   "part": 1
+  },
+  {
+   "id": "F70",
+   "source": "S5",
+   "claim": "All diets for malnourished children should be fortified by adding the vitamin mix, since many are deficient in riboflavin, ascorbic acid, pyridoxine, thiamine and fat-soluble vitamins.",
+   "quote": "All diets should be fortified with these vitamins by adding the vitamin mix (see Appendix 4).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Malnourished children; vitamin mix as listed in Appendix 4",
+   "part": 3
+  }
+ ],
+ "parts": [
+  "Energy, protein and salt needs per person per day",
+  "Food energy per hectare of potatoes, maize, wheat, rice, beans",
+  "Preventing scurvy, goitre, pellagra, beriberi and vitamin A blindness",
+  "Feeding babies without formula, and starving people safely"
+ ]
+}

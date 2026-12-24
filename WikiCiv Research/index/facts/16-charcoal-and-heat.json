@@ -1,0 +1,947 @@
+{
+ "question": "How do we make charcoal and judge furnace heat?",
+ "quotes_not_found": 0,
+ "rejected_by_checker": [
+  {
+   "id": "S1/9",
+   "why": "Source's saltpetre bath is for the cyanide colouring method and becomes poisoned; claim omits this context and the poison warning."
+  },
+  {
+   "id": "S1/11",
+   "why": "Source's 'this bath' is the saltpetre-water solution, not a cyanide bath; the claim misidentifies it."
+  },
+  {
+   "id": "S1/14",
+   "why": "Quote describes older forges ('A few years ago'); the pressure fan on a mechanical down draft forge is not in the quote."
+  },
+  {
+   "id": "S2/5",
+   "why": "Adds a 'judge on clean metal' prescription absent from the source, and omits the source's actual remedy: a thermometer-checked oil bath."
+  },
+  {
+   "id": "S2/7",
+   "why": "Passage limits the 1,300 F dull-red hardening to certain low-expansion steels (gages, dies), not carbon tool steel generally."
+  },
+  {
+   "id": "S4/1",
+   "why": "Quote says only sandy loam is preferred; 'soft sand' is an unsupported added material."
+  },
+  {
+   "id": "S4/4",
+   "why": "Omits the warning that water may be needed to prevent ignition when the pit is opened."
+  },
+  {
+   "id": "S4/7",
+   "why": "Guyana attribution isn't in the passage, and the source table labels the 40-day average as 'man days'."
+  },
+  {
+   "id": "S4/9",
+   "why": "The number is garbled as '30%30%' in the scan, so the yield figure is doubtful."
+  },
+  {
+   "id": "S4/16",
+   "why": "Quote is a photo caption describing one example, not a build rule; omits the timbering alternative for loose soil."
+  },
+  {
+   "id": "S5/7",
+   "why": "Source says red heat must not be seen through the vents, not through the covering; the trigger location is changed."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Practical forging and art smithing",
+   "link": "https://www.gutenberg.org/ebooks/69488",
+   "found_through": "hand-picked",
+   "licence": "The text says: \"You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org.\" Original copyright: The Bruce Publishing Company, 1915.",
+   "facts_kept": 12
+  },
+  {
+   "id": "S2",
+   "title": "The Working of Steel",
+   "link": "https://www.gutenberg.org/ebooks/20282",
+   "found_through": "hand-picked",
+   "licence": "Project Gutenberg licence: \"You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org.\"",
+   "facts_kept": 13
+  },
+  {
+   "id": "S3",
+   "title": "FAO Simple technologies for charcoal making (Forestry Paper 41): Table of Contents",
+   "link": "https://www.fao.org/4/x5328e/x5328e00.htm",
+   "found_through": "web search",
+   "licence": "All rights reserved. No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form or by any means, electronic, mechanical, photocopying or otherwise, without the prior permission of the copyright owner. © FAO 1983",
+   "facts_kept": 0
+  },
+  {
+   "id": "S4",
+   "title": "FAO Simple technologies for charcoal making: Chapter 5 - Earth pits for charcoal making",
+   "link": "https://www.fao.org/4/x5328e/x5328e06.htm",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 11
+  },
+  {
+   "id": "S5",
+   "title": "FAO Simple technologies for charcoal making: Chapter 6 - Making charcoal in earth mounds",
+   "link": "https://www.fao.org/4/x5328e/x5328e07.htm",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 17
+  },
+  {
+   "id": "S6",
+   "title": "FAO Simple technologies for charcoal making: Chapter 8 - Metal kilns",
+   "link": "https://www.fao.org/4/x5328e/x5328e09.htm",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 16
+  },
+  {
+   "id": "S7",
+   "title": "FAO Industrial charcoal making (PDF)",
+   "link": "https://www.fao.org/3/x5555e/x5555e.pdf",
+   "found_through": "web search",
+   "licence": "All rights reserved. FAO 1985 copyright notice: no part may be reproduced, stored or transmitted without prior permission of the copyright owner.",
+   "facts_kept": 14
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "source": "S1",
+   "claim": "Temper lathe tools of 130 point carbon until they show a light straw colour, at about 430° F.",
+   "quote": "Light straw—430° F. Lathe tools—130 point carbon.",
+   "context_quote": "The following simple list of colors applies to the different tools and carbon to use:",
+   "kind": "data",
+   "limits": "Colour of hardened tool steel as it is tempered in the forge shop, for lathe tools of 130 point carbon",
+   "part": 4
+  },
+  {
+   "id": "F2",
+   "source": "S1",
+   "claim": "Temper taps and dies of 120 point carbon until they show a dark straw colour, at about 470° F.",
+   "quote": "Dark straw—470° F. Taps and dies—120 point carbon.",
+   "context_quote": "The following simple list of colors applies to the different tools and carbon to use:",
+   "kind": "data",
+   "limits": "Colour of hardened tool steel as it is tempered in the forge shop, for taps and dies of 120 point carbon",
+   "part": 4
+  },
+  {
+   "id": "F3",
+   "source": "S1",
+   "claim": "Temper chisels and blacksmiths' tools of 75 to 95 point carbon until they show a purple gray colour, at about 530° F.",
+   "quote": "Purple gray—530° F. Chisels and blacksmiths’ tools, 75 to 95 point carbon.",
+   "context_quote": "The following simple list of colors applies to the different tools and carbon to use:",
+   "kind": "data",
+   "limits": "Colour of hardened tool steel as it is tempered in the forge shop, for chisels and blacksmiths' tools of 75 to 95 point carbon",
+   "part": 4
+  },
+  {
+   "id": "F4",
+   "source": "S1",
+   "claim": "Heat tool steel to a hardening heat of about 1300 to 1400 degrees Fahrenheit, which is a cherry red, before quenching it.",
+   "quote": "The hardening heat is about 1300 to 1400 degrees Fahrenheit, or a cherry red.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Hardening of tool steel in the forge shop",
+   "part": 4
+  },
+  {
+   "id": "F5",
+   "source": "S1",
+   "claim": "Reheat hardened steel to about 400 degrees Fahrenheit to relieve the strain, or to about 600 degrees Fahrenheit for springs.",
+   "quote": "About 400 degrees Fahrenheit relieves the strain in a hardened piece of steel; 600 degrees leaves a trace of hardness and is about right for springs.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Tempering of hardened steel; 600 degrees applies to springs",
+   "part": 4
+  },
+  {
+   "id": "F6",
+   "source": "S1",
+   "claim": "Quench the hardened end of a chisel by dipping about 1½ inches of it into 16 gallons of salt and water held at 60° to 70° F, keeping it moving.",
+   "quote": "dipped about 1½ inches into 16 gallons of salt and water, heated from 60° to 70° F.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Hardening a flat cold chisel of tool steel, with the chisel held vertically",
+   "part": 4
+  },
+  {
+   "id": "F7",
+   "source": "S1",
+   "claim": "Pig iron melts at about 2100° F, steel at 2500° F, and wrought iron at 2800° F.",
+   "quote": "Pig iron melts at about 2100° F., steel at 2500° F., and wrought iron at 2800° F.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Melting points of pig iron, steel and wrought iron, as given in the puddling section",
+   "part": 4
+  },
+  {
+   "id": "F8",
+   "source": "S1",
+   "claim": "For case hardening, bring the sealed cast iron box of parts packed in ground bone to about 1700 degrees Fahrenheit and hold it there for several hours before letting it cool.",
+   "quote": "The box is then brought to a high heat of about 1700 degrees Fahrenheit. It is held at this heat for several hours and then let cool.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Case hardening of wrought iron or mild steel in a tight cast iron box surrounded with ground bone",
+   "part": 4
+  },
+  {
+   "id": "F9",
+   "source": "S1",
+   "claim": "Handle cyanide with care, because even its fumes are poisonous.",
+   "quote": "Care must be taken in handling cyanide as even the fumes are poisonous.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Case hardening with cyanide of potassium in an iron ladle or box",
+   "part": 3
+  },
+  {
+   "id": "F10",
+   "source": "S1",
+   "claim": "Make a crucible steel charge by melting small pieces of Norway or Swedish iron with charcoal in a graphite or clay crucible, then pour it into moulds.",
+   "quote": "The newer method is to melt small pieces of Norway or Swedish iron base with charcoal in a graphite or clay crucible.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Making crucible steel; the crucible is graphite or clay",
+   "part": 5
+  },
+  {
+   "id": "F11",
+   "source": "S1",
+   "claim": "Make a fire poker from 3/8-inch round stock, 26 inches long, with a loose eye on one end for a handle.",
+   "quote": "a poker made from ⅜-inch round stock, 26 inches long with a loose eye turned on one end for a handle",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Forge fire tools in a school forge shop",
+   "part": 5
+  },
+  {
+   "id": "F12",
+   "source": "S1",
+   "claim": "Keep a thick bed of coke under the piece being heated and regulate the blast so that the centre of the fire does not burn out at once.",
+   "quote": "Always have a thick bed of coke under the piece being heated and regulate the blast so as not to burn out the center of the fire at once.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Clean forge fire for heating iron",
+   "part": 5
+  },
+  {
+   "id": "F13",
+   "source": "S2",
+   "claim": "Judged by colour in full daylight, a tool showing full blue is at about 560 deg F, and very dark blue is at about 600 deg F.",
+   "quote": "540 | Full purple |\n 560 | Full blue |\n 600 | Very dark blue /",
+   "context_quote": "TABLE 26.--ANOTHER COLOR TABLE | Degrees Fahrenheit | High temperatures judged by color",
+   "kind": "data",
+   "limits": "Colour judged by eye in daylight on clean metal; the document warns that lighting and oil films change what is seen.",
+   "part": 4
+  },
+  {
+   "id": "F14",
+   "source": "S2",
+   "claim": "Red heat that is visible in the dark is at about 752 deg F.",
+   "quote": "752 | Red heat, visible in the dark",
+   "context_quote": "TABLE 26.--ANOTHER COLOR TABLE | Degrees Fahrenheit | High temperatures judged by color",
+   "kind": "data",
+   "limits": "Visual judgement of heat colour; approximate, depends on light.",
+   "part": 4
+  },
+  {
+   "id": "F15",
+   "source": "S2",
+   "claim": "Yellow-white heat is at about 2,372 deg F, and white welding heat is at about 2,552 deg F.",
+   "quote": "2,372 | Yellow-white\n 2,552 | White welding heat",
+   "context_quote": "TABLE 26.--ANOTHER COLOR TABLE | Degrees Fahrenheit | High temperatures judged by color",
+   "kind": "data",
+   "limits": "Visual judgement of high-temperature colour; approximate.",
+   "part": 4
+  },
+  {
+   "id": "F16",
+   "source": "S2",
+   "claim": "A blue temper colour corresponds to an average of about 572 deg F.",
+   "quote": "Blue | 575 | 585 | 560 | 580 | 560 | 572",
+   "context_quote": "TABLE 25.--COLORS, TEMPERATURES, DEGREES FAHRENHEIT | Average (final column; sources A to E also listed)",
+   "kind": "data",
+   "limits": "Tempering colours on carbon steel; the document notes the five sources vary.",
+   "part": 4
+  },
+  {
+   "id": "F17",
+   "source": "S2",
+   "claim": "For accurate tempering, draw the temper of tools in an oil bath held at the proper temperature, checked with an accurate high-temperature thermometer.",
+   "quote": "draw the temper of tools in an oil bath heated to the proper temperature as shown by an accurate high-temperature thermometer",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Tempering tools where colour judgement may be unreliable.",
+   "part": 4
+  },
+  {
+   "id": "F18",
+   "source": "S2",
+   "claim": "Each crucible is charged with about 40 lb. of best puddled iron for melting.",
+   "quote": "Each crucible contains about 40 lb. of best puddled iron,",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Crucible steel melting, with about 40 lb. of clean mill scrap in the same crucible.",
+   "part": 5
+  },
+  {
+   "id": "F19",
+   "source": "S2",
+   "claim": "The covered crucible is lowered into a melting hole surrounded by burning coke, and the metal becomes a quiet white hot liquid in about four hours.",
+   "quote": "entirely surrounded by burning coke. In about four hours the metal is converted into a quiet white hot liquid.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Crucible steel melting in a coke-fired melting hole.",
+   "part": 5
+  },
+  {
+   "id": "F20",
+   "source": "S2",
+   "claim": "Finished bars are packed with a little charcoal in large sealed pipes and annealed for two or three days.",
+   "quote": "Finished bars are packed with a little charcoal into large pipes, the ends sealed, and annealed for two or three days.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Finished high-speed steel bars after crucible melting.",
+   "part": 5
+  },
+  {
+   "id": "F21",
+   "source": "S2",
+   "claim": "Remove 1/16 to 1/4 in. of diameter from bars 1/2 to 4 in. across before hardening, to take off the decarburized surface.",
+   "quote": "It is necessary to remove from 1/16 to 1/4 in. of diameter on bars ranging from 1/2 to 4 in.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Bars of steel that will be hardened; the outer surface loses carbon during forging or heating.",
+   "part": 5
+  },
+  {
+   "id": "F22",
+   "source": "S2",
+   "claim": "A lead bath is good for heating steel between 620 and 1,150 deg F; above that there is much waste of lead.",
+   "quote": "Such a bath is good for temperatures between 620 and 1,150 deg.F.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Lead bath for heating tools.",
+   "part": 5
+  },
+  {
+   "id": "F23",
+   "source": "S2",
+   "claim": "Heat high-speed steel slowly to a cherry red of about 1,400 deg F, then raise it quickly to a full white heat of 2,200 to 2,250 deg F, until the tool starts to sweat at the cutting face.",
+   "quote": "to raise the temperature quickly to a full white heat, 2,200 to 2,250 deg.F., that is, until the tool starts to sweat at the cutting face",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Hardening high-speed steel cutting tools.",
+   "part": 5
+  },
+  {
+   "id": "F24",
+   "source": "S2",
+   "claim": "To remove hardening strains from high-speed steel tools, reheat them to 500 to 1,100 deg F and cool in oil or atmosphere.",
+   "quote": "To remove hardening strains reheat the tool to from 500 to 1,100 deg.F.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "High-speed steel tools after hardening.",
+   "part": 5
+  },
+  {
+   "id": "F25",
+   "source": "S2",
+   "claim": "Heat milling cutters and formed tools slowly and uniformly to a cherry red of 1,375 to 1,450 deg F for annealing, holding until heat fully penetrates.",
+   "quote": "The heating requires from 2 to 10 hr. depending upon the size of the piece.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Annealing milling cutters and formed tools packed in a pipe, box or muffle with at least 1 in. of powdered charcoal or ash packing; the exact heating time is 2 to 10 hr.",
+   "part": 5
+  },
+  {
+   "id": "F26",
+   "source": "S4",
+   "claim": "Load the pit with logs of 2.4 m or less, and first lay about five crosswise logs along the pit floor with four full-length logs on top as a crib that lets hot gas pass under the charge.",
+   "quote": "First, about five logs, cut to the width of the pit, are laid evenly spaced along the length; then four logs each equal to the length of the pit are evenly spaced on top of the first layer.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Large earth pit loading, logs no longer than 2.4 m",
+   "part": 1
+  },
+  {
+   "id": "F27",
+   "source": "S4",
+   "claim": "Fill the gaps between logs with branches and small wood to improve volumetric efficiency during loading.",
+   "quote": "Care must be taken, during loading, to fill as many gaps between logs as possible with branches and small wood to improve volumetric efficiency.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Large earth pit loading",
+   "part": 1
+  },
+  {
+   "id": "F28",
+   "source": "S4",
+   "claim": "A typical small pit may measure 3 m long by 1.2 m wide and 1.2 m deep, charged with wood about one metre long.",
+   "quote": "A typical small pit may measure 3 m long by 1.2 m wide and 1.2 m deep. The length of wood charged measures about one metre",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Small earth pit dimensions",
+   "part": 1
+  },
+  {
+   "id": "F29",
+   "source": "S4",
+   "claim": "Carbonisation starts once the wood reaches about 280°C, and the carbonisation stage takes 20 to 30 days, during which the wood shrinks to 50-70% of its original volume.",
+   "quote": "heat up the rest of the wood to the carbonization point, about 280°C",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Large earth pit burn",
+   "part": 2
+  },
+  {
+   "id": "F30",
+   "source": "S4",
+   "claim": "Use a fuelwood to charcoal ratio of about 4.5 to 1, which yields about 6 t of charcoal per burn from a pit charge of 27-28 t of heavy wood.",
+   "quote": "With a ratio of fuelwood: charcoal of 4.5 to 1, it is possible to obtain 6t per burn with an 82 day cycle.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Large pit, Guyana commercial data, heavy wood at 1,000-1,100 kg/m³",
+   "part": 2
+  },
+  {
+   "id": "F31",
+   "source": "S4",
+   "claim": "Watch for fatal burns: keep people and animals off the pit during the burn, because it is dangerous to walk on the sinking earth cover.",
+   "quote": "There is danger of fatal burning to any person or animal falling or walking on the pit and care must be taken to avoid this.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Large earth pit during carbonisation",
+   "part": 3
+  },
+  {
+   "id": "F32",
+   "source": "S4",
+   "claim": "Close any cracks or holes that form in the earth cover during the burn, because they let air in.",
+   "quote": "any cracks or holes which form must be closed to prevent air leakage.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Large earth pit during carbonisation",
+   "part": 3
+  },
+  {
+   "id": "F33",
+   "source": "S4",
+   "claim": "Water may be needed to prevent ignition when unloading a miniature pit.",
+   "quote": "Water may be needed to prevent ignition when the pit is unloaded.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Miniature pits at unloading",
+   "part": 3
+  },
+  {
+   "id": "F34",
+   "source": "S4",
+   "claim": "Let the pit cool completely before opening it, since cooling can take about 40 days depending on weather.",
+   "quote": "which can take 40 days approximately, depending on the weather",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Large earth pit after burn is sealed",
+   "part": 3
+  },
+  {
+   "id": "F35",
+   "source": "S4",
+   "claim": "Judge the end of the burn by waiting until the earth covering has sunk from one end to the other, then seal the openings.",
+   "quote": "When the covering of the pit has sunk from one end to the other, the burn is considered complete and openings are sealed",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Large earth pit burn completion",
+   "part": 4
+  },
+  {
+   "id": "F36",
+   "source": "S4",
+   "claim": "Expect the pit to produce a sealed-in charcoal yield of 6.0 t average per pit, with a total of about 31 man-days per pit.",
+   "quote": "The average production of the pit is 6.0t.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Guyana commercial large pit data",
+   "part": 2
+  },
+  {
+   "id": "F37",
+   "source": "S5",
+   "claim": "A typical village earth mound is about four metres in diameter at the base and about 1 to 1.5 m high.",
+   "quote": "The typical village type charcoal burning mound is about four metres in diameter at the base and about 1 to 1.5 m high",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Typical village-type earth mound (not the Casamance or Swedish kilns)",
+   "part": 1
+  },
+  {
+   "id": "F38",
+   "source": "S5",
+   "claim": "Make six to ten air inlets at the base of the mound and a smoke opening at the top about 20 cm in diameter.",
+   "quote": "About six to ten air inlets are made at the base and an opening at the top about 20 cm in diameter allows exit of smoke during burning.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Typical village-type earth mound",
+   "part": 1
+  },
+  {
+   "id": "F39",
+   "source": "S5",
+   "claim": "Lay a grid of crossed small logs about 10 cm in diameter radially on the ground to form a circle about 4 metres across as the base platform.",
+   "quote": "A grid of crossed small logs about 10 cm diameter is first laid on the ground radially to form a circle about 4 metres in diameter.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Typical village-type earth mound on a cleared, levelled, compacted, well-drained site",
+   "part": 1
+  },
+  {
+   "id": "F40",
+   "source": "S5",
+   "claim": "Stand the longer pieces of fuelwood, up to 2 metres long, vertically leaning against the centre pole.",
+   "quote": "The longer pieces of fuelwood (up to 2 metres long) are stacked vertically leaning against the centre pole.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Typical village-type earth mound with a centre pole",
+   "part": 1
+  },
+  {
+   "id": "F41",
+   "source": "S5",
+   "claim": "Cover the wood pile with earth about 10-20 cm thick, after first spreading straw or leaves over it.",
+   "quote": "The thickness of the covering will vary depending on the smoothness of the wood pile, but around 10-20 cm is typical.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Typical village-type earth mound; covering over straw, leaves or grass",
+   "part": 1
+  },
+  {
+   "id": "F42",
+   "source": "S5",
+   "claim": "If needed, let the earth covering dry out for about one day before lighting the pile.",
+   "quote": "If necessary, the earth covering is allowed to dry out about one day and then firing can be started.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Typical village-type earth mound",
+   "part": 1
+  },
+  {
+   "id": "F43",
+   "source": "S5",
+   "claim": "Keep about 100 litres of water available to extinguish any fires before opening the kiln.",
+   "quote": "About 100 litres of water must be available to extinguish any fires.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Earth kiln, when opening it after cooling",
+   "part": 3
+  },
+  {
+   "id": "F44",
+   "source": "S5",
+   "claim": "Leave a small earth mound to cool for about two or three days before opening it.",
+   "quote": "The mound will cool in about two or three days, if small.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Small earth mound, after burning is complete and all openings sealed",
+   "part": 1
+  },
+  {
+   "id": "F45",
+   "source": "S5",
+   "claim": "Good practice gives 1 ton of charcoal from 4 tons of air-dry fuelwood; 1 ton from 6 tons is more common.",
+   "quote": "Yields of 1 ton of charcoal from 4 tons of air dry fuelwood represent good practice.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Village earth mound with air-dry fuelwood and a tight mound",
+   "part": 2
+  },
+  {
+   "id": "F46",
+   "source": "S5",
+   "claim": "One stere of fuelwood yields 120 kg of charcoal.",
+   "quote": "1 stere of fuelwood yields 120 kg charcoal.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Casamance earth mound in Senegal (from the cost table)",
+   "part": 2
+  },
+  {
+   "id": "F47",
+   "source": "S5",
+   "claim": "Once the fire has started, close the central hole after about 15 to 20 minutes.",
+   "quote": "When the fire has started (15 to 20 minutes) the central hole should be closed.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Casamance kiln, lit through the central hole",
+   "part": 1
+  },
+  {
+   "id": "F48",
+   "source": "S5",
+   "claim": "Open ventilation holes every 3 to 4 metres around the base of the mound, and never make one near the chimney.",
+   "quote": "Ventilation holes should be opened every 3 to 4 metres around the base of the mound. A hole should never be made near the chimney",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Casamance kiln during carbonization",
+   "part": 1
+  },
+  {
+   "id": "F49",
+   "source": "S5",
+   "claim": "Carbonization begins its exothermic stage at 270°C and is complete at 500 to 700°C.",
+   "quote": "Exothermic stage which begins at 270°C, reaching 500 to 700°C when carbonization is complete.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Casamance kiln carbonization stages",
+   "part": 4
+  },
+  {
+   "id": "F50",
+   "source": "S5",
+   "claim": "Judge the burn by smoke: dense white smoke at first, then bluish, then practically clear over a few days.",
+   "quote": "Dense white smoke issues from the top indicating that the fire has taken hold. Over a few days the smoke turns bluish and finally becomes practically clear.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Village-type earth mound during burning",
+   "part": 4
+  },
+  {
+   "id": "F51",
+   "source": "S5",
+   "claim": "Carbonization is finished when the smoke starts to diminish and turns blue, and then the chimney is removed and the mound sealed.",
+   "quote": "Carbonization is at an end when the smoke starts to diminish and turns blue.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Casamance kiln",
+   "part": 4
+  },
+  {
+   "id": "F52",
+   "source": "S5",
+   "claim": "Cover freshly made charcoal from the mound with sand to prevent it igniting.",
+   "quote": "The fresh charcoal from the mound should be covered with sand to prevent ignition.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Freshly unloaded charcoal from a Casamance mound",
+   "part": 3
+  },
+  {
+   "id": "F53",
+   "source": "S5",
+   "claim": "Keep the Casamance chimney hot, at about 100°C, so the draught stays steady and gases circulate properly.",
+   "quote": "Keeping the chimney hot, i.e. about 100°C, ensures a steady draught which permits proper circulation of the gases in the kiln with good carbonization.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Casamance kiln chimney, especially in cold weather",
+   "part": 4
+  },
+  {
+   "id": "F54",
+   "source": "S6",
+   "claim": "Choose a well-drained, roughly levelled site about 3 metres in diameter close to the wood supply.",
+   "quote": "A well drained and roughly levelled area, approximately 3 metres in diameter, should be chosen in close proximity to the wood supply.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Site for a transportable metal kiln",
+   "part": 1
+  },
+  {
+   "id": "F55",
+   "source": "S6",
+   "claim": "Cut wood to lengths of 450-600 mm and diameters up to 200 mm, which is the most suitable size.",
+   "quote": "The size of wood most suitable is between 450-600 mm long and up to 200 mm in diameter.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Wood charge for a transportable metal kiln (TPI design)",
+   "part": 1
+  },
+  {
+   "id": "F56",
+   "source": "S6",
+   "claim": "Fell, cut and stack the wood at least three weeks before kilning to get the maximum charcoal yield.",
+   "quote": "The wood should be felled, cut up and stacked at least three weeks before kilning, if the maximum yield of charcoal is to be obtained.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Raw wood before kilning",
+   "part": 1
+  },
+  {
+   "id": "F57",
+   "source": "S6",
+   "claim": "About 7 stacked cubic metres of wood are needed to fill one kiln.",
+   "quote": "Approximately 7 stacked cubic metres of wood are required to fill the kiln.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "TPI metal kiln",
+   "part": 1
+  },
+  {
+   "id": "F58",
+   "source": "S6",
+   "claim": "Two experienced men can load one kiln in about two hours.",
+   "quote": "Two experienced men can load the kiln in about two hours.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "TPI metal kiln, 2-3 man operation",
+   "part": 1
+  },
+  {
+   "id": "F59",
+   "source": "S6",
+   "claim": "Let the kiln burn freely for about 30 minutes after lighting, until the bottom section at each lighting point is too hot to stand close to.",
+   "quote": "The kiln is allowed to burn freely for about 30 minutes until the bottom section at each lighting point becomes so hot that it is unpleasant to stand close to the kiln",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "TPI metal kiln lighting stage, with steam ports open",
+   "part": 1
+  },
+  {
+   "id": "F60",
+   "source": "S6",
+   "claim": "Once the reverse draught is set, each chimney should show a column of thick white smoke 15-30 minutes later.",
+   "quote": "Each chimney should emit a column of thick white smoke 15-30 minutes after promoting the reverse draught.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "TPI metal kiln during the reverse draught stage",
+   "part": 4
+  },
+  {
+   "id": "F61",
+   "source": "S6",
+   "claim": "Move the smoke stacks to the adjacent air channels about 8-10 hours after lighting to even out the burn.",
+   "quote": "Some time during the carbonization period (usually 8-10 hours after lighting) the smoke stacks should be moved on to the adjacent air channels",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "TPI metal kiln during carbonization",
+   "part": 1
+  },
+  {
+   "id": "F62",
+   "source": "S6",
+   "claim": "Charring is complete when the smoke from all chimneys turns bluish and almost transparent, usually 16 to 24 hours after lighting.",
+   "quote": "Charring is complete when the colour of the smoke from all chimneys takes on a bluish sings and becomes almost transparent. This normally occurs about 16 to 24 hours after lighting.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "TPI metal kiln; smoke colour judged at each chimney",
+   "part": 4
+  },
+  {
+   "id": "F63",
+   "source": "S6",
+   "claim": "Before sealing the kiln for cooling, check that the whole kiln surface is about 150-200 C: a water spot applied to the wall should evaporate at once with a spitting noise.",
+   "quote": "At this stage the whole surface of the kiln should be very hot (150-200 C) so that a spot of water applied to the wall of the kiln will evaporate immediately with a spitting noise.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "TPI metal kiln, at the end of charring",
+   "part": 4
+  },
+  {
+   "id": "F64",
+   "source": "S6",
+   "claim": "Let the sealed kiln cool for 16 to 24 hours before opening and unloading it.",
+   "quote": "The kiln is allowed to cool for between 16 and 24 hours before opening and unloading.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "TPI metal kiln after sealing",
+   "part": 3
+  },
+  {
+   "id": "F65",
+   "source": "S6",
+   "claim": "Do not open the kiln until the contents are cold and the outside is cool to the touch; if the contents are still hot after 24 hours, the seal has failed and must be fixed.",
+   "quote": "If the contents of the kiln are still hot after a cooling period of 24 hours, then complete sealing from the outside air has not been effected and efforts must be made to achieve this.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "TPI metal kiln at unloading; avoids fire in stored charcoal",
+   "part": 3
+  },
+  {
+   "id": "F66",
+   "source": "S6",
+   "claim": "Remove the charcoal immediately once the kiln seal is broken, even if it looks completely cold, to avoid localised fires.",
+   "quote": "The charcoal must be removed immediately the seal on the kiln is broken even when the contents appear to be completely cold.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Unloading a TPI metal kiln",
+   "part": 3
+  },
+  {
+   "id": "F67",
+   "source": "S6",
+   "claim": "Keep a bucket of water or a quantity of sand or soil on hand while unloading to quench any small fires.",
+   "quote": "A bucket of water or a quantity of sand or soil should be on hand while unloading the kiln in order to quench any small fires.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Unloading a TPI metal kiln",
+   "part": 3
+  },
+  {
+   "id": "F68",
+   "source": "S6",
+   "claim": "Training programmes by TPI reached an average charcoal yield of 26% on a dry basis, including fines.",
+   "quote": "Training programmes by TPI in seven countries gave an average charcoal yield including fines, of 26% on a dry basis.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "TPI metal kilns across seven countries; dry-weight basis",
+   "part": 2
+  },
+  {
+   "id": "F69",
+   "source": "S6",
+   "claim": "An experienced operator can cycle ten oil drum kilns twice a day, giving up to 30 kg of charcoal from each drum.",
+   "quote": "An experienced operator can cycle ten drums twice each day to produce a total output of up to 30 kg of charcoal from each drum.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Oil drum kilns of 45 gallons, one operator",
+   "part": 2
+  },
+  {
+   "id": "F70",
+   "source": "S7",
+   "claim": "A brick kiln gives about one ton of charcoal from 4.5 tons of well dried wood at best.",
+   "quote": "by brick kilns is about one ton from 4.5 tons of well dried wood.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "brick kilns; wood must be well dried",
+   "part": 2
+  },
+  {
+   "id": "F71",
+   "source": "S7",
+   "claim": "Brick kilns can take wood sections about 0.5 metre in diameter.",
+   "quote": "about 0.5 metre in diameter as can the brick kiln.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "brick kiln; portable steel kilns cannot handle sections this large",
+   "part": 1
+  },
+  {
+   "id": "F72",
+   "source": "S7",
+   "claim": "One cubic metre of solid wood is about 750 kg of fuelwood at 40% moisture.",
+   "quote": "1 m3 solid  =  750 kg. fuelwood with 40% moisture",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "fuelwood measured as 1 m3 solid",
+   "part": 2
+  },
+  {
+   "id": "F73",
+   "source": "S7",
+   "claim": "Commercial charcoal has a bulk density of 250 to 300 kg per cubic metre.",
+   "quote": "Bulk density of commercial charcoal= 250 to 300 kilograms",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "commercial charcoal; per cubic metre",
+   "part": 2
+  },
+  {
+   "id": "F74",
+   "source": "S7",
+   "claim": "Keep the moisture content of wood entering the retort to around 30% or less.",
+   "quote": "the retort to around 30% or less.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "retort systems (SIFIC/CISR-Lambiotte type); above this the gas is hard to burn",
+   "part": 2
+  },
+  {
+   "id": "F75",
+   "source": "S7",
+   "claim": "Good quality lump charcoal typically has an ash content of about 3%.",
+   "quote": "Good quality Lump charcoal typically has an ash content of about 3%.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "good quality lump charcoal",
+   "part": 2
+  },
+  {
+   "id": "F76",
+   "source": "S7",
+   "claim": "Measure volatile matter by heating a dry charcoal sample at 900 °C to constant weight, away from air.",
+   "quote": "sample of dry charcoal at 900°c to constant weight.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "dry charcoal sample; weighed before heating",
+   "part": 2
+  },
+  {
+   "id": "F77",
+   "source": "S7",
+   "claim": "Stored charcoal can be considered safe for a specially designed warehouse if there is no heat or active fire after 25 hours.",
+   "quote": "If there is no evidence of heat or active fire after 25 hours, the charcoal can be considered safe for storing in a specially",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "charcoal stored in an open shed rather than under a tarpaulin, as described in the document",
+   "part": 3
+  },
+  {
+   "id": "F78",
+   "source": "S7",
+   "claim": "Carbon monoxide can be present in retorts and storage bins that have just been cooled down.",
+   "quote": "Poisonous gas (carbon monoxide) is present in retorts and storage bins",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "retorts and bins just cooled, or off-gas system just shut off",
+   "part": 3
+  },
+  {
+   "id": "F79",
+   "source": "S7",
+   "claim": "Ensure good ventilation before workmen or maintenance crews enter bins or retorts.",
+   "quote": "However, the best prevention is to ensure good ventilation before",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "before entering bins or retorts; working environment",
+   "part": 3
+  },
+  {
+   "id": "F80",
+   "source": "S7",
+   "claim": "Keep a hose with a nozzle ready for immediate use at assigned points of the plant.",
+   "quote": "a nozzle should be kept ready for immediate use at assigned points of the",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "charcoal plant fire protection",
+   "part": 3
+  },
+  {
+   "id": "F81",
+   "source": "S7",
+   "claim": "At 400 °C the transformation of wood to charcoal is practically complete.",
+   "quote": "At 400°c the transformation of the wood to charcoal is practically",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "wood carbonisation; charcoal still holds about 30% tar at this point",
+   "part": 4
+  },
+  {
+   "id": "F82",
+   "source": "S7",
+   "claim": "Raise the charcoal to about 500 °C to drive off tar and complete carbonisation.",
+   "quote": "raise its temperature to about 500 C, thus completing the carbonisation stage.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "soft burned charcoal needing further heating",
+   "part": 4
+  },
+  {
+   "id": "F83",
+   "source": "S7",
+   "claim": "Raise oven-dry wood to 270 °C to start spontaneous pyrolysis, which releases heat.",
+   "quote": "Raising the temperature of the oven dry wood to 270 C to start spon-",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "oven-dry wood; carbonisation process",
+   "part": 4
+  }
+ ],
+ "parts": [
+  "Building and firing an earth mound, pit or drum kiln",
+  "How much charcoal a load of wood gives",
+  "Dangers: carbon monoxide, fire in stored charcoal",
+  "Judging heat by colour, and melting points to compare with",
+  "Simple furnace, crucible and bellows"
+ ]
+}

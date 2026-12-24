@@ -1,0 +1,732 @@
+{
+ "question": "How are lime and simple cement made, used and tested?",
+ "quotes_not_found": 0,
+ "rejected_by_checker": [
+  {
+   "id": "S1/2",
+   "why": "Passage allows burning a little higher for very pure stone; 'avoid burning above this point' omits that condition and contradicts it."
+  },
+  {
+   "id": "S1/7",
+   "why": "Immediate use is acceptable only if hydrated lime is added to water; the claim omits this condition."
+  },
+  {
+   "id": "S2/3",
+   "why": "Source describes one plant's practice with specific coal and draft; claim turns it into general advice and drops that context."
+  },
+  {
+   "id": "S2/4",
+   "why": "Omits that colour judgement is only a fallback when gas analysis is impracticable; gas analysis is preferred."
+  },
+  {
+   "id": "S2/7",
+   "why": "Source hedges that silica may form dicalcium silicate and specifies slow cooling; claim omits both conditions."
+  },
+  {
+   "id": "S3/9",
+   "why": "Premature hardening is attributed to hydraulic reaction in clay-bearing hydraulic lime, not all lime slaking."
+  },
+  {
+   "id": "S6/2",
+   "why": "Quote concerns complete combustion of the wood fuel, not burning limestone; the claim misstates the material."
+  },
+  {
+   "id": "S6/5",
+   "why": "Quote's 'such schemes' means volatile-utilization schemes only; the claim generalizes to any efficiency scheme."
+  },
+  {
+   "id": "S7/2",
+   "why": "Source tested pure Portland constituent compounds (C3S, C2S, C3A), not cement generally; the claim generalizes the material."
+  },
+  {
+   "id": "S7/3",
+   "why": "Omits the passage's warning that at this magnesia level cements hydrate with large volume increase, a soundness risk."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Lime: Its Properties and Uses (Bureau of Standards Circular 30)",
+   "link": "https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular30.pdf",
+   "found_through": "hand-picked",
+   "licence": "not stated",
+   "facts_kept": 12
+  },
+  {
+   "id": "S2",
+   "title": "NBS Circular 337: Manufacture of lime",
+   "link": "https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular337.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 13
+  },
+  {
+   "id": "S3",
+   "title": "FAO: Chapter 3 Building materials: Burnt-clay bricks, binders (lime burning at about 900-1,100 °C, quicklime handling hazards)",
+   "link": "https://www.fao.org/4/s1250e/s1250e07.htm",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 15
+  },
+  {
+   "id": "S4",
+   "title": "FAO wood-energy training: lime burning (small kilns, hillside construction, wall repair after firing)",
+   "link": "https://www.fao.org/4/ab780e/AB780E04.htm",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 16
+  },
+  {
+   "id": "S5",
+   "title": "Research and dissemination of fuel efficient lime burning technology (small-scale vertical shaft kilns, OSTI)",
+   "link": "https://www.osti.gov/etdeweb/biblio/20715854",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 2
+  },
+  {
+   "id": "S6",
+   "title": "Brick and lime kilns in Ecuador: woodfuel use in small-scale industry (OSTI)",
+   "link": "https://www.osti.gov/etdeweb/biblio/10188271",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 3
+  },
+  {
+   "id": "S7",
+   "title": "NBS Circular 24 (6th ed.): Publications of the Bureau of Standards (lists Lime: its properties and uses; text not confirmed in results)",
+   "link": "https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular24e6.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 1
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "source": "S1",
+   "claim": "Under ordinary conditions, calcium carbonate breaks up (gives off carbon dioxide) at 910 °C (1670 °F) when burning limestone.",
+   "quote": "will break up at 910° C (1670° F).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Ordinary burning conditions; temperatures in degrees Celsius with Fahrenheit in brackets",
+   "part": 1
+  },
+  {
+   "id": "F2",
+   "source": "S1",
+   "claim": "Introducing steam into the kiln may lower the minimum temperature for decomposing calcium carbonate from 910 °C to 790 °C.",
+   "quote": "may be decreased from 910° C to 790° C",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Only when steam is introduced into the kiln gases (the document describes this for wood-fired kilns)",
+   "part": 1
+  },
+  {
+   "id": "F3",
+   "source": "S1",
+   "claim": "Of the three kiln types, the patent kiln (with external fire boxes, so only combustion gases touch the stone) is much the best for producing lime.",
+   "quote": "Of the three, the patent kiln is much the best for the production of lime,",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Comparison of pot, patent and rotary kilns for lime; the reason given is that fuel ash would contaminate lime in direct contact. The rotary kiln remains suitable when gas-fired.",
+   "part": 1
+  },
+  {
+   "id": "F4",
+   "source": "S1",
+   "claim": "When slaking a high-calcium lime, watch it and stir it continually so every particle stays in contact with plenty of water and the lime does not burn.",
+   "quote": "to watch it and stir it continually. If every particle of lime",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "High-calcium lime only; dolomitic lime slakes slowly and does not burn",
+   "part": 2
+  },
+  {
+   "id": "F5",
+   "source": "S1",
+   "claim": "To ensure complete slaking, age dolomitic lime under water for 24 hours to 1 month before using it.",
+   "quote": "under water for from 24 hours to 1 month before using.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Dolomitic lime only; the danger is incomplete slaking, which later expands and harms construction",
+   "part": 2
+  },
+  {
+   "id": "F6",
+   "source": "S1",
+   "claim": "Hydrated lime is sold in paper sacks of 40 pounds each.",
+   "quote": "Hydrated lime is put on the market in paper sacks of 40 pounds each and",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Commercial hydrated lime in the United States around 1911; burlap sacks of 100 pounds are also mentioned",
+   "part": 2
+  },
+  {
+   "id": "F7",
+   "source": "S1",
+   "claim": "When sand is added to high-calcium lime paste at a ratio of 3:1 by volume, the mortar has about the strength of neat lime.",
+   "quote": "the sand is increased to the ratio 3:1, the mortar has about the strength",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "High-calcium limes only; ratios are by volume of sand to lime paste; beyond 3:1 the mortar weakens",
+   "part": 4
+  },
+  {
+   "id": "F8",
+   "source": "S1",
+   "claim": "For a standard lime-sand strength test mortar, use one part lime to three parts sand by weight.",
+   "quote": "(one part lime to three of sand by weight)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Lime-sand mortar test in the Bureau's comparison; the document's test method uses a 3 to 1 sand ratio by weight of dry lime",
+   "part": 4
+  },
+  {
+   "id": "F9",
+   "source": "S1",
+   "claim": "When testing lime mortar for crushing strength, store the specimens in air and break them when 3 months old.",
+   "quote": "All specimens should be stored in air and broken when 3 months old.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Proposed tentative test method; crushing and tensile tests use standard lime paste and standard sand",
+   "part": 4
+  },
+  {
+   "id": "F10",
+   "source": "S1",
+   "claim": "For a hardness test, set the standard lime paste for one week or longer, then expose it to a sand blast and note the rate at which it wears off.",
+   "quote": "set one week or longer, to the action of a sand blast",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Proposed tentative test for standard lime paste",
+   "part": 4
+  },
+  {
+   "id": "F11",
+   "source": "S1",
+   "claim": "For a sand-carrying capacity test, vary the sand from 0 to 5 times the weight of the lime.",
+   "quote": "the proportion of sand varies from o to 5",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Tentative method; 'o' in the source is OCR for zero; specimens with no sand are measured at 3 months to check constancy of volume",
+   "part": 4
+  },
+  {
+   "id": "F12",
+   "source": "S1",
+   "claim": "Up to 15 per cent hydrated lime substituted for Portland cement does not materially affect mortar strength, even when stored under water.",
+   "quote": "hydrated lime up to 15 per cent does not materially affect the strength",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Portland cement mortars in which part of the cement was replaced by hydrated lime",
+   "part": 4
+  },
+  {
+   "id": "F13",
+   "source": "S2",
+   "claim": "In the example kiln described, the temperature of the interior was about 1,250° C.",
+   "quote": "the temperature of the interior of the kilns about 1,250° C.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "one described plant with a battery of shaft kilns fired with coal; figures from that plant only",
+   "part": 1
+  },
+  {
+   "id": "F14",
+   "source": "S2",
+   "claim": "Among the surveyed kilns, the most common drawing interval was every 4 hours (112 kilns).",
+   "quote": "112 are drawn every 4 hours.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "the 231 shaft kilns visited by the bureau in the 1925 survey",
+   "part": 1
+  },
+  {
+   "id": "F15",
+   "source": "S2",
+   "claim": "Aim for stack gases with a rather dark gray appearance, which gives the greatest economy.",
+   "quote": "The greatest economy seems to be obtained when the gases have a rather dark gray appearance.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "visual judgement of stack gases in coal-fired lime kilns",
+   "part": 1
+  },
+  {
+   "id": "F16",
+   "source": "S2",
+   "claim": "Do not draw a fire completely when cleaning it, because this lets a large amount of cold air into the kiln.",
+   "quote": "When the fire is cleaned it is bad practice to draw it completely",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "shaft lime kilns fired with coal",
+   "part": 1
+  },
+  {
+   "id": "F17",
+   "source": "S2",
+   "claim": "Properly made and stored hydrated lime should contain less than 1 per cent carbon dioxide.",
+   "quote": "If properly made and stored, the amount of carbon dioxide should be less than 1 per cent.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "hydrated lime; carbon dioxide content used as a simple quality test",
+   "part": 4
+  },
+  {
+   "id": "F18",
+   "source": "S2",
+   "claim": "Slake the lime sample with water at 70 to 80° F (21 to 27° C), using enough water to make the maximum quantity of lime putty.",
+   "quote": "slaked by an experienced operator with sufficient water at 70 to 80° F. (21 to 27° C.) to produce the maximum quantity of lime putty",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "residue test of quicklime for structural purposes; avoid burning or drowning the lime",
+   "part": 2
+  },
+  {
+   "id": "F19",
+   "source": "S2",
+   "claim": "After slaking, let the lime stand for one hour, then wash it through a No. 20 sieve under a stream of moderate-pressure water.",
+   "quote": "It shall be allowed to stand for one hour and then washed through a No. 20 sieve by a stream of water having a moderate pressure.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "quicklime residue test using a 5-pound sample; no rubbing of material through the sieve",
+   "part": 2
+  },
+  {
+   "id": "F20",
+   "source": "S2",
+   "claim": "Do not keep washing the slaked lime for more than 30 minutes.",
+   "quote": "than 30 minutes. The residues on both sieves shall be dried",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "washing of slaked lime residue in the sieve test; the appendix procedure using No. 30 and No. 200 sieves",
+   "part": 2
+  },
+  {
+   "id": "F21",
+   "source": "S2",
+   "claim": "Dry the sieve residue to constant weight at 212 to 225° F (100 to 107° C).",
+   "quote": "The residue shall be dried to constant weight at a temperature of 212 to 225° F. (100 to 107° C.).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "residue from the quicklime slaking test",
+   "part": 2
+  },
+  {
+   "id": "F22",
+   "source": "S2",
+   "claim": "Quicklime for structural use must leave no more than 15 per cent by weight of residue in the slaking test.",
+   "quote": "quicklime shall contain not more than 15 per cent by weight of residue.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "quicklime for structural purposes, tested by the stated slaking method",
+   "part": 2
+  },
+  {
+   "id": "F23",
+   "source": "S2",
+   "claim": "For the constancy-of-volume test, mix 20 g of lime with 100 g of standard Ottawa sand and enough water to make a good plastic mortar of rather dry consistency.",
+   "quote": "To 20 g of the sample, 100 g of standard Ottawa sand shall be added, mixed thoroughly and enough water added to the mixture to make a good plastic mortar of rather dry consistency.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "constancy-of-volume test of lime; sample quantities as given",
+   "part": 4
+  },
+  {
+   "id": "F24",
+   "source": "S2",
+   "claim": "Spread the mortar on a clean glass plate as a layer about one-fourth inch thick and 4 inches square.",
+   "quote": "This shall be spread on a clean, glass plate to form a layer about one-fourth inch thick by 4 inches square.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "constancy-of-volume test pat",
+   "part": 4
+  },
+  {
+   "id": "F25",
+   "source": "S2",
+   "claim": "Keep the test pat in a closet at 65 to 75° F (18 to 24° C) for 24 hours with free air circulation and no direct draft.",
+   "quote": "The temperature in the closet shall be between 65 and 75° F. (18 and 24° C.)",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "constancy-of-volume test; 24-hour curing period",
+   "part": 4
+  },
+  {
+   "id": "F26",
+   "source": "S3",
+   "claim": "Burn fairly pure limestone at a temperature of 900 to 1 100 °C to drive off carbon dioxide and make quicklime.",
+   "quote": "The burning process requires a temperature of 900 to 1 100 C.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Non-hydraulic (high-calcium) lime made from fairly pure limestone",
+   "part": 1
+  },
+  {
+   "id": "F27",
+   "source": "S3",
+   "claim": "When the kiln reaches a cherry-red hue (875 to 900 °C), hold that heat for about 6 hours.",
+   "quote": "When the kiln is at the prime heat for firing, a cherry-red hue develops (corresponding to a temperature range of 875 to 900C). This condition is held for about 6 hours.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Small-scale periodic brick kiln firing",
+   "part": 1
+  },
+  {
+   "id": "F28",
+   "source": "S3",
+   "claim": "Expect firing bricks with wood to take four to five days.",
+   "quote": "Firing with wood will require four to five days.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Small-scale periodic brick kiln firing using wood fuel",
+   "part": 1
+  },
+  {
+   "id": "F29",
+   "source": "S3",
+   "claim": "Have enough fuel ready when burning starts, because letting the fire die down can lose the whole load.",
+   "quote": "Sufficient fuel must be available when the burning starts since the entire load of bricks might be lost if the fires were allowed to die down during the operation.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Brick kiln firing",
+   "part": 1
+  },
+  {
+   "id": "F30",
+   "source": "S3",
+   "claim": "Seal the top of the kiln stack with mud, leaving openings so combustion gases can escape.",
+   "quote": "The top of the stack in the kiln is then sealed with mud. Some openings are left through which combustion gases can escape.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Brick kiln construction",
+   "part": 1
+  },
+  {
+   "id": "F31",
+   "source": "S3",
+   "claim": "Handle quicklime with great care, because it reacts with moisture on skin and its heat can cause burns.",
+   "quote": "Quicklime must be handled with great care because it reacts with moisture on the skin and the heat produced may cause burns.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Quicklime handling before and during slaking",
+   "part": 2
+  },
+  {
+   "id": "F32",
+   "source": "S3",
+   "claim": "Add water to quicklime to slake it: considerable heat is given off and the lumps break down into a fine powder of calcium hydroxide.",
+   "quote": "When water is added to quicklime considerable heat is evolved, expansion takes place breaking down the quick lime pieces to a fine powder",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Slaking quicklime to make slaked (hydrated) lime",
+   "part": 2
+  },
+  {
+   "id": "F33",
+   "source": "S3",
+   "claim": "After drying, pass slaked lime powder through a 3mm sieve and store it in bags in dry conditions.",
+   "quote": "After drying the powder is passed through a 3mm sieve, and poured into bags for storage (in dry conditions) and distribution.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Slaked lime after slaking and drying",
+   "part": 2
+  },
+  {
+   "id": "F34",
+   "source": "S3",
+   "claim": "Replacing up to 30% of portland cement with pozzolana gives 65 to 95% of plain portland cement concrete strength at 28 days.",
+   "quote": "Replacing up to 30% of the portland cement with pozzolana will produce 65 to 95% of the strength of portland cement concrete at 28 days.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Pozzolana used as a partial cement replacement in concrete",
+   "part": 3
+  },
+  {
+   "id": "F35",
+   "source": "S3",
+   "claim": "Use two to three times the volume of pozzolana to match the strength of portland cement concrete.",
+   "quote": "it takes two to three times the volume of pozzolana required to make a concrete with the same strength as with portland cement",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Pozzolana compared with portland cement for equal concrete strength",
+   "part": 3
+  },
+  {
+   "id": "F36",
+   "source": "S3",
+   "claim": "Natural pozzolana such as volcanic ash can be used directly without any processing.",
+   "quote": "natural pozzolana may be used directly without any processing.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Natural pozzolana (volcanic ash, opal-bearing rock, lateritic soils)",
+   "part": 3
+  },
+  {
+   "id": "F37",
+   "source": "S3",
+   "claim": "Check that silica makes up more than half the weight of a material before using it as pozzolana.",
+   "quote": "The silica content constitutes more than half the weight of the pozzolana.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Natural and artificial pozzolanas",
+   "part": 3
+  },
+  {
+   "id": "F38",
+   "source": "S3",
+   "claim": "In the bar shrinkage test, a suitable soil shows no or little surface cracking and shrinks less than 7%, i.e., less than 20mm, over the 300mm mould.",
+   "quote": "a suitable soil should show no cracking or only a little on the surface and shrink less than 7%, i.e., less than 20mm.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Soil for brick making, bar shrinkage test in a 300mm long mould",
+   "part": 4
+  },
+  {
+   "id": "F39",
+   "source": "S3",
+   "claim": "Use soil with 25 to 50% clay and silt and 50 to 75% coarser material, as checked by the simple sedimentation test.",
+   "quote": "Suitable soils contain 25 to 50% clay and silt and 50 to 75% coarser material as determined by the simple sedimentation test.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Soil for brick making",
+   "part": 4
+  },
+  {
+   "id": "F40",
+   "source": "S3",
+   "claim": "Soil suits brick making if the piece that breaks off a hand-rolled cylinder hung from one end is 50 to 150mm long.",
+   "quote": "A soil is adequate for brick making if the piece of cylinder that breaks off is between 50 and 150mm long.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Soil for brick making, hand-rolled cylinder hanging test",
+   "part": 4
+  },
+  {
+   "id": "F41",
+   "source": "S4",
+   "claim": "A batch lime kiln usually takes 36 to 70 hours to fire, and is fired 2 to 3 times a month.",
+   "quote": "Firing time can vary from 36 to 70 hours, and the kiln is usually fired 2 to 3 times a month.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "intermittently fired village lime kilns",
+   "part": 1
+  },
+  {
+   "id": "F42",
+   "source": "S4",
+   "claim": "Intermittently fired lime kilns are normally no more than 3 m high and 2 m wide.",
+   "quote": "These kilns are normally not more than 3 m high and 2 m wide.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "intermittently fired village lime kilns",
+   "part": 1
+  },
+  {
+   "id": "F43",
+   "source": "S4",
+   "claim": "An intermittently fired lime kiln has a capacity of less than 10 m3 or 10 t of limestone.",
+   "quote": "They have a capacity of less than 10 m 3 or 10 t of limestone.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "intermittently fired village lime kilns",
+   "part": 1
+  },
+  {
+   "id": "F44",
+   "source": "S4",
+   "claim": "An intermittently fired lime kiln has no grate and uses a draught hole at the bottom.",
+   "quote": "The intermittently fired kilns have no grate, but a draught hole at the bottom.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "intermittently fired village lime kilns",
+   "part": 1
+  },
+  {
+   "id": "F45",
+   "source": "S4",
+   "claim": "Start the fire at the bottom of an intermittently fired lime kiln and let it burn through, adding wood or lime until the volume stops decreasing.",
+   "quote": "The fire is started at the bottom of the kiln and allowed to burn through, adding either more wood or lime until the volume does not decrease any further",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "intermittently fired village lime kilns",
+   "part": 1
+  },
+  {
+   "id": "F46",
+   "source": "S4",
+   "claim": "Load an intermittently fired lime kiln in alternate layers of wood and limestone.",
+   "quote": "The kiln is loaded with alternate layers of wood and limestone.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "intermittently fired village lime kilns",
+   "part": 1
+  },
+  {
+   "id": "F47",
+   "source": "S4",
+   "claim": "In Indonesian Cubluk batch kilns, use 2 to 3.5 m3 of wood per m3 of quicklime.",
+   "quote": "The fuel to limestone ratio varies from place to place and ranges from 2 to 3.5 m 3 wood per m 3 of quick lime.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Cubluk batch lime kilns in Indonesia",
+   "part": 1
+  },
+  {
+   "id": "F48",
+   "source": "S4",
+   "claim": "Cubluk lime kilns have cross sections from 1 x 1 m to 2.5 x 2.5 m and heights from 2 to 3 m.",
+   "quote": "Their cross sections range from 1 x 1 m to 2.5 x 2.5 m and their heights from 2 to 3 m.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Cubluk batch lime kilns in Indonesia",
+   "part": 1
+  },
+  {
+   "id": "F49",
+   "source": "S4",
+   "claim": "Cubluk lime kilns invariably burn wood as fuel, sometimes mixed with coconut husk or other materials.",
+   "quote": "Wood is invariably used as fuel, sometimes mixed with coconut husk or other materials.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Cubluk batch lime kilns in Indonesia",
+   "part": 1
+  },
+  {
+   "id": "F50",
+   "source": "S4",
+   "claim": "Thermal efficiency of batch Cubluk lime kilns was estimated at roughly 17 %.",
+   "quote": "Koopmans estimates the thermal efficiency of the batch Cubluk kilns to roughly 17 %.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "batch Cubluk lime kilns in Indonesia, as estimated by Koopmans",
+   "part": 1
+  },
+  {
+   "id": "F51",
+   "source": "S4",
+   "claim": "A well designed demonstration lime kiln gave an output efficiency of 56 %, but its investment cost was about three times that of the traditional kiln.",
+   "quote": "A well designed lime kiln was constructed as a demonstration unit and gave an output efficiency of 56 %. However, the investment cost was about three times as high as for the traditional kiln",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "demonstration lime kiln compared with traditional village kilns",
+   "part": 1
+  },
+  {
+   "id": "F52",
+   "source": "S4",
+   "claim": "Remove burnt lime through the fire holes in the bottom during firing, and remove the rest only after the kiln has cooled down.",
+   "quote": "During the firing process burnt lime is raked out of the kiln through the fire holes in the bottom, while all the other burnt lime is removed after the kiln has cooled down.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "batch lime kilns with fire holes in the bottom",
+   "part": 1
+  },
+  {
+   "id": "F53",
+   "source": "S4",
+   "claim": "Remove unburnt and overburnt stones and charcoal before the lime is sold.",
+   "quote": "Unburnt and overburnt stones, charcoal, etc., are removed before the lime is sold.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "village lime kilns",
+   "part": 1
+  },
+  {
+   "id": "F54",
+   "source": "S4",
+   "claim": "The inside of a village lime kiln has to be relined at least twice a year.",
+   "quote": "although the inside of the kiln has to be relined at least twice a year.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "village shaft lime kilns",
+   "part": 1
+  },
+  {
+   "id": "F55",
+   "source": "S4",
+   "claim": "Village lime kilns are often built on a hillside to make loading easier and to add structural strength.",
+   "quote": "The kilns are often built on a hillside to facilitate loading and to provide greater structural strength.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "village shaft lime kilns",
+   "part": 1
+  },
+  {
+   "id": "F56",
+   "source": "S4",
+   "claim": "Continuously fired lime kilns have grates at the bottom where wood and/or coal is placed.",
+   "quote": "there are many different designs of continuously fired kilns, all having grates at the bottom of the kiln, where wood and/or coal is placed.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "continuously fired village lime kilns",
+   "part": 1
+  },
+  {
+   "id": "F57",
+   "source": "S5",
+   "claim": "Small-scale vertical shaft kilns raised lime burning efficiency by approximately 30 percentage points over traditional batch burning, from less than 10% to 40% or more.",
+   "quote": "resulting in an efficiency improvement over traditional batch lime burning of approximately 30% (from less than 10% to 40% plus)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Small-scale vertical shaft kilns compared with traditional batch lime burning; results from research in Zimbabwe and Malawi (1998 report R-6247)",
+   "part": 1
+  },
+  {
+   "id": "F58",
+   "source": "S5",
+   "claim": "Lime can be burned continuously in small-scale vertical shaft kilns (VSKs) rather than only in batches.",
+   "quote": "The technical feasibility of small continuous lime production using VSKs was proven",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Small-scale VSKs as tested in Zimbabwe and Malawi; the document gives no kiln dimensions, temperatures, times or fuel amounts",
+   "part": 1
+  },
+  {
+   "id": "F59",
+   "source": "S6",
+   "claim": "Lime-making energy requirements are of the order of 5 to 10 MJ/kg of limestone in continuous shaft kilns.",
+   "quote": "At the present, early stage of this project, it has been verified that the energy requirements in lime making are of the order of 5 to 10 MJ/kg limestone in continuous shaft kilns.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Continuous shaft kilns; early-stage verification reported in the abstract of this Ecuador project (1992), not a general standard",
+   "part": 1
+  },
+  {
+   "id": "F60",
+   "source": "S6",
+   "claim": "Efficiency can be substantially improved by making use of the volatiles from the wood, using secondary air, recirculating gases, or devolatilizing the wood before it enters the shaft.",
+   "quote": "A substantial improvement in efficiency can be expected if the volatiles can be utilized through the introduction of secondary air, recirculation of gases, or devolatilization of the wood before it enters the shaft.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Wood-fired shaft lime kilns; expected improvement, not quantified in the abstract",
+   "part": 1
+  },
+  {
+   "id": "F61",
+   "source": "S6",
+   "claim": "A possible low-cost option is a very simple, brick-made wood pre-gasification chamber integrated with the shaft kiln.",
+   "quote": "There may be some solutions to this, including construction of very simple, brick-made, wood pre-gasification chambers that are integrated with the shaft kiln.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Wood-fired shaft kilns; suggested option only, not tested in the abstract",
+   "part": 1
+  },
+  {
+   "id": "F62",
+   "source": "S7",
+   "claim": "For lime used in glass manufacture, combined CaO and MgO should be not less than 96, 91, and 83 per cent for the three classes of lime.",
+   "quote": "Combined CaO and MgO is to be not less than 96, 91, and 83 per cent, respectively, for the three classes.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Limestone, quicklime and hydrated lime for use in the manufacture of glass; three classes, depending on the quality of glass made. Describes a specification in a publication index, not a burning procedure.",
+   "part": 1
+  }
+ ],
+ "parts": [
+  "Burning limestone: heat, time, fuel and kiln",
+  "Slaking lime safely",
+  "Pozzolan: lime with ash, burnt clay or volcanic soil",
+  "Mix proportions and simple strength and setting tests"
+ ]
+}

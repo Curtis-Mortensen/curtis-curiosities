@@ -1,0 +1,653 @@
+{
+ "question": "How do we dispose of human waste and stop cholera or dysentery spreading?",
+ "quotes_not_found": 34,
+ "rejected_by_checker": [
+  {
+   "id": "S1/9",
+   "why": "Omits that the minimum below-ground depth depends on water use and soil permeability, and the above-ground lining must be sealed."
+  },
+  {
+   "id": "S1/12",
+   "why": "Timeline wrong: the source says the first pit decomposes two years after the switch, not after four years of rest."
+  },
+  {
+   "id": "S2/1",
+   "why": "Source lists soap, ashes, or lime as equal options with no 'when soap is unavailable' condition; claim adds an unsupported restriction."
+  },
+  {
+   "id": "S3/4",
+   "why": "Omits the 2–20 °C temperature condition and the warning that regrowth of E. coli and Salmonella may occur if rewetted."
+  },
+  {
+   "id": "S3/6",
+   "why": "Reverses the source: lowering pH or wetting the material is said to prolong elimination time, not to shorten it."
+  },
+  {
+   "id": "S3/13",
+   "why": "Printed '≤103' is a flattened exponent (10^3); the claim reads it as 103, a doubtful number from scanning."
+  },
+  {
+   "id": "S4/7",
+   "why": "Omits that fever triggers isolation only after no response to treatment and with bleeding, shock, or contact history."
+  },
+  {
+   "id": "S4/8",
+   "why": "Omits that shock counts only if there is no response to antimalarial and antibiotic treatment."
+  },
+  {
+   "id": "S5/14",
+   "why": "Omits the source's warning that even these crops carry considerable pathogen risk and need strict health surveillance."
+  },
+  {
+   "id": "S6/1",
+   "why": "Omits required condition: pit bottom must be at least 1.5 m above water table, else groundwater contamination risk."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "A guide to the development of on-site sanitation / R. Franceys, J. Pickford & R. Reed",
+   "link": "https://iris.who.int/handle/10665/39313",
+   "found_through": "hand-picked",
+   "licence": "© WHO, 1992 (copyright notice in the document; no licence terms stated)",
+   "facts_kept": 12
+  },
+  {
+   "id": "S2",
+   "title": "Cholera outbreak : assessing the outbreak response and improving preparedness",
+   "link": "https://iris.who.int/handle/10665/43017",
+   "found_through": "hand-picked",
+   "licence": "© World Health Organization, 2004. All rights reserved.",
+   "facts_kept": 8
+  },
+  {
+   "id": "S3",
+   "title": "Guidelines for the safe use of wastewater, excreta and greywater in agriculture and aquaculture",
+   "link": "https://iris.who.int/handle/10665/78265",
+   "found_through": "hand-picked",
+   "licence": "© World Health Organization 2006. All rights reserved.",
+   "facts_kept": 11
+  },
+  {
+   "id": "S4",
+   "title": "Infection control for viral haemorrhagic fevers in the African health care setting",
+   "link": "https://iris.who.int/handle/10665/65012",
+   "found_through": "hand-picked",
+   "licence": "The material in this manual is in the public domain. It may be used and reprinted without permission. The source should be acknowledged.",
+   "facts_kept": 6
+  },
+  {
+   "id": "S5",
+   "title": "A Guide to the Development of On-Site Sanitation (Franceys, Pickford, Reed; WHO 1992), table of contents and content PDF",
+   "link": "https://iris.who.int/server/api/core/bitstreams/3f23ccf4-2ee8-44c5-a313-663a88697ea1/content",
+   "found_through": "web search",
+   "licence": "A Guide to the Development of on-site Sanitation, © WHO, 1992",
+   "facts_kept": 13
+  },
+  {
+   "id": "S6",
+   "title": "WHO sanitation system fact sheet 1: dry or flush toilet with onsite disposal",
+   "link": "https://cdn.who.int/media/docs/default-source/wash-documents/sanitation/sanitation-system-fact-sheets/fact-sheet-1---dry-or-flush-toilet-with-onsite-disposal.pdf?sfvrsn=b6e899d6_2",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 2
+  },
+  {
+   "id": "S7",
+   "title": "WHO sanitation system fact sheet 5: dry or flush toilet with pit, effluent infiltration and offsite treatment of faecal sludge",
+   "link": "https://cdn.who.int/media/docs/default-source/wash-documents/sanitation/sanitation-system-fact-sheets/fact-sheet-5---dry-or-flush-toilet-with-pit-effluent-infiltration-and-offsite-treatment-of-faecal-sludge.pdf?sfvrsn=ef1860ca_2",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 2
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "source": "S1",
+   "claim": "A simple pit latrine pit may be 2 m or more in depth.",
+   "quote": "This consists of a slab over a pit which may be 2 m or more in depth.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "simple pit latrine",
+   "part": 1
+  },
+  {
+   "id": "F2",
+   "source": "S1",
+   "claim": "The slab of a simple pit latrine should be firmly supported on all sides and raised above the surrounding ground so that surface water cannot enter the pit.",
+   "quote": "The slab should be firmly supported on all sides and raised above the surrounding ground so that surface water cannot enter the pit.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "simple pit latrine",
+   "part": 1
+  },
+  {
+   "id": "F3",
+   "source": "S1",
+   "claim": "If the sides of a latrine pit are liable to collapse, the pit should be lined.",
+   "quote": "If the sides of the pit are liable to collapse they should be lined.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "simple pit latrine; pits whose sides may collapse",
+   "part": 1
+  },
+  {
+   "id": "F4",
+   "source": "S1",
+   "claim": "A borehole latrine hole is often about 400 mm in diameter and 6 to 8 m deep.",
+   "quote": "The diameter is often about 400 mm and the depth 6 8 m.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "borehole latrine excavated by hand auger or machine",
+   "part": 1
+  },
+  {
+   "id": "F5",
+   "source": "S1",
+   "claim": "A 300 mm diameter borehole latrine 5 m deep will serve a family of five people for about two years.",
+   "quote": "For example a 300-mm hole 5 m deep will serve a family of five people for about two years.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "borehole latrine in firm, stable soil; small diameter gives short life",
+   "part": 1
+  },
+  {
+   "id": "F6",
+   "source": "S1",
+   "claim": "The holes of a borehole latrine should be lined for at least the top half-metre with an impervious material such as concrete or baked clay.",
+   "quote": "The holes should be lined for at least the top half-metre or so with an impervious material such as concrete or baked clay.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "borehole latrine",
+   "part": 1
+  },
+  {
+   "id": "F7",
+   "source": "S1",
+   "claim": "In rural and low-density urban areas, a second pit is dug when the one in use is full to within half a metre of the slab.",
+   "quote": "In rural and low-density urban areas, the usual practice is to dig a second pit when the one in use is full to within half a metre of the slab.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "single or double pit latrines in rural and low-density urban areas",
+   "part": 1
+  },
+  {
+   "id": "F8",
+   "source": "S1",
+   "claim": "Where space allows, the distance between two pits should be not less than the depth of a pit.",
+   "quote": "If possible, the distance between the pits should be not less than the depth of a pit.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "double-pit latrines; reduces liquid moving from the pit in use to the pit not in use",
+   "part": 1
+  },
+  {
+   "id": "F9",
+   "source": "S1",
+   "claim": "Fly and odour nuisance may be substantially reduced by ventilating the pit with a pipe extending above the latrine roof, with fly-proof netting across the top.",
+   "quote": "Fly and odour nuisance may be substantially reduced if the pit is ventilated by a pipe extending above the latrine roof, with fly-proof netting across the top.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "ventilated pit latrine",
+   "part": 1
+  },
+  {
+   "id": "F10",
+   "source": "S1",
+   "claim": "With twin pits, each pit is used for two years, rested for two years, emptied and then used again.",
+   "quote": "each pit in turn being used for two years, rested for two years, emptied and then used again.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "double-pit latrines; pit contents rested before removal",
+   "part": 5
+  },
+  {
+   "id": "F11",
+   "source": "S1",
+   "claim": "Ascaris eggs may remain in soil for at least a year and still be infective.",
+   "quote": "In contrast, Ascaris eggs can become infective within ten days of being excreted (latency) but may remain in the soil for at least a year and still be infective (persistence).",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "excreta applied to soil; persistence of Ascaris eggs",
+   "part": 5
+  },
+  {
+   "id": "F12",
+   "source": "S1",
+   "claim": "When excreta are applied to land where cattle graze, beef tapeworm eggs may survive on soil or pasture for more than six months.",
+   "quote": "When excrete are applied to land on which cattle graze there is a danger of the spread of beef tapeworm, whose eggs may survive on soil or pasture for more than six months.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "excreta applied to land used for cattle grazing",
+   "part": 5
+  },
+  {
+   "id": "F13",
+   "source": "S2",
+   "claim": "People with diarrhoea should drink oral rehydration salts dissolved in safe (boiled or chlorinated) water and go to the health centre immediately.",
+   "quote": "Drink a solution of oral rehydration salts made with safe (boiled or chlorinated) water.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Community members with acute watery diarrhoea or cholera",
+   "part": 3
+  },
+  {
+   "id": "F14",
+   "source": "S2",
+   "claim": "Dose water with chlorine so that a free residual chlorine of 0.4-0.5 mg/litre remains after 30 minutes.",
+   "quote": "To produce an initial chlorine concentration sufficient to leave a free residual chlorine concentration of 0.4-0.5 mg/litre after 30 minutes:",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Household or emergency disinfection of water using a 1% chlorine stock solution (Appendix 7)",
+   "part": 3
+  },
+  {
+   "id": "F15",
+   "source": "S2",
+   "claim": "To make a 0.05% chlorine solution for disinfecting gloved hands, skin, floors, clothing, equipment and bedding, add 100 ml of bleach to 9.9 litres of water.",
+   "quote": "Add 100 ml of bleach to 9.9 litres of water",
+   "context_quote": "Appendix 4 – Chlorine dilution according to use | Chlorine product | For desinfecting: gloved hands, bare hands and skin, floors, clothing and equipment, bedding | prepare a 0.05% available chlorine solution",
+   "kind": "instructions",
+   "limits": "Disinfecting hands, floors, clothing, equipment and bedding",
+   "part": 3
+  },
+  {
+   "id": "F16",
+   "source": "S2",
+   "claim": "Disinfect patient's bedding and clothing by stirring them for 5 minutes in boiling water.",
+   "quote": "Patient’s bedding and clothing can be disinfected by stirring them for 5 minutes in boiling water.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Bedding and clothing of cholera patients",
+   "part": 3
+  },
+  {
+   "id": "F17",
+   "source": "S2",
+   "claim": "A cholera treatment unit should provide at least 10 litres of water per person per day.",
+   "quote": "Large quantity needed (minimum 10 litres per person per day)",
+   "context_quote": "Appendix 3 – Essential rules in a cholera treatment unit | Mode of transmission | Essential rules in the cholera treatment unit | Additional recommended rules (row: Water)",
+   "kind": "data",
+   "limits": "Cholera treatment unit; ideally 50 litres per patient per day",
+   "part": 3
+  },
+  {
+   "id": "F18",
+   "source": "S2",
+   "claim": "Disinfect a corpse with a 0.5% chlorine solution.",
+   "quote": "It is important to ensure disinfection of corpses with a 0.5% chlorine solution (see Appendix 4).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Corpses of people who died of cholera",
+   "part": 4
+  },
+  {
+   "id": "F19",
+   "source": "S2",
+   "claim": "Clean the body of a cholera death with 0.5% chlorine solution, and fill its mouth and anus with cotton wool soaked in chlorine solution.",
+   "quote": "clean the body with chlorine solution (0.5%);",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "People who wash and prepare the dead body; wear gloves, apron and mask",
+   "part": 4
+  },
+  {
+   "id": "F20",
+   "source": "S2",
+   "claim": "Corpse-carriers should wear gloves, and corpses of cholera patients should be carefully wrapped before transport.",
+   "quote": "For transporting corpses of cholera patients, corpse-carriers should wear gloves; corpses should be carefully wrapped.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Transport of corpses of cholera patients",
+   "part": 4
+  },
+  {
+   "id": "F21",
+   "source": "S3",
+   "claim": "A withholding time of at least one month is recommended to further ensure the safety of agricultural produce for consumers.",
+   "quote": "A withholding time of at least one month will further ensure safety of the agricultural produce for the consumers.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Where treated excreta are applied as a fertilizer or soil conditioner (not the wastewater irrigation case)",
+   "part": 5
+  },
+  {
+   "id": "F22",
+   "source": "S3",
+   "claim": "One year of storage was suggested as sufficient at tropical temperatures of 28–30 °C, whereas 18 months is needed at average temperatures of 17–20 °C.",
+   "quote": "Strauss & Blumenthal (1990) suggested that one year of storage was sufficient under tropical conditions (28–30 °C), whereas at lower average temperatures (17–20 °C) 18 months would be needed.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Storage of treated excreta before use as fertilizer; tropical conditions versus lower average temperatures",
+   "part": 5
+  },
+  {
+   "id": "F23",
+   "source": "S3",
+   "claim": "Thermophilic digestion at 50 °C for 14 days is a treatment option for excreta.",
+   "quote": "thermophilic digestion (50 °C for 14 days)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Treatment of excreta before agricultural use",
+   "part": 5
+  },
+  {
+   "id": "F24",
+   "source": "S3",
+   "claim": "Dry excreta stored for more than one year at ambient temperature above 20–35 °C gives substantial to total inactivation of viruses, bacteria and protozoa.",
+   "quote": "Storage; ambient  >1 year  Substantial to total inactivation of viruses, bacteria and protozoa",
+   "context_quote": "Table 5.2 Recommendations for storage treatment of dry excreta and faecal sludge before use at the household and municipal levels. Headings: Treatment | Criteria | Comment",
+   "kind": "data",
+   "limits": "Dry excreta at ambient temperature >20–35 °C; household and municipal levels",
+   "part": 5
+  },
+  {
+   "id": "F25",
+   "source": "S3",
+   "claim": "A die-off of 0.5–2 log units per day is cited for pathogens during a one-month withholding time in wastewater irrigation.",
+   "quote": "A die-off of 0.5–2 log units per day is cited",
+   "context_quote": "Table title not shown in the excerpt. Row headings not visible. Row: Pathogen die-off (withholding time one month) | 4–>6 | A die-off of 0.5–2 log units per day is cited for wastewater irrigation. Reduction values cited are conservative",
+   "kind": "data",
+   "limits": "Pathogen die-off over a one-month withholding time, wastewater irrigation; reduction values are conservative",
+   "part": 5
+  },
+  {
+   "id": "F26",
+   "source": "S3",
+   "claim": "One log unit of pathogen removal equals 90% removal, two log units equal 99%, and three log units equal 99.9%.",
+   "quote": "Organism removal efficiencies: 1 log unit = 90%; 2 log units = 99%; 3 log units = 99.9%",
+   "context_quote": "Glossary entry: Log reduction",
+   "kind": "data",
+   "limits": "Definition of log reduction for organism removal",
+   "part": 5
+  },
+  {
+   "id": "F27",
+   "source": "S3",
+   "claim": "Cooking produce by immersion in boiling or close-to-boiling water until cooked gives a 6–7 log reduction of pathogens.",
+   "quote": "Produce cooking  6–7  Immersion in boiling or close-to-boiling water",
+   "context_quote": "Table title not shown in the excerpt. Headings not visible. Row values: log reduction 6–7 for produce cooking",
+   "kind": "data",
+   "limits": "Produce cooked by immersion until the food is cooked",
+   "part": 5
+  },
+  {
+   "id": "F28",
+   "source": "S3",
+   "claim": "Washing salad crops, vegetables and fruit in a weak disinfectant solution, then rinsing with clean water, gives a 2 log reduction.",
+   "quote": "Produce disinfection  2  Washing salad crops, vegetables and fruit",
+   "context_quote": "Table title not shown in the excerpt. Headings not visible. Row: Produce disinfection | 2 | Washing salad crops, vegetables and fruit with a weak disinfectant solution and rinsing with clean water",
+   "kind": "data",
+   "limits": "Salad crops, vegetables and fruit; weak disinfectant solution followed by clean water rinse",
+   "part": 5
+  },
+  {
+   "id": "F29",
+   "source": "S3",
+   "claim": "Washing salad crops, vegetables and fruit with clean water gives a 1 log reduction of pathogens.",
+   "quote": "Produce washing with water  1  Washing salad crops, vegetables and fruit",
+   "context_quote": "Table title not shown in the excerpt. Headings not visible. Row: Produce washing with water | 1 | Washing salad crops, vegetables and fruit with clean water",
+   "kind": "data",
+   "limits": "Salad crops, vegetables and fruit washed with clean water",
+   "part": 5
+  },
+  {
+   "id": "F30",
+   "source": "S3",
+   "claim": "Treated faeces and faecal sludge for agricultural use should have fewer than 1 helminth egg per gram of total solids and fewer than 1000 E. coli per gram of total solids.",
+   "quote": "Treated faeces  <1/g total solids  <1000/g total solids",
+   "context_quote": "Table 5.1 Guideline values for verification monitoring in large-scale treatment systems of greywater, excreta and faecal sludge for use in agriculture. Headings: Helminth eggs (number per gram total solids or per litre) | E. coli (number per 100 ml)",
+   "kind": "data",
+   "limits": "Large-scale treatment systems; verification monitoring; treated faeces and faecal sludge for agriculture",
+   "part": 5
+  },
+  {
+   "id": "F31",
+   "source": "S3",
+   "claim": "An overhanging latrine empties directly into a pond or other water body.",
+   "quote": "Overhanging latrine – A latrine that empties directly into a pond or other water body.",
+   "context_quote": "Glossary definition: Overhanging latrine",
+   "kind": "hazard",
+   "limits": "Latrine design; the document lists overhanging latrines among risk-relevant practices",
+   "part": 1
+  },
+  {
+   "id": "F32",
+   "source": "S4",
+   "claim": "When washing hands, rub the soapy hands and forearms vigorously for at least 10 seconds before moving the soap to the other hand.",
+   "quote": "Rub the surfaces vigorously for at least 10 seconds.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Handwashing with soap and water in health facilities, including when soap is limited to cake soap",
+   "part": 2
+  },
+  {
+   "id": "F33",
+   "source": "S4",
+   "claim": "Disinfect patient excreta using a 1:10 bleach solution, with bedpan, urinal and supplies kept ready.",
+   "quote": "Supplies for disinfecting patient excreta (bedpan, urinal, 1:10 bleach solution)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Patient care area during a suspected VHF isolation; the manual's bleach dilutions are for its low-cost disinfection system",
+   "part": 3
+  },
+  {
+   "id": "F34",
+   "source": "S4",
+   "claim": "Clean spills on floors and walls with a 1:100 bleach solution, using a sprayer and mop, then rinse with clear water.",
+   "quote": "Sprayer, 1:100 bleach solution, clear water, and mop for disinfecting spills on floor and walls",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Patient area of a suspected VHF isolation ward",
+   "part": 3
+  },
+  {
+   "id": "F35",
+   "source": "S4",
+   "claim": "Disinfect gloved hands with a 1:100 bleach solution kept in a bucket or pan in the changing room.",
+   "quote": "Bucket or pan, 1:100 bleach solution for disinfecting gloved hands",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Changing room of a VHF isolation area",
+   "part": 3
+  },
+  {
+   "id": "F36",
+   "source": "S4",
+   "claim": "Disinfect the thermometer and stethoscope between patients using a 1:100 bleach solution or alcohol, with one-use towels.",
+   "quote": "Pan with 1:100 bleach solution or alcohol and one-use towels for disinfecting the thermometer and stethoscope between use with each patient",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Patient care in a VHF isolation area, when an autoclave is not used",
+   "part": 3
+  },
+  {
+   "id": "F37",
+   "source": "S4",
+   "claim": "If no autoclave or steam sterilizer is available, boil heat-resistant items in water for 20 minutes to kill VHF viruses.",
+   "quote": "When this equipment is not working or is not available, boiling heat-resilient items in water for 20 minutes will kill VHF viruses.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Reusable heat-resistant items only; not for items that boiling would damage",
+   "part": 3
+  },
+  {
+   "id": "F38",
+   "source": "S5",
+   "claim": "A simple pit latrine pit can be 2 m or more in depth.",
+   "quote": "This consists of a slab over a pit which may be 2 m or more in depth.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "simple pit latrine",
+   "part": 1
+  },
+  {
+   "id": "F39",
+   "source": "S5",
+   "claim": "The latrine slab should be firmly supported on all sides and raised above the surrounding ground so that surface water cannot enter the pit.",
+   "quote": "The slab should be firmly supported on all sides and raised above the surrounding ground so that surface water cannot enter the pit.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "simple pit latrine",
+   "part": 1
+  },
+  {
+   "id": "F40",
+   "source": "S5",
+   "claim": "A borehole latrine hole can be 300-500 mm in diameter where the soil is firm, stable and free from rocks or large stones.",
+   "quote": "Augered holes, 300-500 mm in diameter, may be dug quickly by hand or machine in areas where the soil is firm, stable and free from rocks or large stones.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "borehole latrine in firm, stable soil free from rocks or large stones",
+   "part": 1
+  },
+  {
+   "id": "F41",
+   "source": "S5",
+   "claim": "A borehole latrine is usually 4-6 m deep, though it can be 10 m or more.",
+   "quote": "Borehole latrines have an augered hole instead of a dug pit and may be sunk to a depth of 10 m or more, although a depth of 4-6 m is usual.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "borehole latrine; deeper holes increase the risk of groundwater contamination",
+   "part": 1
+  },
+  {
+   "id": "F42",
+   "source": "S5",
+   "claim": "A borehole latrine with a 300 mm diameter and 5 m depth will serve a family of five for about two years.",
+   "quote": "For example a 300-mm hole 5 m deep will serve a family of five people for about two years.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "borehole latrine; example figure from the source",
+   "part": 1
+  },
+  {
+   "id": "F43",
+   "source": "S5",
+   "claim": "Line at least the top half-metre of a borehole latrine hole with an impervious material such as concrete or baked clay.",
+   "quote": "The holes should be lined for at least the top half-metre or so with an impervious material such as concrete or baked clay.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "borehole latrine",
+   "part": 1
+  },
+  {
+   "id": "F44",
+   "source": "S5",
+   "claim": "Where possible, the two pits of a twin-pit latrine should be spaced apart by at least the depth of one pit.",
+   "quote": "If possible, the distance between the pits should be not less than the depth of a pit.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "twin pits; reduces liquid from the pit in use entering the pit not in use",
+   "part": 1
+  },
+  {
+   "id": "F45",
+   "source": "S5",
+   "claim": "Dividing walls between twin pits must extend to the full height of the pit.",
+   "quote": "The dividing walls in the pit must extend to the full height of the pit.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "twin pits built adjacent to each other",
+   "part": 1
+  },
+  {
+   "id": "F46",
+   "source": "S5",
+   "claim": "Dig a second pit when the pit in use is filled to within half a metre of the slab.",
+   "quote": "the usual practice is to dig a second pit when the one in use is full to within half a metre of the slab.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "rural and low-density urban areas, single or double pit latrines",
+   "part": 5
+  },
+  {
+   "id": "F47",
+   "source": "S5",
+   "claim": "Use each pit of a twin-pit latrine for two years, rest it for two years, then empty it and use it again.",
+   "quote": "each pit in turn being used for two years, rested for two years, emptied and then used again.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "double-pit offset pour-flush latrine",
+   "part": 5
+  },
+  {
+   "id": "F48",
+   "source": "S5",
+   "claim": "After two years of resting, the contents of a pit have decomposed and nearly all pathogenic organisms have died before the pit is emptied.",
+   "quote": "In a further two years the contents of the first pit will have decomposed and nearly all of the pathogenic organisms will have died.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "double-pit offset pour-flush latrine; the source gives this timing for the first pit",
+   "part": 5
+  },
+  {
+   "id": "F49",
+   "source": "S5",
+   "claim": "Where cattle graze, beef tapeworm eggs may survive on soil or pasture for more than six months after excreta are applied to the land.",
+   "quote": "When excrete are applied to land on which cattle graze there is a danger of the spread of beef tapeworm, whose eggs may survive on soil or pasture for more than six months.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "land where cattle graze",
+   "part": 5
+  },
+  {
+   "id": "F50",
+   "source": "S5",
+   "claim": "Fresh excreta used as fertiliser on paddy fields with crops standing in water can transmit schistosomiasis.",
+   "quote": "Fields with crops standing in water during part or all of the vegetation period are potential transmission sites for schistosomiasis if fresh excrete are used as fertilizer",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "fields with crops standing in water during part or all of the vegetation period",
+   "part": 5
+  },
+  {
+   "id": "F51",
+   "source": "S6",
+   "claim": "Leave a full pit to stand for about one to two years before its contents are safer to handle, since pathogens die off during storage.",
+   "quote": "over time, generally around one to two years, the pathogens die off and the excreta becomes safer",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Full pit with long storage time, no emptying",
+   "part": 5
+  },
+  {
+   "id": "F52",
+   "source": "S6",
+   "claim": "Do not plant a tree into raw excreta; plant it in the soil filling placed on top of the pit contents.",
+   "quote": "The tree should not be planted in raw excreta but into the soil filling on top of the pit contents",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Backfilled pit used for a tree",
+   "part": 5
+  },
+  {
+   "id": "F53",
+   "source": "S7",
+   "claim": "Where groundwater is used for drinking, make the bottom of the pit at least 1.5m above the water table.",
+   "quote": "the bottom of the pit should be at least 1.5m above the water table",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Sites where groundwater is used for drinking water",
+   "part": 1
+  },
+  {
+   "id": "F54",
+   "source": "S7",
+   "claim": "If a deep pit cannot be dug or groundwater is too high, extend the shallow pit upward using concrete rings or blocks.",
+   "quote": "the shallow pit can be extended by building the pit upwards with the use of concrete rings or blocks.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Where deep pits are not possible or the water table is high",
+   "part": 1
+  }
+ ],
+ "parts": [
+  "How to site, size and build a simple pit latrine",
+  "Handwashing when soap is scarce",
+  "What to do in a cholera outbreak: water, isolation, disinfecting, rehydration",
+  "How to handle the bodies of people who died in an outbreak",
+  "When human waste is safe to use on fields"
+ ]
+}

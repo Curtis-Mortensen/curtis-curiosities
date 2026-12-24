@@ -1,0 +1,687 @@
+{
+ "question": "How is grain and other food stored safely through the year?",
+ "quotes_not_found": 23,
+ "rejected_by_checker": [
+  {
+   "id": "S2/4",
+   "why": "Quote's 35/40-minute times sit under the Peas, Fresh Blackeye heading, not cubed potatoes."
+  },
+  {
+   "id": "S5/2",
+   "why": "Source hedges soft grain 'could mean' it is wet; claim states it as certain."
+  },
+  {
+   "id": "S6/8",
+   "why": "Quote limits mycotoxin production to parboiled rice; claim generalises to all wet grain, dropping the condition."
+  },
+  {
+   "id": "S6/16",
+   "why": "Passage gives no discard instruction; it describes fungal effects at high moisture and humidity, not a disposal rule."
+  },
+  {
+   "id": "S7/4",
+   "why": "Omits that R. dominica and T. granarium thrive in these dry conditions and cause serious damage; claim implies safety."
+  },
+  {
+   "id": "S7/7",
+   "why": "Overstates hedged source ('may not be too much of a problem', 'may keep away'); garbled underground/drum sentence."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Canning, Freezing, Storing Garden Produce",
+   "link": "https://www.gutenberg.org/ebooks/59977",
+   "found_through": "hand-picked",
+   "licence": "The Project Gutenberg eBook statement says it may be copied, given away or re-used under the terms of the Project Gutenberg License included with the eBook or online at www.gutenberg.org, with restrictions for distribution and fees.",
+   "facts_kept": 16
+  },
+  {
+   "id": "S2",
+   "title": "Home Canning of Fruits and Vegetables",
+   "link": "https://www.gutenberg.org/ebooks/66136",
+   "found_through": "hand-picked",
+   "licence": "You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org.",
+   "facts_kept": 7
+  },
+  {
+   "id": "S3",
+   "title": "Grain crop drying, handling and storage (Chapter 16, FAO)",
+   "link": "https://www.fao.org/4/i2433e/i2433e10.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 1
+  },
+  {
+   "id": "S4",
+   "title": "Grain storage techniques: Evolution and trends in developing countries (table of contents, FAO Bulletin 109)",
+   "link": "https://www.fao.org/4/t1838e/t1838e00.htm",
+   "found_through": "web search",
+   "licence": "(c) FAO 1994. All rights reserved. No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form or by any means without the prior permission of the copyright owner. Applications for permission should be addressed to the Director, Publications Division, Food and Agriculture Organization of the United Nations, Viale delle Terme di Caracalla, 00100 Rome, Italy.",
+   "facts_kept": 0
+  },
+  {
+   "id": "S5",
+   "title": "Appropriate Seed and Grain Storage Systems for Small-scale Farmers: Key Practices for DRR Implementers (FAO)",
+   "link": "https://openknowledge.fao.org/server/api/core/bitstreams/a0b28a0c-0d9b-431f-9716-c9d78ee9ebfd/content",
+   "found_through": "web search",
+   "licence": "© FAO, 2014. FAO encourages the use, reproduction and dissemination of material in this information product. Except where otherwise indicated, material may be copied, downloaded and printed for private study, research and teaching purposes, or for use in non-commercial products or services, provided that appropriate acknowledgement of FAO as the source and copyright holder is given",
+   "facts_kept": 7
+  },
+  {
+   "id": "S6",
+   "title": "RICE Post-harvest Operations, Post-harvest Compendium (FAO)",
+   "link": "https://www.fao.org/fileadmin/user_upload/inpho/docs/Post_Harvest_Compendium_-_RICE.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 14
+  },
+  {
+   "id": "S7",
+   "title": "MILLET Post-harvest Operations, Post-harvest Compendium (FAO)",
+   "link": "https://www.fao.org/fileadmin/user_upload/inpho/docs/Post_Harvest_Compendium_-_MILLET.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 14
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "source": "S1",
+   "claim": "Hold dehydrator or oven drying of food at about 135° to 140° F.",
+   "quote": "A temperature of 135° to 140° F is desirable for dehydrator and oven drying.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Home dehydrator and oven drying of fruits and vegetables",
+   "part": 2
+  },
+  {
+   "id": "F2",
+   "source": "S1",
+   "claim": "Before judging dryness, remove a handful of food and let it cool for a few moments.",
+   "quote": "Before testing foods for desired dryness, remove a handful and cool for a few moments.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Home-dried fruits and vegetables; warm food seems softer and moister than it will when cooled",
+   "part": 2
+  },
+  {
+   "id": "F3",
+   "source": "S1",
+   "claim": "Dried vegetables should be hard and brittle, and dried fruits should be leathery and pliable.",
+   "quote": "Dried vegetables should be hard and brittle. Dried fruits should be leathery and pliable.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Fruits and vegetables; the document gives no moisture percentage and does not cover grain",
+   "part": 2
+  },
+  {
+   "id": "F4",
+   "source": "S1",
+   "claim": "Kill insects or their eggs in sun-dried food by heating it at 150° F for 30 minutes in the oven.",
+   "quote": "Insects or their eggs can be killed by heating dried food at 150° F for 30 minutes in the oven.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Sun-dried foods, which can be contaminated; dehydrated foods are insect-free when removed from the dehydrator",
+   "part": 3
+  },
+  {
+   "id": "F5",
+   "source": "S1",
+   "claim": "As an alternative to oven heating, package dried food and keep it in the home freezer for 48 hours to kill insects.",
+   "quote": "An alternative is to package the food and place it in the home freezer for 48 hours.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Dried food before storage",
+   "part": 3
+  },
+  {
+   "id": "F6",
+   "source": "S1",
+   "claim": "Pack dried food as tightly as possible, without crushing it, into clean, dry, insect-proof containers.",
+   "quote": "Pack food as tightly as possible without crushing into clean, dry, insect-proof containers.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Dried food packaging; glass jars or heavy plastic bags suggested",
+   "part": 3
+  },
+  {
+   "id": "F7",
+   "source": "S1",
+   "claim": "Keep nuts, dry beans and peas from mold growth, because a harmful toxin may be produced if mold growth is allowed to progress.",
+   "quote": "A harmful toxin may be produced if mold growth is allowed to progress.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Stored nuts (especially peanuts), soybeans, dry beans or peas; moisture, temperature and time promote mold",
+   "part": 4
+  },
+  {
+   "id": "F8",
+   "source": "S1",
+   "claim": "Discard any produce that shows any sign of decay.",
+   "quote": "Discard all produce that shows any sign of decay.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Stored fruits and vegetables",
+   "part": 4
+  },
+  {
+   "id": "F9",
+   "source": "S1",
+   "claim": "Discard all food in a jar with mold, even if the mold seems to be only on the surface.",
+   "quote": "Even if mold appears to be only on the surface, discard all food in the container because parts of the mold may not be visible in the food.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Home-canned foods that have not sealed",
+   "part": 4
+  },
+  {
+   "id": "F10",
+   "source": "S1",
+   "claim": "Low-acid foods must be canned in a pressure canner at temperatures above 212° F to prevent botulism.",
+   "quote": "it is absolutely essential that low-acid foods be canned in a pressure canner at temperatures above 212° F.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Home canning of low-acid foods such as beans, corn and peas",
+   "part": 4
+  },
+  {
+   "id": "F11",
+   "source": "S1",
+   "claim": "Cure pumpkins and squash for 10 days at 80° to 85° F before long-term storage.",
+   "quote": "Pumpkins and squash for long-term storage keep better when cured for 10 days at 80° to 85° F.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Pumpkins and squash for long-term storage; if these temperatures are impractical, cure near a furnace",
+   "part": 5
+  },
+  {
+   "id": "F12",
+   "source": "S1",
+   "claim": "After curing, store pumpkins and squash in a dry place at 55° to 60° F.",
+   "quote": "After curing pumpkins and squash, store them in a dry place at 55° to 60° F.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Cured pumpkins and squash; stored at 50° F or below they risk chilling damage",
+   "part": 5
+  },
+  {
+   "id": "F13",
+   "source": "S1",
+   "claim": "Store acorn squash in a dry place at 45° to 50° F, where it keeps well for 35 to 40 days.",
+   "quote": "Acorn squash keep well in a dry place at 45° to 50° F for 35 to 40 days.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Acorn squash, which should not be cured before storing",
+   "part": 5
+  },
+  {
+   "id": "F14",
+   "source": "S1",
+   "claim": "Bury an upright barrel, drainage tile or galvanized garbage can with four inches of its top above ground to keep potatoes, beets, carrots, turnips and apples through winter.",
+   "quote": "you may bury a barrel, drainage tile, or galvanized garbage can upright, with four inches of the top protruding above ground level. This will keep potatoes, beets, carrots, turnips, and apples through winter.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Outdoor storage on a well drained site with a diverting ditch and a covered lid",
+   "part": 5
+  },
+  {
+   "id": "F15",
+   "source": "S1",
+   "claim": "Expect parsnips and carrots to keep all winter, late potatoes 6 to 8 months, cabbage 3 months and onions 6 to 10 months.",
+   "quote": "Generally, you can keep parsnips and carrots all winter, late potatoes 6 to 8 months, cabbage 3 months, onions 6 to 10 months, and pumpkins, squash, root crops, and tomatoes 3 to 6 months.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Typical storage under good temperature and humidity control; the document says exact storage life is hard to predict",
+   "part": 5
+  },
+  {
+   "id": "F16",
+   "source": "S1",
+   "claim": "Use cider or white distilled vinegar of 4% to 6% acidity for making pickles.",
+   "quote": "Use cider or white distilled vinegar of 4% to 6% acidity (40 to 60 grain).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Pickles; do not use vinegar of unknown acidity or dilute it unless the recipe says so",
+   "part": 5
+  },
+  {
+   "id": "F17",
+   "source": "S2",
+   "claim": "Dip cut potato cubes in a brine of 1 teaspoon salt to 1 quart of water to keep them from darkening before canning.",
+   "quote": "Dip cubes in brine (1 teaspoon salt to 1 quart water) to prevent darkening.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Potatoes, cubed, for home canning",
+   "part": 5
+  },
+  {
+   "id": "F18",
+   "source": "S2",
+   "claim": "Wash and pare potatoes, then cut them into ½-inch cubes before canning.",
+   "quote": "Wash, pare, and cut potatoes into ½-inch cubes.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Potatoes, cubed, for home canning",
+   "part": 5
+  },
+  {
+   "id": "F19",
+   "source": "S2",
+   "claim": "Use whole potatoes 1 to 2½ inches in diameter for canning, and cook them in boiling water for 10 minutes before packing.",
+   "quote": "Use potatoes 1 to 2½ inches in diameter. Wash, pare, and cook in boiling water for 10 minutes.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Potatoes, whole, for home canning",
+   "part": 5
+  },
+  {
+   "id": "F20",
+   "source": "S2",
+   "claim": "Cut pumpkin into 1-inch cubes after removing the seeds and paring it, then add just enough water to cover and bring to a boil.",
+   "quote": "Wash pumpkin, remove seeds, and pare. Cut into 1-inch cubes. Add just enough water to cover; bring to boil.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Pumpkin, cubed, for home canning",
+   "part": 5
+  },
+  {
+   "id": "F21",
+   "source": "S2",
+   "claim": "Boil sweetpotatoes or steam them until partially soft, about 20 to 30 minutes, before skinning and cutting them for canning.",
+   "quote": "Boil or steam until partially soft (20 to 30 minutes). Skin.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Sweetpotatoes, dry pack, for home canning",
+   "part": 5
+  },
+  {
+   "id": "F22",
+   "source": "S2",
+   "claim": "Cover beets with boiling water and boil them 15 to 25 minutes, depending on size, until the skins slip easily.",
+   "quote": "Cover with boiling water and boil until skins slip easily—15 to 25 minutes, depending on size.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Beets, for home canning",
+   "part": 5
+  },
+  {
+   "id": "F23",
+   "source": "S2",
+   "claim": "Do not process food in an oven, because jars may explode and the food may not get hot enough to destroy spoilage bacteria.",
+   "quote": "No, oven canning is dangerous. Jars may explode.",
+   "context_quote": "Questions and Answers: Is it safe to process foods in the oven?",
+   "kind": "hazard",
+   "limits": "Home canning of fruits and vegetables",
+   "part": 5
+  },
+  {
+   "id": "F24",
+   "source": "S3",
+   "claim": "Close all holes in doors, the roof and similar openings where pests can enter the store.",
+   "quote": "Close all holes in doors, roof, etc. where pests can enter.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "grain store building",
+   "part": 3
+  },
+  {
+   "id": "F25",
+   "source": "S5",
+   "claim": "Dry grain has a moisture content of about 6 to 15 percent, depending on the grain type.",
+   "quote": "The moisture content of dry grain ranges from 6 to 15 percent depending on the type of grain.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Dry grain in general; the exact safe level depends on grain type",
+   "part": 1
+  },
+  {
+   "id": "F26",
+   "source": "S5",
+   "claim": "To check dryness with salt, shake a grain sample with dry salt in a clean dry glass jar for several minutes.",
+   "quote": "Another simple method is to shake a sample of grain with dry salt in a clean dry glass jar for several minutes.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Home test without a meter",
+   "part": 2
+  },
+  {
+   "id": "F27",
+   "source": "S5",
+   "claim": "If the salt-and-grain test leaves the glass jar surface clear of salt, the grain is dry enough to be put in storage; if salt sticks to the sides, the grain is still too moist.",
+   "quote": "If the jar surface is clear of salt, it means the grain is dry enough to be put in storage.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Salt jar test on dry grain",
+   "part": 2
+  },
+  {
+   "id": "F28",
+   "source": "S5",
+   "claim": "Keep the relative humidity in the store below 65 percent, because above that mould and storage insects can develop and damage stored grain and seed.",
+   "quote": "If the relative humidity exceeds 65 percent, mould and storage insects can develop and stored grain and seed are susceptible to deterioration.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Storage facility air around stored grain",
+   "part": 1
+  },
+  {
+   "id": "F29",
+   "source": "S5",
+   "claim": "Aflatoxins cannot be destroyed or removed by cooking or heating, so mouldy grain that contains them must not be relied on as safe food.",
+   "quote": "Aflatoxins can be found in all grains that have been attacked by mould, and cannot be destroyed or removed by cooking or heating the grain.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Any grain attacked by mould",
+   "part": 4
+  },
+  {
+   "id": "F30",
+   "source": "S5",
+   "claim": "Mould grows fastest at temperatures of about 21 to 32 ºC and relative humidity of 65 to 90 percent.",
+   "quote": "The optimum conditions for mould growth are temperatures of between 21 and 32 ºC and relative humidity of between 65 and 90 percent.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Stored grain and seed",
+   "part": 4
+  },
+  {
+   "id": "F31",
+   "source": "S5",
+   "claim": "Simple field test kits exist for checking stored grain for aflatoxin.",
+   "quote": "There are simple field kits to test the presence of aflatoxins in stored grains.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Stored grain; kit details not given in the document",
+   "part": 4
+  },
+  {
+   "id": "F32",
+   "source": "S6",
+   "claim": "Dry paddy to about 14 percent moisture content (wet basis) for safe storage.",
+   "quote": "Paddy needs to be dried to about 14 percent moisture content for safe storage.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Paddy (rice grain) in commercial mill storage; the document gives no figures for other grains",
+   "part": 1
+  },
+  {
+   "id": "F33",
+   "source": "S6",
+   "claim": "Grain for storage of more than six months should be dried to below 12 percent moisture content.",
+   "quote": "Lower grain moisture content than 12 percent is appropriate for storage of more than six months.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Paddy (rice grain); longer storage periods",
+   "part": 1
+  },
+  {
+   "id": "F34",
+   "source": "S6",
+   "claim": "At 14 percent moisture content or less, wet basis, paddy is less likely to suffer fungal infestation and keeps its germination potential.",
+   "quote": "At moisture content of 14 percent or less, wet basis, paddy will be less susceptible to fungal infestations and likely retain its germination potential.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Paddy (rice grain)",
+   "part": 1
+  },
+  {
+   "id": "F35",
+   "source": "S6",
+   "claim": "Newly harvested paddy must be dried within 24 hours; it may be held at no more than 18 percent moisture for temporary storage of up to two weeks.",
+   "quote": "Newly harvested grain with high moisture content must therefore be dried within 24 hours to about l4 percent for safe storage and milling or to at most 18 percent for temporary storage of up to two weeks",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Paddy at high harvest moisture; temporary storage only if drying capacity is limited",
+   "part": 1
+  },
+  {
+   "id": "F36",
+   "source": "S6",
+   "claim": "Critical moisture content varies by variety, from 11 to 16 percent, below which grain fissures when it takes up moisture again.",
+   "quote": "Drying should consider the varietal differences in critical moisture content (11-16 percent), below which the grain fissures upon moisture adsorption",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rice varieties; relevant when choosing a final dryness target",
+   "part": 1
+  },
+  {
+   "id": "F37",
+   "source": "S6",
+   "claim": "For paddy intended for seed or milling, use drying air heated to about 43°C.",
+   "quote": "A heated air temperature of 43oC is recommended in drying paddy for seeds or for food grain milling.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Heated-air drying of paddy for seed or food grain milling",
+   "part": 2
+  },
+  {
+   "id": "F38",
+   "source": "S6",
+   "claim": "Dry grain slowly to preserve its viability and wholeness.",
+   "quote": "Slow drying is recommended to preserve the viability and wholeness of the grain.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Paddy drying with heated air",
+   "part": 2
+  },
+  {
+   "id": "F39",
+   "source": "S6",
+   "claim": "Insects and mites are most active when the equilibrium relative humidity inside the grain mass is about 60-80 percent.",
+   "quote": "Insects and mites will be most active when the equilibrium relative humidity inside the grain mass gets to about 60-80 percent",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Stored paddy; humidity inside the grain mass",
+   "part": 3
+  },
+  {
+   "id": "F40",
+   "source": "S6",
+   "claim": "Storage containers must have no large or small openings, so that rodents, birds and insects cannot reach the grain.",
+   "quote": "Storage containers must be free from large and small openings to prevent vertebrate pests and insects to gain access to the stored grain.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Any container or store for paddy",
+   "part": 3
+  },
+  {
+   "id": "F41",
+   "source": "S6",
+   "claim": "Fit each raised storage post with a galvanised iron cone guard or a circular wooden plate barrier to keep rodents out.",
+   "quote": "Rodents are kept out by enveloping each post by a galvanised iron sheet cone guard or a circular horizontal wooden plate barrier.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Elevated grain platforms with posts, as used by farmers in Lao PDR",
+   "part": 3
+  },
+  {
+   "id": "F42",
+   "source": "S6",
+   "claim": "Cold outside air aeration is less effective where temperatures stay above 15 to 18°C.",
+   "quote": "will not be as effective in semi-tropical and tropical conditions where temperatures are above 15 to 18oC required to prevent rapid increase of insect population.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Semi-tropical and tropical climates; aeration as an insect control",
+   "part": 3
+  },
+  {
+   "id": "F43",
+   "source": "S6",
+   "claim": "Airtight (hermetic) storage needs no added pesticides, inert gas or energy inputs, but the seal must be kept intact.",
+   "quote": "The process is simple, self-regulating, and requires no added pesticides, inert gas or energy inputs.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Sealed enclosure with clean, dry grain; maintenance of the hermetic seal and moisture migration are problems",
+   "part": 3
+  },
+  {
+   "id": "F44",
+   "source": "S6",
+   "claim": "Clean stores by brushing and washing, and dispose of all residues that contain or support live insects.",
+   "quote": "Cleaning should involve brushing and washing and disposal of all residues containing or supporting live insects.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Grain stores, mill machinery and premises",
+   "part": 3
+  },
+  {
+   "id": "F45",
+   "source": "S6",
+   "claim": "Parboiled rice is susceptible to high aflatoxin levels caused by fungal growth.",
+   "quote": "Parboiled rice is susceptible to high aflatoxin level from fungal growth.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Parboiled rice; the document does not cover ergot",
+   "part": 4
+  },
+  {
+   "id": "F46",
+   "source": "S7",
+   "claim": "Millet stored as grain can be kept for up to 4-5 years in simple storage facilities such as traditional granaries when it is properly dried and harvested in dry weather.",
+   "quote": "Most millets have excellent storage properties and can be kept for up to 4-5 years in simple storage facilities such as traditional granaries.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Millet grain stored in simple traditional granaries, harvested and stored in dry weather",
+   "part": 2
+  },
+  {
+   "id": "F47",
+   "source": "S7",
+   "claim": "Millet grains harvested in the rainy season may be left to dry in the field for up to two weeks, then dried further on mats or plastic sheets in the sun after threshing.",
+   "quote": "Millet grains harvested during rainy season may be left to dry in the field for up to two weeks. Further drying if required is completed after threshing on mats laid down on the sun, or plastic sheets",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Millet harvested during the rainy season",
+   "part": 2
+  },
+  {
+   "id": "F48",
+   "source": "S7",
+   "claim": "For unheated air drying of sorghum, use an airflow of 0.02 m3/s per m3 of grain at 14 percent moisture content (wet basis), rising to 0.04 m3/s per m3 at 20 percent moisture content; the same rates are recommended for millets.",
+   "quote": "The recommended air flow rates for drying sorghum are 0.02 m3/s per m3 of sorghum at 14 percent moisture content (wb) up to 0.04 m3/s per m3 of sorghum at 20 percent moisture content (wb).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Unheated air drying; moisture content on wet basis; sorghum, same rates for millets",
+   "part": 1
+  },
+  {
+   "id": "F49",
+   "source": "S7",
+   "claim": "Storage life of millet is inversely related to temperature and relative humidity, so quality can be maintained by reducing storage temperature and humidity or moisture content.",
+   "quote": "Storage life in millets is inversely related to temperature and relative humidity in storage. Quality can be maintained by reducing storage temperature and humidity or moisture content",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Stored millet grain",
+   "part": 2
+  },
+  {
+   "id": "F50",
+   "source": "S7",
+   "claim": "Rodents bore holes in bags and contaminate grain with their excreta in traditional storage; farmers in some countries fit rat guards on mud-and-straw structures to check infestation.",
+   "quote": "farmers use rat guards on mud-and-straw structures in order to check the infestation of rodents",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Traditional storage structures in Tanzania, Uganda, Kenya and Malawi",
+   "part": 3
+  },
+  {
+   "id": "F51",
+   "source": "S7",
+   "claim": "Air-tight storage drums, mud straw bins, and earthenware pots and jars are traditional storage containers that can be used to store millet.",
+   "quote": "Other traditional storage structures, which can be used to store millet, include sealed storage drum (Figure 19), mud straw bins (Figure 20) And earthenware pot and jar (Figure 21).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Traditional on-farm millet storage",
+   "part": 2
+  },
+  {
+   "id": "F52",
+   "source": "S7",
+   "claim": "Pearl millet grains are large enough to be seriously damaged by the storage pests Rhyzopertha dominica and Trogoderma granarium, so millet is not immune to insect attack, except for very small-grained millets such as tef and fonio.",
+   "quote": "The grains of pearl millet are sufficiently large for the destructive attack by the major pests such as Rhyzopertha dominica and Trogoderma granarium",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Pearl millet in storage; not tef or fonio",
+   "part": 3
+  },
+  {
+   "id": "F53",
+   "source": "S7",
+   "claim": "The major storage pests Rhyzopertha dominica and Trogoderma granarium are well adapted to extremely dry conditions and can cause serious damage even where grain is very dry.",
+   "quote": "the major pests R. dominica and T. granarium are relatively well adapted to extremely dry conditions and will cause serious damage",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Stored millet in dry conditions",
+   "part": 3
+  },
+  {
+   "id": "F54",
+   "source": "S7",
+   "claim": "Mycotoxin studies on millet are few; Aspergillus terreus, a producer of patulin, has been isolated from pearl millet, and Claviceps fusiformis, which produces alkaloids, is widely distributed on pearl millet and reduces yield and quality.",
+   "quote": "Aspergillus terreus, a producer of patulin, has been isolated from pearl millet. A lot of other toxigenic fungi have also been isolated. Claviceps fusiformis Loveless, which produces alkaloids, is widely distributed on pearl millet",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Pearl millet in the field and storage",
+   "part": 4
+  },
+  {
+   "id": "F55",
+   "source": "S7",
+   "claim": "Millet is traditionally threshed by beating the heads with sticks or clubs on a mat, canvas or bare ground, sometimes after stuffing the heads into bags first to ease grain collection.",
+   "quote": "It entails beating the millet heads with sticks or clubs repeatedly until almost all the grains are detached from the heads.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Manual threshing of millet",
+   "part": 2
+  },
+  {
+   "id": "F56",
+   "source": "S7",
+   "claim": "Millet grain can be packed in hessian or sisal bags and sealed for transport, or in bags sewn from polythene for transport or storage.",
+   "quote": "kg hessian/sisal bags and sealed ready for transportation to distant markets (personal experience). Sometimes millet grains may be packed in bags sewn from artificial polythene bags for either transportation or storage.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Packing of millet grain for transport or storage",
+   "part": 2
+  },
+  {
+   "id": "F57",
+   "source": "S7",
+   "claim": "Ogi, a fermented porridge, is made by soaking whole grain in water at room temperature for two or three days, then washing, crushing and sieving it, and letting the endosperm chunks ferment for several hours.",
+   "quote": "It is prepared by soaking whole grain in water at room temperature for two or three days, and the steeped grain is washed and crushed in a slurry of water and sieved through a thin cloth to remove bran.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Ogi from millets or sorghum, Nigeria and parts of Ghana",
+   "part": 5
+  },
+  {
+   "id": "F58",
+   "source": "S7",
+   "claim": "For injera, the flour is fermented for about 48 hours before a fresh batch of gelatinized flour is added to hasten secondary fermentation.",
+   "quote": "Injera preparation starts by fermenting the flour for about 48 hours.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Injera from tef or finger millet",
+   "part": 5
+  },
+  {
+   "id": "F59",
+   "source": "S7",
+   "claim": "In Botswana and Sudan, millet flour is soured and fermented for at least 18 hours before cooking into a fermented porridge.",
+   "quote": "the flour is soured and fermented for at least 18 hours before cooking, resulting in a fermented porridge",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Fermented millet porridge in Botswana and Sudan",
+   "part": 5
+  }
+ ],
+ "parts": [
+  "Safe moisture content for storing each grain",
+  "Judging grain dryness without a meter, and drying it",
+  "Keeping out insects and rodents without modern pesticides",
+  "Mould poisons such as aflatoxin and ergot: spotting and avoiding them",
+  "Storing potatoes and roots, and preserving by salting, drying and fermenting"
+ ]
+}

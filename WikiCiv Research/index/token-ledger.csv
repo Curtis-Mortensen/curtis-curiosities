@@ -222,3 +222,253 @@ time_utc,stage,job,counted_tokens,cache_reads,web_searches,list_price_usd,ok
 2026-12-24T20:20:02+00:00,find pages,11-storing-food r2,74369,4036,3,0.04002,True
 2026-12-24T20:20:06+00:00,find pages,13-toilets-and-cholera r2,53995,4007,2,0.02792,True
 2026-12-24T20:20:07+00:00,find pages,08-safe-water r2,67811,4031,3,0.03946,True
+2026-12-24T20:21:04+00:00,extract facts,14-wounds-and-childbirth/4 r2,18877,745,0,0.00411,True
+2026-12-24T20:21:10+00:00,extract facts,14-wounds-and-childbirth/3 r2,19073,745,0,0.00471,True
+2026-12-24T20:21:11+00:00,check facts,14-wounds-and-childbirth/4 r2,6337,550,0,0.00167,True
+2026-12-24T20:21:19+00:00,extract facts,13-toilets-and-cholera/4 r2,22126,745,0,0.0059,True
+2026-12-24T20:21:21+00:00,extract facts,13-toilets-and-cholera/1 r2,21936,745,0,0.00619,True
+2026-12-24T20:21:22+00:00,extract facts,08-safe-water/3 r2,23017,745,0,0.00637,True
+2026-12-24T20:21:24+00:00,extract facts,08-safe-water/2 r2,22894,745,0,0.00655,True
+2026-12-24T20:21:26+00:00,check facts,14-wounds-and-childbirth/3 r2,12682,550,0,0.00358,True
+2026-12-24T20:21:27+00:00,extract facts,14-wounds-and-childbirth/1 r2,26594,745,0,0.00763,True
+2026-12-24T20:21:29+00:00,check facts,08-safe-water/3 r2,7265,550,0,0.00185,True
+2026-12-24T20:21:30+00:00,extract facts,08-safe-water/1 r2,14977,745,0,0.00539,True
+2026-12-24T20:21:31+00:00,check facts,13-toilets-and-cholera/4 r2,7463,550,0,0.00231,True
+2026-12-24T20:21:31+00:00,extract facts,14-wounds-and-childbirth/5 r2,22669,745,0,0.00631,True
+2026-12-24T20:21:32+00:00,check facts,13-toilets-and-cholera/1 r2,8999,550,0,0.00245,True
+2026-12-24T20:21:35+00:00,extract facts,08-safe-water/4 r2,28577,745,0,0.00874,True
+2026-12-24T20:21:37+00:00,check facts,14-wounds-and-childbirth/1 r2,9490,550,0,0.00251,True
+2026-12-24T20:21:40+00:00,extract facts,13-toilets-and-cholera/2 r2,29336,745,0,0.00912,True
+2026-12-24T20:21:41+00:00,check facts,08-safe-water/1 r2,12606,550,0,0.00323,True
+2026-12-24T20:21:42+00:00,check facts,08-safe-water/2 r2,12359,550,0,0.00377,True
+2026-12-24T20:21:45+00:00,check facts,14-wounds-and-childbirth/5 r2,10963,550,0,0.00318,True
+2026-12-24T20:21:46+00:00,extract facts,13-toilets-and-cholera/3 r2,42645,19923,0,0.01279,True
+2026-12-24T20:21:47+00:00,check facts,08-safe-water/4 r2,11346,550,0,0.00309,True
+2026-12-24T20:21:49+00:00,extract facts,14-wounds-and-childbirth/2 r2,30799,745,0,0.01035,True
+2026-12-24T20:21:49+00:00,extract facts,13-toilets-and-cholera/6 r2,9417,745,0,0.0032,True
+2026-12-24T20:21:49+00:00,check facts,13-toilets-and-cholera/2 r2,7996,550,0,0.00222,True
+2026-12-24T20:21:54+00:00,check facts,13-toilets-and-cholera/6 r2,3531,550,0,0.00103,True
+2026-12-24T20:21:58+00:00,extract facts,08-safe-water/5 r2,13606,745,0,0.00496,True
+2026-12-24T20:22:00+00:00,check facts,08-safe-water/5 r2,2017,550,0,0.00046,True
+2026-12-24T20:22:01+00:00,extract facts,13-toilets-and-cholera/5 r2,23882,745,0,0.00716,True
+2026-12-24T20:22:06+00:00,check facts,13-toilets-and-cholera/3 r2,14127,550,0,0.00415,True
+2026-12-24T20:22:07+00:00,check facts,13-toilets-and-cholera/5 r2,8051,550,0,0.00196,True
+2026-12-24T20:22:08+00:00,extract facts,08-safe-water/6 r2,13725,745,0,0.00489,True
+2026-12-24T20:22:08+00:00,check facts,14-wounds-and-childbirth/2 r2,12316,550,0,0.00384,True
+2026-12-24T20:22:11+00:00,extract facts,11-storing-food/4 r2,3706,745,0,0.00088,True
+2026-12-24T20:22:11+00:00,check facts,08-safe-water/6 r2,2157,550,0,0.00056,True
+2026-12-24T20:22:12+00:00,extract facts,08-safe-water/7 r2,11985,745,0,0.00478,True
+2026-12-24T20:22:15+00:00,extract facts,13-toilets-and-cholera/7 r2,13071,745,0,0.00467,True
+2026-12-24T20:22:19+00:00,check facts,13-toilets-and-cholera/7 r2,2848,550,0,0.00079,True
+2026-12-24T20:22:21+00:00,check facts,08-safe-water/7 r2,8199,550,0,0.00217,True
+2026-12-24T20:22:26+00:00,extract facts,11-storing-food/2 r2,24698,745,0,0.00631,True
+2026-12-24T20:22:36+00:00,check facts,11-storing-food/2 r2,8175,550,0,0.00229,True
+2026-12-24T20:22:40+00:00,extract facts,11-storing-food/3 r2,25797,745,0,0.00773,True
+2026-12-24T20:22:43+00:00,extract facts,11-storing-food/1 r2,26097,745,0,0.00803,True
+2026-12-24T20:22:43+00:00,check facts,11-storing-food/3 r2,2067,550,0,0.0005,True
+2026-12-24T20:22:46+00:00,extract facts,11-storing-food/5 r2,24867,745,0,0.00774,True
+2026-12-24T20:22:53+00:00,check facts,11-storing-food/1 r2,9869,550,0,0.00265,True
+2026-12-24T20:22:54+00:00,extract facts,11-storing-food/7 r2,20310,745,0,0.00492,True
+2026-12-24T20:22:57+00:00,check facts,11-storing-food/5 r2,6694,550,0,0.002,True
+2026-12-24T20:23:07+00:00,extract facts,11-storing-food/6 r2,23296,745,0,0.00716,True
+2026-12-24T20:23:07+00:00,check facts,11-storing-food/7 r2,11830,550,0,0.00326,True
+2026-12-24T20:23:21+00:00,check facts,11-storing-food/6 r2,10689,550,0,0.00307,True
+2026-12-24T20:24:03+00:00,write cards,14-wounds-and-childbirth,17834,0,0,0.00694,True
+2026-12-24T20:24:04+00:00,write cards,13-toilets-and-cholera,16779,0,0,0.00661,True
+2026-12-24T20:24:08+00:00,write cards,11-storing-food,18284,0,0,0.00719,True
+2026-12-24T20:24:30+00:00,audit cards,14-wounds-and-childbirth,19257,0,0,0.00602,True
+2026-12-24T20:24:31+00:00,audit cards,13-toilets-and-cholera,17343,608,0,0.00565,True
+2026-12-24T20:24:34+00:00,audit cards,11-storing-food,19224,608,0,0.00588,True
+2026-12-24T20:24:41+00:00,write cards,08-safe-water,35339,0,0,0.01325,True
+2026-12-24T20:25:15+00:00,audit cards,08-safe-water,23136,608,0,0.00734,True
+2026-12-24T20:25:31+00:00,find pages,15-soil-fertility r2,77578,3988,3,0.04095,True
+2026-12-24T20:25:32+00:00,find pages,01-scrap-alloy r2,50719,4027,2,0.02749,True
+2026-12-24T20:25:33+00:00,find pages,02-never-cut-or-melt r2,113318,4083,5,0.06466,True
+2026-12-24T20:27:14+00:00,extract facts,02-never-cut-or-melt/2 r2,6811,745,0,0.00214,True
+2026-12-24T20:27:18+00:00,check facts,02-never-cut-or-melt/2 r2,4284,550,0,0.00109,True
+2026-12-24T20:27:24+00:00,extract facts,21-feeding-people/2 r2,22705,745,0,0.00626,True
+2026-12-24T20:27:25+00:00,extract facts,01-scrap-alloy/3 r2,21925,745,0,0.00616,True
+2026-12-24T20:27:25+00:00,extract facts,02-never-cut-or-melt/3 r2,21461,745,0,0.00599,True
+2026-12-24T20:27:26+00:00,extract facts,02-never-cut-or-melt/1 r2,24145,745,0,0.00664,True
+2026-12-24T20:27:27+00:00,extract facts,01-scrap-alloy/1 r2,27536,745,0,0.00729,True
+2026-12-24T20:27:29+00:00,extract facts,21-feeding-people/3 r2,23364,745,0,0.00683,True
+2026-12-24T20:27:31+00:00,extract facts,21-feeding-people/4 r2,25337,745,0,0.00737,True
+2026-12-24T20:27:32+00:00,extract facts,01-scrap-alloy/2 r2,26288,745,0,0.00742,True
+2026-12-24T20:27:32+00:00,check facts,02-never-cut-or-melt/3 r2,5461,550,0,0.00147,True
+2026-12-24T20:27:33+00:00,check facts,01-scrap-alloy/1 r2,6035,550,0,0.00154,True
+2026-12-24T20:27:36+00:00,check facts,01-scrap-alloy/3 r2,8143,550,0,0.00231,True
+2026-12-24T20:27:37+00:00,check facts,21-feeding-people/2 r2,10960,550,0,0.00303,True
+2026-12-24T20:27:37+00:00,check facts,02-never-cut-or-melt/1 r2,10799,550,0,0.00296,True
+2026-12-24T20:27:40+00:00,extract facts,21-feeding-people/1 r2,27009,745,0,0.00843,True
+2026-12-24T20:27:41+00:00,check facts,21-feeding-people/3 r2,10751,550,0,0.003,True
+2026-12-24T20:27:42+00:00,extract facts,01-scrap-alloy/4 r2,29099,745,0,0.00884,True
+2026-12-24T20:27:48+00:00,check facts,21-feeding-people/4 r2,12210,550,0,0.00357,True
+2026-12-24T20:27:50+00:00,check facts,01-scrap-alloy/2 r2,9007,550,0,0.00307,True
+2026-12-24T20:27:51+00:00,check facts,01-scrap-alloy/4 r2,5633,550,0,0.00166,True
+2026-12-24T20:27:55+00:00,extract facts,01-scrap-alloy/6 r2,21669,745,0,0.00575,True
+2026-12-24T20:27:59+00:00,extract facts,01-scrap-alloy/5 r2,26290,745,0,0.00737,True
+2026-12-24T20:28:03+00:00,check facts,01-scrap-alloy/6 r2,5927,550,0,0.00164,True
+2026-12-24T20:28:04+00:00,check facts,21-feeding-people/1 r2,15927,550,0,0.00469,True
+2026-12-24T20:28:04+00:00,extract facts,21-feeding-people/5 r2,25097,745,0,0.00732,True
+2026-12-24T20:28:06+00:00,check facts,01-scrap-alloy/5 r2,7205,550,0,0.00185,True
+2026-12-24T20:28:12+00:00,extract facts,01-scrap-alloy/7 r2,26882,745,0,0.00698,True
+2026-12-24T20:28:14+00:00,extract facts,15-soil-fertility/1 r2,26877,745,0,0.0084,True
+2026-12-24T20:28:16+00:00,extract facts,15-soil-fertility/2 r2,26785,745,0,0.00858,True
+2026-12-24T20:28:19+00:00,extract facts,15-soil-fertility/4 r2,24641,745,0,0.00835,True
+2026-12-24T20:28:21+00:00,check facts,21-feeding-people/5 r2,12862,550,0,0.00366,True
+2026-12-24T20:28:22+00:00,check facts,01-scrap-alloy/7 r2,7769,550,0,0.00219,True
+2026-12-24T20:28:26+00:00,check facts,15-soil-fertility/2 r2,10833,550,0,0.00283,True
+2026-12-24T20:28:28+00:00,check facts,15-soil-fertility/1 r2,10929,550,0,0.00308,True
+2026-12-24T20:28:30+00:00,extract facts,15-soil-fertility/3 r2,34771,745,0,0.01126,True
+2026-12-24T20:28:31+00:00,check facts,15-soil-fertility/4 r2,10990,550,0,0.00301,True
+2026-12-24T20:28:45+00:00,check facts,15-soil-fertility/3 r2,13610,550,0,0.00376,True
+2026-12-24T20:28:50+00:00,extract facts,15-soil-fertility/5 r2,21395,745,0,0.00622,True
+2026-12-24T20:28:58+00:00,extract facts,15-soil-fertility/7 r2,31331,19438,0,0.00875,True
+2026-12-24T20:29:00+00:00,extract facts,15-soil-fertility/6 r2,26924,745,0,0.00806,True
+2026-12-24T20:29:00+00:00,check facts,15-soil-fertility/5 r2,8236,550,0,0.00233,True
+2026-12-24T20:29:08+00:00,check facts,15-soil-fertility/7 r2,9278,550,0,0.00248,True
+2026-12-24T20:29:13+00:00,check facts,15-soil-fertility/6 r2,12888,550,0,0.00346,True
+2026-12-24T20:29:56+00:00,write cards,21-feeding-people,18627,0,0,0.007,True
+2026-12-24T20:30:04+00:00,write cards,01-scrap-alloy,23001,0,0,0.00828,True
+2026-12-24T20:30:06+00:00,write cards,15-soil-fertility,24266,0,0,0.00895,True
+2026-12-24T20:30:10+00:00,write cards,02-never-cut-or-melt,20294,0,0,0.00831,True
+2026-12-24T20:30:31+00:00,audit cards,15-soil-fertility,24286,608,0,0.00685,True
+2026-12-24T20:30:31+00:00,audit cards,01-scrap-alloy,17709,608,0,0.00575,True
+2026-12-24T20:30:32+00:00,audit cards,21-feeding-people,24595,608,0,0.00791,True
+2026-12-24T20:30:40+00:00,audit cards,02-never-cut-or-melt,20030,608,0,0.00641,True
+2026-12-24T20:30:54+00:00,find pages,03-cold-dim-summer r2,70242,4031,3,0.03951,True
+2026-12-24T20:30:55+00:00,find pages,09-local-medicines r2,45922,4041,2,0.02657,True
+2026-12-24T20:30:55+00:00,find pages,05-hand-soil-tests r2,76668,4017,3,0.04031,True
+2026-12-24T20:30:56+00:00,find pages,12-saving-seed r2,93687,3976,4,0.05244,True
+2026-12-24T20:31:39+00:00,extract facts,03-cold-dim-summer/1 r2,11793,745,0,0.00249,True
+2026-12-24T20:31:40+00:00,extract facts,03-cold-dim-summer/3 r2,9067,745,0,0.002,True
+2026-12-24T20:31:54+00:00,extract facts,03-cold-dim-summer/4 r2,23954,745,0,0.00623,True
+2026-12-24T20:31:55+00:00,extract facts,03-cold-dim-summer/2 r2,11898,745,0,0.0039,True
+2026-12-24T20:32:00+00:00,extract facts,09-local-medicines/4 r2,27489,745,0,0.00751,True
+2026-12-24T20:32:02+00:00,check facts,03-cold-dim-summer/2 r2,6471,550,0,0.00179,True
+2026-12-24T20:32:04+00:00,extract facts,12-saving-seed/2 r2,24051,745,0,0.00712,True
+2026-12-24T20:32:05+00:00,check facts,03-cold-dim-summer/4 r2,9824,550,0,0.00265,True
+2026-12-24T20:32:06+00:00,extract facts,09-local-medicines/1 r2,22081,745,0,0.00688,True
+2026-12-24T20:32:12+00:00,extract facts,09-local-medicines/3 r2,27770,745,0,0.00851,True
+2026-12-24T20:32:12+00:00,check facts,09-local-medicines/4 r2,12882,550,0,0.00339,True
+2026-12-24T20:32:13+00:00,extract facts,12-saving-seed/4 r2,26170,745,0,0.00822,True
+2026-12-24T20:32:13+00:00,check facts,09-local-medicines/1 r2,3855,550,0,0.00119,True
+2026-12-24T20:32:15+00:00,check facts,12-saving-seed/2 r2,10400,550,0,0.00285,True
+2026-12-24T20:32:16+00:00,extract facts,12-saving-seed/1 r2,27308,745,0,0.0085,True
+2026-12-24T20:32:16+00:00,extract facts,09-local-medicines/2 r2,30585,745,0,0.0094,True
+2026-12-24T20:32:18+00:00,extract facts,12-saving-seed/3 r2,28731,745,0,0.00912,True
+2026-12-24T20:32:19+00:00,extract facts,03-cold-dim-summer/5 r2,27453,745,0,0.00883,True
+2026-12-24T20:32:20+00:00,check facts,12-saving-seed/4 r2,8071,550,0,0.002,True
+2026-12-24T20:32:26+00:00,extract facts,12-saving-seed/5 r2,20179,745,0,0.00488,True
+2026-12-24T20:32:28+00:00,check facts,12-saving-seed/3 r2,10126,550,0,0.00269,True
+2026-12-24T20:32:30+00:00,check facts,12-saving-seed/1 r2,9769,550,0,0.00286,True
+2026-12-24T20:32:31+00:00,check facts,09-local-medicines/3 r2,11481,550,0,0.00362,True
+2026-12-24T20:32:35+00:00,check facts,09-local-medicines/2 r2,12539,550,0,0.00377,True
+2026-12-24T20:32:36+00:00,check facts,03-cold-dim-summer/5 r2,14049,550,0,0.00403,True
+2026-12-24T20:32:42+00:00,extract facts,09-local-medicines/5 r2,21869,745,0,0.00687,True
+2026-12-24T20:32:43+00:00,extract facts,09-local-medicines/7 r2,5922,745,0,0.00206,True
+2026-12-24T20:32:43+00:00,extract facts,09-local-medicines/6 r2,25529,745,0,0.00758,True
+2026-12-24T20:32:45+00:00,extract facts,12-saving-seed/6 r2,24115,745,0,0.00685,True
+2026-12-24T20:32:45+00:00,check facts,09-local-medicines/5 r2,2093,550,0,0.00052,True
+2026-12-24T20:32:48+00:00,check facts,12-saving-seed/5 r2,14438,550,0,0.0045,True
+2026-12-24T20:32:51+00:00,check facts,09-local-medicines/7 r2,5739,550,0,0.00166,True
+2026-12-24T20:32:53+00:00,check facts,12-saving-seed/6 r2,9473,550,0,0.00248,True
+2026-12-24T20:32:54+00:00,check facts,09-local-medicines/6 r2,4941,550,0,0.00168,True
+2026-12-24T20:32:56+00:00,extract facts,12-saving-seed/7 r2,23963,745,0,0.00704,True
+2026-12-24T20:32:58+00:00,extract facts,05-hand-soil-tests/2 r2,25543,745,0,0.00677,True
+2026-12-24T20:33:06+00:00,check facts,12-saving-seed/7 r2,9805,550,0,0.00258,True
+2026-12-24T20:33:07+00:00,check facts,05-hand-soil-tests/2 r2,9276,550,0,0.00244,True
+2026-12-24T20:33:07+00:00,extract facts,05-hand-soil-tests/3 r2,25525,745,0,0.00767,True
+2026-12-24T20:33:08+00:00,extract facts,05-hand-soil-tests/1 r2,27214,745,0,0.008,True
+2026-12-24T20:33:17+00:00,extract facts,05-hand-soil-tests/4 r2,37762,18495,0,0.01116,True
+2026-12-24T20:33:22+00:00,check facts,05-hand-soil-tests/1 r2,11792,550,0,0.00339,True
+2026-12-24T20:33:25+00:00,check facts,05-hand-soil-tests/3 r2,9804,550,0,0.00314,True
+2026-12-24T20:33:29+00:00,check facts,05-hand-soil-tests/4 r2,10513,550,0,0.00295,True
+2026-12-24T20:33:30+00:00,extract facts,05-hand-soil-tests/6 r2,4242,745,0,0.00145,True
+2026-12-24T20:33:33+00:00,check facts,05-hand-soil-tests/6 r2,3422,550,0,0.00084,True
+2026-12-24T20:33:37+00:00,extract facts,05-hand-soil-tests/5 r2,26261,745,0,0.00761,True
+2026-12-24T20:33:53+00:00,check facts,05-hand-soil-tests/5 r2,10183,550,0,0.00311,True
+2026-12-24T20:34:19+00:00,extract facts,05-hand-soil-tests/7 r2,32897,745,0,0.01073,True
+2026-12-24T20:34:39+00:00,check facts,05-hand-soil-tests/7 r2,10905,550,0,0.00354,True
+2026-12-24T20:35:29+00:00,write cards,05-hand-soil-tests,26740,0,0,0.00888,True
+2026-12-24T20:35:34+00:00,write cards,12-saving-seed,23035,0,0,0.00868,True
+2026-12-24T20:36:08+00:00,audit cards,05-hand-soil-tests,23025,608,0,0.00765,True
+2026-12-24T20:36:13+00:00,audit cards,12-saving-seed,25522,608,0,0.00821,True
+2026-12-24T20:36:29+00:00,write cards,03-cold-dim-summer,40744,0,0,0.01662,True
+2026-12-24T20:36:36+00:00,write cards,09-local-medicines,42071,0,0,0.01718,True
+2026-12-24T20:37:07+00:00,audit cards,09-local-medicines,20337,608,0,0.00646,True
+2026-12-24T20:37:20+00:00,audit cards,03-cold-dim-summer,28828,608,0,0.00985,True
+2026-12-24T20:37:35+00:00,find pages,18-small-boilers r2,47277,3996,2,0.02709,True
+2026-12-24T20:37:36+00:00,find pages,16-charcoal-and-heat r2,79767,4013,3,0.04087,True
+2026-12-24T20:37:36+00:00,find pages,20-lime-and-cement r2,69346,3977,3,0.04006,True
+2026-12-24T20:38:23+00:00,extract facts,16-charcoal-and-heat/3 r2,5288,745,0,0.00116,True
+2026-12-24T20:38:30+00:00,extract facts,16-charcoal-and-heat/4 r2,8484,745,0,0.00237,True
+2026-12-24T20:38:42+00:00,extract facts,16-charcoal-and-heat/5 r2,13297,745,0,0.0042,True
+2026-12-24T20:38:45+00:00,extract facts,20-lime-and-cement/4 r2,21322,745,0,0.00629,True
+2026-12-24T20:38:46+00:00,extract facts,18-small-boilers/4 r2,22355,745,0,0.00652,True
+2026-12-24T20:38:47+00:00,extract facts,16-charcoal-and-heat/1 r2,23928,745,0,0.00692,True
+2026-12-24T20:38:48+00:00,extract facts,18-small-boilers/1 r2,23575,745,0,0.00706,True
+2026-12-24T20:38:50+00:00,check facts,16-charcoal-and-heat/4 r2,12840,550,0,0.00396,True
+2026-12-24T20:38:53+00:00,extract facts,16-charcoal-and-heat/2 r2,25941,745,0,0.00775,True
+2026-12-24T20:38:54+00:00,extract facts,20-lime-and-cement/3 r2,15850,745,0,0.00587,True
+2026-12-24T20:38:55+00:00,extract facts,18-small-boilers/2 r2,26361,745,0,0.00809,True
+2026-12-24T20:38:55+00:00,check facts,16-charcoal-and-heat/5 r2,11397,550,0,0.00322,True
+2026-12-24T20:38:56+00:00,check facts,20-lime-and-cement/4 r2,10176,550,0,0.00275,True
+2026-12-24T20:39:01+00:00,extract facts,18-small-boilers/3 r2,29077,745,0,0.00897,True
+2026-12-24T20:39:03+00:00,extract facts,20-lime-and-cement/5 r2,4891,745,0,0.00139,True
+2026-12-24T20:39:03+00:00,check facts,18-small-boilers/4 r2,11856,550,0,0.00354,True
+2026-12-24T20:39:03+00:00,check facts,16-charcoal-and-heat/1 r2,11703,550,0,0.00339,True
+2026-12-24T20:39:04+00:00,check facts,18-small-boilers/2 r2,9652,550,0,0.00253,True
+2026-12-24T20:39:04+00:00,extract facts,20-lime-and-cement/2 r2,28474,745,0,0.00914,True
+2026-12-24T20:39:05+00:00,extract facts,20-lime-and-cement/1 r2,38943,18331,0,0.01158,True
+2026-12-24T20:39:05+00:00,check facts,16-charcoal-and-heat/2 r2,11347,550,0,0.00306,True
+2026-12-24T20:39:06+00:00,check facts,18-small-boilers/1 r2,11064,550,0,0.0034,True
+2026-12-24T20:39:07+00:00,check facts,20-lime-and-cement/5 r2,2793,550,0,0.00075,True
+2026-12-24T20:39:08+00:00,check facts,20-lime-and-cement/3 r2,10980,550,0,0.00323,True
+2026-12-24T20:39:12+00:00,extract facts,16-charcoal-and-heat/6 r2,21310,745,0,0.00611,True
+2026-12-24T20:39:13+00:00,check facts,20-lime-and-cement/1 r2,8124,550,0,0.00209,True
+2026-12-24T20:39:14+00:00,check facts,18-small-boilers/3 r2,11305,550,0,0.00321,True
+2026-12-24T20:39:18+00:00,extract facts,20-lime-and-cement/6 r2,6813,745,0,0.00219,True
+2026-12-24T20:39:21+00:00,extract facts,20-lime-and-cement/7 r2,20959,745,0,0.00502,True
+2026-12-24T20:39:22+00:00,extract facts,18-small-boilers/6 r2,21395,745,0,0.00569,True
+2026-12-24T20:39:24+00:00,check facts,20-lime-and-cement/6 r2,4849,550,0,0.00138,True
+2026-12-24T20:39:28+00:00,check facts,16-charcoal-and-heat/6 r2,11458,550,0,0.00339,True
+2026-12-24T20:39:28+00:00,check facts,20-lime-and-cement/2 r2,12994,550,0,0.00418,True
+2026-12-24T20:39:28+00:00,check facts,18-small-boilers/6 r2,5753,550,0,0.00151,True
+2026-12-24T20:39:29+00:00,check facts,20-lime-and-cement/7 r2,4374,550,0,0.0014,True
+2026-12-24T20:39:29+00:00,extract facts,18-small-boilers/7 r2,24213,745,0,0.00682,True
+2026-12-24T20:39:31+00:00,extract facts,16-charcoal-and-heat/7 r2,26520,745,0,0.00806,True
+2026-12-24T20:39:40+00:00,check facts,16-charcoal-and-heat/7 r2,8797,550,0,0.00243,True
+2026-12-24T20:39:43+00:00,check facts,18-small-boilers/7 r2,10540,550,0,0.00302,True
+2026-12-24T20:39:44+00:00,extract facts,18-small-boilers/5 r2,29427,745,0,0.00928,True
+2026-12-24T20:39:55+00:00,check facts,18-small-boilers/5 r2,10421,550,0,0.00285,True
+2026-12-24T20:40:35+00:00,write cards,20-lime-and-cement,16869,0,0,0.0064,True
+2026-12-24T20:40:54+00:00,write cards,16-charcoal-and-heat,23658,0,0,0.00939,True
+2026-12-24T20:40:59+00:00,write cards,17-steel-tools,17432,6377,0,0.00856,True
+2026-12-24T20:41:02+00:00,write cards,18-small-boilers,25563,0,0,0.01002,True
+2026-12-24T20:41:08+00:00,audit cards,20-lime-and-cement,20341,608,0,0.0068,True
+2026-12-24T20:41:24+00:00,audit cards,16-charcoal-and-heat,22717,608,0,0.00693,True
+2026-12-24T20:41:30+00:00,audit cards,18-small-boilers,22388,608,0,0.00672,True
+2026-12-24T20:41:31+00:00,audit cards,17-steel-tools,24296,608,0,0.00747,True
+2026-12-24T20:41:47+00:00,find pages,19-water-power r2,72504,3999,3,0.04008,True
+2026-12-24T20:41:54+00:00,extract facts,19-water-power/4 r2,4060,745,0,0.00087,True
+2026-12-24T20:41:56+00:00,extract facts,19-water-power/5 r2,3911,745,0,0.0009,True
+2026-12-24T20:41:59+00:00,extract facts,19-water-power/6 r2,3332,745,0,0.00075,True
+2026-12-24T20:42:03+00:00,extract facts,19-water-power/3 r2,21708,745,0,0.00521,True
+2026-12-24T20:42:20+00:00,extract facts,19-water-power/2 r2,24248,745,0,0.00713,True
+2026-12-24T20:42:20+00:00,check facts,19-water-power/3 r2,13488,550,0,0.00391,True
+2026-12-24T20:42:28+00:00,extract facts,19-water-power/7 r2,23925,745,0,0.0071,True
+2026-12-24T20:42:28+00:00,extract facts,19-water-power/1 r2,25179,745,0,0.00795,True
+2026-12-24T20:42:36+00:00,check facts,19-water-power/7 r2,10570,550,0,0.00267,True
+2026-12-24T20:42:39+00:00,check facts,19-water-power/1 r2,10148,550,0,0.00276,True
+2026-12-24T20:42:48+00:00,check facts,19-water-power/2 r2,14342,550,0,0.00475,True
+2026-12-24T20:43:23+00:00,write cards,19-water-power,15457,0,0,0.00572,True
+2026-12-24T20:43:44+00:00,audit cards,19-water-power,19708,608,0,0.00563,True
+2026-12-24T20:44:25+00:00,write cards,07-cold-seed-banks,14741,0,0,0.00525,True
+2026-12-24T20:44:27+00:00,write cards,10-local-yield-vs-model,16204,0,0,0.00577,True
+2026-12-24T20:44:40+00:00,write cards,06-salty-wet-ground,20639,0,0,0.00774,True
+2026-12-24T20:44:42+00:00,write cards,04-low-radionuclide-crops,21591,0,0,0.00779,True
+2026-12-24T20:44:55+00:00,audit cards,10-local-yield-vs-model,17757,608,0,0.00574,True
+2026-12-24T20:44:58+00:00,audit cards,07-cold-seed-banks,17664,608,0,0.00604,True
+2026-12-24T20:45:18+00:00,audit cards,06-salty-wet-ground,24393,608,0,0.00803,True
+2026-12-24T20:45:29+00:00,audit cards,04-low-radionuclide-crops,25785,608,0,0.00884,True

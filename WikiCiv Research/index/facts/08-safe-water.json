@@ -1,10 +1,58 @@
 {
  "question": "How is safe drinking water made and checked?",
- "quotes_not_found": 10,
+ "quotes_not_found": 42,
  "rejected_by_checker": [
   {
    "id": "F84",
    "why": "Drops the pH below 8 condition stated in the passage's target value; the claim applies it universally."
+  },
+  {
+   "id": "S10/6",
+   "why": "Source says calculate the 1% solution amount for the quantity to be treated; it does not say reuse the test dose for the whole batch."
+  },
+  {
+   "id": "S10/9",
+   "why": "Source says only 'sunlight'; the claim adds 'full sunlight', a stricter condition not in the passage."
+  },
+  {
+   "id": "S10/11",
+   "why": "The passage never names PUR; the brand is unsupported, and the scrambled sachet text does not confirm the link."
+  },
+  {
+   "id": "S10/16",
+   "why": "The chlorine smell remark, including 'crude sign', is absent from the passage, which gives no smell guidance."
+  },
+  {
+   "id": "S11/12",
+   "why": "Source says E. coli is usually found absent (an observed outcome), not that it should be absent as a requirement."
+  },
+  {
+   "id": "S12/4",
+   "why": "Quote is one study's method (Nagaraju and Sastri), presented as a general instruction. Omits that low Salmonella levels need longer, 48-hour incubation."
+  },
+  {
+   "id": "S12/11",
+   "why": "Passage dates the Rijal study to 2001, not 2000. The sample volumes match, but the year is wrong."
+  },
+  {
+   "id": "S13/3",
+   "why": "The 162–194 min figure is stated only for 10°C. The pH 8.0, 1–2.6 mg/l residual, and 3-log level are not stated for it; Table 3.4 is not shown."
+  },
+  {
+   "id": "S13/6",
+   "why": "Rasmussen et al. tested several biocides, not chlorine. The passage does not attribute the 800 mV requirement to chlorine."
+  },
+  {
+   "id": "S16/1",
+   "why": "Omits the condition to double the bleach for cloudy, colored, or very cold water, which changes the dose needed."
+  },
+  {
+   "id": "S16/3",
+   "why": "Turns 'the label may say' into 'should be'; the source describes a possible label wording, not a requirement."
+  },
+  {
+   "id": "S16/11",
+   "why": "Source says boiling or disinfection will not 'destroy' these contaminants; the claim says 'remove', a different claim."
   }
  ],
  "sources": [
@@ -79,6 +127,62 @@
    "found_through": "WHO IRIS",
    "licence": "CC BY-NC-SA 3.0 IGO",
    "facts_kept": 10
+  },
+  {
+   "id": "S10",
+   "title": "WHO: Household water treatment after emergencies",
+   "link": "https://cdn.who.int/media/docs/default-source/wash-documents/hwt-after-emergencies.pdf?sfvrsn=f28f139a_4",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 12
+  },
+  {
+   "id": "S11",
+   "title": "Slow sand filtration / L. Huisman, W. E. Wood",
+   "link": "https://iris.who.int/handle/10665/38974",
+   "found_through": "hand-picked",
+   "licence": "Copyright: © World Health Organization 1974. Reproduction or translation of the publication requires application to the WHO Office of Publications and Translation.",
+   "facts_kept": 16
+  },
+  {
+   "id": "S12",
+   "title": "Evaluation of the H2S method for detection of fecal contamination of drinking-water",
+   "link": "https://iris.who.int/handle/10665/205188",
+   "found_through": "hand-picked",
+   "licence": "not stated",
+   "facts_kept": 9
+  },
+  {
+   "id": "S13",
+   "title": "Water treatment and pathogen control : process efficiency in achieving safe drinking water  / Mark W. LeChevallier, Kwok-Keung Au",
+   "link": "https://iris.who.int/handle/10665/42796",
+   "found_through": "hand-picked",
+   "licence": "© World Health Organization (WHO) 2004. Apart from fair dealing for research or private study, criticism or review (UK Copyright, Designs and Patents Act 1998), no part may be reproduced, stored or transmitted without the publisher's prior written permission.",
+   "facts_kept": 13
+  },
+  {
+   "id": "S14",
+   "title": "WHO/WEDC Technical Notes TN-05: Emergency treatment of drinking water at the point of use",
+   "link": "https://cdn.who.int/media/docs/default-source/wash-documents/who-tn-05-emergency-treatment-of-drinking-water-at-the-point-of-use.pdf?sfvrsn=99f943f6_4",
+   "found_through": "web search",
+   "licence": "© World Health Organization 2013. All rights reserved. (The document also disclaims warranty and says the responsibility for interpretation and use lies with the reader.)",
+   "facts_kept": 1
+  },
+  {
+   "id": "S15",
+   "title": "WHO/WEDC Technical Notes TN-11: Measuring chlorine levels in water supplies",
+   "link": "https://cdn.who.int/media/docs/default-source/wash-documents/who-tn-11-measuring-chlorine-levels-in-water-supplies.pdf?sfvrsn=616c5e2a_4",
+   "found_through": "web search",
+   "licence": "© World Health Organization 2013. All rights reserved. (Document footer; the source is distributed without warranty.)",
+   "facts_kept": 1
+  },
+  {
+   "id": "S16",
+   "title": "EPA: Emergency Disinfection of Drinking Water (Sept 2017)",
+   "link": "https://www.epa.gov/sites/default/files/2017-09/documents/emergency_disinfection_of_drinking_water_sept2017.pdf",
+   "found_through": "web search",
+   "licence": "not stated",
+   "facts_kept": 9
   }
  ],
  "facts": [
@@ -900,6 +1004,623 @@
    "context_quote": "",
    "kind": "hazard",
    "limits": "Membrane filtration method for E. coli testing in field settings"
+  },
+  {
+   "id": "F93",
+   "source": "S10",
+   "claim": "To make a 1% chlorine stock solution from 5% liquid laundry bleach, use 200 ml of bleach made up to 1 litre with water.",
+   "quote": "Liquid laundry bleach  5  200ml  1 teacup or 6-oz milk tin",
+   "context_quote": "Table 1: Preparation of 1% chlorine stock solution. Headings: Chemical source | Percentage available chlorine | Quantity required | Approximate measures",
+   "kind": "data",
+   "limits": "Making a 1% stock solution with 5% available chlorine liquid laundry bleach; the solution is made up to 1 litre",
+   "part": 1
+  },
+  {
+   "id": "F94",
+   "source": "S10",
+   "claim": "To make a 1% chlorine stock solution from 7% liquid laundry bleach, use 145 ml of bleach made up to 1 litre with water.",
+   "quote": "Liquid laundry bleach  7  145ml  10 tablespoons",
+   "context_quote": "Table 1: Preparation of 1% chlorine stock solution. Headings: Chemical source | Percentage available chlorine | Quantity required | Approximate measures",
+   "kind": "data",
+   "limits": "Making a 1% stock solution with 7% available chlorine liquid laundry bleach; the solution is made up to 1 litre",
+   "part": 1
+  },
+  {
+   "id": "F95",
+   "source": "S10",
+   "claim": "Make the 1% chlorine stock solution fresh every day and keep it protected from heat and light.",
+   "quote": "This stock solution should be fresh, i.e. made every day, and protected from heat and light.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "The 1% chlorine stock solution used for household water disinfection",
+   "part": 1
+  },
+  {
+   "id": "F96",
+   "source": "S10",
+   "claim": "Avoid skin contact with the chlorine chemicals or the stock solution, and avoid breathing chlorine fumes.",
+   "quote": "Avoid skin contact with any of the chemical sources or the stock solution, and avoid inhaling chlorine fumes.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Handling bleach, hypochlorite powders and the 1% chlorine stock solution",
+   "part": 1
+  },
+  {
+   "id": "F97",
+   "source": "S10",
+   "claim": "Put 10 litres of the water to be chlorinated into each of 4 nonmetallic containers, such as 20-litre plastic buckets, then dose them with increasing amounts of 1% solution.",
+   "quote": "Take 4 nonmetallic water containers (e.g. 20-litre plastic buckets) and put 10 litres of the water",
+   "context_quote": "Table 2: Disinfecting water using a 1% stock solution",
+   "kind": "instructions",
+   "limits": "Test-dosing for a 10 litre batch of water to find the right chlorine dose",
+   "part": 1
+  },
+  {
+   "id": "F98",
+   "source": "S10",
+   "claim": "Bring the water to a rolling boil to kill pathogens effectively, except at high altitudes.",
+   "quote": "bringing it to a rolling boil, which will kill pathogens effectively except at high altitudes.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Boiling household drinking water when fuel and facilities are available; less reliable at high altitudes",
+   "part": 2
+  },
+  {
+   "id": "F99",
+   "source": "S10",
+   "claim": "For solar disinfection, clean the bottle, fill it to three quarters full, shake it thoroughly 20 times, then fill it completely.",
+   "quote": "filled to three quarters full and shaken thoroughly 20 times, before being filled completely.",
+   "context_quote": "Solar disinfection (SODIS application steps: Clean PET bottles; Fill bottles partly to 3/4; Aerate the water through shaking; Fill bottles completely)",
+   "kind": "instructions",
+   "limits": "SODIS using clear plastic bottles",
+   "part": 2
+  },
+  {
+   "id": "F100",
+   "source": "S10",
+   "claim": "Use solar disinfection only on relatively clear water.",
+   "quote": "To be effective, solar disinfection must be applied to relatively clear water.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Solar disinfection with clear plastic bottles",
+   "part": 2
+  },
+  {
+   "id": "F101",
+   "source": "S10",
+   "claim": "Clean the ceramic filter element monthly by scrubbing it to unclog the pores, and wash the receptacle tank and spigot to prevent bacterial growth.",
+   "quote": "Monthly maintenance consists of scrubbing the ceramic filter element to unclog pores and washing the receptacle tank and spigot to prevent bacterial growth.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Ceramic pot filters; maintenance interval is monthly",
+   "part": 3
+  },
+  {
+   "id": "F102",
+   "source": "S10",
+   "claim": "Free chlorine at a few mg/litre with about 30 minutes contact time inactivates more than 99.99% of enteric bacteria and viruses, provided the water is clear.",
+   "quote": "At doses of a few mg/litre and contact times of about 30 minutes, free chlorine generally inactivates >99.99% of enteric bacteria and viruses, provided water is clear.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Chlorine disinfection of clear water; the document does not state this figure for cloudy water",
+   "part": 4
+  },
+  {
+   "id": "F103",
+   "source": "S10",
+   "claim": "Boiling water to a rolling boil kills pathogens effectively, except at high altitudes where it is less reliable.",
+   "quote": "bringing it to a rolling boil, which will kill pathogens effectively except at high altitudes.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Boiling at ordinary altitudes; the document names high altitudes as the exception",
+   "part": 4
+  },
+  {
+   "id": "F104",
+   "source": "S10",
+   "claim": "Do not drink treated water that is still coloured or cloudy after the sachet treatment.",
+   "quote": "Do not drink water if it is colored or cloudy after",
+   "context_quote": "Combined flocculation/chlorination systems (PUR Purifier of water, Product Demonstration Guide, step 9)",
+   "kind": "hazard",
+   "limits": "Sachet flocculation/chlorination treatment; the water should look clear before drinking",
+   "part": 5
+  },
+  {
+   "id": "F105",
+   "source": "S11",
+   "claim": "Filter sand should have a coefficient of uniformity of less than 3, and a coefficient below 2 is preferable.",
+   "quote": "Accordingly sand having a coefficient of uniformity (see page 40) of less than 3 should always be chosen.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Sand medium for a slow sand filter bed",
+   "part": 3
+  },
+  {
+   "id": "F106",
+   "source": "S11",
+   "claim": "The effective diameter of filter sand usually lies in the range 0.15-0.35 mm and is determined by experiment.",
+   "quote": "This effective diameter usually lies in the range 0.15-0.35 mm and is determined by experiment.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Sand for a slow sand filter bed",
+   "part": 3
+  },
+  {
+   "id": "F107",
+   "source": "S11",
+   "claim": "Filter sand should contain no more than 2% calcium and magnesium, calculated as carbonates.",
+   "quote": "the sand should not contain more than 2% of calcium and magnesium, calculated as carbonates.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Sand for a slow sand filter bed, to avoid cavities from carbon-dioxide-rich water",
+   "part": 3
+  },
+  {
+   "id": "F108",
+   "source": "S11",
+   "claim": "The supernatant water depth above the sand is usually kept between 1.0 m and 1.5 m, and rarely above 2.0 m.",
+   "quote": "In practice, a head of between 1.0 m and 1.5 m is usually selected.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Supernatant water reservoir of a slow sand filter",
+   "part": 3
+  },
+  {
+   "id": "F109",
+   "source": "S11",
+   "claim": "Walls above the supernatant water level should extend about 20-30 cm higher as freeboard.",
+   "quote": "Above the water level in the supernatant reservoir the walls must be carried up to form a freeboard about 20-30 cm high.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Supernatant water reservoir of a slow sand filter",
+   "part": 3
+  },
+  {
+   "id": "F110",
+   "source": "S11",
+   "claim": "Each gravel support layer should be at least 5-7 cm thick for finer material and 8-12 cm thick for coarser gravel.",
+   "quote": "the minimum thickness of the layers is usually increased to 5-7 cm for the finer material and to 8-12 cm for the coarser gravel.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Under-drainage gravel layers of a slow sand filter",
+   "part": 3
+  },
+  {
+   "id": "F111",
+   "source": "S11",
+   "claim": "Water takes about 2 hours or more to percolate through the sand bed.",
+   "quote": "(a process taking 2 hours or more), and as it does so it is subjected to",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Slow sand filter during normal operation",
+   "part": 3
+  },
+  {
+   "id": "F112",
+   "source": "S11",
+   "claim": "Raw water passes through about 40-60 cm of filter medium, which removes virtually all suspended matter and harmful organisms.",
+   "quote": "has, in its passage through some 40-60 cm of filter medium, become virtually free of all such matter",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Slow sand filter with a normal sand bed",
+   "part": 3
+  },
+  {
+   "id": "F113",
+   "source": "S11",
+   "claim": "Raw water turbidity should not exceed 50 mg/l for long periods, and the best purification occurs when average turbidity is 10 mg/l or less.",
+   "quote": "a figure of 50 mg/l is the maximum that should be permitted for longer periods, and the best purification occurs when the average turbidity is 10 mg/l or less",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Raw water applied directly to a slow sand filter, expressed as SiO2",
+   "part": 5
+  },
+  {
+   "id": "F114",
+   "source": "S11",
+   "claim": "When chlorine is added to the filter outlet as a safety measure, the dose is usually about 0.5 mg/l and rarely more than 1.0 mg/l.",
+   "quote": "the dosage is relatively small (usually about 0.5 mg/l and rarely more than 1.0 mg/l) and it must be considered a safety measure only.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Final chlorination of slow sand filter effluent with no other treatment",
+   "part": 1
+  },
+  {
+   "id": "F115",
+   "source": "S11",
+   "claim": "When air temperatures stay below 2°C for any considerable period, either cover the filters or provide chlorination.",
+   "quote": "When air temperatures drop below 2°C for any considerable period it is necessary either to cover the filters to reduce heat losses or to provide for subsequent chlorination",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Slow sand filters in cold weather",
+   "part": 4
+  },
+  {
+   "id": "F116",
+   "source": "S11",
+   "claim": "When sand is washed in place, washwater velocity is about 10-30 m/h, depending on sand grain size.",
+   "quote": "hence relatively low washwater velocities are called for (of the order of 10-30 m/h, depending upon the grain size of the sand).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Backwashing slow sand filter beds",
+   "part": 3
+  },
+  {
+   "id": "F117",
+   "source": "S11",
+   "claim": "Each in-situ backwash section should be washed for about one minute before the lances are withdrawn and the box is moved along the bed.",
+   "quote": "Backwashing lasts about one minute, after which the lances are withdrawn,",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "In-situ sand washing with injection lances and caisson box",
+   "part": 3
+  },
+  {
+   "id": "F118",
+   "source": "S11",
+   "claim": "Before cleaning the schmutzdecke, lower the water in the bed until it is about 10 cm or more below the surface by opening the waste valve.",
+   "quote": "until it is some 10 cm or more below the surface. This is done by opening the waste valve (D in Fig. 18) on the effluent outlet pipe.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Manual or mechanical cleaning of a slow sand filter bed",
+   "part": 3
+  },
+  {
+   "id": "F119",
+   "source": "S11",
+   "claim": "After cleaning, a day or two is sufficient for re-ripening of the bed if it has not been completely dried out.",
+   "quote": "In this event a day or two will be suflicient for re-ripening.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Slow sand filter bed that was not completely dried out during cleaning",
+   "part": 3
+  },
+  {
+   "id": "F120",
+   "source": "S11",
+   "claim": "Scraping the schmutzdecke should begin as soon as it is dry enough to handle, since birds disturb the sand if the bed is left too long.",
+   "quote": "As soon as the schmutzdecke is dry enough to handle, cleaning should start.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Hand or mechanical cleaning of a slow sand filter",
+   "part": 3
+  },
+  {
+   "id": "F121",
+   "source": "S12",
+   "claim": "At room temperature between 20 and 44 °C, the H2S test does not need an incubator (Pillai et al., 1999 test on feces diluted in distilled water).",
+   "quote": "results did not require an incubator if room temperature was between 20-44oC",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "H2S test on fecal-dilution samples in the Pillai et al. (1999) study; 100 ml sample volume; not tested on field water",
+   "part": 2
+  },
+  {
+   "id": "F122",
+   "source": "S12",
+   "claim": "For low Salmonella levels in water, a 48-hour incubation detected more positives than shorter incubation.",
+   "quote": "longer incubation times (48 hours) increased detection of low Salmonella levels",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Gawthorne et al. (1996) study with Salmonella seeded into laboratory water",
+   "part": 2
+  },
+  {
+   "id": "F123",
+   "source": "S12",
+   "claim": "The cystine-modified H2S medium cut the test time from 23 hours to 17 hours.",
+   "quote": "The modified test reduced the test time from 23 to 17 hours",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Venkobachar et al. (1994) modified H2S test with five 20-ml sample volumes (MPN format)",
+   "part": 2
+  },
+  {
+   "id": "F124",
+   "source": "S12",
+   "claim": "In the Lima, Peru study, the H2S test flagged 9 of 20 samples at 35 °C but only 6 of 20 at 22 °C.",
+   "quote": "9/20 by P-A, 9/20 by H 2S at 35oC, 6/20 by H2S at 22oC",
+   "context_quote": "The frequency of positive (unsuitable) samples was similar but not identical for all tests",
+   "kind": "data",
+   "limits": "20 potable water samples from Lima, Peru (Ratto et al., 1989)",
+   "part": 2
+  },
+  {
+   "id": "F125",
+   "source": "S12",
+   "claim": "In the 20 ml presence-absence H2S test, a sample is suitable if the bottle is not black and unsuitable if it turns black.",
+   "quote": "not black in 20 ml = suitable and black in 20 ml = unsuitable",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Original Manja et al. (1982) H2S test using a 20 ml sample in a presence-absence format",
+   "part": 5
+  },
+  {
+   "id": "F126",
+   "source": "S12",
+   "claim": "Positive H2S test results must be confirmed by standard bacteriological tests before they are relied on.",
+   "quote": "However, it was concluded that positive H2S test results must be confirmed by standard bacteriological tests.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Kaspar et al. (1992) evaluation of a modified H2S test",
+   "part": 5
+  },
+  {
+   "id": "F127",
+   "source": "S12",
+   "claim": "The H2S test is useful for qualitative screening of piped or treated water systems.",
+   "quote": "They concluded that the test was useful for qualitative screening of piped or treated water systems.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Piped or treated water systems; Kaspar et al. (1992)",
+   "part": 5
+  },
+  {
+   "id": "F128",
+   "source": "S12",
+   "claim": "The H2S test is not suitable for controlling surface water or dug-well water.",
+   "quote": "They concluded that the test was not suitable for control of surface water and dug well water",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Surface water and dug wells, where non-fecal total coliforms are often present (Kaspar et al., 1992)",
+   "part": 5
+  },
+  {
+   "id": "F129",
+   "source": "S12",
+   "claim": "Agreement between H2S-positive and coliform-positive samples rose from 91% at 48 hours to 95% at 72 hours of incubation.",
+   "quote": "Agreement of H2S-positive and coliform- positive samples increased from 91% at 48 hours to 95% at 72 hours.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "686 water samples in India (Manja et al., 2001)",
+   "part": 5
+  },
+  {
+   "id": "F130",
+   "source": "S13",
+   "claim": "To inactivate viruses with chlorine, water turbidity should be 1.0 NTU or less, with a free chlorine residual of 1.0 or greater (unit not stated in this passage) for 30 minutes at a pH below 8.0.",
+   "quote": "Chlorination effectively inactivates viruses if the turbidity of the water is less than or equal to 1.0 nephelometric turbidity unit (NTU). It requires a free chlorine residual of 1.0 or greater for 30 minutes, and a pH of less than 8.0.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Free chlorine disinfection of viruses in water; the passage gives the residual without a unit.",
+   "part": 4
+  },
+  {
+   "id": "F131",
+   "source": "S13",
+   "claim": "To reach a 3-log reduction of Giardia with free chlorine at 25°C and pH 8.0, with a residual of 1 to 2.6 mg/l, contact time must be 54 to 65 minutes.",
+   "quote": "at a temperature of 25°C and pH 8.0, with a chlorine residual in the range of 1 to 2.6 mg/l, a contact time of 54–65 minutes is needed to achieve a 3-log reduction in Giardia",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Free chlorine, 25°C, pH 8.0, residual 1 to 2.6 mg/l, Giardia cysts, 3-log (99.9%) inactivation.",
+   "part": 4
+  },
+  {
+   "id": "F132",
+   "source": "S13",
+   "claim": "Chlorine-based disinfectants are generally not effective at inactivating Cryptosporidium.",
+   "quote": "Chlorine-based disinfectants are generally not effective at inactivation of Cryptosporidium (Table 3.6)",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Chlorine-based disinfectants in drinking water; Cryptosporidium oocysts.",
+   "part": 4
+  },
+  {
+   "id": "F133",
+   "source": "S13",
+   "claim": "In one study, 80 mg/l of free chlorine or monochloramine for 90 minutes achieved only 90% inactivation of Cryptosporidium oocysts.",
+   "quote": "Korich et al. (1990) reported that 80 mg/l of free chlorine or monochloramine required 90 minutes to achieve 90% inactivation of oocysts",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Single cited study; Cryptosporidium oocysts; 90% (1-log) inactivation only.",
+   "part": 4
+  },
+  {
+   "id": "F134",
+   "source": "S13",
+   "claim": "Low or medium-pressure mercury vapour UV lamps, or pulsed UV, can give 3-log inactivation of Cryptosporidium oocysts at UV doses below 10 mW-sec/cm².",
+   "quote": "low or medium-pressure mercury vapour UV lamps, or pulsed UV technology can achieve 3-log inactivation of Cryptosporidium oocysts at UV doses less than 10 mW-sec/cm2",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Cryptosporidium oocysts; results from mouse infectivity or cell culture tests; UV lamp types named in the passage.",
+   "part": 4
+  },
+  {
+   "id": "F135",
+   "source": "S13",
+   "claim": "UV disinfection can be less effective if the water has poor transmittance, colour, or particulate matter.",
+   "quote": "because the effectiveness of UV disinfection can be impaired by the transmittance of the water, colour and the presence of particulate material.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "UV disinfection of drinking water.",
+   "part": 4
+  },
+  {
+   "id": "F136",
+   "source": "S13",
+   "claim": "Slow sand filters are designed with a filtration rate of 0.04 to 0.4 m/h.",
+   "quote": "Filtration rate  0.04–0.4 m/h",
+   "context_quote": "Table 2.6 Typical design criteria for slow sand filtration | Design criterion  Normal range",
+   "kind": "data",
+   "limits": "Typical design range for slow sand filtration (Letterman 1991; Cleasby & Logsdon 1999).",
+   "part": 3
+  },
+  {
+   "id": "F137",
+   "source": "S13",
+   "claim": "A slow sand filter is taken out of service when head loss reaches its operational limit, normally 1 to 2 m.",
+   "quote": "When the head loss reaches the operational limit (normally 1–2 m), the filter is removed from service.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Slow sand filter operation; limit is normally 1–2 m of head loss.",
+   "part": 3
+  },
+  {
+   "id": "F138",
+   "source": "S13",
+   "claim": "To clean a slow sand filter, scrape off about 2 cm of accumulated material and sand from the top of the sand bed before returning it to service.",
+   "quote": "It is then usually cleaned by scraping about 2 cm of accumulated material and sand from the top layer of the sand bed",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Slow sand filter cleaning; applies when head loss reaches the operating limit.",
+   "part": 3
+  },
+  {
+   "id": "F139",
+   "source": "S13",
+   "claim": "A typical slow sand filter run lasts one to six months, depending on raw water quality and filtration rate.",
+   "quote": "A typical filter run is from one to six months, depending on the raw water quality and filtration rate.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Slow sand filtration; run length varies with raw water and rate.",
+   "part": 3
+  },
+  {
+   "id": "F140",
+   "source": "S13",
+   "claim": "A new slow sand filter needed about two weeks for a microbial population to establish in the sand, after which total coliform removal rose to about 4 logs in one pilot study.",
+   "quote": "Once a microbiological population was established within the sand bed (after two weeks), the removal of total coliforms increased to 4 logs",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Single pilot-scale study (Bellamy et al., 1985).",
+   "part": 3
+  },
+  {
+   "id": "F141",
+   "source": "S13",
+   "claim": "Properly coagulated and filtered finished water should have turbidity below 0.1 NTU.",
+   "quote": "with proper chemical coagulation, the finished water should be free of Giardia cysts, have few microscopic particles and have turbidity levels less than 0.1 NTU",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Finished water from a conventional plant with proper chemical coagulation.",
+   "part": 5
+  },
+  {
+   "id": "F142",
+   "source": "S13",
+   "claim": "Turbidity alone is not a reliable check on whether a slow sand filter removes pathogens, because it can remove microbes well while turbidity stays high.",
+   "quote": "The fact that slow sand filtration can achieve effective removal of microbial pathogens but not necessarily decreased turbidity indicates that turbidity may not be a suitable surrogate for evaluation of the removal of pathogens by slow sand filtration.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Slow sand filtration; turbidity as a surrogate for pathogen removal.",
+   "part": 5
+  },
+  {
+   "id": "F143",
+   "source": "S14",
+   "claim": "Chlorine tablet number depends on container size and percent active chlorine, so consult the manufacturer's instructions before dosing.",
+   "quote": "The required number of chlorine tablets depends on size of container and % of active chlorine in tablets. Before dosing consult with manufacturer’s instructions.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Chlorine tablets for home water treatment; figure 5.5 gives 1 tablet for clear water and 2 tablets for dirty water with 30 minutes wait",
+   "part": 1
+  },
+  {
+   "id": "F144",
+   "source": "S15",
+   "claim": "Always make up solid chlorine as a paste first, mixing the chlorine compound with a little water.",
+   "quote": "Always make up as a paste first, mixing the chlorine compound with a little water.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Solid chlorine compounds",
+   "part": 4
+  },
+  {
+   "id": "F145",
+   "source": "S16",
+   "claim": "Double the amount of bleach when the water is cloudy, colored, or very cold.",
+   "quote": "Double the amount of bleach if the water is cloudy, colored, or very cold.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Bleach disinfection of water",
+   "part": 1
+  },
+  {
+   "id": "F146",
+   "source": "S16",
+   "claim": "Use only regular, unscented chlorine bleach labelled as suitable for disinfection; do not use scented, colour-safe, or bleaches with added cleaners.",
+   "quote": "Only use regular, unscented chlorine bleach products that are suitable for disinfection and sanitization as indicated on the label.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Bleach used to disinfect drinking water",
+   "part": 1
+  },
+  {
+   "id": "F147",
+   "source": "S16",
+   "claim": "Use only fresh liquid bleach, or bleach stored at room temperature for less than one year.",
+   "quote": "Locate a fresh liquid chlorine bleach or liquid chlorine bleach that is stored at room temperatures for less than one year.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Liquid chlorine bleach used for water disinfection",
+   "part": 1
+  },
+  {
+   "id": "F148",
+   "source": "S16",
+   "claim": "After adding bleach, stir and wait 30 minutes; the water should smell slightly of chlorine, and if it does not, repeat the dose and wait another 15 minutes.",
+   "quote": "Stir and let stand for 30 minutes. The water should have a slight chlorine odor. If it doesn’t, repeat the dosage and let stand for another 15 minutes",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Bleach-disinfected water before drinking; chlorine odor as a simple check",
+   "part": 5
+  },
+  {
+   "id": "F149",
+   "source": "S16",
+   "claim": "If water is cloudy, let it settle, then filter it through a clean cloth, paper towel, or coffee filter before disinfecting.",
+   "quote": "If water is cloudy, let it settle and filter it through a clean cloth, paper towel, or coffee filter.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Cloudy water before boiling or chlorine treatment",
+   "part": 2
+  },
+  {
+   "id": "F150",
+   "source": "S16",
+   "claim": "Bring water to a rolling boil for at least one minute; above 5,000 feet (1,000 meters), boil for three minutes.",
+   "quote": "Bring water to a rolling boil for at least one minute. At altitudes above 5,000 feet (1,000 meters), boil water for three minutes.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Boiling water for drinking; time depends on altitude",
+   "part": 2
+  },
+  {
+   "id": "F151",
+   "source": "S16",
+   "claim": "Let boiled water cool naturally and store it in clean containers with covers.",
+   "quote": "Let water cool naturally and store it in clean containers with covers.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Boiled drinking water storage",
+   "part": 2
+  },
+  {
+   "id": "F152",
+   "source": "S16",
+   "claim": "If the water tastes strongly of chlorine, pour it between clean containers several times and let it stand a few hours before use.",
+   "quote": "If the chlorine taste is too strong, pour the water from one clean container to another and let it stand for a few hours before use.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Chlorine-treated water with strong taste",
+   "part": 5
+  },
+  {
+   "id": "F153",
+   "source": "S16",
+   "claim": "Boiling is sufficient to kill pathogenic bacteria, viruses and protozoa.",
+   "quote": "Boiling is sufficient to kill pathogenic bacteria, viruses and protozoa (WHO, 2015).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Boiling water as a disinfection method",
+   "part": 4
   }
+ ],
+ "parts": [
+  "How much bleach or chlorine to add per litre, for clear and cloudy water",
+  "How long to boil, and how to use sunlight (SODIS)",
+  "How to build and run a slow sand or biosand filter",
+  "What chlorine does not kill, and what does",
+  "Simple checks: chlorine residual, turbidity, hydrogen sulfide test"
  ]
 }

@@ -1,0 +1,710 @@
+{
+ "question": "How are wounds and births kept free of infection with basic supplies?",
+ "quotes_not_found": 1,
+ "rejected_by_checker": [
+  {
+   "id": "S1/13",
+   "why": "Omits warning: before giving large oral misoprostol doses, confirm no additional baby is present (passage)."
+  },
+  {
+   "id": "S2/3",
+   "why": "Source says 'clean contaminated' wounds, a delayed-closure category; claim drops 'clean', applying 2-day suture closure to all contaminated wounds."
+  },
+  {
+   "id": "S2/7",
+   "why": "Source limits hot-air sterilization to metal instruments and few natural sutures; claim omits this, implying all items."
+  },
+  {
+   "id": "S3/3",
+   "why": "Source says these 'may be signs' of infection; the claim states them as definite signs that require antibiotics."
+  },
+  {
+   "id": "S3/14",
+   "why": "Claim says 50–60% O2 is recommended, but source says its value is uncertain and 100% oxygen 'might well be toxic'."
+  },
+  {
+   "id": "S3/17",
+   "why": "Claim omits the source exception: critically ill infants who would die without immediate attention need not be warmed first."
+  },
+  {
+   "id": "S5/3",
+   "why": "Narrows the trigger: the quote's general 'signs or symptoms suggestive of infection' is reduced to fever or wound pain."
+  },
+  {
+   "id": "S5/11",
+   "why": "Omits that dry heat is a poor alternative, suitable only for metal instruments and a few suture materials."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Managing complications in pregnancy and childbirth: a guide for midwives and doctors",
+   "link": "https://iris.who.int/handle/10665/255760",
+   "found_through": "hand-picked",
+   "licence": "Creative Commons Attribution-NonCommercial-ShareAlike 3.0 IGO (CC BY-NC-SA 3.0 IGO), © World Health Organization 2017",
+   "facts_kept": 14
+  },
+  {
+   "id": "S2",
+   "title": "Surgical care at the district hospital",
+   "link": "https://iris.who.int/handle/10665/42564",
+   "found_through": "hand-picked",
+   "licence": "© World Health Organization 2003. All rights reserved; requests to reproduce or translate require permission from WHO.",
+   "facts_kept": 14
+  },
+  {
+   "id": "S3",
+   "title": "Essential newborn care and breastfeeding : training modules",
+   "link": "https://iris.who.int/handle/10665/107481",
+   "found_through": "hand-picked",
+   "licence": "not stated",
+   "facts_kept": 15
+  },
+  {
+   "id": "S4",
+   "title": "Infection control for viral haemorrhagic fevers in the African health care setting",
+   "link": "https://iris.who.int/handle/10665/65012",
+   "found_through": "hand-picked",
+   "licence": "The material in this manual is in the public domain. It may be used and reprinted without permission. The source should be acknowledged. Suggested citation: Centers for Disease Control and Prevention and World Health Organization. Infection Control for Viral Haemorrhagic Fevers in the African Health Care Setting. Atlanta, Centers for Disease Control and Prevention, 1998: 1-198.",
+   "facts_kept": 6
+  },
+  {
+   "id": "S5",
+   "title": "General surgery at the district hospital",
+   "link": "https://iris.who.int/handle/10665/38534",
+   "found_through": "hand-picked",
+   "licence": "© World Health Organization 1988. Reproduction or translation in part or in toto requires application to the WHO Office of Publications, Geneva.",
+   "facts_kept": 13
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "source": "S1",
+   "claim": "If a dressing comes loose, reinforce it with more tape instead of removing it, to keep the dressing sterile.",
+   "quote": "If the dressing comes loose, reinforce with more tape rather than removing the dressing.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "surgical or wound dressings after operative care",
+   "part": 1
+  },
+  {
+   "id": "F2",
+   "source": "S1",
+   "claim": "Remove skin sutures five days after an abdominal operation.",
+   "quote": "Remove skin sutures five days after surgery.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "abdominal incisions after surgery",
+   "part": 1
+  },
+  {
+   "id": "F3",
+   "source": "S1",
+   "claim": "If a wound has pus or fluid, open and drain it.",
+   "quote": "If there is pus or fluid, open and drain the wound.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "perineal and abdominal wound abscess, seroma or haematoma",
+   "part": 1
+  },
+  {
+   "id": "F4",
+   "source": "S1",
+   "claim": "For a drained wound abscess, place a damp dressing and change it every 24 hours.",
+   "quote": "Place a damp dressing on the wound and have the woman return to change the dressing every 24 hours.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "perineal and abdominal wound abscess, seroma or haematoma",
+   "part": 1
+  },
+  {
+   "id": "F5",
+   "source": "S1",
+   "claim": "A perineal tear contaminated with faeces is likely to become infected if closure is delayed more than 12 hours, so delayed primary closure is used in such cases.",
+   "quote": "If closure is delayed more than 12 hours, infection is likely. Delayed primary closure is indicated in such cases.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "neglected perineal tears contaminated with faecal material",
+   "part": 1
+  },
+  {
+   "id": "F6",
+   "source": "S1",
+   "claim": "After a perineal repair, clean the genital area and suture line with clean water twice daily and always after defecation.",
+   "quote": "Advise the woman to clean the genital area, including the suture line, with clean water twice daily and always after defecation.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "after perineal or vaginal tear repair",
+   "part": 1
+  },
+  {
+   "id": "F7",
+   "source": "S1",
+   "claim": "Keep the umbilical cord clean and dry, and put nothing on it unless the health authority recommends it, such as chlorhexidine.",
+   "quote": "umbilical cord clean and dry. Nothing should be placed on the cord unless recommended by the health authority (for example, chlorhexidine).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "newborn umbilical cord care",
+   "part": 2
+  },
+  {
+   "id": "F8",
+   "source": "S1",
+   "claim": "Give vitamin K by IM injection: 1 mg/0.5 mL for term babies, and 0.4 mg/kg (maximum 1 mg) for preterm babies.",
+   "quote": "Give vitamin K by IM injection (1 mg/0.5 mL for term babies; 0.4 mg/kg for a maximum dose of 1 mg for preterm babies).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "newborns after birth",
+   "part": 2
+  },
+  {
+   "id": "F9",
+   "source": "S1",
+   "claim": "Give a newborn antibiotic prophylaxis if the membranes ruptured more than 18 hours before birth or the mother had fever above 38°C before or during labour.",
+   "quote": "membranes ruptured more than 18 hours before birth; mother had fever higher than 38°C before birth or during labour",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "newborns exposed to risk factors for infection",
+   "part": 2
+  },
+  {
+   "id": "F10",
+   "source": "S1",
+   "claim": "Weigh the baby and start special care for babies weighing less than 2500 g.",
+   "quote": "Weigh the baby and initiate special care for babies weighing less than 2500 g",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "newborns after birth",
+   "part": 2
+  },
+  {
+   "id": "F11",
+   "source": "S1",
+   "claim": "Immediately after birth, when no second baby is present, give oxytocin 10 units IM to prevent bleeding.",
+   "quote": "In the absence of an additional baby(s), give oxytocin 10 units IM.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "immediate postpartum uterotonic, after checking for a second baby",
+   "part": 3
+  },
+  {
+   "id": "F12",
+   "source": "S1",
+   "claim": "Give the uterotonic within one minute after the baby is born, as this is the most important step to reduce postpartum bleeding.",
+   "quote": "It includes administration of a uterotonic medication within one minute after the birth of the baby.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "active management of the third stage of labour",
+   "part": 3
+  },
+  {
+   "id": "F13",
+   "source": "S1",
+   "claim": "Do not give ergometrine to women with pre-eclampsia, eclampsia or high blood pressure, because it increases the risk of convulsions and cerebrovascular accidents.",
+   "quote": "Do not give ergometrine to women with pre-eclampsia, eclampsia or high blood pressure because it increases the risk of convulsions and cerebrovascular accidents.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "postpartum haemorrhage treatment in women with high blood pressure",
+   "part": 3
+  },
+  {
+   "id": "F14",
+   "source": "S1",
+   "claim": "A temperature of 38°C or more after surgery is a fever that must be evaluated.",
+   "quote": "A fever (temperature of 38°C or more) that occurs postoperatively should be evaluated (page S-127).",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "postoperative fever",
+   "part": 5
+  },
+  {
+   "id": "F15",
+   "source": "S2",
+   "claim": "Leave skin sutures in for 5 days, or longer if healing is expected to be slow.",
+   "quote": "Leave skin sutures in place for 5 days; leave the sutures in longer if",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Skin sutures after wound closure",
+   "part": 1
+  },
+  {
+   "id": "F16",
+   "source": "S2",
+   "claim": "On the face, remove sutures at 3 to 5 days to avoid skin marking.",
+   "quote": "To avoid skin marking, remove sutures at 3 to 5 days.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Facial lacerations, where suture marks are unacceptable",
+   "part": 1
+  },
+  {
+   "id": "F17",
+   "source": "S2",
+   "claim": "Do not close contaminated or infected wounds; leave them open to heal by secondary intention.",
+   "quote": "Do not close contaminated and infected wounds, but leave them open",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Contaminated and infected wounds",
+   "part": 1
+  },
+  {
+   "id": "F18",
+   "source": "S2",
+   "claim": "Keep the skin antiseptic wet for at least two minutes before draping.",
+   "quote": "The solution should remain wet on the skin for at least two minutes.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Skin preparation before surgery with chlorhexidine or iodine",
+   "part": 1
+  },
+  {
+   "id": "F19",
+   "source": "S2",
+   "claim": "Autoclave instruments at 121°C–132°C for 20 minutes, or for 30 minutes if they are in wrapped packs.",
+   "quote": "inactivated by steam sterilization (autoclaving) for 20 minutes at 121°C–132°C or for 30 minutes if the instruments are in wrapped packs.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Steam sterilization at the district hospital; instruments must be cleaned first",
+   "part": 4
+  },
+  {
+   "id": "F20",
+   "source": "S2",
+   "claim": "Boiling instruments is an unreliable means of sterilization and should not be used as routine hospital practice.",
+   "quote": "Boiling instruments is now regarded as an unreliable means of sterilization and is not recommended as a routine in hospital practice.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Hospital instrument sterilization",
+   "part": 4
+  },
+  {
+   "id": "F21",
+   "source": "S2",
+   "claim": "If the autoclave fails, immerse towels and drapes for 1 hour in aqueous chlorhexidine, wring them out, and lay them moist on the patient's skin.",
+   "quote": "Immerse towels and drapes for 1 hour in a reliable antiseptic such as aqueous chlorhexidine, wring them out and lay them moist on the skin of the patient.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Failure of normal sterilization; antiseptic technique when no spare sterile supplies exist",
+   "part": 4
+  },
+  {
+   "id": "F22",
+   "source": "S2",
+   "claim": "Wash blood-soiled linen with detergent for 25 minutes at a temperature of at least 71°C, after disinfecting it with dilute chlorine.",
+   "quote": "Then wash it with detergent for 25 minutes at a temperature of at least 71°C.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Linen soiled with blood; handle with gloves and collect in leak-proof bags",
+   "part": 4
+  },
+  {
+   "id": "F23",
+   "source": "S2",
+   "claim": "Postpartum haemorrhage is vaginal bleeding of more than 500 ml after childbirth.",
+   "quote": "Postpartum haemorrhage (PPH) is vaginal bleeding in excess of 500 ml after childbirth.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "After childbirth; the importance of volume depends on haemoglobin level",
+   "part": 3
+  },
+  {
+   "id": "F24",
+   "source": "S2",
+   "claim": "For bleeding from the uterus that persists, perform bimanual compression and maintain it until bleeding is controlled and the uterus contracts.",
+   "quote": "Perform bimanual compression of the uterus (Figures 12.2, 12.3) and maintain compression until bleeding is controlled and the uterus contracts",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Atonic uterus when bleeding continues despite uterine massage and oxytocic drugs",
+   "part": 3
+  },
+  {
+   "id": "F25",
+   "source": "S2",
+   "claim": "After caesarean section with bleeding from the placental site, infuse oxytocin 20 units in 1 L IV fluids.",
+   "quote": "Infuse oxytocin 20 units in 1 L IV fluids (normal saline or Ringer’s lactate)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Bleeding from the placental site after caesarean section; bleeding sites under-run with sutures first",
+   "part": 3
+  },
+  {
+   "id": "F26",
+   "source": "S2",
+   "claim": "A clot that fails to form after 7 minutes, or a soft clot that breaks down easily, suggests coagulopathy.",
+   "quote": "after 7 minutes or a soft clot that breaks down easily suggests coagulopathy.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Bedside clotting test during haemorrhage",
+   "part": 3
+  },
+  {
+   "id": "F27",
+   "source": "S2",
+   "claim": "Sepsis can develop up to ten days after septic abortion, ectopic pregnancy, or normal or operative delivery.",
+   "quote": "to ten days following septic abortion, ectopic pregnancy and normal or operative delivery.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Obstetric patients; obstetric sepsis is a major cause of maternal death in some countries",
+   "part": 5
+  },
+  {
+   "id": "F28",
+   "source": "S2",
+   "claim": "In urinary sepsis from urethral obstruction, the systemic signs are fever, dehydration and tachycardia.",
+   "quote": "Systemic findings are fever, dehydration and tachycardia.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Urinary sepsis with urethral obstruction and scrotal infection",
+   "part": 5
+  },
+  {
+   "id": "F29",
+   "source": "S3",
+   "claim": "Keep the umbilical stump dry, clean and uncovered by anything applied to it; no antiseptics are needed for cleaning.",
+   "quote": "Principles of clean cord stump care (keep it dry, clean and do not apply anything) apply at home as well as in the health facility.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Care of the newborn umbilical cord stump at home or in a health facility",
+   "part": 2
+  },
+  {
+   "id": "F30",
+   "source": "S3",
+   "claim": "If the cord stump is soiled, wash it with clean water and dry it with clean cotton or gauze.",
+   "quote": "If soiled, the cord can be washed with clean water and dried with clean cotton or gauze.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Cord stump that has become soiled",
+   "part": 2
+  },
+  {
+   "id": "F31",
+   "source": "S3",
+   "claim": "Clamp the cord with a rubber band applied with forceps after clamping and cutting, since tie strings loosen as the cord shrinks and reopen vessels, raising bleeding and infection risk.",
+   "quote": "The most accurate method of clamping the cord is to use a rubber band. After clamping the cord with a forceps and cutting it, the rubber band is applied around the cord with the help of a forceps.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Clamping and cutting the umbilical cord when resources are limited",
+   "part": 2
+  },
+  {
+   "id": "F32",
+   "source": "S3",
+   "claim": "Clamp the cord at approximately 1 minute after birth, which is considered most advantageous.",
+   "quote": "Thus, clamping of the cord at approximately 1 minute after birth seems to be most advantageous.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Healthy newborn at vaginal birth",
+   "part": 2
+  },
+  {
+   "id": "F33",
+   "source": "S3",
+   "claim": "Wipe the baby dry immediately after birth and change the first wet towel to a dry one to prevent heat loss.",
+   "quote": "Thus immediate drying of the baby is necessary; it is also important to change the first wet towel to a dry one.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Newly born infant",
+   "part": 3
+  },
+  {
+   "id": "F34",
+   "source": "S3",
+   "claim": "Clean delivery principles include clean hands (sterile gloves in facilities), clean perineum, clean delivery surface, and nothing unclean introduced into the vagina.",
+   "quote": "clean hands (in health facilities, sterile gloves)\n·  clean perineum\n·  clean delivery surface\n·  nothing unclean to be introduced into the vagina",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Any delivery",
+   "part": 2
+  },
+  {
+   "id": "F35",
+   "source": "S3",
+   "claim": "Instruments, gauze and ties used for delivery and cord care should be sterile, and nothing should be applied to the cutting surface or the stump.",
+   "quote": "instruments, gauze and ties used for delivery and cord care should be sterile\n·  nothing should be applied either to the cutting surface or to the stump",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Delivery and cord care",
+   "part": 4
+  },
+  {
+   "id": "F36",
+   "source": "S3",
+   "claim": "The bag used for newborn ventilation must be easy to take apart for cleaning and sterilization in boiling water.",
+   "quote": "be easy to take apart for cleaning and sterilization in boiling water",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Bag and mask resuscitation equipment",
+   "part": 4
+  },
+  {
+   "id": "F37",
+   "source": "S3",
+   "claim": "Bottles and teats must be boiled for 10 minutes, and the water for each feed boiled for at least 10 minutes, when preparing feeds for formula.",
+   "quote": "To prepare 6 feeds correctly everyday, bottles and teats must be boiled for 10 minutes and the water for each separate feed must be boiled for at least 10 minutes.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Artificial feeding preparation",
+   "part": 4
+  },
+  {
+   "id": "F38",
+   "source": "S3",
+   "claim": "Give the newborn's first breaths a prolonged insufflation of at least 5 seconds, using 50–70 cm H2O pressure, then 30–40 cm H2O at 60 cycles per minute.",
+   "quote": "the first insufflation should be prolonged for at least 5 seconds. When the lungs are filled, ventilation is easier and only 30–40 cm H2O is needed to continue with a frequency rate of 60 cycles/min.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Bag and mask ventilation of an asphyxiated newborn",
+   "part": 5
+  },
+  {
+   "id": "F39",
+   "source": "S3",
+   "claim": "Dangerous signs of neonatal infection include temperature instability, poor feeding, hypotonia or irritability, weight loss, vomiting or diarrhoea, apnoeic spells, fast breathing over 60/min, and nasal flaring or chest indrawing.",
+   "quote": "hypo-hyperthermia\n·  poor feeding\n·  hypotonia or irritability\n·  weight loss\n·  vomiting or diarrhoea\n·  apneic spells\n·  fast breathing (>60/min)\n·  nasal flaring, chest indrawing.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Newborn with suspected infection",
+   "part": 5
+  },
+  {
+   "id": "F40",
+   "source": "S3",
+   "claim": "Start antibiotic treatment immediately for a newborn with suspected sepsis, without waiting for culture results.",
+   "quote": "Treatment of neonates with suspected sepsis or meningitis should begin immediately after blood or CSF samples have been provided. Treatment should not wait for the result of cultures",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Neonates with suspected sepsis or meningitis",
+   "part": 5
+  },
+  {
+   "id": "F41",
+   "source": "S3",
+   "claim": "Dry the infant and assess breathing, heart rate, and birth weight/gestational age; a healthy newborn has spontaneous breathing within 30 seconds and a heart rate above 100/min.",
+   "quote": "Breathing: normal breathing of an infant means initiation of spontaneous breathing within\n30 seconds after delivery.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Newborn at birth",
+   "part": 3
+  },
+  {
+   "id": "F42",
+   "source": "S3",
+   "claim": "Aggressive prolonged suction is not indicated unless amniotic fluid is severely stained with thick meconium or blood; if suction is needed, use a 10 FG (8 FG if preterm) catheter at no more than 100 mmHg for no longer than 5 seconds without meconium.",
+   "quote": "a 10 FG (or if preterm an 8 FG) soft suction catheter should be connected to a suction source not exceeding 100mmhg. This should not continue for longer than 5 seconds in the absence of meconium.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Newborn airway suction",
+   "part": 3
+  },
+  {
+   "id": "F43",
+   "source": "S3",
+   "claim": "Postpone the measuring and dressing of the baby for at least one to two hours after birth so that mother and baby can first interact.",
+   "quote": "Postpone any routine procedures following birth that can safely wait until mother and baby are ready, i.e. for at least one to two hours. Examples are the measuring and dressing of the baby.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Healthy newborn after birth",
+   "part": 2
+  },
+  {
+   "id": "F44",
+   "source": "S4",
+   "claim": "Scrub body fluids off reusable items with soap and water before disinfecting them with bleach, because this makes the bleach more effective.",
+   "quote": "Scrubbing with soap and water before disinfection removes infectious body fluids and other foreign matter from contaminated items. This makes bleach solutions more effective.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "VHF-contaminated items in a health facility",
+   "part": 4
+  },
+  {
+   "id": "F45",
+   "source": "S4",
+   "claim": "When autoclaves or steam sterilizers are unavailable, boil heat-resistant items in water for 20 minutes to kill VHF viruses.",
+   "quote": "When this equipment is not working or is not available, boiling heat-resilient items in water for 20 minutes will kill VHF viruses.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "heat-resistant items when sterilizing equipment is not available",
+   "part": 4
+  },
+  {
+   "id": "F46",
+   "source": "S4",
+   "claim": "Use a 1:10 bleach solution to disinfect patient excreta supplies such as bedpans and urinals.",
+   "quote": "Supplies for disinfecting patient excreta (bedpan, urinal, 1:10 bleach solution)",
+   "context_quote": "Checklist: Supplies for Patient Area",
+   "kind": "instructions",
+   "limits": "patient area in a VHF isolation ward",
+   "part": 4
+  },
+  {
+   "id": "F47",
+   "source": "S4",
+   "claim": "Use a 1:100 bleach solution, or alcohol, to disinfect the thermometer and stethoscope between each patient.",
+   "quote": "Pan with 1:100 bleach solution or alcohol and one-use towels for disinfecting the thermometer and stethoscope between use with each patient",
+   "context_quote": "Checklist: Supplies for Patient Area",
+   "kind": "instructions",
+   "limits": "patient area in a VHF isolation ward",
+   "part": 4
+  },
+  {
+   "id": "F48",
+   "source": "S4",
+   "claim": "Disinfect gloved hands between patients using a bucket or pan of 1:100 bleach solution and one-use towels.",
+   "quote": "Bucket or pan, 1:100 bleach solution, one-use towels for disinfecting gloved hands between patients",
+   "context_quote": "Checklist: Supplies for Patient Area",
+   "kind": "instructions",
+   "limits": "patient area in a VHF isolation ward",
+   "part": 4
+  },
+  {
+   "id": "F49",
+   "source": "S4",
+   "claim": "Wash the hands and forearms with soap for at least 10 seconds per hand, rinse with clean water, and dry with a clean one-use towel.",
+   "quote": "Rub the surfaces vigorously for at least 10 seconds. Move soap to the opposite hand and repeat.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "routine handwashing by health facility staff",
+   "part": 1,
+   "}": ""
+  },
+  {
+   "id": "F50",
+   "source": "S5",
+   "claim": "Once a repaired wound has been sealed for 24 hours, dressings may be changed without sterile gloves, using a no-touch technique.",
+   "quote": "A repaired wound can be regarded as sealed after 24 hours, and dressings may then be changed without sterile gloves but with a \"no-touch\" technique.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Wound care after primary closure",
+   "part": 1
+  },
+  {
+   "id": "F51",
+   "source": "S5",
+   "claim": "Do not touch an open wound directly with bare, unsterilized hands.",
+   "quote": "do not touch an open wound directly with bare, unsterilized hands.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Any open surgical wound",
+   "part": 1
+  },
+  {
+   "id": "F52",
+   "source": "S5",
+   "claim": "Use only one or two layers of gauze for an abdominal wound dressing, and do not dress it tightly or seal it with tape in hot, humid climates.",
+   "quote": "Use only one or two layers of gauze for dressing. Do not dress the wound tightly or use a sealing tape over the dressing in a hot and humid climate.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Abdominal wound closure, hot and humid climate for the tape restriction",
+   "part": 1
+  },
+  {
+   "id": "F53",
+   "source": "S5",
+   "claim": "Give prophylactic benzylpenicillin 600 mg intramuscularly twice a day to help prevent cellulitis after facial wound repair.",
+   "quote": "prophylactic benzylpenicillin 600 mg (10 6 units) given twice a day intramuscularly.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Facial wounds requiring meticulous surgery",
+   "part": 1
+  },
+  {
+   "id": "F54",
+   "source": "S5",
+   "claim": "Start parenteral antimicrobial prophylaxis immediately before the operation and continue it for 1-2 days.",
+   "quote": "Start parenteral antimicrobial prophylaxis immediately before the operation and continue it for 1-2 days.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Surgical operations described in the section, before and after the operation",
+   "part": 1
+  },
+  {
+   "id": "F55",
+   "source": "S5",
+   "claim": "Soak towels and drapes for 1 hour in a reliable antiseptic such as aqueous chlorhexidine, wring them out, and lay them moist on the patient's skin when autoclaving fails.",
+   "quote": "Immerse towels and drapes for 1 hour in a reliable antiseptic such as aqueous chlorhexidine, wring them out, and lay them moist on the skin of the patient.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Only when normal sterilization has failed, such as an autoclave or power failure",
+   "part": 4
+  },
+  {
+   "id": "F56",
+   "source": "S5",
+   "claim": "Rinse gauze packs and swabs in 1:1000 diluted chlorhexidine solution before using them in the wound.",
+   "quote": "Gauze packs and swabs can be treated similarly, but should be rinsed in diluted (1 :1000) chlorhexidine solution before being used in the wound.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "When normal sterilization has failed",
+   "part": 4
+  },
+  {
+   "id": "F57",
+   "source": "S5",
+   "claim": "An autoclave should run steam at 100.0 kPa (750 mmHg) above atmospheric pressure at 120 °C for 15 min, or 30 min for packs.",
+   "quote": "steam at 100.0 kPa (750 mmHg) above atmospheric pressure and a temperature of 120 °C maintained for 15 min (or for 30 min for packs).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "District hospital autoclave sterilization; appropriate indicators must be used each time",
+   "part": 4
+  },
+  {
+   "id": "F58",
+   "source": "S5",
+   "claim": "After autoclaving, a pack should have no wet spots on its outside, and its retained moisture should not raise its weight by more than 3%.",
+   "quote": "the moisture retained by each pack should not cause more than a 3% increase in its weight.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Packs of instruments after autoclaving",
+   "part": 4
+  },
+  {
+   "id": "F59",
+   "source": "S5",
+   "claim": "Do not rely on boiling instruments as a routine sterilization method in hospital practice, since it is unreliable.",
+   "quote": "Boiling of instruments is now regarded as an unreliable means of sterilization, and it is not recommended as a routine in hospital practice.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Routine hospital practice",
+   "part": 4
+  },
+  {
+   "id": "F60",
+   "source": "S5",
+   "claim": "For formaldehyde sterilization, clean the equipment carefully, then expose it to paraformaldehyde tablet vapour in a closed container for 48 hours.",
+   "quote": "If you are using formaldehyde, carefully clean the equipment and then expose it to vapour from paraformaldehyde tablets in a closed container for 48 hours.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Sharp instruments, delicate equipment, certain catheters and tubes",
+   "part": 4
+  },
+  {
+   "id": "F61",
+   "source": "S5",
+   "claim": "In an emergency, instruments may be sterilized by immersion in 70% ethanol for 1 hour.",
+   "quote": "In an emergency, instruments may be sterilized by immersion in 70% ethanol for 1 hour.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Eye surgery instruments in an emergency",
+   "part": 4
+  },
+  {
+   "id": "F62",
+   "source": "S5",
+   "claim": "Always give tetanus toxoid for facial wounds.",
+   "quote": "Always administer tetanus toxoid. Cellulitis, a potentially serious complication,",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Primary care of facial wounds",
+   "part": 5
+  }
+ ],
+ "parts": [
+  "Cleaning and dressing a wound, and when not to close it",
+  "Clean delivery and cord care",
+  "Stopping bleeding after birth without a hospital",
+  "Sterilizing instruments and cloth by boiling, steam or dry heat",
+  "Warning signs of sepsis and tetanus"
+ ]
+}
