@@ -25,7 +25,9 @@ REVIEW = {"type": "object", "required": ["drop"], "properties": {"drop": {"type"
 def rights(text, year, licence):
     """Say why we may copy this work, or return nothing if we are not sure."""
     start = text[:9000] + text[-3000:]
-    if re.search(r"creativecommons\.org|Creative Commons|CC[ -]BY", start + str(licence), re.I) and "ND" not in str(licence).upper():
+    if re.search(r"by-nc-nd|by-nd|NoDeriv|No Deriv", start + str(licence), re.I):
+        return ""  # these may be passed on whole, but not cut into extracts
+    if re.search(r"creativecommons\.org|Creative Commons|CC[ -]BY", start + str(licence), re.I):
         return "Creative Commons, see the source for the exact licence"
     if year.isdigit() and 1500 < int(year) < 1930:
         return "public domain in the United States (published before 1930)"
@@ -53,17 +55,19 @@ def works_for(topic):
         text = fetch(b)
         why = rights(text, b["year"], b["licence"])
         (copy if why else point).append({"title": b["real_title"], "year": b["year"], "link": b["link"], "why": why, "text": text})
-    for w in WIKI[topic["id"]]:
-        path = CACHE / "wiki" / (w["article"].replace("/", "-") + ".txt")
-        copy.append({"title": f"Wikipedia: {w['article']}", "year": "2026", "link": w["link"], "why": "Creative Commons BY-SA 4.0", "text": path.read_text()})
     for r in RECORDS[topic["id"]]:
         text = fetch(r) if r["fulltext"] else ""
         why = rights(text, r["year"], r["licence"]) if len(text) > 3000 else ""
         (copy if why else point).append({"title": r["title"], "year": r["year"], "link": r["link"], "why": why, "text": text})
-    # Mix the kinds: books first, but always leave room for modern works, because old advice can be out of date.
-    old = [w for w in copy if w["year"] < "1945"][:4]
-    new = [w for w in copy if w["year"] >= "1945"][:WORKS - len(old)]
-    chosen = old + new
+    encyclopedia = []
+    for w in WIKI[topic["id"]]:
+        path = CACHE / "wiki" / (w["article"].replace("/", "-") + ".txt")
+        encyclopedia.append({"title": f"Wikipedia: {w['article']}", "year": "2026", "link": w["link"], "why": "Creative Commons BY-SA 4.0", "text": path.read_text()})
+    # Mix the kinds: manuals first, but always leave room for modern works, because old advice can be out
+    # of date. Wikipedia fills the rest, at least two articles, since it explains but seldom instructs.
+    old = [w for w in copy if w["year"] < "1945"][:3]
+    new = [w for w in copy if w["year"] >= "1945"][:WORKS - 2 - len(old)]
+    chosen = (old + new + encyclopedia)[:WORKS]
     for letter, w in zip("ABCDEFGHIJ", chosen):
         w["letter"], w["parts"] = letter, paragraphs(best_pieces(w["text"], words))[:60]
     return chosen, point[:8]
@@ -80,6 +84,7 @@ def build(topic):
 You do not write the page. You choose which numbered paragraphs go on it, and a script copies them.
 - Choose passages that teach: steps, amounts, sizes, times, tests, signs, warnings. Skip history, adverts, references, badly garbled scans and general remarks.
 - An extract is one unbroken run of paragraphs from one work. Start early enough and end late enough that it makes sense alone and keeps every warning or condition that belongs to it.
+- Cover every part of the page title that the works allow. Prefer manuals and guidelines to the encyclopedia when both teach the same thing.
 - Make 3 to 7 sections in the order a reader needs them, dangers early. When works disagree, put their extracts next to each other. Do not take the same point twice.
 - When old advice is known today to be dangerous, leave it out.
 - Take 700 to 1,800 words in total. If the works hold little of use, take less.

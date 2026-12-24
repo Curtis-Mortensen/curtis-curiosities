@@ -5,3 +5,659 @@ T003,Buildings,"Slope, erosion and landslide risk",10328,11,64,,,0,43,1,20,3,0,0
 T004,Buildings,"Sun, wind and building orientation",16909,79,293,,,52,186,117,8,268,0,1,202,8,39,5,0,74
 T005,Buildings,Ground contamination screening,15620,59,41,,,,21,4,0,87,0,0,1689,1906,521,4,46,274
 T006,Buildings,Choosing a safe building site,8719,23,5,,,0,0,1,24,7,0,0,29,39,73,1,0,5
+T007,Buildings,Testing soil for foundations,46951,79,47,,,0,15,11,17,46,0,0,449,770,955,146,27,2431
+T008,Buildings,Building stone footings and foundation walls,2098,11,60,,,0,0,5,12,57,0,0,67,124,3382,1,1,51
+T009,Buildings,Directing rain off roofs and ground,47299,410,10,,,0,0,14,31,20,0,0,4,48,17,0,0,1
+T010,Buildings,Draining water below ground,5315,14,28,,,0,17,1,3,11,0,0,188,369,173,5,1,1493
+T011,Buildings,Testing local soil for earth walls,33239,92,109,,,0,69,22,2,291,0,0,693,743,846,2,1,273
+T012,Buildings,Making and drying adobe bricks,178,1,5,,,0,0,0,3,38,0,0,104,22,2,7,0,5
+T013,Buildings,Building cob walls by hand,233,3,10,,,0,0,0,0,47,0,0,2,1,0,0,0,10
+T014,Buildings,Rammed earth formwork and tamping,1472,20,31,,,1,0,1,0,76,0,0,6,50,122,7,0,8
+T015,Buildings,Earthen plaster and weather protection,354,3,6,,,0,0,1,0,66,0,0,3,17,52,3,0,24
+T016,Buildings,Salvaging and grading reclaimed timber,399,2,0,,,0,0,0,2,4,0,0,3,0,4,6,1,8
+T017,Buildings,Hand-cut joints for timber frames,1087,4,8,,,0,0,1,0,4,0,0,0,8,28,0,0,6
+T018,Buildings,Curing and preserving harvested bamboo,2687,1,0,,,0,0,4,1,157,0,0,201,167,12,0,0,59
+T019,Buildings,Bamboo joints and lashing without metal,212,0,2,,,0,0,0,0,13,0,0,41,2,5,2,0,26
+T020,Buildings,Bracing and spans for wind and shaking,737,0,4,,,,0,0,0,5,0,0,10,13,9,0,0,0
+T021,Buildings,Salvaging and sorting rubble masonry units,122,0,0,,,0,0,0,0,1,0,0,4,1,1,0,0,0
+T022,Buildings,Field testing brick and stone quality,13879,32,11,,,,1,5,5,41,0,0,349,265,70,6,3,57
+T023,Buildings,Making earth blocks and fired bricks by hand,1904,10,13,,,0,4,0,13,60,0,1,129,44,40,0,0,42
+T024,Buildings,"Choosing and mixing lime, clay or cement mortar",1633,3,1,,,0,0,0,1,52,0,0,82,101,29,1,0,16
+T025,Buildings,"Laying walls: bonds, corners and openings",6306,40,117,,,0,0,27,0,51,0,0,244,373,168,21,13,177
+T026,Buildings,Salvaging and testing reused roofing materials,777,2,55,,,0,0,1,0,70,0,0,193,91,53,25,2,17
+T027,Buildings,"Roof shape, pitch and drainage",1834,0,16,,,0,0,2,0,40,0,0,2,14,3,3,0,10
+T028,Buildings,Thatch and wooden shingle coverings,311,1,10,,,0,0,1,0,22,0,0,19,6,6,0,0,4
+T029,Buildings,Fitting corrugated metal sheet by hand,465,276,23,,,0,0,11,0,8,0,0,4,0,9,0,0,0
+T030,Buildings,"Flashing, joints and leak repair",376,5,9,,,0,0,0,0,39,0,0,0,0,0,0,1,0
+T031,Buildings,Choosing a room heat source,6007,76,132,,,0,0,19,6,106,0,0,22,11,22,0,0,0
+T032,Buildings,Building a salvaged-steel stove,12,1,5,,,0,0,0,0,13,0,0,0,0,2,0,0,1
+T033,Buildings,Chimney height and draft testing,454,3,20,,,1,6,0,0,26,0,0,17,3,12,6,0,6
+T034,Buildings,Carbon monoxide and fire safety checks,8611,95,0,,,3,8,9,35,9,0,0,173,47,187,68,5,659
+T035,Buildings,Air exchange and moisture control indoors,18107,24,106,,,6,0,31,14,115,0,0,362,303,123,17,4,433
+T036,Buildings,Structural safety check of damaged buildings,30615,13,170,,,7,0,25,9,52,0,0,35,0,17,0,0,101
+T037,Buildings,Testing hazards before repair work,1177,146,19,,,0,1,21,0,6,0,0,0,10,2,0,0,2
+T038,Buildings,Repointing and patching stone or brick walls,1024,2,1,,,0,0,2,0,0,0,0,5,1,0,0,0,0
+T039,Buildings,Stopping roof leaks and reroofing,325,5,9,,,0,0,0,0,39,0,0,0,0,0,0,1,1
+T040,Buildings,Repairing rotted timber floors and joists,64,0,0,,,0,0,0,0,4,0,0,2,1,13,0,0,0
+T041,Buildings,Drying flood-damaged rooms and walls,8166,1,123,,,0,2,2,0,118,0,0,0,0,2,1,0,23
+T042,Buildings,Earthquake bracing of walls and frames,4604,74,359,,,0,1,4,0,29,0,0,293,3,141,0,13,935
+T043,Buildings,Flood-resistant floor levels and materials,197,0,12,,,0,0,0,0,23,0,0,11,2,1,10,0,321
+T044,Buildings,Wind-resistant roofs and roof-to-wall ties,545,0,1,,,0,0,0,0,12,0,0,0,1,0,0,0,20
+T045,Buildings,"Fire-resistant walls, roofs and spacing",1800,41,158,,,,16,3,0,73,0,0,47,25,1,1,1,184
+T046,Buildings,Field testing finished building strength,114030,58,296,,,19,807,19,6,161,0,0,880,535,124,0,1,1024
+T047,Buildings,Grain store moisture and pest control,3657,34,96,,,0,0,3,0,62,0,0,74,219,41,0,1,13
+T048,Buildings,Root cellar and ice house cooling,767,13,10,,,0,0,2,0,4,0,0,6,0,1,0,0,0
+T049,Buildings,Timber barn frame from salvage,242,3,22,,,0,0,0,2,3,0,0,0,2,10,0,0,0
+T050,Buildings,Hand-tool workshop layout and safety,9516,18,82,,,1,27,100,2,191,0,0,8,96,0,0,0,0
+T052,Buildings,Shelter size and layout per household,6253,13,15,,,0,1,19,1,69,0,0,33,51,2,0,0,19
+T053,Buildings,Frame and roof from salvaged timber,222,1,4,,,,0,0,2,7,0,0,17,7,15,0,0,10
+T054,Buildings,Weatherproof roof and wall covering,324,5,0,,,0,0,0,0,0,0,0,0,0,0,0,0,0
+T055,Buildings,"Stove, flue and smoke safety",8827,100,10,,,,0,11,36,66,0,0,11,4,18,1,1,1
+T056,Transport,Spoked wooden wheel building,83,4,0,,,,0,0,0,0,0,0,0,0,0,0,0,0
+T057,Transport,Iron and rubber wheel tyres,6,0,3,,,0,0,0,0,0,0,0,3,0,0,2,0,3
+T058,Transport,"Axles, hubs and bearings",66,2,1,,,0,0,0,0,0,0,0,0,0,0,0,0,16
+T059,Transport,Cart and wagon frame design,134,0,12,,,0,0,0,0,5,0,0,0,0,1,0,0,4
+T060,Transport,Draft hitching for animals and people,42,2,19,,,0,0,0,0,7,0,0,1,3,4,0,0,36
+T061,Transport,Draft harness collar and traces,81,3,19,,,0,0,0,0,7,0,0,1,3,4,0,0,36
+T062,Transport,Pack saddle build and load balance,27,1,3,,,0,0,0,0,0,0,0,3,1,6,0,0,0
+T063,Transport,Choosing pack animals and load limits,156,0,3,,,0,0,0,0,1,0,0,16,0,5,0,0,1
+T064,Transport,Preventing saddle and harness sores,35,0,3,,,0,0,0,0,0,0,0,0,0,1,0,0,32
+T065,Transport,Riding saddle tree and seat,117,1,18,,,0,0,1,0,1,0,0,1,0,2,0,0,35
+T066,Transport,Hand cart build and load limits,4,0,0,,,0,0,0,0,1,0,0,1,10,1,0,0,8
+T067,Transport,Bicycle drivetrain repair and wear,66,0,4,,,0,0,2,0,2,0,0,0,0,1,0,0,37
+T068,Transport,Tire and inner tube patching,231,2,14,,,0,0,0,0,20,0,0,1,0,0,0,0,4
+T069,Transport,Brake repair for loaded rides,121,0,2,,,0,0,0,0,15,0,0,1,1,0,0,0,8
+T070,Transport,Bicycle and cart fleet tracking,959,1,1,,,,0,1,0,4,0,0,3,7,4,0,0,185
+T071,Transport,Choosing which vehicles to keep running,8898,50,139,,,12,43,11,11,13,0,0,312,254,43,0,1,1291
+T072,Transport,Testing and charging lead-acid batteries,15894,259,151,,,88,67,7,7,138,3,0,180,182,23,70,3,177
+T073,Transport,Storing and filtering salvaged fuel,1005,11,6,,,2,3,0,0,4,0,0,5,3,1,1,0,4
+T074,Transport,Compression testing and engine repair,11447,33,720,,,0,3,20,0,10,0,0,11,9,12,0,2,364
+T075,Transport,Patching tubes and repairing car tires,162,8,72,,,0,2,1,0,3,0,0,3,0,1,0,2,8
+T076,Transport,Choosing a hull shape for local water,2268,24,29,,,,20,8,0,8,0,0,3,5,6,0,0,115
+T077,Transport,Selecting and seasoning boat timber,1275,0,0,,,0,0,0,0,0,0,0,0,0,1,0,0,0
+T078,Transport,Replacing rotted planks and frames,63,6,32,,,0,0,2,0,9,0,0,0,0,3,0,0,10
+T079,Transport,Caulking and sealing hull seams,10,0,0,,,0,0,0,0,2,0,0,0,0,3,0,0,0
+T080,Transport,Testing stability and load limits,849,4,0,,,0,6,0,0,10,0,0,2,2,3,0,0,70
+T081,Transport,Choosing and reopening priority routes,10365,6,52,,,,0,10,5,143,0,0,288,38,97,4,1,108
+T082,Transport,Clearing fallen trees and debris,320,4,13,,,0,0,2,0,7,0,0,0,2,1,0,0,1
+T083,Transport,Gravel surface and roadside ditches,1636,3,22,,,0,0,1,0,25,0,0,5,4,5,0,0,2
+T084,Transport,Building small timber bridges and culverts,1489,8,68,,,0,0,2,0,23,0,0,104,100,97,11,0,111
+T085,Transport,Inspecting and posting existing bridge limits,34139,11,155,,,0,16,5,4,75,0,0,195,25,172,0,0,132
+T086,Transport,Making natural fiber rope,39,0,3,,,0,0,1,0,5,0,0,3,0,4,0,0,14
+T087,Transport,Core knots for load and rigging,340,19,62,,,0,0,3,0,0,0,0,4,139,45,2,6,8
+T088,Transport,Building pulley block and tackle,12662,7,55,,,0,3,25,2,69,0,0,1,0,2,31,0,43
+T089,Transport,Planning safe heavy load lifts,99,1,6,,,,0,0,0,0,0,0,4,3,6,0,0,94
+T090,Transport,Inspecting and splicing salvaged rope,493,13,150,,,0,0,1,0,5,0,0,3,3,0,0,2,1
+T091,Livestock,Harness fit for draft animals,94,2,3,,179,,,0,0,1,0,0,0,0,0,0,0,0
+T092,Livestock,Feeding working equines on salvage forage,357,0,12,,1924,,,0,0,8,0,0,12,15,8,0,0,0
+T093,Livestock,Hoof trimming without a farrier,259,5,54,,58,,,0,0,2,0,0,4,5,2,2,0,26
+T094,Livestock,Load limits and rest schedules for pack and draft work,245,1,16,,810,,,0,0,22,0,0,2284,1912,5,0,0,1
+T095,Livestock,Colic and parasite signs in working stock,3682,16,68,,186,,,0,5,0,0,0,78,95,15,0,2,37
+T096,Livestock,Choosing draught animals by testing,149,0,21,,3480,,,0,0,12,0,0,1,2,4,0,0,5
+T097,Livestock,Yoke and harness fitting,16,0,0,,197,,,0,0,0,0,0,0,0,0,0,0,0
+T098,Livestock,Training and pairing a working team,21,0,6,,1170,,,0,0,2,0,0,0,7,6,0,0,6
+T099,Livestock,Feeding and watering working animals,714,0,1,,9709,,,0,0,1,0,0,0,0,3,0,0,15
+T100,Livestock,Hoof care and injury checks,729,0,5,,190,,,0,1,4,0,0,2,4,0,14,0,13
+T101,Livestock,Choosing breeds for local conditions,8641,54,387,,3668,,,1,109,47,0,0,180,110,79,41,137,1717
+T102,Livestock,Hatching eggs and brooding chicks,3547,6,35,,439,,,1,2,3,0,0,84,56,6,2,2,174
+T103,Livestock,Coop design and predator-proof housing,103,1,12,,593,,,0,0,13,0,0,21,18,13,0,0,20
+T104,Livestock,Feeding flocks from foraging and salvage,1396,1,28,,1857,,,1,0,15,0,0,6,952,22,76,0,433
+T105,Livestock,Preventing flock disease and quarantine,4820,24,167,,3690,,,6,3,10,0,0,53,45,17,0,5,65
+T106,Livestock,Slaughtering and preserving poultry meat,1973,9,23,,2271,,,1,0,20,0,0,5,114,79,14,0,50
+T107,Livestock,Choosing cattle breeds for milk or meat,9080,95,323,,5727,,,5,30,23,0,0,196,78,103,2,3,644
+T108,Livestock,Hand milking and milk cooling,4784,9,24,,3562,,,1,4,25,0,0,72,61,5,1,0,7
+T109,Livestock,Calving help and calf rearing,1214,9,6,,1410,,,1,2,1,0,0,9,16,2,2,0,11
+T110,Livestock,Pasture and forage management for cattle,8846,5,50,,5330,,,1,7,32,0,0,92,263,197,7,0,12
+T111,Livestock,Herd health: mastitis and parasites,5918,1,6,,2355,,,1,7,2,0,0,121,276,33,11,5,28
+T112,Livestock,Choosing hardy sheep and goat breeds,830,0,15,,3717,,,0,14,9,0,0,27,15,2,0,2,13
+T113,Livestock,Lambing and kidding survival care,4863,2,37,,1069,,,0,0,21,0,0,46,48,2,0,0,2
+T114,Livestock,Parasite and hoof control without drugs,746,6,11,,1475,,,2,0,4,0,0,3,0,6,0,0,3
+T115,Livestock,Shearing timing and fleece grading,922,13,30,,56,,,2,0,10,0,0,33,19,13,2,1,9
+T116,Livestock,"Hand washing, carding and spinning wool",259,11,28,,33,,,1,0,16,0,0,6,0,1,0,0,26
+T117,Livestock,Breeding stock selection and litters,1219,11,34,,956,,,3,0,3,0,0,4,151,63,4,0,583
+T118,Livestock,Feeding pigs on scraps and forage,627,15,44,,479,,,0,0,5,0,0,29,7,5,0,0,1
+T119,Livestock,Pen design and safe handling,182,2,10,,603,,,0,0,0,0,0,156,213,117,1,0,30
+T120,Livestock,"Disease, parasites and quarantine",2774,12,109,,1138,,,3,0,4,0,0,56,103,11,0,2,453
+T121,Livestock,Slaughter and pork preservation,441,3,3,,56,,,0,0,2,0,0,0,0,4,1,0,0
+T122,Livestock,Honey bee colony management,9696,29,102,,356,,,4,95,10,0,0,123,91,44,13,5,33
+T123,Livestock,Rabbit breeding for meat,1449,5,4,,645,,,0,0,13,0,0,8,3,9,0,1,20
+T124,Livestock,Pond fish for protein,10283,27,214,,2880,,,12,5,50,0,0,97,358,187,1,7,801
+T125,Livestock,Insect protein from food scraps,1213,0,2,,1051,,,1,7,32,0,0,12,8,8,0,0,21
+T126,Livestock,Choosing and digging a fish pond site,1784,9,35,,1460,,,4,0,41,0,0,9,0,7,0,0,58
+T127,Livestock,Checking and protecting pond water quality,22683,61,169,,3346,,,17,37,147,0,0,258,422,23,3,0,441
+T128,Livestock,Choosing fish species and stocking density,1735,0,7,,562,,,0,4,15,0,0,130,87,13,0,0,33
+T129,Livestock,Feeding fish with farm waste and fertilizer,8291,4,19,,2958,,,0,5,21,0,0,2,10,15,0,0,45
+T130,Livestock,Breeding fish and rearing fry,2969,6,9,,414,,,0,0,9,0,0,15,57,12,1,1,251
+T131,Livestock,"Smoking, salting and drying harvested fish",2758,5,161,,1791,,,1,0,2,0,0,15,9,20,0,1,0
+T132,Livestock,Isolating sick animals in quarantine pens,161554,75,0,,17775,,,61,19,1,0,0,0,1,0,0,0,11
+T133,Livestock,Spotting sick animals by signs,6084,3,31,,3372,,,2,1,6,0,0,181,56,17,1,11,31
+T134,Livestock,Treating wounds and infections in livestock,1176,4,34,,394,,,1,0,3,0,0,11,7,1,0,1,6
+T135,Livestock,Controlling internal and external parasites,4340,8,48,,3629,,,6,0,27,0,0,146,39,25,0,0,14
+T136,Livestock,Disposing of dead animals safely,733,9,7,,776,,,0,0,2,0,0,12,102,0,1,1,37
+T137,Livestock,Minimum breeding herd size by species,76503,15,131,,21641,,,357,162,203,0,0,377,203,597,4,3,1299
+T138,Livestock,Pedigree records and mating pairs,8204,2,11,,3810,,,1,0,2,0,0,49,12,0,0,10,3
+T139,Livestock,Selecting breeding stock by traits,6111,36,32,,14508,,,19,1,41,0,0,222,121,27,0,12,89
+T140,Livestock,Bringing in unrelated animals safely,627,2,0,,2023,,,0,0,8,0,0,117,94,37,3,2,27
+T141,Livestock,Breeding season and reproduction timing,6265,25,107,,13703,,,40,0,40,0,0,558,356,54,0,1,34
+T142,Livestock,Pasture grass seeding and reestablishment,3519,2,82,,5228,,,0,0,42,0,0,519,268,256,0,0,170
+T143,Livestock,Rotational grazing and stocking limits,6004,2,12,,9698,,,0,11,22,0,0,85,334,102,2,1,315
+T144,Livestock,Hay making and moisture testing,1046,2,4,,983,,,0,0,42,0,0,10,8,0,1,1,30
+T145,Livestock,Silage and clamp preservation of green forage,845,0,0,,207,,,0,0,0,0,0,5,14,0,3,0,1
+T146,Livestock,Tree and shrub fodder for supplemental feed,1573,0,7,,4548,,,0,0,36,0,0,38,50,12,0,0,24
+T147,Agriculture,Field sampling layout and depth,122784,182,102,,13808,,,15,10,145,0,0,984,721,92,4,2,984
+T148,Agriculture,Texture and drainage field tests,18105,15,14,,3664,,,5,7,42,0,0,863,1292,252,26,101,2463
+T149,Agriculture,Acidity pH testing and lime need,30253,1,19,,15423,,,8,0,188,0,1,1790,2671,434,19,36,482
+T150,Agriculture,Salt and flood contamination screening,6714,4,10,,2855,,,1,8,35,0,0,44,19,11,0,0,3
+T151,Agriculture,Recording results and zone maps,10033,2871,4274,,17040,,,33,2,16,0,0,51,697,31,91,3,4
+T152,Agriculture,Hot compost heaps from farm and kitchen waste,786,0,0,,1831,,,2,0,18,0,0,123,79,10,1,0,112
+T153,Agriculture,Safe use of human and animal manure,2071,5,32,,3905,,,2,0,93,0,0,8,2,3,0,0,48
+T154,Agriculture,Legume green manure and cover crops for nitrogen,10838,12,20,,8472,,,1,29,45,0,0,124,419,34,24,4,31
+T155,Agriculture,Wood ash and mineral amendments from salvage,1783,1,12,,1918,,,0,0,31,0,0,10,15,5,2,2,5
+T156,Agriculture,Field soil testing and yield records,153009,41,198,,23244,,,35,14,391,0,0,5132,7222,533,10,134,916
+T157,Agriculture,Germination testing of saved seed,35302,13,52,,5106,,,5,0,36,0,0,748,2628,72,0,4,435
+T158,Agriculture,Hand threshing and winnowing grain,234,1,4,,1434,,,0,0,15,0,0,7,8,0,0,0,3
+T159,Agriculture,Drying grain to safe moisture,18927,40,27,,6072,,,3,7,120,0,0,406,625,25,5,127,1210
+T160,Agriculture,Storage containers against grain pests,6087,79,98,,4228,,,4,4,49,0,0,143,330,24,4,0,76
+T161,Agriculture,Hand milling and flour extraction,1012,0,10,,2605,,,0,0,74,0,0,12,7,1,1,0,4
+T162,Agriculture,Seed potato selection and cutting,8719,12,37,,8810,,,2,12,62,0,0,324,2,34,0,11,1627
+T163,Agriculture,"Planting depth, spacing and hilling",1388,1,4,,5444,,,0,2,32,0,0,2,0,3,1,3,128
+T164,Agriculture,Late blight and beetle control in potatoes,10107,87,57,,1617,,,0,228,15,0,0,243,13,100,19,21,142
+T165,Agriculture,Clamp and cellar storage of tubers,138,7,24,,566,,,0,0,12,0,0,0,0,0,0,0,2
+T166,Agriculture,"Carrots, beets and sweet potatoes",3263,5,4,,10555,,,0,4,49,0,0,123,205,128,0,0,190
+T167,Agriculture,Choosing bean and pea varieties,2469,1,2,,3808,,,0,4,20,0,0,17,53,1,0,1,310
+T168,Agriculture,Saving and storing legume seed,2609,2,8,,7256,,,0,4,74,0,0,41,178,0,0,0,1
+T169,Agriculture,Legumes in crop rotation,16886,36,18,,5463,,,8,74,36,0,0,124,110,133,52,1,36
+T170,Agriculture,Hand threshing and winnowing pulses,67,0,2,,1112,,,0,0,4,0,0,0,0,0,0,0,2
+T171,Agriculture,Oil crops and hand pressing,2832,0,5,,5072,,,1,0,11,0,0,373,461,146,18,7,90
+T172,Agriculture,Saving and testing vegetable seed,32624,27,120,,9559,,,5,0,38,0,0,32,1,1,1,0,115
+T173,Agriculture,Testing and building garden soil,3853,165,31,,4092,,,6,0,180,0,0,135,150,11,0,0,5
+T174,Agriculture,Choosing crops by calories and season,22094,8,88,,17708,,,0,2,91,0,0,21,5,0,0,0,4
+T175,Agriculture,Watering gardens with salvaged materials,660,18,10,,1188,,,0,0,64,0,0,27,27,0,0,0,5
+T176,Agriculture,Monitoring pests and diseases in vegetables,7498,21,306,,10495,,,10,0,111,0,0,219,204,0,2,1,388
+T177,Agriculture,Propagating fruit trees by grafting,6448,22,127,,804,,,2,0,25,0,0,24,10,17,0,1,222
+T178,Agriculture,Choosing and planting orchard sites,35954,73,8,,7889,,,4,0,75,0,0,0,194,3,0,1,38
+T179,Agriculture,Restoring neglected trees by pruning,3618,33,257,,889,,,2,0,32,0,0,51,16,58,3,1,311
+T180,Agriculture,Monitoring and controlling orchard pests,12010,37,113,,7399,,,8,2,53,0,0,120,123,100,14,0,190
+T181,Agriculture,Drying and storing fruit safely,13423,7,61,,7968,,,1,6,210,0,0,131,186,13,0,5,655
+T182,Agriculture,Curing and storing nuts against mold,60,0,2,,128,,,0,0,6,0,0,0,0,0,0,0,0
+T183,Agriculture,Choosing which crops to save,3151,4,4,,4779,,,1,0,32,0,0,29,112,9,16,2,22
+T184,Agriculture,Isolating crops to prevent crossing,2343,6,6,,7782,,,0,0,13,0,0,1,4,1,0,0,7
+T185,Agriculture,"Harvesting, cleaning and drying seed",5060,9,15,,14373,,,2,0,278,0,0,11,37,2,0,2,13
+T186,Agriculture,Storing seed and testing germination,37003,18,52,,6713,,,6,0,36,0,0,748,3343,74,0,2,435
+T187,Agriculture,Keeping seed lines genetically healthy,37974,101,235,,17609,,,12,12,124,0,0,61,1461,146,31,9,359
+T188,Agriculture,Siting and digging a hand-dug well,2672,8,17,,1713,,,1,4,105,0,0,4,2,5,0,0,62
+T189,Agriculture,Testing well water for safety,247656,334,259,,22945,,,79,28,1124,0,0,1466,2419,229,21,3,150
+T190,Agriculture,Choosing and repairing a hand pump,531,2,21,,830,,,2,0,81,0,0,1,0,1,0,0,11
+T191,Agriculture,Laying out gravity ditch irrigation,370,1,0,,1201,,,1,0,11,0,0,1,1,0,0,0,60
+T192,Agriculture,Draining waterlogged fields,867,0,0,,1223,,,0,0,0,0,0,90,143,132,2,0,70
+T193,Agriculture,Hand weeding and hoeing schedules,9927,12,27,,8986,,,1,11,67,0,0,145,3264,91,31,0,216
+T194,Agriculture,Mulch and cover crops for weeds,4829,2,1,,7856,,,2,6,5,0,0,0,8,9,1,1,13
+T195,Agriculture,Insect exclusion and trapping,3886,1,5,,4533,,,0,0,33,0,0,234,160,49,0,5,12
+T196,Agriculture,Botanical sprays and beneficial insects,39685,292,19,,8818,,,26,49,15,0,0,23,68,2,1,1,75
+T197,Agriculture,Crop rotation and residue removal,23462,36,39,,14639,,,0,22,72,0,0,134,171,5,1,1,106
+T198,Agriculture,Seed selection and hot-water seed treatment,8839,3,4,,3702,,,1,2,11,0,0,18,63,9,0,0,62
+T199,Agriculture,Testing salvaged steel for tool use,20820,11,14,,1124,,,3,2,24,0,0,55,66,2,0,0,15
+T200,Agriculture,Choosing hand digging and hoeing tools,5618,92,126,,16152,,,36,0,237,0,0,206,43,48,0,0,887
+T201,Agriculture,Sharpening and using scythes and sickles,130,0,0,,213,,,0,1,3,0,0,0,0,1,9,0,0
+T202,Agriculture,Matching plows and harrows to draft animals,1037,3,4,,7002,,,2,2,5,0,0,1,1,5,0,0,17
+T205,Agriculture,Airtight containers against insects and mold,3901,36,0,,3123,,,2,2,6,0,0,12,19,4,1,2,4
+T206,Agriculture,Keeping rodents and birds out of granaries,18,0,0,,135,,,0,0,2,0,0,1,0,3,0,0,0
+T207,Agriculture,Root cellars for tubers and roots,3422,6,24,,3215,,,0,5,12,0,0,0,0,0,0,0,0
+T208,Agriculture,Checking stored grain for spoilage,875,1,4,,557,,,0,0,11,0,0,27,43,0,0,0,86
+T209,Agriculture,Sun-drying fruit and vegetables,2033,7,31,,1943,,,0,3,139,0,0,66,71,26,0,0,10
+T210,Agriculture,Salt curing meat and fish,3586,7,50,,1677,,,1,0,15,0,0,25,14,54,10,0,14
+T211,Agriculture,Smoking meat and fish,1258,17,183,,474,,,0,0,4,0,0,22,12,24,20,2,1
+T212,Agriculture,Pressure and water-bath canning,6429,12,88,,163,,,0,0,162,0,0,1,0,0,0,0,0
+T213,Agriculture,Lacto-fermenting vegetables,31770,45,52,,327,,,6,61,30,0,0,625,262,487,91,8,825
+T215,Agriculture,Sifting flour and removing bran,124,7,2,,258,,,0,0,2,0,0,0,0,0,0,0,0
+T216,Agriculture,Building and firing a masonry bread oven,35,2,4,,59,,,1,0,4,0,0,1,0,3,0,0,0
+T217,Agriculture,Keeping a wild sourdough starter alive,774,0,1,,63,,,0,2,0,0,0,1,0,0,0,0,0
+T218,Agriculture,Cooking large pots on low fuel,1254,4,11,,443,,,0,0,111,0,0,30,17,2,0,0,0
+T219,Agriculture,Identifying and testing wild edible plants and fungi,5639,321,1039,,1541,,,17,32,75,0,0,157,18,43,6,3,114
+T220,Agriculture,"Catch rates of hook, line and net fishing",3927,27,52,,13057,,,5,5,36,0,0,11,8,11,1,0,84
+T221,Agriculture,Small-mammal and bird trap designs,7911,7,9,,2209,,,2,24,12,0,0,76,106,19,1,0,0
+T222,Agriculture,Large-game counts and harvest limits,10270,23,209,,3319,,,9,0,120,0,0,50,7,29,0,0,96
+T223,Agriculture,Handling and preserving game and fish after capture,634,8,15,,1488,,,1,0,7,0,0,26,4,1,1,0,3
+T224,Agriculture,Seed selection and saving for short seasons,6833,56,120,,8659,,,0,3,38,0,0,32,49,5,1,0,36
+T225,Agriculture,Planting calendar from frost and rain records,12333,6,5,,9801,,,2,9,2,0,0,0,0,0,0,0,0
+T226,Agriculture,"Cold protection with frames, covers and windbreaks",4547,6,55,,5485,,,1,1,26,0,0,36,0,0,0,0,0
+T227,Agriculture,Growing food under dim light,1610,1,4,,1660,,,0,0,24,0,0,0,0,0,0,0,5
+T228,Agriculture,Water capture and mulch in drought,470,3,8,,1314,,,0,0,88,0,0,14,32,0,4,0,10
+T230,Agriculture,Choosing crops that take up less,12673,2,3,,6343,,,2,0,1,0,0,2,6,3,3,4,5
+T231,Agriculture,Soil amendments that block uptake,190,0,0,,4,,,0,0,0,0,0,0,0,0,0,0,0
+T232,Agriculture,Topsoil removal and covering,290,2,0,,308,,,0,0,0,0,0,0,6,1,0,0,59
+T233,Agriculture,Washing and peeling harvested food,471,0,0,,475,,,0,0,3,0,0,8,4,1,0,0,4
+T234,Agriculture,Coppice cutting interval and regrowth,2188,3,18,,177,,,0,3,6,0,0,206,34,104,9,0,8
+T235,Agriculture,"Salvaging storm, fire or flood trees",2101,37,28,,831,,,0,0,2,0,0,0,0,0,0,0,2
+T236,Agriculture,Hand felling and bucking safety,411,0,1,,819,,,0,0,3,0,0,0,5,1,0,0,0
+T237,Agriculture,Comparing species for firewood heat,4063,4,27,,1867,,,1,0,173,0,0,60,12,46,5,2,26
+T238,Agriculture,Drying firewood to safe moisture,13507,65,92,,3187,,,1,15,177,0,0,458,507,65,92,45,204
+T239,Agriculture,Storing firewood against rot and insects,5957,46,331,,1121,,,1,54,22,0,0,124,37,89,4,1,2
+T240,Tools and materials,Sorting ferrous from non-ferrous metal,513,0,6,,,,3,4,0,6,0,0,11,5,1,0,0,13
+T241,Tools and materials,"Telling aluminum, copper, and brass apart",1347,55,32,,,0,20,4,0,12,0,0,18,26,16,71,1,89
+T242,Tools and materials,Separating cast iron from mild steel,12233,4,15,,,1,2,2,0,4,0,0,3,19,3,0,0,3
+T243,Tools and materials,Judging steel grade by spark pattern,9415,1,12,,,,7,1,2,18,0,0,8,0,0,0,0,32
+T244,Tools and materials,"Spotting zinc coatings, paint and lead",3150,151,35,,,,3,20,0,10,0,0,50,55,59,1,0,351
+T245,Tools and materials,Building a small crucible furnace,701,2,4,,,,0,0,0,3,0,0,38,16,3,2,0,6
+T246,Tools and materials,Fuel and airflow for melting,12,0,3,,,,0,0,0,3,0,0,12,3,7,2,0,3
+T247,Tools and materials,Sorting scrap metal by type,8696,4,3,,,,1,8,0,33,0,0,4,11,0,0,0,103
+T248,Tools and materials,Making sand molds for casting,2576,6,38,,,,3,2,1,16,0,0,54,77,46,3,1,200
+T249,Tools and materials,Pouring and cooling castings,5132,4,31,,,1,18,0,0,11,0,0,10,26,102,1,4,190
+T250,Tools and materials,Finding and testing usable iron ore,1136,8,6,,,0,0,1,2,0,0,0,2,0,3,17,1,15
+T251,Tools and materials,Building and running a bloomery furnace,289,0,4,,,,0,0,2,0,0,0,81,298,20,3,0,26
+T252,Tools and materials,Making charcoal for smelting fuel,2376,4,10,,,0,0,2,14,17,0,0,234,868,362,0,0,177
+T253,Tools and materials,Sorting salvaged scrap for usable steel,1027,1,12,,,,7,0,0,18,0,0,6,0,0,0,0,0
+T254,Tools and materials,Refining bloom into wrought iron and steel,2543,7,6,,,,1,0,2,0,0,0,58,68,41,14,13,211
+T255,Tools and materials,Forge construction and air supply,32,0,7,,,0,0,1,0,3,0,0,1,0,13,0,0,1
+T256,Tools and materials,Identifying salvaged steel by testing,1027,1,4,,,0,0,0,0,4,0,0,5,3,0,0,0,15
+T257,Tools and materials,Heat treating steel for hardness,47453,630,487,,,69,62,2,53,80,0,0,677,1412,239,220,19,408
+T258,Tools and materials,Making the shop's own hand tools,81,3,6,,,,0,0,0,12,0,0,1,0,5,0,0,7
+T259,Tools and materials,Forging farm and household implements,52,13,3,,,,0,0,0,6,0,0,0,0,24,1,0,10
+T260,Tools and materials,Identifying salvaged steel by spark and file,2338,3,12,,,,7,2,0,18,0,0,8,0,0,0,0,0
+T261,Tools and materials,Annealing and normalizing to soften steel,2274,8,4,,,2,0,0,0,1,0,0,13,25,6,2,2,30
+T262,Tools and materials,Choosing a quench medium for hardening,2716,2,3,,,0,0,0,1,3,0,0,30,84,3,7,0,19
+T263,Tools and materials,Tempering by colour to set toughness,7850,32,7,,,,0,0,0,7,0,0,1,1,0,0,0,0
+T264,Tools and materials,Testing hardness and toughness of treated steel,31482,25,46,,,,24,1,0,29,0,0,435,1119,122,10,2,378
+T265,Tools and materials,Soft soldering copper pipe and wire,307,0,11,,,0,1,1,0,18,0,0,1,0,0,0,0,1
+T266,Tools and materials,Brazing steel and copper joints,2374,22,7,,,3,14,2,0,1,0,0,10,10,14,0,0,2
+T267,Tools and materials,Stick arc welding mild steel,8364,101,109,,,0,7,11,0,9,0,0,60,74,8,2,6,114
+T268,Tools and materials,Forge welding iron by hand,312,12,18,,,0,0,0,0,3,0,0,0,1,1,0,0,1
+T269,Tools and materials,Testing welded and brazed joints,30022,51,243,,,0,32,2,0,46,0,0,192,523,259,81,1,118
+T270,Tools and materials,Building a lathe from salvage,126,3,18,,,0,1,3,0,20,0,0,14,14,8,0,1,26
+T271,Tools and materials,Powering machine tools without grid electricity,320,12,0,,,0,0,0,0,5,0,0,14,3,3,0,0,8
+T272,Tools and materials,Making and sharpening lathe cutting tools,10467,60,63,,,1,2,13,3,26,0,0,338,118,49,26,3,101
+T273,Tools and materials,Checking machine tool alignment and accuracy,5762,7,0,,,4,16,9,3,28,0,0,21,46,9,15,0,493
+T274,Tools and materials,Cutting screw threads on a lathe,347,19,52,,,0,1,0,0,73,0,0,7,4,3,7,0,18
+T275,Tools and materials,Building a trusted reference length standard,651,0,2,,,1,2,2,2,4,0,0,32,19,1,1,0,330
+T276,Tools and materials,Reading calipers and micrometers accurately,70,1,2,,,0,0,5,0,0,0,0,2,0,1,0,0,20
+T277,Tools and materials,Identifying screw thread size and pitch,164,0,1,,,0,0,0,0,10,0,0,1,1,0,2,0,3
+T278,Tools and materials,Cutting threads by hand with taps and dies,510,122,96,,,0,0,2,0,5,0,1,1,0,3,5,0,0
+T279,Tools and materials,Choosing clearances for fitted parts,56126,6,0,,,5,69,29,2,208,0,0,338,275,181,225,7,1615
+T280,Tools and materials,Sharpening chisels and plane irons,1,0,0,,,0,0,2,0,0,0,0,0,0,0,0,0,0
+T281,Tools and materials,Filing and setting handsaw teeth,2,17,0,,,0,0,1,0,2,0,0,0,0,0,0,0,0
+T282,Tools and materials,"Checking square, flat and true",1324,1,1,,,0,0,1,0,0,0,0,0,0,0,0,0,50
+T283,Tools and materials,Frame joints: mortise and tenon,1587,4,24,,,1,0,1,5,9,0,1,1,0,2,1,0,22
+T284,Tools and materials,Box and drawer joints: dovetail and box,10,0,3,,,0,0,0,0,0,0,0,1,0,0,0,0,1
+T285,Tools and materials,Locating and field-testing clay deposits,982,0,6,,,0,3,2,0,1,0,0,18,5,4,1,0,3
+T286,Tools and materials,"Preparing clay: sieving, settling and tempering",883,0,8,,,0,0,2,2,0,0,0,3,4,18,0,0,1
+T287,Tools and materials,Hand-forming and drying pottery vessels,35,0,23,,,0,0,0,0,0,0,0,0,3,0,0,0,23
+T288,Tools and materials,Firing pottery to watertight hardness,338,2,13,,,0,0,0,2,1,0,0,3,0,3,0,0,0
+T289,Tools and materials,Moulding and clamp-firing structural bricks,79,0,1,,,0,0,0,0,5,0,0,66,10,14,0,0,96
+T290,Tools and materials,Refractory clay mixes for stove and forge linings,109,1,0,,,0,0,0,0,0,0,0,1,1,0,0,0,0
+T291,Tools and materials,Salvaging usable glass from ruins,210,0,3,,,0,0,0,0,11,0,0,5,0,1,0,0,0
+T292,Tools and materials,Cutting and edging glass by hand,2010,11,46,,,0,5,7,0,95,0,0,2,3,5,0,0,16
+T293,Tools and materials,Glazing windows and sealing frames,211,1,0,,,0,0,0,0,2,0,0,25,2,1,2,0,8
+T294,Tools and materials,Reusing glass jars for food storage,16917,185,52,,,0,0,4,0,73,0,0,0,1,1,0,0,0
+T295,Tools and materials,Melting new glass in a simple furnace,90,3,0,,,0,0,3,0,0,0,0,45,21,25,3,0,4
+T296,Tools and materials,Fiber retting and stripping,405,0,6,,,0,0,0,0,1,0,0,7,2,30,3,0,13
+T297,Tools and materials,Hand spinning yarn,35,1,5,,,0,0,1,0,7,0,0,11,5,1,0,0,0
+T298,Tools and materials,Natural dyes and colorfastness,6998,15,124,,,0,0,1,0,58,0,0,48,21,56,0,5,1939
+T299,Tools and materials,Backstrap and frame weaving,159,8,5,,,0,0,3,1,0,0,0,48,1,4,0,0,20
+T300,Tools and materials,Garment cutting and sewing,362,5,28,,,0,0,1,0,1,0,0,1,5,16,4,3,1
+T301,Tools and materials,Preserving green hides before tanning,122,0,9,,,0,0,0,0,4,0,0,1,0,0,0,0,0
+T302,Tools and materials,Removing hair with lime and ash,33,0,0,,,0,0,0,0,1,0,0,2,3,0,1,0,0
+T303,Tools and materials,Brain tanning for soft leather,13,1,3,,,0,0,0,0,1,0,0,1,0,0,0,0,0
+T304,Tools and materials,Bark tanning with local tannins,546,3,2,,,0,0,0,0,0,0,0,15,23,0,1,0,6
+T305,Tools and materials,Testing leather strength and thickness,862,2,5,,,0,1,0,0,6,0,0,47,36,4,0,0,14
+T306,Tools and materials,Making paper from salvaged fiber,168,0,4,,,0,0,0,0,0,0,0,10,48,24,4,0,4
+T307,Tools and materials,Making iron gall and carbon ink,631,2,8,,,,0,1,6,1,0,0,2,18,9,9,0,2
+T308,Tools and materials,Carving woodblocks and wooden type,213,2,23,,,,0,0,0,0,0,0,10,379,360,0,0,133
+T309,Tools and materials,Building and running a hand printing press,1329,8,32,,,0,0,11,0,29,0,0,8,2,1,0,0,25
+T310,Tools and materials,Storing paper records against damp and pests,4398,3,12,,,0,0,42,0,0,0,0,11368,5386,381,0,0,30
+T311,Tools and materials,Making soap from fat and lye,3,2,3,,,,0,0,0,3,0,0,0,6,0,0,0,4
+T312,Tools and materials,Leaching lye from wood ash,36,1,0,,,0,0,2,0,12,0,0,1,1,4,1,0,9
+T313,Tools and materials,Measuring lye and acid strength,24460,19,45,,,3,4,91,6,9,0,0,97,153,35,56,3,422
+T314,Tools and materials,Vinegar making and acid preservation,1250,8,3,,,0,0,3,1,9,0,0,29,49,20,1,0,110
+T315,Tools and materials,Storing and handling caustic and acid chemicals,13069,213,5,,,0,1,737,0,21,0,0,11,3,2,1,0,22
+T317,Tools and materials,Sugar preserving fruit,1753,16,82,,,,0,3,0,55,0,0,33,40,44,1,0,2
+T318,Tools and materials,Fermenting and measuring alcohol strength,696,94,437,,,0,0,4,0,27,0,0,3,1,6,0,0,25
+T320,Tools and materials,Choosing and testing lime for mortar,1455,16,0,,,0,0,0,0,13,0,0,35,64,37,1,0,8
+T321,Tools and materials,Burning lime from limestone or shell,335,0,5,,,0,0,0,0,19,0,0,52,28,31,4,0,3
+T322,Tools and materials,Slaking quicklime into lime putty,95,1,0,,,0,0,0,0,18,0,0,4,1,4,0,0,18
+T323,Tools and materials,Making Portland cement from salvaged materials,90683,157,23,,,0,1,1,53,8,0,0,188,208,104,47,0,51
+T324,Tools and materials,Testing plaster from gypsum and salvaged plaster,3645,77,1,,,0,0,15,2,3,0,0,5,2,11,2,0,44
+T325,Tools and materials,Animal hide glue for joints,62,0,2,,,0,0,0,0,9,0,0,4,0,5,1,0,1504
+T326,Tools and materials,Earth pigment and lime paints,299,0,6,,,0,5,0,0,25,0,0,49,31,6,0,0,4
+T327,Tools and materials,Natural rubber seals and gaskets,8984,34,1,,,,0,1,41,0,0,0,15,23,9,6,0,43
+T328,Tools and materials,Pine pitch and wood tar,709,0,24,,,0,11,0,0,21,0,0,6,13,26,6,0,27
+T329,Tools and materials,Identifying and reforming salvaged plastics,1224,3,20,,,,2,9,0,27,0,0,546,633,163,20,10,11
+T330,Tools and materials,Rendering animal fat into grease,294,1,21,,,0,1,0,0,9,0,0,5,3,1,1,0,24
+T331,Tools and materials,Pressing lubricating oil from seeds,722,2,2,,,0,0,0,0,8,0,0,8,20,3,0,0,10
+T332,Tools and materials,Salvaging and inspecting rolling bearings,633,17,23,,,0,7,2,0,23,0,0,8,2,2,0,0,0
+T333,Tools and materials,Casting plain bearings from scrap metal,157,2,6,,,0,0,0,0,0,0,0,0,1,0,1,0,9
+T334,Tools and materials,Storing and testing finished lubricant batches,13268,41,77,,,4,12,1,2,20,0,0,109,295,132,7,0,81
+T335,Tools and materials,Reading surface signs for deposits,17015,22,171,,,0,106,27,1,3,0,0,224,541,232,2,0,58
+T336,Tools and materials,Testing clay for bricks and pottery,3366,31,16,,,0,0,3,0,100,0,0,183,93,18,2,2,33
+T337,Tools and materials,Splitting and cutting building stone by hand,90,0,2,,,0,0,0,0,3,0,0,2,2,0,0,0,230
+T338,Tools and materials,Digging pits and shafts safely,105,2,4,,,0,0,1,0,1,0,0,1,1,2,0,0,6
+T339,Tools and materials,Identifying ore and coal samples by hand,23768,9,40,,,0,6,13,1,3,0,0,13,65,9,0,8,228
+T340,Power and electricity,Sustainable woodland harvesting for fuel,3465,2,5,,,0,0,0,0,2,0,0,206,34,104,2,0,11
+T342,Power and electricity,Building and running charcoal kilns,1987,1,10,,,0,0,1,0,17,0,0,71,342,43,4,0,8
+T343,Power and electricity,Cookstove design and fuel efficiency testing,388,2,3,,,0,0,0,0,22,0,0,25,32,8,0,0,8
+T344,Power and electricity,Household biogas digesters,7995,20,1,,,0,0,0,46,34,0,0,43,33,5,1,0,121
+T345,Power and electricity,Measuring head and flow at a site,8275,8,302,,,0,12,3,1,26,0,0,21,7,21,0,0,146
+T346,Power and electricity,Choosing the wheel type,1943,10,50,,,0,10,2,0,168,0,0,26,6,50,0,0,445
+T347,Power and electricity,Building the wheel and bearings,107,1,1,,,0,0,0,0,0,0,0,2,1,2,0,0,11
+T348,Power and electricity,Gearing and belts to transmit power,304,1,0,,,0,0,1,0,17,0,0,1,0,1,0,0,4
+T349,Power and electricity,Generator and load regulation,12609,24,97,,,1,23,4,2,24,0,0,37,46,8,3,1,2934
+T350,Power and electricity,"Intake, weir and flood protection",85,0,0,,,0,0,0,0,0,0,0,1,0,0,0,0,0
+T351,Power and electricity,Wind Site Measurement and Selection,49732,303,83,,,61,58,23,37,105,1,0,208,106,28,0,0,690
+T352,Power and electricity,Salvaged Rotor Blades and Balance,36307,301,108,,,358,146,3,148,88,0,0,151,171,91,20,3,7
+T353,Power and electricity,"Tower, Mast and Guy Wires",10634,38,19,,,2,3,0,15,19,0,0,6,11,0,0,0,72
+T354,Power and electricity,Generator from a Salvaged Motor,691,11,15,,,4,31,2,0,21,0,0,5,1,11,0,1,223
+T355,Power and electricity,"Speed Control, Braking and Charging",12772,43,10,,,7,6,0,2,16,0,0,1,4,15,0,0,960
+T356,Power and electricity,Salvaged boiler shell testing,316,0,3,,,0,2,0,0,7,0,0,0,2,1,1,0,6
+T357,Power and electricity,Boiler feedwater and scale control,977,5,27,,,0,0,2,0,0,0,0,31,18,1,1,0,143
+T358,Power and electricity,Safety relief valves and gauges,3164,59,55,,,2,0,0,32,22,0,0,42,7,7,4,1,19
+T359,Power and electricity,Boiler firing rate and draft,1249,19,1,,,0,0,0,0,3,0,0,1,8,4,0,0,77
+T360,Power and electricity,Steam engine cylinder overhaul,1448,192,41,,,,9,0,0,26,0,0,21,5,13,42,0,24
+T361,Power and electricity,Storing petrol safely for engines,18972,66,6,,,2,3,48,0,4,0,0,144,75,4,1,0,68
+T362,Power and electricity,Making diesel-type fuel from waste oil,15661,17,10,,,,1,14,8,35,0,0,1708,4378,241,12,13,393
+T363,Power and electricity,Building and running a wood gasifier,3021,15,66,,,4,2,0,0,90,0,0,10,7,22,1,0,8
+T364,Power and electricity,Converting an engine to run on producer gas,7885,58,152,,,3,0,5,1,44,0,0,5,2,13,7,0,51
+T365,Power and electricity,Checking and rebuilding worn small engines,11939,112,168,,,0,40,150,0,72,0,0,10,1,7,0,7,254
+T367,Power and electricity,Cleaning raw biogas of hydrogen sulfide,1118,3,0,,,0,0,0,9,0,0,0,27,21,4,13,0,5
+T368,Power and electricity,Storing and piping biogas safely,741,0,6,,,0,0,2,0,24,0,0,87,75,87,0,0,11
+T369,Power and electricity,Hand-pressing oilseed for plant oil,840,1,74,,,0,1,0,0,125,0,0,9,6,2,0,0,3
+T370,Power and electricity,Settling and filtering plant oil for fuel,6009,5,3,,,0,0,0,0,10,0,0,7,20,5,2,0,31
+T371,Power and electricity,Running diesel engines on plant oil,67965,472,63,,,3,1,42,45,84,0,0,48,60,28,2,0,17
+T372,Power and electricity,Testing salvaged solar modules,11437,12,39,,,49,85,0,1,335,0,0,102,126,24,0,0,60
+T373,Power and electricity,Wiring a small panel array,5375,110,36,,,3,13,0,2,189,0,0,122,45,12,1,2,16
+T374,Power and electricity,Building a thermosiphon water heater,7129,135,277,,,40,52,19,6,243,3,0,109,121,84,0,2,424
+T375,Power and electricity,Solar air heater for rooms,14777,110,43,,,7,30,12,25,157,0,0,47,13,45,0,1,29
+T376,Power and electricity,Solar cooker for daily meals,418,3,8,,,0,0,2,3,101,0,0,72,25,2,2,0,8
+T377,Power and electricity,Testing salvaged lead-acid battery health,30905,174,151,,,88,81,11,18,138,0,0,180,182,27,63,0,242
+T378,Power and electricity,Reviving and maintaining lead-acid batteries,657,0,1,,,0,0,0,0,6,0,0,1,1,2,0,0,4
+T379,Power and electricity,Charge control to prevent battery damage,12326,43,89,,,,19,0,2,190,0,0,177,84,23,2,2,109
+T380,Power and electricity,Wiring battery banks safely,86,1,8,,,0,0,0,0,41,0,0,8,0,2,0,0,126
+T381,Power and electricity,Handling damaged lithium-ion cells safely,183689,369,188,,,1198,392,6,607,90,0,0,686,361,378,103,6,1543
+T382,Power and electricity,Testing salvaged motors before reuse,20439,28,256,,,1,203,8,0,124,0,0,607,293,148,3,4,3013
+T383,Power and electricity,Rewinding a motor stator by hand,457,3,17,,,0,0,2,0,2,0,0,7,6,2,0,0,655
+T384,Power and electricity,Running a motor as a hand or water-driven generator,15775,90,60,,,,42,4,11,50,0,0,126,59,71,0,0,223
+T385,Power and electricity,Choosing and winding a transformer for voltage change,3348,8,7,,,0,2,1,1,15,0,0,10,11,73,2,2,26
+T386,Power and electricity,Sizing salvaged cable for each circuit,495,2,19,,,0,0,0,0,5,0,0,6,5,3,0,0,90
+T387,Power and electricity,Fuse and breaker protection for circuits,5379,37,11,,,2,1,2,0,21,0,0,0,0,0,0,0,0
+T388,Power and electricity,Grounding and earth electrodes,4770,67,241,,,5,34,7,0,34,0,0,461,172,151,42,2,1119
+T389,Power and electricity,Small grid layout and load sharing,42735,20,31,,,9,3,23,10,43,0,0,69,74,6,0,1,442
+T390,Power and electricity,Flat and V-belt drives from salvage,942,1,2,,,0,0,1,0,17,0,0,1,0,1,4,0,17
+T391,Power and electricity,Roller chain and sprocket drives,1090,3,2,,,0,0,0,0,14,0,0,4,0,2,13,2,8
+T392,Power and electricity,Matching salvaged gears by tooth size,5575,13,13,,,0,54,0,1,3,0,0,54,6,2,1,1,482
+T393,Power and electricity,Hand-cutting new gears with files,5853,6,106,,,0,0,0,0,34,0,0,1,14,0,0,1,75
+T394,Power and electricity,Shaft bearings from scrap metal,1785,2,6,,,0,0,0,0,0,0,0,0,2,0,1,0,9
+T395,Power and electricity,Jobs that justify electricity over hand labor,29081,78,281,,,,4,43,58,239,1,0,218,112,190,68,0,60
+T396,Power and electricity,Measuring daily output of generator or solar,52110,39,576,,,,310,3,0,141,0,0,83,58,5,0,0,2087
+T397,Power and electricity,Refrigerator or root cellar for food,1961,19,26,,,0,3,3,0,72,0,0,96,39,2,1,1,7
+T398,Power and electricity,Generator fuel reserve and run schedule,6843,67,18,,,4,13,4,0,109,0,0,103,79,26,3,3,48
+T399,Power and electricity,Battery bank charge limits and replacement,20647,180,151,,,88,81,7,18,138,0,0,180,183,27,63,0,177
+T400,Organization,Crew size and span of control,116033,40,295,,,,,1087,1,686,0,0,4421,2780,1012,5,2,1416
+T401,Organization,Choosing and replacing crew leaders,6706,4,628,,,,,174,2,0,0,0,3,5,4,6,0,29
+T402,Organization,Measuring contribution and free riding,9271,9,57,,,,,63,16,72,0,0,2678,3138,1462,36,6,31
+T403,Organization,Resolving disputes inside a crew,22620,146,128,,,,,1285,1,1,0,0,218,246,64,1,0,341
+T404,Organization,Early warning signs of a crew splitting,3140,0,3,,,,,6,1,1,0,0,85,74,54,0,14,1257
+T405,Organization,Choosing leaders by vote or consensus,44408,126,52,,,,,1017,21,4,0,0,11,4,11,5,0,47
+T406,Organization,Term limits and recall of officials,3544,0,57,,,,,10,0,39,0,0,18,4,16,0,0,55
+T407,Organization,Succession and deputy appointment,9257,30,814,,,,,550,0,15,0,0,13,77,7,16,1,84
+T408,Organization,Two-person custody of stores and keys,24080,13,423,,,,,48,0,134,0,0,1154,534,1654,77,43,441
+T409,Organization,Independent hearings for complaints against leaders,8726,354,277,,,,,106,2,4,0,0,25,126,100,0,0,263
+T410,Organization,Writing down the community's core rules,35491,595,4952,,,,,129,16,15,0,0,1055,164,1517,503,124,11326
+T411,Organization,Mediating two-person quarrels,128206,80,1514,,,,,738,23,28,0,0,766,739,362,0,0,6226
+T412,Organization,Restitution for theft and damage,25508,373,1725,,,,,632,47,3,0,0,2422,2070,312,6,30,422
+T413,Organization,"Settling claims to shared tools, land and water",16808,31,258,,,,,61,1,261,0,0,108,403,285,36,6,481
+T414,Organization,Graduated sanctions and appeals,2558,3,23,,,,,31,2,7,0,0,8,6,11,10,0,432
+T415,Organization,Land boundaries and ownership records,8254,14,165,,,,,6,0,48,0,0,73,40,1,0,0,153
+T416,Organization,Drinking water source testing,224810,33,259,,,,,57,2,1124,0,0,1466,2419,269,21,1,146
+T417,Organization,Irrigation water sharing rules,9563,7,52,,,,,4,12,16,0,0,81,79,64,4,0,395
+T418,Organization,Common grazing and woodlot limits,949,0,45,,,,,0,0,9,0,0,5,0,37,0,0,15
+T419,Organization,Shared buildings and equipment use rules,25047,19,275,,,,,45,0,252,0,0,61,177,306,8,0,933
+T420,Organization,Work rotas and labor pooling,4811,12,72,,,,,152,0,89,0,0,438,371,154,0,0,33
+T421,Organization,Community currency and unit of account,10338,131,549,,,,,136,8,311,0,0,103,43,76,97,0,292
+T422,Organization,Household credit and debt tallies,191,9,11,,,,,7,0,3,0,0,0,0,1,25,0,0
+T423,Organization,Trade with outside groups,10031,77,145,,,,,19,2,16,0,0,52,9,21,121,1,2115
+T424,Organization,Market days and stall rules,355343,2148,646,,,,,575,12,139,0,0,116,22,2,1,0,3078
+T425,Organization,Feeding infants when formula runs out,21164,41,187,,,,,78,48,38,0,0,78,118,14,0,0,753
+T426,Organization,Safe childbirth and newborn care at home,1181,22,58,,,,,2,0,0,0,0,0,36,41,0,0,21
+T427,Organization,Screening children for malnutrition,6164,6,5,,,,,12,28,2,0,0,17,10,8,1,0,12
+T428,Organization,Placing orphaned and separated children with relatives,217,0,11,,,,,2,0,1,0,0,5,14,11,0,2,0
+T429,Organization,Daily care for frail and bedridden elders,9433,121,291,,,,,186,2,0,0,0,36,173,539,0,0,155
+T430,Organization,Skills census and gap map,2223,0,9,,,,,112,0,19,0,0,16,6,13,0,0,524
+T431,Organization,Master and learner pairing rules,320,3,12,,,,,24,0,1,0,0,70,18,32,4,0,3
+T432,Organization,First-month hand tool lessons,704,604,42,,,,,66,0,24,0,0,3,0,0,0,0,26
+T433,Organization,Competence checks and sign-off,8403,383,138,,,,,3523,0,2,0,0,1848,3039,792,1,102,528
+T434,Organization,Recording elders' practical knowledge,42631,813,88,,,,,903,69,34,0,0,216,149,82,0,0,925
+T435,Organization,Drying and freezing water-damaged paper,702,5,81,,,,,16,0,93,0,0,3,3,3,0,0,52
+T436,Organization,Making paper and iron gall ink,578,12,8,,,,,1,6,1,0,0,7,18,9,9,0,2
+T437,Organization,Storage climate and pest control for archives,689,128,4,,,,,2,0,30,0,0,15,12,2,0,0,18
+T438,Organization,Cataloging and indexing a shared collection,1999,82,686,,,,,290,0,2,0,0,55,32,32,1,2,104
+T439,Organization,Hand-copying texts for redundancy,2655,1,17,,,,,0,0,0,0,0,20,6,88,0,0,5
+T440,Organization,Choosing a shared working language,8164,86,344,,,,,524,5,2,0,0,48,45,109,8,5,5
+T441,Organization,Safety signs without shared words,3086,28,33,,,,,137,2,15,0,0,17,1,1,11,1,31
+T442,Organization,Teaching reading and writing,27827,4842,518,,,,,30654,4,13,0,0,186,1104,13,0,0,80
+T443,Organization,Translating key instructions,62604,592,0,,,,,808,53,1213,0,0,3217,1813,3186,195,67,1444
+T444,Organization,Keeping community records,31112,7770,268,,,,,381,1,115,0,0,30009,19849,12,26,25,698
+T445,Organization,Plane table site mapping by hand,5139,40,89,,,,,14,0,23,0,0,0,0,4,0,0,293
+T446,Organization,Compass routes and dead reckoning,3531,86,34,,,,,12,0,2,0,0,2,3,4,5,0,1
+T448,Organization,Latitude and time from the sun,1226,9,62,,,,,1,0,12,0,0,8,8,5,0,0,28
+T449,Organization,Reading and recovering old maps,6176,39,44,,,,,35,0,7,0,0,13,14,22,0,0,594
+T450,Organization,Levelling and contours for water flow,59550,9,911,,,,,8,0,297,0,0,18,0,13,0,0,2008
+T451,Organization,Sundial and noon marking for time of day,184,1,44,,,,,7,0,5,0,0,10,24,14,5,0,8
+T452,Organization,Water and candle timers for work shifts,14,1,0,,,,,0,0,0,0,0,1,0,0,0,0,124
+T453,Organization,Calendar keeping and date anchoring,196,0,22,,,,,1,0,1,0,0,7,5,2,2,0,833
+T454,Organization,Homemade rain gauge and thermometer,280,0,10,,,,,1,0,25,0,0,18,51,5,0,0,253
+T455,Organization,Short-range forecasting from sky and wind signs,908,25,64,,,,,3,0,0,0,0,0,2,0,0,0,5
+T456,Organization,Receiving distant broadcasts with salvaged radios,487,1015,119,,,,,5,2,0,0,0,2,2,2,0,0,43
+T457,Organization,Building wire antennas from salvage,1374,9,20,,,,,1,0,10,0,0,1,28,0,0,0,3753
+T458,Organization,Powering radio sets without the grid,21443,195,151,,,,,7,18,138,0,0,180,182,27,63,0,242
+T459,Organization,Non-electric signaling over long distances,64,2,7,,,,,0,2,0,0,0,0,0,0,0,0,42
+T460,Organization,Message format and delivery tracking,18182,12,7,,,,,4,0,0,0,0,0,0,0,0,0,799
+T461,Organization,Salvaging and identifying reusable electronic components,6707,10,33,,,,,47,0,41,0,0,167,134,29,1,4,169
+T462,Organization,Diagnosing faults on circuit boards,2539,43,11,,,,,4,0,26,0,0,4,25,0,0,0,41
+T463,Organization,Soldering and rework with hand tools,1270,3,6,,,,,1,0,12,0,0,1,1,0,0,0,2
+T464,Organization,Rebuilding power supplies for repaired equipment,5485,74,39,,,,,4,0,41,0,0,120,67,63,1,0,5742
+T465,Organization,Testing and reusing salvaged batteries,48294,293,151,,,,,9,24,138,0,0,180,182,27,63,0,242
+T466,Organization,Solar and battery power for computers,116651,727,560,,,,,37,40,1147,0,0,2697,2471,477,40,10,295
+T467,Organization,Triage of salvaged computers and drives,20826,48,173,,,,,230,0,197,0,0,62,65,117,2,1,257
+T468,Organization,Hand-tool repair of electronics,1892,105,9,,,,,20,0,20,0,0,71,71,25,0,3,176
+T469,Organization,Verifying digital data backups,1950,8,6,,,,,2,0,75,0,0,14,5,27,5,0,223
+T470,Organization,Storing magnetic and optical media,3334,51,34,,,,,35,0,11,0,0,39,5,38,0,0,8
+T471,Organization,Ignition control and fire watch rules,1044,2,36,,,,,14,0,4,0,0,1,0,1,0,0,2
+T472,Organization,Early fire detection and alarm signals,2837,7,18,,,,,4,0,25,0,0,5,7,0,0,1,31
+T473,Organization,Firebreaks and clearing around the settlement,6731,145,0,,,,,6,14,0,0,0,5,10,4,0,0,15
+T474,Organization,Hand-tool fire attack and water supply,3126,21,5,,,,,3,0,1,0,0,0,5,0,0,0,17
+T475,Organization,Night watch and neighborhood patrols,427,0,4,,,,,1,0,1,0,0,2,0,0,0,0,4
+T476,Organization,Restoring safe drinking water supply,11520,175,160,,,,,9,93,250,0,1,674,1014,59,53,0,541
+T477,Organization,Salvaging and reusing building materials,1396,15,36,,,,,0,0,77,0,0,1111,91,53,61,9,223
+T478,Organization,Growing food with hand tools,876,2,18,,,,,0,0,9,0,0,1909,2392,362,14,72,4270
+T479,Organization,Building latrines to stop epidemics,28025,11,7,,,,,7,11,20,0,0,58,5,123,1,0,67
+T480,Organization,Reviving lost crafts through apprenticeship,579,10,17,,,,,62,0,3,0,0,1027,472,1225,14,6,21
+T481,Health,Locating usable groundwater and spring sources,11430,14,4,1555,,0,,6,2,0,0,0,107,152,80,0,16,1125
+T482,Health,Hand-digging and sealing wells and springs,2938,11,17,794,,0,,2,4,105,0,0,4,2,5,0,0,62
+T483,Health,Rainwater catchment and storage tanks,194,6,4,143,,0,,0,0,77,0,0,22,9,0,0,0,3
+T484,Health,"Boiling, solar and chemical disinfection at home",12915,27,8,8147,,1,,19,40,118,0,1,111,86,16,2,1,13
+T485,Health,Sand and gravel filters for cloudy water,1422,21,15,230,,0,,0,12,97,0,0,70,51,5,9,0,1
+T486,Health,Field testing of drinking water safety,50446,115,167,6774,,4,,40,1,246,0,0,3733,1791,743,38,0,1999
+T487,Health,Latrine siting and distance rules,627,0,4,550,,0,,0,0,21,0,0,6,0,2,0,0,0
+T488,Health,Pit latrine construction with hand tools,41,0,7,460,,0,,0,0,20,0,0,3,1,1,0,0,0
+T489,Health,"Pit filling, rest time and emptying",273,1,1,223,,0,,0,0,20,0,0,4,0,2,0,0,4
+T490,Health,Greywater soakaways and surface drainage,1793,0,0,156,,0,,0,0,2,0,0,0,0,0,0,0,6
+T491,Health,Testing well water near latrines,226785,44,259,17869,,16,,56,5,1124,0,0,1466,2419,269,21,1,146
+T493,Health,Handwashing stations and timing,7525,2,65,4721,,0,,13,0,80,0,0,437,362,144,8,0,111
+T494,Health,Mosquito nets and standing-water control,11062,27,5,2383,,0,,4,5,4,0,0,3,1,7,1,0,9
+T495,Health,Delousing clothing and bedding,118,1,0,164,,0,,1,0,3,0,0,1,1,6,0,0,3
+T496,Health,Fly control at latrines and kitchens,2253,35,106,1917,,0,,0,8,34,0,0,59,41,13,3,0,44
+T497,Health,Preventing scurvy with fresh vitamin C,2994,10,18,132,,0,,1,0,0,0,0,41,24,56,67,0,91
+T498,Health,Thiamine and niacin in staple grains,130,0,2,32,,0,,0,0,0,0,0,1,1,0,2,0,0
+T499,Health,Iodine intake and goiter prevention,5431,39,13,1055,,0,,5,14,1,0,0,58,24,34,12,4,124
+T501,Health,Vitamin A and night blindness prevention,113948,104,286,4040,,1,,43,114,36,0,0,1348,2335,1444,1657,294,1892
+T502,Health,Latrines and human waste disposal,17336,96,7,5973,,0,,85,0,20,0,0,14,0,25,0,0,0
+T503,Health,Sick-room isolation and care,128150,167,389,28158,,0,,23,13,50,0,0,505,1838,158,14,1,1411
+T504,Health,Immunity records and measles response,4094,20,11,8904,,0,,7,0,1,0,0,47,60,8,0,0,20
+T505,Health,"Mosquito, louse and rodent control",2451,5,5,1411,,0,,4,3,4,0,0,3,1,7,0,0,58
+T506,Health,Outbreak detection and case logs,39438,3,11,27117,,0,,7,4,3,0,0,322,1742,73,0,0,243
+T507,Health,Wound cleaning and irrigation,1791,0,2,267,,0,,0,0,30,0,0,15,6,5,2,0,7
+T508,Health,Stitching or leaving wounds open,36772,4,66,390,,0,,0,7,89,0,0,534,675,349,24,1,232
+T509,Health,Dressing materials and change schedule,14687,5,29,436,,0,,2,4,73,0,0,68,117,5,0,3,33
+T510,Health,Burn first aid and triage,3113,11,143,3258,,0,,14,0,68,0,1,53,127,10,32,0,124
+T511,Health,Splinting fractures with improvised materials,5382,0,4,113,,0,,0,0,17,0,0,0,18,44,6,2,156
+T512,Health,Sterilizing surgical instruments without electricity,2557,12,43,845,,0,,0,0,71,0,0,54,60,23,3,0,169
+T513,Health,Honey dressings for wound infection,12062,37,10,2352,,0,,0,6,0,0,0,8,8,5,0,0,4
+T514,Health,Closing wounds with sutures,36492,9,15,228,,0,,1,6,53,0,0,169,202,45,25,0,34
+T515,Health,Willow bark dosing for pain,530,0,0,645,,0,,1,0,0,0,0,4,1,0,2,0,2
+T516,Health,Nonmedicine pain relief methods,66869,65,44,5728,,0,,21,18,8,0,0,28,139,8,9,0,24
+T517,Health,Clean birth and cord care,5170,11,24,1764,,0,,4,9,1,0,0,3,8,0,0,0,7
+T518,Health,Recognizing and stopping postpartum bleeding,15747,38,23,4423,,0,,7,70,12,0,0,142,196,90,24,2,792
+T519,Health,Prenatal checks without a clinic,30047,25,74,4618,,0,,23,11,3,0,0,36,160,0,0,0,23
+T520,Health,Keeping newborns warm and breathing,784,2,17,546,,0,,0,2,1,0,0,6,5,3,0,0,4
+T521,Health,Feeding infants when mother cannot nurse,3187,0,19,3917,,0,,3,5,15,0,0,89,106,4,2,0,10
+T523,Health,Treating child diarrhea with home rehydration,5167,18,49,2127,,0,,36,6,9,0,0,57,31,133,1,6,153
+T525,Health,Judging fever and danger signs in sick children,6836,0,25,3704,,0,,2,0,4,0,0,113,89,152,139,0,94
+T526,Health,Preventing childhood burns and poisonings at home,1772,6,27,3283,,0,,44,0,0,0,0,11,26,33,1,1,34
+T527,Health,Blood sugar control without insulin supply,32693,26,329,4461,,0,,36,0,5,0,0,51,8,391,62,5,319
+T528,Health,Heart failure care with salt and fluid limits,130757,192,34,10620,,0,,127,92,30,0,0,112,194,1,7,1,70
+T529,Health,Asthma and COPD at home without inhalers,145045,537,18,3901,,0,,48,1145,10,0,0,3,12,7,15,0,31
+T530,Health,Seizure first aid and home safety,1191,3,7,1054,,0,,10,0,0,0,0,2,2,1,0,0,19
+T531,Health,Patient register and follow-up schedule,63015,4,12,4983,,0,,6,18,3,0,0,637,1766,141,3,3,22
+T532,Health,Daily tooth decay prevention routine,2661,22,55,2723,,0,,29,0,3,0,0,1224,967,72,18,49,116
+T533,Health,Dental abscess and tooth extraction decisions,3133,4,10,412,,0,,0,0,3,0,0,103,52,63,2,0,34
+T534,Health,Eye injury prevention and first aid,516,4,34,2297,,0,,10,0,11,0,0,0,2,0,7,0,27
+T535,Health,Reading glasses from salvaged lenses,8121,2,114,2309,,0,,24,0,9,0,0,0,1,3,0,0,13
+T536,Health,Ear wax and ear infection care,9286,5,21,2378,,0,,8,0,1,0,0,0,1,0,1,0,4
+T537,Health,Workshop noise and hearing protection,8400,55,64,2247,,1,,30,28,5,0,0,66,58,79,17,3,26
+T538,Health,Daily peer check-in routines,19152,518,159,10412,,0,,355,15,9,0,0,253,56,32,111,0,1983
+T539,Health,Recognizing and referring acute crises,4883,56,69,6199,,0,,360,5,2,0,0,31,38,71,7,1,12
+T540,Health,Children's grief and play support,23508,233,112,8342,,0,,995,5,0,0,0,236,199,8,7,0,6
+T541,Health,Community mourning rites and memorials,1011,300,2889,909,,0,,1,0,0,0,0,50,4,46,0,3,24
+T542,Health,Helper burnout and rotation,4010,3,8,668,,0,,30,11,0,0,0,28,33,1,0,0,11
+T543,Health,Alcohol and drug harm reduction,9211,49,43,5357,,0,,94,7,7,0,0,109,631,48,3,0,11
+T544,Health,Bedside care to prevent pressure sores,8784,21,123,1560,,0,,6,14,2,0,0,618,461,179,183,5,398
+T545,Health,Mobility aids from salvaged parts,306,1,2,175,,,,2,2,3,0,0,2,1,1,0,0,0
+T546,Health,Exercise programs to regain walking and arm use,6781,2,42,1544,,0,,122,0,0,0,0,13,67,22,20,3,475
+T547,Health,Register of people needing care,32680,20,10,12263,,,,561,4,0,0,0,20,53,57,8,1,2
+T548,Health,Family carer workload and rest rotation,3673,8,15,390,,0,,78,0,0,0,0,81,34,8,2,0,3
+T549,Health,Vital signs measurement,59948,64,101,8314,,,,75,11,95,0,0,290,641,31,3,14,423
+T550,Health,Field diagnosis of common infections,37110,249,86,13433,,0,,475,0,15,0,0,333,510,127,1,0,252
+T551,Health,Urine dipstick testing,3765,1,4,246,,,,0,0,0,0,0,21,4,619,38,1,44
+T552,Health,Malaria blood smear microscopy,8174,15,2,2673,,0,,0,18,1,0,0,20,30,102,12,1,9
+T553,Health,Anemia screening methods,7636,1,9,491,,0,,6,0,1,0,0,145,46,54,47,6,151
+T554,Health,Judging expired stored medicines,3231,23,6,3821,,,,1,0,4,0,0,64,553,80,0,5,1581
+T555,Health,Storing medicines without power,7388,2,11,3447,,0,,0,0,22,0,0,73,107,42,0,1,25
+T556,Health,Stock rotation and medicine inventory,2992,43,0,3763,,0,,14,0,0,0,0,3,0,1,0,0,1
+T557,Health,Dosing home-made herbal preparations,14175,4,376,5390,,0,,3,2,30,0,0,323,256,234,18,4,1017
+T558,Health,Making wound dressings and antiseptics locally,909,0,11,273,,0,,0,0,0,0,0,3,0,3,2,0,4
+T559,Health,Identifying medicinal plants and toxic look-alikes,22446,31,32,3495,,0,,7,18,32,0,0,72,122,31,0,0,61
+T560,Health,Harvesting and drying medicinal herbs,3748,0,37,533,,0,,0,0,48,0,0,8,23,33,0,1,62
+T561,Health,"Preparing teas, decoctions and salves",1221,0,3,56,,0,,0,0,3,0,0,1,6,119,0,0,8
+T563,Health,Growing and propagating medicinal plants,12748,18,0,952,,0,,2,9,41,0,0,869,1173,250,23,12,323
+T564,Health,Testing water sources for chemical toxins,58933,96,167,7099,,4,,46,9,246,0,0,3733,1791,743,17,156,1999
+T565,Health,Spotting toxic materials in salvage,2003,81,143,1115,,0,,36,0,22,0,0,3,2,3,0,0,0
+T566,Health,Measuring and limiting radiation dose,35541,957,1143,397,,,,44,34,1,0,0,263,271,266,10,9,520
+T567,Health,Preventing carbon monoxide poisoning indoors,8997,94,140,559,,3,,11,35,9,0,0,169,43,163,68,5,659
+T568,Health,Detecting mold and mycotoxins in stored grain,875,1,0,43,,0,,0,0,3,0,0,143,118,117,18,7,44
+T569,Buildings,"Step-free entrances, ramps and stairs",2338,46,351,,,,0,65,0,148,0,0,53,1,14,13,0,79
+T570,Buildings,"Latrine siting, pits and privacy",2696,8,7,,,0,0,9,0,20,0,0,14,0,25,0,0,0
+T571,Buildings,Rainwater cistern construction and leak testing,161,4,4,,,0,0,0,0,26,0,0,19,91,5,0,0,7
+T572,Buildings,Making and hanging salvaged doors and windows,323,3,19,,,0,0,1,0,5,0,0,92,6,38,1,0,85
+T573,Buildings,Thermal insulation and draught sealing,22715,98,58,,,,0,10,11,84,0,0,16,2,7,7,0,2
+T574,Buildings,Pest-proofing buildings against rodents and termites,560,6,27,,,,0,0,0,16,0,0,2,7,1,0,0,14
+T575,Buildings,Child-safe rooms: window and drop guards,7224,86,200,,,0,1,851,0,53,0,0,106,76,125,0,2,5
+T576,Buildings,Maintenance logs and yearly inspection schedule,11292,30,314,,,1,9,176,0,261,0,0,62,48,1,0,0,6
+T579,Transport,Litters and carrying chairs for frail people,433,2,2,,,0,3,0,1,16,0,0,5,23,8,1,0,12
+T580,Transport,Safe seating for children and pregnant women,1564,21,66,,,0,0,32,0,4,0,0,20,6,76,0,2,11
+T581,Transport,Sledges and snow travel in cold regions,35,0,15,,,0,0,0,0,0,0,0,0,0,0,0,0,5
+T582,Transport,Water and rest stops on dry routes,524,34,113,,,,1,0,0,25,0,0,29,1,2,0,0,0
+T583,Transport,Protecting cargo from rain and damp,51,0,2,,,0,0,0,0,2,0,0,0,6,0,0,0,13
+T584,Transport,Rope ferries and river crossing methods,186,1,3,,,0,0,1,1,0,0,0,0,0,1,0,0,0
+T585,Livestock,"Stock shelter for heat, cold and rain",960,0,3,,1669,,,2,0,28,0,0,1,2,0,0,0,1
+T586,Livestock,Salt and mineral supply for stock,3921,13,38,,6079,,,1,0,42,0,0,37,10,1,2,3,15
+T587,Livestock,Livestock fencing from salvaged materials,209,1,2,,1246,,,0,0,10,0,0,5,18,5,0,0,10
+T588,Livestock,Guardian animals and predator losses,960,6,16,,1229,,,0,4,1,0,0,7,0,3,0,0,3
+T589,Livestock,Zoonotic disease and handler hygiene,6300,3,8,,2921,,,4,1,0,0,0,146,47,20,17,0,119
+T590,Livestock,"Livestock tasks for children, elderly and disabled",2209,7,15,,12009,,,5,0,22,0,0,110,56,7,4,1,14
+T591,Livestock,"Farmhouse cheese, butter and yogurt",1407,1,1,,23,,,0,2,0,0,0,6,4,19,0,0,2
+T592,Livestock,First-week livestock triage,749,5,0,,18134,,,4,0,2,0,0,46,273,64,0,4,1
+T593,Agriculture,Keeping poultry for eggs and meat,14781,185,322,,4248,,,48,27,40,0,0,61,64,415,146,1,543
+T594,Agriculture,Dairy goats and milk processing,3171,17,12,,1797,,,0,0,11,0,0,234,371,392,72,2,218
+T595,Agriculture,Hay making and stored fodder,3302,43,494,,5762,,,42,18,83,0,0,23,143,49,30,0,500
+T597,Agriculture,"Terraces, contour bunds and erosion control",28654,489,0,,9048,,,34,35,149,0,0,588,574,191,25,1,185
+T598,Agriculture,Flax and hemp fiber for cord and cloth,2238,5,11,,105,,,1,0,8,0,0,132,62,565,31,4,131
+T599,Agriculture,Detoxifying bitter cassava and tropical tubers,11685,18,46,,10354,,,1,22,86,0,0,120,505,234,0,1,54
+T602,Tools and materials,Sawing logs and seasoning timber,159,3,21,,,0,0,0,0,2,0,0,85,62,46,0,0,112
+T603,Tools and materials,"Making nails, rivets and bolts by hand",27,0,5,,,0,0,0,0,2,0,0,0,0,0,0,0,0
+T604,Tools and materials,"Building wheels, carts and wheelbarrows",79,1,11,,,0,0,0,2,54,0,0,9,2,5,0,0,141
+T605,Tools and materials,"Making barrels, tubs and buckets",64,1,4,,,,0,0,0,41,0,0,2,3,9,0,0,55
+T606,Tools and materials,Making and fitting shoes for all ages,166,0,0,,,,0,0,0,0,0,0,7,1,1,0,0,19
+T607,Tools and materials,"Making crutches, canes and wheelchairs",296,1,3,,,0,0,4,0,7,0,0,110,99,12,0,0,19
+T608,Tools and materials,Preventing rust and cleaning salvaged tools,216,4,11,,,0,1,1,0,5,0,0,10,2,1,1,0,117
+T609,Power and electricity,Safe isolation and shock first aid,215,1,27,,,0,3,4,0,5,0,0,4,34,2,0,0,46
+T610,Power and electricity,"Lamps, candles and lighting fuel",385,6,79,,,,0,0,0,22,0,0,7,5,1,2,0,90
+T611,Power and electricity,Power for medical and assistive devices,13191,75,146,,,,5,74,0,128,0,0,49,33,154,3,0,457
+T612,Power and electricity,Lightning and surge protection outdoors,6006,81,79,,,,79,1,0,20,0,0,117,84,84,26,6,1221
+T613,Power and electricity,Damp and corrosion control for electrics,3747,23,23,,,0,2,0,0,47,0,0,35,21,69,0,0,12
+T614,Power and electricity,Inverter choice and testing,1975,90,7,,,0,10,0,0,19,0,0,5,4,17,0,0,8
+T615,Power and electricity,Spare parts and maintenance logs,5449,570,258,,,0,6,77,0,57,0,0,3026,3767,6,1,0,305
+T616,Power and electricity,Low-power fans and evaporative cooling,4768,5,13,,,2,0,3,0,120,0,0,7,11,4,4,0,8
+T617,Organization,Community health workers and medicine stores,113936,679,900,,,,,1819,0,269,0,0,364,5913,266,0,0,515
+T618,Organization,Population register and missing-person tracing,2544,4,54,,,,,11,0,5,0,0,74,22,3,0,1,9
+T619,Organization,Membership rules and admitting newcomers,13294,134,430,,,,,492,0,4,0,0,65,42,84,1,4,725
+T620,Organization,Ration lists and food stock counts,8217,193,643,,,,,12,0,39,0,0,35,14,144,9,2,204
+T621,Organization,Preventing and responding to sexual violence,14627,188,576,,,,,947,0,7,0,0,1420,1387,359,244,1,405
+T622,Organization,Disability access in work and meetings,26622,147,3517,,,,,734,1,5,0,0,1871,515,186,147,51,584
+T623,Organization,Grief and psychological support after loss,23690,173,400,,,,,480,19,19,0,0,252,223,17,2,1,142
+T624,Organization,Burial practice and grave records,3617,894,402,,,,,11,0,1,0,0,29,5,45,1,0,36
+T625,Health,Heat and cold injury prevention,845,16,25,1165,,,,5,0,3,0,0,25,13,28,3,0,56
+T626,Health,Menstrual hygiene and reusable pads,2501,7,16,530,,0,,15,18,6,0,0,99,168,14,28,0,4151
+T627,Health,Family planning and contraception without clinics,90633,171,637,24603,,0,,1444,8,233,0,0,1234,2113,202,140,9,2208
+T628,Health,Snake and scorpion bite first aid,1171,5,13,317,,0,,5,2,0,0,0,11,3,2,0,0,18
+T629,Health,Rabies and tetanus after bites and wounds,4510,6,29,1792,,0,,2,3,4,0,0,94,81,44,1,1,26
+T630,Health,Intestinal worms and scabies control,4950,2,15,1386,,0,,0,1,8,0,0,17,31,23,5,4,167
+T631,Health,Tuberculosis detection and treatment limits,122458,933,1245,18350,,9,,43,267,26,0,0,4241,4498,4782,1401,211,7316
+T632,Health,Safe handling and burial of the dead,2908,4,33,1916,,0,,2,2,2,0,0,33,8,5,12,2,198
+T633,Agriculture,"Growing wheat, barley, rye and oats by hand",5038,11,2,,12952,,,5,0,23,0,0,36,10,9,0,0,21
+T634,Agriculture,Growing maize by hand,714,1,1,,12970,,,0,0,9,0,0,94,59,117,0,0,480
+T635,Agriculture,Growing rice in paddies and dry fields,7070,11,22,,6345,,,0,15,20,0,0,25,150,101,0,0,761
+T636,Agriculture,Growing sorghum and millet in dry places,2343,0,2,,8937,,,0,5,17,0,0,11,144,166,1,2,23
+T637,Agriculture,Growing potatoes for calories in cool places,1757,3,2,,6084,,,1,6,34,0,0,22,4,4,0,0,2
+T638,Agriculture,"Land, labour and calories needed per person",837,1,7,,6675,,,2,0,10,0,0,281,351,125,0,1,157
+T639,Agriculture,Planning a crop rotation for a whole farm year,9672,31,0,,8809,,,2,4,54,0,0,27,76,10,2,1,104
+T640,Agriculture,Phosphorus and potassium when no fertilizer arrives,39961,25,33,,5299,,,4,14,60,0,0,1119,1708,206,53,31,1332
+T641,Agriculture,Farming the first season on lawns and parks,50,7,0,,581,,,12,0,29,0,0,0,48,0,0,0,4
+T642,Agriculture,Farming in greenhouses and hot beds,223,0,1,,13,,,0,0,1,0,0,28,14,7,0,0,62
+T643,Livestock,Choosing which animals to keep first,6939,2,7,,14993,,,2,33,53,0,0,75,57,22,1,0,30
+T644,Livestock,Donkey and mule breeding,103,2,3,,344,,,0,0,1,0,0,5,2,0,0,0,1
+T645,Livestock,Keeping breeds going with few males,2468,3,34,,9442,,,0,2,25,0,0,74,27,36,9,0,55
+T646,Livestock,Vaccines and rabies control without supplies,4597,13,40,,4623,,,0,0,5,0,0,158,189,14,1,1,42
+T647,Buildings,Choosing repair or new building,4149,10,73,,,0,7,29,0,69,0,0,58,22,8,13,15,5
+T648,Buildings,Designing for snow and rain load,1321,8,19,,,,0,1,0,50,0,0,3,0,6,6,0,1
+T649,Buildings,"Asbestos, lead and mould in old buildings",753,145,0,,,0,0,19,0,1,0,0,0,0,0,1,0,0
+T650,Buildings,Passive solar and cooling design,23056,95,293,,,52,186,52,19,268,0,1,202,8,39,5,0,74
+T651,Transport,Breaking and driving a horse or ox safely,373,37,165,,,,0,1,0,14,0,0,62,0,7,11,0,7
+T652,Transport,Bicycle freight compared with animals and carts,233,1,3,,,0,0,0,0,12,0,0,174,3,1,2,0,225
+T653,Transport,Sailing and rowing cargo on rivers and coasts,524,17,8,,,0,0,1,0,2,0,0,7,1,20,0,0,13
+T654,Transport,Steam and rail vehicles on salvaged track,6685,33,51,,,0,0,1,6,1,0,0,7,1,2,5,2,40
+T655,Tools and materials,Which tools to make first,20054,85,23,,,0,0,73,0,22,0,0,0,1,0,1,0,180
+T656,Tools and materials,"Tungsten, carbide and high speed steel salvage",37277,125,2,,,0,0,3,26,2,0,0,0,4,2,0,1,5
+T657,Tools and materials,"Making wire, nails and screws in quantity",3729,0,26,,,0,5,2,1,90,0,0,46,28,19,9,11,335
+T658,Tools and materials,Simple medical and laboratory glass and instruments,1369,37,4,,,0,0,1,0,0,0,0,1,0,0,0,0,0
+T659,Tools and materials,Gunpowder-free alarms and signals,3585,2,37,,,0,0,3,0,29,0,0,14,15,5,0,1,13
+T660,Tools and materials,"Small scale ammonia, sulfuric acid and bleach",17865,48,55,,,,47,6,0,59,0,0,296,487,52,193,13,3522
+T661,Tools and materials,"Making springs, needles and saw blades",911,1,12,,,0,0,0,0,8,0,0,4,16,8,1,0,11
+T662,Power and electricity,"Treadles, cranks and animal gins",33899,5,361,,,0,3,6,0,273,0,0,4,1,10,1,0,5932
+T663,Power and electricity,Energy needed per person,48650,81,128,,,,209,94,0,274,0,0,65,168,154,5,3,6708
+T664,Power and electricity,Maintaining salvaged solar panels and inverters,7575,10,19,,,7,33,2,0,365,0,0,300,223,31,1,0,92
+T665,Power and electricity,Making simple batteries and generators,16201,268,151,,,88,67,9,0,138,3,0,180,183,101,70,3,177
+T666,Organization,"group size: what changes at 50, 150, 500, 5,000 and 10,000 people",8712,2,23,,,,,22,0,10,0,0,41,13,10,0,0,411
+T667,Organization,case studies: towns under siege and long blackouts,200,0,2,,,,,0,0,0,0,0,2,3,4,0,0,163
+T668,Organization,case studies: collapse and recovery of farming societies,4250,7,9,,,,,0,0,2,0,0,6,0,0,0,0,13
+T669,Organization,"case studies: Cuba, Russia and others when fuel and imports stopped",1647,8,46,,,,,2,0,14,0,0,448,57,30,6,1,20
+T670,Organization,case studies: refugee camps and new settlements that worked or failed,1658,4,27,,,,,7,0,23,0,0,12,49,59,3,0,835
+T671,Organization,case studies: communes and intentional communities,3806,1,132,,,,,30,0,29,0,0,4,21,7,2,27,1400
+T672,Organization,"how skills and technologies were lost, and how to keep them",1583,9,8,,,,,64,0,14,0,0,56,32,7,1,0,30
+T673,Organization,order of rebuilding: which technology must come before which,191131,352,504,,,,,5425,0,502,0,0,372,3912,150,2,6,3140
+T674,Organization,disease and quarantine rules between settlements,1042,4,35,,,,,0,0,3,0,0,33,11,3,0,0,29
+T675,Organization,keeping a library useful for a hundred years,6650,28,193,,,,,171,0,16,0,0,66,105,45,0,7,82
+T676,Health,"Antibiotic storage, making and substitutes",1317,0,0,630,,0,,0,0,5,0,0,68,9,12,8,0,514
+T677,Health,Vaccination and variolation without cold chain,3761,9,36,4893,,0,,2,3,0,0,0,26,7,8,0,0,72
+T678,Health,Making insulin and ether locally,9551,4,5,6679,,0,,5,0,1,0,0,32,33,4,2,1,388
+T679,Health,Birth spacing and fertility management,2587,0,55,4759,,0,,3,0,3,0,0,14,5,7,0,1,246
+T680,Health,Causes of death in the first year,451,1,11,3505,,0,,0,0,3,0,0,5,4,3,0,0,23
+T681,Health,Locally made glasses and hearing aids,6357,9,1,325,,0,,3,0,0,0,0,2,8,9,0,0,8
+T682,Health,Anaesthesia by non-specialists,10738,57,65,27,,0,,2,20,0,0,0,20,3,0,7,0,1

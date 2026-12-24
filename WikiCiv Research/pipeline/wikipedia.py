@@ -2,7 +2,7 @@
 # encyclopedia away as one 27 GB file, plus an index saying where each article sits inside that file.
 # So we download only the index, find the titles we want, and fetch just the small slices holding
 # them. This is the route Wikipedia asks scripts to use. No AI, no tokens.
-import bz2, re, urllib.request
+import bz2, html, re, urllib.request
 from paths import CACHE
 
 DUMP = "https://dumps.wikimedia.org/enwiki/latest/enwiki-latest-pages-articles-multistream"
@@ -39,4 +39,14 @@ def read(title, place):
     for _ in range(4):  # templates sit inside each other like boxes, so peel from the inside out
         text = re.sub(r"\{\{[^{}]*\}\}", "", text)
     text = re.sub(r"\[\[(?:File|Image|Category):[^\[\]]*(?:\[\[[^\]]*\]\][^\[\]]*)*\]\]", "", text)
+    return tidy(text)
+
+def tidy(text):
+    """Turn tables, headings and links into plain lines."""
+    text = re.sub(r"(?m)^\{\|.*$|^\|\}.*$|^\|-.*$|^\|\+\s*", "\n", text)              # table borders
+    text = re.sub(r"(?m)^[|!]\s*(?:[a-z]+=\"?[^|\n]*\|(?!\|))?\s*", "| ", text)        # table cells
+    text = html.unescape(re.sub(r"<br ?/?>", " ", re.sub(r"(?m)^=+\s*(.*?)\s*=+\s*$", r"\n\1.\n", text)))
+    text = re.sub(r"</?[a-z][^>]*>", "", text)
+    text = re.sub(r"(?<!\n)\n\| ", " | ", text)      # cells of one row go on one line
+    text = re.sub(r"\n{2,}\| ", " / ", text)          # and rows are kept together, split by a slash
     return re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", text).replace("'''", "").replace("''", "")

@@ -83,6 +83,8 @@ def candidates():
     with ThreadPoolExecutor(10) as pool:
         books = sum(pool.map(manuals_for, TOPICS), [])
     branch = {t["id"]: t["branch"] for t in TOPICS}
+    for path in sorted((CACHE / "manuals-thin").glob("*.json")):  # second hunt, from thin_topics.py
+        books += [{**r, "topic": path.stem, "branch": branch[path.stem]} for r in load(path)]
     with open(ATLAS / "records.csv", newline="") as f:  # works the map already marked useful, if they can be downloaded and are books or manuals
         for r in csv.DictReader(f):
             if r["useful_0_to_2"] == "2" and r["full_text_address"] and r["library"] in ("Internet Archive", "WHO IRIS", "CGSpace", "ERIC", "Open Library", "OSTI", "NASA NTRS"):

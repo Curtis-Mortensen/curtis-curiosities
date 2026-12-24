@@ -1109,3 +1109,295 @@ time_utc,stage,job,counted_tokens,cache_reads,web_searches,list_price_usd,ok
 2026-12-24T21:42:17+00:00,judge records,T540,24833,606,0,0.00772,True
 2026-12-24T21:42:20+00:00,handbook contents,Organizat T437,16837,873,0,0.0042,True
 2026-12-24T21:42:21+00:00,judge records,T546,27600,606,0,0.00826,True
+2026-12-24T21:42:22+00:00,handbook contents,Organizat T432,14344,873,0,0.00346,True
+2026-12-24T21:42:22+00:00,handbook contents,Organizat T405,14934,873,0,0.00386,True
+2026-12-24T21:42:22+00:00,handbook contents,Organizat T408,15016,873,0,0.00369,True
+2026-12-24T21:42:23+00:00,handbook contents,Organizat T415,16608,873,0,0.00429,True
+2026-12-24T21:42:23+00:00,judge records,T558,21633,606,0,0.00667,True
+2026-12-24T21:42:26+00:00,judge records,T571,20600,606,0,0.00606,True
+2026-12-24T21:42:26+00:00,judge records,T537,29565,606,0,0.00958,True
+2026-12-24T21:42:27+00:00,judge records,T549,27859,606,0,0.00878,True
+2026-12-24T21:42:27+00:00,handbook contents,Organizat T425,16974,873,0,0.00458,True
+2026-12-24T21:42:28+00:00,judge records,T582,13517,606,0,0.00402,True
+2026-12-24T21:42:28+00:00,judge records,T579,17703,606,0,0.00521,True
+2026-12-24T21:42:30+00:00,judge records,T561,23341,606,0,0.00723,True
+2026-12-24T21:42:31+00:00,handbook contents,Organizat T423,17076,873,0,0.00444,True
+2026-12-24T21:42:33+00:00,judge records,T574,22943,606,0,0.00679,True
+2026-12-24T21:42:36+00:00,judge records,T568,23268,606,0,0.00747,True
+2026-12-24T21:42:36+00:00,handbook contents,Organizat T411,16612,873,0,0.00424,True
+2026-12-24T21:42:38+00:00,judge records,T565,26905,606,0,0.00859,True
+2026-12-24T21:42:38+00:00,handbook contents,Organizat T445,22092,873,0,0.00615,True
+2026-12-24T21:42:40+00:00,handbook contents,Organizat T420,13561,873,0,0.00344,True
+2026-12-24T21:42:41+00:00,handbook contents,Organizat T448,15523,873,0,0.00406,True
+2026-12-24T21:42:43+00:00,handbook contents,Organizat T444,16885,873,0,0.00448,True
+2026-12-24T21:42:43+00:00,judge records,T591,22566,606,0,0.00669,True
+2026-12-24T21:42:43+00:00,judge records,T603,14797,606,0,0.00462,True
+2026-12-24T21:42:44+00:00,judge records,T606,15259,606,0,0.00464,True
+2026-12-24T21:42:47+00:00,judge records,T585,21966,606,0,0.00702,True
+2026-12-24T21:42:48+00:00,judge records,T594,23822,606,0,0.00743,True
+2026-12-24T21:42:51+00:00,judge records,T588,25122,606,0,0.0079,True
+2026-12-24T21:42:52+00:00,judge records,T598,22442,606,0,0.00731,True
+2026-12-24T21:42:54+00:00,judge records,T615,23129,606,0,0.00682,True
+2026-12-24T21:42:55+00:00,judge records,T612,22308,606,0,0.00677,True
+2026-12-24T21:42:56+00:00,judge records,T609,21591,606,0,0.0067,True
+2026-12-24T21:42:57+00:00,handbook contents,Organizat T624,10243,873,0,0.00272,True
+2026-12-24T21:43:00+00:00,judge records,T624,24093,606,0,0.00719,True
+2026-12-24T21:43:02+00:00,judge records,T621,25735,606,0,0.008,True
+2026-12-24T21:43:04+00:00,handbook contents,Organizat T621,15323,873,0,0.00388,True
+2026-12-24T21:43:05+00:00,judge records,T645,20230,606,0,0.00517,False
+2026-12-24T21:43:06+00:00,judge records,T627,24562,606,0,0.00761,True
+2026-12-24T21:43:06+00:00,judge records,T618,24403,606,0,0.00784,True
+2026-12-24T21:43:09+00:00,handbook contents,Organizat T476,17047,873,0,0.00444,True
+2026-12-24T21:43:10+00:00,judge records,T633,22573,606,0,0.00704,True
+2026-12-24T21:43:10+00:00,handbook contents,Organizat T462,15850,873,0,0.00404,True
+2026-12-24T21:43:12+00:00,judge records,T630,24772,606,0,0.00779,True
+2026-12-24T21:43:12+00:00,handbook contents,Organizat T619,13648,873,0,0.00348,True
+2026-12-24T21:43:13+00:00,handbook contents,Organizat T468,15056,873,0,0.00408,True
+2026-12-24T21:43:16+00:00,judge records,T642,20784,606,0,0.00658,True
+2026-12-24T21:43:17+00:00,judge records,T657,17751,606,0,0.00538,True
+2026-12-24T21:43:18+00:00,handbook contents,Organizat T617,15303,873,0,0.00382,True
+2026-12-24T21:43:18+00:00,judge records,T651,19782,606,0,0.00607,True
+2026-12-24T21:43:18+00:00,handbook contents,Organizat T456,16248,873,0,0.00452,True
+2026-12-24T21:43:19+00:00,judge records,T648,22492,606,0,0.00694,True
+2026-12-24T21:43:19+00:00,handbook contents,Organizat T622,17011,873,0,0.00454,True
+2026-12-24T21:43:19+00:00,judge records,T636,23579,606,0,0.0075,True
+2026-12-24T21:43:19+00:00,judge records,T666,16895,606,0,0.00491,True
+2026-12-24T21:43:20+00:00,judge records,T654,20719,606,0,0.00633,True
+2026-12-24T21:43:21+00:00,judge records,T639,27731,606,0,0.00862,True
+2026-12-24T21:43:24+00:00,judge records,T660,23085,606,0,0.00683,True
+2026-12-24T21:43:26+00:00,handbook contents,Organizat T673,15015,873,0,0.00371,True
+2026-12-24T21:43:27+00:00,judge records,T669,21412,606,0,0.00628,True
+2026-12-24T21:43:28+00:00,judge records,T663,28049,606,0,0.00823,True
+2026-12-24T21:43:30+00:00,handbook contents,Organizat T467,17970,873,0,0.00482,True
+2026-12-24T21:43:31+00:00,judge records,T681,14865,606,0,0.00441,True
+2026-12-24T21:43:36+00:00,judge records,T672,23036,606,0,0.00698,True
+2026-12-24T21:43:38+00:00,judge records,T645,3114,16425,0,0.00152,False
+2026-12-24T21:43:38+00:00,judge records,T678,21633,606,0,0.00658,True
+2026-12-24T21:43:40+00:00,judge records,T675,23261,606,0,0.0074,True
+2026-12-24T21:43:57+00:00,handbook contents,Organizat T474,20796,873,0,0.0054,True
+2026-12-24T21:45:38+00:00,judge records,T645,8431,16425,0,0.00418,True
+2026-12-24T21:46:09+00:00,probe: pick,26-beans-in-seven-languages ru,3814,0,0,0.00098,True
+2026-12-24T21:46:09+00:00,probe: pick,26-beans-in-seven-languages pt,5086,0,0,0.00126,True
+2026-12-24T21:46:10+00:00,handbook contents,Buildings T649,8513,873,0,0.00205,True
+2026-12-24T21:46:10+00:00,probe: pick,26-beans-in-seven-languages es,4061,0,0,0.00107,True
+2026-12-24T21:46:10+00:00,probe: pick,26-beans-in-seven-languages de,3227,523,0,0.00093,True
+2026-12-24T21:46:10+00:00,probe: pick,26-beans-in-seven-languages fr,4636,0,0,0.00124,True
+2026-12-24T21:46:13+00:00,handbook contents,Agricultu T159,12857,873,0,0.00327,True
+2026-12-24T21:46:13+00:00,pages: choose,T288,30588,0,0,0.12942,True
+2026-12-24T21:46:17+00:00,handbook contents,Agricultu T151,15184,873,0,0.00396,True
+2026-12-24T21:46:19+00:00,pages: review,T288,4241,0,0,0.02028,True
+2026-12-24T21:46:22+00:00,pages: choose,T024,46349,646,0,0.1993,True
+2026-12-24T21:46:27+00:00,pages: choose,T484,29737,646,0,0.12782,True
+2026-12-24T21:46:31+00:00,pages: review,T024,5644,559,0,0.02923,True
+2026-12-24T21:46:33+00:00,handbook contents,Buildings T573,17161,873,0,0.00498,True
+2026-12-24T21:46:33+00:00,handbook contents,Agricultu T155,15862,873,0,0.00464,True
+2026-12-24T21:46:37+00:00,handbook contents,Agricultu T162,13750,873,0,0.00402,True
+2026-12-24T21:46:37+00:00,handbook contents,Agricultu T160,13263,873,0,0.004,True
+2026-12-24T21:46:38+00:00,pages: review,T484,6595,559,0,0.03393,True
+2026-12-24T21:46:43+00:00,handbook contents,Buildings T025,15890,873,0,0.00447,True
+2026-12-24T21:46:45+00:00,handbook contents,Agricultu T224,15989,873,0,0.00425,True
+2026-12-24T21:46:47+00:00,handbook contents,Buildings T042,19041,873,0,0.00559,True
+2026-12-24T21:46:53+00:00,handbook contents,Agricultu T186,11134,873,0,0.00311,True
+2026-12-24T21:46:56+00:00,handbook contents,Buildings T036,13511,873,0,0.0035,True
+2026-12-24T21:46:58+00:00,handbook contents,Buildings T014,17027,873,0,0.00503,True
+2026-12-24T21:47:01+00:00,handbook contents,Buildings T055,18036,873,0,0.0055,True
+2026-12-24T21:47:03+00:00,handbook contents,Agricultu T185,16157,873,0,0.00438,True
+2026-12-24T21:47:04+00:00,handbook contents,Agricultu T207,14214,873,0,0.00385,True
+2026-12-24T21:47:07+00:00,handbook contents,Agricultu T174,18758,873,0,0.00519,True
+2026-12-24T21:47:07+00:00,handbook contents,Buildings T022,15286,873,0,0.00418,True
+2026-12-24T21:47:07+00:00,handbook contents,Agricultu T189,12432,873,0,0.0032,True
+2026-12-24T21:47:08+00:00,handbook contents,Agricultu T179,15591,873,0,0.00438,True
+2026-12-24T21:47:11+00:00,handbook contents,Agricultu T154,18628,873,0,0.00506,True
+2026-12-24T21:47:12+00:00,handbook contents,Buildings T015,19450,873,0,0.00613,True
+2026-12-24T21:47:16+00:00,probe: pick,26-beans-in-seven-languages papers,7135,523,0,0.00171,True
+2026-12-24T21:47:18+00:00,handbook contents,Agricultu T200,12438,873,0,0.00337,True
+2026-12-24T21:47:20+00:00,handbook contents,Agricultu T177,17361,873,0,0.00486,True
+2026-12-24T21:47:22+00:00,handbook contents,Agricultu T642,6631,873,0,0.00185,True
+2026-12-24T21:47:28+00:00,handbook contents,Buildings T008,18009,873,0,0.00558,True
+2026-12-24T21:47:34+00:00,handbook contents,Agricultu T195,17421,873,0,0.00462,True
+2026-12-24T21:47:37+00:00,handbook contents,Agricultu T597,12998,873,0,0.00357,True
+2026-12-24T21:47:42+00:00,handbook contents,Agricultu T212,15396,873,0,0.0041,True
+2026-12-24T21:47:44+00:00,handbook contents,Agricultu T593,16512,873,0,0.00427,True
+2026-12-24T21:47:44+00:00,handbook contents,Agricultu T209,15985,873,0,0.00423,True
+2026-12-24T21:47:51+00:00,handbook contents,Transport T059,12189,873,0,0.00328,True
+2026-12-24T21:47:51+00:00,handbook contents,Agricultu T237,16454,873,0,0.00432,True
+2026-12-24T21:47:53+00:00,handbook contents,Agricultu T215,14378,873,0,0.00373,True
+2026-12-24T21:47:58+00:00,handbook contents,Agricultu T593,11557,873,0,0.003,True
+2026-12-24T21:48:01+00:00,handbook contents,Agricultu T594,17398,873,0,0.00444,True
+2026-12-24T21:48:01+00:00,handbook contents,Agricultu T221,17540,873,0,0.00495,True
+2026-12-24T21:48:04+00:00,handbook contents,Agricultu T225,19520,873,0,0.00611,True
+2026-12-24T21:48:07+00:00,handbook contents,Agricultu T635,17812,873,0,0.00452,True
+2026-12-24T21:48:11+00:00,handbook contents,Agricultu T219,14509,873,0,0.00402,True
+2026-12-24T21:48:12+00:00,handbook contents,Transport T085,16077,873,0,0.00408,True
+2026-12-24T21:48:13+00:00,handbook contents,Transport T087,14810,873,0,0.00395,True
+2026-12-24T21:48:13+00:00,handbook contents,Power and T665,9694,873,0,0.00255,True
+2026-12-24T21:48:15+00:00,handbook contents,Power and T345,13366,873,0,0.00356,True
+2026-12-24T21:48:16+00:00,handbook contents,Agricultu T637,14472,873,0,0.00406,True
+2026-12-24T21:48:22+00:00,handbook contents,Transport T075,18574,873,0,0.00515,True
+2026-12-24T21:48:22+00:00,handbook contents,Power and T374,13970,873,0,0.00357,True
+2026-12-24T21:48:25+00:00,handbook contents,Transport T090,16830,873,0,0.00473,True
+2026-12-24T21:48:34+00:00,handbook contents,Transport T654,9217,873,0,0.00258,True
+2026-12-24T21:48:41+00:00,handbook contents,Power and T362,15147,873,0,0.00372,True
+2026-12-24T21:48:42+00:00,handbook contents,Tools and T281,11022,873,0,0.00302,True
+2026-12-24T21:48:49+00:00,handbook contents,Power and T375,15966,873,0,0.00461,True
+2026-12-24T21:48:57+00:00,handbook contents,Tools and T252,18120,873,0,0.0052,True
+2026-12-24T21:48:57+00:00,handbook contents,Power and T391,11709,873,0,0.00307,True
+2026-12-24T21:49:04+00:00,handbook contents,Power and T353,16702,873,0,0.00435,True
+2026-12-24T21:49:06+00:00,handbook contents,Power and T399,15372,873,0,0.00407,True
+2026-12-24T21:49:09+00:00,handbook contents,Power and T614,10088,873,0,0.00298,True
+2026-12-24T21:49:10+00:00,handbook contents,Tools and T272,16137,873,0,0.00432,True
+2026-12-24T21:49:13+00:00,handbook contents,Tools and T294,16892,873,0,0.00477,True
+2026-12-24T21:49:14+00:00,handbook contents,Tools and T257,17378,873,0,0.00475,True
+2026-12-24T21:49:16+00:00,handbook contents,Tools and T661,7338,873,0,0.00203,True
+2026-12-24T21:49:21+00:00,handbook contents,Tools and T299,17848,873,0,0.00427,True
+2026-12-24T21:49:23+00:00,handbook contents,Power and T364,13086,873,0,0.00376,True
+2026-12-24T21:49:25+00:00,handbook contents,Tools and T330,17441,873,0,0.0047,True
+2026-12-24T21:49:26+00:00,handbook contents,Tools and T315,14378,873,0,0.00383,True
+2026-12-24T21:49:30+00:00,handbook contents,Tools and T308,13348,873,0,0.00361,True
+2026-12-24T21:49:34+00:00,handbook contents,Tools and T274,16415,873,0,0.00434,True
+2026-12-24T21:49:34+00:00,handbook contents,Tools and T261,20113,873,0,0.00609,True
+2026-12-24T21:49:37+00:00,handbook contents,Livestock T091,16604,873,0,0.00414,True
+2026-12-24T21:49:42+00:00,handbook contents,Livestock T106,14906,873,0,0.00389,True
+2026-12-24T21:49:42+00:00,handbook contents,Tools and T264,16595,873,0,0.00428,True
+2026-12-24T21:49:48+00:00,handbook contents,Livestock T113,12768,873,0,0.00389,True
+2026-12-24T21:49:51+00:00,handbook contents,Livestock T095,17631,873,0,0.00463,True
+2026-12-24T21:49:52+00:00,handbook contents,Livestock T122,14230,873,0,0.00377,True
+2026-12-24T21:49:55+00:00,handbook contents,Livestock T122,14714,873,0,0.00409,True
+2026-12-24T21:49:55+00:00,handbook contents,Livestock T130,16475,873,0,0.00489,True
+2026-12-24T21:49:58+00:00,handbook contents,Livestock T105,10782,873,0,0.00309,True
+2026-12-24T21:49:59+00:00,handbook contents,Livestock T131,12487,873,0,0.00357,True
+2026-12-24T21:50:00+00:00,handbook contents,Tools and T602,15771,873,0,0.00487,True
+2026-12-24T21:50:01+00:00,handbook contents,Tools and T303,21095,873,0,0.00617,True
+2026-12-24T21:50:02+00:00,handbook contents,Livestock T117,16773,873,0,0.00476,True
+2026-12-24T21:50:04+00:00,handbook contents,Livestock T108,17643,873,0,0.00481,True
+2026-12-24T21:50:07+00:00,handbook contents,Livestock T135,10392,873,0,0.00279,True
+2026-12-24T21:50:11+00:00,handbook contents,Livestock T144,12112,873,0,0.00325,True
+2026-12-24T21:50:14+00:00,handbook contents,Livestock T141,13578,873,0,0.0035,True
+2026-12-24T21:50:18+00:00,handbook contents,Livestock T129,17470,873,0,0.00541,True
+2026-12-24T21:50:18+00:00,handbook contents,Livestock T137,16893,873,0,0.00511,True
+2026-12-24T21:50:24+00:00,handbook contents,Livestock T586,12241,873,0,0.00349,True
+2026-12-24T21:50:25+00:00,handbook contents,Health T496,16707,873,0,0.00471,True
+2026-12-24T21:50:30+00:00,handbook contents,Livestock T139,10778,873,0,0.00313,True
+2026-12-24T21:50:31+00:00,handbook contents,Health T499,14630,873,0,0.00394,True
+2026-12-24T21:50:31+00:00,handbook contents,Livestock T644,10382,873,0,0.00333,True
+2026-12-24T21:50:35+00:00,handbook contents,Health T520,15051,873,0,0.00414,True
+2026-12-24T21:50:35+00:00,handbook contents,Health T485,12730,873,0,0.00331,True
+2026-12-24T21:50:39+00:00,handbook contents,Health T491,16567,873,0,0.00423,True
+2026-12-24T21:50:42+00:00,handbook contents,Health T536,13151,873,0,0.00348,True
+2026-12-24T21:50:43+00:00,handbook contents,Health T503,14808,873,0,0.00417,True
+2026-12-24T21:50:43+00:00,handbook contents,Health T531,14592,873,0,0.00386,True
+2026-12-24T21:50:45+00:00,handbook contents,Health T506,15144,873,0,0.00417,True
+2026-12-24T21:50:45+00:00,handbook contents,Health T482,15819,873,0,0.00414,True
+2026-12-24T21:50:45+00:00,handbook contents,Health T514,15235,873,0,0.00422,True
+2026-12-24T21:50:46+00:00,handbook contents,Health T525,13769,873,0,0.00394,True
+2026-12-24T21:50:46+00:00,handbook contents,Health T517,19348,873,0,0.00579,True
+2026-12-24T21:50:55+00:00,handbook contents,Health T538,16033,873,0,0.00439,True
+2026-12-24T21:50:56+00:00,handbook contents,Health T679,12591,873,0,0.00338,True
+2026-12-24T21:51:00+00:00,handbook contents,Health T518,16577,873,0,0.0049,True
+2026-12-24T21:51:02+00:00,handbook contents,Health T547,12328,873,0,0.00321,True
+2026-12-24T21:51:03+00:00,handbook contents,Health T628,11984,873,0,0.00313,True
+2026-12-24T21:51:05+00:00,handbook contents,Organizat T465,14148,873,0,0.00362,True
+2026-12-24T21:51:06+00:00,handbook contents,Power and T365,16709,873,0,0.00456,True
+2026-12-24T21:51:13+00:00,extract facts,26-beans-in-seven-languages/3 r2,21199,0,0,0.00617,True
+2026-12-24T21:51:14+00:00,handbook contents,Health T563,18071,873,0,0.00502,True
+2026-12-24T21:51:14+00:00,extract facts,26-beans-in-seven-languages/5 r2,23160,0,0,0.0065,True
+2026-12-24T21:51:14+00:00,handbook contents,Health T625,13820,873,0,0.00365,True
+2026-12-24T21:51:17+00:00,handbook contents,Organizat T433,15997,873,0,0.00455,True
+2026-12-24T21:51:22+00:00,handbook contents,Livestock T126,15187,873,0,0.00437,True
+2026-12-24T21:51:23+00:00,extract facts,26-beans-in-seven-languages/2 r2,22910,0,0,0.00731,True
+2026-12-24T21:51:25+00:00,handbook contents,Organizat T438,17254,873,0,0.00455,True
+2026-12-24T21:51:27+00:00,extract facts,26-beans-in-seven-languages/1 r2,24173,0,0,0.00781,True
+2026-12-24T21:51:27+00:00,check facts,26-beans-in-seven-languages/3 r2,11472,550,0,0.0032,True
+2026-12-24T21:51:27+00:00,handbook contents,Organizat T446,16340,873,0,0.00425,True
+2026-12-24T21:51:28+00:00,check facts,26-beans-in-seven-languages/5 r2,10392,550,0,0.00299,True
+2026-12-24T21:51:30+00:00,handbook contents,Organizat T457,14358,873,0,0.00395,True
+2026-12-24T21:51:30+00:00,check facts,26-beans-in-seven-languages/2 r2,10010,550,0,0.00249,True
+2026-12-24T21:51:31+00:00,handbook contents,Organizat T449,14472,873,0,0.00377,True
+2026-12-24T21:51:35+00:00,handbook contents,Health T563,17450,873,0,0.00541,True
+2026-12-24T21:51:36+00:00,extract facts,26-beans-in-seven-languages/4 r2,28668,0,0,0.00936,True
+2026-12-24T21:51:36+00:00,handbook contents,Organizat T474,12183,873,0,0.00321,True
+2026-12-24T21:51:41+00:00,check facts,26-beans-in-seven-languages/1 r2,12065,550,0,0.00343,True
+2026-12-24T21:51:43+00:00,handbook contents,Organizat T424,17786,873,0,0.0046,True
+2026-12-24T21:51:44+00:00,handbook contents,Organizat T623,13764,873,0,0.00391,True
+2026-12-24T21:51:46+00:00,extract facts,26-beans-in-seven-languages/6 r2,30735,0,0,0.01043,True
+2026-12-24T21:51:50+00:00,handbook contents,Organizat T461,15812,873,0,0.00431,True
+2026-12-24T21:51:56+00:00,extract facts,26-beans-in-seven-languages/8 r2,20836,745,0,0.00632,True
+2026-12-24T21:51:56+00:00,extract facts,26-beans-in-seven-languages/9 r2,18660,745,0,0.0058,True
+2026-12-24T21:51:59+00:00,check facts,26-beans-in-seven-languages/6 r2,11851,550,0,0.00326,True
+2026-12-24T21:52:02+00:00,check facts,26-beans-in-seven-languages/4 r2,16009,550,0,0.00505,True
+2026-12-24T21:52:05+00:00,handbook contents,Organizat T468,19304,873,0,0.00485,True
+2026-12-24T21:52:05+00:00,extract facts,26-beans-in-seven-languages/7 r2,24039,745,0,0.00773,True
+2026-12-24T21:52:06+00:00,check facts,26-beans-in-seven-languages/8 r2,11516,550,0,0.00296,True
+2026-12-24T21:52:07+00:00,extract facts,26-beans-in-seven-languages/10 r2,22124,745,0,0.00644,True
+2026-12-24T21:52:12+00:00,probe: pick,23-growing-wheat handbooks,2458,523,0,0.00068,True
+2026-12-24T21:52:13+00:00,probe: pick,22-metal-composition old books,2603,523,0,0.00077,True
+2026-12-24T21:52:14+00:00,probe: pick,27-how-wrong-are-field-tests handbooks,4029,523,0,0.00117,True
+2026-12-24T21:52:14+00:00,probe: pick,25-earth-walls handbooks,3410,523,0,0.00103,True
+2026-12-24T21:52:15+00:00,probe: pick,24-canning handbooks,2818,523,0,0.00089,True
+2026-12-24T21:52:15+00:00,extract facts,26-beans-in-seven-languages/13 r2,5782,745,0,0.00173,True
+2026-12-24T21:52:19+00:00,check facts,26-beans-in-seven-languages/13 r2,3557,550,0,0.00096,True
+2026-12-24T21:52:21+00:00,check facts,26-beans-in-seven-languages/9 r2,16839,550,0,0.00513,True
+2026-12-24T21:52:23+00:00,check facts,26-beans-in-seven-languages/7 r2,10160,550,0,0.00329,True
+2026-12-24T21:52:23+00:00,pages: choose,T120,72562,646,0,0.30146,True
+2026-12-24T21:52:25+00:00,pages: choose,T263,80116,646,0,0.33248,True
+2026-12-24T21:52:26+00:00,pages: choose,T124,45460,646,0,0.19095,True
+2026-12-24T21:52:27+00:00,check facts,26-beans-in-seven-languages/10 r2,14115,550,0,0.00417,True
+2026-12-24T21:52:31+00:00,pages: choose,T025,59666,646,0,0.25054,True
+2026-12-24T21:52:32+00:00,pages: review,T120,4734,559,0,0.02591,True
+2026-12-24T21:52:33+00:00,pages: review,T124,5863,559,0,0.02826,True
+2026-12-24T21:52:33+00:00,pages: review,T263,5876,559,0,0.029,True
+2026-12-24T21:52:35+00:00,extract facts,26-beans-in-seven-languages/11 r2,25049,745,0,0.00786,True
+2026-12-24T21:52:37+00:00,pages: choose,T257,86498,646,0,0.36727,True
+2026-12-24T21:52:37+00:00,pages: choose,T186,52434,646,0,0.21843,True
+2026-12-24T21:52:41+00:00,extract facts,26-beans-in-seven-languages/12 r2,25021,745,0,0.00817,True
+2026-12-24T21:52:42+00:00,pages: choose,T185,89990,646,0,0.37338,True
+2026-12-24T21:52:42+00:00,pages: review,T025,6361,559,0,0.03397,True
+2026-12-24T21:52:42+00:00,check facts,26-beans-in-seven-languages/11 r2,5303,550,0,0.00145,True
+2026-12-24T21:52:44+00:00,extract facts,26-beans-in-seven-languages/15 r2,11310,745,0,0.00389,True
+2026-12-24T21:52:44+00:00,pages: review,T257,5822,559,0,0.02855,True
+2026-12-24T21:52:45+00:00,pages: review,T186,6804,559,0,0.03326,True
+2026-12-24T21:52:47+00:00,pages: choose,T127,45029,646,0,0.18834,True
+2026-12-24T21:52:47+00:00,pages: choose,T014,56712,646,0,0.23741,True
+2026-12-24T21:52:49+00:00,extract facts,26-beans-in-seven-languages/14 r2,18609,745,0,0.00606,True
+2026-12-24T21:52:50+00:00,pages: choose,T011,37654,646,0,0.16224,True
+2026-12-24T21:52:51+00:00,extract facts,26-beans-in-seven-languages/16 r2,18159,745,0,0.00589,True
+2026-12-24T21:52:51+00:00,check facts,26-beans-in-seven-languages/12 r2,9982,550,0,0.00263,True
+2026-12-24T21:52:55+00:00,pages: review,T127,5985,559,0,0.02946,True
+2026-12-24T21:52:55+00:00,pages: review,T185,8020,559,0,0.04224,True
+2026-12-24T21:53:00+00:00,pages: review,T014,7265,559,0,0.03883,True
+2026-12-24T21:53:01+00:00,check facts,26-beans-in-seven-languages/16 r2,12150,550,0,0.00314,True
+2026-12-24T21:53:02+00:00,extract facts,26-beans-in-seven-languages/17 r2,16728,745,0,0.00584,True
+2026-12-24T21:53:03+00:00,pages: review,T011,6532,559,0,0.03483,True
+2026-12-24T21:53:03+00:00,pages: choose,T122,73001,646,0,0.30488,True
+2026-12-24T21:53:04+00:00,check facts,26-beans-in-seven-languages/15 r2,9858,550,0,0.00339,True
+2026-12-24T21:53:06+00:00,pages: choose,T163,42345,646,0,0.17785,True
+2026-12-24T21:53:07+00:00,thin topics: words,T005,6373,597,0,0.00242,True
+2026-12-24T21:53:07+00:00,thin topics: words,T059,6878,597,0,0.00269,True
+2026-12-24T21:53:08+00:00,thin topics: words,T426,6779,597,0,0.00265,True
+2026-12-24T21:53:08+00:00,thin topics: words,T325,6677,597,0,0.00257,True
+2026-12-24T21:53:08+00:00,thin topics: words,T472,7244,597,0,0.00285,True
+2026-12-24T21:53:08+00:00,thin topics: words,T354,7503,0,0,0.00281,True
+2026-12-24T21:53:10+00:00,thin topics: words,T232,7664,597,0,0.00307,True
+2026-12-24T21:53:11+00:00,thin topics: words,T397,7639,597,0,0.00308,True
+2026-12-24T21:53:11+00:00,thin topics: words,T091,8721,0,0,0.00342,True
+2026-12-24T21:53:12+00:00,pages: choose,T154,70769,646,0,0.29895,True
+2026-12-24T21:53:12+00:00,thin topics: words,T167,7694,597,0,0.00311,True
+2026-12-24T21:53:13+00:00,pages: review,T163,5112,559,0,0.02468,True
+2026-12-24T21:53:13+00:00,thin topics: words,T290,8363,597,0,0.00343,True
+2026-12-24T21:53:15+00:00,pages: choose,T261,76035,646,0,0.31933,True
+2026-12-24T21:53:15+00:00,pages: choose,T087,15640,646,0,0.07143,True
+2026-12-24T21:53:16+00:00,pages: review,T122,6883,559,0,0.0372,True
+2026-12-24T21:53:16+00:00,thin topics: words,T519,9705,597,0,0.00406,True
+2026-12-24T21:53:20+00:00,check facts,26-beans-in-seven-languages/14 r2,14945,550,0,0.00515,True
+2026-12-24T21:53:21+00:00,pages: review,T154,6004,559,0,0.02969,True
+2026-12-24T21:53:22+00:00,check facts,26-beans-in-seven-languages/17 r2,11465,550,0,0.00376,True
+2026-12-24T21:53:24+00:00,pages: review,T087,4488,559,0,0.02459,True
+2026-12-24T21:53:26+00:00,probe: pick,22-metal-composition papers,7030,523,0,0.00177,True
+2026-12-24T21:53:26+00:00,thin topics: words,T592,7607,597,0,0.00305,True
+2026-12-24T21:53:27+00:00,thin topics: words,T662,6556,597,0,0.00259,True
+2026-12-24T21:53:27+00:00,pages: choose,T274,74376,646,0,0.32107,True
+2026-12-24T21:53:27+00:00,pages: choose,T365,64517,646,0,0.27808,True
+2026-12-24T21:53:28+00:00,pages: review,T261,6057,559,0,0.03423,True
+2026-12-24T21:53:28+00:00,thin topics: words,T554,8001,597,0,0.00323,True
+2026-12-24T21:53:32+00:00,pages: choose,T042,58298,646,0,0.24662,True
+2026-12-24T21:53:33+00:00,thin topics: words,T631,8744,597,0,0.00361,True
