@@ -21,3 +21,11 @@ https://cdn.who.int/media/docs/default-source/medicines/norms-and-standards/guid
 https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1248510/fullTextXML,HTTP Error 500: 
 https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3839457/fullTextXML,HTTP Error 500: 
 https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular142e2.pdf,HTTP Error 404: Not Found
+https://www.fao.org/docrep/T1838E/T1838E14.HTM,<urlopen error [Errno -2] Name or service not known>
+https://www.cdc.gov/botulism/prevention/home-canned-foods.html,HTTP Error 403: Forbidden
+https://applications.emro.who.int/docs/CEHA-TLM-6.pdf,<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
+https://www.afro.who.int/sites/default/files/2025-03/Cholera%20Management%20Guidelines%20Revision%20(2).pdf,<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
+https://applications.emro.who.int/dsaf/dsa605.pdf,<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
+https://stacks.cdc.gov/view/cdc/11825/cdc_11825_DS1.pdf,HTTP Error 403: Forbidden
+https://stacks.cdc.gov/view/cdc/153527/cdc_153527_DS1.pdf,HTTP Error 403: Forbidden
+https://stacks.cdc.gov/view/cdc/41390/cdc_41390_DS1.pdf,HTTP Error 403: Forbidden
