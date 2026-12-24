@@ -1,0 +1,61 @@
+name,country,domain,type,records,records_basis,access,license_note,language,url,opened,why_it_matters
+CNKI,China,farming;materials;medicine;machines_power;electronics,literature,,,paywall,Subscription; foreign access to some CNKI databases was curtailed in 2023,zh,https://oversea.cnki.net/,no,"Very large Chinese journal and thesis portal; use abstracts, not full text"
+Wanfang Data,China,farming;materials;medicine;machines_power;electronics,literature,,,paywall,Subscription; terms not checked,zh,https://www.wanfangdata.com.cn,yes,"Journals, theses, standards, patents; alternative to CNKI"
+CQVIP (VIP),China,farming;materials;medicine;electronics,literature,,,paywall,Subscription; page carries captcha code; terms not checked,zh,https://www.cqvip.com,yes,"Third large journal index, incl. technical and trade titles"
+NSTL,China,materials;farming;medicine;electronics,literature,,,registration,Terms not checked,zh,https://www.nstl.gov.cn,yes,National sci-tech library; document discovery and delivery
+ChinaXiv,China,materials;medicine;farming,literature,,,web,Per-item terms; not checked,zh;en,https://chinaxiv.org,yes,"CAS preprint server; open full text, small for these domains"
+National Agriculture Science Data Center,China,farming,data,,,registration,Returned HTTP 403 to check; terms not checked,zh,https://www.agridata.cn,no,"Crop, soil, animal and fertiliser datasets"
+National Materials Corrosion and Protection Data Center,China,materials,data,,,registration,Sharing terms not stated on English page,zh;en,https://corrdata.org.cn/index_en.php,yes,Corrosion behaviour of metals by environment
+"Materials genome database (mgedata, USTB)",China,materials,data,,,registration,Connection reset; terms not checked,zh;en,https://www.mgedata.cn,no,Alloy and materials property tables
+National Population Health Data Center,China,medicine,data,,,registration,Terms not checked,zh,https://www.ncmi.cn,yes,Health and biomedical datasets
+Soil Science Data Center (soil.geodata.cn),China,farming,data,,,registration,Terms not checked,zh,http://soil.geodata.cn,yes,Soil maps and properties across many climates
+Science Data Bank,China,farming;materials;medicine;electronics,data,,,api,Open API and OAI-PMH listed; licence set per dataset,zh;en,https://www.scidb.cn/en,yes,General research data repository; easiest Chinese source to script
+China Crop Germplasm Resources Information System,China,farming,data,,,web,Terms not checked; page is a script shell,zh,https://www.cgris.net,no,Passport and trait data for crop accessions
+CNIPA patent search,China,materials;machines_power;electronics;farming;medicine,patents,,,registration,Search system returned HTTP 412 to check; bulk terms not checked,zh,https://pss-system.cponline.cnipa.gov.cn,no,Huge practical-process record incl. utility models
+GB national standards (openstd),China,materials;machines_power;electronics;farming,standards,,,web,"Free viewing for many standards, download limits (from memory)",zh,https://openstd.samr.gov.cn,no,Test methods and material grades
+CyberLeninka,Russia,farming;materials;medicine;machines_power,literature,,,scrape_limited,Returned HTTP 403 to check; mostly CC BY (from memory),ru,https://cyberleninka.ru,no,Open Russian journals
+eLIBRARY.RU,Russia,farming;materials;medicine;electronics,literature,,,registration,Connection reset; terms not checked,ru,https://www.elibrary.ru,no,Main Russian citation index
+FIPS (Rospatent),Russia,materials;machines_power;electronics,patents,,,web,HTTP 403 DDoS guard; not bypassed,ru,https://www.fips.ru,no,Soviet and Russian inventor certificates and patents
+GOST standards (Rosstandart),Russia,materials;machines_power;electronics,standards,,,web,Reuse terms not checked,ru,https://protect.gost.ru,yes,Soviet-lineage material grades and test methods
+VIR Vavilov Institute,Russia,farming,data,,,web,Terms not checked,ru;en,https://www.vir.nw.ru,yes,"Historic crop and landrace collection, cold-climate traits"
+Paton Publishing House,Ukraine,materials;machines_power,literature,,,web,Terms not checked,uk;ru;en,https://patonpublishinghouse.com,yes,"Welding, repair and electrometallurgy journals"
+J-STAGE,Japan,materials;farming;medicine;electronics,literature,,,api,WebAPI with its own terms; per-article licences,ja;en,https://www.jstage.jst.go.jp,yes,Open society journals incl. materials and soil science
+CiNii Research,Japan,materials;farming;electronics,literature,,,api,API terms of use apply,ja;en,https://cir.nii.ac.jp,yes,"Discovery across Japanese papers, theses, books"
+NIMS MatNavi / MDR,Japan,materials,data,,,registration,Not reachable from here; bulk use restricted (from memory),ja;en,https://mits.nims.go.jp/en,no,"Among the best curated materials property data (creep, fatigue)"
+J-PlatPat,Japan,materials;electronics;machines_power,patents,,,scrape_limited,Automated bulk access limited (from memory),ja;en,https://www.j-platpat.inpit.go.jp,yes,Manufacturing and electronics patents
+NARO Genebank,Japan,farming,data,,,web,Terms not checked,ja;en,https://www.gene.affrc.go.jp/index_en.php,yes,Crop accessions and traits
+KIPRIS,South Korea,electronics;materials,patents,,,api,Connection reset; KIPRIS Plus API terms (from memory),ko;en,https://www.kipris.or.kr,no,Semiconductor and electronics patents
+KCI,South Korea,electronics;materials;farming,literature,,,web,Terms not checked,ko;en,https://www.kci.go.kr,no,Korean journal index
+RDA soil information system,South Korea,farming,data,,,web,Terms not shown; curl connection reset,ko;en,https://soil.rda.go.kr/eng/overview/data.do,yes,"1:5,000 soil maps and soil test results"
+KrishiKosh,India,farming,literature,,,web,Per-item terms; page is a script shell,en;hi,https://krishikosh.egranth.ac.in,no,Agricultural theses and reports: tropical gray literature
+Shodhganga,India,farming;medicine;materials,literature,,,web,Anti-bot check; not bypassed; CC BY-NC-SA (from memory),en,https://shodhganga.inflibnet.ac.in,no,National thesis repository
+Traditional Knowledge Digital Library,India,medicine,data,,,registration,"Full database restricted, mainly to patent offices (from memory)",en;hi;sa,https://www.tkdl.res.in,no,Traditional remedies; evidence quality needs review
+BIS standards,India,materials;machines_power;electronics,standards,,,web,Terms not checked,en,https://standardsbis.bsbedge.com,yes,Standards written for Indian conditions
+DEPATISnet,Germany,materials;machines_power;electronics,patents,,,web,Automated-query limits (from memory),de;en,https://depatisnet.dpma.de,yes,Deep historical machine and process patents
+BonaRes,Germany,farming,data,,,web,HTTP 401 to check; licence per dataset,de;en,https://www.bonares.de,no,Long-term field experiments and soil data
+HAL,France,materials;farming;medicine,literature,,,api,Anti-bot page on site; API terms not checked,fr;en,https://hal.science,no,National open archive
+Gallica (BnF),France,machines_power;farming,manuals,,,api,HTTP 403 challenge; reuse terms apply,fr,https://gallica.bnf.fr,no,"Pre-electric era manuals on crafts, mills, farming"
+CIRAD Agritrop,France,farming,literature,,,web,Per-item terms,fr;en,https://agritrop.cirad.fr,yes,Tropical agronomy incl. gray literature
+Embrapa Alice,Brazil,farming,literature,,,web,Per-item terms; not checked,pt,https://www.alice.cnptia.embrapa.br,yes,Tropical and acid-soil agriculture
+SciELO,Brazil/Latin America,medicine;farming,literature,,,api,HTTP 403 to check; mostly CC BY (from memory),pt;es;en,https://www.scielo.br,no,Open regional journals
+BDTD,Brazil,farming;materials;medicine,literature,,,api,OAI-PMH (from memory); page is a shell,pt,https://bdtd.ibict.br,no,National theses index
+SID,Iran,farming;materials,literature,,,web,Connection reset; terms not checked,fa;en,https://sid.ir/about/en,no,"Arid farming, salinity, qanat water supply"
+IranDoc Ganj,Iran,farming;materials,literature,,,registration,Connection reset; access from abroad unknown,fa,https://ganj.irandoc.ac.ir,no,Theses incl. arid-zone agriculture
+Wageningen eDepot,Netherlands,farming,literature,,,web,Per-item terms,nl;en,https://edepot.wur.nl,yes,"Century of agronomy, drainage and tropical reports"
+ISRIC soil data hub / SoilGrids,Netherlands,farming,data,,,bulk,Mostly CC BY (from memory),en,https://soilgrids.org,yes,Global modelled soils; baseline to test against local data
+Volcani Institute (ARO),Israel,farming,literature,,,web,Terms not checked,en;he,https://www.agri.gov.il/en,yes,"Drip irrigation, salinity, dryland and storage research"
+Soil and Landscape Grid of Australia,Australia,farming,data,,,bulk,CC BY (from memory),en,https://esoil.io/TERNLandscapes/Public/Pages/SLGA/index.html,yes,Modelled soil grids for dry climates
+APSIM,Australia,farming,data,,,registration,Own licence; free non-commercial (from memory),en,https://www.apsim.info,yes,Crop model to test modelling against trials
+GRDC publications,Australia,farming,literature,,,web,HTTP 403 challenge; not bypassed,en,https://grdc.com.au/resources-and-publications,no,Dryland grain trial reports
+S-map Online,New Zealand,farming,data,,,web,CC BY-NC-ND 3.0 NZ; only limited generalised download; national coverage incomplete,en,https://smap.landcareresearch.co.nz,yes,Best NZ soil properties; licence bars sharing derivatives
+LRIS Portal,New Zealand,farming,data,,,bulk,Licence varies by layer,en,https://lris.scinfo.org.nz,yes,Downloadable NZ land and soil layers
+FAR (Foundation for Arable Research),New Zealand,farming,literature,,,web,All rights reserved; informational use; some login,en,https://www.far.org.nz,yes,NZ arable trial results to check model accuracy
+NIWA DataHub climate data (CliDB),New Zealand,farming,data,,,registration,Terms not checked,en,https://data.niwa.co.nz/pages/clidb-on-datahub,yes,Station weather needed to drive crop models
+"Bioeconomy Science Institute (incl. Plant & Food, Manaaki Whenua)",New Zealand,farming,literature,,,web,HTTP 403 challenge; not bypassed,en,https://www.bioeconomyscience.co.nz,no,Merged crown research on NZ crops and land
+PROTA4U,Africa (regional),farming;medicine,data,,,web,Reuse terms not checked,en;fr,https://prota.prota4u.org,yes,Useful plants of tropical Africa with cultivation notes
+iSDAsoil,Africa (regional),farming,data,,,bulk,Open data on AWS; CC BY (from memory),en,https://registry.opendata.aws/isdasoil/,yes,30 m soil property maps
+Bitsavers,USA (electronics),electronics,manuals,,,bulk,Scans of vendor documents; copyright status mixed,en,https://bitsavers.org,yes,Computer and component manuals and databooks
+Navy NEETS modules (Internet Archive),USA (electronics),electronics,manuals,24,source_claim,bulk,Marked Public Domain Mark 1.0 by uploader,en,https://archive.org/details/NEETSModules,yes,Electronics course from basics up
+World Radio History,USA (electronics),electronics,manuals,,,web,Mixed copyright,en,https://worldradiohistory.com,yes,Old radio and electronics magazines and handbooks
+iFixit,USA (electronics),electronics;machines_power,manuals,,,web,CC BY-NC-SA 3.0; terms forbid AI/ML training use,en;multi,https://www.ifixit.com/Info/Licensing,yes,Teardown and repair guides for salvage
+Repair Wiki,International (electronics),electronics,manuals,,,web,HTTP 403 challenge; not bypassed,en,https://repair.wiki/w/Main_Page,no,Board-level fault finding
