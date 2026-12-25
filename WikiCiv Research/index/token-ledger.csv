@@ -4597,3 +4597,17 @@ time_utc,stage,job,counted_tokens,cache_reads,web_searches,list_price_usd,ok
 2026-12-25T03:43:04+00:00,danger check,crops/sorghum-mild 0,32721,608,0,0.0104,True
 2026-12-25T03:43:04+00:00,extract facts,crops/barley-mild/4 r2,29495,745,0,0.00903,True
 2026-12-25T03:43:09+00:00,check facts,crops/barley-mild/5 r2,8569,550,0,0.00238,True
+2026-12-25T03:43:20+00:00,write cards,crops/millet-seasonal-tropics,20727,0,0,0.00861,True
+2026-12-25T03:43:22+00:00,check facts,crops/barley-mild/4 r2,11566,550,0,0.00358,True
+2026-12-25T03:43:27+00:00,check facts,crops/barley-mild/1 r2,18235,550,0,0.0058,True
+2026-12-25T03:43:40+00:00,danger check,crops/sorghum-dry 26,29522,608,0,0.00919,True
+2026-12-25T03:43:44+00:00,extract facts,crops/barley-cold/3 r2,22743,745,0,0.00625,True
+2026-12-25T03:43:49+00:00,danger check,crops/sorghum-seasonal-tropics 52,23571,608,0,0.00798,True
+2026-12-25T03:43:50+00:00,extract facts,crops/barley-cold/6 r2,17727,745,0,0.0056,True
+2026-12-25T03:43:55+00:00,extract facts,crops/barley-cold/5 r2,27105,745,0,0.00819,True
+2026-12-25T03:43:55+00:00,extract facts,crops/barley-cold/2 r2,23561,745,0,0.00733,True
+2026-12-25T03:43:57+00:00,extract facts,crops/barley-cold/1 r2,24867,745,0,0.0077,True
+2026-12-25T03:44:06+00:00,extract facts,crops/barley-cold/4 r2,25123,745,0,0.00847,True
+2026-12-25T03:44:08+00:00,danger check,crops/millet-seasonal-tropics 0,26910,608,0,0.00904,True
+2026-12-25T03:44:09+00:00,danger check,crops/sorghum-mild 26,41707,608,0,0.01334,True
+2026-12-25T03:44:10+00:00,danger check,crops/sorghum-dry 52,11571,608,0,0.00456,True
