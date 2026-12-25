@@ -1,0 +1,650 @@
+{
+ "question": "How do we grow rice by hand in high mountain country in the tropics, and how much will we get?",
+ "parts": [
+  "When to sow or plant, and how much seed",
+  "Spacing and depth",
+  "Feeding the soil with manure, compost, ash and legumes",
+  "Water: when it matters most, and how much",
+  "Weeds, pests and disease: signs, losses, and control by hand",
+  "Yields to expect with poor and good care, and which varieties did best",
+  "Harvesting, drying and storing"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Limiting factors on upland highland rice yield, northern Vietnam (Vietnam, 2004, in French)",
+   "link": "http://agritrop.cirad.fr/523220/",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 3
+  },
+  {
+   "id": "S2",
+   "title": "Upland Rice Yields on Shifting Cultivation Plots, Chiang Mai (Thailand, 2021, in Thai)",
+   "link": "https://li01.tci-thaijo.org/index.php/japmju/article/view/253327",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 5
+  },
+  {
+   "id": "S3",
+   "title": "Manure Method of Terraced Rice, Yuanyang, Yunnan (China, 2012, in Japanese)",
+   "link": "https://doi.org/10.7310/arfe.45.305",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 1
+  },
+  {
+   "id": "S4",
+   "title": "Converting Upland Rice Fields to Terraced Paddies (Thailand, 2009, in Thai)",
+   "link": "https://li03.tci-thaijo.org/index.php/TRRJ/article/view/69",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 10
+  },
+  {
+   "id": "S5",
+   "title": "Pulu Mandoti sticky rice local farming knowledge, Enrekang (Enrekang, Indonesia, 2025, in Indonesian)",
+   "link": "http://repository.unhas.ac.id/id/eprint/52656/",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 4
+  },
+  {
+   "id": "S6",
+   "title": "Akha native rice conservation and use in Chiang Rai (Thailand, 2020, in Thai)",
+   "link": "https://ph01.tci-thaijo.org/index.php/uruj/article/view/239983",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 8
+  },
+  {
+   "id": "S7",
+   "title": "Rice Production: Training Manual and Field Guide to Small-Farm Irrigated Rice, Peace Corps (1982)",
+   "link": "https://archive.org/details/micro_IA41153448_0070",
+   "found_through": "hand-picked",
+   "arm": "handbooks",
+   "licence": "not stated",
+   "facts_kept": 13
+  }
+ ],
+ "facts": [
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Drought risk is high after 15 September, which coincides with the sensitive flowering period of upland rice in Bac Kan province.",
+   "quote": "le ri que de sécheresse est élevé après le 15 septem",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Bac Kan province; based on rainfall analysis for 1980 to 1995",
+   "part": 4,
+   "id": "F1",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Average upland rice yield was 545 kg/ha in field 1 and 1 010 kg/ha in field 2.",
+   "quote": "Rendement moyen (kg/ha)  545  1 010",
+   "context_quote": "Tableau 1. Caractéristiques des champs 1 et 2 (moyenne de 6 répétitions par champ) . | Table 1. Field 1 and field 2 characte ristics (average of 6 replications per field). | Headings: Champ 1 | Champ2",
+   "kind": "data",
+   "limits": "Two fields in Bac Kan village; field 1 had 3 years of cultivation after forest type 3, field 2 had 4 years after forest type 4; averages of 6 replications per field",
+   "part": 6,
+   "id": "F2",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Under these poor-rooting conditions, weeds can cut rice yield by a factor of 5.",
+   "quote": "qui peuvent diviser le rendement par 5 (figure 5)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Poorly grown rice with shallow roots; field 2 weed-infestation data at harvest (figure 5, n = 33)",
+   "part": 5,
+   "id": "F3",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Plots were cropped with upland rice for one year by slash and burn, then left fallow for 4-5 years before the same area was used again.",
+   "quote": "form of slash and burn for one year. After left an area for 4-5 years of the follow period, they returned to the same area.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Shifting cultivation by Pakakeryor (Karen) farmers in Mae Tuen sub-district, Omkoi district, Chiang Mai province; fallow (follow) period as described in the study area.",
+   "part": 3,
+   "id": "F4",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Upland rice grown on shifting cultivation plots above 800 m elevation gave the highest yield, 354.8 kg per rai per year, significantly higher than the other elevation bands.",
+   "quote": "the rice yields with the highest at level more than 800 meters and higher yield than the others with a significant 99% (354.8 kg/rai/year).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Shifting cultivation plots in Mae Tuen sub-district, Omkoi district, Chiang Mai province; survey-based yield per rai per year; elevation above sea level.",
+   "part": 6,
+   "id": "F5",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Above 800 m elevation, 37.2 rai of shifting cultivation plots produced 13,200 kg of upland rice, which is 354.8 kg per rai.",
+   "quote": " >800 m  37.2  13,200 (354.8 kg/rai)  52.10",
+   "context_quote": "Table 4 Upland rice yield of elevation stratum at Mae Tuen sub-district, Omkoi district, Chiang Mai province | Stratum | Area (rai) | Yield (kg) | Percentage (%)",
+   "kind": "data",
+   "limits": "Shifting cultivation plots, Mae Tuen sub-district, Omkoi district, Chiang Mai province; 2563 crop year; yield in kg and kg per rai.",
+   "part": 6,
+   "id": "F6",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Between 701 and 800 m elevation, 31.5 rai of shifting cultivation plots produced 8,400 kg of upland rice, which is 266.6 kg per rai.",
+   "quote": " between 701-800 m  31.5  8,400 (266.6 kg/rai)  33.15",
+   "context_quote": "Table 4 Upland rice yield of elevation stratum at Mae Tuen sub-district, Omkoi district, Chiang Mai province | Stratum | Area (rai) | Yield (kg) | Percentage (%)",
+   "kind": "data",
+   "limits": "Shifting cultivation plots, Mae Tuen sub-district, Omkoi district, Chiang Mai province; 2563 crop year; yield in kg and kg per rai.",
+   "part": 6,
+   "id": "F7",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Below 700 m elevation, 15.9 rai of shifting cultivation plots produced 3,735 kg of upland rice, which is 234.91 kg per rai, the lowest of the three bands.",
+   "quote": " < 700 m  15.9  3,735 (234.91 kg/rai)  14.74",
+   "context_quote": "Table 4 Upland rice yield of elevation stratum at Mae Tuen sub-district, Omkoi district, Chiang Mai province | Stratum | Area (rai) | Yield (kg) | Percentage (%)",
+   "kind": "data",
+   "limits": "Shifting cultivation plots, Mae Tuen sub-district, Omkoi district, Chiang Mai province; 2563 crop year; yield in kg and kg per rai.",
+   "part": 6,
+   "id": "F8",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Apply chuhi (flow-in) manure as basal fertilizer after harvest in October to November, before transplanting in March to April, or at transplanting in April to May.",
+   "quote": "沖肥の施用時期は，稲収穫後の 10 月～ 11 月，田植え前の 3 月～ 4 月，田植え時の 4 月～ 5 月であり",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Tuguozhai area, Yuanyang County, Yunnan; timing differs by village and household; manure is applied as basal fertilizer",
+   "part": 3,
+   "id": "F9",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "At the Doi Om Pai station in Mae Chaem, upland rice averaged 142 kg per rai before terracing.",
+   "quote": "สภาพไร ไดผลผลิตขาวเฉลีย่ เพียง 142 กก./ไร และเมือ่",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "upland rice at Doi Om Pai development project, Mae Chaem, Chiang Mai",
+   "part": 6,
+   "id": "F10",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "Converting upland rice fields to terraced paddies can double rice yield, according to this study of sloping highland fields in northern Thailand.",
+   "quote": "Rice yield could be doubled by converting from upland to terrace rice production",
+   "context_quote": "Abstract (English): Converting upland rice to terraces rice production is considered as a sustainable rice farming system on the sloping areas of upper northern of Thailand.",
+   "kind": "data",
+   "limits": "sloping highland fields in upper northern Thailand; yield result from the study",
+   "part": 6,
+   "id": "F11",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "On new terraces at Samoeng, the lowland varieties Chainat 1, กข39, PTT1'02-SPT-G1, Sanpatong 1 and Pathum Thani 1 averaged 759, 688, 667, 656 and 642 kg per rai, in that order.",
+   "quote": "759 688 667 656 และ 642 กก./ไร ตามลําดับ",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "newly built terrace paddies at Samoeng Rice Research Center, about 800 m above sea level; lowland varieties compared with local highland varieties",
+   "part": 6,
+   "id": "F12",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "At the Samoeng station, fertilizer was changed to 6-3-6 kg per rai of N-P2O5-K2O according to soil analysis because soil calcium was very high.",
+   "quote": "วิเคราะหดนิ เปน 6 - 3 - 6 (N - P2O5- K2O) กก./ไร โดยใส",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Samoeng Rice Research Center soils with calcium at 2,442 ppm; trial on terrace paddy",
+   "part": 3,
+   "id": "F13",
+   "usefulness": 3
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "Sow lablab bean (ถั่วแปยี) after rice harvest at 48 plants per square metre, spaced 25.0 x 16.7 cm with 2 plants per hole.",
+   "quote": "แปยีอตั รา 48 ตน/ตร.ม. (ระยะปลูก 25.0x16.7 ซม. 2",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "lablab bean planted after rice harvest on terrace paddies",
+   "part": 2,
+   "id": "F14",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "Lablab bean planted after rice harvest covers about half of the soil surface 52 days after planting.",
+   "quote": "รอยละ 50 เมือ่ ปลูกไปแลว 52 วัน หากปลอยใหถวั่ แปยี",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "lablab intercrop on terrace paddies, planted after rice harvest at 48 plants per m2",
+   "part": 3,
+   "id": "F15",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "When cutting terrace bunds, dig no deeper than half of the B-horizon topsoil, measured from the higher bund.",
+   "quote": "คันนาทีส่ งู กวา โดยขุดลึกไมเกินกึง่ หนึง่ ของหนาดินชัน้ B",
+   "context_quote": "5. ความกวางของแปลงนาขึ้นอยูกับความลาดชันและหนาดินของพื้นที่ ... ทั้งนี้พิจารณาจากหนาดินบริเวณคันนาที่สูงกวา โดยขุดลึกไมเกินกึ่งหนึ่งของหนาดินชั้น B",
+   "kind": "instructions",
+   "limits": "bund depth; width of paddy plots depends on slope and topsoil depth",
+   "part": 2,
+   "id": "F16",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "Build terrace paddy plots about 2-4 m wide and 10-15 m long on slopes of 14-52%.",
+   "quote": "ที่มีความลาดชันรอยละ 14-52 ขนาดแปลงกวาง 2-4 เมตร",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "1997-1998 trials, 15 plots in three Akha villages at Mae Fa Luang and Mae Chan, Chiang Rai",
+   "part": 2,
+   "id": "F17",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "In these terrace paddies, water stands only overnight because the soil infiltrates water faster than runoff can supply it.",
+   "quote": "เพียงขามคืนเทานัน้ อยางไรก็ตาม ดินในนาขัน้ บันไดแหง",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "highland soils that are very porous; water supplied by runoff from a catchment 6-30 times the paddy area",
+   "part": 4,
+   "id": "F18",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "Soil in terrace paddies dries out about 5 days later than in neighbouring upland plots.",
+   "quote": "ชากวาดินในแปลงขาวไรขางเคียงประมาณ 5 วัน",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "terrace paddy compared with adjacent upland plots at the study site",
+   "part": 4,
+   "id": "F19",
+   "usefulness": 1
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "Pulu Mandoti sticky rice grows only in mountain areas at about 700 metres above sea level.",
+   "quote": "Hanya dapat tumbuh di wilayah pegunungan berketinggian kurang lebih 700 mdpl.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Pulu Mandoti local sticky rice in Desa Kendenan and Desa Salukanan, Baraka, Enrekang, Indonesia; the document says this is the altitude where it can grow",
+   "part": 6,
+   "id": "F20",
+   "usefulness": 1
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "Pulu Mandoti takes about six months from planting to harvest.",
+   "quote": "yang mencakup enam bulan dari penanaman hingga panen",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Pulu Mandoti in Baraka, Enrekang, as described by the document",
+   "part": 1,
+   "id": "F21",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "In Desa Kendenan, the 2020 Pulu Mandoti yield was 3.2 tons per hectare, after 3.9 tons per hectare in 2019.",
+   "quote": "2019  102  397,8  3,9\n  2020  80  256  3,2",
+   "context_quote": "Tabel 1. Luas Lahan, Produksi dan Produktivitas Pulu Mandoti Desa Kendenan Tahun 2019-2023 | Tahun | Luas Lahan (ha) | Produksi (ton) | Produktivitas (ton/ha)",
+   "kind": "data",
+   "limits": "Whole-village average for Desa Kendenan, Baraka, Enrekang; the table does not separate good care from poor care or varieties",
+   "part": 6,
+   "id": "F22",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "In Desa Kendenan, the highest recorded Pulu Mandoti yield in 2019–2023 was 4.8 tons per hectare, in 2022.",
+   "quote": "2021  100  430  4,3\n  2022  106  508,8  4,8",
+   "context_quote": "Tabel 1. Luas Lahan, Produksi dan Produktivitas Pulu Mandoti Desa Kendenan Tahun 2019-2023 | Tahun | Luas Lahan (ha) | Produksi (ton) | Produktivitas (ton/ha)",
+   "kind": "data",
+   "limits": "Whole-village average for Desa Kendenan, Baraka, Enrekang, 2019–2023; not split by care level or variety",
+   "part": 6,
+   "id": "F23",
+   "usefulness": 2
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Select seed plants by stem, leaf colour, hill shape, tillering, panicle, grain count and grain fullness, then keep only the selected hills apart as seed.",
+   "quote": "โดยการคัดพันธุจะดูจากลักษณะของลําตน สีใบ ทรงกอ การแตกกอ รวงขาว จํานวน และความสมบูรณของเมล็ดพันธุใ นแตละรวง หลังจากนัน้ก็จะเก็บ",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Akha villages in Chiang Rai (Huai Khi Lek and Mae Chan Tai); selection as practised by Akha farmers; no seed quantity given",
+   "part": 1,
+   "id": "F24",
+   "usefulness": 2
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Do not plant mutated rice seed, because it gives hard, unpalatable rice with low yield.",
+   "quote": "หากนําเอาขาวกลายพันธุปลูกก็จะไดขา วทีแ่ ข็งกินไมอรอย ใหผลผลิตตํา่",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Akha upland and paddy rice in Chiang Rai, as described by the villagers",
+   "part": 1,
+   "id": "F25",
+   "usefulness": 1
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "To keep seed rice in ear form, tie the cut ears into small sheaves and hang them in the rice granary, where rats cannot reach them.",
+   "quote": "วิธีที่สองเก็บเมล็ดพันธุไวแบบเปนรวงที่เกี่ยวเฉพาะรวงขาวแลวนํามาผูกมัดเปนฟอนเล็กแลวนําไปแขวนไวในยุงฉางซึ่งปองกันพวกหนูเขาไปทําลายได",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Seed kept as ears, Akha practice in Chiang Rai",
+   "part": 7,
+   "id": "F26",
+   "usefulness": 2
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "To harvest for seed, cut only the rice ears with a knife, bundle them, sun-dry them until dry, then thresh and store in containers in the granary or house.",
+   "quote": "วิธีแรกการใชแกละเกี่ยวเอาเฉพาะรวงขาวซึ่งจะนําเอามามัดรวมกันเพือ่ นําไปผึง่ ตากแดดไวใหแหงจากนัน้ จึงทําการนวดแลวนําไปเก็บใส",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Traditional method, described as the one used to choose seed rice for the next year; sun-drying duration not given",
+   "part": 7,
+   "id": "F27",
+   "usefulness": 3
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Harvesting only the ears keeps each rice variety separate from the others and is the preferred way to choose seed for the next planting.",
+   "quote": "สามารถแยกพันธุขาวออกจากการปะปนกันของขาวแตละพันธุไดและเปนวิธีทนี่ ยิ มใชในการคัดสรรพันธุข า วไวปลูกสําหรับปถดั ไป",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Ear-only harvest method used by Akha farmers in Chiang Rai",
+   "part": 7,
+   "id": "F28",
+   "usefulness": 2
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Prepare the field properly before planting to reduce weeds, diseases and insects.",
+   "quote": "โดยมีการดูแลรักษาตั้งแตกอนการลงมือปลูกทั้งวิธีการเตรียมที่ดินที่เหมาะสมเพื่อลดวัชพืช โรค และแมลง",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Akha rice in upland and paddy fields; no method details or timing given",
+   "part": 5,
+   "id": "F29",
+   "usefulness": 1
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Divide the rice field into separate sections and plant each variety in its own section so that varieties do not mix.",
+   "quote": "แบงพื้นที่ออกเปนสัดสวนสําหรับปลูกพันธุขาวแตละพันธุเพื่อปองกันการปนกันของขาวแตละพันธุ",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Paddy and upland fields of Akha villages in Chiang Rai",
+   "part": 5,
+   "id": "F30",
+   "usefulness": 2
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Growing many varieties spreads the risk, because each variety responds differently to weather, pests and disease, so one poor year does not lose the whole crop.",
+   "quote": "การปลูกขาวหลากหลายพันธุจ งึเปนกระบวนการที่ชวยในการอนุรักษพันธุขาวใหมีความหลากหลายและดํารงอยูในชุมชน",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Akha farms in Chiang Rai; the document gives no yield numbers",
+   "part": 6,
+   "id": "F31",
+   "usefulness": 1
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "After the floating grains are removed, soak the remaining seed in clean water for 24 hours.",
+   "quote": "When the floating grains have been removed, soak the remaining seed in clean water for 24 hours.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Seed rice being prepared for sowing, after floating (empty or light) grains are discarded by specific-gravity cleaning",
+   "part": 1,
+   "id": "F32",
+   "usefulness": 3
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "Begin pre-germinating the seed about 3-4 days before sowing.",
+   "quote": "When the seed is ready to be pre-germinated (approximately 3-4 days prior to sowing)",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Seed rice to be sown on seedbeds or directly into tilled soil",
+   "part": 1,
+   "id": "F33",
+   "usefulness": 3
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "Incubate the soaked seed in a warm, shady place for about three days, moistening the sack several times each day.",
+   "quote": "Incubate the seed in a warm, shady place for approximately three days, making sure to moisten the sack several times each day.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Seed in a burlap sack (or a leaf-lined basket if no sack is available), filled loosely",
+   "part": 1,
+   "id": "F34",
+   "usefulness": 3
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "Count out exactly 100 seeds for each rag when running the Rag Doll germination test.",
+   "quote": "count out exactly 100 grains for each rag and distribute the grains evenly around the cloth",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Rag Doll germination test, using 3-5 rags",
+   "part": 1,
+   "id": "F35",
+   "usefulness": 3
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "A seed germination rate of at least 80% is generally considered acceptable for sowing.",
+   "quote": "A germination rate of at least 80% is generally considered acceptable.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rag Doll germination test result",
+   "part": 1,
+   "id": "F36",
+   "usefulness": 3
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "If germination is only 50%, the farmer must nurse twice as much seed.",
+   "quote": "if the Rag Doll Test indicates a germination rate of only 50%, then the farmer must nurse twice as much rice",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rag Doll germination test result; the document calls this an extreme example",
+   "part": 1,
+   "id": "F37",
+   "usefulness": 3
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "As a rough planning figure for transplanted rice in swamp, allow about 1 bushel of seed per acre.",
+   "quote": "1 bushel seed/acre of swamp (for transplanted rice)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Swamp fields with transplanted rice; a ball-park figure used when seed must be ordered months ahead, and it tends to be generous",
+   "part": 1,
+   "id": "F38",
+   "usefulness": 2
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "Planting 8-10 seedlings per hill at close spacing needs more seed than planting 2-3 seedlings per hill at wide spacing.",
+   "quote": "A farmer who plants 2-3 seedlings/hill at a wide spacing will make a small number of seedlings go a long way, whereas a farmer who plants 8-10 seedlings/hill at a close spacing will require more rice.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Transplanted rice; different varieties may need different spacings",
+   "part": 2,
+   "id": "F39",
+   "usefulness": 2
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "Dry-bed nursery seedlings should be ready for transplanting from 21 days onward.",
+   "quote": "for transplanting from 21 days onwards",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Seedlings raised on dry-bed nurseries; dry-bed seedlings grow more slowly than wet-bed seedlings",
+   "part": 1,
+   "id": "F40",
+   "usefulness": 3
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "In a dry-bed nursery, do not let the beds dry out, because even one day without water can seriously impair seedling growth.",
+   "quote": "If the beds dry out for even one day, the growth of the seedlings may be seriously impaired.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Dry-bed nurseries only; wet-bed seedlings can draw water from below the surface",
+   "part": 4,
+   "id": "F41",
+   "usefulness": 3
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "Apply 40 kg/ha each of nitrogen, phosphorus and potassium, counted as nutrient rather than fertilizer weight, as the generally recommended rate.",
+   "quote": "the application of 40 kg/ha (36 lbs/acre) each of nitrogen, phosphorus, and potassium gives optimum results under most local conditions.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Under most local conditions as stated in the document; farmers with less fertilizer will get more modest yields",
+   "part": 3,
+   "id": "F42",
+   "usefulness": 3
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "Keep chemical fertilizer bags off the floor by standing them on wooden pallets.",
+   "quote": "Be sure to keep the bags off the floor (use wooden pallets to elevate them)",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Chemical fertilizer storage in a dry, well-ventilated room",
+   "part": 3,
+   "id": "F43",
+   "usefulness": 1
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "In the salt jar test, rice whose salt stays well dispersed has 15% moisture or less and can be milled or stored in bags.",
+   "quote": "the rice has a moisture content of 15% or less and can safely be milled or stored in bags.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Salt jar test: a handful of grains in a screw-top jar with a spoonful of salt, examined after 24 hours; clumped salt means the rice is too wet",
+   "part": 7,
+   "id": "F44",
+   "usefulness": 2
+  }
+ ],
+ "quotes_not_found": 13,
+ "rejected_by_checker": [
+  {
+   "id": "S1/2",
+   "why": "Omits that the fertilizer effect was significant only in the first year of cultivation; that time condition changes the meaning."
+  },
+  {
+   "id": "S3/2",
+   "why": "Variety name 'Chujing No. 17' appears in neither quote nor passage; only an unnamed Chuxiong-bred indica variety is described."
+  },
+  {
+   "id": "S5/3",
+   "why": "Quote is a general 'padi' post-harvest statement before the Pulu Mandoti heading, not specific to the sticky rice variety."
+  },
+  {
+   "id": "S5/6",
+   "why": "Table 2 2022 row is internally inconsistent: 490,2 t ÷ 104 ha ≈ 4.7 t/ha, not 4.8, so the figure is doubtful."
+  },
+  {
+   "id": "S6/3",
+   "why": "Source says store after selecting seed, not after harvest; the timing condition changes."
+  },
+  {
+   "id": "S6/10",
+   "why": "Source says continuous planting in the same area lowers yield, not the same variety. Claim adds an unsupported condition."
+  },
+  {
+   "id": "S6/11",
+   "why": "Source says 'study area', not 'two study villages'. Item 'แชลหอ เน' is truncated to 'Chaehor', and the spacing may be a scanning error."
+  },
+  {
+   "id": "S7/13",
+   "why": "Omits the required constant turning, which the passage says prevents cracking and ensures even drying."
+  },
+  {
+   "id": "S7/15",
+   "why": "Multiplier 1000 applies only to a 10 m² sample area; the claim omits this condition."
+  },
+  {
+   "id": "S7/16",
+   "why": "Omits the caveat that in some instances rodent losses are probably a good deal higher than 15%."
+  }
+ ]
+}

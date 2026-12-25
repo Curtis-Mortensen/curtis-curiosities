@@ -1,0 +1,814 @@
+{
+ "question": "How do we grow rice by hand in tropical places with a dry season, and how much will we get?",
+ "parts": [
+  "When to sow or plant, and how much seed",
+  "Spacing and depth",
+  "Feeding the soil with manure, compost, ash and legumes",
+  "Water: when it matters most, and how much",
+  "Weeds, pests and disease: signs, losses, and control by hand",
+  "Yields to expect with poor and good care, and which varieties did best",
+  "Harvesting, drying and storing"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Alternate Wetting and Drying Effects on Rice Yield (Thailand, 2020, in Thai)",
+   "link": "https://ph02.tci-thaijo.org/index.php/swujournal/article/view/243091",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 5
+  },
+  {
+   "id": "S2",
+   "title": "Weed control and seed rate in dry-seeded rice (Bangladesh, 2014, in English)",
+   "link": "https://doi.org/10.1371/journal.pone.0101919",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "Creative Commons Attribution License (copyright statement: © 2014 Ahmed et al., open-access, PLOS ONE)",
+   "facts_kept": 3
+  },
+  {
+   "id": "S3",
+   "title": "Compost and Poultry Manure Under Rice-Wheat Rotation, New Delhi (India, 2012, in English)",
+   "link": "https://doi.org/10.56093/ijas.v82i5.17800",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 13
+  },
+  {
+   "id": "S4",
+   "title": "Refugia planting boosts natural enemies in Lamongan rice (Indonesia, 2020, in Indonesian)",
+   "link": "https://doi.org/10.29405/solma.v9i1.3108",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "© 2020 Oleh authors. Lisensi Jurnal Solma, LPPM-Uhamka, Jakarta. Artikel ini bersifat open access yang didistribusikan di bawah syarat dan ketentuan Creative Commons Attribution (CC BY) license. (http://creativecommons.org/licenses/by/4.0/).",
+   "facts_kept": 7
+  },
+  {
+   "id": "S5",
+   "title": "Ameliorants and variety choice boost rainfed lowland rice yield (Indonesia, 2024, in Indonesian)",
+   "link": "http://dx.doi.org/10.35726/jp.v29i2.7331",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 8
+  },
+  {
+   "id": "S6",
+   "title": "Planting Date Effect on Rice RD79 Maturity (Thailand, 2025, in Thai)",
+   "link": "https://li03.tci-thaijo.org/index.php/TRRJ/article/view/126",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 7
+  },
+  {
+   "id": "S7",
+   "title": "Rice Production: Training Manual and Field Guide to Small-Farm Irrigated Rice, Peace Corps (1982)",
+   "link": "https://archive.org/details/micro_IA41153448_0070",
+   "found_through": "hand-picked",
+   "arm": "handbooks",
+   "licence": "not stated",
+   "facts_kept": 14
+  }
+ ],
+ "facts": [
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "In the T2 alternate wetting and drying method, let the water fall to 15 cm below the soil surface, then refill it to 5 cm above the soil surface.",
+   "quote": "the water level was fifteen centimeters below the surface and then water was added to five centimeters above the surface of the soil",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Field trial at Prachin Buri Rice Research Center, Thailand, rice cv. RD41, dry and wet seasons; the T2 treatment as described in the document",
+   "part": 4,
+   "id": "F1",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "In the T3 alternate wetting and drying method, let the water fall to 15 cm below the soil surface, then refill it to 10 cm above the soil surface.",
+   "quote": "T3, water was allowed to decrease to fifteen centimeters below the soil surface and then water was added to ten centimeters above soil surface",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Field trial at Prachin Buri Rice Research Center, Thailand, rice cv. RD41; the T3 treatment as described in the document",
+   "part": 4,
+   "id": "F2",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "In the dry season trial, continuous flooding at 10 cm used 57,399 cubic metres of water per hectare, the highest of the three treatments.",
+   "quote": "ปริมาณการใช้น้ าในฤดูแล้ง (DS) พบว่า T1 มีค่าสูงสุด 57,399 ลูกบาศก์เมตรต่อเฮกตาร์",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Dry season (DS) at the Prachin Buri trial; water use figure as reported in the document for T1",
+   "part": 4,
+   "id": "F3",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Average grain yield over both seasons was 6.5 t/ha with continuous flooding (T1), 6.6 t/ha with T2, and 6.2 t/ha with T3, with no statistically significant difference between treatments.",
+   "quote": "เฉลีย่ ใน T1, T2 และ T3 เท่ากับ 6.5, 6.6 และ 6.2 ตันต่อเฮกตาร์ ตามลาดับ",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Average of dry and wet season trials at Prachin Buri, rice cv. RD41; the document reports no significant yield difference among the three water treatments",
+   "part": 6,
+   "id": "F4",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Bury a perforated PVC pipe 25 cm long and 10 cm in diameter in the field to monitor the groundwater level.",
+   "quote": "ฝั งท่อพีวซี ี มีความยาว 25 ซม. เส้นผ่านศูนย์กลาง 10 ซม. เจาะรูพรุน",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Used in the research trial, where the level was recorded with an electronic logger; the document does not say whether a hand-read gauge was used",
+   "part": 4,
+   "id": "F5",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "In weed-free dry-seeded rice, sow about 40 to 60 kg of seed per hectare.",
+   "quote": "The present study showed that seeding rate of 40 to 60 kg ha21",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Weed-free plots; Bangladesh aman season trials (2012 and 2013) with BRRI dhan49",
+   "part": 1,
+   "id": "F6",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Raising seed rate from 20 to 100 kg per hectare cut weed biomass by 41–60% at 35 days after sowing in partially weedy plots.",
+   "quote": "In the partially-weedy plots, weed biomass decreased by 41–60% and 54–56% at 35 days after sowing and at crop anthesis, respectively, when seeding rate increased from 20 to 100 kg ha21.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Partially-weedy plots; Bangladesh aman seasons 2012 and 2013",
+   "part": 5,
+   "id": "F7",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "In weed-free fields at 40 kg/ha seed, expect about 5.1 to 5.2 t/ha grain yield.",
+   "quote": "Under weed-free conditions, higher crop yields (5.1 and 5.2 t ha21 in the 2012 and 2013 seasons, respectively) were obtained at the seeding rate of 40 kg ha21",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Weed-free plots; Jessore, Bangladesh, aman seasons 2012 and 2013; BRRI dhan49",
+   "part": 6,
+   "id": "F8",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Transplant rice seedlings that are 21 days old, about one week after the land is leveled.",
+   "quote": "after one week, 21 days old rice seedlings (var Pusa 1121) were transplanted.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Rice variety Pusa 1121, field trial at IARI, New Delhi (2007–09); the document gives no spacing for transplanting.",
+   "part": 1,
+   "id": "F9",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Sow wheat variety HD 2687 at 80 kg/ha in the last week of November.",
+   "quote": "Wheat was sown in the last week of November by applying seeds of wheat variety HD 2687@ 80 kg/ha.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Wheat variety HD 2687, New Delhi trial, following a rice crop transplanted in July and harvested in October.",
+   "part": 1,
+   "id": "F10",
+   "usefulness": 0
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Rice grown in July to October in this trial had mean maximum and minimum temperatures of 36 and 22 °C.",
+   "quote": "from July to October were 36° and 22° C respectively.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Mean values for the New Delhi experimental farm; the document gives these for the rice season only.",
+   "part": 1,
+   "id": "F11",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Grow Sesbania rostrata for 55 days and apply 2 Mg/ha (dry weight basis) to the soil 15 days before rice transplanting.",
+   "quote": "was grown each year (2007, 2008) for 55 days on the experimental site and applied to soil @ 2 Mg/ha (dry weight basis), 15 days prior to rice transplantation.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Green manure used before rice in the New Delhi trial; dry weight basis.",
+   "part": 3,
+   "id": "F12",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Apply compost at 3 Mg/ha together with half the recommended NPK dose to raise soil organic carbon and crop yield.",
+   "quote": "Soil fertilization with half the recommended dose of NPK+ compost @ 3 Mg/ha",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Rice–wheat rotation trial at New Delhi over two cycles; the full-dose compost alternative was 6 Mg/ha.",
+   "part": 3,
+   "id": "F13",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Mix wheat or paddy straw with poultry manure at a 6.5:1 ratio to bring the C:N ratio down to about 50:1 before composting.",
+   "quote": "was amended with poultry manure in a ratio of 6.5:1 to reduce the initial high C:N to a ratio of 50:1",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Straw from the rice or wheat harvest, composted in pits in New Delhi.",
+   "part": 3,
+   "id": "F14",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Keep the compost mix moist at 50–60% during composting.",
+   "quote": "Moisture was maintained at 50–60% throughout the composting duration that lasted",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Compost pit method with fungal inoculum at New Delhi.",
+   "part": 3,
+   "id": "F15",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Compost for 60 days, turning the heap by hand every fortnight.",
+   "quote": "for 60 days and manual turnings were given at fortnight intervals.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Compost pits of 1 m2 with fungal inoculum, New Delhi trial.",
+   "part": 3,
+   "id": "F16",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Add 1% rock phosphate (by weight) to the compost mix to supply phosphorus.",
+   "quote": "Substrate mixture was supplemented with 1% rock phosphate (W/W) to provide P nutrition.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Straw and poultry manure compost mixture in New Delhi trial.",
+   "part": 3,
+   "id": "F17",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "For rice, apply urea, superphosphate and muriate of potash at 120, 80 and 60 kg/ha.",
+   "quote": "Urea, super phosphate and muriate of potash were given @ 120, 80, 60 kg/ha respectively for rice crop.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Full recommended dose for rice in the New Delhi trial; the control treatment T1 used this dose.",
+   "part": 3,
+   "id": "F18",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Apply wheat basal fertilizer at N120 P60 K30 (units not stated in the document).",
+   "quote": "NPK fertilization for wheat was N120P60K30 which was applied as a based dose.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Full-dose wheat treatment in the New Delhi trial; the document does not state the units.",
+   "part": 3,
+   "id": "F19",
+   "usefulness": 0
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Mix compost or poultry manure into the soil 2–5 days before puddling for rice.",
+   "quote": "2–5 days before puddling for rice.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Rice field in the New Delhi trial, mixed with a tiller.",
+   "part": 3,
+   "id": "F20",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Rice transplanted in July is harvested in October.",
+   "quote": "Harvesting of rice transplanted in July was done in October.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Rice crop in the New Delhi trial.",
+   "part": 7,
+   "id": "F21",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "Space the zinnia (bunga kertas) refugia plants 25–30 cm apart.",
+   "quote": "Jarak tanam yang digunakan yaitu 25–30 cm.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Zinnia (bunga kertas) refugia planted at the edge of the rice field (pinggiran sawah) in the Kuluran demonstration plot; not rice spacing",
+   "part": 2,
+   "id": "F22",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "Transplant zinnia refugia seedlings to the field edge when they are about 1 week old.",
+   "quote": "Bibit bunga kertas yang telah berusia 1 minggu siap untuk dipindah tanam ke pinggiran sawah yang telah disiapkan.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Zinnia (bunga kertas) seedlings sown directly at the edge of the rice field; not rice seedlings",
+   "part": 2,
+   "id": "F23",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "In Desa Kuluran in 2017, attack intensity was 40% for stem borers, 10% for brown planthoppers and 50% for rats.",
+   "quote": "Pada tahun 2017 intensitas serangan hama-hama tersebut secara berurutan yaitu 40%, 10% dan 50%.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Desa Kuluran, Lamongan, Indonesia, 2017; from interview with local field officer; rice crop",
+   "part": 5,
+   "id": "F24",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "To sample flying insects, sweep the insect net 30 times at each location.",
+   "quote": "dan dilakukan 30 ayunan per lokasi",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Survey of flying arthropods in refugia area; sampling method for monitoring natural enemies, not for pest control",
+   "part": 5,
+   "id": "F25",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "To catch insects active on the soil surface, set pitfall traps.",
+   "quote": "Serangga yang aktif pada permukaan tanah dilakukan pemasangan perangkap lubang (pitfal trap).",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Monitoring ground-active insects in refugia area; sampling method, not pest control",
+   "part": 5,
+   "id": "F26",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "Frequent chemical pesticide spraying reduces insect diversity in the rice field.",
+   "quote": "Penyemprotan pestisida yang sering dilakukan dapat menurunkan keanekaragaman serangga di sawah.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Rice fields in Desa Kuluran, Lamongan; chemical pesticides",
+   "part": 5,
+   "id": "F27",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "Continuous synthetic pesticide use can cause residues on crops, pest resistance, pest resurgence and fewer natural enemies in the rice field.",
+   "quote": "Selain itu juga akan memicu terakumulasinya residu pestisida pada produk pertanian, resistensi hama, resurgensi hama dan berkurangnya musuh alami di ekosistem sawah",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Continuous (terus-menerus) application of synthetic pesticides in rice fields",
+   "part": 5,
+   "id": "F28",
+   "usefulness": 1
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "Raise rice seedlings in a nursery for 21 days before transplanting them to the field.",
+   "quote": "Penyemaian benih padi dilakukan selama 21 hari.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Rainfed lowland trial in Ketapang Regency, West Kalimantan (Dec 2023 to Apr 2024)",
+   "part": 1,
+   "id": "F29",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "Plant rice seedlings at 25 cm x 25 cm spacing, with 3 seedlings per planting hole.",
+   "quote": "Penanaman bibit padi dengan jarak 25 cm x 25 cm dengan 3 bibit per lubang tanam.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Rainfed lowland trial in Ketapang Regency, West Kalimantan",
+   "part": 2,
+   "id": "F30",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "Apply dolomite lime at 660 g per plot on plots of 2.5 m x 2.5 m before planting.",
+   "quote": "pembuatan petak perlakuan (2,5 m x 2,5 m), masing-masing petak perlakuan diberi kapur dolomit (660 g/petak).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Plots of 2.5 m x 2.5 m in the Ketapang trial, on rainfed lowland soil",
+   "part": 3,
+   "id": "F31",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "Apply compost or chopped straw at 20 t/ha, which is 12.5 kg per 2.5 m x 2.5 m plot.",
+   "quote": "diaplikasikan pada setiap petak taman sesuai perlakuan dengan dosis 20ton ha-1 atau 12,5 kg per petak.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Plots of 2.5 m x 2.5 m; applies to rice straw, weed compost or empty palm oil bunch (TKKS) compost as the ameliorant",
+   "part": 3,
+   "id": "F32",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "Apply urea at 200 kg/ha, and SP36 and KCl at 100 kg/ha.",
+   "quote": "Pemupukan urea 200 kg ha-1, SP36 dan KCl 100 kg ha-1.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Rainfed lowland trial in Ketapang Regency; the document does not state the timing of each dose",
+   "part": 3,
+   "id": "F33",
+   "usefulness": 1
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "Inpari 32 gave the highest grain weight per plot, 1471.90 g.",
+   "quote": "bobot gabah per petak tertinggi secara berurutan yaitu varietas Inpari 32 (1471,90 g/petak)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Plots of 2.5 m x 2.5 m in the Ketapang trial; with 20 t/ha ameliorant",
+   "part": 6,
+   "id": "F34",
+   "usefulness": 1
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "Argo Pawan gave the lowest grain weight per plot, 950.90 g.",
+   "quote": "dan terendah varietas Argo Pawan (950,90 g/petak)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Plots of 2.5 m x 2.5 m in the Ketapang trial",
+   "part": 6,
+   "id": "F35",
+   "usefulness": 1
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "Sertani was the tallest variety, averaging 99.03 cm plant height.",
+   "quote": "varietas Sertani rata-rata 99,03 cm",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Measured at 7 weeks after planting in the Ketapang trial",
+   "part": 6,
+   "id": "F36",
+   "usefulness": 1
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "In irrigated areas of Nakhon Sawan, plant RD79 for the first dry-season crop from early December to early January, when it gives 120-123 days to harvest and the highest yields.",
+   "quote": "First dry-season crop: Planting should be done from early December to early January, resulting in 120-123 days to harvest and the highest yields.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "RD79 rice, irrigated areas of Nakhon Sawan province, first dry-season (นาปรัง 1) crop",
+   "part": 1,
+   "id": "F37",
+   "usefulness": 3
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Do not delay RD79 planting in the first dry season beyond mid-January, because harvest age and yield will decrease.",
+   "quote": "Planting should not be delayed beyond mid-January, as both harvesting age and yield will decrease.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "RD79 rice, irrigated areas of Nakhon Sawan province, first dry-season crop",
+   "part": 1,
+   "id": "F38",
+   "usefulness": 3
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Do not plant RD79 for the second dry-season crop, because it takes about 147 days to harvest and gives a slightly lower yield.",
+   "quote": "Planting in early March to early April produces a slightly lower yield and a longer harvesting age (~147 days); therefore, RD79 is not recommended for this season.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "RD79 rice, Nakhon Sawan irrigated areas, second dry-season crop",
+   "part": 1,
+   "id": "F39",
+   "usefulness": 2
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "For the wet-season crop of RD79, plant from early July to early August, which gives relatively high yields and a harvest age of 120-125 days.",
+   "quote": "Wet-season crop: This variety should be planted earlier than other varieties, planting from early July to early August provides relatively high yields and shorter harvesting ages (120-125 days).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "RD79 rice, Nakhon Sawan irrigated areas, wet-season crop",
+   "part": 1,
+   "id": "F40",
+   "usefulness": 1
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Planting in mid-September gives the shortest time to harvest, 112 days, with a moderate yield.",
+   "quote": "rice planted on September 15th had the shortest average duration to 50% flowering (82 days), with an average day length of 11.17 hours, resulting in the shortest physiological harvesting age (112 days) and a moderate yield.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "RD79, Nakhon Sawan trial, 2021-2022 season",
+   "part": 6,
+   "id": "F41",
+   "usefulness": 1
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Planting on May 1 gave the longest harvest age, 151 days, and the lowest yield.",
+   "quote": "rice planted on May 1st had the longest average duration to 50% flowering (121 days), with an average day length of 12.35 hours, resulting in the longest physiological harvesting age (151 days) but the lowest yield.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "RD79, Nakhon Sawan trial, 2021-2022 season",
+   "part": 6,
+   "id": "F42",
+   "usefulness": 2
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "RD79 seed should be planted in the first dry season to reach 120-123 days to harvest; the document gives no drying or storage steps.",
+   "quote": "ฤดูนาปรัง 1 ต้นเดือนธันวาคม ถึงต้นเดือนมกราคม เป็ นช่วงเวลาตกกล้า ทีเหมาะสม โดยข้าวจะมีอายุ 120-123 วัน",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Thai text; RD79, Nakhon Sawan irrigated area",
+   "part": 1,
+   "id": "F43",
+   "usefulness": 2
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "Begin preparing seed about 3-4 days before sowing by cleaning it in water to remove empty and partly filled grains.",
+   "quote": "When the seed is ready to be pre-germinated (approximately 3-4 days prior to sowing), a specific-gravity cleaning method should be used to extract all empty and partially-filled grains.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Rice seed to be pre-germinated before sowing on seedbeds or directly into tilled soil",
+   "part": 1,
+   "id": "F44",
+   "usefulness": 3
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "After removing the grains that float, soak the remaining seed in clean water for 24 hours.",
+   "quote": "When the floating grains have been removed, soak the remaining seed in clean water for 24 hours.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Rice seed before sowing; floating grains are empty or weak",
+   "part": 1,
+   "id": "F45",
+   "usefulness": 3
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "Incubate soaked seed in a warm, shady place for about three days, moistening the sack several times each day.",
+   "quote": "Incubate the seed in a warm, shady place for approximately three days, making sure to moisten the sack several times each day.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Seed in a burlap sack filled only loosely (or a leaf-lined basket if no sack); sow when radicles are about 4 inches long",
+   "part": 1,
+   "id": "F46",
+   "usefulness": 3
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "In the Rag Doll germination test, keep the rolled rags in a warm moist place for five days.",
+   "quote": "Fasten the rags to the sticks with string and store the finished Rag Dolls in a warm moist place for five (5) days.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Rag Doll test with 100 grains per rag and 3-5 rags; moisten the cloth several times every day",
+   "part": 1,
+   "id": "F47",
+   "usefulness": 2
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "A seed sample with a germination rate of at least 80% is generally considered acceptable for sowing.",
+   "quote": "A germination rate of at least 80% is generally considered acceptable.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Germination rate found by the Rag Doll test",
+   "part": 1,
+   "id": "F48",
+   "usefulness": 2
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "For a rough seed estimate for transplanted swamp rice, plan about 1 bushel of seed per acre, which is a generous figure.",
+   "quote": "a useful \"ball-park\" figure to work with is 1 bushel seed/acre of swamp (for transplanted rice).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Transplanted rice in swamp; only for advance bulk ordering when a precise calculation is not possible",
+   "part": 1,
+   "id": "F49",
+   "usefulness": 2
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "Dry-bed nursery seedlings are ready to transplant from 21 days onward.",
+   "quote": "Seedlings on the dry bed should be reaoy for transplanting from 21 days onwards.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Dry-bed nursery seedlings; wet-bed seedlings grow faster",
+   "part": 1,
+   "id": "F50",
+   "usefulness": 2
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "Do not let dry-bed nursery beds dry out, not even for one day.",
+   "quote": "If the beds dry out for even one day, the growth of the seedlings may be seriously impaired.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Dry-bed nursery seedlings, which depend on rain and hand watering",
+   "part": 4,
+   "id": "F51",
+   "usefulness": 2
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "Apply 40 kg/ha of each of nitrogen, phosphorus and potassium as the generally recommended rate, counting kg of nutrient rather than kg of fertilizer.",
+   "quote": "tests and field experience have shown that the application of 40 kg/ha (36 lbs/acre) each of nitrogen, phosphorus, and potassium gives optimum results under most local conditions.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Irrigated rice under most local conditions; the 40 kg/ha is of nutrient, not of fertilizer product",
+   "part": 3,
+   "id": "F52",
+   "usefulness": 3
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "To convert a dry grain sample taken from 10 square metres into kg/ha, multiply the sample weight in kg by 1000.",
+   "quote": "Therefore, to cetermine the average crop yield in kg/ha, simply multiply the weight of the sample by 1000.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Sample of ten 1 m² mini-samples, well dried and winnowed so unfilled grains are removed",
+   "part": 6,
+   "id": "F53",
+   "usefulness": 3
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "Sun-dry threshed rice for two to three days of uninterrupted sunshine.",
+   "quote": "Two to three days uninterrupted sunshine will suffice.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Threshed rice spread in the sun; the text says to turn it constantly for even drying",
+   "part": 7,
+   "id": "F54",
+   "usefulness": 2
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "To test dryness, seal a handful of grains in a small screw-top glass jar with a spoonful of ordinary salt, leave it 24 hours, then examine it.",
+   "quote": "Add a spoonful of ordinary salt and seal the top. 3) Store 24 hours. 4) After 24 hours, examine the contents of the jar.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Small glass jar with screw top holding a handful of grains",
+   "part": 7,
+   "id": "F55",
+   "usefulness": 3
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "If the salt stays well dispersed after the jar test, the rice has 15% moisture or less and can safely be milled or stored in bags.",
+   "quote": "If the salt remains well dispersed, the rice has a moisture content of 15% or less and can safely be milled or stored in bags.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Salt jar test on rice grains",
+   "part": 7,
+   "id": "F56",
+   "usefulness": 2
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "Most cultivated rice varieties take 90-270 days from germination to harvest.",
+   "quote": "Duration - most cultivated varieties range from 90-270 days in duration (germination to harvest)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Most cultivated varieties; duration determines how many crops can be grown in one year",
+   "part": 6,
+   "id": "F57",
+   "usefulness": 1
+  }
+ ],
+ "quotes_not_found": 18,
+ "rejected_by_checker": [
+  {
+   "id": "S1/3",
+   "why": "Quote lacks 'averaged over both seasons'; season scope unsupported, and passage's 74%/39% figures differ."
+  },
+  {
+   "id": "S2/2",
+   "why": "Quote gives only the trial sowing date. Jessore is not in the passage, and the trial date is not a recommendation."
+  },
+  {
+   "id": "S2/5",
+   "why": "Cannot tell whether 2.0–2.2 and 2.9–3.2 t/ha are final yields or baseline/increase values; the 30–33% does not map cleanly."
+  },
+  {
+   "id": "S3/10",
+   "why": "Omits the passage's condition that heavy metal content must be within permissible limits; safety depends on that too."
+  },
+  {
+   "id": "S3/15",
+   "why": "Quote does not attribute the 33.15% yield increase to wheat, and the abstract gives 33.24%, so the crop and figure are doubtful."
+  },
+  {
+   "id": "S4/8",
+   "why": "Paper also suspects pesticide spraying as a cause (diduga); claim omits this and adds an untested recommendation."
+  },
+  {
+   "id": "S5/6",
+   "why": "Quote gives increases over control (peningkatan), not absolute grain weights of 1371.50 g and 1389.10 g."
+  },
+  {
+   "id": "S5/10",
+   "why": "Source ties pest-driven yield loss only to Argo Pawan and Sertani here, not late-maturing varieties generally."
+  },
+  {
+   "id": "S6/5",
+   "why": "Quote says 'low yields', not 'lowest yield'; the claim overstates the yield comparison."
+  },
+  {
+   "id": "S6/6",
+   "why": "Quote says three seedlings per pot, not per hill; 'three hills per pot' is not in the quote."
+  },
+  {
+   "id": "S7/6",
+   "why": "Omits the 'unless' exception: no other seed available, or an uncommon variety the farmer wants to multiply."
+  },
+  {
+   "id": "S7/15",
+   "why": "Omits the caveat that losses are probably a good deal higher in some instances, so 15% may understate them."
+  }
+ ]
+}

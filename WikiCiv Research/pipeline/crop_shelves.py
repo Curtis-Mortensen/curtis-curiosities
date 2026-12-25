@@ -15,6 +15,12 @@ CLIMATES = ["wet tropics", "seasonal tropics", "dry", "mild", "cold", "highland"
 SKIP = "tobacco vanilla coffee cacao tea cotton oil_palm mulberry clover alfalfa bamboo grape jute sisal flax hemp turmeric ginger orange".split()
 ENOUGH = 6  # a shelf with fewer readable works than this makes a poor card
 
+# Haiku guessed the climate from the title, and put about 1 title in 70 from these countries in the tropics.
+NOT_TROPICAL = re.compile(r"Turkey|Ukraine|Poland|Germany|Netherlands|Russia|Sweden|Norway|Hungary|Romania|Croatia|Serbia|Italy|Spain|France|Japan|Korea|Uzbekistan|Kazakhstan|Iran|Bulgaria|Austria|Switzerland|Portugal")
+
+def climate_fits(work, climate):
+    return climate in ("dry", "mild", "cold") or not NOT_TROPICAL.search(work["place"])
+
 def is_about(crop, title):
     name = OTHER_NAMES.get(crop, crop.replace("_", " ") + "(s|es)?")
     title = re.sub(r"sweet[ -]?potato(es)?", "sweetroot", title, flags=re.I) if crop == "potato" else title
@@ -40,7 +46,7 @@ if __name__ == "__main__":
     shelves = {}
     for crop in (c for c in CROPS if c not in SKIP):
         for climate in CLIMATES:
-            found = [w for w in works if w["climate"] == climate and is_about(crop, w["english"])]
+            found = [w for w in works if w["climate"] == climate and climate_fits(w, climate) and is_about(crop, w["english"])]
             # Directly usable works first, then guides and trials before plain measurements.
             found.sort(key=lambda w: (w["score"] != "2", w["kind"] == "measured facts"))
             if len(found) >= ENOUGH:

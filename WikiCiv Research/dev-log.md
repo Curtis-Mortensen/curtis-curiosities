@@ -195,3 +195,13 @@ Curtis asked for an HTML report with a matching PDF of about 10 pages: what was 
 **Checks**
 - Opened in a browser at three widths and in dark mode. Search, filters, map and language choices worked.
 - Country counts match the region pages, and every linked card, page and branch file exists. Links to outside sources were not all tested again.
+
+## 2026-12-25: crop cards by climate (in progress)
+
+- **Meter.** `pipeline/haiku.py` now reads the real weekly and 5-hour usage from every reply. It stops for good at 90% of the week and waits at 88% of the 5-hour limit.
+- **Shelves (free).** `crop_shelves.py` tried 1,663 papers from the world map. 868 opened as readable text, enough for 59 shelves (one crop in one climate).
+- **First try: 3 cards.** The facts held up, but trials take the basics for granted: no stake length for cassava, no sowing depth for wheat. So `crop_books.py` now gives each staple one or two growing manuals chosen by hand, and `crop_cards.py` keeps only the pages that name the crop.
+- **Scan error.** The Peace Corps rice manual prints a root length as `4"`, almost certainly 1/4 inch with the fraction lost. The quote check cannot catch this, because the wrong number really is in the text. Corrected by hand in the two cards and their facts.
+- **Wrong climates.** About 1 title in 70 from countries outside the tropics was filed under the tropics. `climate_fits` now leaves them out. The wheat card for the seasonal tropics rested on three Turkish trials and is made again.
+- **Units.** Cards mixed decares, rai, dunums and acres, and one even told the reader not to convert. The script now adds a short list of the units used.
+- **Mistake of mine.** When I redid the 3 trial cards I first forgot their saved drafts, which would have paired old text with new fact numbers. They were deleted before the run started.

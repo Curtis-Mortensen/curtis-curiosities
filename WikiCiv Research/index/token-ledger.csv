@@ -4144,3 +4144,281 @@ time_utc,stage,job,counted_tokens,cache_reads,web_searches,list_price_usd,ok
 2026-12-25T03:20:29+00:00,crop cards: pick,crops/rice-seasonal-tropics field trials,4353,0,0,0.00122,True
 2026-12-25T03:20:30+00:00,crop cards: pick,crops/wheat-cold field trials,4236,0,0,0.00123,True
 2026-12-25T03:20:30+00:00,crop cards: pick,crops/cassava-wet-tropics field trials,3630,0,0,0.00112,True
+2026-12-25T03:20:32+00:00,crop cards: pick,crops/rice-seasonal-tropics handbooks,2065,523,0,0.00055,True
+2026-12-25T03:20:34+00:00,crop cards: pick,crops/wheat-cold handbooks,2053,523,0,0.00057,True
+2026-12-25T03:20:44+00:00,extract facts,crops/cassava-wet-tropics/3 r2,18347,0,0,0.00459,True
+2026-12-25T03:20:45+00:00,extract facts,crops/wheat-cold/1 r2,7338,745,0,0.00178,True
+2026-12-25T03:20:46+00:00,extract facts,crops/rice-seasonal-tropics/6 r2,26020,745,0,0.0061,True
+2026-12-25T03:20:49+00:00,check facts,crops/cassava-wet-tropics/3 r2,5677,0,0,0.00143,True
+2026-12-25T03:20:51+00:00,extract facts,crops/cassava-wet-tropics/4 r2,15741,0,0,0.00472,True
+2026-12-25T03:20:54+00:00,extract facts,crops/cassava-wet-tropics/6 r2,18982,0,0,0.00569,True
+2026-12-25T03:20:54+00:00,extract facts,crops/rice-seasonal-tropics/4 r2,17997,745,0,0.00506,True
+2026-12-25T03:20:55+00:00,extract facts,crops/cassava-wet-tropics/2 r2,22467,0,0,0.0064,True
+2026-12-25T03:20:57+00:00,extract facts,crops/cassava-wet-tropics/1 r2,13933,0,0,0.00482,True
+2026-12-25T03:20:59+00:00,extract facts,crops/cassava-wet-tropics/5 r2,21730,0,0,0.00654,True
+2026-12-25T03:20:59+00:00,extract facts,crops/wheat-cold/4 r2,13698,745,0,0.00427,True
+2026-12-25T03:21:00+00:00,check facts,crops/cassava-wet-tropics/6 r2,7689,550,0,0.00191,True
+2026-12-25T03:21:01+00:00,extract facts,crops/rice-seasonal-tropics/5 r2,20990,745,0,0.00631,True
+2026-12-25T03:21:02+00:00,check facts,crops/rice-seasonal-tropics/6 r2,9315,550,0,0.00288,True
+2026-12-25T03:21:03+00:00,check facts,crops/cassava-wet-tropics/2 r2,7830,550,0,0.00209,True
+2026-12-25T03:21:04+00:00,check facts,crops/cassava-wet-tropics/4 r2,9693,550,0,0.00284,True
+2026-12-25T03:21:04+00:00,extract facts,crops/rice-seasonal-tropics/1 r2,30856,745,0,0.00839,True
+2026-12-25T03:21:06+00:00,check facts,crops/cassava-wet-tropics/1 r2,9162,550,0,0.00243,True
+2026-12-25T03:21:07+00:00,extract facts,crops/wheat-cold/6 r2,24601,745,0,0.00718,True
+2026-12-25T03:21:07+00:00,extract facts,crops/wheat-cold/3 r2,22316,745,0,0.00669,True
+2026-12-25T03:21:09+00:00,check facts,crops/wheat-cold/4 r2,7647,550,0,0.00214,True
+2026-12-25T03:21:09+00:00,check facts,crops/rice-seasonal-tropics/4 r2,8705,550,0,0.00267,True
+2026-12-25T03:21:10+00:00,check facts,crops/rice-seasonal-tropics/5 r2,8912,550,0,0.0024,True
+2026-12-25T03:21:11+00:00,check facts,crops/wheat-cold/6 r2,3332,550,0,0.00088,True
+2026-12-25T03:21:12+00:00,extract facts,crops/wheat-cold/5 r2,20990,745,0,0.00666,True
+2026-12-25T03:21:12+00:00,check facts,crops/cassava-wet-tropics/5 r2,8880,550,0,0.00265,True
+2026-12-25T03:21:13+00:00,check facts,crops/rice-seasonal-tropics/1 r2,7237,550,0,0.00203,True
+2026-12-25T03:21:14+00:00,extract facts,crops/rice-seasonal-tropics/2 r2,24835,745,0,0.00822,True
+2026-12-25T03:21:17+00:00,check facts,crops/wheat-cold/3 r2,10676,550,0,0.00283,True
+2026-12-25T03:21:18+00:00,extract facts,crops/rice-seasonal-tropics/3 r2,25454,745,0,0.00849,True
+2026-12-25T03:21:20+00:00,check facts,crops/wheat-cold/5 r2,8816,550,0,0.00234,True
+2026-12-25T03:21:22+00:00,extract facts,crops/wheat-cold/2 r2,26233,745,0,0.00858,True
+2026-12-25T03:21:23+00:00,probe: rate,crops/cassava-wet-tropics 0,6516,0,0,0.00204,True
+2026-12-25T03:21:24+00:00,extract facts,crops/wheat-cold/7 r2,16050,745,0,0.00624,True
+2026-12-25T03:21:24+00:00,check facts,crops/rice-seasonal-tropics/2 r2,6248,550,0,0.00196,True
+2026-12-25T03:21:28+00:00,check facts,crops/rice-seasonal-tropics/3 r2,9991,550,0,0.0027,True
+2026-12-25T03:21:28+00:00,extract facts,crops/wheat-cold/8 r2,18149,745,0,0.00513,True
+2026-12-25T03:21:32+00:00,extract facts,crops/rice-seasonal-tropics/8 r2,19202,745,0,0.00562,True
+2026-12-25T03:21:35+00:00,check facts,crops/wheat-cold/2 r2,6507,550,0,0.00215,True
+2026-12-25T03:21:35+00:00,extract facts,crops/rice-seasonal-tropics/7 r2,22687,745,0,0.0073,True
+2026-12-25T03:21:37+00:00,check facts,crops/wheat-cold/8 r2,8723,550,0,0.00237,True
+2026-12-25T03:21:45+00:00,check facts,crops/wheat-cold/7 r2,11868,550,0,0.00382,True
+2026-12-25T03:21:47+00:00,check facts,crops/rice-seasonal-tropics/7 r2,10818,550,0,0.00308,True
+2026-12-25T03:21:51+00:00,check facts,crops/rice-seasonal-tropics/8 r2,12197,550,0,0.00384,True
+2026-12-25T03:21:58+00:00,probe: rate,crops/wheat-cold 0,6920,566,0,0.00235,True
+2026-12-25T03:22:03+00:00,probe: rate,crops/rice-seasonal-tropics 0,6377,566,0,0.00209,True
+2026-12-25T03:22:08+00:00,probe: rate,crops/rice-seasonal-tropics 60,2706,566,0,0.00083,True
+2026-12-25T03:22:42+00:00,write cards,crops/cassava-wet-tropics,25988,0,0,0.01102,True
+2026-12-25T03:23:10+00:00,write cards,crops/wheat-cold,24646,0,0,0.01016,True
+2026-12-25T03:23:22+00:00,danger check,crops/cassava-wet-tropics 0,27174,0,0,0.00851,True
+2026-12-25T03:23:42+00:00,write cards,crops/rice-seasonal-tropics,31602,0,0,0.01335,True
+2026-12-25T03:23:51+00:00,danger check,crops/wheat-cold 0,28143,608,0,0.00886,True
+2026-12-25T03:23:56+00:00,danger check,crops/cassava-wet-tropics 26,22511,608,0,0.00697,True
+2026-12-25T03:24:27+00:00,danger check,crops/rice-seasonal-tropics 0,29522,608,0,0.00934,True
+2026-12-25T03:24:33+00:00,danger check,crops/cassava-wet-tropics 52,17696,608,0,0.00613,True
+2026-12-25T03:24:44+00:00,danger check,crops/wheat-cold 26,28781,608,0,0.0097,True
+2026-12-25T03:25:07+00:00,danger check,crops/wheat-cold 52,11520,608,0,0.00395,True
+2026-12-25T03:25:17+00:00,danger check,crops/rice-seasonal-tropics 26,36279,608,0,0.01095,True
+2026-12-25T03:25:30+00:00,danger check,crops/rice-seasonal-tropics 52,6615,608,0,0.00222,True
+2026-12-25T03:27:37+00:00,crop cards: pick,crops/rice-highland field trials,2883,523,0,0.00087,True
+2026-12-25T03:27:38+00:00,crop cards: pick,crops/rice-dry field trials,3113,523,0,0.00097,True
+2026-12-25T03:27:38+00:00,crop cards: pick,crops/wheat-seasonal-tropics field trials,3051,523,0,0.00099,True
+2026-12-25T03:27:39+00:00,crop cards: pick,crops/rice-wet-tropics field trials,3953,523,0,0.00128,True
+2026-12-25T03:27:40+00:00,crop cards: pick,crops/rice-mild field trials,3808,523,0,0.00128,True
+2026-12-25T03:27:47+00:00,extract facts,crops/rice-dry/6 r2,29347,745,0,0.00644,True
+2026-12-25T03:27:51+00:00,check facts,crops/rice-dry/6 r2,4023,550,0,0.00102,True
+2026-12-25T03:27:56+00:00,extract facts,crops/rice-highland/5 r2,19669,745,0,0.00525,True
+2026-12-25T03:27:56+00:00,extract facts,crops/rice-mild/6 r2,14256,745,0,0.00387,True
+2026-12-25T03:27:59+00:00,extract facts,crops/wheat-seasonal-tropics/1 r2,23313,745,0,0.00616,True
+2026-12-25T03:27:59+00:00,extract facts,crops/rice-mild/2 r2,16874,745,0,0.00477,True
+2026-12-25T03:28:00+00:00,extract facts,crops/rice-dry/2 r2,12361,745,0,0.00405,True
+2026-12-25T03:28:00+00:00,extract facts,crops/wheat-seasonal-tropics/4 r2,19781,745,0,0.00573,True
+2026-12-25T03:28:01+00:00,extract facts,crops/wheat-seasonal-tropics/2 r2,19739,745,0,0.00564,True
+2026-12-25T03:28:02+00:00,check facts,crops/rice-mild/2 r2,3369,550,0,0.00081,True
+2026-12-25T03:28:02+00:00,extract facts,crops/wheat-seasonal-tropics/3 r2,17241,745,0,0.00527,True
+2026-12-25T03:28:03+00:00,check facts,crops/rice-highland/5 r2,7497,550,0,0.00199,True
+2026-12-25T03:28:03+00:00,extract facts,crops/rice-wet-tropics/3 r2,22592,745,0,0.00645,True
+2026-12-25T03:28:04+00:00,extract facts,crops/rice-wet-tropics/5 r2,17382,745,0,0.00531,True
+2026-12-25T03:28:04+00:00,extract facts,crops/wheat-seasonal-tropics/5 r2,24282,745,0,0.00673,True
+2026-12-25T03:28:06+00:00,extract facts,crops/rice-highland/6 r2,30745,745,0,0.00824,True
+2026-12-25T03:28:06+00:00,extract facts,crops/rice-mild/5 r2,19683,745,0,0.00598,True
+2026-12-25T03:28:06+00:00,check facts,crops/wheat-seasonal-tropics/4 r2,8997,550,0,0.00215,True
+2026-12-25T03:28:07+00:00,check facts,crops/rice-wet-tropics/5 r2,2242,550,0,0.00058,True
+2026-12-25T03:28:08+00:00,extract facts,crops/rice-mild/4 r2,22888,745,0,0.00673,True
+2026-12-25T03:28:09+00:00,extract facts,crops/rice-highland/2 r2,28768,745,0,0.00809,True
+2026-12-25T03:28:09+00:00,check facts,crops/wheat-seasonal-tropics/3 r2,6365,550,0,0.0017,True
+2026-12-25T03:28:09+00:00,extract facts,crops/rice-seasonal-tropics/7 r2,23759,745,0,0.00783,True
+2026-12-25T03:28:09+00:00,extract facts,crops/rice-wet-tropics/2 r2,20381,745,0,0.00649,True
+2026-12-25T03:28:11+00:00,check facts,crops/wheat-seasonal-tropics/1 r2,6391,550,0,0.00211,True
+2026-12-25T03:28:12+00:00,extract facts,crops/rice-dry/3 r2,20203,745,0,0.00655,True
+2026-12-25T03:28:12+00:00,extract facts,crops/rice-highland/3 r2,22902,745,0,0.00714,True
+2026-12-25T03:28:13+00:00,extract facts,crops/wheat-seasonal-tropics/6 r2,36010,20474,0,0.0101,True
+2026-12-25T03:28:13+00:00,extract facts,crops/rice-wet-tropics/6 r2,27084,745,0,0.00812,True
+2026-12-25T03:28:13+00:00,check facts,crops/rice-mild/5 r2,9222,550,0,0.00229,True
+2026-12-25T03:28:14+00:00,check facts,crops/wheat-seasonal-tropics/5 r2,6706,550,0,0.00201,True
+2026-12-25T03:28:14+00:00,extract facts,crops/rice-dry/1 r2,18400,745,0,0.00646,True
+2026-12-25T03:28:15+00:00,extract facts,crops/rice-wet-tropics/1 r2,18183,745,0,0.00633,True
+2026-12-25T03:28:16+00:00,check facts,crops/wheat-seasonal-tropics/2 r2,9407,550,0,0.00293,True
+2026-12-25T03:28:16+00:00,extract facts,crops/rice-wet-tropics/4 r2,29717,15457,0,0.00905,True
+2026-12-25T03:28:17+00:00,check facts,crops/rice-wet-tropics/6 r2,4442,550,0,0.00105,True
+2026-12-25T03:28:18+00:00,extract facts,crops/rice-highland/1 r2,34462,16515,0,0.01016,True
+2026-12-25T03:28:18+00:00,extract facts,crops/rice-mild/1 r2,28559,745,0,0.00868,True
+2026-12-25T03:28:18+00:00,check facts,crops/rice-dry/3 r2,5097,550,0,0.00141,True
+2026-12-25T03:28:18+00:00,check facts,crops/wheat-seasonal-tropics/6 r2,6781,550,0,0.00172,True
+2026-12-25T03:28:19+00:00,check facts,crops/rice-dry/2 r2,10123,550,0,0.00331,True
+2026-12-25T03:28:19+00:00,check facts,crops/rice-mild/4 r2,11569,550,0,0.00312,True
+2026-12-25T03:28:19+00:00,check facts,crops/rice-highland/2 r2,8550,550,0,0.00244,True
+2026-12-25T03:28:19+00:00,check facts,crops/rice-wet-tropics/3 r2,11729,550,0,0.00338,True
+2026-12-25T03:28:20+00:00,extract facts,crops/rice-dry/4 r2,26557,745,0,0.00862,True
+2026-12-25T03:28:20+00:00,check facts,crops/rice-highland/6 r2,14501,550,0,0.00388,True
+2026-12-25T03:28:21+00:00,check facts,crops/rice-highland/3 r2,4948,550,0,0.00149,True
+2026-12-25T03:28:24+00:00,check facts,crops/rice-seasonal-tropics/7 r2,11248,550,0,0.00328,True
+2026-12-25T03:28:25+00:00,check facts,crops/rice-highland/1 r2,5304,550,0,0.00157,True
+2026-12-25T03:28:26+00:00,extract facts,crops/rice-mild/3 r2,29890,745,0,0.00968,True
+2026-12-25T03:28:27+00:00,extract facts,crops/rice-dry/7 r2,22953,745,0,0.00743,True
+2026-12-25T03:28:28+00:00,check facts,crops/rice-dry/1 r2,11337,550,0,0.00316,True
+2026-12-25T03:28:28+00:00,extract facts,crops/rice-mild/7 r2,21972,745,0,0.00694,True
+2026-12-25T03:28:28+00:00,check facts,crops/rice-wet-tropics/1 r2,11080,550,0,0.00316,True
+2026-12-25T03:28:29+00:00,check facts,crops/rice-wet-tropics/4 r2,11793,550,0,0.00323,True
+2026-12-25T03:28:31+00:00,check facts,crops/rice-wet-tropics/2 r2,15078,550,0,0.00446,True
+2026-12-25T03:28:31+00:00,extract facts,crops/rice-dry/5 r2,39752,745,0,0.01204,True
+2026-12-25T03:28:34+00:00,check facts,crops/rice-dry/4 r2,11362,550,0,0.0032,True
+2026-12-25T03:28:34+00:00,check facts,crops/rice-mild/1 r2,14856,550,0,0.00413,True
+2026-12-25T03:28:36+00:00,probe: rate,crops/rice-seasonal-tropics 0,6597,566,0,0.00222,True
+2026-12-25T03:28:41+00:00,extract facts,crops/wheat-seasonal-tropics/8 r2,21862,745,0,0.00684,True
+2026-12-25T03:28:42+00:00,extract facts,crops/wheat-seasonal-tropics/7 r2,21998,745,0,0.00716,True
+2026-12-25T03:28:45+00:00,check facts,crops/rice-mild/3 r2,15563,550,0,0.00442,True
+2026-12-25T03:28:46+00:00,check facts,crops/rice-dry/7 r2,12157,550,0,0.00376,True
+2026-12-25T03:28:47+00:00,check facts,crops/wheat-seasonal-tropics/8 r2,7767,550,0,0.00196,True
+2026-12-25T03:28:49+00:00,check facts,crops/rice-mild/7 r2,11985,550,0,0.00382,True
+2026-12-25T03:28:50+00:00,extract facts,crops/rice-highland/7 r2,25912,745,0,0.00891,True
+2026-12-25T03:28:50+00:00,extract facts,crops/rice-wet-tropics/7 r2,25020,745,0,0.00846,True
+2026-12-25T03:28:54+00:00,extract facts,crops/rice-highland/4 r2,38140,745,0,0.01377,True
+2026-12-25T03:28:54+00:00,check facts,crops/rice-dry/5 r2,19621,550,0,0.00551,True
+2026-12-25T03:28:57+00:00,check facts,crops/wheat-seasonal-tropics/7 r2,10648,550,0,0.00313,True
+2026-12-25T03:29:02+00:00,probe: rate,crops/rice-mild 0,6771,566,0,0.00224,True
+2026-12-25T03:29:04+00:00,check facts,crops/rice-highland/7 r2,10828,550,0,0.00314,True
+2026-12-25T03:29:08+00:00,check facts,crops/rice-wet-tropics/7 r2,11932,550,0,0.00361,True
+2026-12-25T03:29:08+00:00,probe: rate,crops/rice-dry 0,7144,566,0,0.00245,True
+2026-12-25T03:29:09+00:00,probe: rate,crops/rice-mild 60,3189,566,0,0.00105,True
+2026-12-25T03:29:09+00:00,probe: rate,crops/wheat-seasonal-tropics 0,6539,566,0,0.0022,True
+2026-12-25T03:29:11+00:00,probe: rate,crops/rice-dry 60,1663,566,0,0.00042,True
+2026-12-25T03:29:14+00:00,probe: rate,crops/wheat-seasonal-tropics 60,2559,566,0,0.00079,True
+2026-12-25T03:29:15+00:00,check facts,crops/rice-highland/4 r2,14284,550,0,0.00448,True
+2026-12-25T03:29:22+00:00,probe: rate,crops/rice-wet-tropics 0,7327,566,0,0.0025,True
+2026-12-25T03:29:24+00:00,probe: rate,crops/rice-highland 0,5255,566,0,0.00164,True
+2026-12-25T03:29:27+00:00,probe: rate,crops/rice-wet-tropics 60,2540,566,0,0.00079,True
+2026-12-25T03:29:52+00:00,write cards,crops/rice-seasonal-tropics,26052,0,0,0.01091,True
+2026-12-25T03:30:22+00:00,write cards,crops/rice-highland,20024,0,0,0.00813,True
+2026-12-25T03:30:24+00:00,write cards,crops/wheat-seasonal-tropics,24534,0,0,0.00995,True
+2026-12-25T03:30:33+00:00,write cards,crops/rice-mild,29384,0,0,0.01225,True
+2026-12-25T03:30:34+00:00,write cards,crops/rice-wet-tropics,25212,0,0,0.01017,True
+2026-12-25T03:30:35+00:00,write cards,crops/rice-dry,28873,0,0,0.01219,True
+2026-12-25T03:30:37+00:00,danger check,crops/rice-seasonal-tropics 0,29345,608,0,0.00919,True
+2026-12-25T03:31:04+00:00,danger check,crops/rice-highland 0,25636,608,0,0.00827,True
+2026-12-25T03:31:13+00:00,danger check,crops/wheat-seasonal-tropics 0,30857,608,0,0.00985,True
+2026-12-25T03:31:17+00:00,danger check,crops/rice-wet-tropics 0,25188,608,0,0.00812,True
+2026-12-25T03:31:18+00:00,danger check,crops/rice-seasonal-tropics 26,31407,608,0,0.00935,True
+2026-12-25T03:31:23+00:00,danger check,crops/rice-mild 0,33538,608,0,0.01046,True
+2026-12-25T03:31:27+00:00,danger check,crops/rice-dry 0,31057,608,0,0.00994,True
+2026-12-25T03:31:32+00:00,danger check,crops/rice-seasonal-tropics 52,6672,608,0,0.00228,True
+2026-12-25T03:31:40+00:00,crop cards: pick,crops/wheat-dry field trials,4077,523,0,0.00131,True
+2026-12-25T03:31:43+00:00,danger check,crops/rice-highland 26,33056,608,0,0.00955,True
+2026-12-25T03:31:55+00:00,extract facts,crops/wheat-dry/5 r2,10420,745,0,0.00322,True
+2026-12-25T03:31:55+00:00,extract facts,crops/wheat-dry/2 r2,8601,745,0,0.00278,True
+2026-12-25T03:31:57+00:00,danger check,crops/rice-highland 52,6585,608,0,0.00225,True
+2026-12-25T03:32:02+00:00,extract facts,crops/wheat-dry/1 r2,17736,745,0,0.00522,True
+2026-12-25T03:32:02+00:00,crop cards: pick,crops/wheat-mild field trials,3948,523,0,0.00112,True
+2026-12-25T03:32:04+00:00,check facts,crops/wheat-dry/2 r2,5092,550,0,0.0016,True
+2026-12-25T03:32:07+00:00,extract facts,crops/wheat-dry/3 r2,24703,745,0,0.00715,True
+2026-12-25T03:32:08+00:00,danger check,crops/rice-mild 26,28270,608,0,0.00901,True
+2026-12-25T03:32:09+00:00,check facts,crops/wheat-dry/5 r2,9145,550,0,0.00275,True
+2026-12-25T03:32:09+00:00,check facts,crops/wheat-dry/1 r2,6524,550,0,0.00177,True
+2026-12-25T03:32:11+00:00,danger check,crops/wheat-seasonal-tropics 26,33646,608,0,0.01119,True
+2026-12-25T03:32:12+00:00,extract facts,crops/wheat-dry/6 r2,23381,745,0,0.00713,True
+2026-12-25T03:32:14+00:00,danger check,crops/rice-wet-tropics 26,36192,608,0,0.01149,True
+2026-12-25T03:32:18+00:00,extract facts,crops/wheat-dry/4 r2,28076,745,0,0.00857,True
+2026-12-25T03:32:21+00:00,check facts,crops/wheat-dry/6 r2,8753,550,0,0.00236,True
+2026-12-25T03:32:22+00:00,check facts,crops/wheat-dry/3 r2,15101,550,0,0.00404,True
+2026-12-25T03:32:26+00:00,danger check,crops/rice-dry 26,34508,608,0,0.01126,True
+2026-12-25T03:32:27+00:00,check facts,crops/wheat-dry/4 r2,9881,550,0,0.00256,True
+2026-12-25T03:32:31+00:00,extract facts,crops/wheat-mild/4 r2,15582,745,0,0.0053,True
+2026-12-25T03:32:32+00:00,extract facts,crops/wheat-dry/7 r2,20459,745,0,0.00639,True
+2026-12-25T03:32:35+00:00,extract facts,crops/wheat-mild/2 r2,21682,745,0,0.00686,True
+2026-12-25T03:32:36+00:00,extract facts,crops/wheat-mild/1 r2,26211,745,0,0.00792,True
+2026-12-25T03:32:38+00:00,danger check,crops/rice-mild 52,21299,608,0,0.00641,True
+2026-12-25T03:32:38+00:00,extract facts,crops/wheat-dry/8 r2,21354,745,0,0.00658,True
+2026-12-25T03:32:39+00:00,extract facts,crops/wheat-mild/6 r2,27468,745,0,0.00828,True
+2026-12-25T03:32:39+00:00,danger check,crops/rice-wet-tropics 52,14931,608,0,0.00483,True
+2026-12-25T03:32:42+00:00,check facts,crops/wheat-dry/7 r2,9301,550,0,0.00253,True
+2026-12-25T03:32:44+00:00,extract facts,crops/wheat-mild/5 r2,29151,745,0,0.00907,True
+2026-12-25T03:32:45+00:00,check facts,crops/wheat-mild/6 r2,3479,550,0,0.00103,True
+2026-12-25T03:32:46+00:00,check facts,crops/wheat-mild/2 r2,13520,550,0,0.00347,True
+2026-12-25T03:32:46+00:00,check facts,crops/wheat-dry/8 r2,9160,550,0,0.00239,True
+2026-12-25T03:32:49+00:00,crop cards: pick,crops/maize-wet-tropics field trials,4570,523,0,0.00153,True
+2026-12-25T03:32:50+00:00,check facts,crops/wheat-mild/1 r2,15527,550,0,0.00413,True
+2026-12-25T03:32:50+00:00,extract facts,crops/wheat-mild/3 r2,30420,745,0,0.00982,True
+2026-12-25T03:32:54+00:00,danger check,crops/wheat-seasonal-tropics 52,20781,608,0,0.00738,True
+2026-12-25T03:32:56+00:00,check facts,crops/wheat-mild/4 r2,13222,550,0,0.00439,True
+2026-12-25T03:32:57+00:00,probe: rate,crops/wheat-dry 0,6562,566,0,0.00212,True
+2026-12-25T03:33:01+00:00,check facts,crops/wheat-mild/5 r2,12392,550,0,0.00363,True
+2026-12-25T03:33:02+00:00,check facts,crops/wheat-mild/3 r2,13314,550,0,0.00342,True
+2026-12-25T03:33:03+00:00,probe: rate,crops/wheat-dry 60,3447,566,0,0.00106,True
+2026-12-25T03:33:03+00:00,danger check,crops/rice-dry 52,24718,608,0,0.00769,True
+2026-12-25T03:33:04+00:00,extract facts,crops/wheat-cold/8 r2,20199,745,0,0.00601,True
+2026-12-25T03:33:04+00:00,crop cards: pick,crops/maize-seasonal-tropics field trials,4609,523,0,0.00157,True
+2026-12-25T03:33:09+00:00,extract facts,crops/wheat-mild/7 r2,19278,745,0,0.0058,True
+2026-12-25T03:33:12+00:00,crop cards: pick,crops/maize-dry field trials,3873,523,0,0.00125,True
+2026-12-25T03:33:12+00:00,extract facts,crops/maize-wet-tropics/3 r2,21670,745,0,0.00597,True
+2026-12-25T03:33:12+00:00,check facts,crops/wheat-cold/8 r2,8043,550,0,0.00221,True
+2026-12-25T03:33:14+00:00,extract facts,crops/maize-wet-tropics/5 r2,20929,745,0,0.00617,True
+2026-12-25T03:33:14+00:00,extract facts,crops/maize-wet-tropics/2 r2,15717,745,0,0.00501,True
+2026-12-25T03:33:14+00:00,extract facts,crops/wheat-cold/7 r2,22266,745,0,0.0073,True
+2026-12-25T03:33:15+00:00,check facts,crops/maize-wet-tropics/3 r2,2265,550,0,0.00058,True
+2026-12-25T03:33:17+00:00,extract facts,crops/maize-wet-tropics/4 r2,19857,745,0,0.00614,True
+2026-12-25T03:33:18+00:00,check facts,crops/wheat-mild/7 r2,9362,550,0,0.00249,True
+2026-12-25T03:33:20+00:00,extract facts,crops/maize-wet-tropics/1 r2,22997,745,0,0.007,True
+2026-12-25T03:33:21+00:00,extract facts,crops/maize-wet-tropics/6 r2,25279,745,0,0.00746,True
+2026-12-25T03:33:21+00:00,extract facts,crops/wheat-mild/8 r2,22595,745,0,0.0072,True
+2026-12-25T03:33:22+00:00,extract facts,crops/maize-seasonal-tropics/1 r2,18489,745,0,0.00508,True
+2026-12-25T03:33:22+00:00,extract facts,crops/maize-seasonal-tropics/2 r2,16965,745,0,0.00478,True
+2026-12-25T03:33:24+00:00,extract facts,crops/maize-seasonal-tropics/6 r2,22061,745,0,0.00605,True
+2026-12-25T03:33:24+00:00,check facts,crops/maize-wet-tropics/5 r2,9903,550,0,0.00266,True
+2026-12-25T03:33:24+00:00,check facts,crops/wheat-cold/7 r2,10388,550,0,0.00279,True
+2026-12-25T03:33:26+00:00,extract facts,crops/maize-dry/6 r2,15939,745,0,0.00427,True
+2026-12-25T03:33:27+00:00,check facts,crops/maize-seasonal-tropics/2 r2,5305,550,0,0.00132,True
+2026-12-25T03:33:27+00:00,check facts,crops/maize-wet-tropics/2 r2,8098,550,0,0.00247,True
+2026-12-25T03:33:28+00:00,extract facts,crops/maize-seasonal-tropics/4 r2,20813,745,0,0.00601,True
+2026-12-25T03:33:29+00:00,check facts,crops/maize-seasonal-tropics/1 r2,6787,550,0,0.00176,True
+2026-12-25T03:33:29+00:00,check facts,crops/maize-wet-tropics/1 r2,7819,550,0,0.00216,True
+2026-12-25T03:33:31+00:00,extract facts,crops/maize-dry/2 r2,11403,745,0,0.0037,True
+2026-12-25T03:33:31+00:00,check facts,crops/maize-wet-tropics/4 r2,10653,550,0,0.00307,True
+2026-12-25T03:33:31+00:00,check facts,crops/wheat-mild/8 r2,9369,550,0,0.00264,True
+2026-12-25T03:33:33+00:00,check facts,crops/maize-seasonal-tropics/6 r2,8481,550,0,0.00235,True
+2026-12-25T03:33:34+00:00,check facts,crops/maize-dry/6 r2,5714,550,0,0.00163,True
+2026-12-25T03:33:35+00:00,extract facts,crops/maize-seasonal-tropics/5 r2,22731,745,0,0.00703,True
+2026-12-25T03:33:36+00:00,check facts,crops/maize-wet-tropics/6 r2,7971,550,0,0.00275,True
+2026-12-25T03:33:36+00:00,check facts,crops/maize-seasonal-tropics/4 r2,8433,550,0,0.00223,True
+2026-12-25T03:33:36+00:00,probe: rate,crops/wheat-cold 0,6732,566,0,0.00222,True
+2026-12-25T03:33:36+00:00,extract facts,crops/maize-dry/4 r2,25000,745,0,0.00687,True
+2026-12-25T03:33:38+00:00,check facts,crops/maize-dry/2 r2,7317,550,0,0.00196,True
+2026-12-25T03:33:38+00:00,extract facts,crops/maize-dry/5 r2,21568,745,0,0.00647,True
+2026-12-25T03:33:39+00:00,extract facts,crops/maize-dry/3 r2,21294,745,0,0.00639,True
+2026-12-25T03:33:40+00:00,extract facts,crops/maize-seasonal-tropics/3 r2,26370,745,0,0.00821,True
+2026-12-25T03:33:43+00:00,probe: rate,crops/wheat-mild 0,6283,566,0,0.00211,True
+2026-12-25T03:33:43+00:00,check facts,crops/maize-seasonal-tropics/5 r2,11545,550,0,0.00286,True
+2026-12-25T03:33:44+00:00,check facts,crops/maize-dry/3 r2,7410,550,0,0.00186,True
+2026-12-25T03:33:45+00:00,check facts,crops/maize-dry/4 r2,9323,550,0,0.0025,True
+2026-12-25T03:33:49+00:00,extract facts,crops/maize-wet-tropics/8 r2,20324,745,0,0.00608,True
+2026-12-25T03:33:50+00:00,probe: rate,crops/wheat-mild 60,4128,566,0,0.00134,True
+2026-12-25T03:33:53+00:00,check facts,crops/maize-dry/5 r2,13543,550,0,0.00375,True
+2026-12-25T03:33:53+00:00,check facts,crops/maize-seasonal-tropics/3 r2,12868,550,0,0.00349,True
+2026-12-25T03:33:58+00:00,check facts,crops/maize-wet-tropics/8 r2,9279,550,0,0.00247,True
+2026-12-25T03:33:59+00:00,extract facts,crops/maize-seasonal-tropics/8 r2,21954,745,0,0.0069,True
+2026-12-25T03:34:01+00:00,extract facts,crops/maize-dry/8 r2,19602,745,0,0.00572,True
+2026-12-25T03:34:03+00:00,extract facts,crops/maize-dry/1 r2,31124,745,0,0.01016,True
+2026-12-25T03:34:03+00:00,extract facts,crops/maize-seasonal-tropics/7 r2,23792,745,0,0.00775,True
+2026-12-25T03:34:05+00:00,extract facts,crops/maize-dry/7 r2,22047,745,0,0.00688,True
+2026-12-25T03:34:08+00:00,check facts,crops/maize-seasonal-tropics/8 r2,9637,550,0,0.00252,True
+2026-12-25T03:34:12+00:00,extract facts,crops/maize-wet-tropics/7 r2,28794,745,0,0.01025,True
+2026-12-25T03:34:14+00:00,check facts,crops/maize-dry/8 r2,10856,550,0,0.00304,True
+2026-12-25T03:34:18+00:00,check facts,crops/maize-dry/1 r2,13386,550,0,0.0038,True
+2026-12-25T03:34:21+00:00,check facts,crops/maize-seasonal-tropics/7 r2,11626,550,0,0.0035,True
+2026-12-25T03:34:24+00:00,write cards,crops/wheat-dry,29632,0,0,0.012,True
+2026-12-25T03:34:25+00:00,check facts,crops/maize-wet-tropics/7 r2,10485,550,0,0.00303,True
+2026-12-25T03:34:29+00:00,check facts,crops/maize-dry/7 r2,14660,550,0,0.00464,True
+2026-12-25T03:34:32+00:00,write cards,crops/wheat-cold,20505,0,0,0.00808,True
+2026-12-25T03:34:35+00:00,probe: rate,crops/maize-seasonal-tropics 0,7304,566,0,0.00254,True
+2026-12-25T03:34:38+00:00,probe: rate,crops/maize-wet-tropics 0,6958,566,0,0.00234,True
+2026-12-25T03:34:42+00:00,probe: rate,crops/maize-seasonal-tropics 60,4021,566,0,0.00128,True
+2026-12-25T03:34:43+00:00,probe: rate,crops/maize-wet-tropics 60,2143,566,0,0.00063,True
+2026-12-25T03:34:44+00:00,probe: rate,crops/maize-dry 0,7858,566,0,0.00274,True
+2026-12-25T03:34:53+00:00,probe: rate,crops/maize-dry 60,4260,566,0,0.00144,True
+2026-12-25T03:35:02+00:00,write cards,crops/wheat-mild,26536,0,0,0.01044,True
+2026-12-25T03:35:04+00:00,danger check,crops/wheat-dry 0,25563,608,0,0.00822,True
+2026-12-25T03:35:33+00:00,danger check,crops/wheat-cold 0,28469,608,0,0.01018,True

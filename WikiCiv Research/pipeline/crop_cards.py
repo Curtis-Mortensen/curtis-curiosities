@@ -6,10 +6,11 @@
 #   python3 crop_cards.py rice-dry maize-cold  only these
 # Everything paid for is kept in the cache, so a stopped run goes on where it was.
 # Saves index/facts/crops/<name>.json and index/cards/crops/<name>.md.
-import sys
+import re, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import gather, probe, probe_card
+from crop_books import BOOKS
 from crop_shelves import CROPS, is_about
 from handbooks import fetch, page_of
 from haiku import ask
@@ -53,6 +54,11 @@ PARTS: {'; '.join(p for p, _ in PARTS)}
 {listing}""", probe.PICKS)["best"]
     return [works[n - 1] for n in dict.fromkeys(order) if 0 < n <= len(works)][:count]
 
+def crop_pages(crop, text):
+    """Some manuals cover ten crops. Keep only the stretches that name ours."""
+    name = crop.replace("-", "_")
+    return "\n".join(piece for piece in (text[i:i + 3000] for i in range(0, len(text), 3000)) if is_about(name, piece))
+
 def fill_shelf(card, shelf):
     """Put the chosen texts where probe.py looks for them."""
     folder = CACHE / "picks" / card["id"]
@@ -62,15 +68,37 @@ def fill_shelf(card, shelf):
         save(folder / "field trials.json", [{"title": w["title"], "link": w["link"], "source": "world map", "arm": "field trials", "text": cut(Path(w["text"]).read_text())} for w in choose(card, "field trials", works, 6)])
     if not (folder / "handbooks.json").exists():
         # A handbook gives the ordinary steps that a trial takes for granted.
-        books = [b for b in probe.books(card, lambda year: True) if is_about(card["crop"].replace("-", "_"), b["title"])] if card["topics"] else []
+        # The staples have manuals chosen by hand. For the other crops the script looks in our own lists.
+        books = [{"title": t, "fulltext": u, "source": "hand-picked"} for u, t in BOOKS.get(card["crop"], [])]
+        books = books or [b for b in probe.books(card, lambda year: True) if is_about(card["crop"].replace("-", "_"), b["title"])] if card["topics"] else []
         kept = [(b, fetch(b)) for b in choose(card, "handbooks", list({b["fulltext"]: b for b in books}.values()), 2)]
-        save(folder / "handbooks.json", [{"title": b["title"], "link": page_of(b["fulltext"]), "source": b["source"], "arm": "handbooks", "text": cut(t)} for b, t in kept if len(t) > 3000])
+        save(folder / "handbooks.json", [{"title": b["title"], "link": page_of(b["fulltext"]), "source": b["source"], "arm": "handbooks", "text": cut(crop_pages(card["crop"], t))} for b, t in kept if len(t) > 3000])
+
+# Many trials count in local land units. A reader far away needs them turned into hectares.
+UNITS = [
+    (r"kg/da\b|/da\b|decare", "1 decare (da) is 1,000 square metres, so 100 kg/da is 1 tonne per hectare."),
+    (r"\brai\b", "1 Thai rai is 1,600 square metres, so 160 kg per rai is 1 tonne per hectare."),
+    (r"\bdunum|\bdonum", "A dunum is 2,500 square metres in Iraq, but 1,000 in most neighbouring countries."),
+    (r"\blbs?\b|pounds?\b|\bacres?\b", "1 acre is 0.4 hectare, and 1 pound per acre is about 1.1 kg per hectare."),
+    (r"\bbushels?\b", "1 US bushel is about 35 litres: roughly 27 kg of wheat, 25 kg of shelled maize or 20 kg of rice in the husk."),
+    (r"\bquintals?\b|\bq/ha\b", "1 metric quintal is 100 kg."),
+    (r"\bt/ha\b|kg/ha\b", "1 tonne per hectare is 100 grams per square metre."),
+]
+
+def add_units(name):
+    """Put a short list of the units a card really uses above its sources. No model is needed for this."""
+    path = INDEX / "cards" / "crops" / f"{name}.md"
+    text = path.read_text()
+    used = [line for pattern, line in UNITS if re.search(pattern, text.split("## Sources")[0], re.I)]
+    if used and "## Units on this card" not in text:
+        path.write_text(text.replace("## Sources\n", "## Units on this card\n" + "\n".join(f"- {line}" for line in used) + "\n\n## Sources\n", 1))
 
 def make(name):
     card = plan(name)
     fill_shelf(card, load(CACHE / "crops" / "shelves.json")[name])
     probe.run(card)
     probe_card.write(card)
+    add_units(name)
 
 if __name__ == "__main__":
     (INDEX / "cards" / "crops").mkdir(exist_ok=True)
