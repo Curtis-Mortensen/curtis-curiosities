@@ -14,10 +14,10 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Do not grind aluminium or magnesium on the wheel you use for steel: the dust can clog the wheel or catch fire. Always wear eye protection at a grinder.
 
 ## Short answer
-- Carbon content classes steel: about 0.15% or less is ingot iron, 0.15 to 0.35% is machinery steel, 0.35 to 0.60% is crucible machinery steel, and 0.60% or more is tool steel [F85, F86, F92].
+- Carbon content classes straight carbon steel: about 0.15% or less is ingot iron, 0.15 to 0.35% is machinery steel, 0.35 to 0.60% is crucible machinery steel, and 0.60% or more is tool steel [F85, F86, F92].
 - Use a magnet first. A pull suggests an iron-based metal, but some nickel-based alloys also pull. No pull does not prove non-steel, because some stainless steels are nonmagnetic [F14, F52].
 - Low-carbon steel suits bolts, nuts, washers and simple shafts that need no hardening. High-carbon steel suits hammers, wrenches, pliers and springs [F46, F47].
-- Steel with about 0.90% carbon is the one mostly used for common machine-shop tools. It is most useful when hardened, at 0.90 to 1.20% carbon [F87, F93].
+- Steel with about 0.90% carbon is the one mostly used for common machine-shop tools. Steels with 0.90 to 1.20% carbon are most generally useful when hardened [F87, F93].
 
 ## Dangers
 - Looking at a spark stream with the bare eye is harmful. Wear colored glasses during spark testing [F66].
@@ -31,8 +31,8 @@ From a larger AI model's general knowledge, not from a quoted source.
 |---|---|---|
 | Magnet does not pull | Do not call it non-steel from the magnet alone. If you have a grinder, run a spark test. | F51, F52 |
 | File bites easily | Mild or cold-rolled low carbon. Use for bolts, nuts, washers and simple shafts that need no hardening. | F31, F46 |
-| File needs pressure | Medium carbon. SAE 1035 (0.30 to 0.50% carbon) is used for rod ends and light forgings. | F4, F32 |
-| File cuts in with difficulty | High carbon. Use for hammers, wrenches, pliers and springs. Quench carbon steel in water and alloy steel in oil when hardening. | F33, F47, F50 |
+| File needs pressure | Medium carbon (0.30 to 0.50% carbon). Certain rod ends and light forgings are made from SAE 1035. | F4, F32 |
+| File cuts in with difficulty | High carbon. Use for parts that must be heat-treated, such as hammers, wrenches, pliers and springs. Quench carbon steel in water and alloy steel in oil when hardening. | F33, F47, F50 |
 | Dull gray and light for its size | Likely magnesium. For fire, use sand or graphite, never water-based coolant. | F36, F37 |
 | Dark fracture surface on a casting | Gray cast iron. Machine it with carbide tools. | F30, F45 |
 
@@ -40,7 +40,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - **Look:** Hot-rolled steel has black mill scale. Cold-rolled steel has a bright, shiny surface [F34]. Austenitic stainless is white and non-magnetic. Ferritic stainless is bluish-white and magnetic [F35]. Wrought iron shows a fibrous structure with stringy slag streaks [F80].
 - **Weight:** Magnesium is light for its volume [F36]. Titanium is as strong as steel but only half as heavy [F38].
 - **Magnet:** Ferrous metals contain iron and are magnetic. Non-ferrous metals contain no iron and are not magnetic [F14].
-- **Spark:** Hold the piece against a revolving stone or grinding wheel [F1]. Ferrous metals throw sparks. Most nonferrous metals do not, except nickel-based alloys and titanium [F51]. Pure copper or aluminum gives little useful result [F108]. Stainless steel's spark stream may be 1/3 to 1/2 the length of carbon steel's, depending on chromium content [F54]. In this study's 8-inch bench grinder setup, limit each test to 10 seconds on a 24-grit aluminium oxide wheel [F103], keeping the material at 70 to 80 degrees [F105].
+- **Spark:** Hold the piece against a revolving stone or grinding wheel [F1]. Ferrous metals throw sparks. Most nonferrous metals do not, except nickel-based alloys and titanium [F51]. Pure copper or aluminum gives little useful result [F108]. Stainless steel's spark stream may be 1/3 to 1/2 the length of carbon steel's, depending on chromium content [F54]. In this study's 8-inch bench grinder setup, limit each test to 10 seconds [F103], keeping the material at a 70 to 80 degree angle to the wheel [F105].
 - **File:** See the fork table and the test below [F31, F32, F33].
 - **Acid drop:** A few drops of acid did not dissolve enough molybdenum for satisfactory tests with the indicators available in a 1930 study [F72, F160].
 
@@ -60,23 +60,23 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Heat and cutting hazards
 - **Stainless steel:** Use tools as large as possible and feeds high enough to dissipate heat and prevent work hardening [F44].
 - **Cast iron:** Use carbide tools, because its hard outer surface is abrasive [F45].
-- **Aluminum 6061-T6:** Its silicon makes it abrasive and hard to machine. Use lubrication and a heavy cut [F40].
-- **Zinc-coated sheet:** In this study's steels, coating masses were 45 g/m² per side for GA, 60 g/m² per side for GI and 90 g/m² per side for ZAM [F135]. Before laser lap welding coated sheet, clean it with alcohol to remove oil [F134].
+- **Aluminum 6061-T6:** Its silicon makes it abrasive and hard to machine. With proper lubrication and a heavy cut, a good surface finish can be obtained [F40].
+- **Zinc-coated sheet:** In this study's steels, coating masses were 45 g/m² per side for GA, 60 g/m² per side for GI and 90 g/m² per side for ZAM [F135]. In this study, sheet surfaces were cleaned with alcohol to remove oil before laser lap welding [F134].
 
 ## How often sorting tests are wrong
 - The magnet alone can mislead. Some stainless steels are nonmagnetic, and some nickel alloys are magnetic at room temperature [F52].
 - The file test is not considered accurate, though it is used widely. Treat it as a rough check only [F96].
 - In a spark test, one experienced operator correctly sorted 76 mixed steel tubes [F155].
-- Nine inexperienced operators, four runs each, made 41 sorting errors. About half mislabelled one steel as the other [F156].
-- Three of nine inexperienced operators sorted all 304 specimens with no errors, after learning from samples of both steels [F74].
+- Nine operators made 41 sorting errors. About half consisted of designating chromium-molybdenum steels as plain carbon steel or vice versa [F156].
+- Three of nine inexperienced operators tested all 304 specimens across four runs without a single error [F74].
 - A few drops of acid did not dissolve enough molybdenum for a satisfactory result [F160].
 
 ## Test it yourself
 **Goal:** Decide whether the piece is steel and whether it suits tools or springs. You need a magnet and a file.
 
-1. Hold the magnet against the piece. A pull suggests iron-based, but some nickel-based alloys also pull. No pull does not prove non-ferrous, since some stainless steels are nonmagnetic [F14, F52].
-2. Try to cut into a flat spot with the file, using pressure as needed [F31, F32, F33].
-4. If it is high carbon, it suits hammers, wrenches, pliers and springs [F47].
+1. Hold the magnet against the piece. A pull suggests iron-based, but some nickel-based alloys also pull at room temperature. No pull does not prove non-ferrous, since some stainless steels are nonmagnetic at room temperature [F14, F52].
+2. Try to mark the metal with a file. If the file bites easily, it is low carbon steel; if it needs pressure, medium carbon; if it cuts in with difficulty, high carbon [F31, F32, F33].
+4. If it is high carbon, it is used for parts that must be heat-treated, such as hammers, wrenches, pliers and types of springs [F47].
 
 **How often wrong:** The file test is not considered accurate, though widely used [F96]. Treat it as a rough check.
 

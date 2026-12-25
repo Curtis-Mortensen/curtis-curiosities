@@ -17,11 +17,11 @@
 - Most rice varieties survive complete submergence for only 3-4 days, depending on water depth, temperature and turbidity [F2]. Flash floods of about 50 cm or more can submerge a whole lowland rice field [F56].
 - Soybean: 2 days of flooding causes 18% yield loss at the late vegetative stage and up to 26% at early reproductive stage [F61]. Prolonged flooding at floral initiation or seed filling can cut yield by more than 40% [F11].
 - Wheat under waterlogging loses about 39-40% of yield [F58].
-- Barley under waterlogging loses 20-25%, and may exceed 50% depending on plant damage [F59].
+- Barley under waterlogging can lose an estimated 20-25% of yield, depending on plant damage, and may exceed 50% due to waterlogging [F59].
 - Maize: about 15% of South-East Asian maize areas face waterlogging, which may cost 25-30% of yield annually [F60].
 - Surface soil salinity above 4 dS/m in the seeding area may inhibit or delay germination [F21].
 - Sugar cane is sensitive, with a yield-loss threshold of 1.8 dS/m at 25°C [F28].
-- Salinity problems are very frequently associated with a water table 1-2 m below the surface [F19].
+- Salinity problems are very frequently associated with a water table within 1-2 m of the ground surface [F19].
 - Waterlogging rapidly cuts oxygen to roots, forcing a switch to less efficient fermentation that gives only short-term energy [F80].
 
 ## What to do
@@ -48,7 +48,7 @@
 | Barley | 8.0 (ECw 5.3) | 50% yield at 18 (saturated extract EC); Pakistan study: threshold 7.0, 50% at 15.7 | F14, F45, F27 |
 | Cotton | 7.7 (ECw 5.1) | Yield starts falling above 9, approaches zero at 27 | F15, F7 |
 | Sugarbeet | 7.0 (ECw 4.7) | 50% at 15, lost at 24; early growth ECe should not exceed 3 | F16, F8 |
-| Rice | Yield reduction threshold 3; 90% loss at 10 | 50% yield at 3.6 (saturated extract EC); much more sensitive at emergence, where 18 dS/m is not a safe seedbed level | F3, F46 |
+| Rice | Yield reduction threshold 3; 90% loss at 10 | 50% yield at 3.6; 50% emergence loss only at 18, which is not a safe seedbed level; sensitive at early seedling | F3, F46 |
 | Potato | Threshold 2-3; 100% loss at 10 | | F9 |
 | Tomato | Threshold about 2.5 | | F10 |
 | Alfalfa | 2.0 (ECw 1.3) | | F17 |
@@ -67,10 +67,10 @@
 | Wheat | 39-40% | F58 |
 | Barley | 20-25%, may exceed 50% | F59 |
 | Maize | 25-30% annually, where about 15% of South-East Asian areas are waterlogged | F60 |
-| Soybean | 18% after 2 days; up to 26% at early reproductive stage | F61 |
+| Soybean | 18% after 2 days of flooding at late vegetative stage; may exceed 26% at early reproductive stage | F61 |
 | All crops, average | About one-third | F79 |
 
-**Halophyte yields:** The most productive reached 8-17 t dry matter/ha in pilot operations with highly saline water [F38]. Salicornia appears promising as an oilseed crop, but this is not a proven yield result [F37].
+**Halophyte yields:** The most productive reached 8-17 t dry matter/ha in pilot operations with relatively saline water [F38]. Salicornia appears promising as an oilseed crop, but this is not a proven yield result [F37].
 
 ## Still unknown
 

@@ -16,7 +16,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Fall oats: sow 2 to 3 bushels per acre, at least 3 inches deep, between 15 September and 15 November, depending on locality [F42, F45, F43].
 - Wheat (Faisalabad trial): sow 10 to 25 November at 125 kg/ha. The best yield was 4717 kg/ha, from 10 November sowing [F58, F67].
 - Barley (Arizona trial): seed 20, 40 or 80 lb per acre for one, two or seven irrigations [F82]. Ethiopian highland trials used 100 kg/ha [F107].
-- Barley on limed acidic soils: the grand mean across trial environments was 2.79 t/ha [F114].
+- Barley, Ethiopian highland trials on acidic soils: the grand mean across all environments, limed and unlimed, was 2.79 t/ha; limed environments exceeded it [F114].
 
 ## Dangers
 - Rust: cooler nights below 15°C, heavy dew and intermittent rain let yellow and stem rust infect and damage wheat [F20].
@@ -31,22 +31,22 @@ From a larger AI model's general knowledge, not from a quoted source.
 | If you see or measure this | Do this | Facts |
 |---|---|---|
 | Fall oats, extreme US South | Sow as late as November | Farther north, September and October are best [F44] |
-| Sandy soil with no legume green manure before, or clay soil | Sandy: top-dress about 25 lb N/acre in spring. Clay: 18 to 20 lb N/acre | [F53, F54] |
+| Sandy soil with no legume green manure before (or light preceding crop); clay soil in that case | Sandy: top-dress about 25 lb N/acre in spring. Clay: reduce to 18 to 20 lb N/acre | [F53, F54] |
 | Sowing delayed to 10 or 25 December (Faisalabad trial) | Seed rate of 150 to 175 kg/ha could be used for higher yield | The 25 December trial sowing at 100 kg/ha gave the lowest yield [F59, F68] |
 | Cool nights below 15°C, heavy dew, intermittent rain | Plant a rust-resistant variety | Resistance is generally effective for about five years [F19, F20] |
 | Acidic soil in the Ethiopian highland trials | Apply calculated lime about 1 month before planting | Unlimed soils gave much lower yields; 70% of the calculated rate was tested as a cheaper option [F104, F105, F114] |
-| Two or seven irrigations, Arizona | Compare candidates for lodging | Use the seven-irrigation regime to screen for lodging, not to expect yield [F81, F92] |
+| Two or seven irrigations, Arizona 2003 trial | Compare candidates for lodging | Excessive lodging in these regimes is good for screening, not a recommended production practice [F81, F92] |
 
 ## When to sow, how deep and how much seed
 - Oats (US South, 1920 bulletin): sow 15 September to 15 November, depending on locality [F43]. Farther north, September and October are best [F44].
 - Wheat, Faisalabad: sow 10 to 25 November [F56]. Use 125 kg/ha [F57]. Sowing on 10 November reached anthesis in about 107 days and maturity in about 145 days [F69].
-- Barley, Arizona: sow in late November; that trial was planted 25 November 2002 and irrigated on 26 November to germinate the seed [F72, F73].
+- Barley, Arizona: the 2002-2003 trial was planted 25 November 2002 and irrigated on 26 November to germinate the seed [F72, F73].
 - Barley, southern Ethiopian highlands: sow at the start of the rains, in early August [F106].
-- Seed rates: oats 2 to 3 bushels per acre [F42]. Certified seed multiplication of heat- and drought-tolerant wheat: 50 to 75 kg/ha [F8]. Spring wheat under no-tillage, 300 kg/hm² with a mechanical seeder [F96].
+- Seed rates: oats 2 to 3 bushels per acre [F42]. Certified seed multiplication of heat- and drought-tolerant wheat: 50 to 75 kg/ha [F8]. In one black-soil trial, spring wheat under no-tillage was mechanically sown at 300 kg/hm2 [F96].
 - Oat depth: drill at least 3 inches deep, keeping furrows as open as possible [F45].
 - Seedbed: 2 to 3 inches of loose, mellow surface soil over firm subsoil [F47]. If you plough, go 5 to 6 inches deep at least a month before sowing [F48].
 - After drilling oats, do not use drag chains and do not harrow [F46].
-- Hand drill: rows 22 cm apart [F61].
+- Hand drill, Faisalabad trial: rows 22 cm apart [F61].
 - Large seeds: cover to twice their width. Fine seeds: press in only. This is a nursery and seedbed technique [F1].
 
 ## Choosing a variety and checking it on a small trial plot
@@ -63,15 +63,15 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Sesbania rostrata: grow for 45 days, then dig in as green manure. Tested in lowland rice [F5].
 - Gliricidia: plant 2 m apart on rice field dikes 50 to 75 cm wide and 40 to 50 cm high [F4].
 - Straw return: 0, 1,500 or 3,000 kg/hm² for no, half or full return, in a no-tillage spring wheat trial [F93]. Chop to 5 to 10 cm and spread evenly over the surface [F94]. Return only after harvest [F95]. That trial also applied the same mineral fertiliser to all straw treatments [F97].
-- Mulch covering at least 30% of the soil surface comes before expected yield gains under conservation agriculture. Expect small or slightly negative yield effects in the first two or three years [F15, F18].
+- Mulch covering at least 30% of the soil surface comes before expected yield gains under conservation agriculture. In the first two or three years after switching from conventional tillage, yield may be small or slightly negative, then rise as soil quality improves [F15, F18].
 - Ploughing: reduced tillage means ploughing every 2 to 5 years, or only on the beds [F17]. Zero tillage works only where there is no acute compaction, crusting or erosion [F16].
-- Black soils: till 25 to 30 cm deep immediately after the previous crop is harvested [F6].
+- Black soils: till up to 25 to 30 cm deep immediately after the previous crop is harvested [F6].
 - Humus helps sandy soil hold more water but makes clay drain more quickly [F25].
-- The sandy-soil spring top-dress of about 25 lb N/acre applies only if no legume green manure came before [F53].
+- On sandy soils, about 25 lb N/acre is recommended as a spring top-dress for oats if a green-manure crop did not immediately precede them or the preceding crop was light [F53].
 
 ## Yields to expect with poor and good care, and the labour needed
 - National averages for context: Ethiopia's barley is about 1.9 to 2.2 t/ha [F115]. Sudan's wheat averages 2 t/ha, where temperatures often exceed 41°C, with crop failure in some cases [F11].
-- Good care (Faisalabad best treatment): 4717 kg/ha, from 10 November sowing at 125 kg seed/ha, two seasons combined [F67]. The trial applied 60 kg/ha N, 85 kg/ha P and 60 kg/ha K at sowing [F65].
+- Best Faisalabad treatment (10 November sowing, 125 kg seed/ha): 4717 kg/ha, recorded in both seasons [F67]. The trial applied 60 kg/ha N, 85 kg/ha P and 60 kg/ha K at sowing, plus a second 60 kg/ha N dose with the first irrigation [F65].
 - Lowest Faisalabad yield: 1375 kg/ha, from 25 December sowing at 100 kg/ha [F68].
 - Barley on limed acidic soils: grand mean 2.79 t/ha across ten genotypes at two highland sites, 2021 and 2022. Unlimed soils gave much lower yields [F114].
 - Spring wheat yield can be estimated from spike number per area, grains per spike and 1,000-grain weight [F103].
@@ -90,7 +90,7 @@ Tools: marked plots (about 5 ft × 16 ft), stakes and string, a hand drill, a sc
 
 1. Divide the field into three replicate blocks [F110].
 2. In each block, place the candidate and the check at random [F110, F74].
-3. Sow with a hand drill at rows 22 cm apart [F61]. Use the seed rate for your irrigation count [F82].
+3. Sow with a hand drill at rows 22 cm apart [F61]. In the Arizona trial, seeding rate was 20, 40 or 80 lbs/acre for one, two or seven irrigations [F82].
 4. At maturity, harvest only the middle rows of each plot and leave the border rows [F109].
 5. Thresh and clean the grain. Barley: run through a head thresher twice. Wheat: run through a seed cleaner once [F76].
 6. Fill the one-pint container with cleaned grain and weigh it. Record test weight in lbs/bu [F77].

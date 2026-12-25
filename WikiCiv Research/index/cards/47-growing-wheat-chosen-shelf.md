@@ -14,7 +14,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Short answer
 - Wheat: sow by 1 October in Tennessee practice so roots set before winter [F1]. Use 1½ to 2 bushels per acre on average [F68], or about 2 bushels per acre with a grain drill [F54].
 - Rye: sow 1½ to 2 bushels per acre, the same as wheat [F71].
-- Expect about 13 bushels per acre in one farmer's poorer-care record, and 25 to 35 are not uncommon on properly cultivated land [F11, F12]. A normal organically grown wheat yield under average conditions is at least 40 bushels per acre [F61].
+- Expect about 13 bushels per acre as one Tennessee farmer's average, with his best at 18 [F12]; 25 to 35 are not uncommon on properly cultivated land [F11]. A normal yield of organically grown wheat under average conditions is at least 40 bushels per acre [F61].
 - One person with a hand-cranked broadcaster can sow about 4 acres in a day [F55].
 
 ## Dangers
@@ -44,7 +44,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Oats with field peas: delay oats about a week after the peas [F44]. In the North Atlantic and North Central States, sow oats and peas April 20 to May 10 for green fodder cut July 1 to 25 [F45].
 - Wheat depth: 1 to 3 inches gave the best results in most trials [F42].
 - Rye depth: 1½ to 2½ inches [F70].
-- Wheat seed: about 7/8 bushel per acre of white wheat on prepared clover sod, more for larger grains [F2]. This conflicts with the 1½ to 2 bushel average [F68]; check your grain size.
+- Wheat seed: about 7/8 bushel per acre of white wheat, or other same-sized grains, on prepared clover sod; sow more if grains are larger [F2]. Generally the amount depends on grain size and sowing time, with 1½ to 2 bushels an average planting [F68].
 
 ## Choosing a variety and checking it on a small trial plot
 - Start on a small garden plot. Each year, sow only the best heads and keep selecting from them [F5].
@@ -56,7 +56,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - On clover land, turn the sod 10 to 11 inches deep in deep soil, or to the clay in light soil [F4].
 - Two years of clover turned under gives a last crop equal to a good coat of stable manure [F9].
 - Before plowing clover land, apply about 50 bushels of lime per acre [F6].
-- Plow the ground 10 inches deep if the surface is not rough, then harrow fine before sowing [F10].
+- One farmer's practice: turn the ground 10 inches deep if the surface is not rough, then harrow fine with a 40-tooth steel harrow before sowing [F10].
 - Top-dress with well-rotted, pulverized stable manure mixed with slaked ashes [F8].
 - If the land was never manured, drill in 60 to 100 bushels of Peruvian guano per acre with the wheat [F7].
 - For a strictly organic program, apply 2 tons per acre of finely ground rock phosphate every four years [F64].
@@ -64,19 +64,19 @@ From a larger AI model's general knowledge, not from a quoted source.
 - After soybeans or another legume, disk lightly several times and avoid turning up the old bean roots [F59].
 
 ## Yields to expect with poor and good care, and the labour needed
-- Poor care: average 13 bushels per acre, best 18, in one Tennessee farmer's record [F12].
+- One farmer's record in this county: average 13 bushels per acre, best 18 [F12].
 - Properly cultivated land: 25 to 35 bushels per acre of wheat is not uncommon [F11].
 - Dry-farm wheat at Indian Head, Saskatchewan, over 19 years: 32.4 bushels after fallow, 20.5 after stubble [F23].
 - Organic wheat: a normal yield under average conditions is at least 40 bushels per acre [F61]. At that yield, one bushel of harvested wheat comes from a plot about 10 feet wide by 109 feet long [F60].
-- Barley: winter barley yielded 48 bushels per acre, spring barley 26, in Maryland trials [F48].
+- Barley: winter barley yielded 48 bushels and spring barley 26, in Maryland Station trials [F48].
 - Rye: US average 14 bushels per acre. 20 to 25 is fair, 30 to 35 good [F75, F76].
 - Bread: one bushel of wheat makes about fifty 1-pound loaves [F62].
-- Household plan: about 1 peck of oats and 1 peck of triticale, rye or barley per year [F63].
+- Rough planning figure, at most: 1 peck of oats and 1 peck of triticale, rye or barley per year; actual needs vary by family [F63].
 - Labour: one farmer estimated harvest cost at 75 cents per bushel gathered [F13].
 
 ## Spotting and limiting smut, rust, ergot and weeds
-- Loose smut (wheat): black spore masses replace the spike at flowering [F51]. Soak the seed, then treat it in water at 133°F for 5 minutes, dry, and sow; this needs about half more seed per acre [F41].
-- Common bunt (wheat): look for shorter tillers, greener heads with spread glumes, and green to dull brown balls in place of kernels, especially after rain or heavy dew [F34]. Crush a ball; a pungent, fishy odor may be detected [F35]. Cool soil at 5 to 15°C favors it [F25]. Use a registered seed-treatment fungicide on susceptible varieties [F30].
+- Loose smut (wheat): black spore masses replace the spike at flowering [F51]. Soak the seed grain 4 hours in cold water, let it stand 4 more hours in wet sacks, then immerse 5 minutes in water at 133°F; dry and sow. This treatment injures germination, so about one-half more seed per acre is required [F41].
+- Common bunt (wheat): look for shorter tillers, greener heads with spread glumes, and green to dull brown balls in place of kernels, especially after rain or heavy dew [F34]. Crush a ball; a pungent, fishy odor may be detected [F35]. Cool soil at 5 to 15°C favors infection [F25]. Growing a resistant variety is best; if a susceptible variety must be grown, apply a registered seed-treatment fungicide [F30].
 - Dwarf bunt (winter wheat only): affected plants often reach less than half the healthy height [F32, F26]. Confirm by laboratory check [F36].
 - Covered smut (barley): compact, hard smutted heads with chaff remains and deformed awns [F37].
 - Oat smut: smutted panicles are narrower and more erect, sometimes on shorter plants [F38]. Hot-water treatment at 127°F is recommended [F78].
@@ -90,7 +90,7 @@ Test 1 settles how much seed to broadcast by hand.
 Tools: seed, a 1-inch square frame made of card or wire, a hand-cranked broadcaster, a cultipacker or rake, a flat plot.
 1. Set the broadcaster to put on too little seed rather than too much [F57].
 2. Walk at a steady pace and crank at a steady speed across the plot [F56].
-3. Place the square on the ground at several spots and count the seeds inside it. Target about one seed per square inch [F56].
+3. Walk straight across the field as you crank; if the seed falling on the ground seems to be about one seed per square inch, that is about right [F56].
 4. If the count is low, go over the ground a second time [F57].
 5. Cover most of the seed lightly with a cultipacker or rake [F58].
 

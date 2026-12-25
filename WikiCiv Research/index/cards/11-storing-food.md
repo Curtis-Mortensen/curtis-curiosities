@@ -10,7 +10,7 @@
 - Test dryness by shaking a grain sample with dry salt in a clean, dry glass jar for several minutes. A clear jar means the grain is dry enough; salt sticking to the sides means it is too moist. [F26, F27]
 - Keep store air below 65 percent relative humidity. Above that, mould and storage insects can develop. [F28]
 - Close all holes in the store and use containers with no large or small openings. [F24, F40]
-- Cure pumpkins and squash 10 days at 80 to 85°F, then store them dry at 55 to 60°F. [F11, F12]
+- For long-term storage, cure pumpkins and squash 10 days at 80 to 85°F (or near a furnace if these temperatures are impractical), then store them dry at 55 to 60°F. [F11, F12]
 
 ## Dangers
 
@@ -34,7 +34,6 @@
 | Paddy, storage over 6 months | Below 12% moisture | [F33] |
 | Newly harvested paddy | Dry within 24 hours; hold at 18% or less for up to 2 weeks if drying capacity is limited | [F35] |
 | Rice varieties | Critical moisture 11 to 16%, varying by variety | [F36] |
-| Millet grain | Up to 4 to 5 years in simple traditional granaries when dried and harvested in dry weather | [F46] |
 
 - For stored millet, storage life falls as temperature and relative humidity rise, so lowering either, or moisture content, preserves quality. [F49]
 - Mould grows fastest at about 21 to 32°C and 65 to 90% relative humidity. [F30]
@@ -77,26 +76,26 @@ Typical storage life under good temperature and humidity control:
 | Crop | Expected storage | Fact |
 |---|---|---|
 | Parsnips and carrots | All winter | [F15] |
-| Late potatoes | 6 to 8 months | [F15] |
-| Onions | 6 to 10 months | [F15] |
-| Cabbage | 3 months | [F15] |
+| Late potatoes | 6 to 8 months under good temperature and humidity control (exact life is hard to predict) | [F15] |
+| Onions | 6 to 10 months under good temperature and humidity control (exact life is hard to predict) | [F15] |
+| Cabbage | 3 months under good temperature and humidity control (exact life is hard to predict) | [F15] |
 
 Squash:
 
 | Squash | Condition | Fact |
 |---|---|---|
-| Pumpkins and squash (curing) | 10 days at 80 to 85°F; if impractical, cure near a furnace | [F11] |
+| Pumpkins and squash, except acorn squash (curing, for long-term storage) | 10 days at 80 to 85°F; if impractical, cure near a furnace | [F11] |
 | Cured pumpkins and squash | Dry at 55 to 60°F; chilling damage risk at 50°F or below | [F12] |
 | Acorn squash (not cured) | Dry at 45 to 50°F; keeps 35 to 40 days | [F13] |
 
-- Bury an upright barrel, drainage tile or galvanised garbage can with 4 inches of its top above ground, on a well-drained site, with a covered lid, to keep potatoes, beets, carrots, turnips and apples through winter. [F14]
+- Bury an upright barrel, drainage tile or galvanised garbage can with 4 inches of its top above ground, on a well-drained site with a diverting ditch and a covered lid, to keep potatoes, beets, carrots, turnips and apples through winter. [F14]
 
 Drying:
 
 - Dry food in a dehydrator or oven at about 135 to 140°F. [F1]
 - Before judging dryness, remove a handful and let it cool; warm food seems softer than it will be cooled. [F2]
 - Dried vegetables should be hard and brittle; dried fruits should be leathery and pliable. [F3]
-- Kill insects in sun-dried food by heating it at 150°F for 30 minutes in the oven, or keep packaged dried food in a home freezer for 48 hours. [F4, F5]
+- Kill insects in sun-dried food by heating it at 150°F for 30 minutes in the oven, or, once the dried food is thoroughly cooled, package it and keep it in a home freezer for 48 hours. [F4, F5]
 - Pack dried food as tightly as possible, without crushing, into clean, dry, insect-proof containers such as glass jars or heavy plastic bags. [F6]
 
 Fish:
@@ -114,7 +113,7 @@ Fermenting:
 
 - Ogi: soak whole grain in water at room temperature for two or three days, wash, crush and sieve it, then ferment the endosperm chunks for several hours. [F57]
 - Injera (tef or finger millet): ferment the flour about 48 hours, then add a fresh batch of gelatinised flour to hasten secondary fermentation. [F58]
-- In Botswana and Sudan, soak millet flour to sour and ferment it for at least 18 hours before cooking into a porridge. [F59]
+- In Botswana and Sudan, sour and ferment the flour for at least 18 hours before cooking into a porridge. [F59]
 
 ## Still unknown
 

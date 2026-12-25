@@ -7,9 +7,9 @@
 ## Short answer
 
 - The facts give no minimum herd size for safe start-up. A full N'Dama nucleus held about 400 breeding females and 5 or 6 bulls, a scale reference, not a minimum [F1].
-- A normal male-female ratio is about 4–10% bulls in Malawi Zebu herds, but bulls can still become inefficient at that ratio [F45].
-- Estimate effective size with Ne = 4MF/(M+F), where M is males and F is females. Example: 2 bulls and 20 females give 4×2×20/22 ≈ 7.3 [F44].
-- In simulated closed schemes with 6, 10 or 20 animals born per generation, steady-state average coancestry was .192, .116 and .058. This applied when only generation-zero sires were used for later dams, with a semen bank [F65, F66].
+- A normal male-female ratio is about 4–10% bulls in Malawi Zebu herds. When most cows in the herd are on heat at the same time, bulls become inefficient even at that ratio [F45].
+- For domestic livestock populations that do not mate randomly and have many more breeding females than males, estimate effective size with Ne = 4MF/(M+F), where M is males and F is females. Example: 2 bulls and 20 females give 4×2×20/22 ≈ 7.3 [F44].
+- In a simulated Smith (1977)-style closed scheme with a semen bank, where only generation-zero sires were used for later dams, steady-state average coancestry was .192, .116 and .058 for 6, 10 and 20 animals born per generation [F65, F66].
 - With pedigree known, mate the least related animals to keep offspring inbreeding low [F69].
 
 ## Dangers
@@ -24,25 +24,25 @@
 
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Cows coming into heat unserved, or no/insufficient bulls | Add bulls; 4–10% is described as normal in Malawi Zebu, but bulls can still be inefficient at that ratio | F45, F51 |
-| A cow returns to heat | Within 21 days of first joining, send her back to the same bull so the sire is known. After 21 days, assign a bull at random | F6 |
+| Cows coming into heat unserved, or no/insufficient bulls | Add bulls; 4–10% bulls is described as normal in Malawi Zebu, but bulls become inefficient when most cows are on heat at the same time | F45, F51 |
+| A cow returns to heat | In the N'Dama program, within 21 days of first joining, send her back to the same bull so the sire is known. After 21 days, assign a bull at random | F6 |
 | A bull has no recorded pedigree | Do not use him as a semen donor | F36 |
 | Pedigrees are shallower than three generations or incomplete | Do not treat pedigree-based estimates as complete. Record pedigrees of stillborn and early-death animals | F13, F38, F92 |
-| The same sires keep siring | Replace each sire with its best-performing son. Do not let any dam have more than one son used as a sire | F5 |
+| The same sires keep siring | In the N'Dama program, to increase effective population size, replace each sire with its best-performing son. Do not let any dam have more than one son used as a sire | F5 |
 | Offspring show smaller size, weaker vigor or poorer fertility | Treat as possible inbreeding depression. Functional traits fell 3% to 5% per 10% rise in inbreeding coefficient across cited studies | F47, F88 |
-| A bull or female is coming from outside | Quarantine for at least 60 days, preferably 5 km from resident bulls, then test for listed diseases; for exotic or crossbred bulls, check karyotype | F24, F25, F41, F42 |
+| A new bull is coming from outside (NGEC or semen station) | Quarantine for at least 60 days, preferably 5 km from resident bulls, then test for listed diseases; for exotic or crossbred bulls, check karyotype | F24, F25, F41, F42 |
 
 ## Smallest useful numbers of males and females
 
 - Bulls are typically used for about three years, depending on genetic merit, then sold to multiplier herds [F8].
-- Mate females at around 4.5 years (54 months). First calving is around 5.25 years (63 months) [F2].
+- In the N'Dama breeding program, females are mated at around 4.5 years (54 months) and first calve at around 5.25 years (63 months) [F2].
 - Malawi Zebu heifers under traditional management tend to calve first at about three years [F49].
 - For Malawi Zebu in central Malawi, breed cows between July and December. Fertility peaks September to November [F50].
 - For a proposed Malawi Zebu nucleus scheme, select at least 20 heifers per year [F53].
 
 ## What inbreeding costs and how to see it
 
-- Under random mating with equal sexes, inbreeding rises by 1/(2N+1) per generation, where N is the number of animals. For N = 20 that is 1/41, about 0.024 per generation. This does not directly apply to herds that mate non-randomly [F46].
+- Under random mating with equal sexes and discrete generations, inbreeding rises by 1/(2N+1) per generation, where N is the number of animals. For N = 20 that is 1/41, about 0.024 per generation. This does not directly apply to herds that mate non-randomly [F46].
 - A pedigree-based benchmark of 6.25% was used in pedigree beef cattle breeding. In Kumamoto Japanese Brown cattle, the average of 7.1% was above it [F86].
 - A falling effective population size is a sign of rising inbreeding risk. Kumamoto fell to 25.5 [F87].
 - Monitor the inbreeding coefficient over time where pedigree records exist [F3].
@@ -68,11 +68,11 @@
 
 ## Bringing in new animals safely
 
-- Quarantine new bulls for at least 60 days, preferably 5 km from resident bulls, with separate staff and equipment [F24, F25].
+- Quarantine new bulls for at least 60 days at a national genetic evaluation centre or semen station, preferably 5 km from resident bulls, with separate staff and equipment [F24, F25].
 - During quarantine, have an accredited laboratory test for tuberculosis, leptospirosis, brucellosis, trichomoniasis, IBDV, BVDV and other listed diseases [F41].
 - For exotic and crossbred bulls under genetic examination, require a normal karyotype certificate [F42].
 - Choose sires free of negative recessive traits [F23].
-- For sires, prefer genetic evaluations with reliability of 70% or more [F15].
+- For contract or selected sires recruited to a genetic production centre, prefer genetic evaluations (genomic or progeny tested) with reliability of 70% or more [F15].
 - Before admitting immigrant females, assess genetic merit, relatedness and replacement capacity together [F80]. Additional female migration can reduce the mean if immigrants have lower merit [F79].
 
 ## Test it yourself
@@ -81,10 +81,10 @@
 
 Tools: paper, pencil, and your herd records.
 
-1. Count the breeding males (M) actually used for service this season [F44].
+1. Count the males (M) in the population [F44].
 2. Count the breeding females (F) in the same group [F44].
 3. Calculate Ne = 4 × M × F ÷ (M + F). Example: 2 males and 20 females give 4×2×20 ÷ 22 ≈ 7.3 [F44].
-4. Compare the result with the 6, 10 and 20 animal schemes. Those schemes reached coancestry of .192, .116 and .058 in simulation, under a sire-restricted semen-bank design [F65, F66].
+4. Compare the result with the 6, 10 and 20 animal schemes. Those schemes reached steady-state average coancestry of .192, .116 and .058 in simulation, for a Smith (1977)-style semen-bank scheme where generation-zero sires were used on all later dams [F65, F66].
 - How often wrong: no error rate is given. The formula is stated for populations that do not mate randomly and have many more females than males, and the random-mating rate does not directly apply to non-random herds [F44, F46].
 
 **Test 2: Pedigree depth check**
@@ -105,7 +105,7 @@ Tools: paper, pencil, and your herd records.
 ## Still unknown
 
 - The minimum herd size to start safely [F1].
-- An acceptable inbreeding threshold for your herd. The 6.25% benchmark is for pedigree beef cattle, and no acceptable homozygosity threshold was set [F83, F86].
+- An acceptable inbreeding threshold for your herd. The 6.25% individual-level benchmark is commonly used in pedigree beef cattle breeding [F86]; no acceptable homozygosity threshold was established for Guilan sheep [F83].
 - How accurate the Ne estimate is in your herd. No accuracy figure is given [F44].
 - Whether controlled mating or optimum-contribution approaches work in small herds. They were not tested [F77].
 

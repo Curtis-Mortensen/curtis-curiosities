@@ -19,13 +19,13 @@
 - A 4 km grid may miss fine-scale soil and management variability, which limits field-scale checks. [F18, F73]
 - Regional empirical or statistical models are scale-dependent and cannot reliably predict sub-regional responses. [F43]
 - Models did not simulate days to maturity well for late planting grown under high temperatures. [F63]
-- Combine yield errors can be large for minor crops: spring linseed 52.2%, spring oats 74.4%, spring wheat 56.4%. [F69]
+- On one farm, combine yield errors were large for spring linseed (52.2%), spring oats (74.4%) and spring wheat (56.4%), crops outside the main rotation, possibly due to less rigorous yield-monitor calibration. [F69]
 
 ## What to do
 
 1. Confirm the mismatch against observed yield. Then check inputs first, working through the calculation order. [F1, F2]
 2. Run the canopy, transpiration and biomass checks before the final HIo check. [F3]
-4. Calculate Brel = Bstress ÷ Bref, the fertility-stressed maximum biomass divided by the stress-free reference biomass. Both values should come from well-watered fields. [F6, F5]
+4. Calculate Brel = Bstress ÷ Bref, the fertility-stressed maximum biomass divided by the stress-free reference biomass. Both values should come from well-watered fields free of other stresses such as weeds, pests, diseases and salinity. [F6, F5]
 5. Sample biomass in areas of at least 1 m² that represent field conditions. [F8]
 6. Oven-dry samples for 48 hours at 65°C. [F7]
 7. Add biomass lost to wind or removed by animals when determining B. [F9]
@@ -46,9 +46,9 @@
 |---|---|---|---|
 | Wheat, Rhamna, Morocco (rainfed), calibration 2013–2019 | RMSE; NSE; d | 0.13; 0.95; 0.98 (units not stated) | F19 |
 | Wheat, Rhamna, Morocco | Grain yield, measured vs simulated | 1.66 vs 1.44 t/ha (2013–14); 0.26 vs 0.27 t/ha (2014–15) | F24 |
-| Spring wheat, Inner Mongolia, 10 sites, validation 2011–2014 | Yield NRMSE; D index | 0.92–6.4%; 0.85–0.95 | F38 |
+| Spring wheat, Inner Mongolia, 10 sites | Yield NRMSE; D index | 0.92–6.4%; 0.85–0.95 | F38 |
 | Spring wheat, Inner Mongolia, 10 sites | Yield RMSE | 28.95–208.35 kg/ha | F39 |
-| Spring wheat, Inner Mongolia, 10 sites | MAE | 41.1–410.85 (units not given) | F40 |
+| Spring wheat, Inner Mongolia, 10 sites | Yield MAE | 41.1–410.85 (units not given) | F40 |
 | Spring wheat, Inner Mongolia, 10 sites | Emergence NRMSE; maturity NRMSE | 1.06–5.09%; 0.65–1.45% | F37 |
 | Sorghum, Ethiopia (APSIM, field data from Ref. 21) | Yield deviation | 130 kg/ha (about 0.14 t/ha) | F48 |
 | Wheat, Faisalabad, Pakistan, 2013–14 | Grain yield NRMSE | CROPSIM-Wheat 49.3%; APSIM-Wheat 65.5% | F62 |

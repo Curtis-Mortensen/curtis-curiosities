@@ -21,10 +21,10 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Dangers
 - Organic soil that gives a soft, spongy thread must not be used for earth houses. [F2]
 - Do not convert pick hammers into rammers; they can split the wall. [F23]
-- In common adobe houses under earthquake loads, vertical corner cracks at wall intersections are a predominant failure mode that often leads to overturning and roof collapse. [F97]
+- In common adobe houses under earthquake loads, vertical corner cracking at wall intersections is a predominant failure mode; together with out-of-plane cracking, these failure modes often lead to overturning of walls and collapse of the roof. [F97]
 - Unreinforced mud brick has low tensile and shear strength and resists sideways earthquake loads poorly. [F103]
 - Missing ring beams and overly thick mortar joints made adobe houses in Pullo vulnerable to earthquakes. [F149]
-- Soil that is too dry or too wet can deform, collapse or crack. [F110]
+- For rammed earth wall construction, too much dryness or humidity can lead to deformation, collapse or cracking. [F110]
 
 ## The fork
 | If you see or measure this | Do this | Facts |
@@ -43,7 +43,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - For adobe, sieve soil through 6 to 12 mm mesh. Use the finest mesh for stabilized bricks. [F41]
 - Rammed earth mix, introduction: 10–40% clay, 10–40% silt, 35–65% sand and fine gravel. [F107]
 - Rammed earth mix, conclusions: 20–40% clay and 60–80% sand. [F109]
-- Mix water for rammed earth: 10 to 12%. [F66] Site-specific Proctor optima were about 18% for Santander, Colombia soils [F108] and 20.48% for Tianluoshan earth [F136]. Have the composition and water percentage analysed before building. [F67]
+- Mix water for rammed earth: the Gardendale experiments suggested 10 to 12%, which may be varied to suit local conditions. Site-specific Proctor optima were about 18% for Santander, Colombia soils [F108] and 20.48% for a Tianluoshan heritage earth mixture (not stated to be rammed earth) [F136]. Have the composition and water percentage analysed before building. [F67]
 
 ## Wall thickness, height, openings and spacing of cross walls
 - A 12-inch wall is adequate for a one-story building. An 18-inch wall gives better working space. [F68]
@@ -53,14 +53,13 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Timber-frame openings spanning 5 ft or more need trussing. [F86]
 - Cut a lintel drip groove 1/4 in deep and 1/4 in across, about 1 in from the outside edge. [F6]
 - Chamfer the edges of outside rammed-earth corners. [F24]
-- At rammed-earth corners, pour a lime mortar strip on each side between each 10 cm tamped layer. [F45]
+- At rammed-earth corners, one option against erosion is pouring a thin strip of lime mortar on either side of the corner between each 10 cm tamped layer. [F45]
 
 ## Reinforcement and ring beams for earthquakes
 - Make the bond beam the same thickness as the wall. Tie it with bolts or projections. [F8]
 - Lay a wooden bond beam over a thin layer of mortar on the last course. [F9]
 - Example only: a ring beam at the 23rd course of a classroom design. [F32]
 - Bamboo-strip mesh in mud brick raised compressive strength 30%, shear 96%, and energy absorption 195%. Jute thread raised them 40%, 102% and 314%. These were not verified for other soils or builds. [F99, F100]
-- Arundo donax in rammed earth, built in 10 cm compacted layers: longitudinal pieces 135 cm long, 23 mm diameter, at 10 cm spacing. Cross pieces 35 cm long, 25 mm diameter, every 10 cm in alternating layers. [F112, F113]
 - Peru's E.080 standard for adobe spaces horizontal reinforcement 40 cm transversely, 18 cm longitudinally, and 35 cm vertically. This is cited, not tested. [F114]
 - Welded mesh: mark a 30 cm grid, drill 5/16 in holes at each intersection, pass tie wire through both faces, and lap mesh 60 cm where fixed. [F162, F163, F161]
 - Connect bamboo poles to the timber ring beam with wire loops. [F94]
@@ -70,15 +69,15 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Keep the top of the wall free of standing water during construction. [F75]
 - Do not render right down to ground level, because of capillary suction. [F35]
 - Lime wash: 1 volume slaked lime in 1 to 3 volumes water, in at least two layers. Renew it annually. [F36]
-- Cement and lime slurry: equal parts cement and lime, mixed to a thick liquid. Moisten the wall, then brush on two coats 24 hours apart. [F14, F12]
-- Three-layer render: apply the second coat at least 2 days after the primer, 8 to 20 mm thick. Spray water morning and/or evening for the first few days. [F33, F34]
-- Cement or hydraulic lime render: about 1 binder to 5–10 sand, not stiff. [F37]
+- Cement and lime slurry: equal parts cement and lime, mixed to a thick liquid. Moisten the wall, then brush on two coats 24 hours apart. Use only on walls suited to slurry; earth walls that shrink and swell are a problem (source text cut off). [F14, F12]
+- Three-layer render: apply the second coat at least 2 days after the primer, 8 to 20 mm thick. Spray water morning and/or evening for the first few days. Do not render in very cold or very hot weather, driving rain, direct sun, violent wind, or very dry conditions. [F33, F34]
+- Cement or hydraulic lime render: only at low dosages, about 1 binder to 5–10 sand, not stiff; stiff renders should not be used outside. [F37]
 - Lime-earth render on lime- or cement-stabilized walls: 1 lime to 5–10 earth. [F46]
 - Earth render: use soil with 50% less clay than the wall soil. [F47]
 - Mud coating protects adobe from heavy rain and erosion. [F150]
 
 ## Testing blocks and walls by hand
-- Dry blocks at 40 °C in a ventilated oven until their mass is constant, then test blocks at least 3 weeks old. [F58, F60]
+- For the wet compressive strength test, dry blocks at 40 °C in a ventilated oven until their mass is constant, and use blocks at least 3 weeks old. [F58, F60]
 - Compare wet and dry compressive strength. Wet below half of dry means the stabilization is inefficient. [F26]
 - Break at least 5 blocks to find characteristic strength. Report the average of at least 3 tests on the same lot. [F25, F64]
 - Bending test: load the plate at 250 kg per minute until the block fails. Multiply the bending strength by 5 to estimate minimum compressive strength. [F28, F29]
@@ -89,7 +88,7 @@ Ribbon test, for the soil choice.
 Measure a moist sausage of earth rolled into a ribbon, in cm, from the point where it breaks. [F38]
 
 1. Make a moist sausage of earth. [F38]
-2. Roll it into a ribbon. [F38]
+2. Flatten it carefully between the fingers into as long a ribbon as possible. [F38]
 3. Measure the ribbon from the point where it breaks, in cm. [F38]
 4. Read the result. 5–15 cm is suitable for adobe. Under 5 cm, add clay. [F38, F39] Over 15 cm, add sand. [F40]
 

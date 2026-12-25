@@ -23,7 +23,7 @@
 - The radiation symbol alone does not show danger [F43].
 - Large DU pieces can deliver significant skin doses [F28].
 - Gasoline fumes: fire or explosion risk [F51].
-- Lead is toxic to people; mercury is toxic to people and wildlife [F55, F56].
+- Lead and mercury switches are hazardous materials to remove before the vehicle hulk is crushed or shredded [F55, F56].
 
 | Radionuclide | Share of melting incidents | Basis |
 |---|---|---|
@@ -48,7 +48,7 @@
 4. Evacuate the immediate area and secure it [F31].
 5. Leave the area immediately to reduce exposure time [F41].
 6. Notify civil authorities and emergency services, including rescue services and police [F33].
-7. For a very dangerous source, a few minutes near it for life saving should not cause severe deterministic effects [F42].
+7. For a very dangerous source, limited periods (a few minutes) spent near it for life saving purposes should not cause severe deterministic effects; holding or carrying a dangerous source for a few minutes can cause them [F42].
 
 **At a scrap yard:**
 - Store recovered radioactive material only where authorized, radiation-trained persons can access it [F5].
@@ -97,7 +97,7 @@
 1. Remove batteries from vehicles as soon as possible, so they are not crushed with the vehicle [F46].
 2. Remove the battery first to de-energize the vehicle before handling other parts [F53].
 3. Place cardboard between stored batteries to absorb leaked liquid [F47].
-4. Stack waste batteries no more than two high [F54].
+4. Stack waste batteries no more than two high, with cardboard or plywood between stacks to keep them from shorting and causing an electrical fire [F54].
 5. Lead-acid batteries may keep their cable ends for recycling [F48].
 
 **Old transformers and large capacitors (PCB oil):**

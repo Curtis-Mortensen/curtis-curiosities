@@ -13,18 +13,18 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Short answer
 
-- Daily calorie need per person is unknown. Plan for a household averaging 6.81 members [F106].
-- Maize yields about 7.1 million kcal per hectare and rice about 6.4 million, Tanzania 2013/14 mean [F85].
+- Daily calorie need per person is unknown. Plan for household size: the 847 surveyed southern Ethiopian households averaged 6.81 members [F106].
+- Under yield measure 3, maize yields about 7.1 million kcal per hectare and rice about 6.4 million, Tanzania 2013/14 main-season mean [F85]; rice is more calorie-productive under yields 1 and 2 [F85].
 - Seed: maize 36.55 kg/ha and rice 64.30 kg/ha under area method 3 [F92]. Maize is 17.61 kg/ha under method 1 [F93].
-- Labour: maize about 130 labour days per hectare and rice about 179 [F91].
-- Add losses: ordinary grain storage often loses more than 25%, so plan for losses of that size [F40].
+- Plot-level labour (recorded per plot, not per crop): about 130 labour days/ha in the maize-labelled column and about 179 in the rice-labelled column [F91].
+- Under hot, humid conditions with ordinary farm storage, losses of more than 25% are common [F40].
 
 ## Dangers
 
 - Rodents can chew through hermetic grain bags and break the seal [F41].
 - Sharing vines, roots and tubers can spread pathogens [F45].
-- Farmer-to-farmer seed exchange can spread crop disease, especially where there is no access to inputs or control [F46].
-- Dense trellises trap humidity and promote fungal disease in the monsoon [F30].
+- Farmer-to-farmer seed exchange in informal systems can spread crop disease, especially in conflict zones with no access to inputs and control mechanisms [F46].
+- Excessively dense trellises can trap humidity and promote fungal disease during the monsoon [F30].
 - Roots and tubers are perishable; their quality can suffer in heat during transport [F47].
 
 ## The fork
@@ -32,22 +32,22 @@ From a larger AI model's general knowledge, not from a quoted source.
 | If you see or measure this | Do this | Facts |
 |---|---|---|
 | Plot area is a respondent's estimate | Use GPS area where available; respondents often round small plots up and large plots down | [F94, F90] |
-| Plot has pure stands plus mixed crops | Count fallow only if crop areas sum to less than the plot; scale crop areas down if they exceed the residual land | [F88, F89] |
+| Plot has pure stands plus mixed crops | Under area method 4: count fallow only if crop areas sum to less than the plot; scale crop areas down proportionally if they exceed the residual land | [F88, F89] |
 | Wheat with no rain in the dry season | Supply 300 to 500 mm of irrigation | [F34] |
 | Wheat planned on raised beds | Cut seed rate about 30% without losing yield; uses 28% less water in one Ethiopian study | [F33, F36] |
-| Grain to be stored | Dry it, fill 50 or 100 kg HDPE bags; in the two-liner method, leave a 20 to 30 cm void in the first bag, tie tightly, and keep rodents away; wheat keeps up to 2 years | [F37, F38, F41, F39] |
+| Wheat grain to be stored | Dry it, fill 50 or 100 kg HDPE bags; in the two-liner method, leave a 20 to 30 cm void in the first bag, tie securely, and keep rodents away; wheat keeps up to 2 years | [F37, F38, F41, F39] |
 | Food shortage from February to June | Plant early-maturing legumes and intercrop beans with maize or sorghum | [F105, F104, F111] |
-| Planting material coming from other farmers | Do not share vines or tubers; pathogens can build up and spread when they are shared | [F45, F46] |
+| Planting material coming from other farmers | Vines, roots and tubers can carry pathogens that accumulate and spread when shared; farmer-to-farmer exchange can spread disease in informal systems | [F45, F46] |
 
 ## Calories one person needs, and by how hard they work
 
-- Daily calorie need per person, at rest or at work: unknown. Plan for household size, which averages 6.81 members [F106].
+- Daily calorie need per person, at rest or at work: unknown. Plan for household size: the 847 surveyed southern Ethiopian households averaged 6.81 members [F106].
 
 ## Calories per hectare for potatoes, maize, wheat, rice, beans
 
 - Uncooked, per 100 g: maize 356 kcal, paddy rice 280, wheat 334, soybean 335 [F80]. Soybean is the only legume given.
 - Per kg, values differ by source: maize 3570 [F86] or 3560 (from 356 per 100 g) [F80]; rice 3440 [F86] or 2800 for paddy rice [F80].
-- Maize: about 7,111,497 kcal/ha. Rice: about 6,437,567 kcal/ha. Tanzania 2013/14 mean, yield with area method 3 [F85].
+- Maize: about 7,111,497 kcal/ha. Rice: about 6,437,567 kcal/ha. Tanzania 2013/14 mean, yield measure 3 [F85].
 - Wheat, bundled improved package at 3.5 to 4.8 t/ha: about 11.7 to 16.0 million kcal/ha, uncooked (3,500 to 4,800 kg × 3,340 kcal/kg) [F35, F80].
 - Wheat yields disagree by setting: global average 3.6 to 3.7 t/ha [F97]; UK 8.1 t/ha under intensive high-input production [F98].
 - Potato and bean calories per hectare are not given [F80].
@@ -61,32 +61,32 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Seed, losses and reserve to add on top
 
-- Maize seed: 36.55 kg/ha under method 3 [F92], or 17.61 kg/ha under method 1 [F93]; the rate depends on the area method used.
-- Rice seed: 64.30 kg/ha under method 3 [F92].
+- Maize seed: the Tanzania input-intensity table gives Seed 3 at 36.55 kg/ha [F92] and Seed 1 at 17.61 kg/ha [F93]; the page does not say these rows are maize-specific or depend on the area method.
+- Seed 3 row, third column: 64.30 kg/ha [F92]; the page does not say which crop or group this column covers.
 - Wheat on raised beds: seed rate cut about 30% [F33]. The base rate is not given.
-- Grain in ordinary storage: losses often above 25% [F40].
+- Grain in ordinary storage under hot, humid conditions: losses of more than 25% are common, because storage gives little protection against pests [F40].
 - Fruits and vegetables after harvest: about 30% lost with poor handling [F17].
-- Reserve: households kept up to 90% of harvest for domestic use and savings, though the share ranged 10 to 90% [F107].
+- Reserve: in surveyed households in southern Ethiopia, most output went to domestic use (up to 90%) and savings during tough times; the share ranged 10 to 90% between households [F107].
 
 ## Farm plans that fed a family
 
-- 88-acre eastern Kentucky farm, well run: about 250 bu corn, 15 bu oats, 40 bu Irish potatoes, 50 gal sorghum molasses, 40 lb honey, 2 bu beans per year [F63]. Garden: about 30 bu sweet potatoes plus peas and onions [F64].
-- Small mountain farms, high plateau: corn 25 to 40 bu/acre, wheat 10 to 25, oats 12 to 30 [F61]. Other small mountain farms: corn 10 to 25, wheat 5 to 10, oats 10 to 15, rye 5 to 12 [F62].
-- Southern Minnesota with good management: corn 75 to 100 bu/acre [F75].
+- 88-acre eastern Kentucky farm, usual management: about 250 bu corn, 15 bu oats, 40 bu Irish potatoes, 50 gal sorghum molasses, 40 lb honey, 2 bu beans per year [F63]. Garden: about 30 bu sweet potatoes plus peas and onions [F64].
+- Small mountain farms, high plateau in northern West Virginia with better soil and rotation: corn 25 to 40 bu/acre, wheat 10 to 25, oats 12 to 30 [F61]. Other small mountain farms under older management with little rotation: corn 10 to 25, wheat 5 to 10, oats 10 to 15, rye 5 to 12 [F62].
+- Southern Minnesota with good management: corn yields of 75 to 100 bu/acre are not impossible [F75].
 - Terrace of about 100 m² can be enough for daily vegetables for a family of four [F16].
 - Kitchen garden of 350 to 450 m² in 8 to 15 raised beds about 1 m wide [F19].
-- One drumstick plant yields 15 to 20 kg of pods a year, enough for one family and friends [F11].
-- Replanned mountain farm with no new tillage: cash income of at least $500 to $800, in 1918 dollars [F65].
+- One full-grown drumstick plant can yield 15 to 20 kg of pods a year, sufficient for one family and its friends [F11].
+- Replanned mountain farm with no new tillage area and no change in market facilities: cash income of not less than $500 to $800, in 1918 dollars [F65].
 
 ## Test it yourself
 
 Test the area choice first, because it changes the result most.
 
-1. Tools: something to measure length and width, a scale for harvest in kg, and a GPS if you have one [F94].
-2. Measure the plot's length and width, or take a GPS reading, rather than estimating [F94, F90].
+1. Tools: the facts name no tools; the Tanzania survey used GPS area measures for nearly three-quarters of cultivated plots [F94].
+2. Use GPS area measures rather than respondent estimates, which overestimate small plots and underestimate large ones [F94, F90].
 3. Write each crop's area. If the total exceeds the land left after pure stands, scale each crop down in proportion [F89].
-4. Weigh each crop's harvest in kg. Divide by area in hectares to get kg/ha [F87].
-5. Multiply kg/ha by calories per kg: maize 3570 [F86]. Compare with the Tanzania mean of about 7.1 million kcal/ha [F85].
+4. Divide each crop's harvest in kg by its area in hectares to get kg/ha. The facts do not describe how the harvest was weighed [F87].
+5. Multiply kg/ha by calories per kg: maize 3570 cal/kg [F86]. Compare with the Tanzania maize mean under yield 3 of 7,111,497 cal/ha (yield 4: 6,658,121 cal/ha) [F85].
 6. How often wrong: the facts give no error rate. Under the Tanzania survey, the area method alone moved maize yield from 1,992.01 kg/ha to 1,066.95 kg/ha [F87].
 
 ## Write down

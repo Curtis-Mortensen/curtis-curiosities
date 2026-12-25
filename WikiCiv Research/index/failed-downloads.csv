@@ -1214,3 +1214,317 @@ https://archive.org/download/popularcraftsgui0000brid/popularcraftsgui0000brid_d
 https://archive.org/download/biogastechnology0000barn/biogastechnology0000barn_djvu.txt,HTTP Error 401: Unauthorized
 https://archive.org/download/the-self-reliant-potter-refactories-and-kilns/the-self-reliant-potter-refactories-and-kilns_djvu.txt,HTTP Error 404: Not Found
 https://iopscience.iop.org/article/10.1088/1755-1315/733/1/012099/pdf,HTTP Error 403: Forbidden
+https://www.pref.akita.lg.jp/uploads/public/archive_0000095150_00/R7_実用化/令和７年度実用化できる試験研究成果.pdf,'ascii' codec can't encode characters in position 45-47: ordinal not in range(128)
+https://catalog.hathitrust.org/Record/010596717,HTTP Error 403: Forbidden
+https://www.biodiversitylibrary.org/bibliography/52425,HTTP Error 403: Forbidden
+https://www.loc.gov/collections/chinese-rare-books/about-this-collection/,HTTP Error 403: Forbidden
+https://www.pref.tottori.lg.jp/secure/1372596/令和７年度鳥取県農業試験場年報（案）.pdf,'ascii' codec can't encode characters in position 20-37: ordinal not in range(128)
+https://www.echocommunity.org/zh/resources/63b95471-58a3-4104-a116-9a1895268280,HTTP Error 403: Forbidden
+https://kmweb.moa.gov.tw/subject/subject.php?id=42343,HTTP Error 400: Bad Request
+https://www.pref.yamaguchi.lg.jp/uploaded/attachment/185230.pdf,HTTP Error 404: Not Found
+https://www.moa.gov.tw/sp_ws.php?id=7264,HTTP Error 400: Bad Request
+https://ipus.snu.ac.kr/wp-content/uploads/2021/04/게재용-북한해외농업연구소임정빈-교수_2020-통일기반구축사업-결과보고서.pdf,'ascii' codec can't encode characters in position 32-34: ordinal not in range(128)
+https://ipus.snu.ac.kr/wp-content/uploads/2023/03/8.-2022-통일평화기반구축사업-결과보고서_북한·해외농업연구소임정빈.pdf,'ascii' codec can't encode characters in position 40-49: ordinal not in range(128)
+https://devhelp.fews.net/tkb/democratic-people-s-republic-of-korea-country-book,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://farc.pref.fukuoka.jp/farc/kenpo/nourinkenpo-4/4cont.htm,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>
+https://www.moa.gov.tw/sp_ws.php?id=2517609,HTTP Error 400: Bad Request
+https://www.undp.org/node/184386,HTTP Error 403: Forbidden
+https://ckan.ali-sea.org/dataset/so-tay-trang-trai,HTTP Error 403: Forbidden
+https://thuvienso.yersin.edu.vn/tag/san-xuat-nong-nghiep.html,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://hdl.handle.net/10568/102226,HTTP Error 429: Too Many Requests
+https://thuvienso.hcmute.edu.vn/tag/nong-nghiep.html?p=27,HTTP Error 403: Forbidden
+https://ckan.ali-sea.org/dataset/guideline_agricultural_extentionist,HTTP Error 403: Forbidden
+https://ckan.ali-sea.org/dataset/cultivation-techniques,HTTP Error 403: Forbidden
+https://ali-sea.org/?p=10489,HTTP Error 403: Forbidden
+https://www.aciar.gov.au/publication/books-and-manuals/weeds-upland-crops-cambodia-khmer-translation,HTTP Error 403: Forbidden
+https://repository.pertanian.go.id/,HTTP Error 403: Forbidden
+https://epublikasi.pertanian.go.id/pertanianpress/catalog/download/159/166/1504?inline=1,HTTP Error 403: Forbidden
+https://www.data.go.kr/dcat/metadata/15123582,HTTP Error 500: Internal Server Error
+https://kikp-pertanian.id/brmpkalteng/uploaded_files/temporary/DigitalCollection/ZWYzYzkxMDRmY2RiMzAyMDUyNWNkNzY0NmI2MjA0OGJiYmQzMWFhMw==.pdf,HTTP Error 404: Not Found
+https://ftp.unpad.ac.id/bse/Kurikulum_2006/12_SMK/Teknik%20Budidaya%20Tanaman%20Jilid%203.pdf,HTTP Error 403: Forbidden
+https://repository.unej.ac.id/jspui/bitstream/123456789/114020/1/SPLIT_FAPERTA_BUKUTEKS_Teknologi%20Budidaya%20Tanaman%20Hortikultura.pdf,HTTP Error 404: Not found
+https://repository.pertanian.go.id/handle/123456789/5401,HTTP Error 403: Forbidden
+https://www.echocommunity.org/id/resources/tagged/Design%20%26%20Construction,HTTP Error 403: Forbidden
+https://mirror.unpad.ac.id/bse/Kurikulum_2006/11_SMK/Teknik%20Budidaya%20Tanaman%20Jilid%202.pdf,HTTP Error 404: Not Found
+https://kikp-pertanian.id/brmpunggas/uploaded_files/temporary/DigitalCollection/ZjdlZmQzZmY2ZmRjMTFkYmY4ZWQyYWFlZDFmNTUyZThjOWUxMTNhYw==.pdf,HTTP Error 404: Not Found
+https://fr.ircwash.org/sites/default/files/71UPM82-3204.pdf,HTTP Error 403: Forbidden
+https://www.philrice.gov.ph/products/knowledge-products/,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>
+https://www.pinoyrice.com/resources/reading-materials/rice-technology-bulletin/?cp=4,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>
+https://dti.gov.ph/resources/e-library/business/starting-a-business/dti-pcaarrd-business-guide/page/7,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://nongsaro.go.kr/portal,<urlopen error [Errno 104] Connection reset by peer>
+https://open-library.cirad.fr/tag/318?page=4,<urlopen error [Errno 104] Connection reset by peer>
+https://ati2.da.gov.ph/ati-7/content/iec-list,HTTP Error 403: Forbidden
+https://nongsaro.go.kr/portal/ps/pss/pssa/sicknsSearchDtl.ps,<urlopen error [Errno 104] Connection reset by peer>
+https://thuvienso.hdu.edu.vn/tag/giao-trinh-nong-nghiep.html,<urlopen error [Errno 104] Connection reset by peer>
+https://nongsaro.go.kr/portal/ps/pst/pstb/pstbc/mngmtDtaLst.ps,<urlopen error [Errno 104] Connection reset by peer>
+https://www.rda.go.kr/aehBoard/aeh_main.do,<urlopen error [Errno 104] Connection reset by peer>
+https://comlandgrant.org/publications/,HTTP Error 404: Not Found
+https://library.sprep.org/content/guides-agricultural-extension-programme-planning-and-programme-management-south-pacific,HTTP Error 403: Forbidden
+https://lib.uniedu.go.kr/libeka/elec/0000596535.pdf,<urlopen error [Errno 104] Connection reset by peer>
+https://www.nab.vu/topics/livestock?page=1,HTTP Error 404: Not Found
+https://da.dl.itc.u-tokyo.ac.jp/portal/assets/d92765cb1d2a8d9c8a199fee348a6134,<urlopen error [Errno 104] Connection reset by peer>
+https://pauwp.pau.edu/?p=3405,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://krishi.icar.gov.in/jspui/handle/123456789/33648,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://nongsaro.go.kr/,<urlopen error [Errno 104] Connection reset by peer>
+https://thuvienso.tgu.edu.vn/tag/nong-nghiep.html?p=5,<urlopen error [Errno 104] Connection reset by peer>
+https://hau.ac.in/public/pages-pdf/1621490591.pdf,HTTP Error 404: Not Found
+https://kau.in/document-shelf/all,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>
+https://ccmannuthy.kau.in/document-shelf/all,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>
+https://kvkmalappuram.kau.in/documents,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>
+"https://mpkv.ac.in/Uploads/Publication/MPKV,Rahuri Annual Report 2021-22 English_20221123105649.pdf","URL can't contain control characters. '/Uploads/Publication/MPKV,Rahuri Annual Report 2021-22 English_20221123105649.pdf' (found at least ' ')"
+https://rarsptb.kau.in/documents,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>
+https://www.gbpuat.ac.in/facility/library/edu_resource.html,HTTP Error 404: Not Found
+https://extension.kau.in/documents,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>
+https://cuir.car.chula.ac.th/dspace/bitstream/123456789/12447/1/Chutchaval_Rarebook.pdf,<urlopen error [Errno 104] Connection reset by peer>
+https://celkau.in/library.aspx,HTTP Error 404: Not Found
+https://elibrary.maff.gov.kh/download/book/5d6cd0557cb33,HTTP Error 503: Service Unavailable
+https://nau.in/frontend/main/publication_unit/110,HTTP Error 403: Forbidden
+https://pjtau.edu.in/AgriDigioConnect_media.html,HTTP Error 404: Not Found
+https://icarzcu3.gov.in/publications.html,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://krishi.icar.gov.in/jspui/bitstream/123456789/15346/1/APR-2014-15.pdf,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://www.icarzcu3.gov.in/book_publications/Essentials%20of%20computing%20for%20KVK%20Professionals.pdf,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://krishi.icar.gov.in/jspui/handle/123456789/81984,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://ifssa.umk.edu.my/download/MODUL%20DT%20PEMPROSESAN%20MAKANAN%20DAN%20PRODUK%20ASAS%20TANI%20EISBN%20IFSSA.pdf,<urlopen error [Errno 104] Connection reset by peer>
+https://daatj.net,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://digital-collections.princeton.edu/i/বাংলাদেশের-দারিদ্র্য-ও-খাসজমিতে-ভূম/item/3454c4de-aaa9-4b35-ba7c-a366a3c73b51/viewer/4,'ascii' codec can't encode characters in position 7-16: ordinal not in range(128)
+https://krishi.icar.gov.in/ohs-2.3.1/index.php/record/view/760987,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://bjri.portal.gov.bd/sites/default/files/files/bjri.portal.gov.bd/officer_list/21f61080_ce29_4a81_90f3_cc34a0f25bda/2023-03-28-08-42-7ce28af19e72853badc88cfdee176d99.pdf,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://nata.portal.gov.bd/sites/default/files/files/nata.portal.gov.bd/files/5d3f7fe2_fc90_45d0_8edb_ff792962dd38/2021-04-11-05-28-37706099f7507ad6bc86480e6b700bef.pdf,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://aesanetwork.org/?p=13893,HTTP Error 404: Not Found
+https://jpv.melaka.gov.my/pdf-panduan/5.pdf,<urlopen error [Errno 104] Connection reset by peer>
+https://localcontent.library.uitm.edu.my/view/collection/agro.html,<urlopen error [Errno 104] Connection reset by peer>
+https://localcontent.library.uitm.edu.my/view/subjects/t=5Fat=5Fagritech.type.html,<urlopen error [Errno 104] Connection reset by peer>
+https://afghanpedia.com/library/getcategory/زراعت/2,'ascii' codec can't encode characters in position 25-29: ordinal not in range(128)
+https://saruna.mnu.edu.mv/collections/b2660698-ff30-4c00-a0f8-ea4ec18487af/browse/dateissued,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>
+https://www.fao.org/afghanistan/resources/ar/,HTTP Error 404: Not Found
+https://icvtesting.nvli.in/rarebooks/handbook-indian-agriculture-fourth-edition,<urlopen error [Errno 104] Connection reset by peer>
+https://rifr-ac.ir/wp-content/uploads/2019/11/تازه-آبان.pdf,'ascii' codec can't encode characters in position 32-35: ordinal not in range(128)
+https://www.aau.in/college-menu/695/628,<urlopen error [Errno 104] Connection reset by peer>
+https://www.moa.gov.jo/ebv4.0/root_storage/ar/eb_list_page/قطاع_الارشاد.pdf,'ascii' codec can't encode characters in position 41-44: ordinal not in range(128)
+https://www.moaar.gov.sy/moaar/storage/app/public/attachments/articles/دليل-أصناف-القمح-في-سورية-1-Mr63ES.pdf,'ascii' codec can't encode characters in position 51-54: ordinal not in range(128)
+https://wzcc.nvli.in/foundations-indian-agricultrure,<urlopen error [Errno 104] Connection reset by peer>
+https://www.rvskvv.net/images/Annual-Report_APR-2019-20_06.01.23.pdf,<urlopen error [Errno 104] Connection reset by peer>
+https://www.moaar.gov.sy/moaar/storage/app/public/attachments/articles/دليل-أصناف-القمح-في-سورية-DwdyoK.pdf,'ascii' codec can't encode characters in position 51-54: ordinal not in range(128)
+https://dl-doa.nsf.gov.lk/items/ed1c1094-445c-4421-96ed-1bbf38287683/full,<urlopen error [Errno 104] Connection reset by peer>
+https://pjtsau.edu.in/about.html,<urlopen error [Errno 104] Connection reset by peer>
+https://pal-arc.org/uploads/1758794463805989343.pdf,HTTP Error 404: Not Found
+https://dl-doa.nsf.gov.lk/items/58c03a8d-16dc-45e0-a0b0-cd84851f050a/full,<urlopen error [Errno 104] Connection reset by peer>
+https://agri.sikkim.gov.in/Department/AgriMenuDetails?ContID=51,<urlopen error [Errno 104] Connection reset by peer>
+https://narc.gov.np/?p=208,<urlopen error [Errno 104] Connection reset by peer>
+https://dl-doa.nsf.gov.lk/items/37bda273-4671-458b-91b8-0ea572943521/full,<urlopen error [Errno 104] Connection reset by peer>
+https://hillagric.ac.in/extension/atic/publications_&_print.htm,<urlopen error [Errno 104] Connection reset by peer>
+https://www.fao.org/family-farming/countries/egy/ar/,HTTP Error 403: Forbidden
+https://catalog.bau.edu.bd,HTTP Error 522: 
+https://agriextension.gov.np,<urlopen error [Errno 104] Connection reset by peer>
+https://www.mail.gov.af/sites/default/files/2020-01/Agriculture%20NPP%20MAIL%20Dari%2011.8.2017-1.pdf,<urlopen error [Errno 104] Connection reset by peer>
+https://afghanistandl.nyu.edu/books/adl0816/,<urlopen error [Errno 104] Connection reset by peer>
+https://dfat.gov.au/about-us/publications/Pages/solomon-islands-smallholder-agriculture-study,Remote end closed connection without response
+https://agrilib.areeo.ac.ir/book_3520.pdf,<urlopen error [Errno 104] Connection reset by peer>
+https://afghanistandl.nyu.edu/books/adl0812/,<urlopen error [Errno 104] Connection reset by peer>
+https://jaist.areeo.ac.ir/article_132182_be113b5353927d11e60dcfbec7a91575.pdf,<urlopen error [Errno 104] Connection reset by peer>
+https://capacity4dev.europa.eu/topics/veterinary-services/library_en,HTTP Error 404: Not Found
+https://capacity4dev.europa.eu/library/crop-production-farmer-extension-guide-smallholders-south-sudan-2nd-edition_en,HTTP Error 404: Not Found
+https://capacity4dev.europa.eu/library/livestock-production-farmer-extension-guide-smallholders-south-sudan-2nd-edition_en,HTTP Error 404: Not Found
+https://portal.jordan.gov.jo/OD/files/1480.pdf,<urlopen error [Errno 104] Connection reset by peer>
+https://capacity4dev.europa.eu/library/crops-production-guidelines_en,HTTP Error 404: Not Found
+https://fscluster.org/sites/default/files/documents/training_manual_for_cahws_0.pdf,HTTP Error 403: Forbidden
+https://capacity4dev.europa.eu/library/integrated-pest-management-practical-manual-field-staff_en,HTTP Error 404: Not Found
+https://www.issuu.com/veterinairessansfrontieressuisse/docs/3-3__veterinary_public_health_handb,HTTP Error 404: Not Found
+https://kikp-pertanian.id/bpsipjakarta/uploaded_files/temporary/DigitalCollection/YTQyNDMxYTFhNmRlZDQ1MGI5NWZhOWY3MjgyZDY5MDNlNTVmZjQxOA==.pdf,The read operation timed out
+https://journals.areeo.ac.ir/article_126015.html,<urlopen error [Errno 104] Connection reset by peer>
+https://library.au.int/rural-culture,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://capacity4dev.europa.eu/media/254018/download/e3ac01cf-09b7-4f3a-aba8-3d851d1e2eca_en,HTTP Error 404: Not Found
+https://ressources.ciheam.org/ressources/om/pdf/a60/04600052.pdf,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://capacity4dev.europa.eu/media/254017/download/79c0d792-0f03-4cfb-976e-20dc6abe5005_en,HTTP Error 404: Not Found
+https://www.tarimorman.gov.tr/Konular/Egitim-Ve-Yayim/Tarimsal-Danismanlik,<urlopen error [Errno 104] Connection reset by peer>
+https://www.tarimorman.gov.tr/TAGEM/Menu/28/Yayinlar_veriler,<urlopen error [Errno 104] Connection reset by peer>
+https://www.tarimorman.gov.tr/TAGEM/Menu/62/Tanitim-Brosurleri,<urlopen error [Errno 104] Connection reset by peer>
+https://bdd.pseau.org/outils/biblio/resume.php?d=4275,HTTP Error 403: Forbidden
+https://arastirma.tarimorman.gov.tr/dagtem/Menu/47/Brosurler,<urlopen error [Errno 104] Connection reset by peer>
+https://arastirma.tarimorman.gov.tr/bahridagdas/Menu/29/Brosur-Ve-Lifletler,<urlopen error [Errno 104] Connection reset by peer>
+https://www.moa.gov.et/wp-content/uploads/2024/08/የጥራጥሬ-ሰብሎች-አመራረት-ማኑዋል.pdf,'ascii' codec can't encode characters in position 32-36: ordinal not in range(128)
+https://arastirma.tarimorman.gov.tr/ttae/Menu/57/Yayinlar,<urlopen error [Errno 104] Connection reset by peer>
+https://www.moa.gov.et/wp-content/uploads/2024/08/የጥራጥሬ-ሰብሎች-የመስኖ-አመራረት-ማኑዋል.pdf,'ascii' codec can't encode characters in position 32-36: ordinal not in range(128)
+https://www.moa.gov.et/wp-content/uploads/2024/08/የጥራጥሬ-ሰብሎች-አመራረት-ፓኬጅ.pdf,'ascii' codec can't encode characters in position 32-36: ordinal not in range(128)
+https://arastirma.tarimorman.gov.tr/kirklarelitopraksu/Menu/85/Yayinlanmis-Ciftci-Bultenleri,<urlopen error [Errno 104] Connection reset by peer>
+https://www.tarimorman.gov.tr/Konular/Egitim-Ve-Yayim/Ciftci-Egitimi-Calismalari,<urlopen error [Errno 104] Connection reset by peer>
+https://wur.nl/en/show/2019-cotton-production-guide_final.htm,HTTP Error 404: Not Found
+https://arastirma.tarimorman.gov.tr/etae/Menu/26/Egitim-Brosurleri,<urlopen error [Errno 104] Connection reset by peer>
+https://core.ac.uk/works/26844594,HTTP Error 403: Forbidden
+https://wur.nl/en/show/financial-literacy-manual-amharic.htm,HTTP Error 404: Not Found
+https://landportal.info/sites/default/files/library/resources/L-13%2520Land%2520Use%2520Planning%2520Guidelines%2520for%2520Somaliland.pdf,HTTP Error 403: Forbidden
+https://www.tarimorman.gov.tr/btgm/Menu/44/Yayinlar,<urlopen error [Errno 104] Connection reset by peer>
+https://arastirma.tarimorman.gov.tr/tarlabitkileri/Menu/10/Yayinlar,<urlopen error [Errno 104] Connection reset by peer>
+https://kalro.org/navcdp/index.php/information-resoures/publications/manuals,HTTP Error 409: Conflict
+https://c.wikieducator.org/527_-_Agriculture:_Principles_and_Practices,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://echocommunity.org/sw/resources/257bdf73-e24c-40a0-b086-b35c31668df2,HTTP Error 403: Forbidden
+https://khub.asareca.org/node/445,HTTP Error 404: Not Found
+https://revues.cirad.fr/index.php/REMVT/issue/download/2326/pdf_45,<urlopen error [Errno 104] Connection reset by peer>
+https://www.fao.org/family-farming/detail/en/c/882711/,HTTP Error 403: Forbidden
+https://cifor-icraf.org/publications/pdf/factsheets/Fiche-technique-MAIS.pdf,HTTP Error 401: Unauthorized
+https://beep.ird.fr/collect/eismv/index/assoc/MEM08-3.dir/MEM08-3.pdf,HTTP Error 403: Forbidden
+https://nl.ircwash.org/sites/default/files/824-NG91-8837.pdf,HTTP Error 403: Forbidden
+https://www.csir.org.gh/images/new/csir_media/forms/manuals/relcs.pdf,HTTP Error 404: Not Found
+https://repository.sustech.edu/handle/123456789/6211,<urlopen error [Errno 104] Connection reset by peer>
+https://www.iita.org/wp-content/uploads/2020/07/Guide-to-Rice-Production-in-Northern-Nigeria.pdf,HTTP Error 404: Not Found
+https://beep.ird.fr/collect/enda/index/assoc/FICCAP17/FICCAP17.pdf,HTTP Error 403: Forbidden
+https://maepwebdocu.gouv.bj/pdf/archives/prosol/Compendium%20de%20fiches%20techniques.pdf,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1035)>
+https://maepwebdocu.gouv.bj/pdf/archives/prosol/Compendium%20par%20filiere.pdf,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1035)>
+https://qcat.wocat.net/af/wocat/technologies/view/permalink/701,HTTP Error 404: Not Found
+https://firca.ci/dl/repertoire-des-technologies-diffusees,HTTP Error 404: Not Found
+https://core.ac.uk/download/38680628.pdf,HTTP Error 403: Forbidden
+https://core.ac.uk/download/38681939.pdf,HTTP Error 403: Forbidden
+https://core.ac.uk/download/38680719.pdf,HTTP Error 403: Forbidden
+https://kalroerepository.kalro.org/collections/2fb37b83-186a-41de-ad96-c7c06ecc2b86,<urlopen error [Errno 104] Connection reset by peer>
+https://kalroerepository.kalro.org/handle/123456789/14021,<urlopen error [Errno 104] Connection reset by peer>
+https://mkulima.kalro.org/course,<urlopen error [Errno 104] Connection reset by peer>
+https://echocommunity.org/sw/resources/cfe38a77-fb8e-4daa-9a9e-9a026c88f551?pager=8,HTTP Error 403: Forbidden
+https://library.au.int/botswana-0,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://library.au.int/agricultural-extension,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://library.au.int/zimbabwe-1,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://repository.ruforum.org/taxonomy/term/12882?page=183,<urlopen error [Errno 104] Connection reset by peer>
+https://info.undp.org/docs/pdc/Documents/AGO/ADPP%20Angola%20Relat%C3%B3rio%20Narrativo%20Final%20Fase%201%20-%20Carv%C3%A3o%20Sustentavel%202019small.pdf,HTTP Error 502: Bad Gateway
+https://www.govsomaliland.org/uploads/files/2025/09/2025-09-26-08-14-20-9125-1758917660.pdf,HTTP Error 522: 
+https://www.gov.bw/agriculture,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1035)>
+https://www.fao.org/family-farming/detail/en/c/285452/,HTTP Error 403: Forbidden
+https://madadoc.mg,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://www.echocommunity.org/fr/resources/5cc975de-bcc1-41a9-baa4-b3180f7c4887,HTTP Error 403: Forbidden
+https://www.undp.org/node/585056,HTTP Error 403: Forbidden
+https://ugspace.ug.edu.gh/bitstreams/1930c2f9-e9a2-47ee-a07c-e8be9d3531b2/download,<urlopen error [Errno 104] Connection reset by peer>
+https://www.biodiversitylibrary.org/bibliography/216766,HTTP Error 403: Forbidden
+https://ccafs.cgiar.org/fr/node/112221,<urlopen error [Errno 104] Connection reset by peer>
+https://dgetaycm.sep.gob.mx/storage/recursos/2022/08/UvcnIkKH80-M2-SM3-Cultiva%20pantas%20regionales.pdf,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>
+https://agriculture.gouv.bj/provac/images/SESSION2_COMITE_PROVAC2/Manuel-4.-Technique-de-Prparation-de-la-Provende-Aquacole-au-Bnin.pdf,<urlopen error [Errno 104] Connection reset by peer>
+https://fa.unam.mx/archivos/procedimientos-y-sistemas-constructivos.html,HTTP Error 404: Not Found
+https://www.fao.org/fileadmin/user_upload/FAO-countries/Guatemala/Publicaciones/Guia_del_Extensionista_Rural_versión_web_050717.pdf,'ascii' codec can't encode character '\xf3' in position 99: ordinal not in range(128)
+https://www.fao.org/family-farming/detail/ar/c/1735047/,HTTP Error 403: Forbidden
+https://repositorio.iica.int/handle/11324/22609,HTTP Error 403: Forbidden
+https://open-library.cirad.fr/autor/1323,<urlopen error [Errno 104] Connection reset by peer>
+https://www.undp.org/es/cuba/publicaciones/instructivos-tecnicos-para-productores/de-frutales-guayaba-mango-y-papaya,HTTP Error 403: Forbidden
+https://repositorio.iica.int/handle/11324/17162,HTTP Error 403: Forbidden
+https://echocommunity.org/fr/publications/by_language/28/ht,HTTP Error 403: Forbidden
+https://bibliotecadigital.ipb.pt/bitstreams/1a1c68f2-dee8-400e-9925-1a38d69f9791/download,<urlopen error [Errno 104] Connection reset by peer>
+https://www.parliament.gov.gy/new2/old.parliament.gov.gy/public_html/documents/documents-laid/6215-ministry_of_agriculture_-_annual_report_1994.pdf,HTTP Error 404: Not Found
+https://moa.gov.jm/sites/default/files/pdfs/MOAFM%20AT%20YOUR%20SERVICE.pdf,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>
+https://www.mag.go.cr/bibliotecavirtual/F01-11142.pdf,HTTP Error 404: Not Found
+https://agriculture.gov.tt/author/malfadmin/page/4/,HTTP Error 403: Forbidden
+https://www.efdinitiative.org/publications/training-manual-climate-smart-agriculture-practices-belize-animal-management,"<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.efdinitiative.org'. (_ssl.c:1035)>"
+https://core.ac.uk/works/51441959,HTTP Error 403: Forbidden
+https://agriculture.gouv.bj/provac/images/SESSION2_COMITE_PROVAC2/Manuel-1.-Elevage-de-poissons-en-tangs-au-Bnin.pdf,<urlopen error [Errno 104] Connection reset by peer>
+https://core.ac.uk/download/401610457.pdf,HTTP Error 403: Forbidden
+https://digital-collections.princeton.edu/i/manual-de-fertilización/item/edb78970-ae5b-461e-bac7-3c484414a613,'ascii' codec can't encode character '\xf3' in position 28: ordinal not in range(128)
+https://digital-collections.princeton.edu/i/venezuela-cultiva-cómo-producir-por/item/926e93d8-4587-404f-941c-a5e21aa581d1,'ascii' codec can't encode character '\xf3' in position 26: ordinal not in range(128)
+https://repositorio.cepal.org/bitstreams/6c5b7e83-7080-49ef-ae1a-075e079f9e75/download,HTTP Error 403: Forbidden
+https://ir.uz.ac.zw/handle/10646/159,<urlopen error [Errno 104] Connection reset by peer>
+https://digital-collections.princeton.edu/i/manual-práctico-producción-semilla/item/cd07e2f1-bcc9-4c7f-a8b2-cac96200ff7e,'ascii' codec can't encode character '\xe1' in position 16: ordinal not in range(128)
+https://www.fao.org/venezuela/publicaciones-y-multimedia/publicaciones/es,HTTP Error 404: Not Found
+https://core.ac.uk/data-providers/25116,HTTP Error 403: Forbidden
+https://sepi.cdmx.gob.mx/storage/app/media/PDFs%20informativos%20SEPI/catalogo-artesanias-indigenasBAJA.pdf,<urlopen error [Errno 104] Connection reset by peer>
+https://fscluster.org/sites/default/files/documents/produccion_pequenos_rumiantes_-_dr._baldizan_alfredo_0.pdf,HTTP Error 403: Forbidden
+https://digital-collections.princeton.edu/i/abc-núcleo-ejecutor-proyecto-chacra/item/127814e6-1062-42d6-946f-a287885ba31d,'ascii' codec can't encode character '\xfa' in position 12: ordinal not in range(128)
+https://repositorio.flacsoandes.edu.ec/bitstream/10469/23907/2/LEXTN-IPANC.pdf,HTTP Error 403: Forbidden
+https://formacionenservicio.minedu.gob.pe/sifods/centro-recurso/2022/Material-educativo/Cartilla/cartillas-quechua-central.pdf,HTTP Error 403: Forbidden
+https://dcp-production-container.library.cornell.edu/catalog/bol0521,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://www.fao.org/bolivia/recursos/guias/es/,HTTP Error 404: Not Found
+https://formacionenservicio.minedu.gob.pe/sifods/centro-recurso/2022/Material-educativo/Libro/vocabulario-pedagogico-quechua-central.pdf,HTTP Error 403: Forbidden
+https://repositorio.inia.gob.pe/bitstreams/eb6b4ced-ac18-4550-81fe-080c8241b241/download,HTTP Error 403: Forbidden
+https://repositorio.iica.int/handle/11324/16006,HTTP Error 403: Forbidden
+https://www.fao.org/bolivia/ressources/publicaciones/fr/,HTTP Error 404: Not Found
+https://www.lamolina.edu.pe/agronomia/programa/hortalizas/Publicaciones/Catalogopampacorral.pdf,HTTP Error 404: Not Found
+https://bibliotecadigital.ciren.cl/server/api/core/bitstreams/de95c22e-8c78-4b00-84e7-b4253f3c2a8e/content,HTTP Error 401: 
+https://dspacereva.conacyt.gov.py/jspui-repo/bitstream/123456789/94/2/guarani9nogradodiagramadopdf2911.pdf,HTTP Error 503: Service Unavailable
+https://buenosaires.gob.ar/manuales-guias-y-recursos/huertas-escolares-agroecologicas-y-compostaje,HTTP Error 403: Forbidden
+https://bibliotecasemiaridos.ufv.br/bitstream/123456789/153/1/Cartilha%20eletr%c3%b5nica.pdf,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>
+https://library.au.int/fr/rural-development,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://www.ccdrc.pt/pt/servicos/bibliotecadigital/,"HTTP Error 307: The HTTP server returned a redirect error that would lead to an infinite loop.
+The last 30x error message was:
+Temporary Redirect"
+https://bdd.pseau.org/outils/biblio/document_resultat.php?o%5B%5D=11979,HTTP Error 403: Forbidden
+https://educagri.fr/,HTTP Error 403: Forbidden
+https://www.musees.qc.ca/fr/professionnel/docs/guidesel/doccoll/fr/Documenter_ethno-art-techno-fr.pdf,HTTP Error 404: Not Found
+https://ooe.lfi.at/landwirtschaftliche-broschüren+2500+2690722,'ascii' codec can't encode character '\xfc' in position 31: ordinal not in range(128)
+https://noe.lko.at/broschüren-und-infomaterial+2400+++8045,'ascii' codec can't encode character '\xfc' in position 11: ordinal not in range(128)
+https://ooe.lko.at/kälbergesundheit+2400+3825360,'ascii' codec can't encode character '\xe4' in position 6: ordinal not in range(128)
+https://www.cra.wallonie.be/en/brochures-and-folders,HTTP Error 403: Forbidden
+https://www.deutsche-digitale-bibliothek.de/item/2YWCSDMX26PLDXVOZSD5VOUXJ6XHFRFA?lang=en,HTTP Error 403: Forbidden
+https://mlul.brandenburg.de/sixcms/media.php/9/Anlage1-Beratungssteckbriefe.pdf,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://landwirtschaft.sachsen.de/download/2024-06-07_BuB-Agrar_Ressource_Wasser.pdf,HTTP Error 404: Not Found
+https://www.salzburg.gv.at/fileadmin/migrated/agrarwald_/Documents/Landwirtschaftl._LPV-Landwirtschaft-komplett.pdf,HTTP Error 404: Not Found
+https://echocommunity.org/it/resources/tagged/Hydropower,HTTP Error 403: Forbidden
+https://movio.beniculturali.it/regemiliaromagna/saporinbiblioteca/application/mediaArchive/Pdf/_sezione_01_TRATTATI_AGRICOLTURA_E_ALIMENTAZIONE.pdf,HTTP Error 404: Not Found
+https://vinculacion.uazuay.edu.ec/sites/vinculacion.uazuay.edu.ec/files/public/uazuay-vinculacion-proyecto-capacitacion-artesanos-fundacion-atasim.pdf,<urlopen error [Errno 104] Connection reset by peer>
+https://uwispace.sta.uwi.edu/bitstreams/ddbde1ff-16a9-434a-a888-0516bb62603f/download,<urlopen error [Errno 104] Connection reset by peer>
+https://terra.regione.sicilia.it/storage/2023/02/Rapporto_I_Servizi_di_Consulenza_i_Italia_DEFINITIVO.pdf,HTTP Error 404: Not Found
+https://hephaestus.nup.ac.cy/feed/rss_2.0/11728/9,HTTP Error 404: Not Found
+https://fmpvs.gov.ba/wp-content/uploads/2017/12/strategija-pruzanja-savjetodavnih-usluga.pdf,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>
+https://db.iseki-food.net/sites/default/files/digital_library_attachments/prirucnik_za_poljoprivredne_proizvodace_0_0.pdf,HTTP Error 404: Not Found
+https://www.moa.gov.cy/moa/ari/ari.nsf/index_en/index_en&print,HTTP Error 404: Not Found
+https://repositoriosdigitales.mincyt.gob.ar/vufind/Record/INTADig_7d6daae84236989327eadbbf7442c62d,<urlopen error [Errno 104] Connection reset by peer>
+https://naas.government.bg/data/media/Sudurjanie%20KP%20po%20podmqrka%202.1.2%20Dimitar%20Vanev.pdf,HTTP Error 404: Not Found
+https://moi.gov.cy/moa/wdd/wdd.nsf/All/E12B994850CA71CCC22582950022ED89/$file/AGROTHS_Dec_2012.pdf,HTTP Error 404: Not Found
+https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/IX/service/downloads,<urlopen error [Errno 104] Connection reset by peer>
+https://old.nzm.cz/file/fdcfe56ee2571cdf5145e3e6ea804ead/17159/PaS_65.pdf,HTTP Error 401: Unauthorized
+https://pollen.chlorofil.fr/toutes-les-innovations/monparam/283/?print=pdf,<urlopen error [Errno 104] Connection reset by peer>
+https://zum.lrv.lt/lt/leidiniai-3/augalu-apsauga/,HTTP Error 403: Forbidden
+https://www.ksau.kherson.ua/files/ipod/Дорадництво%20-%20Аверчев%20О.В.%20-%202024.pdf,'ascii' codec can't encode characters in position 16-26: ordinal not in range(128)
+https://bcnagraria.diba.cat/en/node/150,<urlopen error [Errno 104] Connection reset by peer>
+https://pdf.usaid.gov/pdf_docs/PA00KV2Q.pdf,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://www.undp.org/ukraine/publications/opportunities-sustainable-agricultural-practices-paludiculture-ukraine,HTTP Error 403: Forbidden
+"https://elib.bsu.by/bitstream/123456789/184077/1/Музей%20і%20культурная%20спадчына.%20гісторыя,%20сучаснасць,%20погляд%20у%20будучыню.pdf",'ascii' codec can't encode characters in position 34-38: ordinal not in range(128)
+https://caritas.ua/wp-content/uploads/2025/01/AgriGuide%202024.pdf,HTTP Error 404: Not Found
+https://rep.barsu.by/bitstreams/7212bd4c-4719-4bb7-84d7-79024f86c33d/download,HTTP Error 403: Forbidden
+https://rusneb.ru/library/cnshb/funds/,HTTP Error 403: Forbidden
+https://www.loc.gov/item/2018694153,HTTP Error 403: Forbidden
+https://bsatu.by/sites/default/files/field/file/eumkbgatu01112024.pdf,HTTP Error 404: Not Found
+https://www.undp.org/node/132571,HTTP Error 403: Forbidden
+https://www.vs.ch/documents/5555219/5970789/1738_1_F_09_WEB_Amenagement-alpages.pdf/5a52cda5-7ea0-46df-a675-725be80002ad,<urlopen error [Errno 104] Connection reset by peer>
+https://www.gwp.org/globalassets/global/toolbox/case-studies/asia-and-caucasus/kyrgyzstan.-program-taza-suu-for-improvement-of-rural-water-supply-and-sanitation-conditions-360.pdf,HTTP Error 404: Not Found
+https://gov.uz/ru/agro/pages/vazirlik-me-yoriy-hujjatlari,HTTP Error 403: Forbidden
+https://www.doria.fi/bitstream/10024/78797/1/Pohjanmaa_ELY-keskuksen_julkaisuja_1_2011.pdf,HTTP Error 403: Forbidden
+https://riverbp.net/pdf_cop/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D0%B8%20%D1%82%D0%B5%D1%81%D1%82%D1%8B%20%D0%BD%D0%B0%20%D1%82%D1%83%D1%80%D0%BA%D0%BC%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D0%BC.pdf,HTTP Error 404: Not Found
+https://skm.finna.fi/?lng=en-gb,HTTP Error 403: Forbidden
+https://agrinfosystems.gov.sz/Quality.php,The read operation timed out
+https://www.slu.se/globalassets/ew/org/centrb/epok/aldre-bilder-och-dokument/publikationer/forsoksgardar_sverige.pdf,HTTP Error 404: Not Found
+https://www.statsforvalteren.no/nn/Rogaland/Landbruk-og-mat/Husdyr/?p=2,HTTP Error 404: Not Found
+https://www.dlib.si/stream/URN:NBN:SI:DOC-BWK0PEGT/4cbd53f6-1aaa-4ec4-a167-560a2d4682cb/PDF,<urlopen error [Errno 104] Connection reset by peer>
+https://www.statsforvalteren.no/siteassets/fm-nordland/dokument-fmno/landbruk-og-mat-dokumenter/jordbruk-dokumenter/varonnavisa-2014-komprimert.pdf,HTTP Error 404: Not Found
+https://www.statsforvalteren.no/rogaland/landbruk-og-mat/bioenergi/ny-handbok-for-gardsbaserte-biogassanlegg/,HTTP Error 404: Not Found
+https://slu.se/globalassets/ew/org/centrb/kompetenscentrum-radgivning/nyhetsbrev/nyhetsbrev-nr-2-mars-2021.pdf,HTTP Error 404: Not Found
+https://eios.kgsxa.ru/mod/resource/view.php?id=27054,"HTTP Error 303: The HTTP server returned a redirect error that would lead to an infinite loop.
+The last 30x error message was:
+See Other"
+https://brage.npolar.no/npolar-xmlui/handle/11250/216688?show=full,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://www.statsforvalteren.no/more-og-romsdal/landbruk-og-mat/klima/klimasmarte-landbruksbygg/,HTTP Error 404: Not Found
+https://slu.se/institutioner/husdjurens-utfodring-vard/publikationer,HTTP Error 404: Not Found
+https://www.gov.pl/web/rolnictwo/doradztwo-rolnicze2,<urlopen error [Errno 104] Connection reset by peer>
+https://biodiversitylibrary.org/bibliography/40205,HTTP Error 403: Forbidden
+https://timarit.is/page/929456,HTTP Error 403: 
+https://timarit.is/page/7307395?lang=en,HTTP Error 403: 
+https://lbhi.is/university/researches/published-material,HTTP Error 404: Not Found
+https://digital-collections-portal.library.cornell.edu/collections/chla/about,<urlopen error Tunnel connection failed: 502 Bad Gateway>
+https://repository.si.edu/items/730a54b1-f9e6-40cf-9af0-499d9a0e9389,HTTP Error 403: Forbidden
+https://digital.library.cornell.edu/catalog/chla3074995_2324,HTTP Error 403: Forbidden
+https://eservices.alberta.ca/agriculture-publications.html,HTTP Error 403: Forbidden
+https://dams.usask.ca/taxonomy/term/7891,HTTP Error 403: Forbidden
+https://pembinamanitouarchive.ca/eras/view/4/57/13,HTTP Error 404: Not Found
+https://pir.sa.gov.au/aghistory/publications_and_reports/dep_agriculture_publications,HTTP Error 403: Forbidden
+https://pir.sa.gov.au/aghistory/publications_and_reports/dep_agriculture_publications/bulletins_series_1,HTTP Error 403: Forbidden
+https://www.gov.pl/web/rolnictwo/publikacje.,<urlopen error [Errno 104] Connection reset by peer>
+https://pir.sa.gov.au/aghistory/publications_and_reports/historically_important_documents,HTTP Error 403: Forbidden
+https://uog.edu/extension/popular-publications,HTTP Error 404: Not Found
+https://tocal.nsw.edu.au/publications/digital-publications,HTTP Error 403: Forbidden
+https://pdf.orensau.ru/doc/test/36.03.02-02/UMK/UMKA_0660_36.03.02-02_30.08.17OP__57890.pdf,<urlopen error [Errno 104] Connection reset by peer>
+https://irsau.ru/sveden/files/35.03.04/agronomiya/mu/35.03.04_%d0%911.%d0%92.01.05_%d0%9c%d0%9c_%d0%98%d0%9a%d0%a1%20%d0%b2%20%d0%b0%d0%b3%d1%80%d0%be%d0%bd%d0%be%d0%bc%d0%b8%d0%b8.pdf,<urlopen error [Errno 104] Connection reset by peer>
+https://kauwhatareo.tahurangi.education.govt.nz/te-miro/5637253339.p,HTTP Error 403: Forbidden
+https://collections.westernsydney.edu.au/nodes/browse?page=212,HTTP Error 403: Forbidden
+https://www.wgtn.ac.nz/te-paepae-rauemi/taupanga,HTTP Error 403: Forbidden
+https://livingheritage.lincoln.ac.nz/nodes/view/35866,HTTP Error 405: Not Allowed
+https://www.prlib.ru/en/section/682284?page=1,<urlopen error [Errno 104] Connection reset by peer>
+https://www2.sl.nsw.gov.au/archive/discover_collections/history_nation/agriculture/working/farmers_guides/australian_settlers/index.html,<urlopen error [Errno 104] Connection reset by peer>
+https://gtsvn.uit.no/freecorpus/orig/fao/admin/depts/logmansskrivstovan/1997.12_alit_um_landbunadarvidurskifti_foroya.pdf,<urlopen error [Errno 104] Connection reset by peer>
+https://lokalhistoriewiki.no/wiki/Bibliografi:Byggeskikk_og_bygningsvern,<urlopen error [Errno 104] Connection reset by peer>
+https://lokalhistoriewiki.no/wiki/Bibliografi:Husflid_og_kunsthandverk,<urlopen error [Errno 104] Connection reset by peer>
+https://lokalhistoriewiki.no/wiki/Bibliografi:Skogbruk,<urlopen error [Errno 104] Connection reset by peer>
+https://hillagric.ac.in/edu/cohs/frm/extension_activities.htm,<urlopen error [Errno 104] Connection reset by peer>
+https://uprmweb.uprm.edu/ofarrill/HTMLobj-168/manualagricultores.pdf,<urlopen error [Errno 104] Connection reset by peer>
+https://viewer.samla.no/viewer/om_samla,The read operation timed out

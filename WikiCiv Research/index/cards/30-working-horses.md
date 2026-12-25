@@ -13,7 +13,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Short answer
 - Feed a working horse small quantities [F8]. Give fresh rations daily in a clean container [F11]. Bring a stallion to full feed gradually, starting from small portions [F63].
-- Keep draft donkey loads to no more than one third of body weight, about 40 to 60 kg [F26]. Donkeys may refuse to work beyond three or four hours [F3].
+- Keep draft donkey loads to no more than one third of body weight, i.e. about 40 to 60 kg depending on the donkey's size [F26]. In African field tests, donkeys refused to work beyond three or four hours regardless of how the work was distributed [F3].
 - Walk a hot, exhausted horse until it is cool and its pulse is back to its usual action [F85]. Do not give cold water to a heated horse [F88].
 - Pick out each hoof before each use, working from heel to toe [F35] (donkeys).
 - In the Injibara study, a horse graded 3 or higher on the AAEP 0–5 lameness scale was classed as lame [F133].
@@ -24,7 +24,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Overworking a horse, then suddenly filling its stomach with water or food, often brings on colic [F65].
 - Single-piece yoke bows can be very hard to remove, and strangulation is a great danger. Use yoke bows that unlock so the yoke can be lifted off if a team falls or gets caught [F6] (teams).
 - Do not bleed or physic a sick horse except on competent medical advice [F86].
-- Suspected glanders can endanger people as well as other animals. Call a reputable veterinarian at once [F72].
+- Suspected glanders can endanger people as well as other animals. Always call a reputable veterinarian [F72].
 
 ## The fork
 
@@ -36,7 +36,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Horse jibs in harness | Check for sore shoulders and cure them first; if it still resists, put it down with its head turned and repeat up to three or four times | [F110, F105] |
 | Collar galls the horse, and stuffing or altering the traces does not remove the unequal pressure | Rest the horse and bathe the galled parts with cold salt and water | [F82] |
 | Horse is lame, graded 3 or higher on the AAEP 0–5 scale (Injibara study method) | Class it as lame; rest and treat it | [F133, F138] |
-| Corn on a hoof, or a shoe worn too long | Have the shoe removed; reset shoes about every five or six weeks | [F67, F92] |
+| Corn on a hoof, or a shoe worn too long | Have the shoe removed; shoeing should be done only under an experienced person's supervision, and shoes should be reset as often as every five or six weeks, not left on so long that the hoof contracts | [F67, F92] |
 
 ## Daily feed and water for rest, light and hard work
 - Score body condition from 1 (emaciated) to 9 (obese) [F18].
@@ -69,10 +69,10 @@ From a larger AI model's general knowledge, not from a quoted source.
 - A 300-kg bull made to pull 130 kg works only three or four hours before it tires. The all-day load given for that bull is a 30 kg log [F1].
 - Tropical oxen can pull between one-seventh and one-tenth of their weight for four to five hours per day [F2].
 - Donkeys may refuse to work beyond three or four hours, whatever the load size [F3].
-- Draft donkey: no more than one third of body weight, about 40 to 60 kg. Heavier loads only for shorter times and distances [F26].
+- Draft donkey: no more than one third of body weight, i.e. about 40 to 60 kg depending on size. Heavier loads can be carried for shorter times along shorter distances as an allowed variation [F26].
 - Adult pack donkey: about 40 to 80 kg, depending on local conditions [F28].
 - Pack loads: similar weight and bulk on each side, close to the animal, and tied well [F30, F126].
-- Mules with 105 kg or 130 kg of gravel sacks: two sacks on either side of the harness and one on top [F127].
+- Mules in the Chilean study carried total loads of 105 kg or 130 kg, including harness weight, as gravel in three sacks: two on either side of the harness and one on top [F127].
 - Rest a team about a minute after every 5 to 10 minutes of work during training [F4].
 - Working equids often work several hours a day, often seven days a week, so plan their rest and equipment checks [F120].
 - Donkeys with poor body condition are more prone to harness wounds. Improve body condition before working them hard [F155].
@@ -104,7 +104,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Test it yourself
 Test: lameness check. Tools: level, firm ground, a straight path, and your eyes and hands.
-1. Stand the horse on level ground and watch it at rest. Note which foot it favors [F71, F134].
+1. Watch the horse at rest and in motion, and note which foot it favors [F71, F134].
 2. Watch it in motion and check gait and movement symmetry [F134].
 3. Feel the coronary band and joints for abnormal heat, swelling or pain [F136].
 4. Read the result. Grade the horse on the AAEP 0–5 scale. In the Injibara study, a grade of 3 or higher was classed as lame; owners should rest and treat lame horses [F133, F138].

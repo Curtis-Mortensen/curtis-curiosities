@@ -14,7 +14,7 @@
 
 ## Dangers
 
-- When sanitation and water systems collapse, hunger overlaps with dehydration, toxins and infectious disease [F21].
+- In Gaza, as the document describes, collapse of sanitation and water systems produced conditions where hunger overlapped with toxins, dehydration and infectious disease [F21].
 - Tuberculosis rates rose sharply where shelters were crowded and not disinfected [F14].
 - In the Netherlands in 1945, injury and poisoning made up 18% of all deaths, up from 14.8% in 1944 [F41].
 - Among epilepsy patients in Iran surveyed in February 2019, 36% of those with significant hardship getting drugs reported worsening seizures, against 22% of those without hardship [F31].
@@ -24,17 +24,17 @@
 
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Extra ration coupons you hold, but shops lack goods | Plan your food from goods you can actually buy, not from coupons [F18] | F18 |
-| Water supply or sanitation failing | Prioritise keeping water and sanitation working, since hunger overlaps dehydration, toxins and disease [F21] | F21 |
+| Extra ration coupons you hold, but shops lack goods | Coupons may go unredeemed when goods are short; in besieged Leningrad, supplementary rations often could not be realised [F18] | F18 |
+| Water supply or sanitation failing | Keeping water and sanitation working matters: in Gaza, their collapse went with hunger overlapping dehydration, toxins and disease [F21] | F21 |
 | Crowded shelter with no disinfection | Reduce crowding and disinfect; tuberculosis rose sharply in this setting [F14] | F14 |
-| Workers' bread ration falling | Set up canteens, on-site where possible: 89 were inside plant premises and 64 open-type; workers were 72.8% of diners [F16, F17] | F16, F17 |
+| Workers' bread ration falling | Leningrad set up 153 therapeutic canteens: 89 inside plant premises and 64 open-type; workers were 72.8% of diners [F16, F17] | F16, F17 |
 | Imported antiepileptic drug supply cut, domestic version available | Hardship was higher among patients on imported drugs (72% vs 30% on domestic drugs); this association does not show that switching would help [F32] | F32 |
 | Pregnant or breastfeeding women, shortage deepening | Do not assume extra rations will last; they became unsustainable at the famine peak [F45] | F45 |
 
 ## What ran out first and what people died of
 
 - Up to 90% of workers in besieged Leningrad industrial enterprises had alimentary dystrophy by spring 1942 [F10].
-- Mortality among workers at the Kirov plant reached 20–25% in 1941–1942 [F11].
+- Mortality among workers at the Kirov plant reached 20–25% during the siege-era shortages the document describes [F11].
 - At the Optical-Mechanical plant, about 1,500 people died of hunger in the winter of 1941–1942 [F12].
 - Among Kirov plant workers in winter 1941–1942, the scurvy sickness rate reached 40% [F13].
 - Hunger and thirst made up less than 1% of war-related deaths in the Netherlands in 1944 but 23% in 1945 [F40].
@@ -58,7 +58,7 @@
 - Extra coupons, often impossible to redeem for lack of goods, did not improve nutrition in besieged Leningrad [F18].
 - In colonial India, grain price liberalisation, aggressive taxation and enforced cash-crop cultivation undermined local food systems [F26].
 - In postcolonial India, structural adjustment programmes in the 1980s and 1990s cut public health spending as chronic disease burdens rose [F27].
-- In southern Iran, during sanctions, access to deferoxamine fell by about 70% and access to deferasirox by about 50% (2009 compared with 2012) [F29].
+- At one hematology centre in southern Iran, thalassaemia patients' access to deferoxamine fell by about 70% and deferasirox by about 50% during sanctions (2009 compared with 2012) [F29].
 - In southern Iran, access to lyophilised factor VIII fell from 96.7% to 3.3%, and bleeding episodes tripled [F30].
 - In Iran after the 2018 reimposition of sanctions, the estimated annual cost of a healthy diet was 3.6 times what the average family spent on food [F33].
 - In rural Iran, food insecurity rose from 25.17% to 29.2% between 2017 and 2019 [F34].
@@ -66,7 +66,7 @@
 
 ## What recovered quickly and what took decades
 
-- In the Netherlands famine provinces, the famine lasted six months [F25], and caloric intake did not recover until June 1945 [F46].
+- In the Netherlands, the Dutch famine lasted six months [F25]; in the western famine provinces, caloric intake did not recover until June 1945 [F46].
 - Dutch Hunger Winter research links famine in the womb to higher rates of Type 2 diabetes and cardiovascular disease decades later [F22].
 - Early-pregnancy famine exposure can cause glucose, lipid and cardiovascular changes decades later, even when birth weight is normal [F24].
 
@@ -76,13 +76,13 @@
 Tools: every supplementary coupon you hold, a notebook, and a list of goods the shop sells.
 
 1. Count the supplementary coupons you hold [F18].
-2. For one week, try to redeem one coupon each day for goods, and record whether each attempt succeeds [F18].
-3. Read the result: if most attempts fail, do not count the coupons in your food plan [F18].
+2. Check whether supplementary coupons can actually be redeemed for goods; in Leningrad's second half of 1943 they often could not be, due to chronic shortage [F18].
+3. Note the gap: in Leningrad's second half of 1943, supplementary coupons often could not be redeemed for goods because of chronic shortage [F18].
 
 **Test 2: bread weight trend.**
 Tools: a kitchen scale that reads in grams.
 
-1. Weigh each day's bread issue in grams for seven days [F9].
+1. Note the daily bread ration for a worker in grams; in Leningrad it was 800 g in September 1941 [F9].
 2. Read the result: in Leningrad, a worker's ration fell from 800 g to 250 g in about two months [F9]. Compare your weights with those points.
 
 ## Write down

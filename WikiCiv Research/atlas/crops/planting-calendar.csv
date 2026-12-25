@@ -1,0 +1,1511 @@
+place,crop,plant_from,plant_to,harvest_from,harvest_to,days_in_ground,average_temp_at_planting_c,latitude,source
+Alabama,Cotton,4/12,6/6,9/22,12/15,177.5,20.39,32.914,USDA UPHD
+Alabama,Groundnuts,4/16,6/6,9/4,11/1,144.5,21.95,31.294,USDA UPHD
+Alabama,Maize,3/5,5/18,7/21,11/2,153,15.99,33.317,USDA UPHD
+Alabama,Sorghum,4/1,7/1,9/1,12/15,160,21.40,32.745,USDA UPHD
+Alabama,Soybeans,4/30,7/3,9/28,12/8,154.5,22.54,33.632,USDA UPHD
+Alabama,Wheat.Winter,10/2,12/12,5/1,7/1,206,13.46,33.138,USDA UPHD
+Alaska,Barley,5/5,6/5,8/20,10/5,114.5,NA,NA,USDA UPHD
+Alaska,Oats,5/5,6/5,9/1,10/10,123,8.466,61.347,USDA UPHD
+Albania,Barley.Winter,10/16,12/15,5/17,6/30,205,5.640,41.210,GIEWS
+Albania,Maize,4/16,6/16,8/16,10/31,129.5,15.69,41.149,GIEWS
+Albania,Multiple.Forage,11/1,4/30,5/22,10/31,193,NA,NA,GIEWS
+Albania,Oats.Winter,10/16,12/15,5/17,6/30,205,8.085,40.881,GIEWS
+Albania,Other.Spring field vegetables,4/16,5/17,8/17,10/15,137,NA,NA,GIEWS
+Albania,Other.Spring greenhouses vegetables,2/15,3/16,9/1,10/31,213.5,NA,NA,GIEWS
+Albania,Other.Winter vegetables,10/16,12/6,2/14,4/15,125.5,NA,NA,GIEWS
+Albania,Potatoes,2/15,4/16,5/17,9/14,121,6.529,41.175,GIEWS
+Albania,Pulses,4/16,6/26,7/16,8/31,78.5,16.50,40.981,GIEWS
+Albania,Rye.Winter,10/16,12/15,5/17,6/30,205,5.666,41.189,GIEWS
+Albania,Wheat.Winter,10/16,12/15,5/1,6/30,197,9.907,40.936,GIEWS
+Algeria,Barley.Winter,10/11,1/20,6/11,7/21,212.5,9.850,35.591,GIEWS
+Algeria,Rice,3/13,6/22,9/11,10/21,151.5,15.34,35.922,GIEWS
+Algeria,Sorghum,10/11,1/20,6/11,8/21,228,10.27,36.053,GIEWS
+Algeria,Sugarbeets,2/10,3/22,7/12,8/21,152,NA,NA,GIEWS
+Algeria,Wheat.Winter,10/11,1/20,6/10,8/21,227.5,10.27,35.739,GIEWS
+Altai Krai,Barley,5/21,5/31,,,102.5,14.40,52.620,Crop Explorer
+Altai Krai,Millet,5/21,5/31,,,86.5,NA,NA,Crop Explorer
+Altai Krai,Oats,5/1,5/11,,,113.5,9.763,52.619,Crop Explorer
+Altai Krai,Other.Buckwheat,5/21,6/10,,,90,NA,NA,Crop Explorer
+Altai Krai,Rye.Winter,8/10,8/31,,,342,16.44,52.618,Crop Explorer
+Altai Krai,Wheat,5/10,5/21,,,99,12.41,52.620,Crop Explorer
+Andhra Pradesh,Cotton,2/12,4/1,7/16,8/26,150.5,28.41,14.343,imdagrimet
+Andhra Pradesh,Cotton,6/4,8/12,11/12,1/28,165,30.02,16.142,imdagrimet
+Andhra Pradesh,Cotton,7/2,8/26,1/15,3/4,193.5,27.97,15.477,imdagrimet
+Andhra Pradesh,Groundnuts,4/23,6/17,8/6,9/30,105,30.50,18.403,imdagrimet
+Andhra Pradesh,Groundnuts,6/11,7/22,10/1,11/18,115.5,29.63,17.802,imdagrimet
+Andhra Pradesh,Groundnuts,6/25,8/12,10/15,12/2,112,28.48,13.581,imdagrimet
+Andhra Pradesh,Groundnuts,6/25,8/19,10/8,12/2,105,27.60,14.665,imdagrimet
+Andhra Pradesh,Groundnuts.2,11/5,12/23,2/26,4/15,113,NA,NA,imdagrimet
+Andhra Pradesh,Groundnuts.2,9/10,10/7,12/17,1/21,102,NA,NA,imdagrimet
+Andhra Pradesh,Millet,5/21,7/8,8/27,10/7,94.5,32.51,14.343,imdagrimet
+Andhra Pradesh,Millet,5/7,7/1,8/6,9/30,91,32.23,16.199,imdagrimet
+Andhra Pradesh,Millet,6/11,7/22,9/10,10/21,91,29.05,15.477,imdagrimet
+Andhra Pradesh,Millet,6/4,7/15,8/20,9/30,77,29.33,18.480,imdagrimet
+Andhra Pradesh,Rice,5/14,6/17,8/27,9/30,105,32.42,14.547,imdagrimet
+Andhra Pradesh,Rice,5/21,8/12,10/15,1/7,147.5,29.53,17.805,imdagrimet
+Andhra Pradesh,Rice,5/28,6/24,10/22,11/11,143.5,31.29,18.133,imdagrimet
+Andhra Pradesh,Rice,5/28,7/1,9/17,10/14,108.5,30.18,17.034,imdagrimet
+Andhra Pradesh,Rice,5/7,6/24,10/15,11/18,154,32.25,16.576,imdagrimet
+Andhra Pradesh,Rice,6/11,7/22,11/5,12/2,140,28.23,18.212,imdagrimet
+Andhra Pradesh,Rice,7/2,8/19,12/3,12/30,143.5,28.03,14.902,imdagrimet
+Andhra Pradesh,Sorghum,6/11,7/8,9/10,9/30,87.5,31.04,15.573,imdagrimet
+Andhra Pradesh,Sorghum,6/4,7/15,9/17,11/4,108.5,28.81,16.919,imdagrimet
+Andhra Pradesh,Sorghum,6/4,7/8,9/24,10/28,112,29.84,18.443,imdagrimet
+Andhra Pradesh,Sorghum,7/2,7/29,10/22,11/25,115.5,28.25,15.477,imdagrimet
+Andhra Pradesh,Sorghum.2,10/22,11/25,2/5,3/11,106,26.45,14.343,imdagrimet
+Andhra Pradesh,Sorghum.2,9/17,10/14,1/1,1/28,106,27.32,15.477,imdagrimet
+Angola,Maize,9/1,11/15,3/1,4/30,173.5,21.12,-12.30,GIEWS
+Angola,Millet,11/1,12/31,5/1,6/30,181,22.14,-11.24,GIEWS
+Angola,Potatoes,8/11,9/20,1/10,5/21,197.5,21.33,-11.25,GIEWS
+Angola,Rice,10/11,12/21,3/12,5/21,151.5,22.22,-11.27,GIEWS
+Angola,Sorghum,11/1,1/16,5/1,6/30,173,25.09,-16.77,GIEWS
+Angola,Wheat.Winter,5/1,5/31,10/1,10/31,153,21.01,-11.22,GIEWS
+Argentina,Barley.Winter,6/12,9/20,11/10,1/19,136,9.077,-36.76,GIEWS
+Argentina,Cotton,9/3,11/29,2/16,6/28,188.5,22.49,-27.18,MWCACP Updates
+Argentina,Groundnuts,9/26,12/30,2/27,6/28,167,20.41,-33.58,MWCACP Updates
+Argentina,Maize,9/9,12/6,3/1,5/30,174,18.12,-33.12,Avg GMu
+Argentina,Millet,9/11,12/15,12/15,5/21,126,18.45,-33.63,GIEWS
+Argentina,Oats.Winter,7/1,8/11,11/1,12/31,132.5,10.52,-33.63,Crop Explorer
+Argentina,Rice,8/30,12/15,2/28,6/24,186.5,20.12,-30.24,Avg GMu
+Argentina,Sorghum,10/7,12/31,4/2,7/28,193,22.12,-31.12,MWCACP Updates
+Argentina,Soybeans,10/30,12/30,3/30,5/30,151,22.03,-32.42,MWCACP Updates
+Argentina,Soybeans.2,1/1,2/5,4/29,6/29,131,NA,NA,MWCACP Updates
+Argentina,Sugarcane,5/1,12/1,5/1,12/1,0,NA,NA,MWCACP Updates
+Argentina,Sunflower,9/3,12/26,2/15,5/16,153,17.71,-35.18,MWCACP Updates
+Argentina,Wheat.Winter,5/7,8/21,10/31,1/22,165.5,9.869,-34.42,Avg GMu
+Arizona,Barley.Winter,11/10,2/1,5/15,7/1,168,10.75,33.030,USDA UPHD
+Arizona,Cotton,3/15,5/15,9/15,12/25,204,19.02,33.060,USDA UPHD
+Arizona,Maize,3/15,6/1,9/1,12/1,176.5,17.59,32.390,USDA UPHD
+Arizona,Potatoes,12/15,2/15,4/15,7/1,128.5,10.98,33.216,USDA UPHD
+Arizona,Wheat.Winter,11/10,2/1,5/15,7/1,168,11.63,32.928,USDA UPHD
+Arkansas,Cotton,4/24,5/31,9/22,11/24,164,20.79,34.924,USDA UPHD
+Arkansas,Maize,4/3,5/25,8/16,10/11,137,18.56,34.990,USDA UPHD
+Arkansas,Oats.Winter,10/2,11/26,6/8,7/5,235,14.51,34.254,USDA UPHD
+Arkansas,Rice,4/7,6/2,8/26,10/25,143,19.51,35.100,USDA UPHD
+Arkansas,Sorghum,4/6,6/9,8/24,10/24,138.5,19.99,34.955,USDA UPHD
+Arkansas,Soybeans,5/4,7/7,9/25,11/29,144.5,24.08,34.977,USDA UPHD
+Arkansas,Wheat.Winter,10/3,11/27,6/8,7/5,234,13.86,34.920,USDA UPHD
+Armenia,Multiple.Spring,4/1,6/30,8/1,9/30,107,NA,NA,GIEWS
+Armenia,Wheat.Winter,8/1,10/31,5/1,7/31,273,15.77,40.186,GIEWS
+Assam,Other.Jute,5/7,6/10,8/20,9/23,105,NA,NA,imdagrimet
+Assam,Other.Mustard,10/15,12/2,1/15,2/25,88.5,NA,NA,imdagrimet
+Assam,Other.Mustard,10/8,11/11,1/8,2/11,92,NA,NA,imdagrimet
+Assam,Other.Mustard,8/20,9/23,11/26,12/30,98,NA,NA,imdagrimet
+Assam,Rapeseed.Winter,10/15,12/2,1/15,2/25,88.5,21.78,27.319,imdagrimet
+Assam,Rice,5/21,6/24,10/15,11/18,147,27.21,27.332,imdagrimet
+Assam,Rice,5/21,7/8,10/15,11/25,143.5,27.56,26.336,imdagrimet
+Assam,Rice,5/28,7/15,10/8,12/2,136.5,27.89,26.382,imdagrimet
+Assam,Rice,6/11,7/22,10/29,12/9,140,26.80,24.769,imdagrimet
+Assam,Rice,6/25,8/5,11/12,12/9,133,28.09,26.680,imdagrimet
+Assam,Rice,6/4,7/22,9/24,12/9,126,27.68,26.242,imdagrimet
+Assam,Rice.2,10/29,12/2,3/12,4/22,137.5,20.86,27.047,imdagrimet
+Assam,Rice.3,2/19,4/8,6/11,8/12,119,NA,NA,imdagrimet
+Assam,Rice.3,3/12,4/22,7/9,9/2,126,NA,NA,imdagrimet
+Assam,Sugarcane,2/26,4/1,11/12,1/7,270,NA,NA,imdagrimet
+Australia,Rapeseed,4/15,7/1,10/18,12/31,184.5,NA,NA,MWCACP Updates
+Australia,Sugarcane,6/28,12/31,6/28,12/31,0,NA,NA,MWCACP
+Azerbaijan,Cotton,4/1,4/30,9/1,10/31,168.5,12.85,40.066,GIEWS
+Azerbaijan,Multiple.Spring,3/1,4/30,7/1,8/31,122.5,NA,NA,GIEWS
+Azerbaijan,Multiple.Winter,11/1,12/31,6/1,7/31,212,NA,NA,GIEWS
+Azerbaijan,Potatoes,4/1,5/31,8/1,9/30,122,15.20,40.066,GIEWS
+Azerbaijan,Potatoes.early,2/1,3/31,6/1,7/31,121,NA,NA,GIEWS
+Bangladesh,Potatoes,10/1,12/31,3/21,5/21,156,23.51,24.159,GIEWS
+Bangladesh,Rice,5/31,8/10,10/30,12/26,145,28.47,23.993,MWCACP Updates
+Bangladesh,Rice.2,11/7,1/30,4/17,5/28,139.5,19.59,23.993,MWCACP Updates
+Bangladesh,Rice.3,3/7,5/22,6/29,8/19,101.5,NA,NA,MWCACP Updates
+Bangladesh,Sorghum,5/12,10/10,11/20,12/31,137,28.51,24.143,GIEWS
+Bangladesh,Wheat.Winter,11/11,1/11,3/22,4/30,120,20.04,24.433,GIEWS
+Bashkir ASSR,Barley,5/10,5/21,,,133,NA,NA,Crop Explorer
+Bashkir ASSR,Oats,5/10,5/21,,,103.5,NA,NA,Crop Explorer
+Bashkir ASSR,Rye.Winter,8/20,8/31,,,337,15.14,54.212,Crop Explorer
+Bashkir ASSR,Wheat,5/1,5/21,,,103,11.79,54.212,Crop Explorer
+Bashkir ASSR,Wheat.Winter,8/20,8/31,,,348.5,15.14,54.212,Crop Explorer
+Belarus,Barley,4/1,5/31,8/6,10/5,127,10.16,53.616,GIEWS
+Belarus,Multiple.Spring,4/1,6/30,7/1,9/30,91.5,NA,NA,GIEWS
+Belarus,Multiple.Winter,8/15,10/31,7/1,8/15,304,NA,NA,GIEWS
+Belarus,Rye.Winter,8/15,9/20,7/6,8/15,327,14.19,53.615,GIEWS
+Benin,Cassava,5/1,6/30,12/1,1/31,214.5,27.25,7.8022,GIEWS
+Benin,Maize,3/1,4/30,8/1,9/30,153,29.25,7.5914,GIEWS
+Benin,Maize.2,8/1,9/30,12/1,1/31,122.5,25.69,7.5961,GIEWS
+Benin,Millet,5/1,7/31,10/1,11/30,137.5,27.58,10.108,GIEWS
+Benin,Rice,4/1,5/31,8/1,9/30,122,30.02,9.8558,GIEWS
+Benin,Rice.irrigated,5/1,7/31,11/1,12/31,168.5,NA,NA,GIEWS
+Benin,Sorghum,5/1,7/31,10/1,11/30,137.5,27.30,9.7171,GIEWS
+Benin,Yams,2/1,3/31,7/1,1/31,228,29.45,8.3525,GIEWS
+Bolivia,Barley,10/11,12/20,3/12,5/21,152,23.35,-17.78,GIEWS
+Bolivia,Maize,9/11,11/21,3/11,5/21,181,20.85,-18.46,GIEWS
+Bolivia,Potatoes,8/11,11/21,3/11,5/20,196,14.31,-18.24,GIEWS
+Bolivia,Rice,11/1,11/30,3/11,5/21,151,25.41,-16.95,GIEWS
+Bolivia,Soybeans,11/1,11/30,4/11,5/21,166.5,26.88,-17.69,GIEWS
+Bolivia,Sweet.Potatoes,12/1,12/31,5/12,8/20,197,23.40,-17.79,GIEWS
+Bolivia,Wheat.Winter,11/11,12/20,4/11,6/21,167,20.79,-18.17,GIEWS
+Botswana,Maize,11/15,1/31,4/16,6/15,143.5,25.14,-22.88,GIEWS
+Botswana,Millet,11/10,12/21,5/11,6/20,181.5,25.03,-20.73,GIEWS
+Botswana,Sorghum,12/1,1/31,5/1,6/30,150.5,25.28,-22.90,GIEWS
+Botswana,Wheat.Winter,5/1,5/31,10/1,10/31,153,16.91,-23.09,GIEWS
+Brazil,Barley.Winter,5/11,7/21,10/11,12/21,153,13.84,-26.92,GIEWS
+Brazil,Sorghum,10/11,3/22,4/12,8/21,167.5,24.60,-17.79,GIEWS
+Brazil (Center-South),Cotton,8/31,11/23,1/27,5/30,168.5,24.36,-17.75,MWCACP Updates
+Brazil (Center-South),Maize,10/18,12/31,1/28,6/20,136.5,22.64,-22.95,MWCACP Updates
+Brazil (Center-South),Maize.2,1/1,2/27,6/1,9/15,175.5,23.84,-22.95,Avg GMu
+Brazil (Center-South),Rice,10/13,12/31,1/28,5/28,127.5,22.54,-25.13,MWCACP
+Brazil (Center-South),Soybeans,10/18,12/31,2/28,6/1,142.5,23.45,-21.50,MWCACP Updates
+Brazil (Center-South),Sugarcane,4/30,10/28,4/30,10/28,0,NA,NA,MWCACP Updates
+Brazil (Center-South),Wheat.Winter,3/28,5/27,8/29,11/30,170.5,19.00,-24.05,MWCACP Updates
+Brazil (North & Northeast),Rice,1/1,2/28,5/28,8/31,165.5,26.15,-6.289,MWCACP
+Brazil (Northeast),Cotton,3/30,5/29,7/29,1/29,183,24.78,-10.07,MWCACP Updates
+Brazil (Northeast),Maize.Exclude,3/4,5/28,10/1,12/31,214,NA,NA,MWCACP
+Brazil (Northeast),Sugarcane,8/30,3/31,8/30,3/31,0,NA,NA,MWCACP Updates
+Brazil (Rio Grande do Sul),Wheat.Winter,4/29,6/29,9/27,12/30,167.5,15.69,-28.31,MWCACP Updates
+Bulgaria,Maize,3/25,5/27,8/12,10/11,138.5,12.77,43.352,MWCACP Updates
+Bulgaria,Wheat.Winter,8/30,11/2,6/13,8/12,285,14.82,43.073,MWCACP Updates
+Burkina Faso,Maize,4/1,6/30,8/1,11/30,137.5,31.35,11.691,GIEWS
+Burkina Faso,Millet,5/1,7/31,9/1,12/31,138,30.37,12.695,GIEWS
+Burkina Faso,Rice,12/1,12/31,3/1,4/30,105,25.68,11.612,GIEWS
+Burkina Faso,Sorghum,5/1,7/31,9/1,12/31,138,29.91,12.393,GIEWS
+Burma (Myanmar),Rice,5/1,7/4,10/4,12/20,162.5,27.66,18.402,MWCACP
+Burma (Myanmar),Rice.2,10/28,12/31,3/10,6/12,148,24.29,18.402,MWCACP
+Burundi,Maize,9/1,10/31,1/1,2/28,121,20.51,-3.274,GIEWS
+Burundi,Maize.2,2/1,3/31,6/1,7/31,121,19.95,-3.274,GIEWS
+Burundi,Pulses,9/1,10/31,12/1,1/31,91.5,20.52,-3.263,GIEWS
+Burundi,Pulses.2,2/1,3/31,5/1,6/30,90,NA,NA,GIEWS
+Burundi,Sorghum,9/1,10/31,1/1,2/28,121,20.52,-3.242,GIEWS
+Burundi,Sorghum.2,2/1,3/31,6/1,7/31,121,19.97,-3.240,GIEWS
+California,Barley,2/20,5/15,8/15,10/1,157.5,11.21,37.523,USDA UPHD
+California,Barley.Winter,9/15,4/30,5/15,8/15,174.5,5.864,37.523,USDA UPHD
+California,Cotton,4/1,5/15,10/1,11/15,183.5,16.35,36.263,USDA UPHD
+California,Maize,3/15,7/15,9/1,12/1,154.5,18.45,37.919,USDA UPHD
+California,Oats,2/20,5/30,8/15,10/1,150,13.24,37.433,USDA UPHD
+California,Oats.Winter,9/15,3/15,6/15,9/1,221.5,6.976,37.433,USDA UPHD
+California,Pulses,4/1,7/1,8/1,11/15,129.5,18.37,37.605,USDA UPHD
+California,Rice,5/1,6/5,9/15,11/1,143,19.03,39.140,USDA UPHD
+California,Sugarbeets,8/15,10/30,4/1,8/15,259,24.23,35.055,USDA UPHD
+California,Wheat.Winter,10/15,2/15,6/1,8/1,198,7.858,36.734,USDA UPHD
+Cambodia,Maize,5/1,6/30,9/1,10/31,123,28.46,12.463,GIEWS
+Cambodia,Rice,6/1,10/16,12/1,2/28,159,27.58,12.003,GIEWS
+Cambodia,Rice.2,11/1,1/31,3/1,4/30,104.5,25.36,12.003,GIEWS
+Cameroon,Cassava,5/1,6/30,12/1,1/31,214.5,24.17,5.8986,GIEWS
+Cameroon,Maize,3/1,6/30,7/1,10/31,122.5,24.76,6.5950,GIEWS
+Cameroon,Maize.2,8/1,9/30,12/1,1/31,122.5,22.08,6.6199,GIEWS
+Cameroon,Millet,5/1,7/31,9/1,11/30,122.5,23.93,7.4076,GIEWS
+Cameroon,Rice,5/1,7/31,11/1,12/31,168.5,23.78,7.3035,GIEWS
+Cameroon,Sorghum,5/1,7/31,9/1,11/30,122.5,23.82,7.3243,GIEWS
+Cameroon,Yams,2/1,3/31,7/1,1/31,228,24.26,5.5883,GIEWS
+"Canadian Prairies (Alberta, Saskatchewan, Manitoba)",Barley,4/26,6/5,8/15,10/13,120.5,10.73,51.727,MWCACP Updates
+"Canadian Prairies (Alberta, Saskatchewan, Manitoba)",Rapeseed,4/28,6/5,8/16,10/13,120,NA,NA,MWCACP Updates
+"Canadian Prairies (Alberta, Saskatchewan, Manitoba)",Wheat,4/25,6/5,8/16,10/13,121.5,10.94,51.242,MWCACP Updates
+Cape Verde,Maize,7/1,8/31,10/1,12/31,107,23.47,15.485,GIEWS
+Cape Verde,Pulses,7/1,8/31,10/1,12/31,107,23.47,15.485,GIEWS
+Central African Republic,Cassava,5/1,6/30,12/1,1/31,214.5,25.01,5.8541,GIEWS
+Central African Republic,Millet,6/1,7/31,10/1,11/15,114.5,24.54,7.6172,GIEWS
+Central African Republic,Rice,5/1,8/31,11/15,12/31,160,24.26,5.8917,GIEWS
+Central African Republic,Sorghum,6/1,6/30,10/11,11/15,135,24.76,7.1388,GIEWS
+Central African Republic,Yams,2/1,3/31,7/1,1/31,228,26.34,5.0773,GIEWS
+Central African Republic (South),Maize,3/16,3/31,7/1,8/31,130,26.57,5.1008,GIEWS
+Central African Republic (South),Maize.2,8/1,9/15,12/1,12/31,114.5,23.93,5.1008,GIEWS
+Central and Western Ukraine,Barley,4/1,4/20,,,109.5,7.478,49.719,Crop Explorer
+Central and Western Ukraine,Maize,5/1,5/21,,,154,13.80,49.346,Crop Explorer
+Central and Western Ukraine,Millet,5/1,5/20,,,121.5,13.41,49.856,Crop Explorer
+Central and Western Ukraine,Oats,4/1,4/20,,,130.5,7.205,50.161,Crop Explorer
+Central and Western Ukraine,Other.Buckwheat,5/10,5/31,,,111,NA,NA,Crop Explorer
+Central and Western Ukraine,Rye.Winter,8/20,9/9,,,325,15.80,50.335,Crop Explorer
+Central and Western Ukraine,Wheat.Winter,8/20,9/10,,,332,16.00,49.865,Crop Explorer
+Chad,Maize,6/1,7/31,9/1,10/31,92,28.66,11.698,GIEWS
+Chad,Millet,5/1,7/31,9/1,10/31,107.5,30.36,12.575,GIEWS
+Chad,Rice,6/1,7/31,8/1,11/30,91.5,25.97,9.1374,GIEWS
+Chad,Sorghum,6/1,7/31,9/1,11/30,107,27.58,10.709,GIEWS
+Chelyabinsk,Barley,5/10,5/21,,,122.5,12.68,54.032,Crop Explorer
+Chelyabinsk,Oats,5/1,5/20,,,119,11.37,54.030,Crop Explorer
+Chelyabinsk,Rye.Winter,8/10,8/31,,,342,16.02,54.029,Crop Explorer
+Chelyabinsk,Wheat,5/1,5/10,,,119,10.07,54.032,Crop Explorer
+Chile,Barley.Winter,6/11,10/20,12/10,2/19,152,7.299,-38.54,GIEWS
+Chile,Maize,9/10,12/19,2/9,5/20,152,13.60,-33.77,GIEWS
+Chile,Rice,10/11,12/20,3/12,5/11,147,15.20,-35.21,GIEWS
+Chile,Sugarbeets,8/16,10/20,3/11,8/16,253.5,9.810,-36.07,GIEWS
+Chile,Wheat.Winter,4/11,8/20,12/10,2/19,213,7.327,-37.58,GIEWS
+China,Cotton,3/30,5/16,8/30,10/30,160,15.95,35.195,MWCACP Updates
+China,Groundnuts,4/23,6/5,9/8,10/31,143,20.61,32.208,MWCACP Updates
+China,Rapeseed.Winter,11/1,12/30,3/29,5/29,149,7.802,30.803,MWCACP Updates
+China,Rice,2/25,4/30,5/29,7/29,91.5,15.66,26.240,MWCACP Updates
+China,Rice,3/31,6/2,8/3,10/3,124,17.58,32.395,MWCACP Updates
+China,Rice.2,5/31,8/2,10/3,12/2,123.5,27.20,26.240,MWCACP Updates
+China,Sugarbeets,3/31,5/13,9/30,11/30,192,8.715,43.777,MWCACP Updates
+China,Sugarcane,10/31,4/26,10/31,4/26,0,NA,NA,MWCACP Updates
+China (North China Plain and Manchuria),Maize,4/8,6/11,8/12,10/11,124,16.31,39.884,MWCACP Updates
+China (North China Plain and Manchuria),Soybeans,3/31,6/3,8/31,10/30,151,13.19,40.830,MWCACP Updates
+China (North China Plain),Wheat.Winter,8/30,10/29,5/16,6/27,250,18.56,34.829,MWCACP Updates
+"China (Sichuan, Hubei and Hunan)",Cotton,3/30,5/16,8/1,9/30,130.5,18.02,30.284,MWCACP Updates
+China (South),Soybeans,2/14,4/19,7/17,9/15,151,13.01,26.836,MWCACP Updates
+China (north),Wheat,2/28,4/29,7/9,8/22,123,2.286,41.162,MWCACP Updates
+China (south),Maize,2/9,4/13,6/30,8/29,139.5,12.11,27.458,MWCACP Updates
+Colombia,Barley,1/10,5/21,6/11,9/20,137,20.39,4.7381,GIEWS
+Colombia,Maize,2/9,4/21,8/1,9/30,167.5,23.61,6.0079,GIEWS
+Colombia,Rice,2/9,3/22,8/11,10/20,197.5,22.64,4.6666,GIEWS
+Colombia,Sorghum,1/10,4/21,5/12,8/19,121,23.82,6.6088,GIEWS
+Colombia,Soybeans,8/11,9/20,12/11,2/19,137,23.96,3.8163,GIEWS
+Colombia,Wheat,2/9,4/20,6/10,9/20,137,19.83,4.5049,GIEWS
+Colorado,Barley,3/15,5/15,7/10,9/20,122.5,5.732,38.423,USDA UPHD
+Colorado,Maize,4/15,6/1,10/1,12/1,176,13.36,39.935,USDA UPHD
+Colorado,Oats,3/15,5/25,7/10,9/30,122.5,7.641,38.807,USDA UPHD
+Colorado,Potatoes,5/1,6/1,9/5,10/15,131.5,10.44,37.837,USDA UPHD
+Colorado,Potatoes.summer,4/10,5/25,8/1,10/10,125.5,NA,NA,USDA UPHD
+Colorado,Pulses,5/15,7/1,8/25,10/15,104,17.77,39.643,USDA UPHD
+Colorado,Sorghum,5/10,7/1,9/25,11/25,142.5,19.74,38.063,USDA UPHD
+Colorado,Sugarbeets,3/25,5/5,10/5,11/10,191.5,8.659,40.352,USDA UPHD
+Colorado,Wheat.Exclude,3/25,5/25,7/25,10/5,127.5,NA,NA,USDA UPHD
+Colorado,Wheat.Winter,8/25,10/10,6/25,8/10,304,16.53,39.515,USDA UPHD
+Congo,Cassava,4/1,8/31,9/1,3/31,182.5,22.87,-3.023,GIEWS
+Congo,Maize,8/1,11/30,12/1,2/28,106,24.04,-1.720,GIEWS
+Congo,Maize.2,2/1,3/31,6/1,7/31,121,25.20,-1.720,GIEWS
+Congo,Yams,2/1,3/31,7/1,12/31,212.5,25.20,-1.745,GIEWS
+Congo Dem. Rep.,Millet,4/1,6/30,9/1,11/30,153,24.34,-6.019,GIEWS
+Congo Dem. Rep.,Sorghum,4/1,6/30,9/1,11/30,153,23.17,-6.700,GIEWS
+Congo Dem. Rep.,Yams,2/1,3/31,7/1,12/31,212.5,24.07,-2.837,GIEWS
+Congo Dem. Rep. (Centre),Maize,7/1,9/30,11/1,1/31,123,23.86,-5.755,GIEWS
+Congo Dem. Rep. (Centre),Maize.2,11/1,1/31,3/1,5/31,120,23.82,-5.755,GIEWS
+Congo Dem. Rep. (Extr-South),Maize,11/1,12/31,3/1,5/31,135.5,22.22,-10.30,GIEWS
+Congo Dem. Rep. (North),Cassava,4/1,8/31,9/1,3/31,182.5,23.56,3.3005,GIEWS
+Congo Dem. Rep. (North),Maize,6/1,7/31,10/1,11/30,122,23.46,3.4042,GIEWS
+Congo Dem. Rep. (North),Maize.2,2/1,3/31,6/1,7/31,121,25.34,3.4042,GIEWS
+Congo Dem. Rep. (North),Rice,7/1,8/31,11/1,11/30,107,22.31,3.0160,GIEWS
+Congo Dem. Rep. (South),Cassava,10/1,2/28,3/1,9/30,182.5,23.32,-6.049,GIEWS
+Congo Dem. Rep. (South),Maize,9/1,10/31,1/1,2/28,121,24.36,-8.063,GIEWS
+Congo Dem. Rep. (South),Maize.2,1/1,2/28,5/1,6/30,121,23.58,-8.063,GIEWS
+Congo Dem. Rep. (South),Rice,12/1,1/31,5/1,5/31,135.5,22.69,-4.452,GIEWS
+Costa Rica,Maize,4/1,5/31,8/1,9/30,122,27.14,10.431,GIEWS
+Costa Rica,Maize.2,8/1,9/30,11/1,1/31,107.5,25.83,10.431,GIEWS
+Costa Rica,Rice,4/1,5/31,8/1,9/30,122,27.05,10.329,GIEWS
+Costa Rica,Rice.2,8/1,9/30,11/1,1/31,107.5,25.78,10.329,GIEWS
+Costa Rica,Sorghum,9/1,12/20,4/1,4/20,166.5,NA,NA,GIEWS
+Cote d'Ivoire,Cassava,3/1,5/31,1/1,6/30,350.5,28.05,7.9101,GIEWS
+Cote d'Ivoire,Cotton,5/1,7/31,10/1,12/31,153,25.92,7.9123,Crop Explorer
+Cote d'Ivoire,Groundnuts,5/6,8/5,10/6,12/5,137.5,25.77,7.9310,Crop Explorer
+Cote d'Ivoire,Maize,3/1,4/30,8/1,9/30,153,28.22,7.9170,GIEWS
+Cote d'Ivoire,Maize.2,8/1,9/30,12/1,1/31,122.5,25.08,7.9166,GIEWS
+Cote d'Ivoire,Millet,5/1,7/31,10/1,11/30,137.5,26.12,9.1843,GIEWS
+Cote d'Ivoire,Rice,4/1,7/31,9/1,12/31,153,26.52,7.9118,GIEWS
+Cote d'Ivoire,Sorghum,5/1,7/31,10/1,11/30,137.5,26.10,9.1063,GIEWS
+Cote d'Ivoire,Sweet.Potatoes,6/1,9/30,10/1,2/28,136.5,24.88,7.9116,Crop Explorer
+Cote d'Ivoire,Yams,2/1,3/31,7/1,12/31,212.5,28.10,7.9090,GIEWS
+Cuba,Maize,6/1,9/16,9/16,12/31,106.5,27.48,21.659,GIEWS
+Cuba,Maize.2,11/1,12/31,3/1,4/30,120,23.74,21.659,GIEWS
+Cuba,Potatoes,11/1,12/31,2/1,4/30,106,23.74,21.659,GIEWS
+Cuba,Rice,3/1,7/12,7/12,12/31,152.5,25.71,21.659,GIEWS
+Cuba,Rice.2,12/1,2/28,3/1,7/31,121.5,22.28,21.659,GIEWS
+Cuba,Sugarcane,11/1,6/11,11/1,6/11,0,NA,NA,MWCACP
+Cuba,Sweet.Potatoes,6/11,8/21,10/11,1/19,136.5,27.48,21.659,GIEWS
+Cyprus,Barley.Winter,10/11,11/20,5/12,6/30,217.5,NA,NA,GIEWS
+Cyprus,Potatoes,12/10,2/20,4/1,6/10,111,NA,NA,GIEWS
+Cyprus,Wheat.Winter,11/9,12/31,6/1,6/30,192.5,NA,NA,GIEWS
+Czechoslovakia,Multiple.Spring,4/6,5/31,8/21,10/1,130,NA,NA,MWCACP
+Czechoslovakia,Multiple.Winter,8/16,10/20,7/1,8/20,311.5,NA,NA,MWCACP
+Delaware,Barley.Winter,9/27,11/10,6/5,7/3,243,13.55,38.908,USDA UPHD
+Delaware,Maize,4/19,5/28,9/10,11/5,152.5,15.92,38.872,USDA UPHD
+Delaware,Potatoes,4/5,5/5,7/4,9/15,111.5,12.57,39.034,USDA UPHD
+Delaware,Soybeans,5/18,7/11,10/5,11/25,138.5,21.89,38.918,USDA UPHD
+Delaware,Wheat.Winter,10/8,11/21,6/22,7/17,247.5,11.56,38.956,USDA UPHD
+Denmark,Barley,4/4,5/30,8/21,10/31,146.5,8.569,55.892,MWCACP
+Denmark,Rapeseed.Winter,9/21,11/5,7/13,9/8,301,9.677,55.892,MWCACP
+Denmark,Wheat.Winter,9/21,11/5,7/13,9/8,301,9.677,55.892,MWCACP
+Dominican Republic,Maize,3/1,5/31,7/1,8/31,107,24.10,18.868,GIEWS
+Dominican Republic,Maize.2,9/1,10/31,1/1,2/28,121,25.26,18.868,GIEWS
+Dominican Republic,Maize.3,12/1,1/31,4/1,5/31,120.5,NA,NA,GIEWS
+Dominican Republic,Rice,12/1,3/31,5/1,8/31,152,22.42,18.868,GIEWS
+Dominican Republic,Rice.2,7/1,9/30,12/1,1/31,138,25.73,18.868,GIEWS
+Dominican Republic,Sorghum,3/1,5/31,7/1,8/31,107,24.10,18.868,GIEWS
+Dominican Republic,Sorghum.2,9/1,10/31,1/1,2/28,121,25.26,18.868,GIEWS
+Dominican Republic,Sorghum.3,12/1,1/31,4/1,5/31,120.5,NA,NA,GIEWS
+Eastern and Southern Ukraine,Barley,3/20,4/20,,,115.5,6.620,48.650,Crop Explorer
+Eastern and Southern Ukraine,Maize,4/20,5/11,,,150,12.87,48.609,Crop Explorer
+Eastern and Southern Ukraine,Millet,4/20,5/21,,,126.5,13.85,48.720,Crop Explorer
+Eastern and Southern Ukraine,Oats,4/1,4/20,,,110.5,8.216,48.854,Crop Explorer
+Eastern and Southern Ukraine,Rye.Winter,8/20,9/10,,,325,17.74,48.832,Crop Explorer
+Eastern and Southern Ukraine,Wheat.Winter,8/10,8/31,,,332,19.43,48.825,Crop Explorer
+Ecuador,Barley,10/11,3/31,4/1,9/20,172.5,19.36,-0.887,GIEWS
+Ecuador,Maize.Exclude,9/11,12/21,6/21,9/11,273.5,NA,NA,GIEWS
+Ecuador,Rice,10/11,2/21,4/21,7/21,171,22.34,-1.543,GIEWS
+Ecuador,Wheat,1/11,4/21,6/11,9/20,151.5,20.25,-1.112,GIEWS
+Egypt,Barley.Winter,11/11,12/20,4/10,5/21,151,16.97,29.546,GIEWS
+Egypt,Maize,4/22,5/22,10/10,11/19,176,23.73,29.431,GIEWS
+Egypt,Millet,4/12,6/22,8/11,10/20,120.5,NA,NA,GIEWS
+Egypt,Rice,4/22,7/12,10/10,11/19,150.5,24.28,30.936,GIEWS
+Egypt,Wheat.Winter,11/1,11/30,5/1,6/10,186.5,18.81,29.477,GIEWS
+El Salvador,Maize,5/1,6/30,8/1,11/30,122.5,25.38,13.783,GIEWS
+El Salvador,Maize.2,9/1,9/30,1/1,2/28,136.5,24.26,13.783,GIEWS
+El Salvador,Maize.3,12/1,12/31,2/1,2/28,60.5,NA,NA,GIEWS
+El Salvador,Pulses,5/1,5/31,8/1,8/31,92,25.24,13.921,GIEWS
+El Salvador,Pulses.2,8/1,8/31,12/1,12/31,122,NA,NA,GIEWS
+El Salvador,Rice,5/1,6/30,11/1,1/31,199.5,24.70,13.938,GIEWS
+El Salvador,Rice.2,1/1,2/28,3/1,4/30,60,23.43,13.938,GIEWS
+El Salvador,Sorghum,6/1,7/31,12/1,2/14,190.5,25.14,13.751,GIEWS
+Eritrea,Barley,6/1,8/20,11/10,12/31,147.5,21.18,15.030,GIEWS
+Eritrea,Maize,6/1,7/31,11/1,12/15,145,25.85,14.945,GIEWS
+Eritrea,Millet,6/1,7/31,11/1,12/31,153,25.85,14.945,GIEWS
+Eritrea,Sorghum,6/1,7/31,11/1,12/31,153,25.85,14.945,GIEWS
+Eritrea,Wheat,7/1,7/31,11/21,12/31,148,25.08,14.945,GIEWS
+Estonia,Multiple.Spring,4/1,5/31,8/6,10/4,126.5,NA,NA,GIEWS
+Estonia,Multiple.Winter,8/15,10/31,7/1,8/15,304,NA,NA,GIEWS
+Estonia,Wheat.Winter,8/22,10/11,7/11,8/22,319,10.83,58.626,GIEWS
+Ethiopia,Barley,5/1,6/30,11/1,12/31,184,20.90,8.8435,GIEWS
+Ethiopia,Cotton,5/26,7/26,11/25,1/24,182.5,20.87,9.6560,Crop Explorer
+Ethiopia,Groundnuts,6/1,7/31,11/1,12/31,153,20.66,9.6555,Crop Explorer
+Ethiopia,Maize,3/1,5/23,10/1,12/11,208,21.49,10.083,GIEWS
+Ethiopia,Millet,5/1,6/30,11/1,1/20,194,21.40,10.133,GIEWS
+Ethiopia,Multiple.2,2/1,3/31,5/1,6/30,90,NA,NA,GIEWS
+Ethiopia,Oats,4/12,8/31,10/1,1/31,162.5,18.98,8.4313,GIEWS
+Ethiopia,Other.Bananas,5/1,7/31,9/1,11/30,122.5,NA,NA,Crop Explorer
+Ethiopia,Other.Castorseed,6/1,7/31,11/1,12/31,153,NA,NA,Crop Explorer
+Ethiopia,Other.Flax,5/26,7/26,9/25,11/25,122,NA,NA,Crop Explorer
+Ethiopia,Other.Flaxseed,6/1,7/31,11/1,12/31,153,NA,NA,Crop Explorer
+Ethiopia,Other.Nigerseed,6/1,7/31,11/1,12/31,153,NA,NA,Crop Explorer
+Ethiopia,Other.Sesame,6/1,7/31,10/1,12/31,137.5,NA,NA,Crop Explorer
+Ethiopia,Other.Teff,5/1,6/30,11/1,12/31,184,NA,NA,GIEWS
+Ethiopia,Potatoes,6/1,8/31,10/1,11/30,106.5,20.09,9.6555,Crop Explorer
+Ethiopia,Pulses.Chickpeas,9/1,10/31,12/1,1/31,91.5,NA,NA,Crop Explorer
+Ethiopia,Pulses.Dry.Beans,5/1,7/31,10/1,11/30,137.5,NA,NA,Crop Explorer
+Ethiopia,Pulses.Lentils,6/1,8/31,10/1,11/30,106.5,NA,NA,Crop Explorer
+Ethiopia,Rapeseed,8/1,9/30,11/1,12/31,92,NA,NA,Crop Explorer
+Ethiopia,Sorghum,3/1,5/22,10/1,12/11,208.5,22.09,10.358,GIEWS
+Ethiopia,Sunflower,6/1,7/31,11/1,12/31,153,25.36,8.4086,Crop Explorer
+Ethiopia,Sweet.Potatoes,6/1,8/31,11/1,12/31,137.5,20.09,9.6555,Crop Explorer
+Ethiopia,Wheat,5/1,6/30,11/1,12/31,184,20.19,8.5440,GIEWS
+Finland,Barley,4/9,5/30,8/10,9/29,122.5,6.160,62.178,MWCACP Updates
+Finland,Oats,4/9,5/29,8/10,9/29,123,6.047,62.178,MWCACP Updates
+Florida,Cotton,4/1,6/15,9/15,12/1,168,21.88,30.737,USDA UPHD
+Florida,Groundnuts,4/1,5/15,8/15,11/15,160,20.44,30.353,USDA UPHD
+Florida,Maize,3/1,4/25,7/15,10/1,147.5,17.64,30.388,USDA UPHD
+Florida,Potatoes,9/15,3/1,1/15,7/1,122,16.66,28.737,USDA UPHD
+Florida,Soybeans,5/1,7/1,10/1,11/25,150,24.64,30.648,USDA UPHD
+Florida,Sugarcane,8/15,2/15,11/1,4/1,61.5,NA,NA,USDA UPHD
+Florida,Wheat.Winter,10/15,12/15,5/1,6/15,190,15.03,30.771,USDA UPHD
+France,Barley.Winter,9/4,10/30,5/28,7/28,268.5,13.51,47.696,MWCACP Updates
+France,Maize,3/29,5/31,8/30,12/2,169.5,11.73,46.186,MWCACP Updates
+France,Rapeseed.Winter,8/1,10/3,5/29,7/30,300.5,16.84,47.708,MWCACP Updates
+France,Sugarbeets,3/28,5/30,8/31,10/30,154.5,10.50,49.209,MWCACP Updates
+France,Sunflower,3/29,5/31,7/27,9/25,118.5,11.87,45.811,MWCACP Updates
+France,Wheat.Winter,9/29,12/1,7/1,8/31,274,9.519,47.635,MWCACP Updates
+French Guiana,Maize,1/11,3/21,4/12,6/10,86,25.59,4.5576,GIEWS
+French Guiana,Rice,11/10,4/30,5/1,10/20,172.5,25.58,4.5576,GIEWS
+Gabon,Cassava,4/1,8/31,9/1,3/31,182.5,23.85,-0.958,GIEWS
+Gabon,Maize,9/1,10/31,12/1,1/31,91.5,24.55,-0.952,GIEWS
+Gabon,Maize.2,1/1,2/28,5/1,6/30,121,25.59,-0.952,GIEWS
+Gabon,Yams,2/1,3/31,7/1,12/31,212.5,25.81,-0.953,GIEWS
+Georgia,Cotton,4/20,6/5,9/20,12/15,173,22.03,31.788,USDA UPHD
+Georgia,Groundnuts,4/15,6/10,9/5,11/1,143.5,22.10,31.678,USDA UPHD
+Georgia,Maize,3/1,5/5,7/25,10/10,152,16.63,31.878,USDA UPHD
+Georgia,Maize,4/1,6/30,8/1,9/30,107,14.40,41.902,GIEWS
+Georgia,Oats.Winter,9/20,12/10,5/20,6/25,219.5,16.40,32.010,USDA UPHD
+Georgia,Rye.Winter,9/20,12/5,5/10,6/25,217,16.72,32.091,USDA UPHD
+Georgia,Sorghum,4/15,7/5,8/20,11/25,135,23.35,31.832,USDA UPHD
+Georgia,Soybeans,5/5,7/5,10/1,12/15,156,24.18,32.382,USDA UPHD
+Georgia,Sweet.Potatoes,4/1,5/15,7/15,11/20,147,18.83,32.337,USDA UPHD
+Georgia,Wheat.Winter,10/5,12/15,5/20,6/30,212,14.41,32.297,USDA UPHD
+Georgia,Wheat.Winter,8/15,10/31,7/1,8/15,304,15.48,41.903,GIEWS
+Germany,Barley,3/28,5/6,7/30,9/9,125,7.900,51.134,MWCACP Updates
+Germany,Barley.Winter,8/30,11/2,5/31,7/30,272,11.51,51.134,MWCACP Updates
+Germany,Rapeseed.Winter,7/31,10/3,6/1,7/31,303,15.25,51.608,MWCACP Updates
+Germany,Rye.Winter,8/31,11/2,5/31,7/31,272,11.60,52.299,MWCACP Updates
+Germany,Sugarbeets,3/26,5/30,8/31,10/31,156,9.760,51.343,MWCACP Updates
+Germany,Wheat.Winter,9/29,11/4,7/28,9/3,302.5,9.189,51.347,MWCACP Updates
+Ghana,Cassava,3/1,5/31,1/1,6/30,350.5,28.06,6.6999,GIEWS
+Ghana,Maize.2,8/1,9/30,12/1,1/31,122.5,25.39,7.1182,GIEWS
+Ghana,Millet,5/1,7/31,10/1,11/30,137.5,27.40,9.7944,GIEWS
+Ghana,Sorghum,5/1,7/31,10/1,11/30,137.5,27.33,9.7494,GIEWS
+Ghana,Yams,2/1,3/31,8/1,12/31,228,28.72,7.1725,GIEWS
+Ghana (North),Maize,6/1,6/30,8/1,10/31,92,27.22,9.5986,GIEWS
+Ghana (North),Rice,5/1,7/31,10/1,12/31,153,27.24,9.6734,GIEWS
+Ghana (South),Maize,3/1,4/30,8/1,9/30,153,28.18,6.6255,GIEWS
+Ghana (South),Rice,4/1,5/31,9/1,10/31,153,27.75,6.8965,GIEWS
+Greece,Cotton,2/28,4/12,9/30,11/29,222.5,8.789,39.918,MWCACP Updates
+Guatemala,Maize,4/1,5/31,8/1,11/30,152.5,22.93,14.784,GIEWS
+Guatemala,Maize.2,8/1,9/30,11/1,2/28,121.5,21.96,14.784,GIEWS
+Guatemala,Potatoes,6/1,6/30,9/10,10/20,106.5,23.51,14.969,GIEWS
+Guatemala,Rice,4/1,6/30,9/1,10/31,138,24.00,14.963,GIEWS
+Guatemala,Sorghum,4/1,5/31,8/1,11/30,152.5,24.57,14.362,GIEWS
+Guatemala,Sorghum.2,8/1,9/30,11/1,2/28,121.5,23.48,14.362,GIEWS
+Guatemala,Wheat,4/11,6/21,9/10,11/20,152,23.98,14.969,GIEWS
+Guinea,Cassava,4/1,6/30,1/1,7/31,335.5,27.28,10.290,GIEWS
+Guinea,Maize,5/1,6/30,10/1,11/30,153,26.36,10.442,GIEWS
+Guinea,Millet,5/1,6/30,10/1,11/30,153,26.47,10.162,GIEWS
+Guinea,Rice,5/1,8/31,10/1,1/31,153,24.96,9.8556,GIEWS
+Guinea,Sorghum,5/1,6/30,10/1,11/30,153,27.29,11.117,GIEWS
+Guinea,Yams,3/1,4/30,8/1,1/31,214.5,26.89,9.6030,GIEWS
+Guinea-Bissau,Maize,5/1,6/30,9/1,10/31,123,29.12,12.090,GIEWS
+Guinea-Bissau,Millet,5/1,6/30,9/1,10/31,123,28.94,12.142,GIEWS
+Guinea-Bissau,Rice,6/1,8/31,10/1,1/31,137.5,26.89,11.980,GIEWS
+Guinea-Bissau,Sorghum,5/1,6/30,9/1,10/31,123,29.16,12.098,GIEWS
+Gujarat,Cotton,5/28,7/8,11/19,1/28,189.5,31.43,22.173,imdagrimet
+Gujarat,Cotton,5/28,7/8,11/19,2/4,193,31.15,22.245,imdagrimet
+Gujarat,Groundnuts,5/28,7/22,9/17,11/11,112,29.85,21.737,imdagrimet
+Gujarat,Maize,6/11,7/15,9/24,11/4,108.5,30.08,22.788,imdagrimet
+Gujarat,Millet,6/11,7/22,9/10,10/21,91,29.82,21.824,imdagrimet
+Gujarat,Millet,6/11,7/8,9/10,10/21,98,31.76,23.973,imdagrimet
+Gujarat,Millet,6/4,8/5,10/1,10/28,101.5,30.65,23.322,imdagrimet
+Gujarat,Other.Castor,6/4,7/15,11/26,12/30,171.5,NA,NA,imdagrimet
+Gujarat,Other.Mustard,10/15,11/11,1/15,2/11,92,NA,NA,imdagrimet
+Gujarat,Other.Tobacco,7/2,8/5,11/5,12/9,126,NA,NA,imdagrimet
+Gujarat,Pulses.Gram,11/12,12/2,2/19,3/25,106,NA,NA,imdagrimet
+Gujarat,Pulses.Tur,5/14,8/5,11/26,1/14,179,NA,NA,imdagrimet
+Gujarat,Rice,5/28,7/8,9/24,11/4,119,30.27,21.100,imdagrimet
+Gujarat,Wheat.Winter,10/29,12/16,2/26,4/22,123.5,24.52,21.508,imdagrimet
+Gujarat,Wheat.Winter,11/5,12/2,3/5,4/15,127,24.01,23.358,imdagrimet
+Guyana,Maize.Exclude,3/12,4/11,4/11,5/21,35,NA,NA,GIEWS
+Guyana,Rice,4/11,5/22,9/10,11/20,167,26.80,6.3681,GIEWS
+Guyana,Soybeans,6/11,7/22,11/10,12/20,151.5,NA,NA,GIEWS
+Haiti,Maize,3/1,4/30,6/1,8/31,107.5,23.44,18.927,GIEWS
+Haiti,Maize.2,2/1,3/31,6/1,7/31,121,22.80,18.927,GIEWS
+Haiti,Pulses,3/1,4/30,6/1,6/30,76.5,23.44,18.927,GIEWS
+Haiti,Pulses.2,7/1,8/31,10/1,10/31,76.5,NA,NA,GIEWS
+Haiti,Pulses.3,11/1,12/31,2/1,2/28,75.5,NA,NA,GIEWS
+Haiti,Rice,2/1,4/30,6/1,9/30,136.5,23.15,18.927,GIEWS
+Haiti,Rice.2,8/1,9/30,11/1,12/31,92,25.51,18.927,GIEWS
+Haiti,Sorghum,6/1,9/30,1/1,1/31,168.5,25.56,18.927,GIEWS
+Himachal Pradesh,Barley,4/2,5/27,7/16,8/12,91,18.67,30.875,imdagrimet
+Himachal Pradesh,Barley,9/3,10/7,1/8,3/4,137.5,16.83,31.086,imdagrimet
+Himachal Pradesh,Maize,6/4,7/1,10/8,11/11,129.5,24.40,31.409,imdagrimet
+Himachal Pradesh,Maize,6/4,7/1,9/17,10/14,105,28.91,31.570,imdagrimet
+Himachal Pradesh,Other.Tomato,1/1,1/28,4/16,5/13,105,NA,NA,imdagrimet
+Himachal Pradesh,Potatoes,3/12,4/29,8/13,10/7,157.5,13.87,31.086,imdagrimet
+Himachal Pradesh,Potatoes,4/9,5/27,9/10,10/28,154,21.30,30.792,imdagrimet
+Himachal Pradesh,Pulses.Bean,2/5,3/4,4/30,5/20,80.5,NA,NA,imdagrimet
+Himachal Pradesh,Pulses.Gram,10/8,11/11,4/2,4/29,172.5,NA,NA,imdagrimet
+Himachal Pradesh,Pulses.Peas,4/9,5/20,8/13,9/30,129.5,NA,NA,imdagrimet
+Himachal Pradesh,Pulses.Peas,7/2,7/29,10/22,11/4,105,NA,NA,imdagrimet
+Himachal Pradesh,Pulses.Peas.2,10/29,12/2,4/23,6/3,179.5,NA,NA,imdagrimet
+Himachal Pradesh,Rice,6/18,7/22,10/15,11/18,119,24.90,31.431,imdagrimet
+Himachal Pradesh,Wheat.Winter,10/22,12/16,3/26,5/20,155,11.45,31.580,imdagrimet
+Himachal Pradesh,Wheat.Winter,10/22,12/9,4/23,5/20,172.5,10.71,31.086,imdagrimet
+Himachal Pradesh,Wheat.Winter,11/19,12/30,4/16,5/27,148,13.09,31.552,imdagrimet
+Himachal Pradesh,Wheat.Winter,12/3,1/7,4/16,5/27,137,12.13,30.979,imdagrimet
+Hungary,Maize,3/28,5/31,9/1,10/31,155,13.31,46.958,MWCACP Updates
+Hungary,Sunflower,3/25,5/28,8/30,10/29,156,12.91,47.167,MWCACP Updates
+Hungary,Wheat.Winter,8/30,11/2,6/1,7/31,273,13.84,47.114,MWCACP Updates
+Idaho,Barley,3/24,5/26,7/28,9/29,126,6.907,43.674,USDA UPHD
+Idaho,Maize,4/21,6/9,9/29,11/24,164.5,13.33,43.208,USDA UPHD
+Idaho,Oats,3/31,6/2,7/21,9/29,115.5,8.418,45.036,USDA UPHD
+Idaho,Potatoes,4/14,6/9,9/1,10/27,140,10.47,43.203,USDA UPHD
+Idaho,Pulses,5/12,6/23,8/18,10/20,108.5,14.50,44.969,USDA UPHD
+Idaho,Sugarbeets,3/24,5/5,9/15,11/10,182,7.326,42.836,USDA UPHD
+Idaho,Wheat,3/21,5/26,8/4,9/29,131,7.525,44.027,USDA UPHD
+Idaho,Wheat.Winter,9/8,11/3,7/23,9/14,316.5,9.622,44.027,USDA UPHD
+Illinois,Maize,4/22,5/28,9/24,11/19,165,15.83,40.282,USDA UPHD
+Illinois,Oats,3/25,5/8,7/14,8/11,103,10.17,41.214,USDA UPHD
+Illinois,Sorghum,5/20,6/30,9/27,11/17,135,22.28,38.511,USDA UPHD
+Illinois,Soybeans,5/6,6/16,9/23,11/3,140,18.94,40.005,USDA UPHD
+Illinois,Wheat.Winter,9/29,11/6,6/22,7/20,261,13.02,38.959,USDA UPHD
+India,Rapeseed.Winter,10/1,12/26,3/16,5/21,156,21.67,26.596,MWCACP
+India,Soybeans,6/1,7/31,9/12,12/28,126.5,29.32,22.764,MWCACP
+India (North),Cotton,3/8,6/15,9/21,12/26,195.5,28.81,30.339,MWCACP
+Indiana,Maize,4/25,6/10,9/20,12/10,165.5,16.76,40.126,USDA UPHD
+Indiana,Oats,4/1,5/10,7/10,8/10,96,10.83,40.702,USDA UPHD
+Indiana,Rye.Winter,9/10,10/30,6/20,7/25,275.5,14.06,40.495,USDA UPHD
+Indiana,Soybeans,5/5,6/20,9/25,11/5,140.5,18.44,40.076,USDA UPHD
+Indiana,Wheat.Winter,9/20,11/10,6/20,7/25,265,12.45,39.658,USDA UPHD
+Indonesia,Maize,6/22,8/24,10/13,12/15,113,24.79,-5.041,MWCACP
+Indonesia (Java),Rice,10/1,11/30,3/1,4/30,151,26.63,-7.244,GIEWS
+Indonesia (Java),Rice.2,5/1,6/30,8/1,9/30,92,26.08,-7.244,GIEWS
+Indonesia (S. Sumatra & E. Java),Maize,11/3,12/28,3/1,5/3,122,26.94,-6.769,MWCACP
+Indonesia (South Sulawesi (east)),Rice,11/1,12/31,3/1,4/30,120,26.26,-4.104,GIEWS
+Indonesia (South Sulawesi (west)),Rice,5/1,6/30,8/1,9/30,92,25.41,-4.049,GIEWS
+Indonesia (Sumatra),Rice,8/1,9/30,2/1,3/31,183,26.10,-0.377,GIEWS
+Indonesia (Sumatra),Rice.2,3/1,4/30,7/1,8/31,122.5,26.32,-0.377,GIEWS
+Iowa,Maize,4/22,6/3,9/17,11/17,157.5,15.26,42.222,USDA UPHD
+Iowa,Oats,3/24,5/17,7/3,8/9,92.5,10.35,42.198,USDA UPHD
+Iowa,Soybeans,5/4,6/17,9/21,10/27,136,17.61,42.189,USDA UPHD
+Iowa,Wheat.Winter,9/6,10/30,6/24,8/7,286,14.20,41.481,USDA UPHD
+Iran,Barley.Winter,9/10,1/21,3/1,3/31,120.5,9.541,34.637,GIEWS
+Iran,Cotton,3/21,6/5,9/5,12/5,175.5,17.16,35.892,Crop Explorer
+Iran,Maize,3/28,5/31,7/1,9/30,108.5,17.01,34.293,Crop Explorer
+Iran,Other.Flaxseed,4/1,6/30,7/1,9/30,91.5,NA,NA,Crop Explorer
+Iran,Other.Sesame,4/1,6/18,7/1,10/31,113,NA,NA,Crop Explorer
+Iran,Potatoes,5/12,5/23,9/10,9/20,120.5,18.68,35.349,GIEWS
+Iran,Rice,4/11,4/22,8/10,8/20,120.5,14.41,35.826,GIEWS
+Iran,Sorghum,3/13,6/12,7/1,9/30,110,NA,NA,Crop Explorer
+Iran,Sugarbeets,2/9,5/22,9/10,1/19,227.5,12.05,34.180,GIEWS
+Iran,Wheat.Winter,9/1,11/10,6/1,7/20,262.5,17.88,34.698,GIEWS
+Iraq,Barley.Winter,10/10,12/20,4/11,6/20,182.5,16.03,33.781,GIEWS
+Iraq,Cotton,3/15,4/15,8/15,11/30,191,12.95,37.198,Crop Explorer
+Iraq,Maize,6/1,6/30,9/1,10/16,100,31.17,33.870,Crop Explorer
+Iraq,Millet,3/12,5/21,7/11,9/19,121,NA,NA,GIEWS
+Iraq,Other.Sesame,5/15,5/31,9/1,9/30,115.5,NA,NA,Crop Explorer
+Iraq,Potatoes,2/1,2/28,6/1,6/30,121,10.95,33.871,GIEWS
+Iraq,Rice,4/16,5/31,9/15,10/15,144.5,27.75,32.276,Crop Explorer
+Iraq,Sorghum,3/12,5/21,6/10,9/20,106,NA,NA,GIEWS
+Iraq,Wheat.Winter,11/10,12/20,5/12,7/21,198,12.91,34.158,GIEWS
+Israel,Barley.Winter,11/10,12/20,4/12,6/20,167.5,14.98,32.170,GIEWS
+Israel,Potatoes,12/11,3/22,4/1,8/31,136.5,11.43,32.168,GIEWS
+Israel,Sorghum,3/11,4/12,7/1,8/31,126.5,15.39,32.169,GIEWS
+Israel,Sugarbeets,9/10,10/20,5/11,8/20,273.5,23.24,32.169,GIEWS
+Israel,Wheat.Winter,10/21,12/20,4/21,5/31,172,16.41,32.171,GIEWS
+Italy,Barley.Winter,11/6,3/2,5/21,7/15,165.5,4.879,42.928,MWCACP
+Italy,Maize,3/27,5/15,8/30,10/29,161.5,12.15,44.916,MWCACP Updates
+Italy,Rice,4/5,5/28,9/26,11/6,168,13.72,45.018,MWCACP
+Italy,Soybeans,4/26,5/31,10/1,11/30,170.5,15.53,45.342,MWCACP
+Italy,Sunflower,3/30,6/1,9/26,11/21,176.5,13.36,43.267,MWCACP Updates
+Italy,Wheat,3/5,5/4,7/1,8/31,118.5,10.44,42.503,MWCACP
+Italy,Wheat.Winter,10/3,12/5,5/31,7/31,239,11.61,42.503,MWCACP Updates
+Japan,Potatoes,3/1,5/31,6/1,10/9,111.5,9.295,37.292,GIEWS
+Japan,Rice,5/12,7/21,9/15,11/20,124,19.01,36.644,GIEWS
+Japan,Wheat.Winter,9/20,11/30,6/1,7/21,243.5,9.510,39.574,GIEWS
+Jordan,Barley.Winter,11/10,1/21,4/10,6/21,151,9.796,31.981,GIEWS
+Jordan,Potatoes,2/9,3/21,6/1,6/30,106.5,10.76,31.930,GIEWS
+Jordan,Sorghum,3/12,6/22,8/11,9/20,121,19.11,32.153,GIEWS
+Jordan,Wheat.Winter,11/11,1/20,5/12,7/21,182,9.912,31.888,GIEWS
+Kansas,Barley,3/1,5/1,6/10,7/10,85.5,9.091,37.965,USDA UPHD
+Kansas,Barley.Winter,9/15,11/1,6/20,7/5,262,14.44,37.965,USDA UPHD
+Kansas,Maize,4/10,5/25,9/5,11/10,158.5,15.40,38.480,USDA UPHD
+Kansas,Oats,2/20,4/15,7/10,8/10,128.5,7.249,38.601,USDA UPHD
+Kansas,Pulses,5/10,7/1,8/25,10/10,104,19.44,39.210,USDA UPHD
+Kansas,Rye.Winter,9/1,10/1,6/10,7/5,279.5,20.35,38.088,USDA UPHD
+Kansas,Sorghum,5/10,7/5,9/15,11/30,138,21.93,38.466,USDA UPHD
+Kansas,Soybeans,5/10,7/5,9/20,11/15,133,22.07,38.547,USDA UPHD
+Kansas,Sunflower,5/15,7/5,9/25,10/25,122.5,21.64,38.804,USDA UPHD
+Kansas,Wheat.Winter,9/10,10/25,6/15,7/25,275.5,16.48,38.388,USDA UPHD
+Karnataka,Cotton,6/4,7/15,1/1,2/11,211,27.36,15.015,imdagrimet
+Karnataka,Cotton,6/4,7/15,11/5,12/30,161,25.42,16.112,imdagrimet
+Karnataka,Cotton.irrigated,5/7,7/29,10/15,12/16,150.5,NA,NA,imdagrimet
+Karnataka,Cotton.unirrigated,8/6,9/30,1/1,2/11,141,NA,NA,imdagrimet
+Karnataka,Groundnuts,5/28,7/1,9/17,11/4,119,26.06,15.538,imdagrimet
+Karnataka,Groundnuts,5/28,7/1,9/24,11/4,122.5,29.31,16.981,imdagrimet
+Karnataka,Groundnuts,5/7,7/1,9/24,11/4,133,24.84,12.075,imdagrimet
+Karnataka,Groundnuts.2,12/17,1/14,4/9,5/13,116,NA,NA,imdagrimet
+Karnataka,Rice,5/14,7/1,9/24,11/11,133,27.11,13.115,imdagrimet
+Karnataka,Rice,5/14,7/8,10/1,11/18,136.5,23.32,12.966,imdagrimet
+Karnataka,Rice,5/21,7/15,10/22,12/2,147,22.37,12.278,imdagrimet
+Karnataka,Rice,5/28,7/15,10/29,12/30,161,25.47,14.888,imdagrimet
+Karnataka,Rice,5/28,8/5,11/26,2/4,182.5,24.80,13.474,imdagrimet
+Karnataka,Rice,5/7,6/24,11/12,12/30,189,27.40,15.152,imdagrimet
+Karnataka,Rice,6/18,8/12,11/26,12/30,150.5,23.05,12.075,imdagrimet
+Karnataka,Rice,6/25,8/19,11/9,12/20,130,24.51,13.123,imdagrimet
+Karnataka,Rice,6/4,7/1,11/5,12/30,168,27.70,15.015,imdagrimet
+Karnataka,Rice.2,12/24,1/14,5/28,7/1,161.5,21.18,13.325,imdagrimet
+Karnataka,Sorghum,5/14,7/1,9/10,11/4,122.5,28.29,15.652,imdagrimet
+Karnataka,Sorghum.2,9/3,11/4,1/1,3/18,127,25.00,15.152,imdagrimet
+Karnataka,Sugarcane,1/15,3/11,3/5,6/10,70,NA,NA,imdagrimet
+Karnataka,Sugarcane,5/21,9/2,7/23,10/14,52.5,NA,NA,imdagrimet
+Karnataka,Wheat.Winter,10/1,10/28,1/29,3/4,123.5,25.06,15.152,imdagrimet
+Karnataka,Wheat.Winter,10/8,11/25,2/19,4/1,130.5,24.30,16.112,imdagrimet
+Karnataka,Wheat.Winter,10/8,11/4,2/5,3/18,127,26.01,15.803,imdagrimet
+Kazakhstan,Barley,4/1,5/31,8/5,10/4,126,10.38,50.035,GIEWS
+Kazakhstan,Cotton,4/16,5/27,9/19,11/19,166,11.28,50.917,GIEWS
+Kazakhstan,Multiple,5/1,6/30,9/1,10/31,123,NA,NA,GIEWS
+Kazakhstan,Wheat,5/1,6/4,8/9,9/30,109,13.64,52.364,GIEWS
+Kentucky,Barley.Winter,9/25,10/20,6/1,6/25,248.5,16.24,36.913,USDA UPHD
+Kentucky,Maize,4/12,6/8,9/8,11/15,154.5,18.02,37.269,USDA UPHD
+Kentucky,Sorghum,5/10,7/1,9/25,11/15,137.5,22.26,37.411,USDA UPHD
+Kentucky,Soybeans,5/10,7/5,10/1,11/18,140,22.34,37.262,USDA UPHD
+Kentucky,Wheat.Winter,9/23,11/20,6/12,7/10,247,13.30,37.045,USDA UPHD
+Kenya,Barley,2/20,4/20,7/1,1/31,208.5,24.89,0.2503,GIEWS
+Kenya,Barley.2,10/1,11/30,3/1,4/30,151,NA,NA,GIEWS
+Kenya,Cassava,5/1,6/30,1/1,2/28,244,22.93,0.2343,Crop Explorer
+Kenya,Cotton,4/1,5/31,10/1,10/31,168,25.99,-2.641,Crop Explorer
+Kenya,Cotton,5/1,5/31,11/1,11/30,183.5,21.91,0.5384,Crop Explorer
+Kenya,Groundnuts,4/1,5/31,10/1,11/30,183,23.90,0.2556,Crop Explorer
+Kenya,Maize,3/1,4/30,10/1,11/30,214,24.71,0.2510,GIEWS
+Kenya,Maize.2,10/1,11/30,3/1,4/30,151,23.67,0.2512,GIEWS
+Kenya,Millet,3/1,4/20,6/1,10/31,143,24.81,0.2510,GIEWS
+Kenya,Millet.2,10/1,11/30,3/1,4/30,151,NA,NA,GIEWS
+Kenya,Oats,4/1,5/31,10/1,11/30,183,23.92,0.2503,Crop Explorer
+Kenya,Other.Castor.beans,4/1,5/31,9/1,10/31,153,NA,NA,Crop Explorer
+Kenya,Other.Tobacco,3/1,4/30,7/1,8/31,122.5,NA,NA,Crop Explorer
+Kenya,Other.Tobacco.2,9/1,10/31,1/1,2/28,121,NA,NA,Crop Explorer
+Kenya,Potatoes,4/1,5/31,10/1,11/30,183,23.92,0.2500,Crop Explorer
+Kenya,Pulses,3/17,4/30,9/1,10/31,176,24.54,0.2507,GIEWS
+Kenya,Pulses.2,10/1,11/30,3/1,4/30,151,NA,NA,GIEWS
+Kenya,Rice,4/1,5/31,10/1,11/30,183,23.86,0.2719,Crop Explorer
+Kenya,Sorghum,2/1,4/30,8/1,9/30,167,24.98,0.2520,GIEWS
+Kenya,Sorghum.2,10/1,11/30,3/1,4/30,151,23.65,0.2426,GIEWS
+Kenya,Sugarcane,4/1,5/31,6/1,12/31,137.5,NA,NA,Crop Explorer
+Kenya,Sunflower,4/1,5/31,10/1,11/30,183,23.92,0.2503,Crop Explorer
+Kenya,Sweet.Potatoes,4/1,5/31,10/1,11/30,183,23.92,0.2499,Crop Explorer
+Kenya,Wheat,5/12,6/30,10/1,11/30,147.5,22.79,0.2514,GIEWS
+Kerala,Other.Tapioca,4/30,6/3,1/22,2/18,263.5,NA,NA,imdagrimet
+Kerala,Pulses,11/5,12/2,1/29,2/25,85,26.60,11.961,imdagrimet
+Kerala,Rice,4/2,5/27,8/6,9/30,126,28.65,9.4739,imdagrimet
+Kerala,Rice,4/23,5/27,8/20,9/30,122.5,28.32,10.711,imdagrimet
+Kerala,Rice,4/23,6/17,8/20,10/21,122.5,28.20,11.600,imdagrimet
+Kerala,Rice.2,8/20,10/14,12/3,2/25,119.5,25.95,12.342,imdagrimet
+Kerala,Rice.2,8/6,9/30,12/10,2/4,126.5,26.35,9.7496,imdagrimet
+Kerala,Rice.2,9/17,10/21,1/15,2/18,120,26.31,10.648,imdagrimet
+Kerala,Rice.3,12/10,1/28,4/16,5/27,123,NA,NA,imdagrimet
+Kirovohrad,Barley,4/1,4/20,,,109,7.965,48.436,Crop Explorer
+Kirovohrad,Maize,4/20,5/11,,,164.5,12.30,48.436,Crop Explorer
+Kirovohrad,Oats,4/10,4/30,,,111.5,10.19,48.436,Crop Explorer
+Kirovohrad,Wheat.Winter,9/1,9/10,,,316,16.46,48.436,Crop Explorer
+Kursk,Barley,4/20,5/10,,,129,10.94,51.650,Crop Explorer
+Kursk,Oats,4/20,5/10,,,119.5,10.94,51.648,Crop Explorer
+Kursk,Rye.Winter,8/10,8/31,,,331,17.34,51.639,Crop Explorer
+Kursk,Wheat.Winter,8/20,9/10,,,334,15.61,51.646,Crop Explorer
+Kyrgyzstan,Cotton,4/17,5/27,9/20,11/19,166,8.450,41.526,GIEWS
+Kyrgyzstan,Maize,4/1,6/30,8/1,9/30,107,9.703,41.521,GIEWS
+Kyrgyzstan,Wheat.Winter,8/17,10/11,6/1,8/17,299,10.96,41.513,GIEWS
+Laos,Rice,5/17,7/16,10/1,12/31,152.5,26.88,17.848,GIEWS
+Laos,Rice.2,11/15,1/31,4/1,4/30,113,20.37,17.848,GIEWS
+Latvia,Barley,4/1,5/31,8/6,10/5,127,8.273,56.774,GIEWS
+Latvia,Multiple.Spring,4/1,6/30,8/1,9/30,107,NA,NA,GIEWS
+Latvia,Multiple.Winter,8/15,10/31,7/1,8/15,304,NA,NA,GIEWS
+Latvia,Rye.Winter,8/15,9/21,6/15,8/15,316,13.42,56.774,GIEWS
+Latvia,Wheat.Winter,8/20,10/9,7/10,8/20,319.5,11.80,56.774,GIEWS
+Lebanon,Sorghum,4/11,5/22,9/10,10/20,151.5,15.02,33.936,GIEWS
+Lebanon,Wheat.Winter,10/11,1/20,6/11,8/21,228,10.51,33.977,GIEWS
+Lesotho,Maize,10/1,12/31,5/1,6/30,196.5,15.37,-29.42,GIEWS
+Lesotho,Sorghum,11/1,12/31,5/17,6/30,189,16.45,-29.55,GIEWS
+Lesotho,Wheat.Winter,5/1,5/31,11/1,11/30,183.5,7.835,-29.54,GIEWS
+Liberia,Cassava,3/1,5/31,1/1,6/30,350.5,26.39,6.3142,GIEWS
+Liberia,Rice,4/1,7/31,9/1,12/31,153,25.52,6.3881,GIEWS
+Liberia,Yams,2/1,3/31,7/1,12/31,212.5,26.02,6.0992,GIEWS
+Libya,Barley.Winter,10/10,11/20,4/11,5/21,182.5,19.58,32.263,GIEWS
+Libya,Millet,3/12,3/21,7/11,8/21,137,14.92,32.263,GIEWS
+Libya,Potatoes,1/10,2/20,5/12,6/21,121.5,12.33,32.263,GIEWS
+Libya,Wheat.Winter,10/10,11/20,5/1,6/20,207.5,19.58,32.263,GIEWS
+Lithuania,Barley,4/1,5/31,8/6,10/5,127,9.094,55.442,GIEWS
+Lithuania,Multiple.Spring,4/1,6/30,8/1,9/30,107,NA,NA,GIEWS
+Lithuania,Multiple.Winter,8/16,10/31,7/1,8/16,304,NA,NA,GIEWS
+Lithuania,Rye.Winter,8/16,9/20,7/7,8/16,327.5,13.80,55.363,GIEWS
+Lithuania,Wheat.Winter,8/21,10/10,7/11,8/21,319.5,12.09,55.451,GIEWS
+Louisiana,Cotton,4/17,6/2,9/15,11/13,157.5,21.91,32.159,USDA UPHD
+Louisiana,Maize,3/10,4/28,7/29,9/16,141,17.13,31.963,USDA UPHD
+Louisiana,Rice,3/20,6/2,7/22,10/8,126,21.13,30.680,USDA UPHD
+Louisiana,Sorghum,3/31,6/23,8/12,10/10,121.5,22.56,31.548,USDA UPHD
+Louisiana,Soybeans,5/5,7/5,9/15,11/20,135.5,25.26,31.447,USDA UPHD
+Louisiana,Sugarcane,8/20,10/13,10/10,12/16,57.5,NA,NA,USDA UPHD
+Louisiana,Sweet.Potatoes,5/5,7/14,8/4,11/24,112,25.66,31.881,USDA UPHD
+Louisiana,Wheat.Winter,10/8,12/12,5/14,6/23,205.5,15.03,31.713,USDA UPHD
+Macedonia,Barley.Winter,10/16,12/15,5/16,7/31,220,5.746,41.680,GIEWS
+Macedonia,Maize,4/17,6/15,8/16,10/31,129.5,14.37,41.681,GIEWS
+Macedonia,Multiple.Forage,11/1,4/30,5/21,10/31,192.5,NA,NA,GIEWS
+Macedonia,Oats.Winter,10/16,12/15,5/16,7/31,220,5.739,41.681,GIEWS
+Macedonia,Other.Spring field vegetables,4/17,6/16,6/16,8/31,68,NA,NA,GIEWS
+Macedonia,Other.Spring greenhouses vegetables,2/14,3/17,3/17,8/31,99,NA,NA,GIEWS
+Macedonia,Other.Winter vegetables,10/16,12/5,2/13,4/15,125.5,NA,NA,GIEWS
+Macedonia,Pulses,4/17,6/25,7/16,8/31,78.5,14.94,41.681,GIEWS
+Macedonia,Rice,4/21,5/31,8/1,8/31,97,13.59,41.681,GIEWS
+Macedonia,Rye.Winter,10/16,12/15,5/16,7/31,220,5.746,41.680,GIEWS
+Macedonia,Sugarbeets,5/1,6/30,9/15,10/31,130,16.01,41.679,GIEWS
+Macedonia,Sunflower,4/22,5/31,9/14,10/31,149,13.69,41.680,GIEWS
+Macedonia,Wheat.Winter,10/16,12/15,6/1,7/31,228,5.741,41.682,GIEWS
+Madagascar,Maize,11/1,12/31,3/16,4/30,127.5,22.77,-19.50,GIEWS
+Madagascar,Potatoes,9/10,11/19,2/9,5/20,167,17.83,-19.50,GIEWS
+Madagascar,Rice,11/1,1/16,4/1,6/30,158,23.80,-18.26,GIEWS
+Madagascar,Sorghum,12/1,12/31,5/1,5/31,151,24.44,-18.70,GIEWS
+Madagascar,Sweet.Potatoes,2/9,5/16,5/16,12/20,157,22.72,-21.69,GIEWS
+Madagascar,Wheat.Winter,5/1,5/31,11/1,11/30,183.5,21.87,-18.70,GIEWS
+Maharashtra,Cotton,4/30,7/8,10/15,2/11,193,32.85,20.960,imdagrimet
+Maharashtra,Cotton,5/14,7/1,10/22,12/9,161,31.57,20.755,imdagrimet
+Maharashtra,Cotton,6/11,7/15,11/19,1/7,168.5,29.56,19.885,imdagrimet
+Maharashtra,Cotton,6/4,7/22,11/5,1/14,165,28.63,19.610,imdagrimet
+Maharashtra,Groundnuts,6/4,7/8,10/8,11/18,129.5,30.34,21.159,imdagrimet
+Maharashtra,Groundnuts,6/4,8/12,9/10,12/2,105,25.16,17.359,imdagrimet
+Maharashtra,Groundnuts.2,12/10,2/18,3/19,6/3,102,NA,NA,imdagrimet
+Maharashtra,Millet,5/28,7/29,9/3,10/14,87.5,27.80,19.981,imdagrimet
+Maharashtra,Millet,6/11,8/5,9/17,10/21,87.5,25.58,17.880,imdagrimet
+Maharashtra,Other.Safflower,9/10,10/7,12/24,2/11,116,NA,NA,imdagrimet
+Maharashtra,Other.Safflower,9/10,10/7,12/24,2/25,123,NA,NA,imdagrimet
+Maharashtra,Pulses.Gram,10/1,11/18,1/1,2/25,95.5,NA,NA,imdagrimet
+Maharashtra,Pulses.Gram,10/15,12/2,2/12,3/25,116.5,NA,NA,imdagrimet
+Maharashtra,Pulses.Gram,10/8,12/2,1/15,3/18,102.5,NA,NA,imdagrimet
+Maharashtra,Pulses.Tur.and.Arhar,5/28,7/1,11/5,1/28,186,NA,NA,imdagrimet
+Maharashtra,Pulses.Tur.and.Arhar,6/4,7/22,12/3,1/21,182.5,NA,NA,imdagrimet
+Maharashtra,Rice,5/14,6/24,10/8,11/25,150.5,28.86,18.198,imdagrimet
+Maharashtra,Rice,6/18,7/29,10/29,12/2,129.5,28.90,20.557,imdagrimet
+Maharashtra,Sorghum,5/14,7/8,10/1,11/4,129.5,30.42,19.757,imdagrimet
+Maharashtra,Sorghum,5/28,7/15,10/1,11/18,126,27.82,18.752,imdagrimet
+Maharashtra,Sorghum,5/28,7/22,9/17,11/18,115.5,26.56,17.597,imdagrimet
+Maharashtra,Sorghum,6/11,7/15,10/1,10/21,105,30.03,20.381,imdagrimet
+Maharashtra,Sorghum,6/11,7/15,10/1,11/4,112,29.70,20.744,imdagrimet
+Maharashtra,Sorghum.2,8/27,10/7,12/24,3/18,140.5,25.67,18.884,imdagrimet
+Maharashtra,Sorghum.2,9/24,11/11,1/22,3/11,120,25.85,17.552,imdagrimet
+Maharashtra,Sorghum.2,9/3,10/7,1/29,3/18,155,26.69,19.875,imdagrimet
+Maharashtra,Soybeans,6/11,7/15,10/15,11/25,129.5,29.33,20.451,imdagrimet
+Maharashtra,Sugarcane,6/25,10/7,6/4,8/26,333.5,NA,NA,imdagrimet
+Maharashtra,Sunflower,6/18,7/29,10/8,11/18,112,27.06,18.031,imdagrimet
+Maharashtra,Wheat.Winter,10/22,12/2,2/26,4/15,130.5,23.68,20.532,imdagrimet
+Maharashtra,Wheat.Winter,10/29,12/16,3/19,4/29,137.5,22.85,19.683,imdagrimet
+Maharashtra,Wheat.Winter,10/29,12/2,3/5,4/8,127,23.33,20.776,imdagrimet
+Maharashtra,Wheat.Winter,11/5,12/2,3/26,5/6,148,22.65,19.085,imdagrimet
+Maine,Oats,5/7,6/9,8/10,10/10,109,11.68,46.563,USDA UPHD
+Maine,Potatoes,5/10,6/10,9/7,10/19,125.5,12.06,46.521,USDA UPHD
+Malawi,Maize,9/14,11/15,4/16,6/16,213.5,23.69,-13.81,GIEWS
+Malawi,Rice,11/10,12/31,5/1,7/11,182,24.26,-13.33,GIEWS
+Malawi,Sorghum,12/1,12/31,6/1,6/30,181.5,24.36,-15.32,GIEWS
+Malawi,Wheat,2/1,3/22,7/11,8/31,161,22.67,-13.49,GIEWS
+Malaysia (Sabah prov.),Rice,6/10,9/20,12/10,4/19,197,25.73,5.3966,GIEWS
+Malaysia (Sarawak prov.),Rice,8/11,9/20,1/11,5/21,198,25.90,2.2978,GIEWS
+Mali,Maize,5/1,7/31,9/1,11/30,122.5,28.68,12.160,GIEWS
+Mali,Millet,5/1,7/31,9/1,11/30,122.5,31.16,13.909,GIEWS
+Mali,Rice,6/1,7/31,11/15,1/31,175.5,30.27,14.160,GIEWS
+Mali,Rice.irrigated,10/1,12/31,3/1,4/30,135.5,NA,NA,GIEWS
+Mali,Sorghum,5/1,7/31,9/1,11/30,122.5,30.25,13.321,GIEWS
+Maryland,Barley.Winter,9/17,11/7,6/12,7/8,255.5,14.31,39.046,USDA UPHD
+Maryland,Maize,4/20,6/7,9/9,11/17,152.5,17.07,38.938,USDA UPHD
+Maryland,Potatoes,4/7,5/10,7/1,8/28,97.5,13.50,38.929,USDA UPHD
+Maryland,Rye.Winter,9/19,11/17,6/14,7/25,259,13.10,39.018,USDA UPHD
+Maryland,Soybeans,5/11,7/16,10/5,12/1,142.5,22.00,38.817,USDA UPHD
+Maryland,Wheat.Winter,10/5,11/19,6/22,7/20,251.5,11.98,38.889,USDA UPHD
+Massachusetts,Potatoes,4/28,6/1,8/5,10/19,119.5,13.64,42.365,USDA UPHD
+Mauritania,Maize,7/1,8/31,10/1,11/30,91.5,30.44,15.847,GIEWS
+Mauritania,Millet,7/1,8/31,10/1,11/30,91.5,30.58,15.969,GIEWS
+Mauritania,Multiple.Walo,11/1,11/30,3/1,4/30,135.5,NA,NA,GIEWS
+Mauritania,Multiple.low-lying,10/1,10/31,2/1,2/28,121.5,NA,NA,GIEWS
+Mauritania,Rice,6/1,7/16,10/1,11/30,129.5,31.63,16.463,GIEWS
+Mauritania,Rice.2,10/1,12/31,3/1,4/30,135.5,27.23,16.463,GIEWS
+Mauritania,Sorghum,7/1,8/31,10/1,12/31,107,30.57,15.818,GIEWS
+Mexico,Potatoes,2/9,5/22,5/22,12/20,157,19.53,22.160,GIEWS
+Mexico,Rice,4/11,7/21,9/10,1/19,167,26.91,18.860,GIEWS
+Mexico,Sorghum,1/30,3/28,5/11,7/1,98,19.17,24.928,MWCACP Updates
+Mexico,Sorghum,4/15,6/5,10/29,12/31,203,23.03,20.229,MWCACP Updates
+Mexico,Soybeans,4/11,7/21,9/11,12/20,152.5,27.48,19.318,GIEWS
+Mexico,Sugarcane,11/1,6/30,11/1,6/30,0,NA,NA,MWCACP
+Mexico,Wheat.Winter,10/2,12/30,4/3,6/28,181.5,18.68,25.129,MWCACP Updates
+Mexico (NW),Maize,9/1,10/31,1/1,3/31,136.5,21.70,28.064,MWCACP
+Mexico (Yucatan),Maize,6/12,8/13,11/17,2/10,169.5,27.56,19.946,MWCACP Updates
+Mexico (not northwest),Maize,4/28,6/29,10/3,12/27,169.5,22.67,19.428,MWCACP Updates
+Michigan,Barley,4/15,5/21,7/26,8/31,102,9.509,44.405,USDA UPHD
+Michigan,Maize,5/1,5/31,10/3,12/3,170.5,14.04,42.809,USDA UPHD
+Michigan,Oats,4/15,5/21,7/26,8/31,102,10.16,43.818,USDA UPHD
+Michigan,Potatoes,4/24,6/7,7/23,10/23,114,13.35,43.546,USDA UPHD
+Michigan,Pulses,5/29,6/28,9/6,10/24,109,17.65,43.631,USDA UPHD
+Michigan,Soybeans,5/8,6/15,9/30,11/7,145,16.01,42.698,USDA UPHD
+Michigan,Sugarbeets,4/25,5/13,10/6,11/5,170,10.60,43.547,USDA UPHD
+Michigan,Wheat.Winter,9/13,10/29,7/14,8/4,291.5,12.00,42.926,USDA UPHD
+Minnesota,Barley,4/16,6/5,7/26,9/24,106,11.70,47.599,USDA UPHD
+Minnesota,Maize,4/24,6/8,9/29,11/28,165.5,14.70,44.610,USDA UPHD
+Minnesota,Oats,4/10,5/26,7/24,9/10,106,10.67,45.869,USDA UPHD
+Minnesota,Potatoes,4/25,6/14,8/28,10/21,127,14.14,46.433,USDA UPHD
+Minnesota,Pulses,5/9,6/16,9/1,10/19,120,15.36,46.971,USDA UPHD
+Minnesota,Rye.Winter,8/23,10/9,7/15,8/29,325,14.17,46.147,USDA UPHD
+Minnesota,Soybeans,5/6,6/23,9/25,10/30,135.5,16.88,44.932,USDA UPHD
+Minnesota,Sugarbeets,4/22,5/30,9/17,10/28,149.5,12.52,46.743,USDA UPHD
+Minnesota,Wheat,4/13,6/3,7/31,9/30,114,11.30,47.368,USDA UPHD
+Minnesota,Wheat.Winter.Exclude,8/21,10/7,7/18,9/5,332,NA,NA,USDA UPHD
+Mississippi,Cotton,4/14,6/9,9/15,11/17,157.5,21.35,33.554,USDA UPHD
+Mississippi,Maize,3/27,6/11,8/12,10/22,135.5,20.14,33.474,USDA UPHD
+Mississippi,Rice,4/2,6/9,8/25,10/27,142.5,20.55,33.763,USDA UPHD
+Mississippi,Sorghum,4/2,6/23,8/18,10/20,128.5,21.49,33.766,USDA UPHD
+Mississippi,Soybeans,4/10,7/1,8/15,12/3,141,22.44,33.750,USDA UPHD
+Mississippi,Sweet.Potatoes,4/21,7/7,8/12,11/10,119.5,22.67,33.893,USDA UPHD
+Mississippi,Wheat.Winter,9/24,12/10,5/28,7/7,227.5,14.54,33.600,USDA UPHD
+Missouri,Cotton,4/25,6/1,9/20,11/20,160,19.90,36.407,USDA UPHD
+Missouri,Maize,4/5,6/10,9/1,12/1,161.5,16.70,39.025,USDA UPHD
+Missouri,Oats,3/1,4/30,6/20,8/1,102,9.226,39.064,USDA UPHD
+Missouri,Potatoes,3/1,4/5,6/15,8/25,124,9.539,37.111,USDA UPHD
+Missouri,Rice,4/15,6/10,9/10,11/1,146,19.35,36.634,USDA UPHD
+Missouri,Sorghum,4/25,7/1,9/10,11/25,142.5,20.59,38.021,USDA UPHD
+Missouri,Soybeans,5/5,7/10,9/25,11/25,140.5,21.75,38.794,USDA UPHD
+Missouri,Wheat.Winter,9/20,11/20,6/15,7/20,255,13.13,38.180,USDA UPHD
+Moldova,Maize,5/1,6/6,9/26,11/15,155,16.64,47.157,GIEWS
+Moldova,Multiple.Spring,4/1,6/30,8/1,9/30,107,NA,NA,GIEWS
+Moldova,Multiple.Winter,8/16,10/31,7/1,8/16,304,NA,NA,GIEWS
+Moldova,Sugarbeets,4/6,5/22,9/10,10/31,159.5,13.10,47.182,GIEWS
+Moldova,Sunflower,4/17,5/31,9/10,10/31,149.5,15.02,47.160,GIEWS
+Moldova,Wheat.Winter,8/21,10/10,7/11,8/21,319.5,16.60,47.157,GIEWS
+Montana,Barley,4/7,6/1,8/4,9/28,119,8.910,47.629,USDA UPHD
+Montana,Maize,4/19,6/8,9/15,10/15,139,12.39,46.559,USDA UPHD
+Montana,Oats,4/10,6/3,8/6,9/26,116.5,9.979,47.223,USDA UPHD
+Montana,Potatoes,4/27,6/11,9/17,10/28,141,10.82,47.125,USDA UPHD
+Montana,Pulses,5/1,6/11,8/28,10/8,119,13.04,47.977,USDA UPHD
+Montana,Sugarbeets,4/9,5/16,9/24,11/2,169,9.253,46.674,USDA UPHD
+Montana,Wheat,4/8,5/29,8/7,9/27,121,9.356,47.900,USDA UPHD
+Montana,Wheat.Winter,9/7,10/23,7/28,9/8,322,10.23,47.900,USDA UPHD
+Morocco,Barley.Winter,11/11,12/21,5/12,7/21,197,12.74,32.798,GIEWS
+Morocco,Maize,2/10,2/19,6/11,7/31,141.5,12.97,32.445,GIEWS
+Morocco,Potatoes,9/10,9/21,2/9,4/20,181.5,22.23,33.152,GIEWS
+Morocco,Wheat.Winter,11/11,12/21,5/12,6/21,182,12.74,33.393,GIEWS
+Mozambique,Maize,11/1,12/31,5/1,5/31,166,25.47,-17.81,GIEWS
+Mozambique,Sorghum,11/1,12/31,5/1,6/30,181,26.04,-16.47,GIEWS
+Mozambique,Wheat.Winter,5/1,5/31,10/1,10/31,153,21.41,-16.47,GIEWS
+Myanmar,Maize,9/11,12/12,1/10,4/10,120,23.11,21.972,GIEWS
+Myanmar,Potatoes,2/10,5/11,6/11,9/10,121.5,26.48,20.118,GIEWS
+Myanmar,Wheat.Winter,9/21,11/30,2/20,5/11,157,25.26,20.167,GIEWS
+Namibia,Maize,12/1,12/31,6/1,6/30,181.5,23.66,-19.94,GIEWS
+Namibia,Sorghum,12/1,1/31,6/1,6/30,166,25.17,-18.19,GIEWS
+Namibia,Wheat.Winter,5/1,6/15,10/1,11/15,153,16.74,-19.96,GIEWS
+Nebraska,Barley,3/20,4/18,7/18,7/30,111.5,5.851,42.176,USDA UPHD
+Nebraska,Maize,4/21,6/1,9/21,12/1,168,15.25,41.159,USDA UPHD
+Nebraska,Oats,3/24,5/9,7/4,8/12,98.5,9.806,41.741,USDA UPHD
+Nebraska,Pulses,5/26,6/23,9/8,10/13,108.5,18.31,41.646,USDA UPHD
+Nebraska,Rye.Winter,8/30,10/6,6/30,8/8,305,16.20,41.902,USDA UPHD
+Nebraska,Sorghum,5/11,6/19,9/19,11/17,141,19.46,40.431,USDA UPHD
+Nebraska,Soybeans,5/9,6/17,9/19,10/27,132.5,18.69,41.230,USDA UPHD
+Nebraska,Sugarbeets,4/1,5/5,10/5,11/5,185.5,8.093,41.891,USDA UPHD
+Nebraska,Wheat.Winter,8/30,10/6,6/26,8/8,303,16.59,40.961,USDA UPHD
+Nepal,Maize,2/1,5/21,8/10,9/30,161,19.59,27.619,GIEWS
+Nepal,Millet,6/10,8/11,9/20,12/20,116.5,24.17,27.649,GIEWS
+Nepal,Rice,5/21,8/11,10/21,12/19,141.5,26.33,27.456,GIEWS
+Nepal,Wheat.Winter,10/21,12/11,3/12,6/30,171.5,17.64,27.677,GIEWS
+Nevada,Barley,4/5,5/20,7/20,9/5,107,9.547,40.480,USDA UPHD
+Nevada,Barley.Winter,9/5,10/20,7/10,8/25,308.5,13.06,40.480,USDA UPHD
+Nevada,Wheat,4/5,5/20,7/20,9/5,107,9.094,40.655,USDA UPHD
+Nevada,Wheat.Winter,9/5,10/20,7/15,8/25,311,12.68,40.655,USDA UPHD
+New Jersey,Barley.Winter,9/14,10/21,6/7,6/14,251,15.79,39.746,USDA UPHD
+New Jersey,Maize,5/7,6/28,10/1,11/28,150,18.57,40.261,USDA UPHD
+New Jersey,Potatoes,3/14,5/30,6/21,10/15,118.5,12.15,39.606,USDA UPHD
+New Jersey,Rye.Winter,9/1,11/14,7/7,8/7,287.5,14.32,40.016,USDA UPHD
+New Jersey,Soybeans,5/30,7/14,10/1,11/30,131.5,21.79,39.967,USDA UPHD
+New Jersey,Sweet.Potatoes,5/1,5/31,9/14,11/14,151.5,16.37,39.623,USDA UPHD
+New Jersey,Wheat.Winter,9/14,11/14,7/1,8/14,281.5,13.12,39.889,USDA UPHD
+New Mexico,Cotton,4/10,5/20,10/10,12/20,198.5,17.42,32.806,USDA UPHD
+New Mexico,Groundnuts,5/10,6/1,10/1,11/10,153,20.21,33.810,USDA UPHD
+New Mexico,Maize,4/15,5/20,9/25,11/20,173.5,15.06,35.150,USDA UPHD
+New Mexico,Potatoes,4/20,5/10,9/1,10/20,148.5,14.65,34.610,USDA UPHD
+New Mexico,Potatoes.summer,3/5,4/1,7/15,9/15,149.5,NA,NA,USDA UPHD
+New Mexico,Pulses,5/15,6/15,8/15,10/15,107,19.41,34.609,USDA UPHD
+New Mexico,Sorghum,5/10,7/1,10/15,12/15,162.5,21.90,34.362,USDA UPHD
+New Mexico,Sugarbeets,3/25,5/5,10/5,12/1,202,NA,NA,USDA UPHD
+New Mexico,Wheat.Winter,8/25,10/15,6/15,7/15,283.5,19.27,34.628,USDA UPHD
+New South Wales,Barley.Winter,5/1,5/31,10/1,12/31,183.5,12.79,-32.57,FAS Australia
+New South Wales,Cotton,10/1,11/30,3/1,5/31,166.5,18.89,-30.58,FAS Australia
+New South Wales,Maize,9/1,1/31,1/1,7/31,151.5,19.94,-32.98,FAS Australia
+New South Wales,Millet,9/1,11/30,1/1,5/31,152,16.66,-32.72,FAS Australia
+New South Wales,Oats.Winter,3/1,5/31,10/1,12/31,214,16.98,-32.48,FAS Australia
+New South Wales,Rice,10/1,10/31,3/1,5/31,181.5,16.41,-34.44,FAS Australia
+New South Wales,Sorghum,9/1,1/31,3/1,6/30,165.5,20.05,-30.40,FAS Australia
+New South Wales,Wheat,4/1,6/30,11/7,1/31,217.5,12.87,-32.35,FAS Australia
+New York,Maize,4/25,6/5,10/10,12/1,173.5,13.06,42.896,USDA UPHD
+New York,Oats,4/1,5/15,8/1,9/10,120,8.167,42.788,USDA UPHD
+New York,Potatoes,3/25,6/15,7/15,11/5,127.5,10.87,42.353,USDA UPHD
+New York,Pulses,6/1,7/10,9/1,10/15,94.5,18.58,42.876,USDA UPHD
+New York,Rye.Winter,9/1,10/25,7/5,7/20,287.5,13.31,42.606,USDA UPHD
+New York,Wheat.Winter,9/10,11/1,7/15,8/5,292.5,11.85,42.926,USDA UPHD
+Nicaragua,Maize,5/1,6/30,8/1,9/30,92,25.78,12.826,GIEWS
+Nicaragua,Maize.2,8/1,9/30,11/1,11/30,76.5,24.83,12.826,GIEWS
+Nicaragua,Maize.3,12/1,12/31,3/1,4/30,105,NA,NA,GIEWS
+Nicaragua,Pulses,5/1,5/31,7/1,8/31,76.5,26.00,12.821,GIEWS
+Nicaragua,Pulses.2,9/1,9/30,11/1,12/31,76.5,NA,NA,GIEWS
+Nicaragua,Pulses.3,12/1,12/31,3/1,3/31,90,NA,NA,GIEWS
+Nicaragua,Rice,6/1,6/30,10/1,11/30,137.5,25.75,12.491,GIEWS
+Nicaragua,Rice.irrigated 1,1/1,2/28,4/1,6/30,106,NA,NA,GIEWS
+Nicaragua,Rice.irrigated 2,7/1,9/30,11/1,11/30,92,NA,NA,GIEWS
+Nicaragua,Sorghum,5/1,6/30,9/1,10/31,123,25.96,12.639,GIEWS
+Nicaragua,Sorghum.2,8/1,9/30,11/1,12/31,92,25.03,12.639,GIEWS
+Niger,Groundnuts,6/1,7/22,10/1,11/30,126.5,30.42,13.386,GIEWS
+Niger,Maize,6/1,7/15,9/14,10/31,106.5,31.56,13.964,GIEWS
+Niger,Millet,6/17,7/21,9/1,10/31,89,30.48,13.850,GIEWS
+Niger,Pulses,6/1,8/11,9/1,11/19,96,30.31,13.954,GIEWS
+Niger,Rice,6/1,7/31,8/1,11/30,91.5,31.02,13.789,GIEWS
+Niger,Sorghum,6/17,8/16,9/15,11/15,90.5,29.30,13.860,GIEWS
+Nigeria,Cotton.East,6/1,7/31,12/1,1/27,181.5,NA,NA,Crop Explorer
+Nigeria,Cotton.North,5/17,7/31,11/1,1/31,176,NA,NA,Crop Explorer
+Nigeria,Cotton.South,7/1,7/31,11/27,2/28,180.5,NA,NA,Crop Explorer
+Nigeria,Groundnuts,3/18,4/17,8/1,8/31,136,29.00,7.5289,Crop Explorer
+Nigeria,Groundnuts,5/18,7/18,10/1,11/30,135.5,28.55,11.239,Crop Explorer
+Nigeria,Maize.2,8/1,9/30,12/1,1/31,122.5,25.57,8.8688,GIEWS
+Nigeria,Millet,6/1,6/30,9/1,10/31,107.5,29.22,11.790,GIEWS
+Nigeria,Rice,4/1,5/31,8/1,10/31,137.5,27.66,6.7770,Crop Explorer
+Nigeria,Rice,6/1,7/31,11/1,12/31,153,27.25,10.938,Crop Explorer
+Nigeria,Rice.2,11/1,12/31,3/1,4/30,120,26.28,6.7770,Crop Explorer
+Nigeria,Rice.2,11/1,2/28,5/1,6/30,151.5,23.27,10.938,Crop Explorer
+Nigeria,Sorghum,5/1,7/31,9/1,11/30,122.5,28.50,11.089,GIEWS
+Nigeria,Soybeans,5/18,6/30,10/1,10/31,129.5,27.39,10.836,Crop Explorer
+Nigeria,Soybeans,6/1,6/30,11/1,11/30,153,26.03,7.2345,Crop Explorer
+Nigeria,Sunflower,6/1,6/30,9/1,9/30,92,NA,NA,Crop Explorer
+Nigeria,Sweet.Potatoes,4/1,8/31,9/1,2/28,167,25.98,7.1401,Crop Explorer
+Nigeria,Sweet.Potatoes,6/1,9/30,10/1,2/28,136.5,25.96,10.755,Crop Explorer
+Nigeria,Yams,2/1,3/31,7/1,1/31,228,28.60,6.9929,GIEWS
+Nigeria (North),Maize,5/1,6/30,8/1,9/30,92,28.55,10.458,GIEWS
+Nigeria (South),Cassava,5/1,6/30,12/1,1/31,214.5,26.44,6.6842,GIEWS
+Nigeria (South),Maize,3/1,4/30,6/1,8/31,107.5,28.50,6.9957,GIEWS
+North Carolina,Barley.Winter,9/25,12/1,5/25,7/25,239,12.89,35.764,USDA UPHD
+North Carolina,Cotton,4/21,6/8,9/27,12/15,174.5,19.76,35.588,USDA UPHD
+North Carolina,Groundnuts,4/28,6/2,9/24,11/14,157,19.49,36.052,USDA UPHD
+North Carolina,Maize,4/1,5/20,8/20,11/7,156,16.92,35.428,USDA UPHD
+North Carolina,Oats.Winter,9/15,12/10,5/28,7/20,238.5,13.69,35.530,USDA UPHD
+North Carolina,Potatoes,3/4,4/28,6/9,8/7,99,12.90,35.874,USDA UPHD
+North Carolina,Rye.Winter,9/20,12/5,5/28,7/28,242.5,13.88,35.371,USDA UPHD
+North Carolina,Sorghum,5/5,7/14,8/14,11/26,118,22.70,35.985,USDA UPHD
+North Carolina,Soybeans,5/1,7/18,10/10,12/20,158.5,23.02,35.438,USDA UPHD
+North Carolina,Sweet.Potatoes,5/5,7/14,9/1,11/20,124,22.92,35.453,USDA UPHD
+North Carolina,Wheat.Winter,9/20,12/20,5/29,7/25,234,13.12,35.499,USDA UPHD
+North Dakota,Barley,4/21,5/26,7/30,9/6,101.5,10.40,47.887,USDA UPHD
+North Dakota,Maize,5/3,6/5,9/29,11/9,153,13.66,46.773,USDA UPHD
+North Dakota,Oats,4/22,5/28,8/2,9/10,103.5,11.01,47.401,USDA UPHD
+North Dakota,Other.Flaxseed,5/8,6/10,8/25,10/13,117,NA,NA,USDA UPHD
+North Dakota,Potatoes,5/5,6/1,8/31,10/12,125.5,12.76,48.093,USDA UPHD
+North Dakota,Pulses,5/15,6/8,9/2,10/15,119.5,14.46,47.800,USDA UPHD
+North Dakota,Rye.Winter,9/7,9/30,7/10,8/1,305.5,12.90,47.129,USDA UPHD
+North Dakota,Soybeans,5/12,6/6,9/16,10/22,132.5,14.51,46.956,USDA UPHD
+North Dakota,Sugarbeets,4/22,5/16,9/18,10/20,153,9.917,47.830,USDA UPHD
+North Dakota,Sunflower,5/15,6/13,10/1,11/7,143,14.81,47.440,USDA UPHD
+North Dakota,Wheat,4/19,5/27,8/4,9/14,108.5,10.53,47.619,USDA UPHD
+North Dakota,Wheat.Winter.Exclude,9/7,9/30,7/10,8/1,305.5,NA,NA,USDA UPHD
+North Korea,Barley.Winter,11/1,11/30,6/11,7/21,227.5,-0.35,40.490,GIEWS
+North Korea,Maize,4/1,5/11,8/21,10/10,147,9.576,39.401,GIEWS
+North Korea,Millet,6/1,6/30,9/21,10/20,112,18.82,39.407,GIEWS
+North Korea,Potatoes,3/1,4/11,6/21,7/21,106.5,-0.21,40.489,GIEWS
+North Korea,Rice,4/11,5/11,9/11,10/20,157.5,10.53,39.407,GIEWS
+North Korea,Sorghum,4/1,5/31,9/11,10/20,152.5,11.49,39.420,GIEWS
+North Korea,Sweet.Potatoes,3/12,4/20,8/11,9/20,152.5,2.412,40.493,GIEWS
+North Korea,Wheat.Winter,10/1,11/10,6/1,6/30,237.5,6.454,40.491,GIEWS
+North Korea (central bowl),Barley,2/1,2/28,6/1,7/31,136.5,-4.10,38.848,GIEWS
+North Korea (central bowl),Barley.Winter,10/1,10/31,6/1,7/31,258,12.01,38.848,GIEWS
+North Korea (central bowl),Maize.Transplanted,3/1,3/31,9/1,9/30,183.5,NA,NA,GIEWS
+North Korea (central bowl),Potatoes,5/1,6/15,9/15,10/31,137.5,16.61,38.853,GIEWS
+North Korea (central bowl),Potatoes.early,3/1,3/31,6/1,7/31,107,NA,NA,GIEWS
+North Korea (central bowl),Rice.Transplanted,3/1,3/31,9/1,9/30,183.5,NA,NA,GIEWS
+North Korea (central bowl),Soybeans,6/1,6/30,9/1,9/30,92,20.14,38.853,GIEWS
+North Korea (central bowl),Sweet.Potatoes,5/1,5/31,9/1,10/31,138,15.46,38.852,GIEWS
+North Korea (central bowl),Wheat,2/1,2/28,6/1,7/31,136.5,-4.12,38.854,GIEWS
+North Korea (central bowl),Wheat.Winter,10/1,10/31,6/1,7/31,258,12.00,38.854,GIEWS
+Northeastern Ukraine,Barley,4/10,4/20,,,105,8.596,50.374,Crop Explorer
+Northeastern Ukraine,Maize,5/1,5/20,,,149,14.24,50.285,Crop Explorer
+Northeastern Ukraine,Millet,5/10,5/20,,,138.5,15.03,50.587,Crop Explorer
+Northeastern Ukraine,Oats,4/10,4/20,,,116.5,8.245,50.897,Crop Explorer
+Northeastern Ukraine,Other.Buckwheat,5/20,5/31,,,106,NA,NA,Crop Explorer
+Northeastern Ukraine,Rye.Winter,8/20,9/10,,,324.5,15.94,50.981,Crop Explorer
+Northeastern Ukraine,Wheat.Winter,8/20,9/9,,,332.5,16.17,50.802,Crop Explorer
+Novosibirsk and Omsk,Barley,6/1,6/10,,,101.5,15.42,54.938,Crop Explorer
+Novosibirsk and Omsk,Oats,5/10,5/21,,,114,11.18,54.931,Crop Explorer
+Novosibirsk and Omsk,Rye.Winter,8/20,9/10,,,341.5,13.55,54.942,Crop Explorer
+Novosibirsk and Omsk,Wheat,5/20,5/31,,,99,13.20,54.941,Crop Explorer
+Ohio,Maize,4/22,6/12,9/25,11/25,161,15.82,40.452,USDA UPHD
+Ohio,Oats,4/3,5/24,7/16,8/22,97,11.69,40.709,USDA UPHD
+Ohio,Potatoes,4/18,6/4,7/30,10/25,123,14.03,41.081,USDA UPHD
+Ohio,Rye.Winter,9/10,10/20,6/25,7/20,280.5,14.27,40.764,USDA UPHD
+Ohio,Soybeans,5/5,6/23,9/21,11/10,139.5,17.79,40.486,USDA UPHD
+Ohio,Sugarbeets,4/15,5/30,9/25,11/20,168.5,13.30,41.358,USDA UPHD
+Ohio,Wheat.Winter,9/24,11/2,7/1,8/4,277.5,11.68,40.680,USDA UPHD
+Oklahoma,Barley.Winter,9/12,11/21,6/6,7/10,249,16.34,35.569,USDA UPHD
+Oklahoma,Cotton,5/6,6/29,10/11,12/15,163.5,23.63,34.878,USDA UPHD
+Oklahoma,Groundnuts,5/7,6/29,9/29,11/28,148.5,23.31,34.975,USDA UPHD
+Oklahoma,Maize,3/25,5/15,8/25,10/20,155.5,15.03,36.178,USDA UPHD
+Oklahoma,Oats.Winter,9/12,11/30,6/6,7/12,245.5,15.03,35.553,USDA UPHD
+Oklahoma,Rye.Winter,9/5,10/15,6/10,6/15,260.5,20.57,35.666,USDA UPHD
+Oklahoma,Sorghum,4/30,7/5,9/21,12/6,149,21.86,36.385,USDA UPHD
+Oklahoma,Soybeans,4/20,7/9,9/17,12/9,151.5,22.33,35.892,USDA UPHD
+Oklahoma,Wheat.Winter,9/3,11/2,6/5,7/5,260,18.68,35.890,USDA UPHD
+Ontario & Quebec,Maize,4/28,7/3,9/24,11/25,147,15.05,44.301,MWCACP Updates
+Ontario & Quebec,Soybeans,5/5,6/29,9/12,11/20,137,15.53,43.643,MWCACP Updates
+Ontario & Quebec,Wheat.Winter,9/13,11/8,7/1,9/5,296,9.767,43.834,MWCACP
+Oregon,Barley,9/1,5/15,7/5,9/1,208,-1.01,44.609,USDA UPHD
+Oregon,Maize,4/20,6/15,10/10,12/15,178,13.30,44.646,USDA UPHD
+Oregon,Oats,9/15,4/15,7/10,9/1,218.5,1.605,44.675,USDA UPHD
+Oregon,Potatoes,3/15,5/15,7/15,11/15,153,8.130,44.706,USDA UPHD
+Oregon,Sugarbeets,3/15,3/30,10/1,10/30,207,5.456,44.265,USDA UPHD
+Oregon,Wheat.Exclude,3/1,4/15,8/1,9/15,153,NA,NA,USDA UPHD
+Oregon,Wheat.Winter,9/15,11/10,7/15,9/1,299,10.51,45.408,USDA UPHD
+Orenburg,Barley,4/10,4/30,,,127.5,7.673,52.016,Crop Explorer
+Orenburg,Oats,5/1,5/10,,,113.5,12.00,52.008,Crop Explorer
+Orenburg,Rye.Winter,8/20,8/31,,,326,17.25,52.005,Crop Explorer
+Orenburg,Wheat,4/20,5/10,,,114,10.46,52.014,Crop Explorer
+Orissa,Groundnuts,10/22,11/25,1/29,3/4,99,24.09,20.863,imdagrimet
+Orissa,Groundnuts,12/3,1/7,4/9,5/6,123,19.70,21.324,imdagrimet
+Orissa,Groundnuts.2,5/28,6/24,9/10,10/21,112,NA,NA,imdagrimet
+Orissa,Maize,6/4,7/1,8/20,9/16,77,29.61,21.457,imdagrimet
+Orissa,Maize,6/4,7/15,9/10,10/14,94.5,27.77,20.169,imdagrimet
+Orissa,Millet,5/28,6/17,8/27,9/30,98,29.24,19.455,imdagrimet
+Orissa,Other.Mustard,10/29,12/2,1/8,2/11,71,NA,NA,imdagrimet
+Orissa,Other.Mustard,10/8,11/18,12/17,1/21,67,NA,NA,imdagrimet
+Orissa,Other.Mustard,9/10,10/14,12/17,1/14,95,NA,NA,imdagrimet
+Orissa,Pulses,10/8,11/18,1/8,2/18,92,26.08,21.178,imdagrimet
+Orissa,Pulses,8/6,9/2,10/15,11/18,73.5,27.42,22.065,imdagrimet
+Orissa,Pulses,9/24,11/11,12/17,1/21,77.5,25.52,20.019,imdagrimet
+Orissa,Rice,5/21,6/24,11/12,12/9,171.5,30.08,19.981,imdagrimet
+Orissa,Rice,5/21,6/24,9/17,11/11,129.5,30.19,21.457,imdagrimet
+Orissa,Rice,5/21,7/8,10/15,12/16,154,29.13,19.455,imdagrimet
+Orissa,Rice,5/28,7/8,10/1,10/28,119,31.08,22.065,imdagrimet
+Orissa,Rice,6/11,7/22,9/17,11/4,101.5,28.03,19.915,imdagrimet
+Orissa,Rice,6/18,7/15,10/29,12/16,143.5,29.47,20.480,imdagrimet
+Orissa,Rice,6/4,7/15,10/29,12/16,150.5,29.87,21.178,imdagrimet
+Orissa,Rice,6/4,7/29,11/5,12/23,150.5,28.98,20.884,imdagrimet
+Orissa,Rice.2,11/26,12/23,3/26,4/29,123.5,22.29,20.480,imdagrimet
+Pakistan,Barley.Winter,10/10,11/20,3/11,4/30,156.5,20.42,30.967,GIEWS
+Pakistan,Cotton,5/31,7/28,9/20,12/17,127,33.50,30.122,MWCACP Updates
+Pakistan,Maize,4/11,8/20,9/9,11/30,126.5,31.31,32.601,GIEWS
+Pakistan,Millet,6/11,8/21,9/9,11/9,85,32.42,30.175,GIEWS
+Pakistan,Potatoes,1/10,3/11,4/11,6/11,91.5,13.83,31.283,GIEWS
+Pakistan,Rice,5/19,7/23,9/21,12/18,136.5,33.48,29.824,MWCACP Updates
+Pakistan,Sorghum,6/11,7/31,9/1,10/31,87,32.75,29.865,GIEWS
+Pakistan,Sugarcane,1/26,3/31,10/28,12/31,275,NA,NA,MWCACP Updates
+Pakistan,Wheat.Winter,9/26,12/22,4/3,6/12,180.5,20.34,30.725,MWCACP Updates
+Panama,Maize,5/11,6/20,8/10,9/19,91,25.99,8.2084,GIEWS
+Panama,Rice,4/12,7/21,8/10,10/20,105.5,26.04,8.3581,GIEWS
+Paraguay,Cotton,9/27,12/21,2/11,6/12,155,23.75,-25.25,MWCACP Updates
+Paraguay,Maize,7/11,9/20,1/10,3/22,183,18.33,-25.33,GIEWS
+Paraguay,Potatoes,7/12,8/20,11/10,1/19,136.5,18.59,-24.71,GIEWS
+Paraguay,Rice,10/10,12/20,3/11,5/21,152,23.97,-25.31,GIEWS
+Paraguay,Sorghum,9/11,11/20,1/10,3/21,121,22.36,-25.31,GIEWS
+Paraguay,Soybeans,10/7,12/31,3/1,7/1,163.5,23.77,-25.68,MWCACP Updates
+Paraguay,Sweet.Potatoes,8/11,10/20,3/12,5/21,213,19.96,-25.31,GIEWS
+Paraguay,Wheat.Winter,4/11,6/21,9/11,11/20,152.5,18.58,-25.67,GIEWS
+Pennsylvania,Barley.Winter,8/25,10/25,6/20,8/10,294,15.82,40.280,USDA UPHD
+Pennsylvania,Maize,4/30,6/15,9/25,12/10,163,16.29,40.535,USDA UPHD
+Pennsylvania,Oats,4/15,5/25,7/20,8/30,96.5,12.55,40.763,USDA UPHD
+Pennsylvania,Potatoes,4/10,6/10,8/10,10/30,132,13.37,40.939,USDA UPHD
+Pennsylvania,Rye.Winter,8/30,10/30,7/5,8/10,296.5,14.54,40.510,USDA UPHD
+Pennsylvania,Soybeans,5/10,7/5,10/5,11/30,148,18.86,40.459,USDA UPHD
+Pennsylvania,Wheat.Winter,8/30,10/30,7/5,8/10,296.5,14.71,40.398,USDA UPHD
+Peru,Barley,10/21,3/22,4/11,8/20,161.5,10.00,-12.14,GIEWS
+Peru,Potatoes,4/12,7/22,8/10,12/19,135,9.336,-11.41,GIEWS
+Peru,Rice,12/10,3/22,5/11,8/21,152,15.13,-9.966,GIEWS
+Peru,Sorghum,4/12,8/31,9/1,12/19,126,13.04,-9.974,GIEWS
+Peru,Soybeans,10/11,12/20,4/12,6/19,182,14.87,-9.974,GIEWS
+Peru,Wheat,11/10,3/22,4/11,9/19,166.5,15.11,-9.975,GIEWS
+Philippines,Maize,4/4,6/15,7/6,9/20,95,26.75,10.040,MWCACP
+Philippines,Maize.2.exclude,10/10,12/26,2/9,5/5,126,NA,NA,Avg GM
+Philippines,Potatoes,3/12,7/21,8/1,11/20,132,24.26,13.003,GIEWS
+Philippines,Rice,4/1,6/18,9/11,12/15,171.5,27.49,12.429,MWCACP
+Philippines,Rice.2.exclude,10/10,12/24,1/11,4/18,104,NA,NA,MWCACP
+Poland,Oats,3/24,5/27,7/27,9/25,123,10.02,52.093,MWCACP Updates
+Poland,Rapeseed.Winter,8/1,10/4,6/1,8/1,302.5,15.34,52.440,MWCACP Updates
+Poland,Rye.Winter,8/30,11/2,5/29,7/29,270.5,11.26,52.286,MWCACP Updates
+Poland,Sugarbeets,3/27,5/30,10/2,12/1,187,10.48,52.189,MWCACP Updates
+Poland,Wheat.Winter,8/31,11/4,6/28,8/28,299,11.08,52.044,MWCACP Updates
+Queensland,Barley.Winter,5/1,5/31,10/1,12/31,183.5,15.48,-27.02,FAS Australia
+Queensland,Cotton,10/1,12/31,3/1,6/30,166,23.09,-26.47,FAS Australia
+Queensland,Groundnuts,9/1,12/31,3/1,4/30,150.5,22.98,-23.96,FAS Australia
+Queensland,Maize,9/1,12/31,3/1,7/31,196.5,22.79,-24.14,FAS Australia
+Queensland,Millet,10/1,11/30,4/1,5/31,182,21.46,-26.80,FAS Australia
+Queensland,Oats.Winter,5/1,6/30,10/1,12/31,168.5,15.36,-24.98,FAS Australia
+Queensland,Sorghum,9/1,2/28,3/1,6/30,151.5,24.50,-25.57,FAS Australia
+Queensland,Wheat,4/1,7/31,10/1,11/30,152.5,14.32,-26.18,FAS Australia
+Rajasthan,Groundnuts,6/25,7/15,9/17,10/14,87.5,30.01,25.075,imdagrimet
+Rajasthan,Millet,6/11,7/8,8/27,9/30,80.5,31.91,26.257,imdagrimet
+Rajasthan,Millet,6/11,7/8,9/17,10/7,94.5,34.36,28.150,imdagrimet
+Rajasthan,Millet,6/18,7/15,10/1,10/21,101.5,31.75,27.565,imdagrimet
+Rajasthan,Millet,6/18,7/22,9/10,10/21,87.5,31.59,26.115,imdagrimet
+Rajasthan,Millet,6/25,7/15,10/1,10/21,98,32.73,28.273,imdagrimet
+Rajasthan,Millet,6/25,7/15,9/24,10/21,94.5,31.21,26.886,imdagrimet
+Rajasthan,Millet,6/25,7/19,9/14,10/21,87.5,32.15,26.642,imdagrimet
+Rajasthan,Millet,7/2,7/15,9/17,10/21,87.5,31.62,26.491,imdagrimet
+Rajasthan,Millet,7/2,7/22,9/24,11/4,94.5,31.02,26.681,imdagrimet
+Rajasthan,Other.Mustard,10/1,10/21,1/22,2/11,113,NA,NA,imdagrimet
+Rajasthan,Other.Mustard,10/1,11/4,1/22,2/11,106,NA,NA,imdagrimet
+Rajasthan,Other.Mustard,10/1,11/4,1/22,2/11,106,NA,NA,imdagrimet
+Rajasthan,Other.Mustard,10/8,10/28,1/22,2/11,106,NA,NA,imdagrimet
+Rajasthan,Pulses,10/15,10/28,2/12,3/4,123.5,26.60,25.756,imdagrimet
+Rajasthan,Pulses,10/15,11/4,2/12,3/11,123.5,25.43,25.234,imdagrimet
+Rajasthan,Pulses,10/8,10/28,2/12,3/18,134,26.44,28.273,imdagrimet
+Rajasthan,Rice,7/23,8/12,10/29,11/25,101.5,27.27,23.407,imdagrimet
+Rajasthan,Sorghum,6/11,7/1,9/3,9/23,84,32.29,26.257,imdagrimet
+Rajasthan,Sorghum,6/25,7/15,10/8,11/11,112,31.37,26.040,imdagrimet
+Rajasthan,Sorghum,6/25,7/15,9/24,10/21,94.5,29.19,24.476,imdagrimet
+Rajasthan,Wheat.Winter,11/12,12/16,3/12,4/8,116.5,20.50,24.943,imdagrimet
+Rajasthan,Wheat.Winter,11/12,12/2,3/5,3/25,113,19.90,27.062,imdagrimet
+Rajasthan,Wheat.Winter,11/5,11/25,2/12,3/4,99,21.46,26.844,imdagrimet
+Rajasthan,Wheat.Winter,11/5,11/25,3/5,3/25,120,21.42,27.029,imdagrimet
+Rajasthan,Wheat.Winter,11/5,12/2,2/26,3/25,113,21.62,24.919,imdagrimet
+Rajasthan,Wheat.Winter,11/5,12/2,3/5,3/25,116.5,21.68,25.361,imdagrimet
+Rhode Island,Potatoes,4/30,6/5,8/14,10/15,119,14.39,41.541,USDA UPHD
+Romania,Maize,3/27,5/30,7/29,9/27,122,13.02,45.578,MWCACP Updates
+Romania,Wheat.Winter,8/31,11/3,7/2,8/31,303,13.92,45.248,MWCACP Updates
+Rostov,Barley,4/1,4/20,,,127,8.891,47.679,Crop Explorer
+Rostov,Maize,4/20,4/30,,,137.5,12.43,47.680,Crop Explorer
+Rostov,Millet,5/1,5/10,,,97,14.69,47.680,Crop Explorer
+Rostov,Oats,4/10,4/20,,,113.5,10.29,47.679,Crop Explorer
+Rostov,Wheat.Winter,8/20,9/10,,,313,19.28,47.680,Crop Explorer
+Russia,Barley.Winter,9/17,10/24,6/18,7/19,271,7.084,52.857,MWCACP Updates
+Russia,Sugarbeets,4/6,5/21,9/10,10/31,160,10.96,50.790,GIEWS
+Russia,Sunflower,4/19,5/28,9/3,10/25,143.5,14.01,49.719,MWCACP Updates
+Rwanda,Maize,9/1,10/31,1/1,2/28,121,18.08,-2.006,GIEWS
+Rwanda,Maize.2,2/1,3/31,6/1,7/31,121,18.01,-2.006,GIEWS
+Rwanda,Pulses,9/1,10/31,12/1,1/31,91.5,18.62,-1.988,GIEWS
+Rwanda,Pulses.2,2/1,3/31,5/1,6/30,90,NA,NA,GIEWS
+Rwanda,Sorghum,9/1,10/31,1/1,2/28,121,18.70,-1.979,GIEWS
+Rwanda,Sorghum.2,2/1,3/31,6/1,7/31,121,18.61,-1.978,GIEWS
+Saratov,Barley,4/9,4/30,,,128,8.860,51.635,Crop Explorer
+Saratov,Oats,5/1,5/10,,,113.5,13.21,51.635,Crop Explorer
+Saratov,Rye.Winter,8/20,8/31,,,326,18.13,51.634,Crop Explorer
+Saratov,Wheat,4/20,5/10,,,114,11.71,51.635,Crop Explorer
+Saratov,Wheat.Winter,9/1,9/20,,,312,14.99,51.635,Crop Explorer
+Saudi Arabia,Barley.Winter,11/10,12/20,4/1,4/30,136.5,16.39,26.724,GIEWS
+Saudi Arabia,Maize,3/1,3/12,6/20,6/30,110.5,17.86,24.875,GIEWS
+Saudi Arabia,Millet,8/10,9/19,12/10,1/19,122,31.31,25.452,GIEWS
+Saudi Arabia,Rice,7/1,7/12,11/20,11/30,141.5,NA,NA,GIEWS
+Saudi Arabia,Sorghum,8/10,9/20,12/10,1/19,121.5,30.24,18.447,GIEWS
+Saudi Arabia,Wheat.Winter,11/10,12/20,4/21,5/21,157,17.33,25.870,GIEWS
+Senegal,Groundnuts,6/1,7/31,11/1,2/28,182.5,29.22,14.051,GIEWS
+Senegal,Maize,6/1,7/31,9/1,11/14,99,29.19,13.704,GIEWS
+Senegal,Millet,6/17,7/31,9/1,11/30,99,29.01,14.378,GIEWS
+Senegal,Rice,6/1,8/31,11/1,1/31,153,28.34,14.094,GIEWS
+Senegal,Sorghum,6/17,7/31,9/1,11/30,99,28.93,13.964,GIEWS
+Sierra Leone,Cassava,3/1,5/31,1/1,6/30,350.5,27.94,8.2071,GIEWS
+Sierra Leone,Maize,5/1,7/31,10/1,11/30,137.5,26.18,8.6028,GIEWS
+Sierra Leone,Millet,5/1,7/31,10/1,11/30,137.5,26.13,8.9299,GIEWS
+Sierra Leone,Rice,4/1,7/31,9/1,12/31,153,26.58,8.5080,GIEWS
+Sierra Leone,Sorghum,5/1,6/30,10/1,11/30,153,26.63,8.8857,GIEWS
+Sierra Leone,Yams,2/1,3/31,7/1,12/31,212.5,25.63,9.1986,GIEWS
+Somalia,Cassava,4/1,4/30,5/1,3/31,182.5,28.89,1.8148,Crop Explorer
+Somalia,Cotton,4/1,4/30,8/16,10/31,160.5,28.89,1.8148,Crop Explorer
+Somalia,Cotton.2,9/1,9/30,2/1,2/14,145,NA,NA,Crop Explorer
+Somalia,Groundnuts,4/1,4/30,8/1,8/31,122.5,NA,NA,Crop Explorer
+Somalia,Groundnuts.2,10/1,10/31,2/1,2/28,121.5,NA,NA,Crop Explorer
+Somalia,Maize,4/1,4/30,8/1,8/31,122.5,28.89,1.8148,GIEWS
+Somalia,Maize.2,10/16,11/16,3/17,4/16,151.5,27.44,1.8148,GIEWS
+Somalia,Millet,4/5,5/5,8/5,9/5,122.5,NA,NA,Crop Explorer
+Somalia,Millet.2,10/20,11/19,3/22,4/20,152.5,NA,NA,Crop Explorer
+Somalia,Other.Bananas,4/1,6/30,7/1,9/30,91.5,NA,NA,Crop Explorer
+Somalia,Other.Onions,4/1,10/31,11/1,3/31,182.5,NA,NA,Crop Explorer
+Somalia,Other.Sesame,4/1,4/30,8/1,8/31,122.5,NA,NA,Crop Explorer
+Somalia,Other.Sesame.2,10/1,10/31,2/1,2/28,121.5,NA,NA,Crop Explorer
+Somalia,Other.Tobacco,3/1,4/30,9/1,10/31,184,NA,NA,Crop Explorer
+Somalia,Other.Tobacco.2,9/1,9/30,2/1,3/31,167.5,NA,NA,Crop Explorer
+Somalia,Other.Tomatoes,4/1,10/31,11/1,3/31,182.5,NA,NA,Crop Explorer
+Somalia,Pulses,4/1,4/30,8/1,8/31,122.5,28.89,1.8148,Crop Explorer
+Somalia,Pulses.2,11/1,11/30,2/1,2/28,91,NA,NA,Crop Explorer
+Somalia,Rice,5/6,7/6,8/5,10/5,91,27.11,1.8148,Crop Explorer
+Somalia,Sorghum,4/5,5/5,8/5,9/5,122.5,28.73,1.8148,Crop Explorer
+Somalia,Sorghum.2,10/20,11/19,3/22,4/20,152.5,27.44,1.8148,Crop Explorer
+Somalia,Sugarcane,7/1,9/30,10/1,6/30,182.5,NA,NA,Crop Explorer
+South Africa,Barley.Winter,4/10,6/21,10/10,12/19,182,13.09,-30.48,GIEWS
+South Africa,Millet,8/21,12/20,4/10,7/21,222.5,18.63,-28.42,GIEWS
+South Africa,Rice,9/10,12/20,4/10,6/20,197,19.18,-28.44,GIEWS
+South Africa,Sorghum,12/1,1/31,6/1,6/30,166,21.54,-26.77,GIEWS
+South Africa,Soybeans,10/11,12/19,4/10,6/20,182,20.04,-28.44,GIEWS
+South Africa (East),Maize,9/28,12/31,4/25,7/12,201,19.86,-27.07,Avg GMu
+South Africa (West),Maize,12/1,1/31,6/1,6/30,166,24.10,-30.26,GIEWS
+South Africa (except Western Cape),Wheat.Winter,4/27,7/6,9/29,12/16,159,10.36,-28.42,Avg GMu
+South Australia,Barley.Winter,5/1,7/31,11/1,1/31,184,10.86,-34.14,FAS Australia
+South Australia,Oats.Winter,4/1,6/30,11/1,1/31,214.5,13.40,-34.08,FAS Australia
+South Australia,Other.Flax,6/1,6/30,11/1,11/30,153,NA,NA,FAS Australia
+South Australia,Potatoes.Early,7/1,8/31,11/1,1/31,138,NA,NA,FAS Australia
+South Australia,Potatoes.Late,9/1,1/31,2/1,6/30,151.5,NA,NA,FAS Australia
+South Australia,Wheat,4/1,6/30,11/1,1/31,214.5,13.52,-33.87,FAS Australia
+South Carolina,Barley.Winter,10/7,12/15,5/25,7/18,222.5,12.26,34.453,USDA UPHD
+South Carolina,Cotton,4/24,6/1,9/23,12/5,169.5,20.96,33.853,USDA UPHD
+South Carolina,Groundnuts,4/20,6/5,9/8,11/10,149.5,21.11,33.648,USDA UPHD
+South Carolina,Maize,3/10,5/15,7/25,10/10,142.5,16.81,33.666,USDA UPHD
+South Carolina,Oats.Winter,9/23,12/15,5/25,7/3,222,14.57,33.774,USDA UPHD
+South Carolina,Rye.Winter,9/23,12/13,5/23,7/10,225.5,14.41,33.939,USDA UPHD
+South Carolina,Sorghum,4/25,7/25,7/28,12/7,114.5,24.08,33.990,USDA UPHD
+South Carolina,Soybeans,5/10,7/11,10/20,12/30,167.5,24.31,33.931,USDA UPHD
+South Carolina,Sweet.Potatoes,4/11,7/5,8/20,12/8,143.5,22.34,33.918,USDA UPHD
+South Carolina,Wheat.Winter,10/15,12/31,5/26,7/1,202.5,11.61,33.925,USDA UPHD
+South Dakota,Barley,4/6,5/20,7/12,8/20,94.5,9.873,45.040,USDA UPHD
+South Dakota,Maize,5/1,6/11,9/24,11/30,159,15.63,44.110,USDA UPHD
+South Dakota,Oats,4/4,5/21,7/10,8/20,94,10.23,44.467,USDA UPHD
+South Dakota,Rye.Winter,8/30,10/7,7/9,8/15,312.5,14.51,45.069,USDA UPHD
+South Dakota,Sorghum,5/14,7/2,9/22,11/16,134,18.68,43.816,USDA UPHD
+South Dakota,Soybeans,5/10,6/26,9/21,11/5,133,17.71,44.222,USDA UPHD
+South Dakota,Wheat,4/3,5/17,7/15,8/30,104,9.514,44.712,USDA UPHD
+South Dakota,Wheat.Winter,9/1,10/7,7/6,8/12,308.5,14.80,44.712,USDA UPHD
+South Korea,Barley.Winter,11/1,11/30,6/11,7/21,227.5,7.177,35.996,GIEWS
+South Korea,Maize,4/1,5/12,8/21,10/11,147,12.62,36.001,GIEWS
+South Korea,Millet,6/1,6/30,9/20,10/20,111.5,21.03,36.001,GIEWS
+South Korea,Potatoes,3/1,4/12,6/20,7/21,105.5,6.512,35.996,GIEWS
+South Korea,Rice,5/1,6/30,9/1,10/31,123,18.86,36.001,GIEWS
+South Korea,Sorghum,4/1,5/31,9/10,10/20,152,14.22,36.001,GIEWS
+South Korea,Sweet.Potatoes,3/12,4/21,8/10,9/19,151,8.602,35.996,GIEWS
+South Korea,Wheat.Winter,10/1,11/10,6/1,6/30,237.5,12.91,35.997,GIEWS
+Southern Ukraine,Barley,3/11,3/31,,,119.5,4.202,46.068,Crop Explorer
+Southern Ukraine,Maize,4/20,4/30,,,155.5,11.80,46.587,Crop Explorer
+Southern Ukraine,Millet,4/20,5/11,,,122.5,12.86,46.147,Crop Explorer
+Southern Ukraine,Oats,3/20,3/31,,,116.5,5.310,45.947,Crop Explorer
+Southern Ukraine,Rye.Winter,9/10,9/30,,,295,15.57,46.323,Crop Explorer
+Southern Ukraine,Wheat.Winter,9/1,9/10,,,316.5,18.22,45.862,Crop Explorer
+Spain,Barley.Winter,11/16,12/29,5/28,7/28,202,5.966,40.816,MWCACP Updates
+Spain,Cotton,1/28,3/27,8/30,12/3,232.5,10.14,37.450,MWCACP Updates
+Spain,Maize,2/25,4/30,8/21,12/3,197,9.766,40.680,MWCACP Updates
+Spain,Rice,1/24,3/29,8/29,10/28,215,9.236,39.332,MWCACP Updates
+Spain,Sunflower,3/1,5/29,7/30,10/31,153,11.59,39.250,MWCACP Updates
+Spain,Wheat.Winter,10/28,12/30,4/17,6/11,167,10.46,37.441,MWCACP Updates
+Spain,Wheat.Winter,10/28,12/30,5/23,7/30,209.5,6.886,41.046,MWCACP Updates
+Sri Lanka,Maize,10/1,11/20,2/9,3/31,131,25.71,7.2526,GIEWS
+Sri Lanka,Rice,9/1,12/20,1/10,4/21,126.5,26.33,7.4902,GIEWS
+Stavropol Krai,Barley,3/20,4/10,,,138,6.653,44.821,Crop Explorer
+Stavropol Krai,Maize,4/20,5/10,,,132.5,13.56,45.027,Crop Explorer
+Stavropol Krai,Millet,4/20,5/10,,,112.5,13.68,45.046,Crop Explorer
+Stavropol Krai,Oats,3/20,4/10,,,129.5,6.653,44.821,Crop Explorer
+Stavropol Krai,Wheat.Winter,9/10,9/30,,,292.5,15.95,45.073,Crop Explorer
+Sudan,Wheat.Winter,11/1,11/30,3/1,3/31,120.5,27.19,13.280,GIEWS
+Sudan (North),Millet,6/1,7/31,11/1,12/31,153,28.40,12.235,GIEWS
+Sudan (North),Sorghum,6/1,7/31,11/1,12/31,153,29.11,13.006,GIEWS
+Sudan (South),Maize,4/1,5/31,8/1,9/19,116.5,28.41,6.9657,GIEWS
+Sudan (South),Millet,4/1,5/31,8/1,9/30,122,30.26,9.8414,GIEWS
+Sudan (South),Sorghum,4/1,5/31,8/1,9/30,122,30.72,10.772,GIEWS
+Suriname,Maize,9/10,10/22,2/9,3/21,151,27.62,3.8040,GIEWS
+Suriname,Rice,3/12,8/21,9/10,10/21,121.5,26.95,5.7976,GIEWS
+Suriname,Soybeans,12/11,12/31,3/11,4/21,100.5,26.41,5.7912,GIEWS
+Swaziland,Maize,10/1,11/30,5/1,5/31,197,20.14,-26.63,GIEWS
+Swaziland,Rice,10/11,11/20,1/10,5/20,136,20.15,-26.69,GIEWS
+Swaziland,Sorghum,12/1,12/31,6/1,6/30,181.5,21.93,-26.66,GIEWS
+Swaziland,Wheat.Winter,5/1,5/31,11/1,11/30,183.5,17.20,-26.69,GIEWS
+Sweden,Barley,4/12,6/2,8/12,10/1,121.5,8.497,58.060,MWCACP Updates
+Sweden,Oats,4/15,6/2,9/1,11/1,145.5,8.989,57.941,MWCACP Updates
+Sweden,Rapeseed.Winter,8/29,10/30,5/31,7/28,273,9.973,57.431,MWCACP Updates
+Sweden,Rye.Winter,9/1,10/31,6/1,7/31,273,9.777,57.323,MWCACP
+Sweden,Wheat.Winter,8/31,11/2,5/31,7/30,271.5,9.395,57.888,MWCACP Updates
+Syria,Barley.Winter,10/10,1/10,5/11,6/30,192,11.55,35.372,GIEWS
+Syria,Cotton,4/16,5/17,8/16,11/30,159.5,18.88,35.407,Crop Explorer
+Syria,Groundnuts,4/16,5/16,8/16,9/15,122,18.80,35.368,Crop Explorer
+Syria,Maize,3/16,5/17,8/16,9/15,137,16.37,35.380,Crop Explorer
+Syria,Other.Flaxseed,1/1,2/28,7/1,7/31,167,NA,NA,Crop Explorer
+Syria,Other.Sesame,4/15,5/16,8/16,9/15,122.5,NA,NA,Crop Explorer
+Syria,Potatoes,3/11,5/16,5/16,10/20,111.5,15.72,35.317,GIEWS
+Syria,Rice,4/11,5/21,9/10,10/31,157.5,18.90,36.686,GIEWS
+Syria,Rye.Winter,9/25,11/25,4/26,6/25,212.5,NA,NA,Crop Explorer
+Syria,Sorghum,4/16,5/31,8/16,9/30,122,20.02,35.378,Crop Explorer
+Syria,Wheat.Winter,10/9,1/19,5/11,7/20,198,10.92,35.392,GIEWS
+Tajikistan,Cotton,4/16,5/26,9/20,11/19,167,13.78,38.729,GIEWS
+Tajikistan,Multiple.Spring,4/1,6/30,8/1,9/30,107,NA,NA,GIEWS
+Tajikistan,Wheat.Winter,8/15,11/14,6/1,8/15,282,13.44,38.729,GIEWS
+Tamil Nadu,Cotton,1/15,3/25,5/28,8/12,136.5,26.35,8.7300,imdagrimet
+Tamil Nadu,Cotton,12/10,2/18,4/30,7/8,140.5,24.52,11.730,imdagrimet
+Tamil Nadu,Cotton,7/30,10/14,11/19,3/4,126.5,26.68,9.7603,imdagrimet
+Tamil Nadu,Cotton,7/30,9/30,12/24,2/18,144,26.84,11.265,imdagrimet
+Tamil Nadu,Cotton,8/13,10/14,12/10,3/4,130,25.99,10.620,imdagrimet
+Tamil Nadu,Cotton,9/17,10/14,1/22,3/11,137.5,27.48,8.8352,imdagrimet
+Tamil Nadu,Cotton,9/3,9/30,12/10,2/18,119.5,27.49,9.4002,imdagrimet
+Tamil Nadu,Groundnuts,6/4,7/8,9/10,10/21,101.5,29.89,11.989,imdagrimet
+Tamil Nadu,Groundnuts,7/2,9/2,10/22,12/16,108.5,28.70,9.3970,imdagrimet
+Tamil Nadu,Millet.Cumbu,4/9,5/27,7/9,8/19,87.5,NA,NA,imdagrimet
+Tamil Nadu,Millet.Cumbu,6/11,7/29,9/3,10/28,87.5,NA,NA,imdagrimet
+Tamil Nadu,Millet.Cumbu,9/3,10/7,12/3,1/7,91.5,NA,NA,imdagrimet
+Tamil Nadu,Millet.Cumbu.2,10/15,11/18,1/8,2/18,88.5,NA,NA,imdagrimet
+Tamil Nadu,Millet.Cumbu.2,2/12,4/15,5/7,7/8,84,NA,NA,imdagrimet
+Tamil Nadu,Millet.Ragi,11/19,2/11,3/12,5/27,109,NA,NA,imdagrimet
+Tamil Nadu,Millet.Ragi,9/10,10/21,12/10,1/28,95,NA,NA,imdagrimet
+Tamil Nadu,Pulses,7/2,9/16,9/24,12/9,84,28.54,11.909,imdagrimet
+Tamil Nadu,Rice,4/30,7/1,8/13,10/14,105,27.19,8.5945,imdagrimet
+Tamil Nadu,Rice,4/30,7/29,8/6,11/4,98,30.12,10.945,imdagrimet
+Tamil Nadu,Rice,4/9,6/17,7/16,9/23,98,31.64,11.186,imdagrimet
+Tamil Nadu,Rice,4/9,6/17,7/23,9/23,101.5,30.43,12.563,imdagrimet
+Tamil Nadu,Rice,6/11,7/22,9/17,11/25,112,26.47,9.9380,imdagrimet
+Tamil Nadu,Rice,6/4,7/1,9/10,10/7,98,28.02,8.8352,imdagrimet
+Tamil Nadu,Rice,7/16,8/26,11/19,1/7,130,28.62,9.8228,imdagrimet
+Tamil Nadu,Rice.2,6/11,8/26,10/22,1/7,133.5,27.72,12.563,imdagrimet
+Tamil Nadu,Rice.2,7/30,10/7,12/17,2/18,137,29.60,12.884,imdagrimet
+Tamil Nadu,Rice.2,8/13,10/28,12/24,3/11,133.5,27.53,9.0362,imdagrimet
+Tamil Nadu,Rice.2,8/3,10/14,12/17,2/22,133.5,29.32,11.060,imdagrimet
+Tamil Nadu,Rice.2,8/6,10/14,12/10,2/18,126.5,26.38,10.394,imdagrimet
+Tamil Nadu,Rice.2,8/6,10/21,12/17,2/25,130,28.53,10.945,imdagrimet
+Tamil Nadu,Rice.2,8/6,9/16,12/17,1/21,130,28.48,10.060,imdagrimet
+Tamil Nadu,Rice.2,9/3,10/28,1/8,3/11,130.5,28.15,9.8228,imdagrimet
+Tamil Nadu,Rice.2.unirrigated,9/3,10/28,1/1,3/11,127,NA,NA,imdagrimet
+Tamil Nadu,Rice.3,12/17,1/21,4/9,5/20,116,NA,NA,imdagrimet
+Tamil Nadu,Rice.3,12/24,1/21,4/9,4/29,102,NA,NA,imdagrimet
+Tamil Nadu,Rice.3,2/19,4/8,6/4,7/15,101.5,NA,NA,imdagrimet
+Tamil Nadu,Sorghum.Cholam,7/2,9/23,11/5,1/7,116,NA,NA,imdagrimet
+Tamil Nadu,Sorghum.Cholam,7/9,9/9,10/22,1/7,112.5,NA,NA,imdagrimet
+Tamil Nadu,Sorghum.Cholam,7/9,9/9,12/3,1/28,144,NA,NA,imdagrimet
+Tamil Nadu,Sorghum.Sorghum,9/3,10/7,12/3,1/21,98.5,NA,NA,imdagrimet
+Tamil Nadu,Sugarcane,1/29,4/29,1/8,4/8,344,NA,NA,imdagrimet
+Tanzania,Barley,1/11,3/22,6/11,8/31,156.5,22.90,-5.962,GIEWS
+Tanzania,Cotton,11/18,1/31,6/19,8/31,212.5,21.87,-4.898,Crop Explorer
+Tanzania,Cotton,2/1,4/4,8/1,10/31,195.5,23.85,-7.269,Crop Explorer
+Tanzania,Groundnuts,4/1,5/31,10/1,11/30,183,21.92,-5.959,Crop Explorer
+Tanzania,Maize.2,9/15,11/15,2/1,3/16,130,22.29,-3.517,Crop Explorer
+Tanzania,Millet,2/1,3/31,7/1,8/31,151.5,22.72,-4.983,Crop Explorer
+Tanzania,Other.Castor.beans,12/1,1/31,7/1,10/31,242.5,NA,NA,Crop Explorer
+Tanzania,Other.Tobacco,12/1,1/31,5/1,6/30,150.5,NA,NA,Crop Explorer
+Tanzania,Potatoes,3/12,5/22,6/11,8/21,91,22.36,-5.951,GIEWS
+Tanzania,Rice,1/14,3/16,7/1,8/31,168,22.70,-4.143,Crop Explorer
+Tanzania,Soybeans,1/1,1/31,6/1,7/31,166,23.74,-9.136,Crop Explorer
+Tanzania,Sunflower,12/1,1/31,7/1,10/31,242.5,22.76,-5.961,Crop Explorer
+Tanzania,Sweet.Potatoes,3/1,6/30,7/1,11/30,137.5,21.93,-5.959,Crop Explorer
+Tanzania (North),Maize,1/10,3/12,6/1,7/31,141.5,22.61,-4.180,GIEWS
+Tanzania (North),Sorghum,1/1,2/28,5/17,6/30,129,22.50,-3.996,GIEWS
+Tanzania (North),Wheat,1/15,3/16,6/1,7/31,137,22.50,-3.711,GIEWS
+Tanzania (South),Maize,12/15,2/16,5/17,7/16,151.5,23.20,-9.093,GIEWS
+Tanzania (South),Sorghum,12/1,1/31,5/1,6/30,150.5,24.78,-8.780,GIEWS
+Tanzania (South),Wheat,12/10,2/16,5/17,6/30,146,21.78,-9.046,GIEWS
+Tennessee,Cotton,4/25,6/5,9/20,11/25,160.5,20.20,35.676,USDA UPHD
+Tennessee,Maize,4/5,6/1,9/1,11/10,155.5,17.68,35.929,USDA UPHD
+Tennessee,Sorghum,4/15,6/25,9/1,11/1,134,20.99,35.678,USDA UPHD
+Tennessee,Soybeans,5/10,7/10,10/5,12/5,148,23.45,35.872,USDA UPHD
+Tennessee,Wheat.Winter,9/25,11/30,6/10,7/10,240,12.96,35.988,USDA UPHD
+Texas,Barley.Winter,9/10,12/1,5/20,7/1,232,17.63,32.050,USDA UPHD
+Texas,Cotton,3/10,6/30,8/10,12/28,167,20.30,32.501,USDA UPHD
+Texas,Groundnuts,5/7,7/18,9/7,12/20,139,25.42,32.653,USDA UPHD
+Texas,Maize,2/28,5/15,7/16,11/1,154,16.42,32.287,USDA UPHD
+Texas,Oats.Winter,9/10,12/21,5/18,7/25,233,16.32,31.589,USDA UPHD
+Texas,Rice,3/22,5/26,7/22,10/15,132,21.79,29.443,USDA UPHD
+Texas,Rye.Winter,9/1,11/15,5/15,7/1,242,18.37,33.620,USDA UPHD
+Texas,Sorghum,3/3,7/5,7/5,11/26,134,21.49,31.006,USDA UPHD
+Texas,Soybeans,4/16,7/16,8/13,12/3,129.5,24.24,31.852,USDA UPHD
+Texas,Sugarbeets,3/27,5/7,10/3,12/24,210.5,NA,NA,USDA UPHD
+Texas,Wheat.Winter,8/31,12/3,5/25,7/7,241.5,16.75,33.728,USDA UPHD
+Thailand,Maize,4/12,6/15,7/6,9/18,90,29.07,15.829,MWCACP
+Thailand,Rice,5/8,8/31,10/6,2/3,153.5,28.24,15.388,MWCACP
+Thailand,Rice.2,1/6,3/10,4/26,6/30,111,25.70,15.388,MWCACP
+Thailand,Sorghum,4/12,8/31,9/1,12/21,127,28.20,14.746,GIEWS
+Thailand (NE),Sugarcane,10/3,11/28,12/1,3/20,85.5,NA,NA,MWCACP
+Thailand (central & northern),Sugarcane,5/8,6/23,12/1,2/28,228.5,NA,NA,MWCACP
+Thailand (central & northern),Sugarcane.irrigated,12/3,4/18,12/3,4/18,0,NA,NA,MWCACP
+The Gambia,Groundnuts,6/1,7/31,11/1,2/28,182.5,28.67,13.460,GIEWS
+The Gambia,Maize,5/1,7/31,9/1,10/31,107.5,29.75,13.452,GIEWS
+The Gambia,Millet,6/1,7/31,10/1,11/14,114,28.78,13.492,GIEWS
+The Gambia,Rice,6/1,7/31,10/1,11/30,122,28.28,13.336,GIEWS
+The Gambia,Sorghum,6/1,7/31,10/1,11/14,114,28.84,13.422,GIEWS
+Timor Leste,Maize,11/1,12/31,2/1,4/30,106,25.20,-8.833,GIEWS
+Timor Leste,Maize.2,5/1,7/31,9/1,11/30,122.5,23.66,-8.833,GIEWS
+Timor Leste,Rice,12/1,2/28,5/1,7/31,152,25.14,-8.833,GIEWS
+Timor Leste,Rice.2,4/1,6/30,8/1,11/30,137.5,24.38,-8.833,GIEWS
+Togo,Cassava,5/1,6/30,12/1,1/31,214.5,26.37,7.0459,GIEWS
+Togo,Maize,3/1,4/30,8/1,9/30,153,28.34,7.2500,GIEWS
+Togo,Maize.2,8/1,9/30,12/1,1/31,122.5,25.09,7.2537,GIEWS
+Togo,Millet,5/1,7/31,10/1,11/30,137.5,27.43,10.461,GIEWS
+Togo,Rice,5/1,5/31,10/16,11/15,168,27.34,8.2700,GIEWS
+Togo,Sorghum,5/1,7/31,10/1,11/30,137.5,26.67,9.4728,GIEWS
+Togo,Yams,2/1,3/31,7/1,1/31,228,28.78,8.2454,GIEWS
+Trinidad & Tobago,Maize,6/1,7/12,9/1,10/10,91,26.41,10.463,GIEWS
+Trinidad & Tobago,Rice,6/1,8/11,10/21,12/10,131.5,26.33,10.463,GIEWS
+Trinidad & Tobago,Sweet.Potatoes.Exclude,2/1,4/21,4/21,4/30,44,NA,NA,GIEWS
+Tunisia,Barley.Winter,10/10,12/20,5/11,6/20,197.5,13.74,36.187,GIEWS
+Tunisia,Potatoes,1/19,2/28,5/21,6/30,122,10.86,36.692,GIEWS
+Tunisia,Sugarbeets,10/11,12/21,6/11,6/21,212.5,14.04,36.433,GIEWS
+Tunisia,Wheat.Winter,10/11,12/20,6/1,6/30,212.5,13.91,36.376,GIEWS
+Turkey,Barley.Winter,9/10,12/21,5/12,7/21,228,9.777,38.900,GIEWS
+Turkey,Cotton,3/12,5/18,9/15,12/15,199,13.99,37.603,MWCACP
+Turkey,Groundnuts,4/1,5/31,9/1,10/31,153,16.24,37.121,Crop Explorer
+Turkey,Maize,4/11,5/31,8/21,10/31,142.5,14.50,39.314,GIEWS
+Turkey,Millet,4/1,5/31,8/1,10/20,132,14.76,37.969,GIEWS
+Turkey,Oats,2/1,4/30,7/1,8/31,136.5,6.539,39.498,Crop Explorer
+Turkey,Other.Anise,4/1,4/30,7/1,7/31,91.5,NA,NA,Crop Explorer
+Turkey,Other.Birdseed,4/1,4/30,7/1,7/31,91.5,NA,NA,Crop Explorer
+Turkey,Other.Flaxseed,3/1,4/30,6/1,7/31,92,NA,NA,Crop Explorer
+Turkey,Other.Hempseed,4/1,4/30,9/1,9/30,153,NA,NA,Crop Explorer
+Turkey,Other.Poppyseed,10/1,10/31,6/1,6/30,242.5,NA,NA,Crop Explorer
+Turkey,Other.Sesame,3/1,4/30,9/1,9/30,168.5,NA,NA,Crop Explorer
+Turkey,Potatoes,3/1,6/30,7/11,9/20,107,11.77,39.174,GIEWS
+Turkey,Rapeseed,8/1,8/31,11/1,11/30,91.5,NA,NA,Crop Explorer
+Turkey,Rice,4/11,6/21,9/11,10/20,137,16.18,40.759,GIEWS
+Turkey,Rye.Winter,10/1,11/30,7/1,8/31,273.5,8.266,38.857,Crop Explorer
+Turkey,Soybeans,4/1,4/30,8/1,8/31,122.5,15.19,37.217,Crop Explorer
+Turkey,Sunflower,4/1,5/31,8/1,9/30,122,13.91,40.514,Crop Explorer
+Turkey,Wheat,3/1,4/30,7/1,8/31,122.5,8.187,39.013,Crop Explorer
+Turkey,Wheat.Winter,9/11,11/30,6/21,8/10,268,12.15,39.013,GIEWS
+Turkmenistan,Cotton,4/17,5/26,9/21,11/19,167,20.73,37.725,GIEWS
+Turkmenistan,Maize,4/1,6/30,8/1,9/30,107,22.38,37.725,GIEWS
+Turkmenistan,Multiple.Spring,4/1,6/30,8/1,9/30,107,NA,NA,GIEWS
+Turkmenistan,Wheat.Winter,8/15,11/14,6/1,8/15,282,18.68,37.725,GIEWS
+Uganda (North),Cassava,4/1,5/31,9/1,3/31,228.5,23.47,1.7547,GIEWS
+Uganda (North),Maize,4/1,5/31,8/1,9/30,122,23.16,1.9650,GIEWS
+Uganda (North),Millet,4/1,5/31,9/1,10/31,153,23.55,1.8029,GIEWS
+Uganda (North),Sweet.Potatoes,4/1,5/31,9/1,3/31,228.5,23.33,1.5862,GIEWS
+Uganda (South),Maize,2/1,3/31,6/1,7/31,121,20.31,-0.562,GIEWS
+Uganda (South),Maize.2,9/1,10/31,12/1,1/31,91.5,19.82,-0.562,GIEWS
+Uganda (South),Millet,2/1,3/31,6/1,8/31,136.5,18.84,-0.833,GIEWS
+Uganda (South),Millet.2,9/1,10/31,12/1,1/31,91.5,NA,NA,GIEWS
+Uganda (South),Pulses,2/1,3/31,6/1,7/31,121,19.55,-0.691,GIEWS
+Uganda (South),Pulses.2,9/1,10/31,12/1,1/31,91.5,NA,NA,GIEWS
+Ukraine,Rapeseed,4/29,6/6,8/6,9/27,106,NA,NA,MWCACP Updates
+Ukraine,Rapeseed.Winter,8/16,9/24,7/9,8/14,325.5,16.57,48.759,MWCACP Updates
+Ukraine,Sorghum,4/21,5/23,9/17,11/2,156,13.59,48.758,MWCACP Updates
+Ukraine,Sugarbeets,4/1,5/19,9/3,10/26,157.5,10.84,49.493,MWCACP Updates
+Ukraine,Sunflower,4/9,5/27,9/6,10/29,152.5,13.26,48.129,MWCACP Updates
+Ukraine,Wheat,4/29,6/6,8/6,9/28,106.5,15.39,48.683,MWCACP Updates
+United Kingdom,Barley,2/28,4/26,7/2,8/21,120.5,6.003,53.763,MWCACP Updates
+United Kingdom,Barley.Winter,9/17,11/4,5/30,7/29,261,10.38,53.763,MWCACP Updates
+United Kingdom,Rapeseed.Winter,9/15,10/31,6/15,8/15,280.5,10.86,53.369,MWCACP Updates
+United Kingdom,Sugarbeets,3/1,4/26,9/22,12/29,226,6.473,52.603,MWCACP Updates
+United Kingdom,Wheat.Winter,10/3,11/28,7/2,8/21,269,8.252,52.875,MWCACP Updates
+Uruguay,Barley.Winter,6/10,7/21,11/9,1/18,166.5,11.54,-33.33,GIEWS
+Uruguay,Maize,8/1,12/31,3/21,5/11,181.5,16.82,-33.57,GIEWS
+Uruguay,Potatoes,7/11,9/19,11/9,2/19,137,12.06,-34.10,GIEWS
+Uruguay,Rice,10/1,12/19,3/11,5/31,162,19.26,-32.48,GIEWS
+Uruguay,Sorghum,10/1,12/19,3/22,5/31,167.5,19.30,-33.50,GIEWS
+Uruguay,Soybeans,10/1,12/19,3/22,5/21,162.5,19.59,-32.51,GIEWS
+Uruguay,Sugarbeets,5/11,7/22,11/9,3/21,212,NA,NA,GIEWS
+Uruguay,Sweet.Potatoes,8/10,9/20,12/10,1/18,121,13.48,-33.18,GIEWS
+Uruguay,Wheat.Winter,5/1,8/31,11/9,1/8,161,11.55,-33.22,GIEWS
+Utah,Barley,3/20,5/10,7/15,9/1,115.5,6.185,40.713,USDA UPHD
+Utah,Maize,4/15,6/5,9/25,12/10,175.5,11.34,40.580,USDA UPHD
+Utah,Oats,3/20,6/1,7/25,9/30,124,7.937,40.216,USDA UPHD
+Utah,Potatoes,4/25,6/20,8/25,10/30,127,12.68,38.512,USDA UPHD
+Utah,Pulses,5/10,6/1,9/1,10/20,127.5,14.34,37.951,USDA UPHD
+Utah,Wheat.Exclude,3/20,5/1,7/15,9/5,122,NA,NA,USDA UPHD
+Utah,Wheat.Winter,8/20,10/20,7/10,8/25,316.5,14.31,40.520,USDA UPHD
+Uzbekistan,Cotton,4/17,5/26,9/21,11/19,167,19.10,40.570,GIEWS
+Uzbekistan,Maize,4/1,6/30,8/1,9/30,107,20.79,40.577,GIEWS
+Uzbekistan,Multiple.Spring,4/1,6/30,8/1,9/30,107,NA,NA,GIEWS
+Uzbekistan,Multiple.Winter,8/15,11/15,6/1,8/15,281.5,NA,NA,GIEWS
+Venezuela,Maize,2/8,7/11,7/11,12/18,156.5,26.88,9.0501,GIEWS
+Venezuela,Potatoes,11/10,12/20,3/11,4/20,121,23.62,9.2440,GIEWS
+Venezuela,Rice,4/10,7/21,8/11,11/20,122.5,26.14,9.0701,GIEWS
+Venezuela,Sorghum,10/10,11/20,3/11,4/20,151.5,26.55,9.0943,GIEWS
+Victoria,Barley.Winter,5/1,7/31,12/1,1/31,199,9.429,-35.89,FAS Australia
+Victoria,Maize,10/1,11/30,5/1,6/30,212,15.44,-36.72,FAS Australia
+Victoria,Millet,10/1,12/11,3/1,4/30,145.5,16.20,-36.49,FAS Australia
+Victoria,Oats.Winter,4/1,6/30,11/1,1/31,214.5,11.92,-36.10,FAS Australia
+Victoria,Other.Flax,6/1,6/30,11/1,11/30,153,NA,NA,FAS Australia
+Victoria,Potatoes.Early,7/1,8/31,11/1,1/31,138,NA,NA,FAS Australia
+Victoria,Potatoes.Late,9/1,1/31,2/1,6/30,151.5,NA,NA,FAS Australia
+Victoria,Wheat,5/1,7/31,12/1,1/31,199,9.355,-35.92,FAS Australia
+Vietnam,Rice.Summer-autumn,5/1,6/26,8/15,11/8,120.5,NA,NA,MWCACP
+Vietnam (North),Rice,6/8,8/10,9/4,12/8,104,29.12,20.564,MWCACP
+Vietnam (North),Rice.2,11/10,4/10,5/18,7/28,149,17.73,20.564,MWCACP
+Vietnam (South),Rice,6/15,10/15,11/21,2/9,138,27.58,10.929,MWCACP
+Vietnam (South),Rice.2,11/26,3/12,3/25,5/23,95.5,25.26,10.929,MWCACP
+Virginia,Barley.Winter,9/10,11/25,5/30,7/15,247,13.90,37.886,USDA UPHD
+Virginia,Cotton,4/10,5/20,9/30,12/10,188.5,16.60,36.774,USDA UPHD
+Virginia,Groundnuts,4/20,5/25,9/15,11/5,156,17.80,36.780,USDA UPHD
+Virginia,Maize,4/5,6/5,8/25,11/20,155,16.49,37.662,USDA UPHD
+Virginia,Rye.Winter,8/20,11/30,6/5,7/5,253,14.50,37.669,USDA UPHD
+Virginia,Soybeans,4/30,7/10,10/5,12/10,155.5,21.36,37.469,USDA UPHD
+Virginia,Wheat.Winter,9/25,11/30,6/5,7/25,245,12.89,37.453,USDA UPHD
+Voronezh,Barley,4/10,4/20,,,133,8.259,50.946,Crop Explorer
+Voronezh,Maize,5/1,5/21,,,131,14.29,50.942,Crop Explorer
+Voronezh,Millet,5/1,5/10,,,107,13.02,50.944,Crop Explorer
+Voronezh,Oats,4/10,4/30,,,109,9.421,50.945,Crop Explorer
+Voronezh,Other.Buckwheat,5/10,5/21,,,96.5,NA,NA,Crop Explorer
+Voronezh,Rye.Winter,8/21,8/31,,,316.5,17.50,50.935,Crop Explorer
+Voronezh,Wheat.Winter,8/21,8/31,,,328,17.50,50.943,Crop Explorer
+Washington,Barley,3/1,5/20,7/15,9/15,127,7.523,47.032,USDA UPHD
+Washington,Maize,4/15,6/5,10/5,12/1,176,13.36,46.789,USDA UPHD
+Washington,Oats,3/5,4/20,7/15,9/10,137.5,6.037,47.298,USDA UPHD
+Washington,Potatoes,3/15,5/15,7/15,11/5,148,9.717,46.909,USDA UPHD
+Washington,Pulses,5/10,6/20,8/25,10/25,117,14.50,46.944,USDA UPHD
+Washington,Pulses.Dry peas,4/1,5/20,7/15,9/15,111.5,NA,NA,USDA UPHD
+Washington,Sugarbeets,3/15,4/7,9/15,11/7,199,8.329,46.103,USDA UPHD
+Washington,Wheat.Exclude,3/1,5/15,7/20,9/15,132,NA,NA,USDA UPHD
+Washington,Wheat.Winter,9/1,10/30,7/15,9/5,313.5,12.46,46.977,USDA UPHD
+West Bengal,Other.Jute,3/5,4/15,7/2,8/5,115.5,NA,NA,imdagrimet
+West Bengal,Other.Jute,4/2,5/13,8/6,9/9,122.5,NA,NA,imdagrimet
+West Bengal,Other.Jute,4/2,5/20,7/16,9/2,105,NA,NA,imdagrimet
+West Bengal,Other.Mustard,10/29,12/9,2/19,3/18,106,NA,NA,imdagrimet
+West Bengal,Potatoes,11/12,12/16,2/19,3/25,99,21.99,23.096,imdagrimet
+West Bengal,Rice,6/11,7/22,10/15,11/25,126,29.67,23.221,imdagrimet
+West Bengal,Rice,6/11,7/22,10/29,12/2,136.5,29.55,22.361,imdagrimet
+West Bengal,Rice,6/11,7/29,11/5,12/16,143.5,29.17,22.579,imdagrimet
+West Bengal,Rice,6/18,7/22,10/29,12/9,136.5,29.48,24.267,imdagrimet
+West Bengal,Rice,6/25,7/29,10/29,12/2,126,28.13,26.045,imdagrimet
+West Bengal,Rice.2,10/29,12/9,3/12,4/22,134,21.75,26.045,imdagrimet
+West Bengal,Rice.2,11/19,12/23,4/2,5/27,144.5,21.19,22.361,imdagrimet
+West Bengal,Rice.2,11/26,12/23,3/26,5/6,127,20.25,24.267,imdagrimet
+West Bengal,Rice.2,12/10,1/7,4/2,5/6,116,20.14,22.579,imdagrimet
+West Bengal,Rice.3,2/26,4/29,6/25,7/15,98,NA,NA,imdagrimet
+West Bengal,Rice.3,5/14,6/17,8/27,9/30,105,NA,NA,imdagrimet
+West Bengal,Wheat.Winter,11/19,1/7,3/19,5/6,119.5,19.48,23.676,imdagrimet
+West Virginia,Maize,4/25,6/15,9/10,11/25,150.5,16.97,39.042,USDA UPHD
+West Virginia,Oats,4/1,6/1,7/1,9/1,91.5,12.93,39.229,USDA UPHD
+West Virginia,Wheat.Winter,9/20,11/20,6/25,8/10,270.5,11.68,39.068,USDA UPHD
+Western Australia,Barley.Winter,4/1,6/30,11/1,12/31,199,14.23,-32.42,FAS Australia
+Western Australia,Cotton,11/1,2/28,5/1,9/14,189.5,30.80,-18.56,FAS Australia
+Western Australia,Maize,10/1,11/30,4/1,4/30,166.5,27.37,-20.47,FAS Australia
+Western Australia,Millet,10/1,11/30,4/1,4/30,166.5,17.88,-31.32,FAS Australia
+Western Australia,Oats.Winter,4/1,6/30,11/1,12/31,199,14.91,-31.42,FAS Australia
+Western Australia,Rice,11/1,11/30,5/1,5/31,181.5,NA,NA,FAS Australia
+Western Australia,Sorghum,10/1,11/30,4/1,4/30,166.5,24.55,-23.79,FAS Australia
+Western Australia,Wheat,5/1,6/30,11/1,1/31,199.5,13.74,-31.31,FAS Australia
+Wisconsin,Barley,4/5,5/15,7/15,9/1,105,8.851,44.465,USDA UPHD
+Wisconsin,Maize,4/25,6/10,10/1,11/30,166,14.19,43.846,USDA UPHD
+Wisconsin,Oats,4/1,5/25,7/20,9/5,106.5,9.671,44.226,USDA UPHD
+Wisconsin,Potatoes,3/25,5/1,7/20,10/10,139.5,5.835,44.465,USDA UPHD
+Wisconsin,Rye.Winter,8/15,10/1,7/5,8/10,318.5,15.84,44.546,USDA UPHD
+Wisconsin,Soybeans,5/5,6/30,10/1,11/10,141,16.81,43.664,USDA UPHD
+Wisconsin,Wheat.Exclude,4/5,5/15,7/25,9/1,110,NA,NA,USDA UPHD
+Wisconsin,Wheat.Winter,9/5,10/5,7/15,8/20,316,14.54,43.886,USDA UPHD
+Wyoming,Barley,3/15,5/28,7/29,9/21,126,6.421,43.769,USDA UPHD
+Wyoming,Maize,4/22,6/10,9/24,12/5,166.5,12.32,42.348,USDA UPHD
+Wyoming,Oats,3/28,6/1,7/29,9/26,120,8.610,43.318,USDA UPHD
+Wyoming,Pulses,5/8,6/19,8/31,10/15,116.5,13.82,43.137,USDA UPHD
+Wyoming,Sugarbeets,4/3,5/11,9/21,11/2,173,7.380,43.822,USDA UPHD
+Wyoming,Wheat.Exclude,3/27,6/3,8/1,9/25,120.5,NA,NA,USDA UPHD
+Wyoming,Wheat.Winter,8/23,10/2,7/13,9/3,330,14.95,41.990,USDA UPHD
+Yugoslavia (Former),Maize,4/3,5/20,9/6,11/6,163,12.11,44.418,MWCACP
+Yugoslavia (Former),Wheat.Winter,9/1,10/31,7/1,8/31,303.5,13.83,44.444,MWCACP
+Zambia,Maize,10/15,12/14,4/15,6/15,182.5,24.50,-14.04,GIEWS
+Zambia,Millet,12/10,12/21,6/10,7/21,197,22.68,-12.45,GIEWS
+Zambia,Sorghum,11/15,1/16,5/1,6/30,166,23.52,-14.56,GIEWS
+Zambia,Wheat.Winter,5/1,6/15,10/1,11/14,152.5,19.19,-15.70,GIEWS
+Zimbabwe,Barley.Winter,4/1,5/31,9/15,11/15,167.5,19.70,-19.53,Crop Explorer
+Zimbabwe,Cotton,10/1,11/30,4/1,5/31,182,23.83,-17.68,Crop Explorer
+Zimbabwe,Groundnuts,6/1,7/17,10/1,12/31,144.5,15.74,-19.55,Crop Explorer
+Zimbabwe,Maize,11/1,12/31,5/1,6/30,181,23.74,-19.15,GIEWS
+Zimbabwe,Millet,10/1,12/31,4/1,6/30,181.5,24.26,-19.53,Crop Explorer
+Zimbabwe,Rice,10/1,12/31,4/1,6/30,181.5,24.27,-19.52,Crop Explorer
+Zimbabwe,Sorghum,12/1,1/31,6/1,6/30,166,24.52,-20.29,GIEWS
+Zimbabwe,Sunflower,11/1,12/31,4/1,5/31,151,23.36,-19.08,Crop Explorer
+Zimbabwe,Wheat,11/15,12/31,4/1,6/30,159,24.12,-19.53,Crop Explorer
+Zimbabwe,Wheat.Winter,5/1,6/15,10/1,11/14,152.5,17.65,-19.53,GIEWS

@@ -16,7 +16,7 @@
 
 - Constant observation of spark streams with an unprotected eye is harmful. Wear coloured glasses when watching spark streams [F87].
 - Thoriated tungsten scrap is radioactive because of its thorium. Handle with care [F100].
-- Beryllium oxide and zinc beryllium silicate have considerable health hazards [F27].
+- Zinc beryllium silicate and beryllium oxide were used in fluorescent tube phosphors until 1949, when that use was abandoned because of considerable health hazards [F27].
 - Beryllium extraction and production plants emitted beryl ore dust and beryllium oxide acid fume and dust, per 1971-1973 US EPA data [F28].
 
 ## Telling metals apart by magnet, colour, weight and file
@@ -38,14 +38,14 @@
 
 ## Spark test: what each steel, cast iron and alloy looks like on a grinder
 
-1. Run the abrasive wheel at a working peripheral speed of about 5,000 feet per minute [F86].
+1. Run the alundum abrasive wheel of the RP605 set-up at a working peripheral speed of about 5,000 feet per minute, wearing coloured glasses because constant unprotected viewing of spark streams is harmful [F86].
 2. Sieve the collected pellets. Keep those that do not pass a 100-mesh screen and examine them under a microscope at x 35 [F95].
-3. Grind a suspect alloy on the abrasive wheel and read the spark pattern it produces to help identify it [F99].
+3. If needed, grind an alloy on the abrasive wheel and analyse the spark pattern it generates [F99].
 
 | Steel or condition | Spark appearance | Facts |
 |---|---|---|
 | Plain carbon steel, about 0.15% carbon or more | True series spark burst | [F88] |
-| Low-carbon steel and open hearth iron, as little as 0.10% carbon | Carbon burst shows as terminal forked tongue | [F89] |
+| Low-carbon steel, as little as 0.10% carbon | Carbon burst shows as terminal forked tongue | [F89] |
 | Plain carbon steel, about 0.30% carbon | Longest spark tongues | [F90] |
 | Plain carbon steel, about 0.45% carbon | Longest bursts | [F90] |
 | Nickel steel, about 3 to 3.6% nickel, at 0.15% carbon | Nickel spark easy to see | [F91] |
@@ -59,7 +59,7 @@
 | Material | Density | Facts |
 |---|---|---|
 | Beryllium metal (temperature not stated) | 1.85 g/cm³ | [F26] |
-| Magnalium, 5% magnesium | Specific gravity 2.63 | [F66] |
+| Westinghouse 'magnalium' alloy, 5% magnesium | Specific gravity 2.63 | [F66] |
 | Lockalloy, 62% beryllium and 38% aluminum | Low density (no value given) | [F21, F22] |
 
 ## Chemical spot tests with common acids or lye
@@ -74,14 +74,14 @@ Other checks:
 
 - Cold concentrated or dilute nitric acid attacks aluminum only very slowly (1919 Bureau of Standards observations) [F64].
 - Sodium hydroxide (lye) solutions as low as 2% produced distinct colours within the first two minutes of etching Twitch scrap pieces at room conditions [F30].
-- The chemical spot test requires a special kit of prepared reagents [F103]. It identifies approximately 150 metals and alloys [F104].
+- The chemical spot test requires a special kit of prepared reagents [F103]. It identifies approximately 150 metals and alloys [F104]. It requires semi-microscopic specimen particles removed from the part and assumes they are representative of the entire part [F103].
 - Results assume the particles taken are representative of the entire part [F105].
 - Quantitative values of the constituents are difficult to establish, because only a minute amount of material is removed [F106].
 
 ## Sorting aluminum from magnesium and zinc castings, and wrought from cast
 
 1. Test for magnesium with the 3 M hydrochloric acid spot test. Steps are given above [F5, F7, F8, F9].
-2. Polish scrap pieces with sandpaper and wire brushes before handheld XRF analysis; polishing some pieces significantly improved accuracy and match quality [F33].
+2. Polish some scrap pieces before handheld XRF analysis; polishing some pieces significantly improved accuracy and match quality [F33].
 3. Analyze the piece with a Bruker S1 TITAN 600 handheld XRF to confirm its chemistry and alloy type. The analyzer includes an aluminum alloy calibration package [F32].
 4. Separate wrought from cast aluminum scrap with a mechanical method [F2].
 

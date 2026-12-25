@@ -6,9 +6,9 @@
 
 ## Short answer
 
-- Wash hands and forearms with soap for at least 10 seconds per hand, rinse with clean water, and dry with a clean one-use towel [F49].
+- Health facility staff: place soap in one palm, wash the opposite hand and forearm, rub vigorously for at least 10 seconds, move soap to the other hand and repeat; rinse with clean water and dry [F49].
 - Deliver cleanly: clean hands (sterile gloves in health facilities), clean perineum, clean delivery surface, and nothing unclean introduced into the vagina [F34].
-- Autoclave instruments at 121°C–132°C for 20 minutes, or 30 minutes for wrapped packs, after cleaning them first [F19]. With no autoclave or steam sterilizer, boil heat-resistant items for 20 minutes to kill VHF viruses such as Ebola [F45]. Boiling is not reliable sterilization [F20].
+- Autoclave instruments at 121°C–132°C for 20 minutes, or 30 minutes for wrapped packs, after cleaning them first [F19]. With no autoclave or steam sterilizer, boil heat-resistant items for 20 minutes to kill viruses such as Ebola [F45]. Boiling is not reliable sterilization [F20].
 - Give a uterotonic within one minute after birth. When no second baby is present, give oxytocin 10 units IM immediately after birth [F11, F12].
 - Evaluate any temperature of 38°C or more after surgery [F14]. Watch for sepsis for up to ten days after delivery [F27].
 
@@ -24,7 +24,7 @@
 **Dirty wound, first treatment:**
 
 1. Scrub the skin around it with soap. Flush the wound with saline. Put antiseptic on the skin, not inside the wound [F66].
-2. Cut away dead tissue. It does not bleed when cut, and dead muscle is dark, soft and does not contract when pinched [F67]. Remove only a very thin margin of skin [F68].
+2. Cut away dead tissue. Dead muscle is dark, soft, easily damaged and does not contract when pinched [F67]. Remove only a very thin margin of skin [F68].
 3. Repeat the cutting and flushing until the wound is completely clean [F69].
 4. Leave it open, pack it lightly with damp saline gauze and cover with a dry dressing. Change daily, or sooner if the outer dressing gets damp [F70].
 5. A clean-contaminated wound: irrigate it, pack it open with damp saline gauze, then close it with sutures at 2 days (delayed primary closure) [F65].
@@ -57,9 +57,9 @@ When not to close:
 1. Keep instruments, gauze and ties sterile, and apply nothing to the cutting surface or the stump [F35].
 2. After clamping and cutting, clamp the cord with a rubber band applied with forceps. Tie strings loosen as the cord shrinks and reopen vessels, raising bleeding and infection risk [F31].
 3. Clamp the cord at about 1 minute after birth in a healthy newborn at vaginal birth [F32].
-4. Keep the stump dry, clean and uncovered. No antiseptics are needed for cleaning [F29]. Apply nothing to the cord unless the health authority recommends it, such as chlorhexidine [F7].
+4. Keep the stump dry and clean, without dressing, binding or bandages, protected by clean clothes and kept from urine and soiling. No antiseptics are needed for cleaning [F29]. Apply nothing to the cord unless the health authority recommends it, such as chlorhexidine [F7].
 5. If the stump is soiled, wash it with clean water and dry it with clean cotton or gauze [F30].
-6. Give antibiotic prophylaxis to a newborn if the membranes ruptured more than 18 hours before birth, or the mother had fever above 38°C before or during labour [F9].
+6. Give antibiotic prophylaxis to a newborn exposed to risk factors for infection, such as membranes ruptured more than 18 hours before birth or maternal fever above 38°C before or during labour [F9].
 
 ## Stopping bleeding after birth without a hospital
 
@@ -78,11 +78,11 @@ When not to close:
 | Pack check after autoclaving | No wet spots on the outside; retained moisture must not raise weight by more than 3% | [F58] |
 | Boiling, no autoclave or steam sterilizer (to kill viral haemorrhagic fever viruses, such as Ebola) | 20 min for heat-resistant items | [F45] |
 | Boiling, routine hospital practice | Unreliable; do not use as routine | [F20, F59] |
-| Chlorhexidine soak, autoclave failed | Towels and drapes 1 h in aqueous chlorhexidine, wrung out, laid moist on skin | [F21, F55] |
+| Chlorhexidine soak, sterilization failed and no spare sterile drapes or equipment | Towels and drapes 1 h in aqueous chlorhexidine, wrung out, laid moist on skin | [F21, F55] |
 | Gauze packs and swabs, normal sterilization failed | Rinse in 1:1000 diluted chlorhexidine | [F56] |
 | 70% ethanol, emergency | Eye surgery instruments, 1 h immersion | [F61] |
 | Paraformaldehyde vapour | Sharp or delicate equipment, cleaned first, in a closed container for 48 h | [F60] |
-| Blood-soiled linen | Disinfect with dilute chlorine, then wash with detergent for 25 min at 71°C or higher; handle with gloves in leak-proof bags | [F22] |
+| Blood-soiled linen | Wash first in cool water; disinfect with dilute chlorine, never mixed with acid (releases chlorine gas); then wash with detergent for 25 min at 71°C or higher; handle with gloves in leak-proof bags | [F22] |
 | Feeding bottles and teats | Boil 10 min; boil water for each feed at least 10 min | [F37] |
 
 Other points:
@@ -99,7 +99,7 @@ Other points:
 - Urinary sepsis with urethral obstruction: fever, dehydration and tachycardia [F28].
 - Dangerous newborn signs: temperature instability, poor feeding, hypotonia or irritability, weight loss, vomiting or diarrhoea, apnoeic spells, fast breathing over 60/min, and nasal flaring or chest indrawing [F39].
 - Newborn with suspected sepsis: start antibiotics immediately, without waiting for culture results [F40].
-- Tetanus first signs: stiffness and pain in the jaw (lockjaw), neck, shoulders or belly [F78]. Touch, loud noise and bright light set off spasms [F79]. It usually starts 3 to 21 days after the wound, about 7 on average [F76]. Even trivial wounds have caused it [F90].
+- Tetanus first signs: stiffness and pain often begin in the jaw muscles (lockjaw) [F78]. Early in the disease course, touch, loud noise and bright light can set off spasms [F79]. Incubation is usually 3 to 21 days after the wound, median 7 days [F76]. Even trivial wounds have caused it [F90].
 - Tetanus care: Clean the wound [F81]. If available, give tetanus immunoglobulin 500 units and tetanus vaccine at a separate site [F82, F83], and metronidazole 500 mg every six hours for adults [F84].
 - Always give tetanus toxoid for facial wounds [F62].
 

@@ -8,7 +8,7 @@
 - Make charcoal by slowly burning wood under a sealed earth cover in a mound or pit, or in a metal or oil-drum kiln. A village mound is about 4 m across and 1 to 1.5 m high [F37]. A small pit may measure 3 m × 1.2 m × 1.2 m [F28].
 - Expect 1 ton of charcoal from 4 tons of air-dry fuelwood as good practice, or from 6 tons as more common, in a village mound [F45]. For a large pit of heavy wood (1,000–1,100 kg/m³), Guyana commercial data give a fuelwood-to-charcoal ratio of about 4.5:1 [F30].
 - Judge a metal kiln's burn by its smoke. Charring is complete when the smoke from all chimneys turns bluish and almost transparent, usually 16 to 24 hours after lighting [F62].
-- Judge furnace heat by colour. Red visible in the dark is about 752 °F [F14], cherry red for tool-steel hardening is 1300 to 1400 °F [F4], and white welding heat is about 2,552 °F [F15].
+- Judge furnace heat by colour, which is only approximate and depends on light. Red visible in the dark is about 752 °F [F14], cherry red for tool-steel hardening is 1300 to 1400 °F [F4], and white welding heat is about 2,552 °F [F15].
 - Let the kiln cool before opening it: 16 to 24 hours for a metal kiln [F64], 2 to 3 days for a small mound [F44], and about 40 days for a large pit [F34].
 
 ## Dangers
@@ -25,7 +25,7 @@
 2. Stand the longer fuelwood, up to 2 m long, vertically leaning against a centre pole [F40].
 3. Make 6 to 10 air inlets at the base and a smoke opening at the top about 20 cm in diameter [F38].
 4. Spread straw or leaves over the wood, then cover with earth 10 to 20 cm thick [F41].
-5. If the earth covering is wet, let it dry out for about one day before lighting [F42].
+5. If necessary, let the earth covering dry out for about one day before lighting [F42].
 6. Judge the burn by smoke: dense white at first, then bluish, then practically clear over a few days [F50].
 - Casamance kiln only: open ventilation holes every 3 to 4 m around the base, never near the chimney [F48].
 - Casamance kiln only: when the smoke starts to diminish and turns blue, remove the chimney and seal the mound [F51].
@@ -43,13 +43,13 @@
 **Metal kiln (TPI design)**
 1. Choose a well-drained, roughly levelled site about 3 m in diameter, close to the wood supply [F54].
 2. Cut wood to 450 to 600 mm long and up to 200 mm in diameter [F55].
-3. Fell, cut and stack the wood at least three weeks before kilning [F56].
+3. If the maximum yield of charcoal is wanted, fell, cut and stack the wood at least three weeks before kilning [F56].
 4. Fill one kiln with about 7 stacked cubic metres of wood. Two experienced men can load it in about two hours [F57, F58].
 5. Light it and let it burn freely for about 30 minutes, until the bottom section at each lighting point is too hot to stand close to [F59].
 6. Once the reverse draught is set, each chimney should show thick white smoke 15 to 30 minutes later [F60].
-7. About 8 to 10 hours after lighting, move the smoke stacks to the adjacent air channels [F61].
+7. Some time during carbonisation, usually 8 to 10 hours after lighting, move the smoke stacks to the adjacent air channels [F61].
 8. Before sealing, check that the wall is about 150 to 200 °C. A water spot should evaporate at once with a spitting noise [F63].
-9. Seal the kiln and let it cool for 16 to 24 hours before unloading [F64].
+9. Seal the kiln and let it cool, usually 16 to 24 hours. Open it only when it is cold to the touch: if it is still hot after 24 hours, seal it again and wait [F64].
 
 ## How much charcoal a load of wood gives
 
@@ -73,7 +73,7 @@
 - Cover freshly unloaded charcoal from a Casamance mound with sand to prevent it igniting [F52].
 - Remove charcoal immediately once the kiln seal is broken, even if it looks cold, to avoid localised fires [F66].
 - Keep a bucket of water, or sand or soil, on hand while unloading to quench small fires [F67].
-- Per the document's quoted criterion, stored charcoal can be considered safe in a specially designed warehouse if there is no heat or active fire after 25 hours [F77].
+- Per the document's quoted criterion, charcoal stored in an open shed rather than under a tarpaulin can be considered safe in a specially designed warehouse if there is no heat or active fire after 25 hours [F77].
 - Keep a hose with a nozzle ready for immediate use at assigned points [F80].
 
 ## Judging heat by colour, and melting points to compare with
@@ -85,9 +85,9 @@
 | Light straw | about 430 °F | 130 point carbon lathe tools | [F1] |
 | Dark straw | about 470 °F | 120 point carbon taps and dies | [F2] |
 | Purple gray | about 530 °F | 75–95 point carbon chisels and blacksmiths' tools | [F3] |
-| Full blue, daylight | about 560 °F | Tool steel | [F13] |
+| Full blue, daylight | about 560 °F | Clean metal, judged by eye; lighting and oil films change what is seen | [F13] |
 | Blue, average of five sources | about 572 °F | Carbon steel | [F16] |
-| Very dark blue, daylight | about 600 °F | Tool steel | [F13] |
+| Very dark blue, daylight | about 600 °F | Clean metal, judged by eye; lighting and oil films change what is seen | [F13] |
 
 - Judge colour on clean metal in full daylight [F13].
 - For accurate tempering, use an oil bath at the proper temperature, checked with a high-temperature thermometer [F17].

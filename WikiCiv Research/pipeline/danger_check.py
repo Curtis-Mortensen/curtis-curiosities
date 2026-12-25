@@ -6,7 +6,7 @@
 #   python3 danger_check.py 24 45     check finished cards (probe_card.py calls it for new ones)
 import csv, hashlib, re, sys
 from concurrent.futures import ThreadPoolExecutor
-from extract_facts import surroundings
+from extract_facts import squash, surroundings
 from haiku import ask
 from paths import CACHE, INDEX, load, save
 from write_cards import AUDIT
@@ -14,9 +14,17 @@ from write_cards import AUDIT
 def pages_of(found, card):
     """The text each source was read from, by source number. It sits in the cache since the reading step."""
     texts = {}
-    for path in (CACHE / "picks" / card).glob("*.json"):
+    # Cards 01 to 21 were read in two rounds, so their pages are kept in two other folders.
+    old = [CACHE / "text" / f"{card}.json", CACHE / "text2" / f"{card}.json"]
+    for path in [*(CACHE / "picks" / card).glob("*.json"), *filter(lambda p: p.exists(), old)]:
         texts |= {(d["title"], d["link"]): d["text"] for d in load(path)}
     return {s["id"]: texts.get((s["title"], s["link"]), "") for s in found["sources"]}
+
+def around(fact, page):
+    """The page text on both sides of a quote. A few pages from the first two rounds were not kept."""
+    if squash(fact["quote"]) in squash(page):
+        return surroundings(page, fact["quote"], 600, 250)
+    return f"(page not kept, so judge by the quote alone) {fact['context_quote']}"
 
 def risky(lines):
     """Pick the lines that could hurt someone if a word in them were wrong."""
@@ -42,7 +50,7 @@ def check(card, found, lines, choose):
         group = dict(chosen[start:start + 26])
         # Several lines often lean on the same fact, so each page is shown only once.
         used = [i for i in dict.fromkeys(re.findall(r"F\d+", " ".join(group.values()))) if i in facts]
-        shown = "\n".join(f"{i} (applies to: {facts[i]['limits']}) QUOTE: \"{facts[i]['quote']}\"\n   PAGE AROUND IT: {surroundings(pages[facts[i]['source']], facts[i]['quote'], 600, 250)}" for i in used)
+        shown = "\n".join(f"{i} (applies to: {facts[i]['limits']}) QUOTE: \"{facts[i]['quote']}\"\n   PAGE AROUND IT: {around(facts[i], pages[facts[i]['source']])}" for i in used)
         items = "\n".join(f"{n} LINE: {line}" for n, line in group.items())
         # Each answer is kept on disk, so a stopped program can go on where it was.
         path = CACHE / "danger" / f"{card}-{hashlib.md5(items.encode()).hexdigest()[:10]}.json"
@@ -55,7 +63,7 @@ A LINE may contain details that nobody ever read in the source. Go through each 
 - it names a method, tool or condition that the page does not state (for example the page gives only a time, and the line says how to cook it),
 - it attaches a number to the wrong thing, joins separate facts into a new conclusion, or gives a rule for one case as a rule for all,
 - the page holds a warning or condition that changes whether following the line is safe, and the line leaves it out.
-Do not report harmless shortening or ordinary rewording. For each problem give a reason under 25 words, and a corrected line in the same format with the same fact ids that says only what the page supports. Leave corrected_line empty when it cannot be saved.
+Do not report harmless shortening or ordinary rewording. For each problem give a reason under 25 words, and a corrected line in the same format with the same fact ids that says only what the page supports. If a warning or condition is missing, add it to the line: never remove a useful line for that. Leave corrected_line empty only when nothing in the line is supported.
 
 LINES:
 {items}

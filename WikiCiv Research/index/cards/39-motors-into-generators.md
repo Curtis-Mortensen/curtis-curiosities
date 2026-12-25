@@ -13,15 +13,15 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Do not try to revive a dead lead-acid battery by heating it. Batteries give off explosive hydrogen and hold strong acid. Charge them in open air, away from sparks, with eye protection.
 
 ## Short answer
-- Start with a source that already gives DC. A car alternator is rated 12 V DC [F24, F25]. A wiper motor hand-cranked with a bridge rectifier and no load reads about 10–20 V [F81, F83].
+- A car alternator is rated 12 V DC [F24, F25]. A wiper motor with a bridge rectifier should crank to about 10–20 V unloaded; if it reads radically different, choose another motor [F81, F83].
 - Raise speed when output is weak. Alternators are inefficient at low RPM, so drive them faster, for example with a 600 mm bicycle-wheel transmission [F41, F40].
 - Set the regulator's max-voltage to 13.8 V for a 12 V battery [F90, F91].
 - Keep a battery or load connected at all times. Voltage can reach about 50 V if it is disconnected while running fast [F62, F89].
 
 ## Dangers
-- If the generator is disconnected from the battery while running fast, voltage can rise to about 50 V [F62].
+- If the wind generator is disconnected from the battery while running fast, voltage may rise to as high as about 50 V [F62].
 - Never pedal past 30 V, and always keep a load or battery connected [F89].
-- Do not run faster than 800 rpm when mounted on a wind turbine [F58].
+- Do not run a permanent-magnet generator (PMG) faster than 800 rpm when mounted on a wind turbine [F58].
 - Never charge Li-ion batteries without a voltage regulator or charge controller [F94].
 - Epoxy and spray paint are rather toxic [F103].
 
@@ -29,8 +29,8 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Wiper motor gives about 10–20 V unloaded when hand-cranked with a bridge rectifier | Wire a full bridge rectifier into the generator circuit, then add a regulator set to 13.8 V | F81, F83, F90 |
-| AC appliance motor gives about 1 V at pedal speed | Expect only about 1 V; compare with the 10–20 V wiper-motor result before choosing it | F82 |
+| Wiper motor should crank to about 10–20 V unloaded when hand-cranked with a bridge rectifier; if far off, pick another motor | Wire a full bridge rectifier into the generator circuit, connect a light load to calibrate, set the max-current screw to maximum, and set the max-voltage screw to 13.8 V | F81, F83, F90 |
+| Most AC appliance motors give only about 1 V at pedal speed | Expect only about 1 V; compare with the 10–20 V wiper-motor expectation before choosing it | F82 |
 | Alternator output is weak at low RPM | Raise alternator speed with a drive such as a 600 mm bicycle-wheel transmission | F41, F40 |
 | Battery voltage is above 14 V | Reduce charging current and set the regulator max-voltage to 13.8 V | F61, F90 |
 | Split-phase induction motor is connected to AC power, and you plan to connect its fields to a low DC voltage | Disconnect it from AC power first | F10 |
@@ -46,7 +46,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - A 2.2 kW self-excited induction generator in a lab study is rated 415 V, 4.8 A, 50 Hz, 4-pole, delta-connected [F28].
 
 ## Capacitors and wiring for an induction motor
-- Use a smoothing capacitor rated at least 30 V, choosing the highest farad value you can get [F84].
+- A smoothing capacitor is optional but useful: rate it at least 30 V, and choose the highest farad value you can get [F84].
 - Without a battery, supercapacitors keep voltage steadier under higher loads [F85].
 - A lab set-up stepped 415 V down to 230 V with a 3 kVA, 50 Hz transformer [F30].
 - The lab protected load, control and pump circuits with 16 A, 10 A and 6 A miniature circuit breakers [F39].
@@ -62,11 +62,11 @@ From a larger AI model's general knowledge, not from a quoted source.
 - For the author's pedal generator (wiper motor and bicycle gearing), the ideal pedal speed was 0.6–1 Hz [F86]. Set the derailleur to the highest ratio or the middle gear to reach it [F87].
 
 ## Keeping voltage and load steady
-- Target 13.8 V for a 12 V battery [F91, F90].
+- Target 13.8 V for a 12 V lead-acid battery [F91, F90].
 - Observed charging voltage in one test was 13.5 to 14.2 V, on a 12 V 100 Ah battery under steady wind [F45].
 - Set the regulator's max-current screw to maximum [F90].
 - If the battery falls below 11.5 V, reduce electricity use [F60].
-- During pedaling, use a voltmeter to keep regulator input at about 16–20 V [F88].
+- During pedaling, use a voltmeter to keep regulator input at about 16–20 V [F88]. Don't pedal past 30 V, and always connect a load or battery [F88].
 - A charge controller prevents overcharging and stabilizes voltage [F47].
 - Calibrate the motor and regulator with a light load connected [F93].
 - Under steady wind, expect 5–15 A charging current and 3–6 hours to charge from 50% depth of discharge [F46].
@@ -83,9 +83,9 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Test it yourself
 Tools: a voltmeter or multimeter, a full bridge rectifier (an IC package or four large diodes), the motor or alternator, and a way to turn it by hand or with a drive.
 
-1. Connect the motor's two leads to the AC inputs of the bridge rectifier, and leave the load disconnected [F83, F81].
+1. Connect the motor's two leads to the AC inputs of the bridge rectifier, and connect a light load while measuring and calibrating [F83, F81].
 2. Touch the red probe to the positive output and the black probe to the negative output, on the metal fixtures at the cable ends [F17].
-3. Hand-crank the motor at a steady speed. If you have a tachometer, read the speed first [F15, F16].
+3. Hand-crank the motor at a steady speed. If you have a non-contact tachometer, aim it at a sticker on the pulley from 50–250 mm away [F15, F16].
 4. Read the voltage. About 10–20 V without load matches the wiper-motor result [F81]. About 1 V at pedal speed matches an AC appliance motor [F82].
 
 Second test, with no meter:

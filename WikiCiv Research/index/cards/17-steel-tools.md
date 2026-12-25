@@ -7,8 +7,8 @@
 ## Short answer
 - Use carbon tool steel of 75–95 points (0.75–0.95% carbon) for forge-shop tools [F49, F51].
 - Hardening heat differs by source: 1,300–1,400 °F, cherry red [F39]; about 1,375 °F, lower for higher carbon [F23]; or about 1,450 °F [F22].
-- Brine hardens most, then plain water, then oil [F8]. Brine is a 5–10% salt solution [F1].
-- Temper by colour: light straw (430 °F) for lathe tools, purple-grey (530 °F) for chisels [F43, F45].
+- Brine hardens most; plain water and oil come next [F8]. Brine is a 5–10% salt solution [F1].
+- Temper by colour: light straw (430 °F) for lathe tools, purple-grey (530 °F) for chisels and blacksmiths' tools [F43, F45]. Chisels for cutting cold iron are taken a little further, to violet [F61].
 - Anneal carbon steel at 1,450–1,600 °F and cool it slowly [F15, F4].
 
 ## Dangers
@@ -20,7 +20,7 @@
 - Cold chisels tempered too hard will break in use [F64].
 
 ## Hardening
-- Steel under 40 points (under 0.40% carbon) does not harden to advantage and should not be used for hardened tools [F50].
+- Steel under 40 points (under 0.40% carbon) does not harden to advantage and is classed with machinery steel [F50].
 - Water temperature differs by source: clear cold water [F22] or good clean lukewarm water [F23].
 
 | Steel | Heat | Quench | Facts |
@@ -28,13 +28,13 @@
 | Carbon tool steel, general | Slowly to dull cherry red, about 1,450 °F | Clear cold water, kept moving until cold; varies by brand | F22 |
 | Simple carbon tool steel | Slowly to low red, about 1,375 °F; higher carbon, lower heat | Good clean lukewarm water | F23 |
 | Carbon tool steel, school forge | 1,300–1,400 °F (cherry red per F39) | Water or oil (F40 says quench from dark red) | F39, F40 |
-| Flat cold chisel, 75–95 points | Not given | Salt and water at 60–70 °F; dip about 1½ in, held vertical, kept moving | F41 |
+| Flat cold chisel, 75–95 points | Heat very slowly to dark red, 2½ in long; do not heat past cherry red | Salt and water, 16 gallons, heated from 60° to 70° F; dip about 1½ in, held vertical, kept moving | F41 |
 | Non-shrinking oil hardening steel | Not given | Fish oil preferred; never water | F24 |
 | Typical high speed steel | Pre-heat 1,700 °F, then 2,300 °F (only tool end to white) | Air blast or clean oil, kept moving | F25 |
 | Special hot work alloy (0.86% C, 3.71% Cr) | 1,675–1,750 °F | Dry air blast, or cool place | F26 |
 | Alloy steel forgings | 1,650–1,750 °F | Still air, oil or water | F7 |
 | Valve steel | 1,650 °F | Oil | F10 |
-| Pack-hardened tool steel, surface only (60–80 points) | Low red for 2–3 h, packed in charred leather and charcoal | Not given | F11 |
+| Pack-hardened tool steel, surface only (60–80 points) | Low red for 2–3 h, packed in charred leather and wood charcoal | Quench in oil bath | F11 |
 
 ## Tempering colours and what each suits
 
@@ -60,17 +60,17 @@
 | Non-shrinking oil steel, cutting tools, taps, reamers | 250–300 °F | F30 |
 | Non-shrinking oil steel, large blanking or stamping dies | 400–450 °F | F30 |
 | Alloy with 0.78% C and 0.29% V, chisels and rivet sets | 250–400 °F, after quenching in tempered water | F31 |
-| Hardened carbon steel springs | About 400 °F relieves strain; about 600 °F leaves a trace of hardness | F46 |
+| Hardened carbon steel (general; 600 °F for springs) | About 400 °F relieves strain; about 600 °F leaves a trace of hardness, about right for springs | F46 |
 
 1. Polish at least one face so the oxide colour film shows [F14].
 2. Use an oil bath up to 500 °F; above that, use a fused-salt bath [F12].
 3. Once the steel has reached temperature, hold 8 minutes for rough work, or 1 hour for the finest work [F13].
-4. Hold the steel upright and dip it slowly, letting the shank cool slowly so it stays soft [F57, F59].
+4. Hold the steel upright and dip it slowly, letting the shank cool slowly so it stays soft; use warm water, as cold water may crack the steel [F57, F59].
 
 ## Annealing and normalizing
 1. Carbon steel: anneal at 1,450–1,600 °F [F15].
 2. Full anneal: let it cool slowly, ordinarily in the furnace [F4].
-3. Normalized structural steel used in that condition: reheat to about 1,200–1,300 °F to relieve stresses and improve ductility [F3].
+3. Structural steel used in the normalized condition: normalizing is frequently followed by heating to about 1,200–1,300 °F, a stress-relief treatment [F3].
 4. Tool steel in sealed packing of lime, charcoal, ash or sand: heat slowly to a dull red, about 1,500 °F, and hold evenly for 3–8 hours [F32, F33].
 5. New tool steel: heat evenly to dull cherry red in a slow charcoal fire, then bury it in powdered charcoal to cool [F55, F56].
 6. Quick anneal: heat red, set on a dry forge until black, plunge into water; repeat until cool [F47].
@@ -83,18 +83,18 @@
 |---|---|---|
 | Vehicle springs (spring grade) | 0.85–1.05% | F17 |
 | High-carbon machinery steel | Above 0.30%, hardly ever above 0.60% | F18 |
-| Machinery steel below 40 points | Under 0.40%; not for hardened tools | F50 |
+| Machinery steel below 40 points | Under 0.40%; does not harden to advantage | F50 |
 | Forge-shop tools, chisels, blacksmiths' tools | 75–95 points (0.75–0.95%) | F49, F41, F45 |
 | Pack-hardening tool steel | 60–80 points (0.60–0.80%) | F11 |
-| Lathe tools | 130 points (1.30%) | F43 |
-| Taps and dies | 120 points (1.20%) | F44 |
+| Lathe tools | 130 point carbon | F43 |
+| Taps and dies | 120 point carbon | F44 |
 | Simple carbon tool steel | About 1.12% | F35 |
 | Eutectoid steel, slowly cooled | 0.80% | F6 |
 | Typical high speed steel | 0.66% C, 18.01% W | F34 |
 | Hot work die steel | 0.39% C, 8.41% W | F36 |
 | Special hot work alloy | 0.86% C, 3.71% Cr | F26 |
 | Alloy for shock tools | 0.78% C, 0.29% V | F31 |
-| Tool steel sulphur | 0.03% or lower | F19 |
+| Tool steel sulphur | Preferably 0.03% or lower | F19 |
 
 ## Simple tests of hardness and strength
 - Hardening-heat grain test: nick a small bar every ½ inch. Heat one end from white to dark red further back, cool in water, and break it. A very fine grain means the right heat [F52].

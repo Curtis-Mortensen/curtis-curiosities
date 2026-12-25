@@ -29,8 +29,8 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Possible contaminants inside. Monitor before entry [F18].
 - Unreinforced masonry in old heritage buildings, such as in George Town, is vulnerable to earthquake shaking [F73].
 - Ponded water on a flat roof adds load the structure was not designed to carry [F34].
-- Lead paint in homes built before 1978 [F60].
-- Lead service pipes. Run water for a few minutes before drinking or cooking [F52].
+- Lead paint in U.S. homes built before 1978 [F60].
+- Schools with lead service entry pipes: run water through fixtures for a few minutes before drawing water for drinking or cooking [F52].
 
 ## The fork
 
@@ -41,8 +41,8 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Building coded red | Do not enter until bracing is added, or it is repaired or demolished | F15 |
 | Building coded yellow (minor but significant damage) | Restrict entry to controlled, limited situations | F16 |
 | Steel buckling, bending, bolt failure or cracked welds; or exposed rebar, spalling or severe concrete cracking | Treat as possible severe structural damage; if it is a major structural problem, get a structural engineer before repairs | F6, F10, F40 |
-| Rapid-screening score below 2.0, or % NBS below 33 | Get a further detailed evaluation before judging seismic vulnerability | F70, F71 |
-| Only hairline cracks, not widespread | Generally not dangerous; reseal and repaint hairlines where walls join | F11, F43 |
+| FEMA-154 rapid-screening score below 2.0, or (NZ method) % NBS below 33 | Get a further detailed evaluation before judging seismic vulnerability | F70, F71 |
+| Hairline cracks in concrete columns and beams, not widespread | Generally not dangerous; where walls join other elements, reseal and repaint hairlines | F11, F43 |
 
 ## Signs that mean stay out
 
@@ -78,7 +78,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Severe splits in abutment caps often lead to substantial decay [F76].
 - Sunken faces or depressions can mean decay underneath [F75].
 - Staining or discoloration suggests water exposure and possibly high moisture, which makes wood susceptible to decay [F77].
-- Decay fungi or fruiting bodies usually indicate wood moisture content above 28% on a dry-weight basis [F74].
+- Decay fungi or fruiting bodies on timber bridge members usually indicate wood moisture content above 28% on a dry-weight basis [F74].
 - In one case, a timber cap hidden under plant growth had 75% of its cross-section severely decayed [F82].
 - Holes, frass and powder posting show insect activity [F83]. Carpenter ants can indicate hidden decay [F84].
 - Concrete: brown rust stains at a crack or penetration indicate the reinforcing steel is corroding [F28]. Rust stains can indicate a structural deficiency [F36].
@@ -91,7 +91,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 Asbestos, gas and mould: no facts available. See Still unknown.
 
-- Lead: homes built before 1978 are the main lead-paint concern [F60]. Paint made before 1950 has higher lead content [F61].
+- Lead: in U.S. housing, homes built before 1978 are the universe of concern [F60]. Paint made before 1950 has higher lead content [F61].
 - Without a risk assessment report, owners using interim controls must eliminate all potential exposure risks [F64].
 - Treat accessible, chewable, painted interior surfaces as lead-hazard controls where children can reach them [F58].
 - Wiring: test individual circuit breakers every six to 12 months. Leave out the main breaker and critical-equipment circuits. This applies to schools with breaker panels [F53].
@@ -102,8 +102,8 @@ Asbestos, gas and mould: no facts available. See Still unknown.
 - Determine whether temporary bracing is needed until repairs are made [F22].
 - Act on wood rot early. Once it sets in, the rotted section may need to be torn off and replaced at higher cost [F51].
 - Laboratory tests: adding a covering layer raised ultimate shear capacity by about 44% over the baseline wall [F95].
-- Laboratory tests: an opening in an unreinforced clay brick panel cut ultimate shear capacity by 49% [F87].
-- Laboratory tests: orthogonal mesh strips around an opening raised ultimate load by 8% (distributed strips) and 14% (wide strips) [F96].
+- Laboratory tests: a central 200 mm × 180 mm opening in a clay brick panel cut ultimate shear capacity by 49%; this is not a direct measure of seismic capacity [F87].
+- Laboratory tests: orthogonal WSM strips around an opening raised ultimate load by 8% (distributed strips) and 14% (wide strips) [F96].
 - Protect mesh edges with adequate cover, corrosion-resistant coatings or galvanized mesh [F92, F93].
 - Keep bed and head mortar joints at 10 mm in masonry walls, as in the test walls [F91].
 - Maintenance: clean gutters regularly [F45]. Examine roof flashing every year [F44].

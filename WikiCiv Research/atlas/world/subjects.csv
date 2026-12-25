@@ -1,0 +1,783 @@
+subject,useful_1_to_2,branch,name,field
+T12618,1,Agriculture,Botany and Plant Ecology Studies,Agricultural and Biological Sciences
+T10451,1,Agriculture,Mycorrhizal Fungi and Plant Interactions,Agricultural and Biological Sciences
+T11753,1,Agriculture,Forest Management and Policy,Agricultural and Biological Sciences
+T12188,1,Buildings,"Architecture, Modernity, and Design",Engineering
+T10733,1,Agriculture,Wheat and Barley Genetics and Pathology,Agricultural and Biological Sciences
+T13628,2,Agriculture,Agricultural Productivity and Crop Improvement,Agricultural and Biological Sciences
+T12115,1,Agriculture,Genetic and Environmental Crop Studies,Agricultural and Biological Sciences
+T12234,1,Health,Mollusks and Parasites Studies,Agricultural and Biological Sciences
+T13854,1,Organization,Historical Geography and Cartography,Social Sciences
+T10004,1,Agriculture,Soil Carbon and Nitrogen Dynamics,Agricultural and Biological Sciences
+T10825,1,Agriculture,Plant Pathogens and Fungal Diseases,Agricultural and Biological Sciences
+T11494,1,Agriculture,Coleoptera Taxonomy and Distribution,Agricultural and Biological Sciences
+T12319,1,Agriculture,Fish Biology and Ecology Studies,Agricultural and Biological Sciences
+T13247,1,Organization,Local Governance and Planning,Social Sciences
+T11805,1,Organization,Farm Economics and Agricultural Markets,"Economics, Econometrics and Finance"
+T12455,1,Agriculture,Mediterranean and Iberian flora and fauna,Agricultural and Biological Sciences
+T12045,2,Agriculture,Rice Cultivation and Yield Improvement,Agricultural and Biological Sciences
+T11657,1,Organization,Digital and Traditional Archives Management,Arts and Humanities
+T13315,1,Organization,Occupational Health and Safety in Workplaces,Medicine
+T10395,1,Organization,Construction Project Management and Performance,Decision Sciences
+T10370,1,Transport,Traffic and Road Safety,Engineering
+T10230,1,Agriculture,Marine and fisheries research,Agricultural and Biological Sciences
+T10098,2,Livestock,Ruminant Nutrition and Digestive Physiology,Agricultural and Biological Sciences
+T10160,1,Buildings,Seismic Performance and Analysis,Engineering
+T10152,2,Livestock,Animal Nutrition and Physiology,Agricultural and Biological Sciences
+T10747,2,Organization,Disaster Management and Resilience,Social Sciences
+T13031,1,Buildings,Civil and Structural Engineering Research,Engineering
+T13896,1,Organization,Health Services Management and Policy,Health Professions
+T10213,1,Organization,Public Policy and Administration Research,Social Sciences
+T10698,1,Transport,Transportation Planning and Optimization,Social Sciences
+T10135,2,Agriculture,Insect-Plant Interactions and Control,Agricultural and Biological Sciences
+T10186,1,Health,Nursing education and management,Nursing
+T10594,1,Livestock,Genetic and phenotypic traits in livestock,"Biochemistry, Genetics and Molecular Biology"
+T10352,1,Health,Physical Activity and Health,Medicine
+T10121,1,Buildings,Building Energy and Comfort Optimization,Engineering
+T11913,1,Agriculture,Animal Ecology and Behavior Studies,Environmental Science
+T11120,1,Organization,Nonprofit Sector and Volunteering,Social Sciences
+T12294,2,Agriculture,Agricultural Science and Fertilization,Agricultural and Biological Sciences
+T10600,1,Health,Reproductive Health and Contraception,Medicine
+T10016,1,Health,Adsorption and biosorption for pollutant removal,Environmental Science
+T10033,1,Tools and materials,Concrete and Cement Materials Research,Engineering
+T10396,1,Tools and materials,Fatigue and fracture mechanics,Engineering
+T12201,2,Tools and materials,Agricultural Engineering and Mechanization,Engineering
+T10139,1,Health,Heavy metals in environment,Environmental Science
+T10453,1,Health,Maternal and Perinatal Health Interventions,Medicine
+T10368,1,Health,Dental Health and Care Utilization,Dentistry
+T10310,1,Tools and materials,Corrosion Behavior and Inhibition,Materials Science
+T13970,1,Health,Pharmacy and Medical Practices,Health Professions
+T14020,1,Health,General Medicine and Therapeutics,Medicine
+T10333,1,Livestock,Meat and Animal Product Quality,Agricultural and Biological Sciences
+T10177,1,Health,Palliative Care and End-of-Life Issues,Medicine
+T13015,1,Agriculture,"Botany, Ecology, and Taxonomy Studies",Agricultural and Biological Sciences
+T11229,1,Agriculture,Genetics and Plant Breeding,Agricultural and Biological Sciences
+T14127,1,Agriculture,Food Nutrient Composition and Product Development,Agricultural and Biological Sciences
+T13263,2,Buildings,Building energy efficiency and sustainability,Engineering
+T10233,1,Buildings,Geotechnical Engineering and Soil Mechanics,Engineering
+T10166,1,Health,Mosquito-borne diseases and control,Medicine
+T10141,1,Agriculture,Probiotics and Fermented Foods,Agricultural and Biological Sciences
+T10091,1,Health,Malaria Research and Control,Medicine
+T10188,1,Tools and materials,Advanced machining processes and optimization,Engineering
+T10780,1,Tools and materials,Reliability and Maintenance Optimization,Engineering
+T13695,1,Health,"Aging, Elder Care, and Social Issues",Social Sciences
+T10050,1,Organization,Multi-Criteria Decision Making,Decision Sciences
+T12754,2,Agriculture,Plant Growth and Agriculture Techniques,Agricultural and Biological Sciences
+T13519,1,Buildings,Historical Architecture and Urbanism,Arts and Humanities
+T10479,1,Buildings,Structural Behavior of Reinforced Concrete,Engineering
+T12990,1,Health,Medical History and Innovations,Arts and Humanities
+T10330,1,Agriculture,Hydrology and Watershed Management Studies,Environmental Science
+T10140,1,Health,Food composition and properties,Nursing
+T12751,1,Organization,Leadership and Management in Organizations,"Business, Management and Accounting"
+T13168,1,Agriculture,Plant Ecology and Taxonomy Studies,Agricultural and Biological Sciences
+T10225,1,Health,Essential Oils and Antimicrobial Activity,Agricultural and Biological Sciences
+T14508,1,Organization,Vocational Education and Training,Social Sciences
+T12647,1,Health,Traditional Chinese Medicine Studies,Medicine
+T10264,1,Transport,Asphalt Pavement Performance Evaluation,Engineering
+T10658,1,Health,Bone fractures and treatments,Medicine
+T11546,2,Agriculture,Plant Physiology and Cultivation Studies,Agricultural and Biological Sciences
+T10584,1,Livestock,Reproductive Physiology in Livestock,Agricultural and Biological Sciences
+T10473,2,Agriculture,Postharvest Quality and Shelf Life Management,Agricultural and Biological Sciences
+T10296,1,Health,Vector-borne infectious diseases,Immunology and Microbiology
+T11211,1,Buildings,3D Surveying and Cultural Heritage,Earth and Planetary Sciences
+T13189,1,Health,Physical Education and Training Studies,Health Professions
+T10484,1,Tools and materials,Wood Treatment and Properties,Engineering
+T12324,1,Health,History of Medicine Studies,Arts and Humanities
+T10328,1,Organization,Supply Chain and Inventory Management,Decision Sciences
+T13316,2,Tools and materials,"Crafts, Textile, and Design",Arts and Humanities
+T10302,1,Livestock,Fish Ecology and Management Studies,Environmental Science
+T12773,1,Health,Water Quality and Resources Studies,Environmental Science
+T10278,1,Power and electricity,Electric Motor Design and Analysis,Engineering
+T14499,2,Livestock,Livestock Farming and Management,Agricultural and Biological Sciences
+T10834,2,Tools and materials,Welding Techniques and Residual Stresses,Engineering
+T13706,1,Organization,Management and Optimization Techniques,"Business, Management and Accounting"
+T11376,1,Health,Geriatric Care and Nursing Homes,Medicine
+T11108,1,Organization,Municipal Solid Waste Management,Environmental Science
+T10560,1,Health,Diabetes Management and Research,Medicine
+T10219,1,Tools and materials,Mechanical Behavior of Composites,Engineering
+T10084,1,Health,Musculoskeletal pain and rehabilitation,Health Professions
+T10087,1,Agriculture,Archaeology and ancient environmental studies,Social Sciences
+T10930,1,Organization,Flood Risk Assessment and Management,Environmental Science
+T10010,1,Health,"Obesity, Physical Activity, Diet",Medicine
+T10239,1,Buildings,Urban Planning and Governance,Social Sciences
+T10175,1,Power and electricity,Advanced DC-DC Converters,Engineering
+T11209,1,Health,Cardiovascular and exercise physiology,Medicine
+T10111,1,Agriculture,Remote Sensing in Agriculture,Environmental Science
+T10197,1,Health,Membrane Separation Technologies,Environmental Science
+T11957,2,Health,Food Safety and Hygiene,Agricultural and Biological Sciences
+T10662,1,Buildings,Ultrasonics and Acoustic Wave Propagation,Engineering
+T10386,1,Tools and materials,Microstructure and Mechanical Properties of Steels,Engineering
+T11000,2,Health,Infection Control in Healthcare,Medicine
+T12725,1,Transport,Railways and European Transport Policy,Social Sciences
+T10535,1,Buildings,Landslides and related hazards,Environmental Science
+T10450,1,Livestock,Aquaculture Nutrition and Growth,Agricultural and Biological Sciences
+T11223,1,Transport,Maritime Ports and Logistics,Engineering
+T14521,1,Health,Medicinal Plant Research,Agricultural and Biological Sciences
+T10164,1,Organization,Quality and Supply Management,Engineering
+T13010,1,Agriculture,Agriculture and Agroindustry Studies,Agricultural and Biological Sciences
+T10486,1,Health,Salmonella and Campylobacter epidemiology,Agricultural and Biological Sciences
+T11404,2,Agriculture,Irrigation Practices and Water Management,Agricultural and Biological Sciences
+T10774,2,Agriculture,Weed Control and Herbicide Applications,Agricultural and Biological Sciences
+T10114,1,Health,"Balance, Gait, and Falls Prevention",Health Professions
+T11580,2,Livestock,Veterinary Medicine and Surgery,Veterinary
+T10902,1,Health,Complementary and Alternative Medicine Studies,Medicine
+T11159,1,Tools and materials,Manufacturing Process and Optimization,Engineering
+T10842,1,Transport,Railway Engineering and Dynamics,Engineering
+T12834,2,Agriculture,Flowering Plant Growth and Cultivation,Agricultural and Biological Sciences
+T12843,1,Organization,Human Resource and Talent Management,"Business, Management and Accounting"
+T10713,1,Buildings,Structural Load-Bearing Analysis,Engineering
+T10088,1,Power and electricity,Thermochemical Biomass Conversion Processes,Energy
+T10643,1,Agriculture,Marine and coastal plant biology,Earth and Planetary Sciences
+T12995,1,Organization,Urban Development and Cultural Heritage,Social Sciences
+T11065,2,Agriculture,Insect Pest Control Strategies,Agricultural and Biological Sciences
+T10771,1,Health,Wound Healing and Treatments,Medicine
+T10510,1,Health,Stroke Rehabilitation and Recovery,Medicine
+T10455,1,Health,Foot and Ankle Surgery,Medicine
+T13164,1,Organization,Quality and Management Systems,"Business, Management and Accounting"
+T10858,1,Health,Clinical Nutrition and Gastroenterology,Nursing
+T11595,1,Tools and materials,Textile materials and evaluations,Materials Science
+T11121,1,Organization,Public Relations and Crisis Communication,Social Sciences
+T10577,1,Agriculture,Hydrology and Sediment Transport Processes,Earth and Planetary Sciences
+T10669,1,Health,Freshwater macroinvertebrate diversity and ecology,Environmental Science
+T12289,1,Organization,Library Science and Administration,Social Sciences
+T10284,2,Power and electricity,Anaerobic Digestion and Biogas Production,Energy
+T11531,1,Organization,Healthcare Systems and Reforms,Medicine
+T10655,1,Transport,GNSS positioning and interference,Engineering
+T10508,1,Health,Patient Safety and Medication Errors,Medicine
+T10226,1,Agriculture,Land Use and Ecosystem Services,Environmental Science
+T11529,1,Power and electricity,Refrigeration and Air Conditioning Technologies,Engineering
+T12121,1,Organization,Cooperative Studies and Economics,"Business, Management and Accounting"
+T10894,1,Health,Groundwater flow and contamination studies,Environmental Science
+T13599,1,Buildings,Architecture and Cultural Influences,Arts and Humanities
+T11793,1,Organization,"Recreation, Leisure, Wilderness Management","Business, Management and Accounting"
+T10809,1,Organization,Occupational Health and Safety Research,Social Sciences
+T10969,1,Agriculture,Water resources management and optimization,Environmental Science
+T10573,1,Power and electricity,Power Quality and Harmonics,Engineering
+T10506,1,Livestock,Aquaculture disease management and microbiota,Immunology and Microbiology
+T12687,1,Organization,Public Administration in Developing Nations,Social Sciences
+T11880,1,Agriculture,Forest ecology and management,Agricultural and Biological Sciences
+T11375,2,Buildings,Geotechnical Engineering and Soil Stabilization,Engineering
+T11789,1,Organization,Land Rights and Reforms,Social Sciences
+T10210,1,Health,Advanced oxidation water treatment,Environmental Science
+T11006,1,Buildings,BIM and Construction Integration,Engineering
+T10790,1,Health,Heavy Metal Exposure and Toxicity,Environmental Science
+T10424,1,Power and electricity,Electric Power System Optimization,Engineering
+T10872,2,Livestock,Veterinary Equine Medical Research,Veterinary
+T10564,1,Health,Wastewater Treatment and Nitrogen Removal,Environmental Science
+T12940,1,Buildings,Structural Engineering and Materials Analysis,Engineering
+T10757,1,Organization,Geographic Information Systems Studies,Social Sciences
+T10702,1,Livestock,Insect and Arachnid Ecology and Behavior,Agricultural and Biological Sciences
+T13101,1,Organization,Legal and Social Justice Studies,Social Sciences
+T13986,1,Health,Medical Practices and Rehabilitation,Health Professions
+T12041,1,Health,Public Health Policies and Education,Medicine
+T10539,1,Organization,Sustainable Supply Chain Management,"Business, Management and Accounting"
+T10171,1,Power and electricity,Biofuel production and bioconversion,Immunology and Microbiology
+T14399,1,Agriculture,Invertebrate Taxonomy and Ecology,Agricultural and Biological Sciences
+T10680,1,Power and electricity,Wind Energy Research and Development,Energy
+T11781,1,Health,Wastewater Treatment and Reuse,Environmental Science
+T10695,1,Health,Parasites and Host Interactions,Immunology and Microbiology
+T13527,1,Transport,Road Transport and Highway Systems,Engineering
+T11062,1,Tools and materials,Gear and Bearing Dynamics Analysis,Engineering
+T12883,1,Organization,Sustainable Development and Green Economy,Environmental Science
+T10889,1,Agriculture,Soil erosion and sediment transport,Agricultural and Biological Sciences
+T13470,1,Tools and materials,Surface Treatment and Coatings,Engineering
+T11709,1,Health,Traditional Chinese Medicine Analysis,Medicine
+T10979,1,Health,Breastfeeding Practices and Influences,Medicine
+T11046,1,Buildings,Geotechnical Engineering and Analysis,Engineering
+T11098,2,Agriculture,Seed Germination and Physiology,Agricultural and Biological Sciences
+T10838,1,Livestock,Animal Behavior and Welfare Studies,Agricultural and Biological Sciences
+T13093,1,Power and electricity,Electric Power Systems and Control,Engineering
+T10654,1,Health,Pneumonia and Respiratory Infections,Medicine
+T10716,1,Agriculture,Soil and Unsaturated Flow,Engineering
+T13478,1,Agriculture,Agricultural Extension and Farmer Empowerment,Agricultural and Biological Sciences
+T11119,1,Buildings,Urban Stormwater Management Solutions,Environmental Science
+T10905,2,Power and electricity,Solar Thermal and Photovoltaic Systems,Energy
+T11890,1,Tools and materials,Scientific Measurement and Uncertainty Evaluation,Physics and Astronomy
+T10645,2,Health,Cardiac Arrest and Resuscitation,Medicine
+T13856,1,Power and electricity,Advanced Power Generation Technologies,Energy
+T10750,2,Agriculture,Fermentation and Sensory Analysis,Agricultural and Biological Sciences
+T11635,1,Health,Poisoning and overdose treatments,Medicine
+T11434,1,Tools and materials,Electrochemical Analysis and Applications,Chemistry
+T11074,2,Livestock,Helminth infection and control,Immunology and Microbiology
+T12207,1,Tools and materials,Assistive Technology in Communication and Mobility,Health Professions
+T12271,1,Power and electricity,Renewable energy and sustainable power systems,Energy
+T10987,1,Organization,Microfinance and Financial Inclusion,"Economics, Econometrics and Finance"
+T12792,2,Agriculture,Soil Management and Crop Yield,Agricultural and Biological Sciences
+T13951,1,Tools and materials,Fluid Mechanics Fundamentals and Applications,Engineering
+T11317,1,Buildings,Fire dynamics and safety research,Engineering
+T10439,2,Agriculture,Climate change impacts on agriculture,Agricultural and Biological Sciences
+T11495,1,Livestock,Animal Virus Infections Studies,Agricultural and Biological Sciences
+T11372,1,Power and electricity,Hydraulic and Pneumatic Systems,Engineering
+T11467,1,Health,Trauma and Emergency Care Studies,Medicine
+T11138,1,Tools and materials,Tribology and Lubrication Engineering,Engineering
+T13509,1,Organization,Accounting and Financial Management,"Business, Management and Accounting"
+T13654,1,Buildings,Urban Planning and Landscape Design,Environmental Science
+T12831,1,Health,School Health and Nursing Education,Medicine
+T10520,2,Agriculture,Mycotoxins in Agriculture and Food,Agricultural and Biological Sciences
+T10487,1,Agriculture,Plant and animal studies,Agricultural and Biological Sciences
+T10663,1,Power and electricity,Battery Modeling and Management,Engineering
+T11511,1,Tools and materials,Dyeing and Modifying Textile Fibers,Materials Science
+T12227,1,Organization,Environmental and Social Impact Assessments,Environmental Science
+T10897,1,Health,Antibiotic Use and Resistance,Medicine
+T11091,1,Tools and materials,Extraction and Separation Processes,Materials Science
+T11002,1,Buildings,Indoor Air Quality and Microbial Exposure,Environmental Science
+T12329,1,Agriculture,Hemiptera Insect Studies,Agricultural and Biological Sciences
+T10783,1,Tools and materials,Additive Manufacturing and 3D Printing Technologies,Engineering
+T10277,1,Health,Vitamin D Research Studies,Medicine
+T10435,1,Organization,Environmental Impact and Sustainability,Environmental Science
+T10909,1,Agriculture,Edible Oils Quality and Analysis,Chemistry
+T11327,1,Health,Acupuncture Treatment Research Studies,Medicine
+T10650,2,Agriculture,Food Drying and Modeling,Agricultural and Biological Sciences
+T11918,1,Organization,Forecasting Techniques and Applications,Decision Sciences
+T11796,2,Agriculture,Horticultural and Viticultural Research,Agricultural and Biological Sciences
+T11155,1,Livestock,Toxoplasma gondii Research Studies,Immunology and Microbiology
+T10534,1,Buildings,Structural Health Monitoring Techniques,Engineering
+T11357,1,Organization,Risk and Safety Analysis,Engineering
+T13111,1,Health,Nursing care and research,Nursing
+T10873,1,Health,Bacterial Infections and Vaccines,Immunology and Microbiology
+T13236,1,Buildings,Geotechnical and construction materials studies,Engineering
+T11578,1,Agriculture,Plant Pathogenic Bacteria Studies,Agricultural and Biological Sciences
+T14405,2,Livestock,Fisheries and Aquaculture Studies,Agricultural and Biological Sciences
+T13053,1,Organization,SMEs Development and Digital Marketing,"Business, Management and Accounting"
+T10431,2,Health,Ethnobotanical and Medicinal Plants Studies,Agricultural and Biological Sciences
+T12778,1,Health,History of Medicine and Tropical Health,Arts and Humanities
+T11088,2,Livestock,Marine Bivalve and Aquaculture Studies,Agricultural and Biological Sciences
+T11220,1,Buildings,Water Systems and Optimization,Engineering
+T10551,1,Organization,Scheduling and Optimization Algorithms,Engineering
+T11634,1,Tools and materials,Water Quality and Pollution Assessment,Environmental Science
+T10596,1,Health,Child Nutrition and Water Access,Nursing
+T10946,1,Buildings,Radioactivity and Radon Measurements,Physics and Astronomy
+T10367,2,Agriculture,Agricultural Innovations and Practices,Agricultural and Biological Sciences
+T10830,1,Health,Airway Management and Intubation Techniques,Medicine
+T11089,1,Health,Radioactive contamination and transfer,Environmental Science
+T10468,1,Power and electricity,Photovoltaic System Optimization Techniques,Energy
+T13624,1,Organization,Social Sciences and Policies,Social Sciences
+T11179,2,Agriculture,Nematode management and characterization studies,Agricultural and Biological Sciences
+T11200,1,Tools and materials,Electrodeposition and Electroless Coatings,Materials Science
+T11430,2,Organization,Disaster Response and Management,Health Professions
+T11154,1,Livestock,Parasitic infections in humans and animals,Immunology and Microbiology
+T12147,2,Buildings,Urban and Rural Development Challenges,Social Sciences
+T14124,1,Health,"Food, Nutrition, and Cultural Practices",Social Sciences
+T10687,1,Buildings,Innovative concrete reinforcement materials,Engineering
+T10875,1,Agriculture,Pesticide Exposure and Toxicity,"Pharmacology, Toxicology and Pharmaceutics"
+T12815,1,Organization,Management and Organizational Practices,"Business, Management and Accounting"
+T11422,2,Health,Burn Injury Management and Outcomes,Medicine
+T12577,1,Agriculture,Geography and Environmental Studies,Environmental Science
+T13003,1,Agriculture,Regional Development and Environment,Social Sciences
+T13120,1,Organization,Nuclear Issues and Defense,Social Sciences
+T12741,1,Health,Maternal and Neonatal Healthcare,Medicine
+T10209,1,Health,Global Maternal and Child Health,Medicine
+T10766,1,Buildings,Urban Heat Island Mitigation,Environmental Science
+T11085,1,Agriculture,Fungal Biology and Applications,Medicine
+T10770,1,Agriculture,Soil Geostatistics and Mapping,Agricultural and Biological Sciences
+T10246,1,Organization,Mobile Ad Hoc Networks,Computer Science
+T10972,1,Power and electricity,Power Systems Fault Detection,Engineering
+T12098,1,Agriculture,Rural development and sustainability,Social Sciences
+T11234,1,Agriculture,Precipitation Measurement and Analysis,Earth and Planetary Sciences
+T11095,1,Organization,Emergency and Acute Care Studies,Medicine
+T10513,1,Tools and materials,Natural Fiber Reinforced Composites,Materials Science
+T11900,1,Agriculture,Fungal Plant Pathogen Control,Agricultural and Biological Sciences
+T12984,1,Transport,Transport and Logistics Innovations,Engineering
+T10603,1,Power and electricity,Smart Grid Energy Management,Engineering
+T11180,1,Agriculture,Pesticide and Herbicide Environmental Studies,Environmental Science
+T13714,1,Buildings,Medieval Architecture and Archaeology,Arts and Humanities
+T10223,1,Power and electricity,Microgrid Control and Optimization,Engineering
+T11468,1,Agriculture,Genetic Mapping and Diversity in Plants and Animals,"Biochemistry, Genetics and Molecular Biology"
+T10890,1,Health,Trypanosoma species research and implications,Medicine
+T10823,1,Health,Research on Leishmaniasis Studies,Medicine
+T11862,2,Agriculture,"Agriculture, Land Use, Rural Development",Social Sciences
+T14495,1,Health,Public Health and Nutrition,Medicine
+T11954,1,Power and electricity,Energy Efficiency and Management,Energy
+T11185,1,Power and electricity,Integrated Energy Systems Optimization,Engineering
+T10866,1,Health,Nutritional Studies and Diet,Medicine
+T11066,2,Agriculture,Organic Food and Agriculture,"Business, Management and Accounting"
+T10808,1,Transport,Electric and Hybrid Vehicle Technologies,Engineering
+T10454,1,Power and electricity,Optimal Power Flow Distribution,Engineering
+T12010,1,Organization,Evaluation and Performance Assessment,Social Sciences
+T11622,1,Transport,Maritime Navigation and Safety,Engineering
+T10228,1,Power and electricity,Multilevel Inverters and Converters,Engineering
+T11188,2,Health,Coagulation and Flocculation Studies,Environmental Science
+T11984,1,Tools and materials,Anatomy and Medical Technology,Engineering
+T11557,1,Tools and materials,Lubricants and Their Additives,Engineering
+T10476,1,Power and electricity,Algal biology and biofuel production,Energy
+T14179,2,Organization,Waste Management and Recycling,Environmental Science
+T13290,1,Tools and materials,Diverse Industrial Engineering Technologies,Engineering
+T13235,1,Organization,Management Theory and Practice,"Business, Management and Accounting"
+T10811,1,Power and electricity,Hydrogen Storage and Materials,Materials Science
+T13883,1,Health,Child and Adolescent Health,Medicine
+T11691,1,Agriculture,Forest Insect Ecology and Management,Environmental Science
+T11260,1,Health,Tracheal and airway disorders,Medicine
+T10507,2,Power and electricity,Biodiesel Production and Applications,Energy
+T13591,2,Livestock,Pasture and Agricultural Systems,Agricultural and Biological Sciences
+T11696,1,Organization,Conflict Management and Negotiation,"Business, Management and Accounting"
+T10723,1,Tools and materials,Advanced Welding Techniques Analysis,Engineering
+T10787,1,Buildings,Lightning and Electromagnetic Phenomena,Earth and Planetary Sciences
+T11196,1,Health,Non-Invasive Vital Sign Monitoring,Engineering
+T12293,1,Buildings,Dam Engineering and Safety,Engineering
+T13593,1,Buildings,Viking Age and Medieval Scandinavia,Arts and Humanities
+T12905,1,Organization,Management Systems and Quality Improvement,"Business, Management and Accounting"
+T11007,1,Power and electricity,Hybrid Renewable Energy Systems,Energy
+T11560,2,Livestock,Animal Disease Management and Epidemiology,Agricultural and Biological Sciences
+T11311,1,Agriculture,Soil and Water Nutrient Dynamics,Environmental Science
+T13800,1,Organization,Earthquake and Disaster Impact Studies,Social Sciences
+T13801,1,Agriculture,Urban Arborization and Environmental Studies,Environmental Science
+T13149,1,Organization,Organizational Change and Leadership,"Business, Management and Accounting"
+T12169,1,Tools and materials,Non-Destructive Testing Techniques,Engineering
+T11226,2,Livestock,Milk Quality and Mastitis in Dairy Cows,Agricultural and Biological Sciences
+T11759,1,Health,Occupational Therapy Practice and Research,Health Professions
+T11436,1,Agriculture,Entomopathogenic Microorganisms in Pest Control,Agricultural and Biological Sciences
+T11352,2,Buildings,Masonry and Concrete Structural Analysis,Engineering
+T10568,1,Power and electricity,Thermodynamic and Exergetic Analyses of Power and Cooling Systems,Engineering
+T11371,1,Buildings,Wind and Air Flow Studies,Environmental Science
+T10488,1,Tools and materials,Nanocomposite Films for Food Packaging,Materials Science
+T11225,1,Power and electricity,Geothermal Energy Systems and Applications,Energy
+T12043,1,Agriculture,Insect behavior and control techniques,Agricultural and Biological Sciences
+T11814,1,Organization,Advanced Manufacturing and Logistics Optimization,Engineering
+T10779,1,Agriculture,Coastal wetland ecosystem dynamics,Environmental Science
+T10610,1,Tools and materials,Advanced Cellulose Research Studies,Materials Science
+T14160,1,Buildings,Water management and technologies,Arts and Humanities
+T11850,1,Buildings,Concrete Corrosion and Durability,Engineering
+T14091,1,Organization,Industrial and Mining Safety,Engineering
+T12310,2,Agriculture,Crop Yield and Soil Fertility,Agricultural and Biological Sciences
+T12282,1,Tools and materials,Mineral Processing and Grinding,Engineering
+T10864,1,Tools and materials,Fluid Dynamics and Mixing,Chemical Engineering
+T11109,2,Health,Thermoregulation and physiological responses,Medicine
+T12571,1,Agriculture,Soybean genetics and cultivation,Agricultural and Biological Sciences
+T12870,2,Agriculture,Seedling growth and survival studies,Agricultural and Biological Sciences
+T11990,1,Health,Global Health Workforce Issues,Medicine
+T11583,1,Tools and materials,Advanced Measurement and Metrology Techniques,Engineering
+T11672,1,Tools and materials,Recycling and utilization of industrial and municipal waste in materials production,Engineering
+T11613,1,Health,Phytochemistry and Biological Activities,Agricultural and Biological Sciences
+T11389,1,Health,Maternal and fetal healthcare,Medicine
+T10567,1,Transport,Vehicle Routing Optimization Methods,Engineering
+T13113,1,Tools and materials,Engineering Technology and Methodologies,Engineering
+T11186,1,Agriculture,Hydrology and Drought Analysis,Environmental Science
+T12028,1,Organization,Knowledge Management and Sharing,Decision Sciences
+T11353,1,Health,Venomous Animal Envenomation and Studies,"Pharmacology, Toxicology and Pharmaceutics"
+T12372,1,Health,Art Therapy and Mental Health,Psychology
+T13520,1,Buildings,Architectural and Urban Studies,Engineering
+T14232,1,Organization,Water Resource Management and Quality,Environmental Science
+T11294,1,Health,Infant Nutrition and Health,Nursing
+T13990,1,Transport,Engine and Fuel Emissions,Engineering
+T11080,1,Health,Surgical site infection prevention,Medicine
+T11214,1,Livestock,Human-Animal Interaction Studies,Agricultural and Biological Sciences
+T12263,1,Organization,Peacebuilding and International Security,Social Sciences
+T14128,1,Tools and materials,Metallurgical and Alloy Processes,Materials Science
+T13920,1,Organization,Urban Planning and Valuation,Social Sciences
+T12932,1,Tools and materials,Powder Metallurgy Techniques and Materials,Engineering
+T12899,1,Power and electricity,Engineering and Technology Innovations,Engineering
+T11325,1,Transport,Inertial Sensor and Navigation,Engineering
+T11470,1,Agriculture,Legume Nitrogen Fixing Symbiosis,Agricultural and Biological Sciences
+T11606,1,Buildings,Infrastructure Maintenance and Monitoring,Engineering
+T11745,1,Health,Potato Plant Research,Agricultural and Biological Sciences
+T10707,1,Tools and materials,Cellular and Composite Structures,Engineering
+T11455,1,Health,Microbial Inactivation Methods,"Biochemistry, Genetics and Molecular Biology"
+T13166,1,Organization,"Information Science, Archives and Information Policy",Social Sciences
+T12636,1,Organization,Regional Development and Innovation,Social Sciences
+T12348,1,Agriculture,Rural Development and Agriculture,Social Sciences
+T10819,1,Health,Mercury impact and mitigation studies,Environmental Science
+T11202,1,Power and electricity,Cavitation Phenomena in Pumps,Engineering
+T11276,1,Power and electricity,Solar Radiation and Photovoltaics,Energy
+T11243,1,Health,Respiratory viral infections research,Medicine
+T11061,1,Transport,Ocean Waves and Remote Sensing,Earth and Planetary Sciences
+T11988,1,Buildings,Sustainable Building Design and Assessment,Engineering
+T11373,1,Organization,Sleep and Work-Related Fatigue,Psychology
+T11275,2,Agriculture,Composting and Vermicomposting Techniques,Agricultural and Biological Sciences
+T10938,1,Buildings,Phase Change Materials Research,Engineering
+T13508,1,Agriculture,Agricultural Economics and Practices,Agricultural and Biological Sciences
+T12120,1,Health,Air Quality Monitoring and Forecasting,Environmental Science
+T10119,1,Organization,Sustainability and Climate Change Governance,Environmental Science
+T11227,1,Health,Diabetic Foot Ulcer Assessment and Management,Medicine
+T11358,1,Health,Dysphagia Assessment and Management,Health Professions
+T11247,1,Agriculture,Plant nutrient uptake and metabolism,Agricultural and Biological Sciences
+T13511,1,Buildings,Geodetic Measurements and Engineering Structures,Engineering
+T10976,1,Health,Viral gastroenteritis research and epidemiology,Medicine
+T12054,1,Health,Menstrual Health and Disorders,Medicine
+T11493,1,Health,Water Treatment and Disinfection,Environmental Science
+T14390,1,Buildings,Real estate and construction management,Engineering
+T11418,1,Agriculture,Plant Micronutrient Interactions and Effects,Agricultural and Biological Sciences
+T13451,1,Tools and materials,Mechanical Engineering Research and Applications,Engineering
+T12436,2,Agriculture,Agronomic Practices and Intercropping Systems,Agricultural and Biological Sciences
+T12581,1,Tools and materials,Engineering Structural Analysis Methods,Engineering
+T10710,1,Health,Arsenic contamination and mitigation,Environmental Science
+T12086,1,Tools and materials,Structural Integrity and Reliability Analysis,Engineering
+T11690,1,Power and electricity,Aqueous and Flow Batteries,Engineering
+T14121,1,Organization,Business Logistics and Inventory Control,Decision Sciences
+T11331,1,Health,Fecal contamination and water quality,Environmental Science
+T12256,1,Organization,Facilities and Workplace Management,Engineering
+T12083,1,Agriculture,Karst Systems and Hydrogeology,Earth and Planetary Sciences
+T12245,1,Health,"Counseling, Therapy, and Family Dynamics",Psychology
+T12080,1,Tools and materials,Injection Molding Process and Properties,Engineering
+T13069,2,Agriculture,Cocoa and Sweet Potato Agronomy,Agricultural and Biological Sciences
+T12841,1,Livestock,Echinoderm biology and ecology,Agricultural and Biological Sciences
+T10762,1,Health,"Migration, Health and Trauma",Psychology
+T12107,1,Health,Leprosy Research and Treatment,Medicine
+T11905,1,Livestock,Veterinary Pharmacology and Anesthesia,Veterinary
+T12473,1,Agriculture,Pacific and Southeast Asian Studies,Social Sciences
+T11011,1,Health,Frailty in Older Adults,Medicine
+T11684,1,Health,Vibrio bacteria research studies,Immunology and Microbiology
+T11239,1,Organization,Social Capital and Networks,Social Sciences
+T12407,1,Agriculture,Plant Growth Enhancement Techniques,Agricultural and Biological Sciences
+T11509,1,Health,Hip and Femur Fractures,Medicine
+T11086,1,Health,Parasitic Infections and Diagnostics,Immunology and Microbiology
+T11712,1,Organization,Intergenerational Family Dynamics and Caregiving,Social Sciences
+T12819,1,Agriculture,Environmental Philosophy and Ethics,Environmental Science
+T11393,1,Health,Biosensors and Analytical Detection,Engineering
+T11910,1,Health,Foreign Body Medical Cases,Medicine
+T11702,1,Health,Parasitic Diseases Research and Treatment,Medicine
+T13808,2,Buildings,Construction Engineering and Safety,Engineering
+T11145,1,Tools and materials,Epoxy Resin Curing Processes,Materials Science
+T13502,1,Organization,Community and Sustainable Development,Social Sciences
+T14481,1,Power and electricity,Renewable Energy and Sustainability,Energy
+T13840,1,Organization,Chemical Safety and Risk Management,Chemical Engineering
+T14438,1,Agriculture,Advanced Scientific Research Methods,Agricultural and Biological Sciences
+T12196,1,Health,Community Health and Development,Medicine
+T13108,1,Health,Therapeutic Uses of Natural Elements,Health Professions
+T11386,1,Livestock,Bee Products Chemical Analysis,Agricultural and Biological Sciences
+T11641,1,Livestock,Insect and Pesticide Research,Agricultural and Biological Sciences
+T11244,1,Health,Climate Change and Health Impacts,Environmental Science
+T13175,1,Transport,Historical Astronomy and Related Studies,Physics and Astronomy
+T14195,2,Agriculture,Plant Names and Ethnobotany,Agricultural and Biological Sciences
+T12253,2,Agriculture,Urban Agriculture and Sustainability,Social Sciences
+T12605,1,Agriculture,Berry genetics and cultivation research,Agricultural and Biological Sciences
+T12482,1,Buildings,Tunneling and Rock Mechanics,Engineering
+T11870,1,Buildings,Structural Analysis and Optimization,Engineering
+T12709,1,Organization,Optimization and Mathematical Programming,Decision Sciences
+T12904,1,Agriculture,Diverse Educational Innovations Studies,Agricultural and Biological Sciences
+T12629,1,Organization,Island Studies and Pacific Affairs,Social Sciences
+T13285,1,Organization,Local Governance and Development,Social Sciences
+T11847,2,Buildings,Recycled Aggregate Concrete Performance,Engineering
+T11771,1,Agriculture,Plant Pathogens and Resistance,Agricultural and Biological Sciences
+T12370,1,Agriculture,Advances in Cucurbitaceae Research,"Biochemistry, Genetics and Molecular Biology"
+T12248,1,Organization,Water Governance and Infrastructure,Social Sciences
+T11951,1,Health,Trauma Management and Diagnosis,Medicine
+T11767,1,Health,Poxvirus research and outbreaks,Immunology and Microbiology
+T11961,1,Health,Neonatal and Maternal Infections,Medicine
+T11861,1,Health,Thermal Regulation in Medicine,Medicine
+T11840,1,Health,Pain Management and Treatment,Medicine
+T12630,2,Agriculture,African Botany and Ecology Studies,Agricultural and Biological Sciences
+T12427,1,Tools and materials,Metal Alloys Wear and Properties,Materials Science
+T12574,1,Health,Clinical Reasoning and Diagnostic Skills,Medicine
+T11610,1,Organization,Food Security and Health in Diverse Populations,Medicine
+T11968,1,Health,High Altitude and Hypoxia,Medicine
+T11390,1,Agriculture,Seaweed-derived Bioactive Compounds,Agricultural and Biological Sciences
+T11502,2,Organization,Facility Location and Emergency Management,Decision Sciences
+T13960,1,Health,"Dietetics, Nutrition, and Education",Nursing
+T12896,1,Agriculture,Sustainable Agricultural Systems Analysis,Agricultural and Biological Sciences
+T14410,2,Organization,Safety and Risk Management,Social Sciences
+T12095,1,Transport,Vehicle emissions and performance,Engineering
+T12105,2,Buildings,Hygrothermal properties of building materials,Engineering
+T12855,1,Agriculture,Peanut Plant Research Studies,Agricultural and Biological Sciences
+T13058,1,Agriculture,Soil and Land Suitability Analysis,Environmental Science
+T11726,1,Organization,Organizational Management and Innovation,"Business, Management and Accounting"
+T12093,1,Agriculture,Greenhouse Technology and Climate Control,Agricultural and Biological Sciences
+T13112,1,Health,Nutrition and Health Studies,Medicine
+T13021,1,Organization,Geology and Environmental Impact Studies,Environmental Science
+T11427,1,Health,Elbow and Forearm Trauma Treatment,Medicine
+T12116,2,Health,Dermatological diseases and infestations,Medicine
+T14269,1,Agriculture,Food Security and Socioeconomic Dynamics,Agricultural and Biological Sciences
+T12113,2,Agriculture,Growth and nutrition in plants,Agricultural and Biological Sciences
+T13522,1,Health,Cardiovascular Health and Risk Factors,Medicine
+T13742,2,Tools and materials,Metallurgy and Cultural Artifacts,Social Sciences
+T12013,1,Organization,Sustainability Indicators and Natural Capital,Environmental Science
+T12981,1,Buildings,Conservation Techniques and Studies,Arts and Humanities
+T12664,1,Health,Clinical practice guidelines implementation,Medicine
+T12828,1,Agriculture,Plant Genetic and Mutation Studies,Agricultural and Biological Sciences
+T13793,1,Health,Environmental and Analytical Chemistry Studies,Environmental Science
+T11336,1,Buildings,Energy and Environment Impacts,Environmental Science
+T13861,1,Health,Health and Lifestyle Studies,Medicine
+T11978,1,Transport,Soil Mechanics and Vehicle Dynamics,Engineering
+T13125,2,Agriculture,Agricultural pest management studies,Agricultural and Biological Sciences
+T12017,1,Tools and materials,Recycling and Waste Management Techniques,Environmental Science
+T12997,1,Organization,Outdoor and Experiential Education,Social Sciences
+T12279,1,Health,Body Composition Measurement Techniques,Medicine
+T12068,1,Health,Neonatal Health and Biochemistry,Medicine
+T13163,1,Organization,Organizational Learning and Leadership,"Business, Management and Accounting"
+T13444,1,Health,Traditional Chinese Medicine Clinical Research,Medicine
+T13620,1,Organization,Education for Peace and Conflict Resolution,Social Sciences
+T14018,2,Agriculture,Agriculture and Biological Studies,Agricultural and Biological Sciences
+T11643,1,Buildings,Building materials and conservation,Earth and Planetary Sciences
+T11810,1,Organization,Complex Systems and Decision Making,Decision Sciences
+T12145,1,Health,Dental Anxiety and Anesthesia Techniques,Dentistry
+T11864,1,Organization,Supply Chain Resilience and Risk Management,"Business, Management and Accounting"
+T12467,2,Livestock,Rangeland Management and Livestock Ecology,Environmental Science
+T11561,1,Agriculture,Protein Hydrolysis and Bioactive Peptides,Agricultural and Biological Sciences
+T11116,1,Health,"Trauma, Hemostasis, Coagulopathy, Resuscitation",Medicine
+T12838,1,Power and electricity,Photovoltaic Systems and Sustainability,Energy
+T12383,1,Agriculture,Aeolian processes and effects,Earth and Planetary Sciences
+T11899,1,Livestock,"Brucella: diagnosis, epidemiology, treatment",Medicine
+T11231,1,Power and electricity,Microbial Fuel Cells and Bioremediation,Environmental Science
+T14197,1,Buildings,Historical Studies of Medieval Iberia,Arts and Humanities
+T11824,1,Health,Injury Epidemiology and Prevention,Medicine
+T12660,2,Agriculture,Plant Disease Management Techniques,Agricultural and Biological Sciences
+T12249,1,Livestock,Veterinary Orthopedics and Neurology,Veterinary
+T12102,1,Buildings,Fire effects on concrete materials,Engineering
+T11259,1,Agriculture,Agriculture Sustainability and Environmental Impact,Nursing
+T11979,1,Health,Garlic and Onion Studies,Agricultural and Biological Sciences
+T13091,1,Health,Human Health and Disease,Medicine
+T14169,1,Health,Public Health and Environmental Issues,Environmental Science
+T12152,1,Buildings,Concrete Properties and Behavior,Engineering
+T13477,1,Buildings,Sustainable Design and Development,Engineering
+T13690,1,Health,Quality and Safety in Healthcare,Health Professions
+T13065,1,Tools and materials,Mining Techniques and Economics,Engineering
+T11670,2,Health,Pressure Ulcer Prevention and Management,Medicine
+T12657,2,Health,Phytochemistry Medicinal Plant Applications,Agricultural and Biological Sciences
+T11292,1,Health,Pediatric Pain Management Techniques,Medicine
+T13014,1,Organization,Peace and Human Rights Education,Social Sciences
+T14152,1,Buildings,Healthcare Facilities Design and Sustainability,Engineering
+T11755,1,Organization,Transboundary Water Resource Management,Social Sciences
+T12048,1,Agriculture,Microencapsulation and Drying Processes,Agricultural and Biological Sciences
+T13032,1,Health,COVID-19 Prevention and Impact,Social Sciences
+T11230,1,Power and electricity,Innovative Energy Harvesting Technologies,Engineering
+T11073,1,Tools and materials,Metal Extraction and Bioleaching,Materials Science
+T12710,2,Agriculture,Engineering and Agricultural Innovations,Environmental Science
+T10312,1,Health,"Health, Nursing, Elderly Care",Health Professions
+T11500,1,Organization,Evacuation and Crowd Dynamics,Social Sciences
+T11250,1,Power and electricity,Wave and Wind Energy Systems,Engineering
+T13530,1,Organization,Climate Change and Environmental Impact,Environmental Science
+T10900,1,Health,Listeria monocytogenes in Food Safety,Agricultural and Biological Sciences
+T11343,1,Power and electricity,Power Transformer Diagnostics and Insulation,Engineering
+T12321,2,Agriculture,Insect Pheromone Research and Control,Agricultural and Biological Sciences
+T12492,1,Health,Zoonotic diseases and public health,Medicine
+T12243,1,Agriculture,Research in Cotton Cultivation,Agricultural and Biological Sciences
+T12735,1,Health,Blood donation and transfusion practices,Medicine
+T13009,2,Agriculture,Agroforestry and silvopastoral systems,Agricultural and Biological Sciences
+T11624,2,Health,Constructed Wetlands for Wastewater Treatment,Environmental Science
+T14048,2,Livestock,Silkworms and Sericulture Research,Agricultural and Biological Sciences
+T12858,1,Agriculture,Plant Disease Resistance and Genetics,Agricultural and Biological Sciences
+T12365,2,Livestock,Effects of Environmental Stressors on Livestock,Agricultural and Biological Sciences
+T13375,1,Organization,Integrated Water Resources Management,Environmental Science
+T13388,1,Agriculture,Rangeland and Wildlife Management,Environmental Science
+T11867,1,Health,Traumatic Ocular and Foreign Body Injuries,Medicine
+T13456,1,Organization,"Religion, Society, and Development",Social Sciences
+T13938,1,Organization,Historical and Contemporary Political Dynamics,Arts and Humanities
+T12431,2,Agriculture,Sugarcane Cultivation and Processing,Agricultural and Biological Sciences
+T11874,1,Buildings,Structural Response to Dynamic Loads,Engineering
+T13294,2,Livestock,Livestock and Poultry Management,Agricultural and Biological Sciences
+T11780,1,Livestock,Rabies epidemiology and control,Immunology and Microbiology
+T13213,1,Tools and materials,Mechanical Failure Analysis and Simulation,Engineering
+T12232,1,Health,"Yersinia bacterium, plague, ectoparasites research",Medicine
+T12744,1,Health,Medical Device Sterilization and Disinfection,Immunology and Microbiology
+T11807,1,Organization,Infrastructure Resilience and Vulnerability Analysis,Engineering
+T12047,1,Health,Viral Infections and Vectors,Medicine
+T12138,1,Health,Occupational Health and Performance,Medicine
+T14178,1,Organization,Environmental Science and Water Management,Environmental Science
+T12305,2,Agriculture,Cassava research and cyanide,Agricultural and Biological Sciences
+T12118,1,Power and electricity,Forest Biomass Utilization and Management,Energy
+T11941,1,Power and electricity,Power System Reliability and Maintenance,Engineering
+T12349,1,Agriculture,Food Chemistry and Fat Analysis,Agricultural and Biological Sciences
+T11969,2,Health,Fluoride Effects and Removal,Environmental Science
+T12742,2,Agriculture,Sunflower and Safflower Cultivation,Agricultural and Biological Sciences
+T12186,2,Agriculture,Phosphorus and nutrient management,Environmental Science
+T12713,1,Agriculture,Forest Ecology and Biodiversity Studies,Agricultural and Biological Sciences
+T13819,1,Buildings,Collaborative and Sustainable Housing Initiatives,Social Sciences
+T12306,1,Transport,Urban and Freight Transport Logistics,Social Sciences
+T10990,2,Health,Infection Control and Ventilation,Medicine
+T12003,2,Agriculture,Bioenergy crop production and management,Agricultural and Biological Sciences
+T12701,1,Agriculture,Biological Control of Invasive Species,Agricultural and Biological Sciences
+T14252,2,Health,Water and Wastewater Treatment,Environmental Science
+T12697,1,Health,Water Quality Monitoring Technologies,Environmental Science
+T11886,1,Agriculture,Agricultural risk and resilience,"Economics, Econometrics and Finance"
+T13011,1,Agriculture,Latin American rural development,Agricultural and Biological Sciences
+T12642,1,Agriculture,Polymer-Based Agricultural Enhancements,Agricultural and Biological Sciences
+T13858,2,Transport,Technical Engine Diagnostics and Monitoring,Engineering
+T12968,1,Agriculture,Research on scale insects,Agricultural and Biological Sciences
+T11750,1,Agriculture,Phytoplasmas and Hemiptera pathogens,Agricultural and Biological Sciences
+T11945,2,Buildings,Heat Transfer Mechanisms,Engineering
+T12197,1,Transport,Brake Systems and Friction Analysis,Engineering
+T14335,1,Tools and materials,Educational Robotics and Engineering,Social Sciences
+T12463,1,Health,Amoebic Infections and Treatments,Medicine
+T14445,1,Transport,Transportation Safety and Impact Analysis,Engineering
+T12385,1,Tools and materials,Food Quality and Safety Studies,Agricultural and Biological Sciences
+T13722,1,Organization,Ergonomics and Human Factors,Social Sciences
+T14506,1,Buildings,Historical and Architectural Studies,Arts and Humanities
+T12223,1,Health,Leptospirosis research and findings,Medicine
+T12058,1,Agriculture,Allelopathy and phytotoxic interactions,Agricultural and Biological Sciences
+T12403,1,Agriculture,Seed and Plant Biochemistry,Agricultural and Biological Sciences
+T12769,1,Health,Stoma care and complications,Medicine
+T14146,1,Buildings,Earthquake and Tsunami Effects,Engineering
+T14050,2,Agriculture,Forest Ecology and Conservation,Agricultural and Biological Sciences
+T14272,1,Agriculture,Agricultural and Food Production Studies,Agricultural and Biological Sciences
+T13246,2,Agriculture,"Agriculture, Plant Science, Crop Management",Agricultural and Biological Sciences
+T12543,1,Agriculture,Groundwater and Watershed Analysis,Environmental Science
+T12139,2,Power and electricity,Advanced Thermodynamic Systems and Engines,Engineering
+T12486,1,Organization,Food Supply Chain Traceability,Agricultural and Biological Sciences
+T12442,1,Buildings,Thermal Radiation and Cooling Technologies,Physics and Astronomy
+T13391,2,Agriculture,Innovations in Aquaponics and Hydroponics Systems,Agricultural and Biological Sciences
+T12674,2,Livestock,"Rabbits: Nutrition, Reproduction, Health",Agricultural and Biological Sciences
+T12795,2,Agriculture,Banana Cultivation and Research,Agricultural and Biological Sciences
+T14354,1,Health,Emergency Medicine Education and Research,Medicine
+T12906,1,Health,Surgical Sutures and Adhesives,Medicine
+T12347,1,Agriculture,Ginger and Zingiberaceae research,"Pharmacology, Toxicology and Pharmaceutics"
+T12920,1,Health,Healthcare and Environmental Waste Management,Medicine
+T12597,1,Buildings,Fire Detection and Safety Systems,Engineering
+T12583,1,Organization,Food Waste Reduction and Sustainability,Agricultural and Biological Sciences
+T12907,1,Transport,Mechanical Engineering and Vibrations Research,Engineering
+T13233,1,Organization,Occupational Health and Safety Management,Engineering
+T12177,1,Organization,Resource-Constrained Project Scheduling,Decision Sciences
+T13546,1,Organization,Census and Population Estimation,Mathematics
+T12008,2,Tools and materials,Solar-Powered Water Purification Methods,Energy
+T11985,1,Health,Marine Toxins and Detection Methods,Environmental Science
+T14147,1,Organization,Innovative Approaches in Technology and Social Development,"Business, Management and Accounting"
+T13614,2,Organization,Social and Economic Solidarity,Social Sciences
+T12703,1,Agriculture,Oil Palm Production and Sustainability,Environmental Science
+T12548,1,Health,Hemostasis and retained surgical items,Medicine
+T12540,1,Tools and materials,Cyclone Separators and Fluid Dynamics,Engineering
+T13678,2,Agriculture,Agricultural Research and Practices,Agricultural and Biological Sciences
+T13838,2,Agriculture,Plant and soil sciences,Agricultural and Biological Sciences
+T14189,1,Health,Intravenous Infusion Technology and Safety,Engineering
+T11581,1,Health,Viral Infections and Outbreaks Research,Medicine
+T14225,1,Tools and materials,Advanced Sensor and Control Systems,Engineering
+T13596,1,Buildings,"Grouting, Rheology, and Soil Mechanics",Engineering
+T13140,1,Buildings,Materials Engineering and Processing,Engineering
+T11955,2,Agriculture,Urban and spatial planning,Environmental Science
+T12336,2,Livestock,Insect Utilization and Effects,Agricultural and Biological Sciences
+T13469,2,Agriculture,"Environmental, Ecological, and Cultural Studies",Social Sciences
+T13090,1,Health,Medicinal Plant Extracts Effects,Medicine
+T14468,1,Agriculture,Plant Ecology and Soil Science,Environmental Science
+T13214,1,Agriculture,Powdery Mildew Fungal Diseases,Agricultural and Biological Sciences
+T12181,1,Agriculture,Agricultural and Biological Research,Agricultural and Biological Sciences
+T12402,1,Health,Travel-related health issues,Medicine
+T14256,1,Power and electricity,Wood Residue Utilization and Solid Biofuels,Agricultural and Biological Sciences
+T12665,2,Buildings,Bamboo properties and applications,Agricultural and Biological Sciences
+T14106,1,Agriculture,Environmental and Sediment Control,Environmental Science
+T12938,1,Tools and materials,Material Selection and Properties,Materials Science
+T14336,1,Agriculture,Land Use and Management,Social Sciences
+T12756,1,Health,Plant Toxicity and Pharmacological Properties,"Pharmacology, Toxicology and Pharmaceutics"
+T14359,1,Organization,Wetland Management and Conservation,Environmental Science
+T12176,1,Tools and materials,Optimization and Packing Problems,Engineering
+T12691,1,Livestock,Coccidia and coccidiosis research,Agricultural and Biological Sciences
+T14010,1,Agriculture,Food Industry and Aquatic Biology,Agricultural and Biological Sciences
+T14053,2,Health,Dengue and Mosquito Control Research,Medicine
+T12878,1,Health,Pharmaceutical Quality and Counterfeiting,Medicine
+T14367,1,Organization,Logistics and Infrastructure Analysis,Social Sciences
+T13289,1,Health,Infant Health and Development,Medicine
+T12911,1,Organization,Water Resources and Sustainability,Environmental Science
+T12737,1,Power and electricity,Electrical Fault Detection and Protection,Engineering
+T12729,1,Buildings,Tree Root and Stability Studies,Agricultural and Biological Sciences
+T13341,1,Tools and materials,Belt Conveyor Systems Engineering,Engineering
+T14056,1,Organization,Safety Warnings and Signage,Social Sciences
+T12732,1,Agriculture,Agriculture and Farm Safety,Medicine
+T12786,1,Organization,Innovation and Socioeconomic Development,"Business, Management and Accounting"
+T14093,1,Health,Global Health and Epidemiology,Medicine
+T14520,1,Organization,Sustainable Urban and Rural Development,Social Sciences
+T13396,2,Livestock,Agriculture and Rural Development Research,Agricultural and Biological Sciences
+T13008,1,Agriculture,Agricultural Practices and Plant Genetics,Agricultural and Biological Sciences
+T13934,2,Agriculture,Indigenous Knowledge Systems and Agriculture,Social Sciences
+T13857,1,Tools and materials,Mining and Industrial Processes,Engineering
+T13385,1,Livestock,Infectious Diseases and Mycology,Medicine
+T12239,1,Buildings,Construction Management and Sustainability,Engineering
+T12472,1,Agriculture,Plant responses to water stress,Agricultural and Biological Sciences
+T13891,1,Tools and materials,Engineering Diagnostics and Reliability,Engineering
+T14126,2,Health,Intramuscular injections and effects,Medicine
+T12951,1,Health,Burkholderia infections and melioidosis,Medicine
+T12247,1,Buildings,Microbial Applications in Construction Materials,Environmental Science
+T12344,1,Agriculture,Silicon Effects in Agriculture,Agricultural and Biological Sciences
+T12898,1,Tools and materials,Induction Heating and Inverter Technology,Engineering
+T13506,1,Agriculture,Botanical Research and Chemistry,Agricultural and Biological Sciences
+T12721,1,Agriculture,Moringa oleifera research and applications,Agricultural and Biological Sciences
+T13298,2,Buildings,Solar Energy Systems and Technologies,Engineering
+T12724,1,Organization,Water-Energy-Food Nexus Studies,Environmental Science
+T12195,1,Buildings,Aerogels and thermal insulation,Materials Science
+T13361,1,Agriculture,Coconut Research and Applications,Agricultural and Biological Sciences
+T12487,1,Buildings,Structural Engineering and Vibration Analysis,Engineering
+T12991,1,Agriculture,Phytase and its Applications,Agricultural and Biological Sciences
+T14408,1,Organization,Coastal Management and Development,Environmental Science
+T13082,2,Agriculture,Water and Land Management,Environmental Science
+T12976,1,Agriculture,Magnetic and Electromagnetic Effects,Agricultural and Biological Sciences
+T12190,1,Buildings,Innovations in Concrete and Construction Materials,Engineering
+T12733,1,Livestock,Vector-Borne Animal Diseases,Immunology and Microbiology
+T14324,1,Health,Insects and Parasite Interactions,Environmental Science
+T14184,1,Tools and materials,Metallurgy and Material Science,Materials Science
+T13941,1,Buildings,Geotechnical and Mining Engineering,Engineering
+T13218,1,Agriculture,Sesame and Sesamin Research,Agricultural and Biological Sciences
+T13752,1,Tools and materials,Mechanics and Biomechanics Studies,Engineering
+T12771,1,Agriculture,Plant pathogens and resistance mechanisms,Agricultural and Biological Sciences
+T14446,1,Buildings,Civil and Geotechnical Engineering Research,Engineering
+T12443,1,Organization,Delphi Technique in Research,Social Sciences
+T13324,1,Health,Scientific and Engineering Research Topics,Dentistry
+T13691,1,Power and electricity,"Energy, Environment, Agriculture Analysis",Energy
+T11555,1,Health,Methodologies in Health Research and Practice,Nursing
+T13689,1,Buildings,Underground infrastructure and sustainability,Engineering
+T12897,1,Buildings,Structural Analysis of Composite Materials,Engineering
+T12944,2,Livestock,Animal Nutrition and Health,Agricultural and Biological Sciences
+T13302,2,Agriculture,Amazonian Archaeology and Ethnohistory,Arts and Humanities
+T13273,1,Organization,Knowledge Management in Higher Education,Social Sciences
+T13740,2,Agriculture,Soil Science and Environmental Management,Agricultural and Biological Sciences
+T14157,1,Agriculture,Environmental and Agricultural Sciences,Environmental Science
+T14479,2,Health,Freezing and Crystallization Processes,Chemical Engineering
+T12782,1,Organization,Assembly Line Balancing Optimization,Engineering
+T12689,1,Health,Silymarin and Mushroom Poisoning,Medicine
+T14365,2,Agriculture,Leaf Properties and Growth Measurement,Agricultural and Biological Sciences
+T13540,1,Livestock,Animal Diversity and Health Studies,Agricultural and Biological Sciences
+T12934,1,Agriculture,Plant and fungal interactions,Agricultural and Biological Sciences
+T13048,1,Health,Patient Dignity and Privacy,Nursing
+T13874,1,Organization,Information Architecture and Usability,Computer Science
+T14297,1,Agriculture,Plant-Derived Bioactive Compounds,Agricultural and Biological Sciences
+T13206,1,Health,Neonatal skin health care,Medicine
+T13822,1,Health,Indigenous Health and Education,Medicine
+T12894,1,Agriculture,Date Palm Research Studies,Agricultural and Biological Sciences
+T13767,1,Health,Leech Biology and Applications,Agricultural and Biological Sciences
+T14310,1,Agriculture,Botany and Geology in Latin America and Caribbean,Agricultural and Biological Sciences
+T13791,1,Livestock,Veterinary medicine and infectious diseases,Veterinary
+T13322,1,Agriculture,Hibiscus Plant Research Studies,"Pharmacology, Toxicology and Pharmaceutics"
+T14054,1,Agriculture,Humic Substances and Bio-Organic Studies,Agricultural and Biological Sciences
+T13899,2,Agriculture,Agricultural Systems and Practices,Agricultural and Biological Sciences
+T13847,1,Health,General Clinical Overviews of Infectious Diseases,Medicine
+T13039,1,Buildings,Magnesium Oxide Properties and Applications,Materials Science
+T14164,1,Tools and materials,Marine and Offshore Engineering Studies,Engineering
+T13226,1,Organization,Appreciative Inquiry and Organizational Change,"Business, Management and Accounting"
+T12750,1,Health,Nigella sativa pharmacological applications,Medicine
+T13046,1,Agriculture,Electrokinetic Soil Remediation Techniques,Environmental Science
+T13651,1,Health,Medicinal Plants and Bioactive Compounds,Medicine
+T13939,2,Agriculture,Archaeology and Natural History,Social Sciences
+T13886,1,Organization,Operations Management Techniques,Decision Sciences
+T13639,1,Health,Paraquat toxicity studies and treatments,"Pharmacology, Toxicology and Pharmaceutics"
+T14076,1,Tools and materials,Material Properties and Failure Mechanisms,Materials Science
+T13568,1,Agriculture,Wood and Agarwood Research,Agricultural and Biological Sciences
+T12962,1,Health,Nephrotoxicity and Medicinal Plants,Medicine
+T14137,1,Agriculture,"Agriculture, Soil, Plant Science",Agricultural and Biological Sciences
+T14360,1,Health,Psidium guajava Extracts and Applications,"Pharmacology, Toxicology and Pharmaceutics"
+T12565,1,Power and electricity,Physics and Engineering Research Articles,Engineering
+T13688,2,Agriculture,Shallot Cultivation and Analysis,Agricultural and Biological Sciences
+T13719,1,Health,Phytochemistry and Bioactivity Studies,"Pharmacology, Toxicology and Pharmaceutics"
+T13892,1,Livestock,Aquatic life and conservation,Agricultural and Biological Sciences
+T13281,1,Health,Andrographolide Research and Applications,Medicine
+T14205,1,Organization,Education and Art Integration,Social Sciences
+T13919,1,Health,Medicinal plant effects and applications,Medicine
+T13776,1,Health,"Sea Buckthorn Phytochemistry, Health Effects and Products",Medicine
+T13183,1,Power and electricity,Islanding Detection in Power Systems,Engineering
+T14163,1,Transport,"Astronomical Observation, Astrometry and Optical Position Sensing",Physics and Astronomy
+T13992,1,Agriculture,Cynara cardunculus studies,Agricultural and Biological Sciences
+T13483,1,Health,Herbal Medicine Research Studies,Medicine
+T13882,1,Health,Comprehensive Evaluation Models for Water Quality and Ecosystem Health,Environmental Science
+T13848,1,Health,Ottoman and Turkish Studies,Arts and Humanities
+T13792,1,Health,Morinda citrifolia extract uses,Medicine
+T14014,1,Organization,Technology Obsolescence and Equipment Renewal Management,"Business, Management and Accounting"
+T13746,2,Tools and materials,Tillage Implements and Earthmoving Machinery Design,Engineering
+T13318,1,Agriculture,Diverse Scientific Research in Ukraine,Social Sciences
+T12914,1,Livestock,Infectious Disease Case Reports and Treatments,Medicine
+T13640,1,Tools and materials,Ranque-Hilsch vortex tube,Engineering
+T13358,2,Livestock,Livestock Management and Performance Improvement,Social Sciences
+T13159,1,Buildings,Sulfur Concrete and Sulfur-Based Construction Composites,Materials Science
+T14250,2,Organization,Energy and Environmental Systems,Computer Science
+T13668,2,Agriculture,Agricultural and Rural Development Research,Agricultural and Biological Sciences
+T13586,1,Health,"HIV, TB, and STIs Epidemiology",Medicine
+T14505,1,Agriculture,Natural Products and Applications,Agricultural and Biological Sciences
+T14071,1,Health,Healthcare during COVID-19 Pandemic,Computer Science
+T13751,1,Health,Diverse Approaches in Healthcare and Education Studies,Medicine
+T14507,1,Health,"History of Nursing, Hospital and Elderly Care",Arts and Humanities
+T14323,1,Agriculture,"Agriculture, Water, and Health",Environmental Science
+T14461,1,Health,Clinacanthus nutans Pharmacology and Phytochemistry,Medicine
+T14119,1,Agriculture,Agricultural and Environmental Management,Social Sciences
+T14387,1,Tools and materials,Artificial Reef Design and Ceramic Materials,Computer Science
+T13390,1,Agriculture,Mauritia flexuosa Palm Ecology and Uses,Agricultural and Biological Sciences
+T13804,1,Organization,Physical Activity and Education Research,Environmental Science
+T13997,1,Organization,Scientific Research and Studies,Environmental Science
+T14069,1,Health,Scientific Research Methodologies and Applications,Environmental Science
+T14096,1,Tools and materials,Advancements in Materials Engineering,Engineering
+T14202,1,Organization,"Sustainability, Governance, and Employment Studies",Social Sciences
+T14383,1,Organization,Global Development and Urbanization,Social Sciences
+T14398,2,Agriculture,Agriculture and Social Issues,Agricultural and Biological Sciences
+T14463,1,Health,Diverse Scientific Research Studies,Health Professions
+T14476,1,Health,Mental Health and Well-being,Social Sciences

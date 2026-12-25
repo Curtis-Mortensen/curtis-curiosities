@@ -6,10 +6,10 @@
 
 ## Short answer
 
-- Dig a simple pit, which may be 2 m or more in depth. Raise the slab above the surrounding ground so surface water cannot enter the pit [F1, F2].
+- Dig a simple pit, which may be 2 m or more in depth; line the sides if they are liable to collapse. Raise the slab above the surrounding ground so surface water cannot enter the pit [F1, F2].
 - In rural and low-density urban areas, start a second pit when the one in use is filled to within 0.5 m of the slab. Use each twin pit for two years, rest it for two years, then empty it and reuse it [F7, F10].
 - Dose water with chlorine so 0.4–0.5 mg/litre free residual chlorine remains after 30 minutes. Give oral rehydration salts in safe water to people with diarrhoea [F13, F14].
-- Rub soapy hands and forearms for at least 10 seconds [F32]. Disinfect gloved hands, skin, floors and bedding with a 0.05% chlorine solution: 100 ml of household bleach (5% active chlorine) in 9.9 litres of water [F64].
+- In health facilities, rub soapy hands and forearms for at least 10 seconds [F32]. Disinfect gloved hands, skin, floors and bedding with a 0.05% chlorine solution: 100 ml of household bleach (5% active chlorine) in 9.9 litres of water [F64].
 - Store treated excreta (suggested by Strauss & Blumenthal, 1990): one year at 28–30 °C or 18 months at 17–20 °C. For fertilizer use (not wastewater irrigation), wait at least one month before harvest [F21, F22].
 
 ## Dangers
@@ -47,7 +47,7 @@ Borehole options:
 - Ash, soil and sand are less effective than soap [F71]. Use them only as a last resort in a health emergency with heightened infection risk, when there is no access to soap and water or alcohol rub [F72]. Stored ash can become contaminated [F70].
 - Do not dry hands on your clothes [F77].
 
-- Where soap is limited to cake soap, rub soapy hands and forearms vigorously for at least 10 seconds before moving the soap to the other hand [F32].
+- In health facilities where soap is limited to cake soap, rub soapy hands and forearms vigorously for at least 10 seconds before moving the soap to the other hand [F32].
 
 ## What to do in a cholera outbreak: water, isolation, disinfecting, rehydration
 
@@ -63,20 +63,20 @@ Chlorine solutions from household bleach (5% active chlorine):
 
 | Strength | Use | Mix | Facts |
 |---|---|---|---|
-| 0.5% | Excreta, bodies of the dead, body fluids | 1 litre bleach + 9 litres water | [F901] |
-| 0.05% | Gloved hands, skin, floors, clothing, bedding | 100 ml bleach + 9.9 litres water | [F64] |
-| 1% stock | For disinfecting water in measured doses. See the safe water card | 200 ml bleach made up to 1 litre | [F58] |
+| 0.5% | Excreta, bodies of the dead, body fluids | 1 litre of household bleach (5% active chlorine) + 9 litres water | [F901] |
+| 0.05% | Gloved hands, skin, floors, clothing, bedding | 100 ml household bleach (5% active chlorine) + 9.9 litres water | [F64] |
+| 1% stock | For disinfecting water in measured doses. Make fresh daily, protect from heat and light, avoid skin contact and inhaling fumes. See the safe water card | 200 ml liquid laundry bleach (5% available chlorine) made up to 1 litre | [F58] |
 
 Disinfecting:
-4. For gloved hands, skin, floors, clothing, equipment and bedding, use a 0.05% solution made from 100 ml bleach and 9.9 litres of water [F15].
+4. For gloved hands, skin, floors, clothing, equipment and bedding, use a 0.05% solution made from 100 ml household bleach (5% active chlorine) and 9.9 litres of water [F15].
 5. Patient bedding and clothing: stir in boiling water for 5 minutes [F16].
 
 ## How to handle the bodies of people who died in an outbreak
 
 1. Wear gloves, an apron and a mask when washing and preparing the body [F19].
-2. Disinfect the corpse with 0.5% chlorine solution, cleaning the body with it [F18, F19].
+2. For corpses of people who died of cholera, disinfect the corpse with 0.5% chlorine solution, cleaning the body with it [F18, F19].
 3. Fill the mouth and anus with cotton wool soaked in chlorine solution [F19].
-4. Corpse-carriers wear gloves, and the corpse is carefully wrapped before transport [F20].
+4. For transporting corpses of cholera patients, corpse-carriers wear gloves, and the corpse is carefully wrapped before transport [F20].
 
 ## When human waste is safe to use on fields
 

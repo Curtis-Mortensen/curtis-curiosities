@@ -12,7 +12,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Throw away insulin that has frozen, clumped or changed colour, and any injection that is cloudy when it should be clear.
 
 ## Short answer
-- Unopened human insulin showed no clinically relevant potency loss for up to six months at 25 °C or two months at 37 °C in reviewed evidence. This is not a guarantee for any product or date. [F20]
+- Human insulin vials and cartridges showed no clinically relevant potency loss for up to six months at 25 °C or two months at 37 °C in reviewed evidence. This is not a guarantee for any product or date. [F20]
 - Once opened, keep an insulin vial or cartridge at room temperature and use it for about four to six weeks. [F22]
 - With a reliable refrigerator, store intact insulin at 2–8 °C. Without one, data for one WHO-prequalified human insulin product supported keeping it up to 30 °C for four weeks before opening; this applies only to that product. [F21, F23]
 - Manufacturers generally assign shelf-lives of one to five years. Do not retest a dated product to extend it. [F19, F16]
@@ -33,9 +33,9 @@ From a larger AI model's general knowledge, not from a quoted source.
 | If you see or measure this | Do this | Facts |
 |---|---|---|
 | Unopened insulin, reliable refrigerator available | Store at 2–8 °C and follow the manufacturer's storage recommendations | [F21, F25] |
-| Unopened WHO-prequalified human insulin, no reliable refrigeration | Data for one WHO-prequalified human insulin product support keeping it up to 30 °C for four weeks before opening. This applies only to that product. | [F23] |
+| Unopened insulin from one WHO-prequalified product, no reliable refrigeration | Data for one WHO-prequalified human insulin product support keeping it up to 30 °C for four weeks before opening. This applies only to that product. | [F23] |
 | Insulin vial or cartridge already opened | Keep at room temperature, protected from heat and freezing, and use within about four to six weeks | [F22, F24] |
-| Reconstituted amoxicillin-clavulanate | Refrigerate. At 28 °C it lost about 15.3% of amoxicillin in seven days; at 8 °C about 1.4%. | [F54] |
+| Reconstituted amoxicillin-clavulanate | At 8 °C about 1.4% of amoxicillin was lost in seven days; at 28 °C about 15.3% was lost. | [F54] |
 | Clarithromycin or clindamycin suspension | Do not refrigerate | [F35] |
 | Auto-injector or inhaler left in a parked car or in sun | Keep it out of parked vehicles. Salbutamol inhalers at up to 40.4 °C delivered about 12.3% less. | [F46, F47, F55] |
 | Expiry date looks altered | Treat as possibly substandard or falsified | [F18] |
@@ -45,10 +45,10 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Some human insulin preparations kept acceptable activity under oscillating 25–37 °C for up to three months. [F41]
 - Several insulin preparations cycled between 25 and 37 °C kept about 96–102% potency after 12 weeks. [F43]
 - In one randomised crossover trial of one product, insulin glargine held at 37 °C for 21 days was clinically equivalent to refrigerated insulin on continuous glucose monitoring. [F44]
-- Nitroglycerin tablets in a light-proof, airtight, inert container stayed stable from −20 °C to 60 °C for one week. [F45]
+- Nitroglycerin tablets in a purpose-built light-proof, airtight, inert container stayed stable from −20 °C to 60 °C for one week in one study. [F45]
 
 ## Medicines that become weak or dangerous
-- Insulin held at about 31 °C lost about 5–19% potency over four to eight weeks. [F50]
+- Insulin held at constant temperatures around 31 °C lost about 5–19% potency over four to eight weeks. [F50]
 - Regular human insulin lost about 14–18% of its activity after 28 days at 32–37 °C. [F51]
 - Ibuprofen kept in a household bathroom for 12 months fell to about 73% potency as tablets and about 83% as suspensions. No toxic breakdown product was detected. Lower active content matters most for narrow-therapeutic-index drugs. [F48]
 - Salbutamol inhalers exposed to summer temperatures up to 40.4 °C delivered about 12.3% less. [F47]
@@ -75,26 +75,26 @@ From a larger AI model's general knowledge, not from a quoted source.
 - For bloody diarrhoea, infants under 3 months with a suspected bacterial cause may start antibiotics before results. [F86]
 - For bloody diarrhoea with recent international travel, empirical antibiotics may be started before results if the temperature is 38.5 °C or higher and/or there are signs of sepsis. [F87]
 - For adults with moderate-to-severe shigellosis, use ciprofloxacin 500 mg by mouth twice daily (or 750 mg once daily), or azithromycin 500 mg once daily, according to susceptibility. [F80]
-- For children with shigellosis, azithromycin is 10–12 mg/kg/day by mouth (maximum 500 mg/day) for 3 days. [F82]
+- For children with shigellosis, azithromycin 10–12 mg/kg/day by mouth (max 500 mg/day) for 3 days is one option; ciprofloxacin 15 mg/kg/dose every 12 h (max 500 mg/dose) is the alternative, chosen according to susceptibility and national recommendations. [F82]
 - Shigella treatment usually lasts 3 days, or 5–7 days for severe or invasive infection. [F81]
-- For initial non-fulminant C. difficile in adults, fidaxomicin is 200 mg by mouth every 12 hours for 10 days. [F83]
+- For initial non-fulminant C. difficile in adults with symptomatic CDI confirmed by stool toxin assay or compatible microbiological testing, fidaxomicin is 200 mg by mouth every 12 hours for 10 days. [F83]
 - For fulminant C. difficile (hypotension or shock, ileus, toxic megacolon, or critical illness), give vancomycin 500 mg four times daily by mouth or nasogastric tube plus IV metronidazole 500 mg every 8 hours. Add rectal vancomycin if ileus is present. [F84]
-- For uncomplicated non-typhoidal Salmonella bacteraemia with a rapid response and cleared blood cultures, some practice guidance supports 5–7 days of active therapy. Longer courses apply to immunocompromised patients, persistent bacteraemia, or deep foci. [F90]
+- For uncomplicated non-typhoidal Salmonella bacteraemia in a clinically stable patient with no endovascular or focal infection, with a rapid response and cleared blood cultures, some practice guidance supports 5–7 days of active therapy. Longer courses apply to immunocompromised patients, persistent bacteraemia, or deep foci. [F90]
 
 ## Test it yourself
 Test: check an opened or heat-exposed insulin before using it. This settles whether it is still in its usable window.
 
 Tools: carton, container, pen, paper, calendar.
 
-1. Check that the expiry date does not look altered. [F18]
+1. For products on receipt in the supply chain, check that the expiry date is not falsified. [F18]
 2. Write the date the container was first opened. [F22]
-3. Write down any time it was kept warm, outside a refrigerator, or in a car or sun. [F27, F50]
-4. Count the days since opening. [F22]
+3. Write down any time it was kept warm, outside a refrigerator, or in sunlight or high ambient temperature. [F27, F50]
+4. Count the days since opening. For insulin vials and cartridges, the stated guidance is about four to six weeks at ambient temperature once opened, per manufacturers' specifications. [F22]
 
 Reading the result:
 - Date looks altered: treat as possibly substandard or falsified. [F18]
 - Opened for four to six weeks or more: past the stated room-temperature window. [F22]
-- Kept warm at about 31 °C: expect lower potency, since insulin lost 5–19% over four to eight weeks at that temperature. [F50]
+- Kept at a constant elevated temperature around 31 °C: insulin showed about 5–19% potency loss over four to eight weeks in one study; cycling 25–37 °C retained 96–102% after 12 weeks, and results are product-specific. [F50]
 - Looks normal: this is not proof of strength, because injectable epinephrine exposed to cyclic heat lost 31% with no visible change. [F49]
 
 ## Write down

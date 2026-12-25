@@ -7,8 +7,8 @@
 ## Short answer
 - For long-term storage, dry high-value seed to 7–8% moisture, then seal it in tins with a desiccant or freeze it. Don't dry below about 4%. [F84, F2]
 - Each 5 °C drop in storage temperature roughly doubles seed life. High humidity raises seed moisture and speeds deterioration. [F41, F43]
-- Thick glass or metal-foil laminate containers, well sealed, can keep seed at the desired moisture for up to 40 years, depending on local humidity and seal quality. In clear containers, a silica gel sachet's colour change signals moisture ingress after seal failure. [F17, F18]
-- Isolate maize by 400–500 m. Self-pollinated crops need about 2–3 m at field edges. [F87]
+- Thick glass or metal-foil laminate containers, well sealed, can keep seed at the desired moisture for up to 40 years, depending on local humidity and seal quality. In clear containers (perforated transparent sachets), self-indicating silica gel changes colour to signal moisture ingress after seal failure. [F17, F18]
+- Isolate maize by 400–500 m as an example only; the isolation width depends on species and seed class. Self-pollinated crops need about 2–3 m at field edges, which is sufficient. [F87]
 - Test germination with 400 seeds in four replicates of 100. [F48, F53]
 
 ## Dangers
@@ -24,13 +24,13 @@
 
 | Seed | Conditions | How long and checks | Facts |
 |---|---|---|---|
-| Long-term, high-value (pre-basic, research, hybrids) | Dry to 7–8% moisture; tin with desiccant, sealed watertight; or freezer | Dry to the critical moisture level before refrigerated or freezer storage; drying further adds no longevity | [F84, F15] |
+| Long-term, high-value (pre-basic, research, hybrids) | Dry to 7–8% moisture; tin with desiccant, sealed watertight; or freezer | Dry to the critical moisture level before refrigerated or freezer storage; drying further adds no longevity, and very low moisture (<4%) can cause extreme desiccation damage | [F84, F15] |
 | Base collection | –18 ± 3 °C, 15 ± 3% RH (–18 to –20 °C also given) | Gene bank collections tested every 5–10 years; first test after 10 years only under preferred conditions with over 90% initial germination; poorer-longevity species and lower-viability lots need more frequent tests | [F12, F27, F6, F30] |
 | Active collection | 5–10 °C, 15 ± 3% RH | At least 65% viability for 10–20 years | [F13, F28] |
-| Short-term | Ambient, only for some longer-lived species with RH controlled (Standard 4.2.2) | At least 8 years of high quality | [F14] |
+| Short-term | Ambient, as cool and stable as possible and not more than 25 °C, only for some longer-lived species with RH controlled (Standard 4.2.2) | At least 8 years of high quality | [F14] |
 | Recalcitrant (mango, cacao; mostly trees and shrubs) | Fungicide-treated, moist, thin polythene bags | Usually a few weeks to months | [F7, F8] |
 | Short-lived wild cold-temperate species | Duplicate into cryo-storage as a precaution | Retest at intervals as short as 3 years | [F19] |
-| Tomato and maize equilibrium moisture | Tomato 6.3% at 25 °C, 30% RH; maize 10.4% at 25 °C, 45% RH (indicative only) | Not a storage limit | [F3, F4] |
+| Tomato and maize equilibrium moisture | Tomato 6.3% at 25 °C, 30% RH; maize 10.4% at 25 °C, 45% RH (indicative only) | Indicative only, not exact | [F3, F4] |
 
 | Planting material | Conditions | Limits and checks | Facts |
 |---|---|---|---|
@@ -44,7 +44,7 @@
 | Crop group | Isolation | Facts |
 |---|---|---|
 | Cross-pollinated (e.g. maize) | 400–500 m for maize; cross-pollination between fields can occur up to 0.5 km or more | [F87, F44] |
-| Self-pollinated (rice, wheat, beans, tomatoes) | Less isolation needed; 2–3 m at field edges; most countries require at least 2 m for cereals, and a permanent hedge or fence may replace it | [F45, F87, F88] |
+| Self-pollinated (rice, wheat, beans, tomatoes) | Less isolation needed; 2–3 m at field edges; in most countries the minimum for self-pollinated crops such as cereals is 2 m, but the certifying authority may require more; a permanent hedge or fence may replace the gap | [F45, F87, F88] |
 | Potato (mainly insect-pollinated) | Isolation or bagging; bag flower clusters with pollen-proof linen or paper bags | [F31, F32] |
 | Out-crossing genebank accessions | Regenerate in isolation, protected from weeds, pests and diseases | [F24] |
 
@@ -57,27 +57,27 @@
 - Rogue plants only when they are clearly genuine mixtures of other accessions or varieties. [F33]
 - Do not thin regeneration plots. If thinning is needed, thin at random. [F34]
 - Farmers can select plants for seed at harvest to keep control of the next generation. [F47]
-- Purity benchmark: a 99.9% lot is rejected if 9 or more off-types are found among 4,000 plants observed. [F90]
+- Purity benchmark: for a 99.9% standard, a lot is rejected if 9 or more off-types are found among 4,000 plants observed in field or control-plot counts (not ears). [F90]
 - Propagate only true-to-type, healthy material. [F26]
 - Garlic propagules: at least 2.5 cm diameter and 25 g, with purity of at least 99.8%. [F67, F75]
-- Potato seed tubers of 40–70 g give the best returns; over 80 g raises costs. [F77]
+- Potato seed tubers of 40–70 g give optimum returns overall, though the best size depends on seed cost, plant density and market price; seeds over 80 g increase seed costs. [F77]
 
 ## Germination test by hand
 1. Draw 400 seeds at random from well-mixed seed. Do not pick them by hand. [F91]
-2. Sow four replicates of 100, spaced so seedlings do not crowd. If seed-borne pathogens are present, split into 50 or 25 seeds. [F92, F93]
-3. Sample size differs by source: 200 seeds is the genebank initial-test guideline, while crop seed needs at least 400 for an accurate result. [F20, F48]
-4. Use sand only if at least 90% of particles pass a 2.0 mm sieve. On sand or organic medium, sow on a level moist layer and cover with 10–20 mm of loose medium. [F96, F94]
+2. Sow four replicates of 100, spaced so seedlings do not crowd. Split replicates into 50 seeds, or 25 where seed-borne pathogens or saprophytes are present. [F92, F93]
+3. Sample size differs by source: the genebank general guideline is 200 seeds for initial tests (100 or fewer, with replicates, if seed is scarce), while germination test procedures call for at least 400 seeds in replications of 100. [F20, F48]
+4. Use sand only if at least 90% of particles pass a 2.0 mm sieve. On sand or organic medium, sow on a level moist layer and cover with 10–20 mm of uncompressed medium, depending on seed size. [F96, F94]
 5. Keep the substrate moist, not wet, and never let it dry out. [F51, F95]
 6. For most seed, use alternating 20–30 °C (ISTA rules give exact settings), and keep containers out of direct sun. [F49, F50]
 7. For light-requiring species at constant temperature, give at least 8 hours of light per 24 hours at 750–1250 lux from cool white lamps. [F36, F37]
-8. For dormant seed, pre-chill on moist substrate at 3–5 °C for 7 days (up to 14 for more dormant seed). [F35]
+8. For dormant seed that needs cold stratification, pre-chill on moist substrate at 3–5 °C for 7 days (up to 14 for more dormant seed). [F35]
 9. For species needing it, moisten paper with 0.05% gibberellic acid (500 mg GA3 in 1 l water). [F38]
 10. Good paper lets water rise at least 30 mm in 2 minutes for a 10 mm strip with about 20 mm immersed. [F39]
 11. Check daily, check moisture, and remove mouldy seed. [F52]
 12. Count at two times, so you see fast and slow germination, and record abnormal seedlings. [F22]
 13. Cut-test ungerminated seeds. Firm, fresh ones are probably dormant and count as viable. [F23]
 14. Report the percentage of normal seedlings, averaged across the four replicates. [F53]
-15. For maize viability by hand: soak 18 h in water at 20 °C, cut through the embryo and three-quarters of the endosperm, then stain in 1% tetrazolium for 2 h at 30 °C. [F97]
+15. For maize viability by hand: soak 18 h in water at 20 °C, cut longitudinally through the embryo and three-quarters of the endosperm, then stain in 1% tetrazolium for 2 h at 30 °C, avoiding direct light. [F97]
 16. If initial germination is below 90%, use sequential testing (Ellis et al., 1985) to save seed for later tests. [F21]
 
 ## Keeping potato seed healthy

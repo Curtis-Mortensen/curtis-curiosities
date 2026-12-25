@@ -31,14 +31,14 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Poor, dished wagon wheel | Give no more than 1/4 in draw | [F20] |
 | Badly dished wheel, buggy tire | Give no draw; the tire should measure the same as the wheel | [F22] |
 | Buggy tire | Allow at most 1/8 in draw; most wheels take only 1/16 in | [F21] |
-| Felloe joints that will not close | Saw one joint open 1/8 to 1/4 in, then wedge the others tight | [F5] |
+| Felloe joints | Saw one joint open 1/8 to 1/4 in, according to wheel size, then wedge the others tight | [F5] |
 
 ## Choosing and seasoning wood for hub, spokes and rim
 Nothing in the facts covers this yet. See Still unknown.
 
 ## Sizes: diameter, spoke count, dish
 - A carriage front wheel on a turning front should be 3 ft 4 in to 3 ft 6 in high [F30].
-- On a 3/4-inch tread felloe, use a felloe 1 3/16 in deep, with a light steel tire no thicker than 1/8 in [F7].
+- On a 3/4-inch tread felloe, use a felloe 1 3/16 in deep, with a light steel tire no thicker than 1/8 in, presuming the wheel maker has properly proportioned the wheel [F7].
 - Order wheel stock in sets matched to the tire size. The source's example reads 5 sets for a 1-inch tire, but the OCR is garbled, so exact sizes are unclear [F1].
 - A back-dished wheel needs more draw on its tire than a wheel that is right [F28].
 
@@ -50,7 +50,7 @@ Nothing in the facts covers this yet. See Still unknown.
 5. On an old wheel where spoke ends rest on the tire, cut the ends a little below the outside of the rim [F9].
 6. Set the spindle taper by moving the gauge bar up half the taper. For a 9-inch spindle with 3/16 in taper, move the bar up 3/32 in [F10].
 7. Set axles so the spoke faces stand plumb and the width under the hub equals the track on the floor [F13].
-8. On buggy axles, allow about 1/8 in gather and set the axles about 3/8 in under the desired track width [F11].
+8. On buggy axles, give no more than 1/8 in gather, and set the axles about 3/8 in under the desired track width [F11].
 9. On a lumber wagon, keep the hub box from projecting 1/8 in beyond the hub, since it makes the wagon rattle [F12].
 
 ## Shrinking on the iron tyre
@@ -70,10 +70,10 @@ Nothing in the facts covers this yet. See Still unknown.
 
 ## Test it yourself
 **Test 1: axle and wheel setting** (uses a rule or tape and a plumb line or level)
-1. Stand the wheel so its spoke faces can be checked for plumb [F13].
+1. Set the axles so the spoke faces will stand plumb [F13].
 2. Measure the width under the hub [F13].
 3. Measure the track on the floor, between where the two wheels touch [F13].
-4. Compare the two widths. If they are equal and the spoke faces are plumb, the setting is right. If they are unequal, the wheel will bind on the arm and run hard [F13].
+4. Compare the two widths. If they are equal and the spoke faces are plumb, the setting is right, but the author sets the axles about 3/8 in narrower to allow for sag when the body is loaded. If the wheel stands under or out, the axle wears unevenly [F13].
 
 **Test 2: true curve** (uses a strong straight edge and a rule)
 1. Place the straight edge under the wheels [F33].

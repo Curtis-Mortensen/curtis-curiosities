@@ -12,11 +12,11 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Short answer
 
-- Keep tape dust-free and out of temperature cycling between 12.8°C (55°F) and 35°C (95°F) [F1, F2].
+- Keep archival tape dust-free and out of temperature cycling between 12.8°C (55°F) and 35°C (95°F) [F1, F2].
 - Exercise each stored tape with a full forward and reverse pass at normal speed every year or six months. Read a random sample from each tape file yearly, and if permanent errors appear, recopy the whole file [F8, F9].
 - For dried, water-damaged material, keep the rehabilitation area at 35 to 45% relative humidity and no higher than 65°F, with adjustable controls [F14, F49]. Another source gives 30 to 40% relative humidity and below 65°F [F27]. Keep dried material there at least six months, if possible, before returning it to the stacks [F28, F50].
-- Start drying water-soaked material within 72 hours. In warm, humid weather, mould can appear within 48 hours [F29, F16].
-- Modern computer tape is estimated at about 20 years of effective life, against 10 to 12 years for 1960s tape. This is an intuitive estimate, not a guarantee [F7].
+- Water-soaked material begins to be rapidly affected by mould after 72 hours [F29]. In warm, humid weather, mould can appear within 48 hours [F16].
+- Under ideal environmental conditions, modern computer tape is estimated at about 20 years of effective life, against 10 to 12 years for 1960s tape. This is an intuitive estimate, not a guarantee [F7].
 
 ## Dangers
 
@@ -46,7 +46,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 - Protect colour prints from temperature, humidity, gaseous pollutants, water, light and mechanical damage [F66].
 - Put items in a custom-fitted protective box. It buffers temperature and humidity swings and keeps out dust, light and pollutants. It must fit the item exactly and allow easy removal [F47].
-- Build enclosures from alkaline boxboard 0.040 to 0.060 inch thick (measured in thousandths of an inch) [F45].
+- Build enclosures from alkaline boxboard 0.040 to 0.060 thick (the source gives no unit) [F45].
 - Use soft pencil for notes on paper slips, and never write on wet paper [F37].
 
 ## Storage: heat, damp, insects, mould
@@ -54,12 +54,12 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Heat: avoid temperature cycling between 12.8°C (55°F) and 35°C (95°F). Cycling creates damaging stresses in the tape pack [F1].
 - Damp: the rehabilitation area can be 35 to 45% relative humidity and no higher than 65°F [F14], or 30 to 40% relative humidity and below 65°F [F27]. Both humidity and temperature controls must be adjustable [F27, F49].
 - Dust: keep archival tapes dust-free to reduce dropout accumulation [F2].
-- Mould: in warm, humid conditions, expect mould within 48 hours of water damage [F16]. Have trained staff inspect the rehabilitation area randomly every day [F57].
+- Mould: in warm, humid conditions, expect mould within 48 hours of water damage [F16]. Trained staff can carry out a random inspection of the rehabilitation area daily [F57].
 - Water protection: keep large plastic sheets on hand to cover tape racks against fire or sprinkler discharge [F12].
 
 ## How long disks, drives, cards and discs last
 
-- Modern computer tape has an estimated effective lifetime of about 20 years, against 10 to 12 years for 1960s tapes. This is an intuitive estimate, not a guarantee [F7].
+- Under ideal environmental conditions, modern computer tape has an estimated effective lifetime of about 20 years, against 10 to 12 years for 1960s tapes. This is an intuitive estimate, not a guarantee [F7].
 - Accelerated tests may predict longer shelf life than real storage shows. Run paired experiments and follow real shelf life to link the two [F74, F73].
 - Keep magnets at least 76 mm (3.0 in) from recorded rigid and flexible disks [F4]. Never place any magnet on a flexible disk cartridge [F5].
 - For long-term storage, stand flexible disk cartridges vertically in a container [F6].
@@ -69,14 +69,14 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 1. Once a year, or every six months, run each stored tape forward and reverse at normal speed. A tape cleaner with good winding characteristics helps [F8].
 2. Once a year, read a random sample of tapes from each file and check for permanent errors [F9].
-3. If any permanent error is found, read and recopy the whole file [F9].
-4. Before a tape is accepted for archival use, it should pass the 72-hour binder integrity test [F10].
+3. If a number of permanent errors are found in the sample tapes, read through the entire file and recopy or replace all defective tapes [F9].
+4. Before a tape is accepted for archival use, it should pass the 72-hour binder integrity test, meaning the dropout rate is less than double the original and very little coating sheds [F10].
 5. After volumes return to the shelves, check a random selection for mould at regular intervals for at least one year [F15, F58].
 
 ## Saving wet or damaged records
 
 1. In winter, turn off all building heat. In summer, cool the building as much as possible with air-conditioning if available [F17].
-2. Do not open wet books or separate wet sheets. Start drying within 72 hours [F18, F29].
+2. Do not open wet books or separate wet sheets [F18]. Water-soaked materials begin to be rapidly affected by mold after about 72 hours [F29].
 3. Most swelling damage to a soaked bound volume happens within the first eight hours [F19, F53].
 4. Pack wet material in cartons or milk crates about three-quarters full, not tightly, so it freezes and dries faster [F21, F54]. Do not leave packed material on or near the site more than a few hours [F30].
 5. Wrap sheet materials in packages no thicker than about two inches before freezing [F20]. Set the freezer to at least -20°F. Colder temperatures do no damage [F13]. Frozen materials can be held for years before drying, and some large collections stayed frozen up to six years with little or no permanent damage [F51].
@@ -102,7 +102,7 @@ Steps:
 3. Read the pH of the water extract after 1 hour [F81].
 4. Read it again after 48 hours [F81].
 
-How to read the result: the facts give no threshold for judging untreated paper. The only target given is a treated paper surface pH of 7 to 8.5, measured by a different method (cold extraction or a surface electrode), so it is not directly comparable [F86].
+How to read the result: the facts give no threshold for judging untreated paper. The only target given is a surface pH of 7 to 8.5 for nano-deacidified acidic paper, measured by cold extraction (TAPPI T509) or a surface electrode. The facts do not say whether the water-extract method above matches that target's method [F86].
 
 ## Write down
 

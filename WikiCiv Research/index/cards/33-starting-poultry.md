@@ -13,16 +13,16 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Short answer
 - Start with local indigenous chickens, which 99% of surveyed households in rural Boussouma commune, Burkina Faso kept [F111].
-- Start with about 5 to 50 birds, the size range most households in that survey kept [F110].
+- In the Boussouma survey, most households (81.4%) kept 5 to 50 birds with little or no supplementary feeding and rudimentary housing [F110].
 - Let hens hatch: one brooding hen can hatch 8-10 eggs at once, and chicks hatch after 21 days [F1, F7]. Keep one cock per 10 hens for fertile eggs [F18].
 - Feed from the land: kitchen leftovers were the main supplement for free-range chickens in Babati, Tanzania [F35]. Chickens forage termites and insects [F116].
-- Expect losses: about 40% of hatched free-range chicks in Babati died before maturity, and Newcastle disease was the deadliest disease there [F33, F40].
+- Expect losses: about 40% of hatched free-range chicks in Babati district died before maturity; farmers in four Babati villages ranked Newcastle disease as the deadliest disease [F33, F40].
 
 ## Dangers
 - Do not use newspaper as brooder litter. Chicks slip on it and can get spread legs, which is fatal [F29].
 - Chick deaths occur at or just after sudden brooder temperature swings, up or down [F56]. Avoid large swings, especially in the first two weeks [F70].
 - Keeping the brooder very hot for many days lowers chick vitality and causes heavy mortality [F55].
-- A power cut or running out of fuel can stop a home incubator and lose 40 to 100 eggs or more [F23].
+- A prolonged power cut or running out of fuel can make a home-made incubator lose 40 to 100 eggs or more, depending on egg number and incubator size [F23].
 - A hen that abandons her nest costs only 8-14 eggs [F22].
 - Soft food left in troughs attracts rats, mice and sparrows [F50].
 - Poor housing exposes birds to harsh weather and predators [F120].
@@ -32,17 +32,17 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| A hen is clearly broody for two days (broody sound, raised neck and back feathers, shrivelled comb, refuses to leave the nest) | Treat her as ready for brooding. Give her chicks only after she has sat on eggs for at least 2-3 days | F20, F14 |
+| A hen is clearly broody for two days (broody sound, raised neck and back feathers, shrivelled comb, refuses to leave the nest) | Treat her as ready for brooding. Give her a small number of chicks after she has sat on eggs for at least 2-3 days | F20, F14 |
 | An egg is older than 1 week | Do not set it for hatching | F24 |
-| Candled air cell is deeper than 1.25 cm (1/2 in.) | Suspect a bad egg. Check it again at the second candling | F15, F30 |
-| Chicks are in brooding week 1, 2, 3 or 4 | Set the hover to the week's temperature, as listed below | F51 |
+| Candled air cell is deeper than 1.25 cm (1/2 in.) | May indicate a problem with the egg; the source wording is garbled at this point, so the exact problem is unknown | F15 |
+| Chicks are in brooding week 1, 2, 3 or 4 | Set the hover to: week 1 98-100°F; week 2 94-96°F; week 3 90-92°F; week 4 about 85°F | F51 |
 | Chicks crowd together or pant | Adjust the hover so chicks spread over the floor without crowding, and never so hot that they pant | F54 |
 | A bird shows disease symptoms | Separate it from the flock immediately | F80, F133 |
 | Some hens lay fewer than 40 eggs a year | Keep the best layers, dispose of poor ones, and mate the best hens to a cock from prolific stock | F48, F49 |
 
 ## Choosing birds and how many to start with
 - Pick local indigenous chickens, which 99% of surveyed households in Boussouma kept [F111].
-- Start with about 5 to 50 birds [F110]. The average household in Babati kept about 5 chickens, mostly hens [F32].
+- Boussouma survey: most households (81.4%) kept 5 to 50 birds, with little or no supplementary feeding and rudimentary housing [F110]. The average household in Babati kept about 5 chickens, mostly hens [F32].
 - Keep one cock per 10 hens [F18]. Put the cock in with the hens two weeks before you start collecting eggs for hatching [F19].
 - Breed replacements from your own flock. Keep the best layers, dispose of poor ones, and mate the best hens to a cock whose parents came from prolific stock. Yields improve over successive years [F49].
 
@@ -51,11 +51,11 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Choose a clearly broody hen and treat her as ready once the broody behaviour has lasted two days [F20].
 - Local hens lay for 8-14 days and then sit on the eggs to hatch them [F21].
 - Collect eggs for hatching regularly, for example three times a day [F2].
-- Give chicks to the hen only after she has sat on a few eggs for at least 2-3 days [F14].
+- Give a small number of chicks to the hen only after she has sat on a few eggs for at least 2-3 days [F14].
 
 **Home incubator**
 - Keep it at about 38°C (100°F), as constant as possible [F3].
-- Turn eggs 2 or 3 times a day, rotating each 180° about its longest axis [F5, F6].
+- In an incubator, turn eggs preferably 2 or 3 times a day, rotating each 180° about its longest axis [F5, F6].
 - After day 18, raise humidity to about 75% by placing bowls of water inside [F4].
 - A hen's egg hatches about 21 days after first exposure to 103°F under normal conditions. Artificial incubation can shift this by about 24 hours either way [F66].
 - Clean the incubator with water and soap within 24-48 hours after the chicks are removed [F31].
@@ -99,12 +99,12 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Disease signs, quarantine and mortality
 - Newcastle disease signs, as farmers described them (not lab-confirmed): mouth discharge, white diarrhoea, cough, inappetence, dry paw and stiff neck [F122].
 - In the Babati villages, the deadliest diseases were Newcastle, then fowl coryza, fowl pox, external parasites and coccidiosis [F40]. Newcastle occurred mainly from March to June in Sabilo and Seloto [F41].
-- Vaccination against Newcastle and fowl pox should be considered a priority [F42]. About 82.3% of surveyed farmers in Babati gave no vaccination [F43].
+- Vaccination against Newcastle and fowl pox should be taken into consideration for future intervention packages [F42]. About 82.3% of surveyed farmers in Babati gave no vaccination [F43].
 - Isolate every new bird for two or three weeks before it joins the flock [F79]. Isolate newly introduced birds before mixing them with the existing flock [F126].
 - Separate sick birds from healthy birds as soon as illness is seen [F133]. Immediately separate any bird that shows disease symptoms [F80].
 - For a bird with roup or similar disease that is very low in vitality and thin in flesh, kill and burn it rather than nursing it [F83].
 - Burn or bury deep every bird that dies of the disease [F82]. Handle and dispose of dead birds using one consistent, defined procedure [F134].
-- After disease has entered the flock, remove litter from houses and disinfect houses freely, and use a 5% carbolic acid solution on yards [F81].
+- After disease has entered the flock, remove litter from houses and disinfect houses freely; a 5% carbolic acid solution may be used on yards [F81].
 - Keep birds in dry, well-ventilated houses, roomy yards and good condition to help prevent disease [F84].
 - Wash hands with warm soapy water after handling birds or droppings, to reduce zoonotic risk during an HPAI outbreak response [F136].
 

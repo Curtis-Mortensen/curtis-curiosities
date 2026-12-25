@@ -54,7 +54,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Spinning, and yarn made per hour
 
-No yarn-per-hour figure is given for hand-carded rolag spinning. One rolag spins only about 3 to 4 yards [F81]. Seven good carders are needed to keep one spinner busy [F68, F106].
+No yarn-per-hour figure is given for hand-carded rolag spinning. One rolag spins only about 3 to 4 yards [F81]. In old times, seven good carders were needed to keep one spinner busy [F68, F106].
 
 - Drop spindle: tie the yarn at the notch with a half hitch [F96].
 - Drop spindle: it supplies the tension needed to spin and gives a convenient way to add twist [F84].
@@ -79,7 +79,7 @@ No yarn-per-hour figure is given for hand-carded rolag spinning. One rolag spins
 - To find the grainline, pull a filler thread across the cross-grain from selvage to selvage [F2].
 - Warp is the most stable grain direction, and crosswise grain yields to tension [F5, F6].
 - True bias runs at 45° to both grains. Test-fit bias-cut garments, since stretch adds excess, and hang them overnight before adjusting [F7, F8, F9].
-- Fine stockings: use very fine needles between 0.7 and 1 mm [F30]. A set of five double-pointed steel needles about 10 cm long with a slim point was used [F31].
+- Turku stocking reconstruction: test swatches indicated very fine needles between 0.7 and 1 mm were needed to match the original stitch count [F30]. A set of five double-pointed steel needles about 10 cm long with a slim point was used [F31].
 - Most volunteers got the correct gauge with five 1 mm needles for both silk and wool [F32].
 - Choose fine, undyed worsted wool that is not superwash treated [F37].
 - Knit fine stockings in daylight, since one knitter found the work much slower in the dark [F42].
@@ -108,7 +108,7 @@ The facts cover stockings and pattern work, not a full set of clothes.
 Tools: two hand cards, a lap cloth, wool 4 to 6 inches long.
 
 1. Spread a cloth across your lap [F76].
-2. Card the wool, transferring and combing it at least three times [F78].
+2. Card the wool, transferring and combing it at least three times [F78]. The card teeth are very sharp, so do not pull hard, and keep hands and arms clear.
 3. Lift the rolag off the card and stretch it to about twice its length [F80].
 4. Hold it up. Check that it is even, has no impurities or hard places, and is translucent enough to see your fingers through [F79].
 5. Read: if all three are true, it is ready to spin. If not, go back to step 2 until no impurities or tangles remain [F78, F79].
@@ -116,8 +116,8 @@ Tools: two hand cards, a lap cloth, wool 4 to 6 inches long.
 **Test 2: Are the stems retted?**
 Tools: a handful of stems from the retting batch, and your hands.
 
-1. After your retting time (flax about 10 days in water [F22]; hemp 30 to 45 days [F50] or 2 to 10 weeks in the field [F54]), take a few stems.
-3. Read: check whether bundles separate. Under-retting causes poor separation, making extraction harder and lowering yield [F57]. No fact gives a check for over-retting [F56].
+1. After your retting time (flax about 10 days or so in water [F22]; hemp 30 to 45 days [F50] or 2 to 10 weeks in the field [F54]).
+3. Read: check whether bundles separate. Under-retting causes poor separation of fiber bundles, making extraction harder and affecting yield and quality [F57]. No fact gives a check for over-retting [F56].
 
 ## Write down
 

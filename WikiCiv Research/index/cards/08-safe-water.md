@@ -6,10 +6,10 @@
 
 ## Short answer
 - Free chlorine at a few mg/l for about 30 minutes inactivates over 99.99% of enteric bacteria and viruses in clear water [F1, F102].
-- **Bleach dose for clear water:** 2 drops of plain household bleach (6% or 8.25%) per litre. Double it if the water is cloudy, coloured or very cold. Stir and wait 30 minutes; it should smell slightly of chlorine. If not, repeat the dose and wait 15 more minutes [F901, F155, F159].
+- **Bleach dose for clear water:** 2 drops of household bleach (6% or 8.25%) per litre. Use only fresh, regular, unscented bleach labelled for disinfection. Double the dose if the water is cloudy, coloured or very cold. Stir and wait 30 minutes; it should smell slightly of chlorine. If not, repeat the dose and wait 15 more minutes [F901, F145, F146, F147, F155, F159].
 - For effective disinfection, use pH below 8 with a residual of at least 0.5 mg/L and a minimum 30-minute contact time [F16].
-- Clear the water first: turbidity below 1 NTU, or below 5 NTU if 1 NTU cannot be reached [F13, F14].
-- Boil at a rolling boil for at least 1 minute, or 3 minutes at high altitude [F150]. The source says "5,000 feet (1,000 meters)", which do not match (5,000 ft is about 1,500 m). Reviewer's advice: to be safe, use 3 minutes above 1,000 m.
+- Clear the water first: turbidity below 1 NTU, preferably much lower [F13]. In small supplies or lower-resource settings where that is not possible, aim for below 5 NTU [F14].
+- Boil at a rolling boil for at least 1 minute, or 3 minutes at high altitude [F150]. The source says "5,000 feet (1,000 meters)", which do not match. Reviewer's advice: to be safe, use 3 minutes above 1,000 m.
 - Keep a residual of at least 0.2 mg/L up to delivery to the consumer [F17].
 
 ## Dangers
@@ -108,9 +108,9 @@ A residual shows the method is being used [F73].
 
 Turbidity alone does not show that a filter removes pathogens [F142].
 
-1. In one test on diluted faecal samples, no incubator was needed at 20–44 °C room temperature [F121].
-2. In the 20 ml presence-absence test, a bottle that is not black is suitable, and a black bottle is unsuitable [F125].
-3. Use it for piped or treated water only, not surface water or dug wells [F127, F128].
+1. In one test on diluted faecal samples (100 ml sample volume), results did not require an incubator at room temperature of 20–44 °C; the test was not applied to field water [F121].
+2. In the 20 ml presence-absence test, a sample that is not black is suitable, and a black sample is unsuitable [F125].
+3. Kaspar et al. found the test useful for qualitative screening of piped or treated water systems, and not suitable for surface water or dug wells [F127, F128].
 4. Confirm positive results with standard bacteriological tests before relying on them [F126].
 5. Temperature changes results. In Lima, 9 of 20 samples were flagged at 35 °C but only 6 of 20 at 22 °C [F124].
 

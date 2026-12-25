@@ -12,7 +12,7 @@
 - Cooling in mid-season (summer) can have serious consequences, while dormant-season cooling may have little effect [F64]
 
 ## Dangers
-- Potato suffers frost or cold stress at 1 °C and below [F2]
+- Potato is considered to suffer frost or cold stress at 1 °C and below; cultivars vary in tolerance, and damage depends on stress intensity and duration [F2]
 - Tomato and tobacco are damaged at 0 to −1 °C during germination, flowering and fruiting. Tomato has very little or no capacity to harden against freezing [F15, F20]
 - Tropical-origin fruit, vegetable and ornamental crops suffer chilling damage below about +12.5 °C [F12]
 - US winter wheat loses about 7% yield on average to winter injury, and up to 70% or more on some occasions [F86]
@@ -21,7 +21,7 @@
 ## Lowest temperature for growth and seed set
 | Crop | Value | Facts |
 |---|---|---|
-| Quinoa | Base temperature 2 °C (one cultivar study) | [F7] |
+| Quinoa | Leaf appearance base temperature averaged 2 °C across cultivars (other studies: 3 °C) | [F7] |
 | Sunflower | Base 4 °C; optimum 28 °C; maximum 40 °C | [F11] |
 | Potato | Tuber soil optimum 15–18 °C | [F3] |
 | Spring barley | 1,500–1,700 °C cumulative to complete development | [F99] |
@@ -37,23 +37,23 @@
 | Tomato, tobacco | Germination, flowering, fruiting | 0 to −1 °C | [F20] |
 | Quinoa | Leaves | Freeze at −5 to −6 °C; mild water stress delays freezing; tolerance falls at late stages | [F5, F6] |
 | Sunflower | Up to sixth leaf | Frost-sensitive | [F10] |
-| Potato | Not specified | 1 °C and below | [F2] |
+| Potato | Not specified | Frost/cold stress considered at 1 °C and below; cultivars vary, damage depends on intensity and duration | [F2] |
 | Lettuce | Not specified | Can be damaged near 0 °C | [F16] |
 | Slightly hardy crops, including many fruit and vegetables | Not specified | Sensitive to freezing down to about −5 °C | [F14] |
-| Winter barley, winter canola, winter field beans, winter linseed, savoy cabbage, spinach | Winter | −7 to −10 °C | [F27] |
-| Winter rye, dormant deciduous plants | Winter | Rated very frost hardy at temperatures colder than −15 °C | [F28] |
-| Winter wheat Norstar; winter rye Puma | Winter | Tolerate to −24 °C; to −33 °C | [F29] |
-| Fully hardened winter cereals | Winter | Rye: no destruction at −40 to −45 °C; durum wheat: none above −10 °C | [F18] |
+| Winter barley, winter canola, winter field beans, winter linseed, savoy cabbage, spinach | Not specified | −7 to −10 °C (reasonable frost hardiness) | [F27] |
+| Winter rye; dormant deciduous plants | Not specified (dormant for deciduous plants only) | Rated very frost hardy at temperatures colder than −15 °C | [F28] |
+| Winter wheat Norstar; winter rye Puma | Not specified | Some cultivars tolerate to −24 °C (Norstar) and −33 °C (Puma) | [F29] |
+| Fully hardened winter cereals | Winter | Rye: no destruction at −40 to −45 °C; durum wheat: no destruction up to above −10 °C (source wording unclear) | [F18] |
 
 Freeze resistance, highest first: rye, bread wheat, triticale, barley, then oats and durum wheat (tied) [F17]
 
 ## Yield loss from reduced light
 | Crop | Light change | Yield effect | Facts |
 |---|---|---|---|
-| Tomato | 40% of days shaded | −18.5% fruit yield | [F47] |
-| Tomato | 60% of days shaded | −23.3% fruit yield | [F47] |
+| Single-truss greenhouse tomato (Japan) | 40% of days shaded (30% shade cloth) | −18.5% fruit yield | [F47] |
+| Single-truss greenhouse tomato (Japan) | 60% of days shaded (30% shade cloth) | −23.3% fruit yield | [F47] |
 | Tomato | DLI (mol m⁻² d⁻¹): control 8.4; 6.2 at 40%, 5.0 at 60% shading | Minimum DLI 4 for single-truss tomato | [F49, F50, F51] |
-| Tomato | 1% DLI reduction | −0.6 to −0.7% yield; rule of thumb −1% | [F53, F54] |
+| Single-truss greenhouse tomato (Japan) | 1% DLI reduction | −0.6 to −0.7% yield in this study; general greenhouse 'rule of thumb' −1% (not tomato-specific) | [F53, F54] |
 | Field pea | 40% shading | Seed 1.09 vs 1.10 t/ha full sun (averaged) | [F73] |
 | Field pea | 90% shading | Seed −9 to −35% | [F72] |
 | Araka field pea | 75% shading | Seed +19 to +24% | [F74] |
@@ -81,7 +81,7 @@ In the simulation, colder temperatures caused larger losses than changes in sunl
 - In severe summers, vegetables can be harvested before full size; grains must reach full maturity [F34, F88]
 - Faster-maturing varieties, or potatoes and beets instead of cereal grain, could ease production shocks in later seasons [F45]
 - In the simulated scenario, rainfed crops lose 14% on average (global 5-year average) vs 6% for irrigated crops, all except rice. Where water is available, supplemental irrigation could stabilize yields in regions with precipitation declines [F41, F46]
-- A 3 °C decline delays Canterbury wheat maturity by about 40 days [F83]. In a severe nuclear winter, it might prevent grain maturation in Southland [F89]
+- A 3 °C decline delays Canterbury wheat maturity by about 40 days [F83]. A 3 °C decline might prevent grain maturation in Southland [F89]
 
 | Near-urban or urban target (per person) | Crops | Area | Facts |
 |---|---|---|---|

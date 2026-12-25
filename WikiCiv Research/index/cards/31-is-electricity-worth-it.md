@@ -15,7 +15,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Plan for productive end-uses, not only household access [F83]. Pairing a daytime high-load user, such as a processing plant, with household evening demand improves micro-hydro cost efficiency [F105].
 - Estimate daily energy before buying anything: number of units × rated watts × hours per day [F35]. A 1000 W pump run 0.5 h/day needs 500 Wh/day [F33, F35]. A 150 W refrigerator run 24 h/day needs 3,600 Wh/day [F34, F35].
 - Cut the load first. Do an energy audit [F65]. Fluorescent lighting and power switches can greatly reduce a plant's load [F66].
-- Size battery storage for 1 day of autonomy and limit depth of discharge to 80% [F53].
+- In the Syahgel PVsyst design, battery autonomy is 1 day and battery DoD is 80% [F53].
 - Budget micro-hydro at $1,200 to $6,000 per installed kW. About 75% of costs are site-specific [F98].
 
 ## Dangers
@@ -41,19 +41,19 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Energy needed per job
 - Pumping: 1000 W × 0.5 h/day = 500 Wh/day, for the example pump [F33, F35].
 - Cooling: a 150 W refrigerator running 24 h/day = 3,600 Wh/day [F34, F35].
-- Electric heating: an example 30 × 50 ft house in Johnson City, Tennessee, needs 3,173 kWh in December (3.75 kWh per degree-day × 846 degree-days) [F22].
+- Electric heating: an example 30 × 50 ft house in Johnson City, Tennessee, has a December heating load of 3,173 kWh (3.75 kWh per degree-day × 846 degree-days); after subtracting a 186 kWh offset, auxiliary electricity is 2,987 kWh [F22].
 - Lighting: in a pooled review of 12 low- and middle-income studies, off-grid electricity did not significantly change household lighting hours per day (SMD 0.16, p = 0.187; I² = 95.54%) [F30].
-- Milling and workshop: an agro-processing plant is one of the loads served in Camata, Bolivia, with 27 kW supplied in total [F101, F105].
+- Agro-processing: an agro-processing plant is one of the loads served in Camata, Bolivia, whose micro-hydro system supplies 27 kW in total to homes, a police station, a school and the plant [F101].
 
 ## What a small set really gives per day
 - Micro-hydro: a 10 m head with 0.3 m³/s flow gives about 14.7 kW at 50% overall efficiency [F86].
 - Rough rule for a few-kW system: realistic output ≈ theoretical power × 0.50 [F85]. The 14.7 kW example already includes 50% efficiency [F86].
 - Real sites: La Pita del Carmen, Nicaragua, delivers 120,000 kWh/year, about 329 kWh/day on average [F100]. Chel, Guatemala, gives 110 kW for 440 homes [F99].
-- Solar: Kurkheta averages 5.85 kWh/m² per day [F37]. Syahgel is designed at 5.54 kWh/m² per day [F51]. Assume about 6% losses from wiring, mismatch and soiling [F52].
+- Solar: Kurkheta averages 5.85 kWh/m² per day [F37]. Syahgel is designed at 5.54 kWh/m² per day [F51]. The Syahgel PVsyst design assumes 6% system losses from wiring, mismatch and soiling [F52].
 - Koopgarh's solar array (168 kW) generates between 80 and 200 kWh from 06:00 to 18:00 [F41, F42]. PV supplies 92.7% of its energy and wind 7.29% [F40].
 - Wind: average speeds are 4.90 m/s at Koopgarh [F38] and 4.86 m/s at Kurkheta [F39].
 - Engine: one community's base load was about 60 kW, running only 13 hours a day (5 p.m. to 6 a.m.). This is not a general rule [F64].
-- Solar home systems: entry-level units cost from USD 95 each [F60].
+- Solar home systems: entry-level costs start from USD 95 (unit not stated) [F60].
 
 ## Work, parts and skills to keep it running
 - The community should do its own maintenance. Hiring an outside vendor is not financially feasible [F46].
@@ -65,11 +65,11 @@ From a larger AI model's general knowledge, not from a quoted source.
 - At the controller, disconnect panel and battery if it will be unused for a long time [F7].
 - Angle the debris filter so it is mostly self-cleaning. It still needs regular cleaning [F95].
 - Replacement plan (Syahgel model): inverters about every 10 years, batteries every 1 to 5 years, panels assumed to last 25 years [F57].
-- In the Syahgel model, annual microgrid maintenance is assumed at about $4,000, and wind O&M at 0.82 USD/year per kW installed [F58, F44].
+- In the Syahgel study, annual microgrid maintenance is around $4,000 [F58]. A separate wind-turbine study assumed O&M of 0.82 USD/year per kW installed [F44].
 
 ## Jobs better done by hand, animals or direct water and wind power
 - Heat: a single-glazed solar air heater delivered about 20,000 Btu/day averaged over six December days at 96.1 cfm [F13].
-- Its fan cost less than $0.05 per week at 1981 rates [F14]. Set the fan thermostat to 75°F and run the fan only when collector air is warmer than the room [F15].
+- Its fan cost less than $0.05 per week at 1981 rates [F14]. In the CAC-DOE test procedure, the thermostat was set to 75°F and the fan was verified on when panel air was warmer than building air [F15].
 - Caulking the glazing can raise performance at little cost [F16].
 - At 1981 rates ($0.04/kWh) and an estimated collector cost of $86 after the 40% tax credit, one collector pays back in about 2.5 to 3 heating seasons in the TVA region. This excludes maintenance [F24].
 
@@ -86,7 +86,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Test it yourself
 
 **Test 1: Daily load.** Tools: appliance nameplates, a watch, a notebook, a pencil.
-1. Write each appliance and its rated watts from its label [F35].
+1. Write each appliance and its rated power in watts [F35].
 2. Write the hours it will run per day [F35].
 3. For each line, multiply units × watts × hours [F35].
 4. Add the lines. The total is the daily energy to be served [F35].
@@ -99,7 +99,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 4. Record river flow over at least one full year where possible [F87].
 - Read: head is the vertical distance from the upstream water surface to the turbine [F103]. The stride method is a rough field estimate [F97].
 - Read: a site with a small annual range of river flows is more feasible [F104].
-- Read: for output, use the rough 0.50 rule [F85] or the 14.7 kW worked example [F86].
+- Read: for output, the rough 0.50 efficiency rule applies only to small systems of a few kW rating [F85]. The 14.7 kW figure is a worked example at 10 m head and 0.3 m³/s flow [F86].
 
 ## Write down
 - Date and place:

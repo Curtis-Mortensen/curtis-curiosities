@@ -7,15 +7,15 @@
 ## Short answer
 
 - **Oral rehydration salts (ORS)** are glucose and salts dissolved in drinking water. The new formula per litre is 2.6 g sodium chloride, 13.5 g anhydrous glucose, 1.5 g potassium chloride and 2.9 g trisodium citrate dihydrate [F1, F14].
-- **No ORS packets?** Stir one level teaspoon of salt (3 g) and 18 g of common sugar into 1 litre of safe water. It is effective but not generally recommended because the recipe is often forgotten and too little may be given. Measure carefully [F134].
+- **No ORS packets?** Stir one level teaspoon of salt (3 g) and 18 g of common sugar into 1 litre of safe water. It is effective but not generally recommended [F134].
 - **Alcohol hand rub:** a 1000 ml WHO Formulation II batch uses 751.5 ml of 99.8% isopropyl alcohol [F126].
 - **Antiseptic eye drops:** 0.5% povidone iodine is 5.0 ml of 10% solution made up to 100 ml with sterile saline [F87].
-- **Expired medicines** often keep most of their potency. Albuterol kept 98% of its active drug 20–30 years past expiry [F48]. Shelf-life extension needs analytical capacity [F26].
+- **Expired medicines** sometimes keep most of their potency. In bench studies of four drugs (albuterol, aspirin, epinephrine, naloxone) under varying storage, albuterol kept 98% of its active drug 20–30 years past expiry [F48]. Shelf-life extension is only feasible with sufficient pharmaceutical analysis capacity [F26].
 
 ## Dangers
 
-- Avoid sugar-sweetened drinks during diarrhoea, such as fizzy drinks, commercial fruit juice and sweetened tea. They can make the diarrhoea worse and cause too much sodium in the blood [F136].
-- Hand rub catches fire easily: its flash point is about 17–19 °C, below normal room temperature. Allow no flames or smoking where it is made or stored [F904, F905].
+- Avoid sugar-sweetened drinks during diarrhoea: they can cause osmotic diarrhoea and hypernatraemia (too much sodium in the blood) [F136].
+- Hand rub is flammable: flash points of ethanol 80% and isopropyl alcohol 75% are 17.5°C and 19°C. Open flames and smoking must be strictly prohibited where it is made or stored [F904, F905].
 
 - Standard WHO ORS is unsuitable for severely malnourished children, who need less sodium and more potassium [F102].
 - Glucose monohydrate with trisodium citrate can liquefy the mixture in hot, humid conditions with prolonged exposure. Use anhydrous glucose only [F5, F45].
@@ -25,23 +25,23 @@
 
 ## Home sugar-salt drink for diarrhoea: safe recipe and dangers
 
-**The home drink:** 1 litre of safe water, 3 g table salt (one level teaspoon) and 18 g common sugar. Effective, but not generally recommended because recipes get forgotten or too little is given [F134].
+**The home drink:** 1 litre of safe water, 3 g table salt (one level teaspoon) and 18 g common sugar. Effective, but not generally recommended [F134].
 
 **How much to give after each loose stool:**
 
 | Age | Amount | Facts |
 |---|---|---|
-| Under 2 years | 50–100 ml | [F138] |
-| 2 up to 10 years | 100–200 ml | [F139] |
+| Under 2 years | 50–100 ml per loose stool | [F138] |
+| 2 up to 10 years | 100–200 ml per loose stool | [F139] |
 | Everyone | As much as they want until the diarrhoea stops | [F137] |
 
 Keep feeding, and never stop breastfeeding [F143, F144].
 
 **Rice-based ORS (used in clinical studies, needs the ORS salts):**
 
-1. Cook rice powder at 50–80 g per litre of water for at least 10 minutes [F15].
+1. In experimental clinical studies, cook rice powder at 50–80 g per litre for at least 10 minutes [F15].
 2. Add salts at the same concentrations as WHO ORS [F15].
-3. Keep the mixture hermetically packed. Theoretical shelf life is about one year [F16, F17].
+3. Keep the mixture hermetically packed in an appropriate aluminium laminate; polyethylene bags only for immediate use. Theoretical shelf life is estimated at about one year, not a tested value [F16, F17].
 4. If glucose is unavailable, sucrose at 40 g per litre may replace it, in exceptional cases decided by health authorities [F7, F41].
 5. For children with diarrhoea at home, give zinc 10–20 mg every day for 10 to 14 days [F22].
 
@@ -60,9 +60,7 @@ Keep feeding, and never stop breastfeeding [F143, F144].
 1. Use pharmacopoeial-quality reagents, not technical grade [F127].
 2. Top up to the 10-litre mark with sterile distilled or cold boiled water [F902].
 3. Bottle it, then keep the bottles for 72 hours before use [F903].
-2. Soak heat-resistant reusable bottles in boiling water before refilling [F83, F124].
-3. For 0.5% povidone iodine eye drops, mix 5.0 ml of 10% solution and make up to 100 ml with sterile saline [F87].
-4. Povidone iodine does not need sterilisation [F116].
+2. If heat-resistant, thermally disinfect reusable handrub bottles by boiling in water [F83, F124].
 5. Drops stay stable at ambient temperature, even in the tropics [F117]. Still, prepare them fresh each month if kept at ambient temperature [F88]. Refrigerated at 2–8°C, they can be used for 6 months [F89].
 
 - In a 2011 survey of 34 health-care facilities and 5 private companies in 29 countries, local production of one WHO formulation was feasible at every site. 21 sites (54%) replaced a previously used rub [F128, F129]. Barriers include skilled staff, training, and ingredient and dispenser supply [F132].
@@ -73,31 +71,31 @@ No method, concentration or safety steps for this are available.
 
 ## Sterile water and saline: what it takes
 
-1. For sterile 0.9% saline, take it from an intravenous solution pack [F86].
+1. For povidone iodine 0.5% eye drops, use 0.9% sodium chloride solution from an intravenous solution pack [F86].
 2. Turn the water still on at least 2 hours before use [F112]. Distilled water should start to flow after about 10 minutes and must not be so hot that it carries steam [F114].
 3. Use freshly distilled water the same day. Water kept until the next day is for washing and rinsing only [F113].
 4. Before autoclaving, vent air from the open exhaust valve for about 5 minutes [F110]. Then autoclave at 121–124°C and 200 kPa (about 15 psi) for 15 minutes [F84, F109]. Start timing only once pressure is reached and steady, and cool slowly before opening [F85, F111].
 5. Without an autoclave, steam sealed bottles in a 100°C water bath for 30 minutes, adjusting for altitude [F108]. Do not autoclave dexamethasone 0.1% drops. Steam them at 100°C for 30 minutes instead [F122].
-6. For hypoglycaemia when only 50% glucose is available, dilute one part glucose with four parts sterile water [F104].
+6. For hypoglycaemia in severely malnourished children when only 50% glucose is available, dilute one part glucose with four parts sterile water [F104].
 
 ## Which stored drugs last past expiry and which turn dangerous
 
 | Medicine | Retained past expiry | Facts |
 |---|---|---|
-| Albuterol (salbutamol) | 98% of active drug at 20–30 years; almost 100% after more than 20 years | [F48, F52] |
-| Aspirin | Active drug for up to 40 years | [F49] |
-| Epinephrine autoinjectors | At least 36 months | [F50] |
-| Naloxone | At least 19 months; all 10 tested lots extended at least 5 years | [F51, F53] |
+| Albuterol (salbutamol) | 98% of active drug at 20–30 years; almost 100% after more than 20 years, in bench studies with varying storage conditions | [F48, F52] |
+| Aspirin | Could retain active drug for up to 40 years, under study conditions that varied | [F49] |
+| Epinephrine autoinjectors | Could retain epinephrine for at least 36 months, under individual study conditions | [F50] |
+| Naloxone | Retained active drug for at least 19 months, under individual study conditions; FDA extended expiration of all 10 tested lots by 5 years | [F51, F53] |
 
 - Manufacturers generally assign shelf-lives of one to five years [F24]. Expiry dates typically go up to three years, though many medicines may retain over 90% of base potency well beyond that [F55].
 - Expired epinephrine loses potency and becomes discoloured. No harmful degradation products have been found in expired epinephrine solution [F59].
-- Naloxone degradation product nornaloxone appeared after more than 20 years, but not in clinically significant amounts [F60].
+- Naloxone's potentially harmful degradation product nornaloxone was detected after more than 20 years of storage, though not in clinically significant amounts [F60].
 - During EpiPen shortages in Canada, Health Canada advised that for anaphylaxis with only an expired EpiPen, use it immediately and seek emergency medical care [F57].
 
 | Eye drop | Rule |
 |---|---|
-| Gentamicin 0.3% | Below 25°C: use within 3 months. Refrigerated at 2–8°C: 12 months. Discard if discoloured. [F93, F119] |
-| Chloramphenicol 0.5% | Below 25°C, protected from light: 4 months. Once opened: 2 weeks. [F91, F92] |
+| Gentamicin 0.3% | Below 25°C: use within 3 months. Refrigerated at 2–8°C: 12 months. Once opened: 1 month. Discard if discoloured. [F93, F119] |
+| Chloramphenicol 0.5% | Below 25°C, protected from light: 4 months; refrigerator storage preferred. Once opened: 2 weeks. Discard if discoloured. [F91, F92] |
 | Phenylephrine 10% | Discard if red discoloration develops. [F120] |
 | Tetracaine 0.5% | Discard if cloudy. Protect from light. [F121] |
 

@@ -12,8 +12,8 @@
 - In a common DAO application's design, divide work into chunks spread across sub-communities. Check who attends and whether every group is represented in planning, implementing and evaluating a project. [F65, F6]
 
 ## Dangers
-- Expect a split when trust in leadership and participatory processes breaks down. In South Africa's e-waste governance, distrust led manufacturers to form a rival body. [F59]
-- In South Africa's e-waste governance, the split divided resources, confused participants and delayed the governance transition. Resolve disagreements early. [F60]
+- In South Africa's e-waste governance, distrust in leadership and participatory processes led a group of manufacturers to form a rival body. [F59]
+- In South Africa's e-waste governance, the split divided resources, confused participants and delayed the governance transition. [F60]
 - Forking risk rises when sub-communities lack facilitation. [F66]
 - In 2021, all Linux kernel contributors using one university email address (UMN) were banned from submitting patches. A group-wide ban can hit everyone sharing that affiliation. [F61]
 - In a public goods game with fixed groups of five across 134 villages in Honduras, free riders rose from 165 in round 1 to a peak of 230 in round 9, finishing at 224 in round 10. [F49]
@@ -23,9 +23,9 @@
 |---|---|---|
 | Some groups are missing from attendance or planning | Check attendance and representation. When choosing assessors, usually include a mix of members, including some not active in the project who understand its goals. | F6, F5 |
 | Sub-communities are forming with little support | Facilitate the sub-communities. | F66 |
-| Trust in leadership is breaking down | Settle disagreements early and agree graduated sanctions before conflicts. | F59, F60, F72 |
+| Trust in leadership is breaking down | Resolve disagreements and agree a list of graduated sanctions recognised within the community. | F59, F60, F72 |
 | Free riding is rising | Make all interactions with the common incentivized, and monitor production and extraction. | F64, F70, F49 |
-| One person or small group holds most power | Elect monitors from the community to oversee the common and members' activities. In decentralised DAOs with blockchain-enabled forking, the fork threat encourages leaders to distribute and limit power. | F68, F67 |
+| One person or small group holds most power | Elect monitors from the community to oversee the common and members' activities. In decentralised DAOs with blockchain-enabled forking, the fork threat may encourage leaders to distribute and limit power, though whether communities should encourage forking is an open question. | F68, F67 |
 | A maintainer or leader must be replaced (large kernel project) | Select by community selection, favouring people with working experience in that subsystem. Route changes through a chain of trust. | F57, F58 |
 
 ## Group sizes where cooperation, meetings or leadership change
@@ -65,10 +65,10 @@ No fact here gives a group size at which meetings, cooperation or leadership cha
 - Whether members say they are treated fairly, which is a sign of healthy governance. No numeric threshold is given. [F71]
 
 ## Test it yourself
-1. Before a project meeting, write a list of the groups in the community. [F6]
-2. At each meeting, record attendance by group. [F6]
+1. Identify the groups in the community and check whether each is represented in planning, implementing and evaluating. [F6]
+2. At project activity meetings, note who attends. [F6]
 3. Over one review cycle (1-2 weeks, or 3-6 months for longer reviews), compare attendance across groups. Check whether each group appears in planning, implementing and evaluating. [F1, F6]
-4. Ask members whether they are treated fairly. Record yes or no for each group. [F71]
+4. Ensure members are able to assess whether they are treated fairly. [F71]
 
 **Reading the result:** A group with no attendance, or one missing from planning, implementing or evaluation, may be under-represented. [F6] Members' answers on fairness are a sign of healthy governance. [F71] No threshold for acting on these results is given.
 

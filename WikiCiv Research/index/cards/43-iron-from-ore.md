@@ -15,21 +15,21 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Short answer
 - Yes, by the bloomery method: roast the ore, charge charcoal and ore, blow air, and collect a spongy bloom. [F45, F54]
 - Prefer ore above 55-60% iron, because lower-iron ore loses more iron to slag. [F45]
-- Expect a whole smelt of 2-2.5 hours in one replica, but 5-7 hours in another furnace. [F64, F35]
+- Smelting took 2–2.5 hours in the most successful Staraya Ryazan conglomerate replica, and 5–7 hours in an experimental Fajszi-type furnace. [F64, F35]
 
 ## Dangers
 - Burning iron sparks at the tuyere can injure operators and damage the surroundings. Sift out charcoal fines. [F16]
-- Phosphorus makes the bloom brittle when cold or unforgeable. Avoid high-phosphorus ore. [F32]
+- Phosphorus caused embrittlement: some blooms were brittle when cold or breakable during processing. [F32]
 - Sulphur causes brittleness during hot forging, because sulphur-iron eutectics melt at about 988 °C. [F51]
 
 ## The fork
 
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Waste rock with high silica | Reject this ore and choose another | F31 |
+| Waste rock with high silica | Expect bad iron output, since silica binds FeO as fayalite in the slag | F31 |
 | Little waste rock in the ore | Charge sand and wood ash with the ore | F33, F34 |
-| Dense brown goethite, about 58% iron, from old mines | Candidate only; 58% is inside the 55–60% band, so check slag and yield | F10, F45 |
-| Ore tests high in phosphorus | Avoid it | F32 |
+| Dense brown goethite, about 58% iron, from abandoned mines | Candidate from one trial only; 58% is above 55 but below 60% of the preferred range, so check slag and yield | F10, F45 |
+| Ore tests high in phosphorus | Expect the bloom to be brittle when cold | F32 |
 | Charcoal with many fines | Sift out the fines before charging | F15, F16 |
 | Slag level building up in the hearth | Tap no more than 4-5 kg at once, regularly | F20, F36 |
 | Scrap lying on the ground with steel parts | Pass a magnet over it to remove steel first | F69 |
@@ -37,7 +37,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Finding and testing ore
 1. Roast the washed, broken bog ore in a pit 10-20 cm deep over a wood and charcoal fire. [F29]
 2. Stop roasting when the brown ore has turned red, which shows the roast went well. [F30]
-3. Break the roasted ore until the pieces range from 20 mm down to fines. [F11]
+3. Break the roasted ore until the pieces range from 20 mm down to fines, as in the gas-flame roasted Virginia trial. [F11]
 - Goethite ore of about 58% iron was used in one trial. Other ores may differ. [F10]
 
 ## Building the furnace
@@ -66,11 +66,8 @@ Free-standing (Kolesovka type):
 1. Take the hot bloom out after breaking the breast-wall, then compress it with a wooden hammer. [F37]
 2. Reheat the bloom before each compression, because it cools very fast. [F38]
 3. Forge-weld the spongy bloom to get homogeneous, compact iron of better quality. [F39]
-- Expect about 1-2 kg per bloom after processing in built-in furnace trials. [F41]
-- A cleaned bloom from one 1 m shaft smelt was about 250 mm × 120 mm and 14 kg. [F22]
 
 ## Work and wood needed compared with using scrap
-- Forging a whole bloom by hand into a socketed currency bar used 73 kg of charcoal. [F23]
 - A whole bloom worked into small bars would give about 10 bars of 500 g each. This is an estimate, not a measured result. [F24]
 - Scrap route: first pass a magnet over the scrap to remove steel parts. [F69]
 

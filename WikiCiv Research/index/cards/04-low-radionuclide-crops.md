@@ -9,28 +9,27 @@
 - **Caesium-137/134:** Cereals had the lowest transfer factor on sandy (0.016) and clay (0.011) soil under standard conditions; on loamy soil they were 0.014, below tubers' 0.021. [F7, F8, F9]
 - **Caesium, tubers:** Tubers were second-lowest on sandy (0.028) and clay (0.014) soil. On loamy soil they were 0.021, above cereals' 0.014. [F7, F8, F9]
 - **Strontium-89/90:** On loamy soil, cereals (0.19) and tubers (0.13) were far below green vegetables (2.2). On clay soil, green vegetables were 1.1 and grass 1.2. [F9, F10]
-- **Strontium, legumes:** Legumes take up more strontium than fruit or cereal crops. Trifolium-family plants and Brassicas show the highest Sr-90 transfers. [F11, F33]
+- **Strontium, legumes:** Other things being equal, legumes take up more strontium-89/90 than fruit or cereal crops, and uptake depends on species and variety. The highest Sr-90 transfers are typical for leguminous perennial grasses (Trifolium family) and Brassica plants. [F11, F33]
 - **Conflicting result:** In a Syrian field study, potato tubers had the highest Cs-137 transfer (0.027 aridisol, 0.011 inceptisol) and cereal grain the lowest (0.002 and 0.0012). Those soils and field conditions differ from the sandy, loamy and clay soil tables above. [F48, F49]
 
 ## Dangers
 
 - Lichens and mosses accumulate and retain relatively high levels of fallout radionuclides. Caesium accumulates in some fungi, including edible species, but not all. [F15]
-- Leafy vegetables and grassland herbs on peat and organic soils have a geometric mean soil-to-plant ratio of about 3.0 kg/kg. [F79] These are rough ranges, not fixed values. [F81]
-- Crops on coral sand and atoll soils show ratios well above 1 kg/kg, up to above 50. [F80]
+- Leafy vegetables and grassland herbs on peat and organic soils have a geometric mean soil-to-plant ratio of about 3.0. [F79] These are rough ranges, not fixed values. [F81]
 - Maize caesium transfer increases significantly under hot, arid conditions. [F66]
-- In garden soil conditioned with wood ash, strontium-90 is the critical case because transfer from soil to vegetation is relatively high. [F47]
+- In garden soil conditioned with wood ash, strontium-90 is the critical scenario for the most exposed population group under default dose-conversion parameters, because transfer from soil to vegetation is relatively high. [F47]
 - Do not start any remedial measure without guidance from the appropriate radiological protection or public health authority. [F27]
 
 ## What to do
 
 1. After a fallout episode, choose cereals first for caesium, since they had the lowest standard transfer factor on sandy and clay soil and were below tubers on loamy soil. [F7, F8, F9, F17]
-2. For strontium, prefer cereals or tubers over green vegetables and grass. Legumes took up more strontium than fruit or cereal crops, though this depends on species and variety. [F9, F10, F11]
+2. For strontium, on loamy and clay soil prefer cereals or tubers over green vegetables and grass; on sandy soil the standard values for these crops were similar (0.055–0.092). Other things being equal, legumes took up more strontium than fruit or cereal crops, depending on species and variety. [F9, F10, F11]
 3. Use potassium fertilizer to lower caesium uptake. Potassium at 100–250 kg/ha usually cut soil-to-grass transfer by 20–50%. [F21, F59]
 4. Use liming or raise soil pH to reduce strontium uptake. Phosphates also reduce strontium availability. [F20, F42]
-5. Check soil exchangeable potassium. In Fukushima wheat, grain contamination was below detection when soil exchangeable K was above about 25 mg K2O per 100 g soil. [F83] In Japanese field trials, the recommended level for suppressing caesium was above 208 mg/kg. [F87]
+5. Check soil exchangeable potassium. In Fukushima wheat, grain contamination was below detection when soil exchangeable K was above about 25 mg K2O per 100 g soil. [F83] Japanese guidance (MAFF, NARO and NIAES 2015) recommends exchangeable K above 208 mg/kg for suppressing caesium absorption. [F87]
 6. If contamination is only at the surface, use minimum tillage and plant a deep-rooted crop. Compared with shallow-rooted crops, this should reduce uptake. [F18]
-7. Early work found ploughing a surface deposit to 28 cm cut soil-to-plant transfer by only about 25%. [F19] Ploughing up contaminated grassland cut transfer factors by 10 or more. [F60]
-8. For a soil safety check, grow a fast-growing plant under temporary glass or plastic cover as a radiobio-assay. Pick a test species with a high transfer factor for the residual radionuclides. [F25, F26]
+7. Early work found ploughing a surface deposit to 28 cm cut soil-to-plant transfer by only about 25%; the source says effects of ploughing on soil-plant transfer are not large. [F19] In Chernobyl-area grassland trials in Russia and Sweden, ploughing up contaminated grassland reduced transfer factors by a value of 10 or more. [F60]
+8. For a soil safety check before re-sowing, grow a fast-growing plant under temporary glass or plastic cover, using undisturbed soil, as a radiobio-assay. Pick a test species with a high transfer factor for the residual radionuclides. [F25, F26]
 9. Process food where possible. Milling cereal grain to flour cut radionuclide concentration 2- to 10-fold. [F40] Polishing rice removed 90% of caesium and 80% of strontium. [F39] Sugar from sugar beet is expected to have 100- to 1000-fold less caesium than the raw beet. [F41]
 10. For fodder, cereal-based grass mixtures accumulated 1.5- to 3.0-fold less than legume grasses. [F37] Cereal grasses accumulated about 2- to 3-fold less than legume grasses. [F36]
 
@@ -70,8 +69,8 @@ SPADE model, 30 MBq/m² spike, Cs-137 (fresh weight):
 
 | Crop | Harvested after (days) | Year 1 | Year 2 | Year 3 | Facts |
 |---|---|---|---|---|---|
-| Cereals (MBq/kg) | 120 | 4.8 | 0.4 | 0.2 | [F22] |
-| Leafy green vegetables (MBq/kg) | 200 | 2.6 | 0.006 | 0.008 | [F23] |
+| Cereals (MBq/kg; harvested after 120 days; spike deposit 30 MBq/m²) | 4.8 | 0.4 | 0.2 | [F22] |
+| Leafy green vegetables (MBq/kg; harvested after 200 days; spike deposit 30 MBq/m²) | 2.6 | 0.006 | 0.008 | [F23] |
 
 In this model, cereals were higher than leafy greens in year 1 (4.8 vs 2.6 MBq/kg fresh weight), though harvest timing differs (120 vs 200 days). [F22, F23]
 

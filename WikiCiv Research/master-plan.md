@@ -17,3 +17,11 @@ Only add to this file. Never rewrite what is already here.
 
 - 2026-12-25: Curtis approved up to 1.5M more Haiku tokens to write the remaining 23 cards, a few at a time.
 - Outcome: all 25 life cards are written. The danger check has still not been run on cards 01 to 47.
+
+## 2026-12-25: world farming run
+
+- Approved by Curtis: up to 30M more Haiku tokens. No Sonnet. The larger model chooses books and reads for dangers.
+- Organised by climate, not by country: 20 crops in 200 countries would cost nearly a billion tokens.
+- Free first: UN harvest figures and crop temperature and rain limits, joined by script into tables by country.
+- About 50 crop cards by climate (12M), Chinese sources with a 0.5M trial first (up to 5M), danger check on cards 01 to 47 (2M), thin topics such as trades, livestock and organising people (8M), reserve (3M).
+- Farm cards get the strict check too where a mistake can kill: poisons, treated seed, mould, poisonous crops, gas, large animals.

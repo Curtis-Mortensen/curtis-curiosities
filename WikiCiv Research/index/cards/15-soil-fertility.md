@@ -9,15 +9,15 @@
 - Grow legumes and leave their residue. Two tons of well-cured clover hay cut in June leave 45 to 50 pounds of nitrogen in the soil, out of about 80 pounds removed [F1]. Roots and stubble hold 35 to 40% of a clover crop's nitrogen [F2].
 - Inoculate a new legume field with soil from a field where that legume grew well: broadcast 200 pounds per acre, or 500 pounds if the soil is near and cheap [F3, F4].
 - Save manure. Average farm manure holds about 16 pounds of nitrogen per ton [F19]. A covered shed loses about 10% of the manure under the best conditions [F8].
-- Rotate crops. Rothamsted's four-year rotation of turnips, barley, clover or beans, and wheat has been used since 1848 [F21]. Wheat averaged 35.9 bushels per acre with all five essential elements supplied, versus 13.6 bushels on unfertilized land [F20].
+- Rotate crops. Rothamsted's four-year rotation of turnips, barley, clover or beans, and wheat has been used since 1848 [F21]. Separately, Rothamsted wheat averaged 35.9 bushels per acre over 1852–1881 with all five elements supplied, versus 13.6 bushels on unfertilized land [F20].
 - For phosphorus, use finely ground raw rock phosphate. The author applies about one ton per acre every six years [F24, F26].
 
 ## Dangers
 
 - Drying harms inoculation soil. Spread it when the sun is not hot and harrow it in at once [F5].
-- Stored manure without water turns to hot fermentation, which replaces the harmless kind. Add water from time to time [F9].
+- Manure kept under a roof without water added from time to time turns to hot fermentation, which replaces the harmless kind. Add water from time to time [F9].
 - Large amounts of fertilizer nitrogen reduce nitrogen fixation by legumes [F48].
-- Urine stored at 4 °C for at least one month may still contain viruses and protozoa, so use it only on food and fodder crops that will be processed [F87].
+- For larger systems, urine stored at 4 °C for at least one month may still contain viruses and protozoa, so use it only on food and fodder crops that will be processed [F87].
 - Most health risks from urine come from faecal cross-contamination. Keep faeces out [F91].
 - Wear personal protective equipment when applying urine to fields [F92].
 - Wash food with clean water before eating it, especially crops grown with excreta or wastewater [F94].
@@ -30,7 +30,7 @@
 | Clover roots and stubble | 35–40% of crop nitrogen | F2 |
 | Common legume hay | about 40 lb N per ton | F15 |
 | Legumes on soils of normal productive capacity | about 2/3 from air, 1/3 from soil | F14 |
-| Clover in a rotation, 4-1/2 tons | about 180 lb N from air | F16 |
+| Example four-year grain rotation (author's illustrative farm), 4-1/2 tons clover | about 180 lb N from air | F16 |
 | Dry beans | up to about 50% of own N need from fixation | F72 |
 | Peas and lentils | up to 80% | F72 |
 | Fababeans | up to 90% | F72 |
@@ -72,7 +72,7 @@ Manure steps:
 2. Add 4 lb muriate of potash to that mixture. Apply 500 to 1000 lb per acre [F11].
 3. Under good conditions, about three-fourths of the nitrogen in livestock feed may return to the land in excrement, if it is saved without loss [F18].
 
-Compost: in experiments, 10 tonnes of compost material increased rice yield by 470 kg/ha [F40].
+Azolla-derived compost material: in experiments, 10 tonnes generally increased rice yield by 470 kg/ha [F40].
 
 Urine steps:
 
@@ -80,7 +80,7 @@ Urine steps:
 2. Store urine in a sealed tank or container [F90].
 3. For food crops eaten raw, apply urine at least one month before harvest. Dig it in if the edible parts grow above the soil [F88].
 4. Leave one month between applying any treated excreta and harvest [F89].
-5. Use urine that has been stored at 4 °C for at least one month only on food and fodder crops that will be processed [F87].
+5. For larger systems, urine mixture stored at 4 °C for at least one month may still carry viruses and protozoa; use it only on food and fodder crops that will be processed [F87].
 
 For storage planning, a diluted urine mixture is assumed to have a pH of at least 8.8 and a nitrogen concentration of at least 1 g/l [F93].
 
@@ -105,19 +105,19 @@ Azolla in flooded rice:
 
 1. Spread fresh azolla on standing water 5–10 cm deep at 1,000 kg fresh weight per hectare [F41].
 2. When it covers the field, in 10–20 days, incorporate it with a rotary hoe or similar implement. Then transplant rice seedlings [F42].
-3. Set aside 5–10% of the land for azolla. It can fertilize the whole area in 2–3 months [F43].
+3. Where water is insufficient to irrigate a large area, set aside 5–10% of the land for azolla. It can produce enough organic matter to fertilize the whole area in 2–3 months [F43].
 
 Azolla at 40 kg N/ha gave about the same rice response as 50 kg N/ha as ammonium sulphate [F38]. Azolla is 0.2–0.3% nitrogen fresh weight [F39].
 
 Other systems:
 - Peas in a rice fallow: sow in the third week of November, after paddy harvest in the second week of November. Depends on soil type and depth [F84].
-- Delay a legume intercrop's sowing or regrowth 3 to 6 weeks after the cereal. Its effect on that cereal's yield stays very small [F67].
-- Leucaena or Gliricidia in rows 5 m apart, with crops between the rows, in alley farming [F69].
+- In a subhumid zone (about 900–1200 mm rainfall), if a legume intercrop's sowing or regrowth is delayed 3 to 6 weeks after the cereal, the legume has very little effect on that cereal's yield [F67].
+- Leucaena and Gliricidia in rows 5 m apart, with crops between the rows, in the IITA/ILCA alley farming system in the humid zone [F69].
 - Green manure residual nitrogen in the tropics usually lasts about one year [F35].
 
 ## Phosphorus and potassium from bones, ash and rock
 
-- Raw bone: about 4% nitrogen and 20–25% phosphoric acid [F99]. Steamed bone: as little as 1% nitrogen, up to 30% phosphoric acid [F101].
+- Good-quality raw bone may contain about 4% nitrogen and 20–25% phosphoric acid [F99]. Steamed bone: as little as 1% nitrogen, up to 30% phosphoric acid [F101].
 - Clean, dry, unleached hardwood ash: about 4% potash [F96]. With no lab analysis, estimate its lime value on no more than 30–40% carbonate of lime [F97].
 
 - Natural rock phosphate typically contains 12–15% phosphorus, or 27–34% phosphoric acid. Have its content guaranteed [F25].

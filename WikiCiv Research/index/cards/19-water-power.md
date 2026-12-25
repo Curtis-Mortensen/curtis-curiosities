@@ -8,7 +8,6 @@
 
 - Size from two numbers: usable flow in cubic feet per minute (cfm) and net head in feet. Theoretical kW = cfm × head ÷ 709. Example: 5 cfm at 100 ft gives about 0.7 kW [F36, F37].
 - Rule of thumb: one cubic foot per second falling 10 feet is about one theoretical horsepower [F1].
-- Derate the result. Multiply by each machine's efficiency from wheel to output, and for small water wheels subtract about 25% for friction [F41, F22].
 - Choose by head: overshot for 10 to 30 ft [F42], crossflow for low heads [F44], Pelton for high head and low flow [F45]. Do not use a reaction turbine above 100 ft under ordinary circumstances, as its speed becomes excessive [F24].
 - Confirm flow in the driest season. Large New York streams give 0.05 to 0.25 cfs per square mile in dry periods, and small streams can dry up [F5, F6].
 
@@ -20,7 +19,7 @@
 
 1. Measure width and average depth. Area = width × depth, for example 8 ft × 1.2 ft = 9.6 sq ft [F29].
 2. On a straight, unobstructed stretch, mark two points at least 30 ft apart. On a windless day, time a float between them and average several runs [F30].
-3. Convert float speed to mean velocity. Use 0.80 for a straight channel 100 to 200 ft long with near-constant depth and width [F19]. Otherwise use 0.6 for a rocky hill stream up to 0.85 for a very smooth bed and sides [F31].
+3. Convert surface speed to mean velocity. For chip timing on a straight channel 100 or 200 ft long with near-constant depth and width, multiply by 0.80 [F19]. For float timing, multiply the float velocity by a factor from 0.6 (rocky hill stream) to 0.85 (very smooth bed and sides) [F31].
 4. Usable flow = area × mean velocity × usable fraction [F32].
 5. For a weir, measure depth a short distance back of the opening, where water is nearly level and slow, not at the opening [F16].
 
@@ -49,7 +48,6 @@
 | Overshot | 60 to 75% | [F38] |
 | Reaction turbine | about 80% | [F38] |
 | Impulse | 80 to 85% | [F38] |
-| Crossflow | 60 to 80% | [F38] |
 | Pelton | about 80% common | [F45] |
 
 - A Oriskany creek estimate gave about 80% for a waterwheel, which is above the overshot range above [F2, F38].

@@ -12,11 +12,11 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Short answer
 
-- Bite and hand-heat checks are rough field checks, not moisture measurements. For soybean seed for bulk storage, dry below 13%. [F22, F23, F42]
+- Bite and hand-heat checks are rough field checks, not moisture measurements. Soybean seed harvested above 14% moisture must be dried to below 13% to maintain viability in bulk storage. [F22, F23, F42]
 - In one Central France study, well-trained professional surveyors matched lab-based soil texture classes 73% of the time. [F75]
 - The H2S test agreed with coliform counts in 90% of 686 Indian samples and 85–88% of 705 Thai samples. [F8, F10]
 - At 24 hours the H2S test caught 47% of E. coli-positive water samples; at 48 hours it caught 83%, but specificity fell from 85% to 49%. [F65, F66]
-- Read stored water within 8 hours of collection. [F60]
+- The Bangladesh study analyzed stored-water H2S samples within 8 hours of collection. [F60]
 
 ## Dangers
 
@@ -30,11 +30,11 @@ From a larger AI model's general knowledge, not from a quoted source.
 |---|---|---|
 | H2S vial turns black at 24 h | Treat the water with caution and do not rely on one test; repeat the test | F13, F73 |
 | H2S vial stays clear at 24 h | Do not call it safe; read again at 48 h | F63, F65 |
-| H2S vial turns black only at 48 h | Count it as uncertain; a 48-hour positive flags more clean water | F64, F66 |
+| H2S vial turns black only at 48 h | Note that specificity fell to 49% at 48 h, so such a positive flags more clean water as contaminated | F64, F66 |
 | Stored water is read more than 8 h after collection | Read within 8 h of collection, as the study did; the source does not say what a later reading means | F60 |
 | Grain feels warm or gives off heat | Dry it immediately | F23, F24 |
-| Bitten grain crushes instead of cracking | Dry further before storage; soybean seed for bulk storage should be below 13% | F22, F42 |
-| Germination is below 70% | Flag the lot as poor, possibly from weathering or handling; below 80%, fungicide seed dressing helps if seed vigor is low or medium | F50, F51 |
+| Bitten grain crushes instead of cracking | Dry further before storage; soybean seed harvested above 14% moisture must be dried below 13% for bulk storage | F22, F42 |
+| Germination is below 70% | Possible causes include weathering, untimely harvest or improper handling [F50]; seed dressing with fungicides improves germination or emergence when seed vigor is low or medium, or germination is below 80% [F51] | F50, F51 |
 
 ## Is this seed or grain dry enough: salt jar, bite, humidity card
 
@@ -50,7 +50,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Soil acidity with strips, cabbage or kits, compared with a meter
 
-- The lab reference uses a glass electrode with a water-to-soil ratio of 5:1 by volume to weight. [F113]
+- One saline-alkali soil study measured pH with a glass electrode at a water-to-soil ratio of 5:1 (v/w). [F113]
 
 ## Is this water safe: hydrogen sulfide and other simple tests
 
@@ -63,8 +63,8 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 - A soybean lab test reported the average of two tests of 100 seeds each. [F39]
 - A mungbean paper-towel test used ten seeds per genotype per towel. Each mean rested on four replicates of ten seeds, repeated in five runs. [F85, F93]
-- Count a seed as germinated when its radicle is at least 3 mm long. Do not count seedlings that cannot keep developing. [F86, F41]
-- Count emergence daily for up to 21 days. [F95]
+- In a mungbean study, a seed was counted as germinated when its radicle grew at least 3 mm [F86]. In a soybean study, seedlings incapable of continued development were not counted as germinated [F41].
+- In soil-pot experiments in growth cabinets, seedling emergence was counted daily for up to 21 days after sowing. [F95]
 - Speed matters: about 94% germinated by 21 days at 20 °C, versus about 61% at 14 °C. [F91]
 
 ## Test it yourself

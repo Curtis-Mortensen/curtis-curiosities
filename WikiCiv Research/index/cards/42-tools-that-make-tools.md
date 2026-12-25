@@ -31,10 +31,10 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Tailstock spindle alignment to bed is outside 0 to 0.0005 inch, spindle fully extended, on a 12-18 in tool room or 20-36 in engine lathe | Keep correcting until it falls within 0 to 0.0005 inch | [F34] |
 | Lathe bed is unmachined | Do not buy or build on that bed | [F37] |
 | Surface plate has fewer than 30 bearing spots per square inch | Pin-point hand scrape until 30 to 35 spots per square inch | [F27] |
-| Marking colour on the plate is not uniform over the whole surface | Do not use it as the flatness standard yet; keep scraping high spots | [F28, F47] |
-| Oilstone is hollowed across its width or out of flat | Mix water with sharp sand until it runs thin, then rub the stone on a flat board covered with it | [F58, F59] |
-| You need a feed the lever alone cannot give (outside 30 to 100 cuts per inch) | Change gears; a geared lathe with a feed device gives 36 feeds with two gear changes | [F52, F53] |
-| Dark red steel wire dipped in the melt does not make the aluminium stick | Pouring temperature has been reached; pour | [F101] |
+| Marking colour on the plate is not uniform over the whole surface | Do not use it as the flatness standard yet; flatness requires uniform coloration over the entire surface | [F28, F47] |
+| Washita-type oilstone is hollowed across its width or out of flat | Mix water with sharp sand until it is thin enough to run; rub the stone on a flat board covered with it, frequently changing its direction | [F58, F59] |
+| You need a feed the lever alone cannot give (outside 30 to 100 cuts per inch) | Change gears; on the lathe described, the feed device with two gear changes gives 36 distinct feeds, from 7½ to 400 cuts per inch | [F52, F53] |
+| Dark red steel wire dipped in the melt does not make the aluminium stick | Pouring temperature is likely reached, but this is only an estimate: the test does not show whether the metal is too hot, and composition varies with scrap | [F101] |
 
 ## Hand tools to make or save first
 1. Keep hand tools sharp, clean and in good working condition [F1].
@@ -44,14 +44,14 @@ From a larger AI model's general knowledge, not from a quoted source.
 5. Draw every chisel and punch down square before forging [F79]. Never make a cold chisel's end as wide as the bar it is made from [F80].
 6. Heat tool steel by putting it in the fire, covering it, rolling it over repeatedly, and heating slowly to the proper heat [F81].
 7. Before dipping cold chisels, punches, small dies and small taps to harden, heat them to chart colour No. 3. Judge colour in a dark room away from sunlight [F86].
-8. To temper a chisel, dip the end about half an inch into water and hold it still [F42].
+8. To temper a chisel, dip the end about half an inch into water and hold it still; then dip another half an inch, quickly withdraw it and lower it down to a blue [F42].
 9. Make a groove cutter by riveting three 12-inch power hacksaw blades into a triangle [F26].
 10. Make outside calipers for diameters up to 7 inches with a ½-inch rivet [F43]. Taper the points to a wedge, with the taper on the outside edge [F45].
 11. Clean a file often with a stiff brush or file card, brushing in the direction of each cut [F19]. Rub chalk into a file before filing steel [F20].
-12. Try squares: 2 to 12 inches blade length in one handbook [F9]; 4 to 12 inches in an old bench-tool book [F55]. Thickness gauges have 2 to 26 blades graduated in thousandths of an inch [F10].
+12. Try squares: 2 to 12 inches blade length in one handbook [F9]; 4 to 12 inches in an old bench-tool book [F55]. Thickness gauges usually have 2 to 26 blades graduated in thousandths of an inch [F10].
 
 ## Making things flat, square and straight without machines
-1. Keep an oilstone straight along its length and never hollowed across its width. True it when it goes out of shape [F59].
+1. Keep a Washita-type bench oilstone straight along its length and never hollowed across its width. True it when it goes out of shape [F59].
 2. Hold sandpaper on a flat block for flat surfaces and a curved block for curves, so sharp corners are not rounded [F62].
 3. Scrape a cast iron surface plate by pin-point hand scraping to 30 to 35 bearing spots per square inch [F27].
 4. Smear a thin film of Prussian blue or other colour pigment on the plate. Rub the surface to be tested over it; the pigment sticks to the high spots [F13].
@@ -62,7 +62,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## A small furnace and castings
 1. Example Yaoundé-type furnace: diameter 500 (unit not stated), depth 700 mm, cheese height 180 mm, for a 60 kg melting pot [F97].
-2. Leave a gap between the melting pot and the furnace wall of at least twice the size of the largest charcoal pieces, so the charcoal can descend [F98].
+2. Leave a gap between the melting pot and the furnace wall of at least twice the size of the largest charcoal pieces and at least 10 mm, so the charcoal can descend [F98].
 3. Dry a clay-coated melting pot very carefully for 2 to 3 days before first use [F100].
 4. Keep the charcoal levelled and coming over the top of the crucible, so heating is uniform and the pot does not crack horizontally [F102].
 5. Load aluminium scrap often, heaviest pieces first, then profiles, and finally electric cables [F103].
@@ -87,7 +87,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Round-nosed tools for hard steel and cast iron: clearance 6°, back slope 8°, side slope 14° [F76].
 - Lathe diamond point tools: about 7° clearance, sometimes up to 10° [F70].
 - Dress a cutting tool by laying it on its side and flattening the nose with a sledge on an anvil [F72].
-- Forming tool: front face at 15°, cutting face central with the work, so turned diameters match the sketch [F73].
+- Forming tool example (Fig. 59): with the front face at 15° and the cutting face central with the work, and the steps planed to 0.4830 and 0.2415, turned diameters match the sketch [F73].
 - Abrasive canvas on aluminium pots at about 300 to 400 rpm [F105].
 - Groove cutter for grooves next to corners or in dovetails [F26].
 
@@ -98,9 +98,9 @@ Test the surface plate first, because every flat, square or straight part you ma
 2. Rub the surface to be tested over the film. The pigment sticks to the high spots [F13].
 3. Read the marking. Colour should be uniform over the whole plate; patchy colour means the plate is not yet judged flat [F28].
 4. Pencil one-inch squares along the edges, in the middle and at scattered places. Count the bearing spots inside each square [F29].
-5. Target is 30 to 35 bearing spots per square inch. If below, pin-point hand scrape, then rub the plate over the work to mark high spots again [F27, F47].
+5. Target is 30 to 35 bearing spots per square inch. If below, pin-point hand scrape, then rub the master plate over the work to mark it again [F27, F47].
 
-Reading: uniform marking and 30 to 35 spots per square inch means the plate meets the standard these facts describe [F27, F28].
+Reading: uniform coloration over the entire surface is the page's flatness test, and 30 to 35 bearing spots per square inch is the scraping target [F27, F28].
 
 ## Write down
 - Date and place:

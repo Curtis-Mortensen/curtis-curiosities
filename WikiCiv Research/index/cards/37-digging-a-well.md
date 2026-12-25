@@ -44,11 +44,11 @@ From a larger AI model's general knowledge, not from a quoted source.
 2. Dig the first stage to about 5 m, where the walls are still strong, before lowering caissons. [F62]
 3. Level the first caisson thoroughly before stacking another on it. [F63]
 4. Dig below the bottom caisson slowly and evenly, starting at the center and working outward. [F64]
-5. In sink-and-line lining, leave a 7 to 10 cm gap between shutters and borehole wall for the concrete. [F65]
+5. In sink-and-line lining, leave a gap equal to the desired wall thickness between shutters and borehole wall for the concrete; 7 to 10 cm is an appropriate wall thickness. [F65]
 - Set a curb every 10 m. Cut each curb 40 cm into the wall, with its top 40 cm higher than its bottom, and fill it with concrete. [F4, F5]
 
 ## Sealing the top and disinfecting
-- Build a reinforced concrete apron 1 to 2 m wide, sloped away from the well. With no apron, raise dirt so spilled water runs away. [F2, F3]
+- Build a reinforced concrete apron 1 to 2 m wide, sloped away from the well. If building an apron is not feasible, raise dirt so spilled water runs away from the well. [F2, F3]
 - Channel spilled water to one area away from the well. [F16]
 - Fence the source, divert runoff, and restrict animal access. [F17, F18, F19]
 1. Fix any fecal contamination or surface-water entry first. [F20]
@@ -58,18 +58,18 @@ From a larger AI model's general knowledge, not from a quoted source.
 6. Rinse the casing for 5 to 10 minutes. [F26]
 7. If the well feeds indoor plumbing, run the faucets until the chlorine odor is strong, then leave the solution 12 to 24 hours. [F27]
 8. After 12 hours, discharge onto a non-vegetated area such as a driveway until the odor fades. Do not discharge into streams or ponds. [F28, F29]
-9. Wait 7 to 10 days before testing the water. [F31]
+9. Wait at least 7 to 10 days after disinfection before testing the water; keep using bottled or boiled water until lab results confirm it is safe. [F31]
 - With bleaching powder (about 33 to 34% available chlorine), mix 30 to 40 g per liter for a 1% stock solution. Trained personnel should prepare it and use it as soon as possible. [F30]
 
 ## Lifting water: rope, bucket, rope pump, hand pump
 - Open wells can work with rope and bucket to 100 m, though they rarely exceed 45 m. A bucket-and-pulley needs a removable wellhead that seals and closes securely. [F88, F73]
-- A suction pump with its cylinder near the surface lifts water from a maximum of about 7 m. [F91]
+- A suction pump with its cylinder near the surface lifts water from a maximum depth of about 7 m. If the water table falls below 7 m, the pump will not work. [F91]
 - If groundwater is reachable only through a bore, use a groundwater pump instead of an open well. [F90]
-- Rope pump (hose and PVC): use only in wells shallower than 100 ft. Deeper wells need a standard lever hand pump. It needs a deep water level for pumping room. [F76, F77]
-  1. Glue the cap onto the 2-inch PVC pipe, and tape or compound all connections. [F79, F80]
+- Hose-and-PVC hand pump: use only in wells shallower than 100 ft; for deeper wells use a standard lever hand pump. It is limited to regions with wells that have deep water levels, to allow for the pumping action. [F76, F77]
+1. Glue the 2-inch PVC schedule 40 pipe cap onto the end of the pipe and let dry. Use pipe tape or compound to provide a tight seal. [F79, F80]
   2. Drill twelve 1/2-inch holes spaced 1 inch apart at the arrow marks. [F81]
   3. Bolt the pipe to the casing with 1/2-inch carriage bolts. Feed the garden hose down with the 3/4-inch foot valve first. [F82, F83]
-  4. Hang the hose from the eye-hook on nylon rope, cut so the foot valve sits just above the well cap. [F84, F85]
+4. Hang the hose from the open eye-hook on nylon rope, and adjust the hose length so the foot valve sits just above the well cap. [F84, F85]
   5. Pump with short, quick up-and-down movements. [F86]
 - Rope pumps are about five times cheaper than piston lift pumps for wells down to 35 m. [F43]
 - The largest common hand pump cylinder fits a 14 cm hole. Hand pumps may be difficult on open wells deeper than 30 m. [F12]
@@ -88,7 +88,7 @@ Tools: a way to lower the water quickly, a clock, and a way to read the water le
 4. Keep measuring until the level has recovered at least 90% of the original. [F35]
 5. Yield (L/s) = litres per metre of well bore × water-level rise during recovery ÷ recovery time. [F38]
 
-Compare your result with the 0.308 to 0.38 L/s and 43 to 83 minute figures above. [F39, F41]
+Compare your result with the figures above, which come from seven hand-dug wells in Upper Gana and Jawe micro watersheds (late June 2014); recovery time depends on each well's dimensions. [F39, F41]
 
 ## Write down
 - Date and place:

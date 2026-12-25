@@ -12,7 +12,7 @@
 
 ## Dangers
 - Low water overheats plates and tubes, and furnace crowns can fail to bear working pressure. [F31, F37, F45]
-- Opening the safety valve while water is low and the crown sheet is hot can make superheated water burst into steam and explode. [F101]
+- When water is low in an overheated boiler, do not open the safety valve; it may relieve pressure on superheated water and cause it to burst into steam and explode. [F101]
 - Cold water on hot plates fractures them, and cold water into a hot boiler is the main cause of vacuum. [F97, F54]
 - Never remove a manhole cover while the boiler still has pressure. One case had 15 pounds still inside. [F62]
 - Do not enter a boiler that has been idle for weeks or months until you have removed the manhole and handhole plates and thrown water into it to ventilate it. [F32]
@@ -61,17 +61,17 @@
 
 ## Pressure testing with cold water before use
 1. Examine the pressure parts and setting carefully before first firing. [F9]
-2. Fill the boiler quite full, then heat the water or force in more with a powerful pump. [F86]
+2. For a hydrostatic test, fill the boiler quite full, then heat the water or force in more with a powerful pump. [F86]
 3. Use warm water for the hydrostatic test, and check with a hammer. [F96]
 
 | Test rule | Pressure | Facts |
 |---|---|---|
 | New boiler acceptance | Water test at 200 psi | [F21] |
-| Cylindrical shells | 150 psi for every 100 psi of allowed working pressure | [F68] |
+| Cylindrical shells (under the U.S. table and rule) | 150 psi hydrostatic test for every 100 psi of allowed working pressure | [F68] |
 | Steam during inspection | No higher than two-thirds of hydrostatic test pressure | [F22, F70] |
 
 - Test a new boiler with the hot-water expansion test, not under steam pressure. [F23, F69]
-- Blow water out with steam only at or below 10 pounds of steam pressure. [F24, F77]
+- It is best that steam pressure not exceed 10 pounds when steam is used to blow water out before inspection. [F24, F77]
 
 ## Feed water, scale and corrosion
 | Scale thickness | Effect | Facts |
@@ -82,14 +82,14 @@
 
 | Plate thickness after corrosion | Status | Facts |
 |---|---|---|
-| 1/8 inch | Can blow out | [F33] |
-| 1/16 inch or less | Quite unfit for ordinary working pressure | [F34] |
+| 1/8 inch | Can blow out, but only where corrosion is local and surrounded by sound plates (one Sheffield 1865 case) | [F33] |
+| 1/16 inch (in some places much less) | In one Nuneaton case, along the rupture line, the boiler was quite unfit for ordinary working pressure | [F34] |
 
 - Keep scale and mud off the heating surfaces. They stop water reaching the plate and cause seams to leak and the crown sheet to bulge. [F76]
 - Bolts used to repair seams instead of rivets leak, and the leakage corrodes the plate. [F35]
 - Blow sediment from the mud drum through the bottom blow-off at least once a day. [F4]
 - Blow off mud only when pressure is not over 15 or 20 pounds. [F98]
-- Let the water run out for less than a minute, until it drops out of sight in the gauges (about 2.5 inches). [F99]
+- When the pressure has run down, let the water blow out for less than a minute, until it drops out of sight in the gauges (about 2.5 inches). [F99]
 - While running, never blow off more than one gauge of water at a time, and never leave the blow-off valve. [F100]
 - After blowing out, shut the blow-off cock before refilling so water cannot siphon back out. [F58]
 - Fill the boiler to about four inches over the crown of the fire-tube before lighting the fire. [F55]
@@ -105,7 +105,7 @@
 - In a boiler with two internal furnaces, when the water was 8 or 9 inches low, the furnace crowns overheated and could not bear working pressure. [F37]
 - Two-tube Cornish boilers with unstrengthened furnace tubes can collapse from end to end under pressure. [F36]
 - Defective steam gauges or stuck safety valves allow excessive pressure. [F78]
-- A boiler built for 20 lbs was later worked at 45 lbs. Do not raise a boiler above its original rating. [F44]
+- A Hull breeches-tube boiler originally made for 20 lbs was later worked at 45 lbs; the page says it was not adapted for that pressure, and its main tube collapsed, weakened by scale and lacking stays. [F44]
 - A single weak boiler can burst, and its flying fragments can explode neighbouring boilers. [F87]
 - Water poured on a red-hot plate stays off the surface above 340° and touches it again when the temperature falls to about 288°. [F79]
 

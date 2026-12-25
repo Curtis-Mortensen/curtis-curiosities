@@ -10,11 +10,11 @@
 - **Reading pH:** Below 7 is acidic and above 7 is alkaline [F1]. Most crops grow well at pH 5.5–6.5 [F18].
 - **Salt, with an EC meter:** Mix soil and water at a 1:1 mass-to-volume ratio, for example 50 g soil with 50 mL water. Let it settle for about 20 minutes, then read the EC of the clear liquid above the sediment [F52, F53, F54]. This needs an EC meter calibrated with a standard salt solution, and it cannot be carried out in the field [F60]. **Without a meter:** patchy crop growth, bare soil, salt crystals, or light grey or white soil surface may suggest salinity, but this is not very accurate and may be too late when visible [F37].
 - **Potassium:** No hand test was found in these sources. The laboratory way extracts it with neutral 1 M ammonium acetate and reads it on a flame photometer [F38, F97]. In cereals, brown dead edges on older leaves and a wilted plant point to a shortage [F116].
-- **Lime:** About 10 bags per acre raise pH by one unit [F26]. A buffer at pH 6.0 needs 11.42 t/ha of CaCO3 to reach pH 6.4 [F99].
+- **Lime:** On acidic soils, about ten bags of lime per acre are needed to increase pH by one unit [F26]. Lime requirement varies with soil type and CEC [F99]. A buffer at pH 6.0 needs 11.42 t/ha of CaCO3 to reach pH 6.4 [F99].
 
 ## Dangers
 
-- Soil from polluted areas, or from fields irrigated with grey or sewage water, can cause infection through skin contact. Wear gloves and a lab coat [F71].
+- Soil from polluted areas, or from fields irrigated with grey or sewage water, may carry a risk of infection through skin contact. Wear gloves and a lab coat [F71].
 - When liming acid soils, do not raise pH beyond 6.4–6.5 [F101].
 - Do not apply lime to the potato crop itself, because it may cause potato scab [F139].
 
@@ -27,7 +27,7 @@ No hand kit for potassium is described. Use this lab route:
 3. Crush aggregates in a mortar and pass the soil through a 2 mm sieve [F150].
 4. Extract with neutral 1 molar ammonium acetate, then read on a flame photometer at 768 nm. The range is 0–25 ppm in solution, which equals 0–500 ppm in soil [F97, F149].
 
-When comparing potassium with magnesium, convert both to milli-equivalents first. 12 mg Mg equals 39 mg K [F153].
+When comparing potassium with magnesium, convert both to milli-equivalents first. On an equivalent basis, 12 mg Mg is equivalent to 39 mg K [F153].
 
 ## Leaf signs that show a crop lacks potassium, nitrogen or phosphorus
 
@@ -39,7 +39,7 @@ When comparing potassium with magnesium, convert both to milli-equivalents first
 
 - Dark brown necrosis means tissue is dead. A light green-yellow tinge means tissue is still alive [F128].
 - Compare symptoms with good colour photos of the same crop [F129]. Photos alone are not enough, so seek professional help and plant analysis before corrective action [F119].
-- For plant analysis, collect a composite of 200–500 g fresh weight from representative plant parts [F130]. Sample leaves when symptoms appear [F154].
+- For plant analysis, collect a composite of 200–500 g fresh weight from representative plant parts [F130]. The general rule is to sample upper recently mature leaves just before the reproductive stage; when a nutrient disorder is suspected, sampling may be done when symptoms are observed [F154].
 
 ## How much lime to add for a given pH and soil type
 
@@ -47,9 +47,9 @@ At soil pH 5.0, top 15 cm:
 
 | Soil type | Lime needed (kg/ha) | Source |
 |---|---|---|
-| Sandy loam | 5,550 | [F134] |
-| Loam | 6,000 | [F134] |
-| Clay loam | 6,450 | [F134] |
+| Sandy loam at pH 5.0 (kg/ha, top 15 cm) | 5,550 | [F134] |
+| Loam at pH 5.0 (kg/ha, top 15 cm) | 6,000 | [F134] |
+| Clay loam at pH 5.0 (kg/ha, top 15 cm) | 6,450 | [F134] |
 
 Buffer-test results (rates are not converted between units):
 
@@ -69,7 +69,7 @@ Buffer-test results (rates are not converted between units):
 **Ball and ribbon test:**
 
 1. Wet a handful (about 25 g) and knead it until it moulds. Add dry soil if too wet, or water if too dry [F157].
-2. Roll a ball about 3 cm across [F158]. Then squeeze it between thumb and finger to try to form a ribbon [F160].
+2. Roll a ball about 3 cm across [F158]. Then try to form a ribbon from it [F160].
 
 | What happens | Soil | Facts |
 |---|---|---|
@@ -91,13 +91,13 @@ Texture depends on the proportions of sand, silt and clay [F121]. Particle size 
 - Record drainage as Good, Moderate (or medium) or Poor [F112, F156].
 - Potassium can leach from sandy soils under heavy rain or flood irrigation [F123]. Potassium deficiency is more frequent on light soils [F144].
 - Free-draining soils waterlog less readily. Waterlogging risk is greatest on heavy clay, fine-textured soils [F122].
-- Topsoil should be at least 20 cm deep [F132]. In fertile soils free of stony or compacted layers, roots need about 1 m of rooting zone for annual crops and about 2 m for tree crops [F124].
+- In fertile soils, topsoil should be at least 20 cm deep [F132]. In fertile soils free of stony or compacted layers or unfavourable chemical conditions, the ideal minimum rooting depth is about 1 m for annual crops and about 2 m for tree crops [F124].
 
 ## Still unknown
 
 - The size of a "bag" in the ten-bags-per-acre lime rate [F26].
 - A hand method for potassium.
-- Lime rates for soils other than those at pH 5.0 and for other buffer conditions [F134, F98].
+- Lime rates for acid sandy loam, loam and clay loam soils at pH 5.0–6.2, for the top 15 cm [F134]; for soils below pH 5.0, lime rates after Woodruff's buffer test in tonnes/ha [F98].
 - The salinity threshold for your crop. The only threshold given is for root-zone ECe [F61].
 
 ## Sources

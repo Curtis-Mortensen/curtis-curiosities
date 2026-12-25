@@ -10,7 +10,7 @@
 - Slake quicklime by adding water. It gives off considerable heat and breaks down into a fine calcium hydroxide powder [F32].
 - For high-calcium lime, mix 3 parts sand to 1 part lime paste by volume to get about the strength of neat lime [F7].
 - Replacing up to 30% of portland cement with pozzolana gives 65 to 95% of plain concrete strength at 28 days [F34].
-- Test lime mortar by breaking 3-month-old specimens for crushing strength [F9], and check constancy of volume with a 24-hour test pat [F25].
+- Under the proposed tentative method, test lime mortar made from standard lime paste and standard sand (3 to 1 by weight of dry lime) by breaking 3-month-old specimens for crushing strength [F9], and check constancy of volume with a 24-hour test pat [F25].
 
 ## Dangers
 
@@ -27,10 +27,10 @@
 3. A rotary kiln also suits gas firing [F3].
 4. Heat to 900 to 1,100 °C (1,652 to 2,012 °F) [F26]. Under ordinary conditions, calcium carbonate gives off carbon dioxide at 910 °C (1,670 °F) [F1].
 5. Adding steam to wood-fired kiln gases may lower the minimum decomposition temperature to 790 °C (1,454 °F) [F2].
-6. For coal-fired shaft kilns, aim for stack gases with a rather dark gray appearance for the greatest economy [F15].
+6. For coal-fired shaft kilns, when gas analysis is not practicable, judge stack gases by appearance; a rather dark gray appearance gives the greatest economy [F15].
 7. In one coal-fired plant with a battery of shaft kilns, the interior reached about 1,250 °C (2,282 °F) [F13].
 8. The most common drawing interval among 231 surveyed shaft kilns was every 4 hours (112 kilns) [F14].
-9. Batch-fire a village kiln, which usually takes 36 to 70 hours and is fired 2 to 3 times a month [F41]. Such kilns are normally no more than 3 m high and 2 m wide [F42].
+9. Batch-fire a village kiln, where firing time can vary from 36 to 70 hours and the kiln is usually fired 2 to 3 times a month [F41]. Such kilns are normally no more than 3 m high and 2 m wide [F42].
 10. Start the fire at the bottom. Let it burn through, adding wood or lime until the volume stops decreasing [F45].
 11. Load alternate layers of wood and limestone [F46].
 12. Remove burnt lime through the bottom fire holes during firing. Remove the rest after cooling [F52].
@@ -45,7 +45,7 @@
 
 ## Slaking lime safely
 
-1. Add water to quicklime. Heat is given off, and the lumps break into fine calcium hydroxide powder [F32].
+1. Add water to quicklime. Quicklime must be handled with great care, as the heat produced may cause burns; heat is given off, and the lumps break into fine calcium hydroxide powder [F32].
 2. For high-calcium lime, watch it and stir continually [F4].
 3. For dolomitic lime, age it under water for 24 hours to 1 month before use [F5].
 4. Residue test: slake the sample with water at 21 to 27 °C (70 to 80 °F), using enough for the maximum quantity of lime putty. Avoid burning or drowning it [F18].
@@ -53,18 +53,18 @@
 6. Dry the residue to constant weight at 100 to 107 °C (212 to 225 °F) [F21].
 7. Structural quicklime must leave no more than 15% residue by weight [F22].
 8. After drying, pass the slaked lime through a 3 mm sieve and store it in dry bags [F33].
-9. Properly made and stored hydrated lime should contain less than 1% carbon dioxide [F17]. Commercial hydrated lime in the US around 1911 was sold in 40-pound paper sacks [F6].
+9. Properly made and stored hydrated lime should contain less than 1% carbon dioxide [F17]. Commercial hydrated lime in the US was sold in 40-pound paper sacks [F6].
 
 ## Pozzolan: lime with ash, burnt clay or volcanic soil
 
 1. Natural pozzolana, such as volcanic ash, opal-bearing rock or lateritic soil, can be used without processing [F36].
-2. Before using any material as pozzolana, check that silica makes up more than half its weight [F37].
+2. Before using any material as pozzolana, check that silica makes up more than half its weight [F37]. Cementitious properties of pozzolana are highly variable and unpredictable, so this check alone does not establish performance.
 3. Replacing up to 30% of portland cement with pozzolana gives 65 to 95% of plain concrete strength at 28 days [F34].
-4. Using pozzolana by volume, 2 to 3 times the volume of portland cement is needed to match its concrete strength [F35].
+4. Using pozzolana by volume, 2 to 3 times the volume of pozzolana is needed to match the concrete strength of portland cement [F35].
 5. For brick soil, use 25 to 50% clay and silt, with 50 to 75% coarser material, as checked by a simple sedimentation test [F39].
 6. In the bar shrinkage test, a suitable soil shows no or little surface cracking and shrinks less than 7% (under 20 mm over a 300 mm mould) [F38].
-7. Hang a hand-rolled cylinder from one end. Suitable soil breaks off a piece 50 to 150 mm long [F40].
-8. Fire bricks with wood at cherry-red heat (875 to 900 °C) and hold that heat for about 6 hours [F27]. Expect the firing to take four to five days [F28].
+7. Hang a hand-rolled cylinder (10 mm diameter, from moistened soil) from one end. Suitable soil breaks off a piece 50 to 150 mm long [F40].
+8. Fire bricks with wood at cherry-red heat (875 to 900 °C) and hold that heat for about 6 hours [F27]. Make sure enough fuel is available when burning starts, since the whole load may be lost if the fires die down [F27]. Expect the firing to take four to five days [F28].
 9. Seal the top of the stack with mud, leaving openings for combustion gases [F30].
 
 ## Mix proportions and simple strength and setting tests

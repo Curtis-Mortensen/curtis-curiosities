@@ -23,9 +23,9 @@ From a larger AI model's general knowledge, not from a quoted source.
 - A cargo trailer's snaking and jack-knifing depend on the load and where it sits on the trailer [F13].
 - The trailer hitch can restrict the rider when turning right [F39].
 - Standard bicycle wheels are unsuitable for heavy loads or rough tracks [F67].
-- Very high loads at low speed make the shaft jerk in the bearing and wear other parts [F61].
+- On wood bearings in slow-running machinery such as carts, very high loads at low speed should be avoided: they make the journal jerk in the bearing and wear other parts [F61].
 - Cattle on the road leg had no water [F22].
-- Stop a load walk at a core temperature of 38.9°C, at exhaustion, or when the walker asks to stop [F31].
+- In the lab protocol, a load walk was stopped at a core temperature of 38.9°C, at exhaustion, or when the walker asked to stop [F31].
 - Check trailer covers and lining for mould in damp climates [F38].
 - Oil that overheats after bubbling stops turns the wood to charcoal and ruins the bearing [F56].
 
@@ -33,7 +33,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Light load on a good road | Carry it on foot, or fit balanced panniers on both sides of a bicycle | F67, F69 |
+| Light load on a good road | Fit reasonably well balanced panniers on both sides of a bicycle | F67, F69 |
 | Load more than one bicycle carries | Tow a bicycle trailer with a rubber-ball hitch in a steel socket | F63, F65 |
 | Heavy load or rough track | Fit strengthened wheels that take standard bicycle tyres | F68, F70 |
 | Team of oxen ploughing sandy soil at about 15 cm | Keep the team's live weight at least about 890 kg, assuming oxen sustain 11 kgf per 100 kg live weight over a working day | F3 |
@@ -52,7 +52,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Oxen on millet stover ate 4.6 to 4.8 kg dry matter per day, whether they worked 0, 2 or 4 hours [F5].
 - Oxen on millet stover drank about 30 litres of water per day [F6].
 - Oxen worked 4 hours a day, 3 days a week, lost 2.19 kg per week. Oxen not worked gained 3.72 kg per week [F4].
-- Plan extra energy for work at about 0.70 times maintenance for oxen working most of the week [F8].
+- Plan total energy expenditure at about 0.70 times maintenance energy requirements, the optimum suggested by Lawrence (1985) for oxen working most of the week [F8].
 - Cattle pulling carts 5 hours a day had extra work energy costs of 0.74 to 0.78 times maintenance [F9].
 - Trailer upkeep should stay under one hour of maintenance per 15 days of use [F34].
 - Wheel bearings and heim joints should take no more than one hour of labour combined [F35].
@@ -77,12 +77,12 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Hitch: a rubber ball in a steel socket fixed to the carrier or rear wheel stays [F65].
 - Rear carrier: lengthen the chain and brake rods and move the rear brake brackets. The frame does not need cutting [F76].
 - Panniers: make them as light as possible, from sacks, baskets, wood or steel frames [F71, F72]. Fill the base and sides with wire mesh, slats or canvas [F74]. Fold-up panniers should not have filled ends [F75].
-- Wood bush bearing: at least 50 mm long for a 25 mm axle [F47]. A tested design was 2.5 in long, 1.550 in outside diameter and 0.855 in bore [F49].
+- Wood bush bearing: at least 50 mm long for a 25 mm axle [F47]. A tested design, made at Zaria for a 1/2-inch pipe journal, was 2.5 in long, 1.550 in outside diameter and 0.855 in bore [F49].
 - Timber: use dry wood, and choose the hardest timber from the main trunk just below the first branch [F57, F60].
-- Oil-soaking: fill a 20-litre drum three-quarters full with used engine oil [F53]. Heat until bubbles become single streams of pin-size bubbles, which can take 30 minutes to 2 hours [F54]. Stop heating then, and let the blocks cool overnight [F55].
+- Oil-soaking: fill a 20-litre drum three-quarters full with used engine oil, bring to the boil over an open fire, and take great care handling the hot oil [F53]. Leave the drum and contents to cool slowly overnight [F53]. In the groundnut-oil dehydration method, heating ran until only single streams of pin-size bubbles rose, which took 30 minutes to 2 hours depending on wood moisture [F54, F55].
 - Bore the shaft hole square, with the blocks clamped together [F62].
 - Bush bearings take four equally spaced lubrication holes at the midpoint [F58]. Animal fat, soap or tallow is preferred to grease [F59].
-- Split-block bearings for ox-carts were field tested at loads up to 2 tons [F50]. Leave about 1 mm of radial clearance [F51]. Running in at low speed until polished lets clearance grow to 1.5 to 2.0 mm [F52].
+- Split-block bearings for ox-carts were field tested at loads up to 2 tons [F50]. Leave about 1 mm of radial clearance [F51]. If carefully run in at low speed (ox work), clearance grows to 1.5 to 2.0 mm and the bearing surface becomes highly polished [F52].
 
 ## Test it yourself
 Test: whether your bicycle and trailer can handle your planned load on a hill. This settles the choice between a bicycle trailer and carrying by hand.

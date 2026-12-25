@@ -16,14 +16,14 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Meat, poultry, seafood, and vegetables, including plain zucchini, need a pressure canner. Never use a boiling-water canner for them. [F1, F13, F47]
 - Boiling water reaches 212°F and suits foods at pH 4.6 or lower. A pressure canner reaches 240°F for low-acid foods at 1,000 ft or lower. [F16, F43, F15]
 - Low-acid foods need 20 to 100 minutes at 240 to 250°F, depending on food, packing, and jar size. [F4]
-- Vent a pressure canner for 10 minutes before pressurizing. Let it cool until fully depressurized before opening. [F6, F7]
-- Use a tested recipe and follow it exactly. Above 1,000 ft, times and pressures change. [F136, F8, F9]
+- Vent a pressure canner for 10 minutes before pressurizing. Allow it to cool at room temperature until fully depressurized; do not cool it with water. [F6, F7]
+- Use a tested recipe and follow it exactly. At and above 1,000 ft, boiling-water times increase and pressure canners need higher pressure. [F136, F8, F9]
 
 ## Dangers
 - Botulism toxin can be fatal if swallowed or absorbed through the skin. Avoid contact with suspect food. [F25]
 - Foodborne botulism is most often linked to home-canned low-acid vegetables or meat. [F144]
-- Suspect botulism when cranial nerve palsies and descending paralysis follow eating possibly home-canned food. [F145]
-- Symptoms often start 12 to 36 hours after eating. In one family outbreak they started 1 to 3 days after. [F156, F164]
+- Clinicians suspect foodborne botulism when cranial nerve palsies and descending paralysis occur with a history of eating low-acid food. [F145]
+- Symptoms often start 12 to 36 hours after eating, but can take up to 16 days. In one family outbreak they started 1 to 3 days after. [F156, F164]
 - Boiling alone does not reliably kill spores, which can tolerate 100°C for several hours. [F161]
 - Failing to adjust for altitude is unsafe. [F137]
 - A mold scum spreading on brine destroys the acid and spoils the product. [F124]
@@ -36,18 +36,17 @@ From a larger AI model's general knowledge, not from a quoted source.
 | If you see or measure this | Do this | Facts |
 |---|---|---|
 | Meat, poultry, seafood, or any vegetable, including zucchini | Pressure can it, even if mixed with tomato sauce | F1, F13, F47 |
-| Measured pH above 4.6 | Pressure can it. Facts also allow acidifying to pH 4.6 or lower, then boiling-water processing; these facts disagree | F43, F2 |
-| Measured pH 4.6 or lower (not meat, poultry, seafood, or vegetables) | Boiling-water bath is allowed | F43, F16 |
-| Modern tomato varieties, no pH check | Add bottled lemon juice or vinegar, 1 tablespoon per pint, double for quarts. Lemon juice or citric acid also works | F45, F46, F3 |
+| Measured pH 4.6 or lower (not meat, poultry, seafood, or vegetables) | Boiling-water bath is allowed at sea level; above 1,000 ft, processing time must be increased (see altitude row) | F43, F16 |
+| Many modern tomato varieties need added acid: add bottled lemon juice or vinegar, 1 tablespoon per pint, double for quarts. Lemon juice or citric acid also works | F45, F46, F3 |
 | Jam in sterile jars, or in unsterile jars | Sterile: process 5 minutes. Unsterile: process 10 minutes | F31, F32 |
 | Altitude above 1,000 ft | Boiling water: add time. Pressure: raise pressure. Exact rules are in the altitude section | F20, F49, F9 |
 | Jar unsealed, lid bulged, or lid needs a can opener | Do not use it | F23 |
 
 ## Which foods need pressure and which are safe in boiling water
 1. Low-acid foods have pH above 4.6. They include red meats, seafood, poultry, milk, and all fresh vegetables except most tomatoes. [F28]
-2. Soups, stews, and meat sauces are low-acid and must be pressure canned. [F14]
-3. Boiling-water processing is for fruit, tomatoes, sauerkraut, and jams. [F57, F31]
-4. Acidify tomatoes and figs to pH 4.6 or lower with lemon juice or citric acid before boiling-water processing. [F3, F29]
+2. Soups, stews, and meat sauces must be pressure canned. [F14]
+3. Boiling-water processing is for acid products (pH 4.6 or lower), such as fruit, tomatoes, sauerkraut, and jams. [F57, F31]
+4. Acidify tomatoes whose pH may be slightly above 4.6, and figs, to pH 4.6 or lower with lemon juice or citric acid before boiling-water processing. [F3, F29]
 5. Tomato juice with considerable pulp goes in a boiling-water bath. [F59]
 6. Fill sliced apples with hot slices and hot syrup or water, leaving 1/2-inch headspace. [F5]
 7. Fill jam jars with 1/4-inch headspace. [F31]
@@ -59,11 +58,11 @@ From a larger AI model's general knowledge, not from a quoted source.
 4. Beef, pork, lamb, venison, or game at 11 lb, dial gauge, sea level: 75 minutes for pints, 90 minutes for quarts. [F54]
 5. Liquid-only stock at 11 lb, dial gauge, sea level: 20 minutes for pints, 25 minutes for quarts. [F55]
 6. Hot Mexican tomato sauce in pints, 11 lb dial, 0 to 2,000 ft: 20 minutes. [F34]
-7. Green beans with garlic, lemon juice and zest: **pressure canner only**, 25 minutes for quarts, 20 minutes for pints, at the pressure in the recipe. Never a boiling-water bath: beans are low-acid. (Corrected by the reviewer.) [F18]
+7. Green beans with garlic, lemon juice and zest, packed in hot chicken or vegetable broth: pressure canner only, 25 minutes for quarts, 20 minutes for pints. Never a boiling-water bath: beans are low-acid. (Corrected by the reviewer.) [F18]
 8. Pineapple, hot pack, pints, boiling-water bath, 0 to 1,000 ft: 15 minutes. [F35]
 9. Applesauce, hot water bath, Kerr jars: 15 minutes. [F75]
 10. Jam in a boiling-water bath: 5 minutes in sterile jars, 10 minutes in unsterile jars. [F31, F32]
-11. Cover jars with 1 to 2 inches of water. Count time only after the water boils over all jars. [F19, F44, F107]
+11. Cover jars with 1 to 2 inches of water. Count time only after the water boils over all jars, and maintain a rolling boil throughout processing. [F19, F44, F107]
 
 ## Changes for high places
 - Weighted gauge above 1,000 ft: use 10 lb instead of 5, or 15 lb instead of 10. [F9]
@@ -73,20 +72,20 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Mexican tomato sauce, dial gauge: 11 lb at 0 to 2,000 ft, 12 lb at 2,001 to 4,000 ft, 13 lb at 4,001 to 6,000 ft, 14 lb at 6,001 to 8,000 ft. [F34]
 - New pressure canning equipment: do not exceed 15 PSI. [F42]
 - Boiling-water processing at 1,001 to 3,000 ft: add 5 minutes. [F20]
-- Boiling suspect food: add 1 minute for each additional 1,000 ft at 1,000 ft and above. [F8]
+- Boiling suspect food: boil 10 minutes below 1,000 ft; at 1,000 ft and above, add 1 additional minute per 1,000 ft of elevation. [F8]
 - Jam in a boiling-water bath: add 1 minute per 1,000 ft above sea level. [F33]
-- Tomatoes at 5,000 ft: 35 minutes becomes 45 minutes. [F48]
-- Rules that conflict with the modern ones above: add 10% per 500 ft above 1,000 ft [F79], or add 1 lb per 2,000 ft above 2,000 ft [F80]. Use the modern rules above.
+- Tomatoes in a boiling-water bath at 5,000 ft: 35 minutes becomes 45 minutes. [F48]
+- Older rules that conflict with the rules above: add 10% time per additional 500 ft above 1,000 ft for water bath canning, not pressure cooker [F79], or for pressure cooker canning above 2,000 ft add 1 lb per additional 2,000 ft [F80].
 
 ## Checking seals, spotting spoiled jars, and making doubtful food safe
 1. Let hot jars cool upright on several thicknesses of cloth, away from drafts. [F82]
 2. Do not set them on a cold surface, since hot glass on a cold counter can crack. [F113, F52]
 3. Do not press lids while hot, since that can create a false seal. Wait until jars are completely cool. [F53]
 4. Leave jars undisturbed for 12 to 24 hours. Do not retighten the bands. [F22]
-5. The day after canning, test each jar's seal. For glass-top jars, remove the band after 24 hours and lift the jar by the lid. [F36, F83]
+5. Test flat-lid jars for a seal the day after canning. For KERR Glass Top Closures, remove the screw band 24 hours after canning and lift the jar by the lid. [F36, F83]
 6. Discard any jar that is unsealed, has a bulged lid, or needs a can opener to open. [F23]
 7. When opening a jar, check for off-odor, mold, or foam. Destroy the food if there are any signs of spoilage. [F37]
-8. Put spoiled sealed jars in a garbage bag, close it, and put it in regular trash or a landfill. [F24]
+8. Place sealed home-canned jars showing spoilage in a garbage bag, secure it, and put it in regular trash or a landfill so no human or animal contacts the food. Handle suspect low-acid or tomato jars as botulinum toxin risks; detoxify unsealed, open, or leaking jars before disposal. [F24]
 9. Store in a cool, dark place with bands removed, and use within one year. [F38, F26]
 10. Boil low-acid and tomato foods not canned by USDA-endorsed methods, even with no spoilage signs. [F11, F39]
 
@@ -103,14 +102,14 @@ Tools: a pH meter, or the appendix pH table. [F43]
 Test 1: pH check, which decides pressure versus boiling water
 1. Measure the food's pH with a pH meter or the appendix table. [F43]
 2. Meat, poultry, seafood, or vegetables: use a pressure canner whatever the pH. [F1, F13]
-3. Reading 4.6 or lower: a boiling-water bath is allowed. [F43]
+3. Reading 4.6 or lower: a boiling-water bath is allowed for foods other than meat, poultry, seafood, or vegetables (see rule 2). [F43]
 4. Reading above 4.6: pressure can it. Some facts also allow acidifying to 4.6 or lower first, which disagrees with this rule. [F43, F2]
 
 The cutoff is 4.6. No fact gives how often a reading is wrong.
 
 Test 2: seal check
 1. Wait until jars are completely cool. [F53]
-2. The next day, check each jar's seal. For glass-top jars, remove the band after 24 hours and lift the jar by the lid. [F36, F83]
+2. The next day, check each flat-lid jar's seal. For KERR Glass Top Closures, remove the screw band 24 hours after canning and lift the jar by the lid. [F36, F83]
 3. Discard any jar that is unsealed, bulged, or needs a can opener. [F23]
 
 ## Write down

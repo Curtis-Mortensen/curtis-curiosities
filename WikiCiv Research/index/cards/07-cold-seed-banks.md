@@ -5,27 +5,27 @@
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
 ## Short answer
-- NordGen (Alnarp, Sweden) supplied a 160-genotype winter wheat panel of cultivars and landraces of Nordic origin, with a high range of freezing tolerance [F30, F32].
+- NordGen supplied a 160-genotype winter wheat panel of cultivars and landraces of Nordic origin, with a high range of freezing tolerance [F30, F32].
 - Landraces averaged 0.76 °C higher freezing tolerance than cultivars (p < 0.001), and the highest tolerance was in a group of 15 pre-breeding landraces [F33, F35].
 - IPK Genebank (Gatersleben, Germany) holds winter pea accessions with post-winter survival of 30.34% to 79.27%, with the top value at a minimum of −17.1 °C [F19, F20].
 - Karabalyk Agricultural Experimental Station, a breeding programme in Northern Kazakhstan, produced the winter-hardy Komsomolskaya 56 and 75, and Karabalykskaya ozimaya has been approved since 2010 for East Kazakhstan, North Kazakhstan and Kostanay regions [F40, F41].
 
 ## Dangers
 - Seed exchange has stricter rules for breeders' rights and phytosanitary regulations [F44, F60].
-- Freeze-sensitive seeds usually became nonviable within 5 years at −18 °C and 15–20% RH [F48].
+- Freeze-sensitive Hawaiian Campanulaceae seeds usually became nonviable within 5 years in conventional storage at −18 °C and 15–20% RH [F48].
 
 ## What to do
-1. The Nordic winter wheat panel in this study was obtained from NordGen, Alnarp, Sweden [F30].
+1. The Nordic winter wheat panel in this study was obtained from NordGen [F30].
 2. When maximum freezing tolerance matters, consider the 15 pre-breeding landraces, which had the highest tolerance in controlled tests [F35].
 3. Use georeferenced passport data to find accessions whose original collecting-site conditions match your target conditions [F4].
 4. Gatersleben winter pea trials sowed in September or October (most observations 1955–1961) [F26].
 5. Test candidates in at least three environmentally diverse locations over at least three years [F2].
 6. Record post-winter survival as a percentage per accession, across several seasons [F25].
 7. Store safety duplicates at −18 to −20 °C [F5].
-8. Keep at least 500 viable seeds for outbreeders and heterogeneous accessions, or at least 300 for genetically uniform ones; use higher numbers for accessions with low viability [F6].
+8. If possible, keep at least 500 viable seeds for outbreeders and heterogeneous accessions, or at least 300 for genetically uniform ones; use higher numbers for low viability, and size samples for at least three regenerations [F6].
 9. Seal safety duplicate packets in trilaminate pouches with a water barrier [F7].
 10. Pack seed in strong, properly sealed cardboard or polypropylene boxes for transport and storage [F8].
-11. Store freeze-sensitive seeds dry at 5 °C and 15–20% RH [F48].
+11. In Hawaiian Campanulaceae seeds (Trematolobelia excepted), dry refrigerated storage at 5 °C and 15–20% RH kept viability longer than conventional storage [F48].
 
 ## The data
 
@@ -35,19 +35,19 @@
 | NordGen winter wheat, origin | Freezing tolerance by origin (after 2 weeks at 2 °C) | Most tolerant Finnish; most susceptible Danish (p < 0.0001) | F34 |
 | IPK winter peas | Post-winter survival range | 30.34% to 79.27% | F20 |
 | IPK winter peas | Survival at minimum −17.1 °C | Up to 79.27% | F19 |
-| IPK speciosum winter peas | Survival by flowering time | Latest-flowering generally >79%; earlier-flowering averaged <50% | F23 |
+| IPK winter peas | Survival by flowering time | Speciosum flowering latest: generally >79% (r = 0.55); earlier-flowering winter-type lines average <50% | F23 |
 | IPK pea accessions PIS 862, PIS 975, PIS 32 | Survival at minimum below −20 °C, 5 cm height, <5 cm snow | Survived | F21 |
 | Cited elite pea seedlings (not IPK) | Expected 50% survival | −11.6 to −14.5 °C | F24 |
 | Gerda (Northern trials average, 2024–26) | Winter survival | 75.2% | F39 |
 | Skipetr (Northern trials average, 2024–26) | Winter survival | 72.5% | F39 |
-| Vavilov (Northern trials average, 2024–26) | Winter survival | 52.5% | F38 |
+| Vavilov (average across all Northern trials, 2024–26; 0% at North-Kazakhstan AES; poor winter hardiness) | Winter survival | 52.5% | F38 |
 
 | Storage type | Temperature | Notes | Facts |
 |---|---|---|---|
 | Medium-term, active/working collection | 0 to 10 °C | Little viability loss assumed for about 10 years | F11, F15 |
 | Long-term, base/duplicate collection | Sub-zero | Base seed kept at low moisture content | F12, F13 |
-| Safety duplicate | −18 to −20 °C | At least 500 or 300 viable seeds; higher for low-viability accessions | F5, F6 |
-| Freeze-sensitive seeds | 5 °C, 15–20% RH | Stay viable longer than at −18 °C | F48 |
+| Safety duplicate | −18 to −20 °C | If possible, at least 500 viable seeds for outbreeders/heterogeneous accessions or 300 for genetically uniform ones; more for low-viability accessions | F5, F6 |
+| Freeze-sensitive Hawaiian Campanulaceae seeds (excluding Trematolobelia) | 5 °C, 15–20% RH | Usually stay viable longer, or have higher viability, than at −18 °C (15–20% RH), which is usually nonviable within 5 yr | F48 |
 
 ## Still unknown
 - Which seed bank holds cold-tolerant local varieties for a specific target region.

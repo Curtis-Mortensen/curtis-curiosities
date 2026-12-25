@@ -20,7 +20,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Dangers
 - Handle a container of hot oil with great care [F38].
-- If the oil keeps getting hotter after the bubbles stop, the wood turns to charcoal and the bearing is ruined [F37].
+- If the oil temperature is allowed to get too high after the bubbles stop, the wood turns to charcoal and the bearing is ruined [F37].
 
 ## The fork
 
@@ -31,7 +31,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Bearing is split-block | Cut square timber lengthwise into two halves and clamp firmly before drilling the axle hole | F33 |
 | Bearing is bush-type | Drill radial lubrication holes and fill them with animal fat, soap or tallow (grease is an excellent alternative). For block-type bearings, do not drill radial holes | F41, F42 |
 | Single streams of pin-size bubbles rise to the oil surface | Stop heating; let the blocks cool in the oil overnight | F35, F36 |
-| Bubbles have stopped but the oil is still getting hotter | Stop heating now | F37 |
+| Bubbles have ceased but the oil is still getting too hot | Wood turns to charcoal and the bearings will be ruined; the page gives no remedy | F37 |
 | Choosing between a separate wheel-and-axle and a one-piece wheelset | In the paper's spruce FE model the separate assembly peaked at 0.43 vs 0.56 for one-piece; model result only, not a physical test. Bearing hole slightly larger than axle (physics model) | F9, F10, F11 |
 
 ## Choosing and seasoning wood for hub, spokes and rim
@@ -39,7 +39,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Work a single oak block by hand to learn its grain and hardness [F2].
 - Use the earliest tools, a wooden block and an axe, to stay close to historic methods [F4].
 - For oil-soaked bearing blocks, use dry wood so it absorbs the maximum amount of oil [F28].
-- Fill a 20-litre (5-gallon) drum three-quarters full with used engine oil and bring it to the boil over an open fire [F34].
+- Fill a 20-litre (5-gallon) drum three-quarters full with used engine oil and bring it to the boil over an open fire; great care is needed when handling the hot drum [F34].
 - Alternatively, use hot groundnut oil [F35].
 - Keep heating until only single streams of pin-size bubbles rise to the surface. This depends on wood moisture content [F35].
 - Once only single streams of pin-size bubbles rise, stop heating, then let the blocks cool in the oil overnight [F36].
@@ -57,7 +57,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 4. For a bush bearing, saw the timber into an oblong block somewhat larger than the finished outside diameter, and bore a centre hole the size of the journal [F31].
 5. Or reduce the timber to a square cross section and bore a centre hole the same diameter as the journal [F32].
 6. For a split bearing, cut the square timber lengthwise into two halves and clamp them firmly together before drilling the axle hole [F33].
-7. Make the bearing hole slightly larger than the axle so the two touch at only a single point [F9].
+7. The paper's physics model assumes the bearing hole is slightly larger than the axle so they touch at a single point [F9]; the page gives no such construction step.
 8. A multi-body wheel-and-axle lets the wheels rotate independently of the axle, unlike a one-piece wheelset [F10].
 9. After the blocks have cooled and shrunk, turn the outside diameter on a mandrel to give a press fit into the hub [F39].
 
@@ -67,19 +67,19 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Checking, repairing and using the wheel
 - Treat the wood as failed when the Tsai–Hill failure index reaches 1 or more [F12].
 - The Tsai–Hill index works adequately well for predicting wood failure in orthotropic wood such as spruce [F12].
-- Use 35.7 MPa as the failure stress along the grain (σ1f) for spruce [F13].
+- Use 35.7 MPa as the approximate longitudinal strength (σ1f) of spruce used in the paper's failure analysis [F13].
 - In a finite-element model, a vertical downward load of 2000 N was applied to the axle face next to the wheel. This is not a hands-on test [F14].
 - Fill bush-bearing lubrication holes with animal fat, soap or tallow [F42].
 
 ## Test it yourself
 Test: the bubble stop-point for an oil-soaked bearing block. It settles the choice of when to stop heating.
 
-Tools: a 20-litre drum, used engine oil [F34] or groundnut oil [F35], an open fire, a crack-free dry block, and a saw and bore tool for the block [F31].
+Tools: a 20-litre drum with used engine oil [F34], or a metal container with commercial groundnut oil [F35], an open fire, a crack-free dry block, and a saw and bore tool for the block [F31].
 
-1. Choose a dry block with no cracks, taken from the main trunk just below the first branch [F28, F29, F30].
+1. If the timber is not self-lubricating, choose a dry block with no cracks from the main trunk just below the first branch, where the hardest wood is found [F28, F29, F30].
 2. Saw it into an oblong block somewhat larger than the finished outside diameter, and bore a centre hole the size of the journal [F31].
 3. Fill the drum three-quarters full with oil and bring it to the boil over the open fire [F34].
-4. Place the blocks in the oil. Keep heating until only single streams of pin-size bubbles rise to the surface; the source gives 30 min to 2 h, depending on moisture, for groundnut oil [F35].
+4. Place the blocks in the oil. Keep heating until only single streams of pin-size bubbles rise to the surface. The 30 min to 2 h range, depending on wood moisture, is given only for groundnut oil [F35]; the source gives no time for used engine oil.
 5. Stop heating at that point, and let the blocks cool in the oil overnight [F36].
 6. Handle the hot oil container with great care throughout [F38].
 
