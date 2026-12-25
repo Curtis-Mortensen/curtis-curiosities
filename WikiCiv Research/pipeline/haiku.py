@@ -5,7 +5,7 @@
 #   1. Starts one Haiku helper through the "claude" command and hands back its answer.
 #   2. Writes down how many tokens that helper used in index/token-ledger.csv.
 #   3. Refuses to start another helper once the token budget is spent. Rounds 1 and 2 used 9,812,796
-#      tokens. The atlas run was then given 30 million more.
+#      tokens. The atlas run was then given 30 million more, and the 25 life cards 5 million.
 #
 # What counts toward the budget: text sent in, text saved to the cache, and text written.
 # Re-reading cached text ("cache reads") is recorded too, but not counted, because the
@@ -14,7 +14,7 @@ import csv, json, subprocess, tempfile, threading, time
 from datetime import datetime, timezone
 from paths import INDEX
 
-BUDGET = 9_812_796 + 30_000_000
+BUDGET = 9_812_796 + 30_000_000 + 5_000_000
 PAGES_BUDGET = 5_000_000  # a separate purse for Sonnet, a stronger model, which chooses extracts for pages
 ROOM_TO_FINISH = 150_000  # helpers already running still finish, so we stop starting new ones early
 LEDGER = INDEX / "token-ledger.csv"

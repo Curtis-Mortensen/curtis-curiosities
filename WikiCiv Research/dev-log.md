@@ -94,3 +94,28 @@ Approved plan: `master-plan.md`. Results: `atlas/README.md`. What changed on the
 - The two-column PDF fix in `web.py` has not been confirmed on a real two-column paper.
 - No human expert has checked anything.
 
+
+## 2026-12-25: 25 life cards (stopped: tokens used up, 2 of 25 cards written)
+
+Approved plan: `master-plan.md`. About 5.2M new Haiku tokens were used.
+
+**Decisions**
+- The larger model chose 81 works by hand for 25 questions (`life_plans.py`), and the reader must now name the method behind every time or dose.
+- `danger_check.py` replaces the old line check for probe cards. It shows the page around each quote. In a test it caught the planted green-bean mistake in 2 of 3 tries with the first version, so it is a help, not a guarantee.
+- The spending cap was not raised again. Going past 5M is for Curtis to decide.
+
+**Results**
+- 1,456 checked facts for all 25 questions. Cards 50 and 58 written, checked and given safety notes.
+
+**Bugs and problems met**
+- **About 1.0M tokens were wasted, by my mistakes.** Drafts were kept only in the memory of two running programs. I paused those programs to rescue the drafts when tokens ran low, and the rescue crashed them. 16 drafts and their checks were lost. `probe_card.py` and `danger_check.py` now save every paid answer to `cache/`, so this cannot happen again.
+- The estimate was also too low. Reading cost about 34,000 tokens per book, not 27,500, and the first danger check cost far more than the check it was added to. Even without the waste, 5M would not have finished all 25.
+- Four works gave no facts: the ship's medicine book for 48, the midwives' book for 49, the cassava paper for 64, and WHO's emergency book for 70 (its 11 quotes did not match the text). So 48, 49, 64 and 70 are thinner than planned.
+- Card 50 repeats old advice against tourniquets, and a lidocaine limit that is too high for many people. Both are faithful to their books, so no check could catch them. The safety notes correct them.
+
+**Checks**
+- All programs compile. The larger model read cards 50 and 58 for dangers, but did not compare every line with its source.
+
+**Not done**
+- 23 cards still to write from their saved facts: about 1.3M tokens. Card 49 has a saved draft.
+- The danger check has not been run on the older cards.

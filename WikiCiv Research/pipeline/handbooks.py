@@ -42,6 +42,19 @@ def text_address(page):
     item = page.split("/")[-1]
     return f"https://www.gutenberg.org/cache/epub/{item}/pg{item}.txt" if "gutenberg" in page else f"https://archive.org/download/{item}/{item}_djvu.txt"
 
+def page_of(address):
+    """The page a person can open, for the address our script downloads from."""
+    parts = address.split("/")
+    if "archive.org/download" in address:
+        return "https://archive.org/details/" + parts[4]
+    if "gutenberg.org/cache" in address:
+        return "https://www.gutenberg.org/ebooks/" + parts[5]
+    if "/core/items/" in address:
+        return f"https://{parts[2]}/items/{parts[7]}"
+    if "appropedia" in address:
+        return "https://www.appropedia.org/" + urllib.parse.unquote_plus(address.split("page=")[1].split("&")[0]).replace(" ", "_")
+    return address
+
 def archive_text(address):
     """Most Archive books name their text file after the book. When not, ask the Archive for its real name."""
     item = address.split("/")[4]

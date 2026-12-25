@@ -1,0 +1,710 @@
+{
+ "question": "How do we dig a well or trench without burying or gassing the digger?",
+ "parts": [
+  "Judging the soil and how deep is too deep without support",
+  "Sloping, shoring and lining, with sizes",
+  "Bad air: testing, blowing and ropes",
+  "Working at the edge: spoil, buckets, ladders, water",
+  "Deciding to stop"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Excavating, Trenching, and Shoring Safety, Module SH-38 (1981)",
+   "link": "https://archive.org/details/ERIC_ED213872",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "not stated",
+   "facts_kept": 9
+  },
+  {
+   "id": "S2",
+   "title": "Manual on Groundwater and Well-Sinking (Rao, 1947)",
+   "link": "https://archive.org/details/in.ernet.dli.2015.215641",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "not stated",
+   "facts_kept": 6
+  },
+  {
+   "id": "S3",
+   "title": "Village Technology Handbook (VITA)",
+   "link": "https://archive.org/details/village-technology-handbook",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "Copyright 1988 Volunteers in Technical Assistance (VITA), all rights reserved. Reproduction in any form requires the publisher's written permission.",
+   "facts_kept": 15
+  },
+  {
+   "id": "S4",
+   "title": "Wells Construction: Hand Dug and Hand Drilled (Peace Corps, 1982)",
+   "link": "https://files.eric.ed.gov/fulltext/ED241770.pdf",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "not stated",
+   "facts_kept": 8
+  },
+  {
+   "id": "S5",
+   "title": "Trenching and Shoring Manual (Caltrans, 2011)",
+   "link": "https://archive.org/details/TrenchingandShoringManual2011",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "Copyright statement in the document: \"The contents of all Materials available on any page within this Site are copyrighted by the Department unless otherwise indicated.\" Use is limited by the Terms of Use. Not a open licence.",
+   "facts_kept": 13
+  }
+ ],
+ "facts": [
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "If the soil is unstable, excavations less than five feet deep must also have support.",
+   "quote": "If the soil 1s unstable, excavations of less than five feet deep must al£o have'support.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Only where the soil is unstable; applies to excavations less than five feet deep",
+   "part": 1,
+   "id": "F1",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Exit ladders or steps must be placed at intervals of 25 feet along the trench walls.",
+   "quote": "at intervals of 25 feet along the walls",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Every trench requiring a means of exit",
+   "part": 4,
+   "id": "F2",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Ladder side rails must extend at least three feet above the landing surface.",
+   "quote": "must extend at Jeast three feet above the landing surface",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Exit ladders in trenches",
+   "part": 4,
+   "id": "F3",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Spoil must be stored at least two feet from the edge of the excavation.",
+   "quote": "OSHA requires that spoil be stored (banked) at least two feet from the edge of the excavation",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Spoil placed on the surface beside an excavation",
+   "part": 4,
+   "id": "F4",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Equipment with booms must maintain a 10-foot minimum clearance from overhead lines.",
+   "quote": "Equipment with booms mus.t maintain a 10-foot minimum clearance",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Equipment with booms working near overhead lines",
+   "part": 4,
+   "id": "F5",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "In locations where oxygen deficiency or gases are possible, air in the excavation should be tested.",
+   "quote": "air in the excavation should be tested.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Locations where oxygen deficiency or gaseous conditions are possible",
+   "part": 3,
+   "id": "F6",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Ventilation devices such as blowers or station fans can help solve problems of toxic fumes and oxygen deficiency.",
+   "quote": "ventilation devices such as blowers or station fans.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Where toxic fumes or oxygen deficiency occur in an excavation",
+   "part": 3,
+   "id": "F7",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Provide one portable 2A-rated fire extinguisher for each 3,000 square feet of trench work area.",
+   "quote": "for each 3,000 square feet of thV^rench work area.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Trench work area; extinguisher rated 2A",
+   "part": 3,
+   "id": "F8",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Shoring is always installed from the top down.",
+   "quote": "Shoring is always installed from the top down",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Installation of shoring in a trench",
+   "part": 2,
+   "id": "F9",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Stack muck removed from the well at least 40 feet away from the edge of the well.",
+   "quote": "The muck removed from the well is stacked at a distance of not less than 40 feet from the edge of the well.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Muck removed from a well during well sinking, as stated by the Well Sinking Department",
+   "part": 4,
+   "id": "F10",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Workmen working inside the well should wear a padded tin helmet to protect their heads from falling objects.",
+   "quote": "In addition, the workmen in the well are advised to wear a padded tin helmet so that if, by chance anything falls on their heads they may not be",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Workmen inside the well during well sinking",
+   "part": 4,
+   "id": "F11",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Use specially constructed iron buckets when hoisting or lowering materials in the well.",
+   "quote": "the use of specially constructed iron buckets as shown in the sketch in the next page.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Hoisting or lowering of materials in a well; buckets are made in the departmental workshop",
+   "part": 4,
+   "id": "F12",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Accumulation of exhaust gases in the well is listed as a cause of accidents during well sinking.",
+   "quote": "(8) Accumulation of exhaust gases in the well.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Wells during sinking; the document gives no gas test or ventilation figures",
+   "part": 3,
+   "id": "F13",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Falling muck or boulders being hauled out of the well, and workmen slipping or falling, are listed causes of accidents in well sinking.",
+   "quote": "(6) Fall of muck or boulders that are hauled, (7) Slipping or falling of workmen,",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Well sinking work as listed by the Well Sinking Department",
+   "part": 4,
+   "id": "F14",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Caving of the well sides and collapse of mhots are listed causes of accidents in well sinking.",
+   "quote": "(4) Caving of sides, (5) Collapse of mhots,",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Well sinking work; the document says strong, stable mhots are to be built and the caving prevention is covered on page 208",
+   "part": 2,
+   "id": "F15",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Site a well uphill and 15 to 30 meters (50 to 100 feet) away from a latrine, barnyard, or other source of pollution.",
+   "quote": "a well should always be uphill and 15 to 30 meters (50 to 100 feet) away from a latrine, barnyard, or other source of pollution",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Locating a well relative to pollution sources",
+   "part": 1,
+   "id": "F16",
+   "usefulness": 0
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Before entering an old well, lower a lantern or candle; if the flame goes out, the well is dangerous to enter.",
+   "quote": "Before entering the well to inspect the old lining, check for a lack of oxygen by lowering a lantern or candle. If the flame remains lit, it is reasonably safe to enter the well. If the flame goes out, the well is dangerous to enter.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Checking an existing well for lack of oxygen before entry",
+   "part": 3,
+   "id": "F17",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Tie a rope around the person entering the well and have two strong workers on hand to pull them out in case of accident.",
+   "quote": "Tie a rope around the person entering the well and have two strong workers on hand to pull him out in case of accident.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Entering a well for inspection or work",
+   "part": 3,
+   "id": "F18",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Let the bailing bucket drop the last meter or meter and one-half (3 to 5 feet) so that it hits the bottom with some speed.",
+   "quote": "the last meter or meter and one-half (3 to 5 feet) so that it will hit the bottom with some speed",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Bailing bucket used to clean out a well drilled with the ram auger",
+   "part": 4,
+   "id": "F19",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Raise and drop the bailing bucket 1 to 2 meters (3 to 6 feet) repeatedly to pick up more soil from the bottom of the well.",
+   "quote": "The bucket is then repeatediy raised and dropped 1 to 2 meters (3 to 6 feet) to pick up more soil.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Bailing bucket used in a well drilled with the ram auger",
+   "part": 4,
+   "id": "F20",
+   "usefulness": 0
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "If cuttings are too thin for the auger but too thick for the bucket, pour a little water down the well to dilute them.",
+   "quote": "If the cuttings are too thin to be brought up with the auger but too thick to enter the bucket, pour a little water down the well to dilute them.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Auger drilling of a well",
+   "part": 4,
+   "id": "F21",
+   "usefulness": 0
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Remove loose rock and chip away old mortar from the upper 3 meters of the lining before pouring new concrete.",
+   "quote": "The first job is to prepare the upper 3 meters (10°) of the lining for concrete by removing loose rock and chipping away old mortar",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Relining an existing open dug well",
+   "part": 2,
+   "id": "F22",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Extend the new well lining 70 cm (27 1/2 inches) above the original ground surface.",
+   "quote": "Extend the lining 70cm (27 1/2\") above the original ground surface.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Concrete relining of a dug well",
+   "part": 2,
+   "id": "F23",
+   "usefulness": 0
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Make the manhole cover overlap its opening by 5 cm (2 inches) and fit it with a lock.",
+   "quote": "The manhole cover must overlap by 5cm (2”) and should be fitted with a lock",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Concrete well cover with manhole",
+   "part": 2,
+   "id": "F24",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Leave the chlorine in the pump and well for one day, then pump until the chlorine is gone.",
+   "quote": "Let the chlorine remain in the pump and well for one day and then pump it until the chlorine is gone.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Disinfecting a well after relining with chlorine solution",
+   "part": 2,
+   "id": "F25",
+   "usefulness": 0
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Have the well water tested several days after disinfection to confirm it is pure.",
+   "quote": "Have the well water tested several days after disinfection to be sure that it is pure.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Well water after chlorine disinfection",
+   "part": 5,
+   "id": "F26",
+   "usefulness": 0
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Pass the soil through a 1/4 inch (6 mm) screen to remove stones and other large particles before testing it.",
+   "quote": "Pass the soil through a 1/4\" (6mm) screen to remove stones and other large particles.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Field soil composition test for block making",
+   "part": 1,
+   "id": "F27",
+   "usefulness": 0
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Cover the jar tightly and shake the soil and water vigorously for two minutes.",
+   "quote": "Cover the jar tightly, and shake vigorously for two minutes.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Field soil composition test using a wide mouth jar",
+   "part": 1,
+   "id": "F28",
+   "usefulness": 0
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Let the soil and water settle for at least 30 minutes before reading the sand, silt, and clay layers.",
+   "quote": "Let settle for at least 30 minutes.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Field soil composition test using a wide mouth jar",
+   "part": 1,
+   "id": "F29",
+   "usefulness": 0
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Drop a ball of damp, screened earth from about 3 feet (1 m) onto hard ground; if it disintegrates, the soil needs more clay.",
+   "quote": "Drop the ball from a height of about 3 feet (1 m) onto hard ground. If the ball breaks into a few small pieces, the packing quality is good to fair. If it disintegrates the quality is poor and a soil mix with more clay sh",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Field compaction test on damp screened earth",
+   "part": 1,
+   "id": "F30",
+   "usefulness": 0
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "Unless you have substantial experience digging in the area and this soil type, do not leave a hand-dug hole unlined for more than 5 meters.",
+   "quote": "do not leaVe the hole unlined for more than 5 meters.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Unless you have substantial experience digging in this area and soil type, or training in identifying soils; hand-dug wells",
+   "part": 1,
+   "id": "F31",
+   "usefulness": 3
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "In loose soil such as damp sand, a shallow hole of about 1 to 5 meters can be dug before its sides may cave in.",
+   "quote": "shallow (1 to 5 meters) hole can be dug before",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Loose soil (example: damp sand); the document does not give this depth for other soils",
+   "part": 1,
+   "id": "F32",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "For new rope used under favorable conditions, the safe load is the breaking strength of the rope divided by 4.",
+   "quote": "These have been calculated by diViding the breaking strength of the rope by 4.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "New rope used under favorable conditions",
+   "part": 4,
+   "id": "F33",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "As rope ages or deteriorates, reduce the safe loads to one-half of the values in the chart.",
+   "quote": "As rope ages or deteriorates, progressively_ reduce safe loads to one-half of the values given.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Safe-load chart for rope; applies to aged or deteriorated rope",
+   "part": 4,
+   "id": "F34",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "Rope can lose up to half of its strength as it ages.",
+   "quote": "As rope ages it loses up to half its strength.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Rope in general, as stated for well construction",
+   "part": 4,
+   "id": "F35",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "For lowering tools and people, use 12 mm steel cable or 25 mm hemp rope.",
+   "quote": "cable or rope - 12 mm steel or 25 mm hemp;",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Lowering equipment list for hand-dug well construction",
+   "part": 4,
+   "id": "F36",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "Keep one large and two small buckets on hand for hand-dug well work.",
+   "quote": "buckets - 1 large, 2 small;",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Tools and equipment list for hand-dug well construction",
+   "part": 4,
+   "id": "F37",
+   "usefulness": 0
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "If there is no place to build a wash basin below the level of the well, locate it 10 meters from the well.",
+   "quote": "below the level of the well, it can be located 10 meters from the well.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Wash basin used for clothes washing, where no site below the well mouth is available",
+   "part": 4,
+   "id": "F38",
+   "usefulness": 0
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "Keep flammable gas in the excavation below 20 percent of its lower flammable limit, using ventilation if needed.",
+   "quote": "Adequate protection shall be taken such as providing ventilation, to prevent employee's exposure to an atmosphere containing a concentration of a flammable gas in excess of 20 percent of the lower flammable limit of the gas.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Trench excavations under Appendix A of the Cal/OSHA rules as quoted in the document.",
+   "part": 3,
+   "id": "F39",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "Keep retesting the excavation air as often as needed to ensure the atmosphere stays safe while controls are in use.",
+   "quote": "testing shall be conducted as often as necessary to ensure that the atmosphere remains safe.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "When controls are used to reduce atmospheric contaminants to acceptable levels.",
+   "part": 3,
+   "id": "F40",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "Provide a stairway, ladder, ramp or other safe means of exit in any trench 4 feet or more deep, so workers travel no more than 25 feet laterally to reach it.",
+   "quote": "A stairway, ladder, ramp or other safe means of egress shall be located in trench excavations that are 4 feet or more in depth so as to require no more than 25 feet of lateral travel for employees.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Trench excavations 4 feet or more in depth.",
+   "part": 4,
+   "id": "F41",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "Barricade or securely cover any well, pit or shaft.",
+   "quote": "All wells, pits, shafts, caissons, etc., shall be barricaded or securely covered.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Wells, pits, shafts and caissons as listed in the Appendix A shaft rules.",
+   "part": 4,
+   "id": "F42",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "Classify cohesive soil with an unconfined compressive strength of 1.5 tons per square foot (tsf) or greater as Type A, unless it is fissured, vibrated, previously disturbed or otherwise less stable.",
+   "quote": "Cohesive soils with an unconfined compressive strength of 1.5 tons per square foot (tsf) or greater.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Soil classification under Appendix A; not Type A if fissured, subject to vibration, previously disturbed, or in a sloped layered system dipping into the excavation at 4H:1V or steeper.",
+   "part": 1,
+   "id": "F43",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "Classify cohesive soil with an unconfined compressive strength greater than 0.5 tsf but less than 1.5 tsf as Type B.",
+   "quote": "(1) Cohesive soil with an unconfined compressive strength greater than 0.5 tsf but less than 1.5 tsf; or",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Soil classification under Appendix A.",
+   "part": 1,
+   "id": "F44",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "Classify cohesive soil with an unconfined compressive strength of 0.5 tsf or less as Type C.",
+   "quote": "(1) Cohesive soil with an unconfined compressive strength of 0.5 tsf or less; or",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Soil classification under Appendix A; Type C also covers granular soils, submerged soil and soil with water freely seeping.",
+   "part": 1,
+   "id": "F45",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "Classify each soil deposit based on at least one visual analysis and at least one manual analysis by a competent person.",
+   "quote": "The classification of the deposits shall be made based on the results of at least one visual and at least one manual analysis.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Soil classification by a competent person under Appendix A.",
+   "part": 1,
+   "id": "F46",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "If the lowest cross brace is more than 2.5 feet above the trench bottom, firmly embed the uprights or use a mudsill.",
+   "quote": "If the vertical distance from the center of the lowest cross brace to the bottom of the trench is to exceed 2.5 feet uprights are to be firmly imbedded, or a mudsill is to be used.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Timber shoring in trenches under the Construction Safety Order tables.",
+   "part": 2,
+   "id": "F47",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "Keep the lower brace no more than 36 inches from the bottom of the trench when sheeting is imbedded.",
+   "quote": "Maximum distance from lower brace to bottom of trench: 36 inches for imbedded sheeting.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Imbedded sheeting; the limit is 42 inches when mudsills are used.",
+   "part": 2,
+   "id": "F48",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "Do not rely on aluminum hydraulic shoring tables if vertical loads over 100 pounds are imposed on the centre of the hydraulic cylinders.",
+   "quote": "When vertical loads exceeding 100 pounds will be imposed on the center of hydraulic cylinders.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Aluminum hydraulic shoring tables in Appendix D, trenches less than 20 feet deep.",
+   "part": 2,
+   "id": "F49",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "Completely lag round shafts with 2-inch material, supported at intervals of no more than 4 feet by adjustable rings.",
+   "quote": "Round shafts shall be completely lagged with 2-inch material which is supported at intervals not greater than 4 feet by means of adjustable rings of metal or timber",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Round shafts in shafts other than hard compact soil.",
+   "part": 2,
+   "id": "F50",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "Do not go below any part of an exploration shaft where caving or groundwater seepage is noted or suspected.",
+   "quote": "The geotechnical specialist shall not descend below any portion of any exploration shaft where caving or groundwater seepage is noted or suspected.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Exploration shafts entered by a geotechnical specialist for subsurface investigation.",
+   "part": 5,
+   "id": "F51",
+   "usefulness": 3
+  }
+ ],
+ "quotes_not_found": 0,
+ "rejected_by_checker": [
+  {
+   "id": "S1/2",
+   "why": "Quote covers only exit requirement; shoring threshold in passage is over five feet, not four."
+  },
+  {
+   "id": "S1/10",
+   "why": "Claim adds 'only' and omits the required five-gallons-per-minute discharge condition (and rack/reel mounting)."
+  },
+  {
+   "id": "S1/12",
+   "why": "Omits passage's exception: in unstable soil, jacks are pulled out from above with ropes after employees leave."
+  },
+  {
+   "id": "S2/7",
+   "why": "Omits the stop depth (1 ft 6 in below ground) and that water-soaking is repeated with filling and tamping until the surface stops sinking."
+  },
+  {
+   "id": "S3/15",
+   "why": "Source says gas collects in enclosed spaces without air movement and below-ground silos are especially hazardous; claim omits this, so the one-week window misleadingly implies safety."
+  },
+  {
+   "id": "S4/8",
+   "why": "Omits note: no drainage pit where water table is under 3 m, due to contamination risk."
+  },
+  {
+   "id": "S5/1",
+   "why": "Omits the source's condition that testing applies to excavations greater than 4 feet deep; claim implies testing for any depth."
+  },
+  {
+   "id": "S5/10",
+   "why": "Omits the conditions that slopes may be laid back only with no distress and no surcharge loads; claim reads as an unconditional directive."
+  },
+  {
+   "id": "S5/13",
+   "why": "Reverses the direction: source says upper brace must not exceed one-half spacing from top, not be placed no lower than that."
+  }
+ ]
+}

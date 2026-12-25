@@ -1,0 +1,641 @@
+{
+ "question": "How do we lift and move heavy things with rope and tackle without dropping them?",
+ "parts": [
+  "How strong is this rope or chain, and what weakens it",
+  "Slings and angles",
+  "Block and tackle: pull needed",
+  "Poles, tripods and anchors",
+  "Checking gear and staying clear"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Basic Machines (US Navy, 1946)",
+   "link": "https://archive.org/details/BasicMachines10624",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "not stated",
+   "facts_kept": 7
+  },
+  {
+   "id": "S2",
+   "title": "Rigging Techniques, Procedures and Applications, FM 5-125 (US Army, 2001)",
+   "link": "https://archive.org/details/RiggingTechniquesProceduresAndApplicationsFM51252001",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "Distribution restriction stated: \"Approved for public release; distribution is unlimited.\" No open licence is stated.",
+   "facts_kept": 14
+  },
+  {
+   "id": "S3",
+   "title": "Rescue Manual, Module 4 (Ohio State University, 1989)",
+   "link": "https://files.eric.ed.gov/fulltext/ED330878.pdf",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "Copyright 1989 by The Ohio State University. All rights reserved.",
+   "facts_kept": 10
+  },
+  {
+   "id": "S4",
+   "title": "The Use of Ropes and Tackle (Washington State College)",
+   "link": "https://www.gutenberg.org/ebooks/56585",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "Project Gutenberg License: \"You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org.\"",
+   "facts_kept": 15
+  }
+ ],
+ "facts": [
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Because friction was left out of the calculation, a winch that works out to 12 horsepower on paper must in practice be larger than 12 hp.",
+   "quote": "Of course, you've left out all friction in this problem, so the winch motor would actually have to be larger than 12 hp.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Anchor winch example lifting an anchor in 2 minutes; the 12 hp figure is theoretical and ignores friction",
+   "part": 1,
+   "id": "F1",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "In a luff tackle with three rope parts supporting the load, each part carries one third of the load, so a 600-pound crate puts 200 pounds on each part.",
+   "quote": "If the crate weighs 600 pounds, then each of the three parts of the rope supports its share — 200 pounds.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Luff tackle with three parts of rope extending from the movable single block; ideal case with friction ignored",
+   "part": 3,
+   "id": "F2",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "To lift a 15-ton load 25 feet in 10 seconds at 70 percent efficiency, select at least a 200-horsepower motor.",
+   "quote": "This is the rate at which the engine must be able to work. To be on the safe side, you'd probably select a 200-horsepower auxiliary to do the job.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Elevator of 10 tons plus plane of 5 tons raised 25 feet in 10 seconds; overall mechanism efficiency 70 percent",
+   "part": 3,
+   "id": "F3",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "A pull of 1,000 pounds on the bale shackle is enough to keep a pelican hook closed over a heavy anchor.",
+   "quote": "A strain of only 1,000 pounds on the bale shackle can hold the hook closed when a 6%-ton anchor is dangling over the ship's side.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Chain stopper on an anchor chain; the source states the anchor weight as '6%-ton' in the scanned text",
+   "part": 4,
+   "id": "F4",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "On a chain stopper, the chain rests one inch from the hook's fulcrum and the bale shackle holds 13 inches from it, giving a mechanical advantage of 13.",
+   "quote": "If the chain rests against the hook one inch from the fulcrum, and the bale shackle is holding the hook closed 12+1 = 13 inches from the fulcrum, what's the mechanical advantage? It's 13.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Pelican hook in a chain stopper with the stated distances; the arm distances are given as the example values",
+   "part": 4,
+   "id": "F5",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "To secure an anchor chain, fasten one end of the chain stopper to a pad eye in the deck and lock the pelican hook over the anchor chain so the winch is relieved of the strain.",
+   "quote": "When you secure one end of the stopper to a pad eye in the deck and lock the pelican hook over the anchor chain, the winch is relieved of the strain.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Anchor held in the hawsepipe with a chain stopper; applies to anchor chain securing",
+   "part": 4,
+   "id": "F6",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "A rig rigged as the Fool's Tackle has zero mechanical advantage and will not work, so check the rope arrangement before pulling.",
+   "quote": "That's right. The mechanical advantage is zero. In fact, this rig is called the \"Fool's Tackle\" because it won't work.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Block-and-tackle rig in the chapter 2 review question (figure 107); the load on each part is 100 pounds in the worked example",
+   "part": 5,
+   "id": "F7",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "To find a rope's safe working capacity, divide its breaking strength (BS) by the factor of safety (FS).",
+   "quote": "To obtain the SWC of rope, divide the BS by a factor of safety (FS):",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Rope in general; the document gives this formula for fiber rope and applies it to wire rope as well",
+   "part": 1,
+   "id": "F8",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "For a new 1-inch Number 1 Manila rope with a 9,000-pound breaking strength, divide by a minimum FS of 4 to get a safe working capacity of 2,250 pounds.",
+   "quote": "divide its BS (9,000 pounds) by a minimum standard FS of 4. The result is a SWC of 2,250 pounds.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "New 1-inch diameter Number 1 Manila rope; minimum standard FS of 4",
+   "part": 1,
+   "id": "F9",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "As a rule of thumb for fiber rope, the safe working capacity in tons equals the rope diameter in inches squared, so a 1/2-inch rope gives about 1/4 ton.",
+   "quote": "The SWC, in tons, of a 1/ 2-inch diameter fiber rope would be 1/2 inch squared or 1/4 ton.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Fiber rope, only when tables are not available; the rule allows a FS of about 4",
+   "part": 1,
+   "id": "F10",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "As a rough rule of thumb for wire rope, square the diameter in inches and multiply by 8 to estimate the safe working capacity in tons; the table is more accurate.",
+   "quote": "As a rule of thumb, you can square the diameter of wire rope in, inches, and multiply by 8 to obtain the SWC in tons:",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Wire rope; the document says this rule may not agree with the table's factor of safety",
+   "part": 1,
+   "id": "F11",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Replace wire rope when 2.5 percent of its total wires are broken within the length of one lay.",
+   "quote": "Replace the wire rope when 2.5 per- cent of the total rope wi res are broken in the length of one lay",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Wire rope; one lay is the length along the rope that a strand makes one complete spiral around the core",
+   "part": 5,
+   "id": "F12",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Replace 6 x 37 wire rope when flat wear spots on the surface wires are as wide as 80 percent of the wire diameter.",
+   "quote": "Replace wire rope with 200 or more wires (6 x 37 class) when the surface wires show flat wear spots equal in wi dth to 80 percent of the di ameter of the wires.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Wire rope with 200 or more wires (6 x 37 class); for 6 x 7, 7 x 7, 7 x 19 rope the limit is 50 percent",
+   "part": 5,
+   "id": "F13",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Replace wire rope that is kinked, or that shows a popped core or broken wire strands sticking out from the core strand.",
+   "quote": "Replace the wire if it is kinked or if there is evidence of a popped core or broken wire strands protruding from the core strand.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Wire rope",
+   "part": 5,
+   "id": "F14",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Replace wire rope that shows an electrical arc strike, other thermal damage, or crushing damage.",
+   "quote": "Replace the wire rope if there is evidence of an electrical arc strike (or other thermal damage) or crushing damage.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Wire rope",
+   "part": 5,
+   "id": "F15",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "A new wrought-iron chain sling with 3/8-inch link stock has a single-sling vertical lift safe working capacity of 2,510 pounds.",
+   "quote": "3/8 2,510 4,350 3,555 2,510 8,700 7,110 5,020",
+   "context_quote": "Table 3-4. SWCs for chain slings (new wrought-iron chains) | Link Stock Diameter (Inches) | Single Sling Vertical Lift (pounds) | Double Sling 60° Angle (pounds) | Double Sling 45° Angle (pounds) | Double Sling 30° Angle (pounds) | Quadruple Sling 60° Angle (pounds) | Quadruple Sling 45° Angle (pounds) | Quadruple Sling 30° Angle (pounds)",
+   "kind": "data",
+   "limits": "New wrought-iron chains; single sling, vertical lift",
+   "part": 2,
+   "id": "F16",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Allow about 10 percent of the load's weight as friction for each sheave in a tackle system when calculating the pull needed.",
+   "quote": "Each sheave in the tackle system can be expected to create a resistance equal to about 10 percent of the weight of the load.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Block and tackle systems; the example adds this friction to the load",
+   "part": 3,
+   "id": "F17",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "To find the mechanical advantage of a compound tackle, multiply the MA of each simple system; two simple 4:1 systems give a total MA of 16:1.",
+   "quote": "The MA of each simple system is therefore equal to 4:1. You can then determine the MA of the compound system by multiplying together the MA of each simple system for a resulting MA of 16:1.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Compound tackle system made of two simple systems, each with four supporting lines; this is the simpler, less accurate method",
+   "part": 3,
+   "id": "F18",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Do not incline a gin pole more than 45 degrees from vertical or seven-tenths of its height, and do not use it to swing loads sideways.",
+   "quote": "It cannot be drifted (inclined) more than 45 degrees from the vertical or seven-tenths the height of the pole",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Gin pole used for vertical lifts of medium-weight loads to 10 to 50 feet",
+   "part": 4,
+   "id": "F19",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Undercut the front of a deadman's hole 15 degrees from vertical, facing the load, and dig the hole at right angles to the guy line.",
+   "quote": "undercut 15 degrees from the vertical at the front o f the hole facing the load",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Buried log or timber deadman anchor",
+   "part": 4,
+   "id": "F20",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "The anchorage for a 3/8-inch manila guy line must be able to hold 1,350 pounds of tension, which is the rope's breaking strength.",
+   "quote": "a tension of 1,350 pounds, which is the BS of the 3 /8-inch diameter manila rope.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Guy line made of 3/8-inch diameter manila rope",
+   "part": 4,
+   "id": "F21",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "For a two-person load (victim and rescuer), use a rescue rope with 9000 pounds tensile strength, based on a 15:1 safety factor.",
+   "quote": "The accepted safety factor is 15:1. Therefore, to safely hold a two-person load (victim and rescuer), a rescue rope with 9000 pounds tensile strength 9hould be used.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Two-person load (victim and rescuer); standards from NFPA 1983 (1985 edition), which take a one-person load as 300 pounds",
+   "part": 1,
+   "id": "F22",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Dyed nylon rope is slightly weaker than natural white nylon rope.",
+   "quote": "Dyed nylon rope is slightly weaker than natural white nylon rope.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Nylon rope; the document says surface dying weakens rope less than extrusion dying (dye mixed into raw nylon)",
+   "part": 1,
+   "id": "F23",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Look for hour-glass shapes or diameter changes in a rope, which may indicate possible core failures caused by overloading.",
+   "quote": "Hour-glass shapes or diameter changes due to overloading may indicate possible ccre failures.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Rope inspection; signs of overloading",
+   "part": 1,
+   "id": "F24",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Avoid all unnecessary contact of rope with gasoline, bleaches, battery acid, or other harsh chemicals.",
+   "quote": "To preserve the strength of a rope, avoid all unnecessary contact with gasoline, bleaches, battery acid, or other harsh chemical.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "All rescue rope",
+   "part": 1,
+   "id": "F25",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "If angle A exceeds 120 degrees, the weight or load on the system will be multiplied.",
+   "quote": "If tension is applied to the system so angle A exceeds 120 degrees the weight or load will be multiplied",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Rope systems with angle A; applies to anchors and rope, including Tyrolean and anchor systems",
+   "part": 2,
+   "id": "F26",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "To find the minimum rope length for a block and tackle, count the sheaves in both blocks, add one for the hauling line, and multiply by the length of pull.",
+   "quote": "count the number of sheaves in the two blocks and add one for the hauling line. This number multiplied by the length of pull of the block and tackle will determine the minimum length of rope needed.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Block and tackle systems",
+   "part": 3,
+   "id": "F27",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Use only aluminum blocks, and never use wooden blocks to raise a victim.",
+   "quote": "Use only blocks made from aluminum. Never use blocks made of wood to raise a victim.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Blocks used to raise a victim; all blocks must be OSHA approved",
+   "part": 3,
+   "id": "F28",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "If a rope cannot be trusted, retire it.",
+   "quote": "It is impossible to determine exactly when to retire a rope; however, if the rope cannot be trusted, retire it.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Any rope; the exact point of retirement cannot be determined",
+   "part": 5,
+   "id": "F29",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "The brakeperson should wear gloves and stay close to the rack at all times in a stable position.",
+   "quote": "The brake-person should wear gloves to help control the friction, and stay close to the rack at all times in a stable position to lesson the danger of falling.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Fixed brake lowering with a brake-bar rack",
+   "part": 5,
+   "id": "F30",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Use a small set of agreed signals such as 'down slow', 'down fast' and 'stop' when lowering with a brake-bar rack.",
+   "quote": "The most commonly used signals are \"down slow\", \"down fast\" and \"stop\".",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Brake-bar rack lowering; signals are given by one person only, usually the rescuer on the rope or the litter attendant",
+   "part": 5,
+   "id": "F31",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "A rope's safe load is usually taken as one sixth of its breaking strength.",
+   "quote": "The safe load is usually regarded as 1/6 of the breaking strength.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "General rope rule; the document says breaking strength and safe load are largely a matter of good judgment and experience.",
+   "part": 1,
+   "id": "F32",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "For new manila rope, breaking strength in pounds is found by squaring the diameter in inches and multiplying by 7200; this may vary by up to 15% from actual tests.",
+   "quote": "inches, and multiply this product by 7200. Result obtained from this rule may vary as much as 15% from actual tests.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "New manila rope only; an approximate rule.",
+   "part": 1,
+   "id": "F33",
+   "usefulness": 3
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "For new manila rope, the safe load is found by dividing the breaking strength by 6.",
+   "quote": "The safe load can be found by dividing the breaking strength by 6.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "New manila rope.",
+   "part": 1,
+   "id": "F34",
+   "usefulness": 3
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "For hemp rope, breaking strength in pounds is about 5400 times the square of the diameter in inches.",
+   "quote": "5400 times the square of the diameter in inches.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Hemp rope only; the document says hemp is approximately 3/4 as strong as manila.",
+   "part": 1,
+   "id": "F35",
+   "usefulness": 3
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "Tarring a rope lowers its strength by about 25%.",
+   "quote": "Tarring rope decreases the strength by about 25% because the high temperature of the tar injures the fibers.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Tarred rope compared with untarred rope.",
+   "part": 1,
+   "id": "F36",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "Four-strand rope is about 16% stronger than three-strand rope.",
+   "quote": "Four-strand rope has about 16% more strength than three-strand rope.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Comparison between the two rope constructions, as stated in the document.",
+   "part": 1,
+   "id": "F37",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "Keep rope in a dry place and out of the rain.",
+   "quote": "Keep rope in a dry place, do not leave it out in the rain.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "General rope storage; a wet rope should be stretched straight out to dry.",
+   "part": 5,
+   "id": "F38",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "On a well pipe hitch, pull all slack out of the coils before the first strain so the hitch does not slip.",
+   "quote": "in order to prevent slipping when the strain is first applied.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Hoisting pipe where no special clamp is available for the hoisting tackle.",
+   "part": 2,
+   "id": "F39",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "Each sheave in a block and tackle loses about 5% of the force passing over it to friction and rope bending.",
+   "quote": "of the rope to bending gives rise to a loss of about 5% of the force applied to the rope passing through each sheave.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Actual practice; the document's theoretical figures ignore friction.",
+   "part": 3,
+   "id": "F40",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "In the Figure 96 running tackle, a 100 lb pull on the free rope end gives 200 lb on the object, ignoring friction.",
+   "quote": "a force of 100 lbs. on the free end of the rope will give a resultant on the object of 200 lbs.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Figure 96 running tackle; friction neglected. The user must pull a longer distance than the load moves.",
+   "part": 3,
+   "id": "F41",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "A three fold purchase using a six part line has a theoretical mechanical advantage of 6:1 and an actual advantage of about 5.03:1.",
+   "quote": "theoretical mechanical advantage of 6:1 and an actual advantage of 5·03:1, assuming a loss of 5% of the force on the rope passing over each sheave.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Assumes a 5% loss of force on the rope passing over each sheave.",
+   "part": 3,
+   "id": "F42",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "A luff tackle made of one single block and one double block with a single rope gives a theoretical mechanical advantage of 4:1 in the case shown.",
+   "quote": "Ordinarily consisting of one single and one double block and a single rope, it gives a theoretical mechanical advantage of 4:1 in the case shown.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Arrangement shown in Fig. 100; theoretical value, friction not included.",
+   "part": 3,
+   "id": "F43",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "For a square lashing of a transom to an upright spar, make four turns or more.",
+   "quote": "Four turns or more are required.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Square lashing of a transom to an upright spar.",
+   "part": 4,
+   "id": "F44",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "For a tripod of three spars, make a clove hitch on an outer spar below the lashing and take eight or nine loose turns around the three spars.",
+   "quote": "Make a clove hitch on one of the outer spars below the lashing and take eight or nine loose turns around the three, as shown in Figure 94.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Three spars lashed as a gin or tripod, as in Figure 94.",
+   "part": 4,
+   "id": "F45",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "Do not make the final clove hitch of a square lashing on the spar side toward which the stress will come.",
+   "quote": "The final clove hitch should never be made around the spar on the side toward which the stress is to come, as it may jam and be difficult to remove.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Square lashing; the stress direction is the side to avoid.",
+   "part": 4,
+   "id": "F46",
+   "usefulness": 2
+  }
+ ],
+ "quotes_not_found": 3,
+ "rejected_by_checker": [
+  {
+   "id": "S1/2",
+   "why": "Quote places the 22° angle at point E, not at the load; passage doesn't establish that E is the load point."
+  },
+  {
+   "id": "S1/4",
+   "why": "Quote is a bare answer key; the piano, 36-foot lift and four-to-one setup are not in the source."
+  },
+  {
+   "id": "S1/5",
+   "why": "Givens (50 lb force, 18-inch crank, 9-inch drum) are absent from the source; quote is only the answer key."
+  },
+  {
+   "id": "S2/3",
+   "why": "Source says only 'some of these stresses' reach 50%, unnamed; claim drops 'some' and assigns it to all three."
+  },
+  {
+   "id": "S2/12",
+   "why": "Source divides load plus friction by MA 4; fall-line pull is 1,750 lb, so friction adds about 500 lb there, not 2,000."
+  },
+  {
+   "id": "S3/2",
+   "why": "Quote cuts off before the action; 'taken out of service' is not visible in the text."
+  },
+  {
+   "id": "S3/6",
+   "why": "Source says 120° itself is the 'often referred to' maximum safe value; 'below 120' and 'document calls' overstate it."
+  },
+  {
+   "id": "S3/10",
+   "why": "Omits that pickets suit only ordinary soil and pulls up to two tons, a limit that affects safety."
+  },
+  {
+   "id": "S4/8",
+   "why": "Source gives this wrap as one of two equally good scaffold hitches. It never says it will not turn in the sling, so that condition is unsupported."
+  }
+ ]
+}

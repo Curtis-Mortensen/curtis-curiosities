@@ -1,0 +1,654 @@
+{
+ "question": "How do we help a birth go safely and stop heavy bleeding afterwards, with no hospital?",
+ "parts": [
+  "Danger signs in pregnancy and labour, and when to move the mother",
+  "Clean birth: hands, surfaces, cutting and caring for the cord",
+  "Delivering the placenta safely",
+  "Stopping heavy bleeding: rubbing the womb, pressure, medicines",
+  "Fever and infection after birth"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Where Women Have No Doctor (Hesperian)",
+   "link": "https://archive.org/details/WhereWomenHaveNoDoctor",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "Copyright © 1997,2010 by Hesperian Foundation. All rights reserved. Hesperian Foundation encourages others to copy, reproduce, or adapt any or all parts of this book, provided the parts reproduced are distributed free or at cost, not for profit. Commercial use requires permission from Hesperian Foundation.",
+   "facts_kept": 13
+  },
+  {
+   "id": "S2",
+   "title": "Surgical Care at the District Hospital (WHO, 2003)",
+   "link": "https://iris.who.int/items/1e284841-5154-4d06-a6b8-9be55478e12a",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "© World Health Organization 2003. All rights reserved. Requests for permission to reproduce or translate WHO publications should be addressed to Publications, at the above address.",
+   "facts_kept": 15
+  },
+  {
+   "id": "S3",
+   "title": "The Ship's Medicine Chest and Medical Aid at Sea (USPHS, 2003)",
+   "link": "https://archive.org/details/gov.law.usphs.ships.2003",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "not stated",
+   "facts_kept": 0
+  },
+  {
+   "id": "S4",
+   "title": "A Book for Midwives (Hesperian)",
+   "link": "https://archive.org/details/ABookForMidwives",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "Copyright © 2004, 2009, 2010 by the Hesperian Foundation. The Foundation encourages copying, reproducing, or adapting parts of the book for local needs if distributed free or at cost, not for profit; commercial use requires permission from the Hesperian Foundation.",
+   "facts_kept": 6
+  },
+  {
+   "id": "S5",
+   "title": "Pregnancy, Childbirth, Postpartum and Newborn Care (WHO, 2015)",
+   "link": "https://iris.who.int/items/cd2796dd-aafb-4ffd-8964-99f5aaaf1e7c",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "© World Health Organization 2015. All rights reserved. Requests to reproduce or translate go to WHO Press through the WHO website.",
+   "facts_kept": 11
+  }
+ ],
+ "facts": [
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "If the mother has been in labor for more than 12 hours, or pushing for more than 1 hour, take her to a health center or hospital.",
+   "quote": "If the mother has been in labor for more than I 2 hours, or has been pushing for more than I hour; take her to a health center or hospital.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Too-long labor; times are for labor and for pushing as the document states them",
+   "part": 1,
+   "id": "F1",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "If labor has not started 12 hours after the waters broke, the woman and her baby could get a serious infection.",
+   "quote": "If labor has not started after 1 2 hours, the woman and her baby could get a serious infection.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Applies after the waters have broken",
+   "part": 1,
+   "id": "F2",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "A baby lying sideways cannot be born without an operation.",
+   "quote": "A baby lying sideways cannot be born without an operation.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Baby lying sideways (transverse) once labor has started",
+   "part": 1,
+   "id": "F3",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "If you have no new razor blade, boil rust-free scissors or a knife for 20 minutes just before cutting the cord.",
+   "quote": "if you boil them for 20 minutes just before cutting the cord.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "When no new razor blade is available",
+   "part": 2,
+   "id": "F4",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Do not put your fingers or anything else into the woman's vagina during birth.",
+   "quote": "Do not put your fingers or anything else in the woman's vagina.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "During labor and birth",
+   "part": 2,
+   "id": "F5",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Wear clean gloves during a birth; if you do not have gloves, use washed plastic bags.",
+   "quote": "wearing clean gloves during a birth. If you do not have gloves, use washed plastic bags.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Protection against HIV and hepatitis during birth",
+   "part": 2,
+   "id": "F6",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Check the top and bottom of the placenta and the membranes from the bag of waters to make sure everything has come out.",
+   "quote": "check the top and bottom of the placenta, and the membranes from the bag of waters.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "After the placenta is out",
+   "part": 3,
+   "id": "F7",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "After the placenta comes out, rub the top of the womb with one hand until it stays very hard.",
+   "quote": "When the placenta comes out, rub the top of the womb with one hand until it stays very hard.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Immediately after the placenta is delivered",
+   "part": 4,
+   "id": "F8",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "For bleeding after the placenta is out, inject oxytocin 10 units in the side of the thigh muscle.",
+   "quote": "oxytocin 10 units inject in the side of the thigh muscle",
+   "context_quote": "Medicines to stop bleeding from the womb after the placenta is out | Medicine: How much to give: When and how to give:",
+   "kind": "data",
+   "limits": "Bleeding from the womb after the placenta is out; can be repeated in 20 minutes if bleeding does not stop",
+   "part": 4,
+   "id": "F9",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Do not give ergometrine to a woman with high blood pressure.",
+   "quote": "Do not give ergometrine to a woman with high blood pressure.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Woman with high blood pressure",
+   "part": 4,
+   "id": "F10",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Signs of shock from heavy bleeding include a heart rate of more than 110 beats a minute.",
+   "quote": "very fast heart rate, more than I 1 0 beats a minute",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Shock caused by heavy bleeding; if conscious, lay her with feet higher than her head",
+   "part": 4,
+   "id": "F11",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "For fever with chills and feeling very hot, give ampicillin 500 mg by mouth every 6 hours until she can reach a hospital.",
+   "quote": "Give ampicillin, 500 mg by mouth every 6 hours, or inject 1 .2 million Units of procaine penicillin into her buttock or thigh, every 12 hours until you can get to a hospital.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Fever with chills where she feels very hot to touch; the document also gives procaine penicillin 1.2 million Units every 12 hours as an alternative",
+   "part": 5,
+   "id": "F12",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "For a seizure in labor, if possible inject magnesium sulfate 50% solution, 5 g deeply into each buttock muscle once, repeating after 4 hours if needed.",
+   "quote": "magnesium sulfate, 50% solution. Inject 5 g deeply into each buttock muscle once. Repeat after 4 hours if needed.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Seizures (fits) or eclampsia in labor, if the medicine is available",
+   "part": 1,
+   "id": "F13",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Treat any convulsion in a woman who is pregnant or has given birth within the last 48 hours as eclampsia, unless proved otherwise.",
+   "quote": "In general, convulsions in a woman who is pregnant or has been recently delivered (within 48 hours after delivery) should be managed as eclampsia, unless proved otherwise.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Pregnant women and women recently delivered (within 48 hours after delivery)",
+   "part": 1,
+   "id": "F14",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "If the fetal heart rate is below 100 or above 180 beats per minute during abruptio placentae with light to moderate bleeding, suspect fetal distress and deliver rapidly.",
+   "quote": "If the fetal heart rate is less than 100 or more than 180 beats per minute",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Abruptio placentae with light to moderate bleeding (the mother is not in immediate danger)",
+   "part": 1,
+   "id": "F15",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Heavy bleeding in pregnancy means a clean pad or cloth soaks through in less than 5 minutes.",
+   "quote": "Heavy bleeding: takes less than 5 minutes for a clean pad or cloth to be soaked",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Bleeding in early pregnancy (footnote definition in the diagnosis table)",
+   "part": 1,
+   "id": "F16",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Urine output below 400 ml in 24 hours that continues for 48 hours after delivery is a sign to consider referral for higher-level care.",
+   "quote": "Oliguria (less than 400 ml urine output in 24 hours) that persists for 48 hours after delivery",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Women after delivery with pre-eclampsia or eclampsia",
+   "part": 1,
+   "id": "F17",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "The first surgical scrub of the day should last at least 5 minutes, and later scrubs between consecutive clean operations at least 3 minutes.",
+   "quote": "It is usual that the first scrub of the day is longer (minimum 5 minutes) than any subsequent scrubs between consecutive clean operations (minimum 3 minutes).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Surgical team members who touch the sterile field before operations",
+   "part": 2,
+   "id": "F18",
+   "usefulness": 0
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "If the placenta is not expelled, give oxytocin 10 units by intramuscular injection if not already given for active management of the third stage.",
+   "quote": "If the placenta is not expelled, give oxytocin 10 units IM if not already done for active management of the third stage.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Retained placenta; intramuscular route",
+   "part": 3,
+   "id": "F19",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "If the placenta is still not delivered 30 minutes after oxytocin is given and the uterus is contracted, attempt controlled cord traction.",
+   "quote": "If the placenta is undelivered after 30 minutes of oxytocin stimulation and the uterus is contracted, attempt controlled cord traction.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Retained placenta after oxytocin stimulation",
+   "part": 3,
+   "id": "F20",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Avoid forceful cord traction and fundal pressure when delivering the placenta, because they may cause the uterus to invert.",
+   "quote": "Avoid forceful cord traction and fundal pressure as they may cause uterine inversion.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Delivery of the placenta",
+   "part": 3,
+   "id": "F21",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "For atonic uterus or postpartum bleeding, continue to massage the uterus to expel blood and blood clots, because trapped clots stop the uterus contracting well.",
+   "quote": "– Massage the uterus to expel blood and blood clots; blood clots trapped in the uterus will inhibit effective uterine contractions",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Postpartum haemorrhage with a soft, atonic uterus",
+   "part": 4,
+   "id": "F22",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "In placenta previa with bleeding after caesarean section, infuse oxytocin 20 units in 1 L of IV fluid at 60 drops per minute.",
+   "quote": "Infuse oxytocin 20 units in 1 L IV fluids (normal saline or Ringer’s lactate) at 60 drops per minute.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Bleeding from the placental site after caesarean section in placenta previa; IV fluid is normal saline or Ringer’s lactate",
+   "part": 4,
+   "id": "F23",
+   "usefulness": 0
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "If bleeding continues after uterine massage and oxytocic drugs, perform bimanual compression of the uterus and keep compressing until bleeding stops and the uterus contracts.",
+   "quote": "Perform bimanual compression of the uterus (Figures 12.2, 12.3) and maintain compression until bleeding is controlled and the uterus contracts",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Postpartum haemorrhage that continues despite other management",
+   "part": 4,
+   "id": "F24",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Do not pack the uterus, because packing is ineffective and wastes precious time.",
+   "quote": "Packing the uterus is ineffective and wastes precious time.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Postpartum haemorrhage",
+   "part": 4,
+   "id": "F25",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Use a bedside clotting test; if no clot forms after 7 minutes, or the clot breaks down easily, suspect coagulopathy.",
+   "quote": "assess clotting status using a bedside clotting test; failure of a clot to form after 7 minutes or a soft clot that breaks down easily suggests coagulopathy.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Postpartum haemorrhage with continuing bleeding",
+   "part": 4,
+   "id": "F26",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "If signs of infection such as fever or foul-smelling vaginal discharge appear after retained placenta, give antibiotics as for metritis.",
+   "quote": "If there are signs of infection (fever, foul-smelling vaginal discharge), give antibiotics as for metritis.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Retained placenta with signs of infection",
+   "part": 5,
+   "id": "F27",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Continue antibiotics until the woman has been free of fever for 48 hours.",
+   "quote": "Give antibiotics until the woman is fever-free for 48 hours",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Antibiotic treatment for complications of abortion",
+   "part": 5,
+   "id": "F28",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "Soak tools that have been used at a birth or procedure in bleach solution for at least 20 minutes before cleaning them.",
+   "quote": "Tools that have been used must be soaked for at least 20 minutes in bleach solution (see page 57).",
+   "context_quote": "Clean and sterilize tools. Section: 1. Soak your tools",
+   "kind": "instructions",
+   "limits": "Tools used at a birth, exam, or procedure; the bleach solution strength is on page 57, which is not in the excerpt.",
+   "part": 2,
+   "id": "F29",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "After washing a thermometer, soak it in alcohol for 20 minutes.",
+   "quote": "After washing, it is best to soak the thermometer in alcohol for 20 minutes.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Thermometers. Use ethyl, isopropyl, or medical alcohol (ethanol); do not reuse the alcohol.",
+   "part": 2,
+   "id": "F30",
+   "usefulness": 0
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "To stop bleeding after the baby is born, or to deliver the placenta, inject oxytocin 10 Units into the muscle and repeat after 10 minutes if needed.",
+   "quote": "inject 10 Units in the muscle. Repeat after 1 0 minutes if needed.",
+   "context_quote": "oxytocin. Often comes in: 1 0 Units in 1 ml for injection.",
+   "kind": "instructions",
+   "limits": "Oxytocin injection of 10 Units in 1 ml; for delivery of the placenta (p. 228) or bleeding after the baby is born (p. 231).",
+   "part": 4,
+   "id": "F31",
+   "usefulness": 3
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "Do not use oxytocin to start or speed up labor, because it can make the womb contract so strongly that it tears open.",
+   "quote": "WARNING: Do not use oxytocin to start or speed up labor.",
+   "context_quote": "oxytocin",
+   "kind": "hazard",
+   "limits": "Oxytocin used for labor or abortion; the document warns it must not be used for these purposes.",
+   "part": 4,
+   "id": "F32",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "For infection after birth, give ampicillin 2 g by mouth or into the muscle for the first dose, then 1 g 4 times a day until fever has been gone for 48 hours.",
+   "quote": "give 2 g by mouth or injected into muscle for the first dose, then give 1 g 4 times a day until fever has been gone for 48 hours.",
+   "context_quote": "ampicillin. How to use: For infection after birth (see p. 271)",
+   "kind": "instructions",
+   "limits": "Infection after birth; do not give to someone allergic to drugs in the penicillin family. Give other antibiotics too.",
+   "part": 5,
+   "id": "F33",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "For infection during labor, give ampicillin 2 g by mouth 4 times a day for 7 to 10 days, and also give metronidazole.",
+   "quote": "give 2 g by mouth 4 times a day for 7 to 1 0 days. Also give metronidazole.",
+   "context_quote": "ampicillin. How to use: For infection during labor (see p. 179)",
+   "kind": "instructions",
+   "limits": "Infection during labor; do not give to someone allergic to drugs in the penicillin family.",
+   "part": 5,
+   "id": "F34",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "For convulsions, give diazepam 10 mg IV slowly over 2 minutes as the loading dose.",
+   "quote": "Give diazepam 10 mg IV slowly over 2 minutes.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Loading dose IV for convulsions when magnesium sulphate toxicity occurs or magnesium sulphate is not available, per the document's eclampsia section.",
+   "part": 1,
+   "id": "F35",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "Give diazepam 40 mg in 500 ml IV fluids (normal saline or Ringer's lactate) over 6-8 hours, to keep the woman sedated but rousable.",
+   "quote": "Give diazepam 40 mg in 500 ml IV fluids (normal saline or Ringer’s lactate) titrated over 6-8 hours",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Maintenance dose of diazepam after the loading dose, in eclampsia treatment.",
+   "part": 1,
+   "id": "F36",
+   "usefulness": 1
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "Stop the diazepam maintenance dose if breathing is below 16 breaths per minute.",
+   "quote": "Stop the maintenance dose if breathing <16 breaths/minute.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Diazepam maintenance dose in eclampsia treatment.",
+   "part": 1,
+   "id": "F37",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "Do not give more than 100 mg of diazepam in 24 hours.",
+   "quote": "Do not give more than 100 mg in 24 hours.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Diazepam in eclampsia treatment, as stated in the document's diazepam section.",
+   "part": 1,
+   "id": "F38",
+   "usefulness": 1
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "If birth is imminent (bulging, thin perineum during contractions, visible fetal head), transfer the woman to a labour room and proceed as for childbirth.",
+   "quote": "transfer woman to labour room and proceed as on D1-D28",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Only when birth is imminent; otherwise the woman is referred urgently to hospital.",
+   "part": 1,
+   "id": "F39",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "Give misoprostol 4 tablets (800 µg) under the tongue.",
+   "quote": "4 tablets (800µg) under the tongue",
+   "context_quote": "Misoprostol  Arthemeter  Quinine*",
+   "kind": "data",
+   "limits": "Only if IV oxytocin is not available or bleeding does not respond to oxytocin; one tablet is 200 µg.",
+   "part": 4,
+   "id": "F40",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "Continue bimanual uterine compression until bleeding stops; check that there is no bleeding when the compression is released.",
+   "quote": "Continue compression until bleeding stops (no bleeding if the compression is released).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Heavy postpartum bleeding that persists despite uterine massage and oxytocin/ergometrine treatment.",
+   "part": 4,
+   "id": "F41",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "Apply pressure above the umbilicus to stop bleeding.",
+   "quote": "Apply pressure above the umbilicus to stop bleeding.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Aortic compression for heavy bleeding that continues; keep pressure until the femoral pulse is not felt.",
+   "part": 4,
+   "id": "F42",
+   "usefulness": 1
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "Send the mother to a hospital or health centre immediately, without waiting, if more than 2 or 3 pads are soaked in 20-30 minutes after delivery.",
+   "quote": "more than 2 or 3 pads soaked in 20-30 minutes after delivery OR",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Postpartum vaginal bleeding; a danger sign to advise the woman to go immediately, day or night.",
+   "part": 4,
+   "id": "F43",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "Wait for a strong uterine contraction (2-3 minutes), then deliver the placenta by controlled cord traction.",
+   "quote": "Await strong uterine contraction (2-3 minutes) and deliver placenta by controlled cord traction:",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Third stage of labour, after 30 minutes of oxytocin, when the placenta is not delivered and the woman is not bleeding.",
+   "part": 3,
+   "id": "F44",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "If the placenta does not descend within 30-40 seconds of controlled cord traction, release both cord traction and counter traction.",
+   "quote": "If placenta does not descend during 30-40 seconds of controlled cord traction, release both cord",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Third stage of labour, during controlled cord traction.",
+   "part": 3,
+   "id": "F45",
+   "usefulness": 3
+  }
+ ],
+ "quotes_not_found": 0,
+ "rejected_by_checker": [
+  {
+   "id": "S1/7",
+   "why": "Omits the quote's explicit warning 'Do not pull hard'; the claim's 'firmly' alone could be read as forceful traction."
+  },
+  {
+   "id": "S1/11",
+   "why": "Omits the contraindication 'Do not give ergometrine to a woman with high blood pressure', which changes whether the instruction is safe."
+  },
+  {
+   "id": "S1/12",
+   "why": "Gives an unqualified ergometrine schedule, omitting the high-blood-pressure contraindication stated right after it in the same table."
+  },
+  {
+   "id": "S2/15",
+   "why": "Omits gentamicin and metronidazole; the source gives ampicillin as part of a three-drug regimen, not alone."
+  },
+  {
+   "id": "S4/3",
+   "why": "Omits the condition that wrapping in cloth or heavy paper is only allowed when sterilizing by baking."
+  },
+  {
+   "id": "S4/4",
+   "why": "Quote is a question about a woman's previous labor in a history checklist, not a stated current danger sign."
+  },
+  {
+   "id": "S4/5",
+   "why": "Quote asks whether a past birth had long pushing; the claim presents it as a general current danger sign."
+  },
+  {
+   "id": "S4/10",
+   "why": "Omits warnings: avoid in liver or kidney problems, and liver damage risk after alcohol or regular daily use."
+  },
+  {
+   "id": "S5/1",
+   "why": "Omits the trigger condition: hydralazine is given only if diastolic BP is >110 mmHg (or magnesium toxicity or unavailability)."
+  },
+  {
+   "id": "S5/7",
+   "why": "Timing 'after the birth of all babies' is not in the quote; the passage places the oxytocin dose in a different step."
+  },
+  {
+   "id": "S5/14",
+   "why": "Omits the 'DO NOT give the mother oxytocin' warning that appears directly with the manual removal step."
+  },
+  {
+   "id": "S5/15",
+   "why": "Timing is wrong: the ampicillin prophylaxis is listed as part of preparation before manual removal, not after it."
+  },
+  {
+   "id": "S5/16",
+   "why": "Omits the conditions (fever >38.5°C, foul-smelling lochia, or ruptured membranes ≥18 hours) and the gentamicin every-8-hours interval."
+  }
+ ]
+}

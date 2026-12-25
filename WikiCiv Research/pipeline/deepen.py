@@ -26,7 +26,7 @@ Parts of the question:
 From the document below, pull out up to 16 facts a person with few tools could act on: amounts, temperatures, times, sizes, steps, signs to look for, dangers. Skip history, policy and general remarks. Prefer facts that give a number or a clear step, and spread them over the parts the document covers.
 - claim: one plain sentence in English that makes sense by itself, keeping units and conditions. Say what to do or what is true, not what the document discusses.
 - quote: copied character for character from ONE continuous place in the document, 6 to 45 words. It must contain the numbers used in the claim. For a table, copy the row, and put the table title, headings and units in context_quote.
-- limits: where or when it applies.
+- limits: where or when it applies. When a time, dose or amount depends on a method, tool, strength, age or body weight, name it here, exactly as the document gives it. If the document text does not show which one it is, leave the fact out.
 Return an empty list if nothing helps. Do not use outside knowledge.
 
 DOCUMENT: {document['title']}

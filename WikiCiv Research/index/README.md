@@ -1,6 +1,6 @@
 # The index: start here
 
-47 answer cards for a community rebuilding after a global catastrophe: 21 finished cards, and 26 test cards made to find out which sources work best. For the wider map of 662 topics, see [the atlas](../atlas/README.md). Statements carry a fact number that leads to an exact quote and its source. The few lines without one are marked as a reviewer's note or as our own test.
+49 answer cards for a community rebuilding after a global catastrophe: 21 finished cards, 26 test cards made to find out which sources work best, and the first 2 of 25 "life" cards. For the wider map of 662 topics, see [the atlas](../atlas/README.md). Statements carry a fact number that leads to an exact quote and its source. The few lines without one are marked as a reviewer's note or as our own test.
 
 **These cards are a starting point, not a manual.** AI wrote and checked them. No human expert has. Before staking a life on one, read the quoted source and ask someone who knows the subject.
 
@@ -14,6 +14,15 @@
 | [Medicines made locally](cards/09-local-medicines.md) | Good | Making chlorine from salt water |
 | [What people need to eat](cards/21-feeding-people.md) | Good | Food per hectare for maize and beans |
 | [Storing food](cards/11-storing-food.md) | Good | Salting meat |
+
+### The life cards
+
+25 questions where a mistake can kill, each read from books chosen on purpose. The reading is done: 1,456 checked facts wait in `facts/`, files 48 to 72. Only two cards are written so far, because the tokens ran out. A larger AI model read both for missing dangers, but did not check every line.
+
+| Card | How useful | Main gap |
+|---|---|---|
+| [Cleaning and closing wounds](cards/50-cleaning-and-closing-wounds.md) | Good. Read its safety notes first: the sources disagree about tourniquets | How much water to use |
+| [Digging without cave-ins](cards/58-digging-without-cave-ins.md) | Good on edges and supports. Read its safety notes first | Slope angles for each soil |
 
 ## Grow food
 

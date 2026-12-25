@@ -3,6 +3,8 @@
 #   handbooks, old books, papers, reports, wikis, or a language code for papers in that language.
 # "each" is how many documents every arm may read. "topics" link the probe to the topic tree.
 # The key words after each part help the script find the right pages in long books.
+from life_plans import BOOKS, LIFE
+
 P = lambda id, question, assumption, topics, searches, parts, arms, each=5, **more: {"id": id, "question": question, "assumption": assumption, "topics": topics.split(), "searches": searches, "parts": parts, "arms": dict.fromkeys(arms) if not isinstance(arms, dict) else arms, "each": each, **more}
 FAIR = ["handbooks", "old books", "papers"]
 
@@ -161,3 +163,6 @@ PROBES += [
 P("46-wagon-wheel-chosen-shelf", "How do we build and tyre a wooden wagon wheel?", "A hand-picked shelf beats automatic searching", "T056 T057 T058 T059 T604", [], next(p["parts"] for p in PROBES if p["id"].startswith("28")), {"chosen shelf": [("https://archive.org/download/modernblacksmith00holm/modernblacksmith00holm_djvu.txt", "Modern Blacksmithing, Rational Horse Shoeing and Wagon Making (Holmstrom, 1904)"), ("https://archive.org/download/gri_33125000005005/gri_33125000005005_djvu.txt", "The Coach-Makers' Illustrated Hand-Book (1875)"), ("https://archive.org/download/practicalblacks03richgoog/practicalblacks03richgoog_djvu.txt", "Practical Blacksmithing, a volume with wheel and tire work (Richardson, 1889 to 1891)"), ("https://archive.org/download/practicalblacksm00richrich/practicalblacksm00richrich_djvu.txt", "Practical Blacksmithing (Richardson, 1888)"), ("https://archive.org/download/practicalblacks02richgoog/practicalblacks02richgoog_djvu.txt", "Practical Blacksmithing, another volume (Richardson, 1889 to 1891)")]}, 5),
 P("47-growing-wheat-chosen-shelf", "How do we grow wheat, barley, rye and oats by hand, and how much will we get?", "A hand-picked shelf beats automatic searching", "T633", [], next(p["parts"] for p in PROBES if p["id"].startswith("23")), {"chosen shelf": [("https://archive.org/download/cerealsinamerica00hunt/cerealsinamerica00hunt_djvu.txt", "The Cereals in America (Hunt, 1904)"), ("https://archive.org/download/cu31924000349252/cu31924000349252_djvu.txt", "Wheat, Oats, Barley, Rye and Buckwheat, Corn, Hay and Pasture Crops (1911)"), ("https://archive.org/download/wheatcultureinte00kill/wheatcultureinte00kill_djvu.txt", "Wheat Culture in Tennessee (Killebrew, 1877)"), ("https://archive.org/download/dryfarmingsystem00widt/dryfarmingsystem00widt_djvu.txt", "Dry-Farming (Widtsoe, 1919)"), ("https://archive.org/download/small-scale-grain-raising/small-scale-grain-raising_djvu.txt", "Small-Scale Grain Raising (Logsdon, 1977)"), ("https://archive.org/download/smutdiseasesofwh00niel/smutdiseasesofwh00niel_djvu.txt", "Smut Diseases of Wheat, Barley, Oats and Rye (1989)")]}, 6),
 ]
+
+# ---- The 25 life questions, each with a shelf chosen by the supervising model. See life_plans.py. ----
+PROBES += [P(id, question, "Chosen shelves give safer, fuller cards", topics, [], parts, {"chosen shelf": [BOOKS[b] for b in books]}, len(books)) for id, question, topics, parts, books in LIFE]

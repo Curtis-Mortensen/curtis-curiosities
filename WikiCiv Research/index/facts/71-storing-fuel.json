@@ -1,0 +1,472 @@
+{
+ "question": "How do we store and handle petrol, diesel and paraffin without fire or poisoning?",
+ "parts": [
+  "Why petrol vapour is dangerous",
+  "Containers and buildings: kind, distance, airflow",
+  "Pouring, static and refuelling",
+  "Putting out a fuel fire",
+  "Paraffin in lamps and stoves, and swallowing or breathing fuel"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "The Safe Use and Storage of Gasoline and Kerosene on the Farm (USDA, 1932)",
+   "link": "https://archive.org/details/CAT87204868",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "not stated",
+   "facts_kept": 13
+  },
+  {
+   "id": "S2",
+   "title": "The Ship's Medicine Chest and Medical Aid at Sea (USPHS, 2003)",
+   "link": "https://archive.org/details/gov.law.usphs.ships.2003",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "not stated",
+   "facts_kept": 7
+  },
+  {
+   "id": "S3",
+   "title": "Safe Use and Storage of Gasoline and Kerosene on the Farm (USDA, 1945)",
+   "link": "https://archive.org/details/CAT87207633",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "not stated",
+   "facts_kept": 14
+  }
+ ],
+ "facts": [
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Gasoline vapour mixed with air is explosive only within a narrow range, about 1½ to 6 per cent vapour by volume.",
+   "quote": "In other words, the explosive range is between iy 2 and about 6 per cent of gasoline vapor.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "gasoline vapour mixed with air; the bulletin's OCR text reads 'iy 2' for the lower limit, read here as 1½",
+   "part": 1,
+   "id": "F1",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Kerosene generally has a flash point above 100° F, while gasoline's flash point can fall below 0° F.",
+   "quote": "Generally kerosenes have flash points 6 above 100° F., whereas the flash points of gasoline will range down to lower than 0° F.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "comparison of kerosene and gasoline as described in the bulletin; '6' is a footnote marker in the source",
+   "part": 1,
+   "id": "F2",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Outside buildings, store gasoline in steel drums of no more than 60 gallons, equipped with a pump, at least 75 feet from the nearest building.",
+   "quote": "Outside buildings, gasoline should be stored in substantially constructed steel drums (fig. 4) of not more than 60 gallons capacity, equipped with a pump, the drum or drums being at least 75 feet from the nearest building",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "outside buildings; steel drums with a pump",
+   "part": 2,
+   "id": "F3",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "An approved underground gasoline tank with a pump should be at least 10 feet from the nearest building.",
+   "quote": "or in an approved underground tank (fig. 5) equipped with a pump, the tank being at least 10 feet from the nearest building.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "outside buildings; approved underground tank equipped with a pump",
+   "part": 2,
+   "id": "F4",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Paint all gasoline containers red and mark them with the word GASOLINE in a conspicuous manner.",
+   "quote": "All containers for gasoline should be red, and the word GASOLINE should be painted on them in a conspicuous manner.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "gasoline containers",
+   "part": 2,
+   "id": "F5",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Before starting an engine in a confined space, open doors and windows to ventilate it and remove carbon monoxide.",
+   "quote": "Before starting engines in confined spaces always open doors and windows in order to provide ventilation and permit the removal of carbon monoxide.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "engines not equipped with a fixed exhaust to the outside of the building",
+   "part": 2,
+   "id": "F6",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "When pouring gasoline between containers, ground the containers or other equipment, or keep them in contact with the ground, to prevent static sparks.",
+   "quote": "To prevent such an occurrence the containers or other equipment should be grounded or be in contact with the ground.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "pouring or transferring gasoline; static charge from flowing or poured gasoline",
+   "part": 3,
+   "id": "F7",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Before putting a refuelling nozzle into a vehicle's tank, touch the nozzle to a metal part of the vehicle.",
+   "quote": "An additional precaution is to touch the filling nozzle to some metal part of the automobile or tractor before placing it in the mouth of the tank.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "filling the tank of a tractor or automobile with a metal nozzle",
+   "part": 3,
+   "id": "F8",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Replace caps, plugs or bungs on gasoline and kerosene drums immediately after the container is emptied.",
+   "quote": "Drums for gasoline and kerosene should be provided with caps, plugs, or bungs, and these should always be replaced immediately after the container is emptied.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "gasoline and kerosene drums",
+   "part": 3,
+   "id": "F9",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Gasoline and kerosene fires are best put out by smothering them with foam or gas.",
+   "quote": "Gasoline and kerosene fires are best extinguished by smothering, as by a foam or gas.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "gasoline and kerosene fires; the bulletin recommends foam, carbon dioxide, carbon tetrachloride and loaded-stream extinguishers",
+   "part": 4,
+   "id": "F10",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "If necessary, a carbon tetrachloride extinguisher stream can be directed at a fire from a distance of 20 feet, though it is most effective close to the fire.",
+   "quote": "in case of necessity it can be directed from a distance of 20 feet.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "carbon tetrachloride extinguisher; small fires in flammable liquids in vats, open vessels or on floors",
+   "part": 4,
+   "id": "F11",
+   "usefulness": 0
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Never fill kerosene lamps, lanterns, heaters or stoves while they are burning.",
+   "quote": "They should never be filled while burning.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "kerosene lamps, heaters, stoves, incubators, brooders and lanterns",
+   "part": 5,
+   "id": "F12",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Carbon tetrachloride used in a closed room can overcome people even when only one gallon is used, so use it outdoors in any considerable quantity.",
+   "quote": "Persons have been overcome by using only a gallon of it in a closed room.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "carbon tetrachloride used for dry-cleaning at home; the source calls it toxic (slightly anaesthetic)",
+   "part": 5,
+   "id": "F13",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Material Safety Data Sheets (MSDS) are available for all hazardous materials and should be provided when the material is purchased.",
+   "quote": "Material Safety Data Sheets (MSDS) are available for all hazardous materials. Personnel who use the materials should be trained on the content of the MSDS.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Hazardous materials aboard ship, such as oils, paints and cleaning supplies.",
+   "part": 2,
+   "id": "F14",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "An MSDS for a hazardous material should describe its proper storage methods and fire precautions.",
+   "quote": "The MSDS will provide information on content, exposure limits, health effects, actions to take in case of a spill, personal protective equipment to use, conditions and materials to avoid, proper storage methods, fire precautions, and more.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Hazardous materials aboard ship; applies to whatever the specific product's MSDS states.",
+   "part": 2,
+   "id": "F15",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Contact the manufacturer or distributor of a hazardous material to obtain its MSDS if the MSDS is missing.",
+   "quote": "Contact the manufacturer or distributor of the material if a MSDS is missing.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Hazardous materials aboard ship.",
+   "part": 2,
+   "id": "F16",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Ensure personnel have personal protective equipment available to safely use any hazardous material.",
+   "quote": "It is important to ensure personnel have the personal protective equipment available to safely use any hazardous material.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Personnel handling hazardous materials aboard ship.",
+   "part": 3,
+   "id": "F17",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Anyone who plans to use a respirator onboard must be properly trained, fit tested and medically evaluated before use.",
+   "quote": "Any person who plans to use a respirator onboard must be properly trained and fit tested and medically evaluated prior to use.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Respirator use aboard ship.",
+   "part": 1,
+   "id": "F18",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Vapours from volatile chemicals such as gasoline can be extremely dangerous when inhaled, and many cause permanent brain damage.",
+   "quote": "Examples are gasoline, glue, lighter fluids (butane), paint, wet markers, propellants in aerosol spray cans, and nitrous oxide.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Volatile chemicals inhaled as abuse; the document's statement on vapour danger is a separate sentence in the same section.",
+   "part": 1,
+   "id": "F19",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Inhaled vapours from volatile chemicals can be extremely dangerous, and many cause permanent brain damage.",
+   "quote": "The vapors they produce can be extremely dangerous when inhaled; many cause permanent brain damage.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Volatile chemicals such as gasoline when inhaled; the document gives no dose or exposure level.",
+   "part": 1,
+   "id": "F20",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Gasoline vapour in air does not explode if it is below 1.4 parts or above 6 parts per 100 parts by volume of air.",
+   "quote": "In 100 parts by volume of air and gasoline, an explosion will not take place if there is less than 1.4 or more than 6 parts of gasoline vapor.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Gasoline vapour mixed with air, expressed as parts by volume per 100 parts of air and gasoline",
+   "part": 1,
+   "id": "F21",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Gasoline gives off explosive vapours at any ordinary temperature, because its flash point is 0° F. or lower.",
+   "quote": "Gasoline has a flash point of 0° F. or lower, which means that it will give off explosive vapors at any ordinary temperature.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Gasoline; flash point of 0° F. or lower",
+   "part": 1,
+   "id": "F22",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "If gasoline must be carried into a building, use containers of no more than 1-gallon capacity.",
+   "quote": "If it is necessary to carry gasoline into buildings, containers of not more than 1-gallon capacity should be used.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Gasoline carried into buildings; approved safety cans are suggested",
+   "part": 2,
+   "id": "F23",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Do not store or handle kerosene in open containers in any building.",
+   "quote": "Kerosene should not be stored or handled in open containers in any building.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Kerosene in buildings",
+   "part": 2,
+   "id": "F24",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Before starting an engine in a confined space, open doors and windows to provide ventilation.",
+   "quote": "Before starting engines in confined spaces always open doors and windows in order to provide ventilation and permit the escape of carbon monoxide.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Gasoline and kerosene engines in confined spaces; does not apply to engines with a fixed exhaust to the outside of the building",
+   "part": 2,
+   "id": "F25",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Do not pour gasoline near open flames, lights, or running engines and motors.",
+   "quote": "Consequently such pouring should not be done near open flames or lights, or near engines and motors while they are running.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Pouring gasoline from one container into another",
+   "part": 3,
+   "id": "F26",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "When pouring gasoline from a can through a funnel, keep the can's mouth touching the funnel and the funnel touching the receiving container to prevent a static spark.",
+   "quote": "of the container from which the gasoline is being poured in contact with the funnel, and the funnel in turn in direct contact with the receptacle being filled.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Pouring gasoline from a can or drum into another container with a funnel",
+   "part": 3,
+   "id": "F27",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "When filling a tractor, automobile or gas engine tank, keep the metal nozzle of the hose touching the tank mouth to prevent a static spark.",
+   "quote": "keep the metal nozzle of the hose in contact with the mouth of the tank, thus preventing the passage of a static spark.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Filling tractor, automobile or gas engine tanks from a hose",
+   "part": 3,
+   "id": "F28",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Never pour kerosene or gasoline on a fire.",
+   "quote": "Never pour kerosene or gasoline on a fire,",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Any fire involving kerosene or gasoline",
+   "part": 4,
+   "id": "F29",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "A foam extinguisher stream can be aimed effectively from up to 30 to 40 feet away if necessary.",
+   "quote": "In case of necessity it can be directed effectively from a distance as great as 30 to 40 feet.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Foam extinguisher; the stream is usually most effective when used close to the fire",
+   "part": 4,
+   "id": "F30",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "For small fires of lubricating oils and greases, mix 10 pounds of soda with 1 bushel of sawdust and spread it rapidly over the entire surface.",
+   "quote": "in the proportion of 10 pounds of soda to 1 bushel of sawdust, is effective on small fires of lubricating oils and greases in open vessels or on floors when the mixture is applied rapidly and is spread over the entire surface.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Small fires in open vessels or on floors; soda means sodium bicarbonate",
+   "part": 4,
+   "id": "F31",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Never fill kerosene lamps, heaters or stoves while they are burning.",
+   "quote": "They should never be filled while burning.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Kerosene lamps, heaters, stoves, incubators, brooders and lanterns",
+   "part": 5,
+   "id": "F32",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "To put out a lit lamp, lantern or heater, turn the wick down a little and blow over the top of the burner.",
+   "quote": "In extinguishing lighted lamps, lanterns, and heaters turn down the wick a little and put out the flame by blowing over the top of the burner.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Lighted lamps, lanterns and heaters; blowing from underneath or turning the wick very low is dangerous",
+   "part": 5,
+   "id": "F33",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Do not place kerosene lamps or lanterns above stoves or in other warm places.",
+   "quote": "Do not place kerosene lamps or lanterns above stoves or in other warm places.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Kerosene lamps and lanterns; heating causes vapours that cause flaring",
+   "part": 5,
+   "id": "F34",
+   "usefulness": 2
+  }
+ ],
+ "quotes_not_found": 1,
+ "rejected_by_checker": [
+  {
+   "id": "S1/3",
+   "why": "Omits the source's exception: special storage rooms and fire-resistive buildings are excluded from the 1-gallon limit."
+  },
+  {
+   "id": "S1/6",
+   "why": "Omits the alternative: the tank may instead be buried 12 inches deep under a reinforced concrete cover."
+  },
+  {
+   "id": "S1/13",
+   "why": "Quote's extinguisher size reads '23/2' (garbled OCR); 2½ gallons is not reliably confirmed."
+  },
+  {
+   "id": "S2/1",
+   "why": "Quote says 'adequate' ventilation; claim changes it to 'as much as possible', overstating the requirement."
+  },
+  {
+   "id": "S3/3",
+   "why": "Omits the roadway condition: tanks should not be buried under heavy-traffic roadways unless a reinforced concrete slab protects them."
+  }
+ ]
+}

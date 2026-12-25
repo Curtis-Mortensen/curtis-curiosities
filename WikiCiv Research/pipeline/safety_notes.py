@@ -61,6 +61,16 @@ NOTES = {
        "The tyre sizes come from books for shops around 1900. Try a scrap wheel first: too much shrink crushes the wheel."],
 "47": ["Even a little ergot is dangerous. The salt-water method is for cleaning seed. If you cannot remove every black grain, do not eat the crop.",
        "Hot-water seed treatment kills the seed if it runs a few degrees too hot. Use a good thermometer and test a handful first."],
+"50": ["**The sources disagree about tourniquets, and the older advice can kill.** This card repeats an old village handbook that says never to use one. Current practice: if blood is spurting or pouring from an arm or leg, or the limb is partly cut off, put a wide tourniquet on at once, above the wound and not on a joint. Tighten it until the bleeding stops, write down the time, and get help. Never use thin cord or wire.",
+       "**The 20 ml lidocaine limit is for a big adult at most, and may already be too much.** 20 ml of 2 percent holds 400 mg. A common limit for plain lidocaine is about 4.5 mg per kg of body weight, and never over 300 mg. That is 15 ml for a big adult and only about 2 ml for a 10 kg child. Draw back before injecting, so it does not go into a vein.",
+       "After a bite from a dog, bat or other mammal, wash the wound with soap and running water for 15 minutes and get rabies vaccine that day if there is any. Rabies is almost always fatal once signs appear.",
+       "Clean running water that is safe to drink is good enough to wash out a wound, and plenty of it matters more than what it is. Never take more than 4 g of acetaminophen (paracetamol) in a day, counting every product that contains it. Children need a dose by weight.",
+       "The advice on closing face wounds, deep cutting and drugs was written for surgeons."],
+"58": ["**Never climb down to rescue someone who collapsed in a well.** This is how second and third people die. Pull them up on the rope they are already wearing.",
+       "**A flame is not a safe air test.** It stays lit in deadly amounts of carbon monoxide and hydrogen sulfide, and it can set off methane. A lit flame never means the air is safe. Use a gas meter where there is one. Blow fresh air to the bottom before and during work, and never run an engine in or near the well.",
+       "Masks that filter air do nothing where oxygen is missing. Only blown-in fresh air or a separate air supply helps.",
+       "**Do not take the 1 to 5 metre figures as safe depths.** Damp sand and other loose soil can bury a person in a hole little deeper than their waist. Below about 1.2 m (4 ft), line it, prop it or slope it unless someone competent has judged the soil.",
+       "Two feet from the edge is the least distance for the dug-out soil. Further is better, and heavy vehicles must stay well back."],
 }
 NOTES["45"] = NOTES["24"]
 

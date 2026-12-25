@@ -13,7 +13,7 @@ import gather
 from catalogs import CATALOGS, groups, openalex
 from deepen import read_and_check
 from haiku import ask
-from handbooks import fetch, text_address
+from handbooks import fetch, page_of, text_address
 from harvesters import europepmc
 from paths import ATLAS, CACHE, INDEX, load, save
 from probe_plans import PROBES
@@ -44,7 +44,7 @@ def papers(probe, language="en"):
 
 def candidates(probe, arm):
     if isinstance(probe["arms"][arm], list):  # a hand-picked shelf
-        return [{"title": t, "year": "", "link": u, "fulltext": u, "source": "hand-picked"} for u, t in probe["arms"][arm]]
+        return [{"title": t, "year": "", "link": page_of(u), "fulltext": u, "source": "hand-picked"} for u, t in probe["arms"][arm]]
     if arm == "old books":
         return books(probe, lambda year: 0 < year < 1945)
     if arm == "handbooks":

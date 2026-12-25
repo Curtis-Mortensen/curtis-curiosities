@@ -2653,3 +2653,343 @@ time_utc,stage,job,counted_tokens,cache_reads,web_searches,list_price_usd,ok
 2026-12-25T01:10:31+00:00,probe: rate,45-canning-again 120,6143,566,0,0.00205,True
 2026-12-25T01:12:07+00:00,write cards,45-canning-again,33961,0,0,0.01367,True
 2026-12-25T01:12:41+00:00,audit cards,45-canning-again,27851,608,0,0.00825,True
+2026-12-25T01:20:14+00:00,extract facts,64-wild-and-bitter-food/2 r2,6739,745,0,0.00158,True
+2026-12-25T01:20:14+00:00,extract facts,48-bleeding-after-birth/3 r2,15194,745,0,0.00317,True
+2026-12-25T01:20:19+00:00,extract facts,49-newborn-first-day/4 r2,13561,745,0,0.0035,True
+2026-12-25T01:20:21+00:00,extract facts,61-canning-times-by-food/1 r2,17888,745,0,0.00461,True
+2026-12-25T01:20:22+00:00,extract facts,51-burns/3 r2,15562,745,0,0.00382,True
+2026-12-25T01:20:24+00:00,danger check,45-canning-again 0,7931,608,0,0.00268,True
+2026-12-25T01:20:27+00:00,check facts,51-burns/3 r2,3541,550,0,0.00092,True
+2026-12-25T01:20:29+00:00,extract facts,52-broken-bones/5 r2,18479,745,0,0.00508,True
+2026-12-25T01:20:30+00:00,extract facts,65-missing-vitamins/1 r2,18936,745,0,0.00552,True
+2026-12-25T01:20:31+00:00,extract facts,65-missing-vitamins/2 r2,18661,745,0,0.00561,True
+2026-12-25T01:20:32+00:00,extract facts,62-curing-meat-and-fish/3 r2,20314,745,0,0.00594,True
+2026-12-25T01:20:33+00:00,extract facts,64-wild-and-bitter-food/1 r2,16194,745,0,0.00521,True
+2026-12-25T01:20:33+00:00,extract facts,63-mouldy-grain/3 r2,15077,745,0,0.005,True
+2026-12-25T01:20:33+00:00,extract facts,50-cleaning-and-closing-wounds/2 r2,20264,745,0,0.00578,True
+2026-12-25T01:20:35+00:00,extract facts,52-broken-bones/3 r2,19990,745,0,0.00588,True
+2026-12-25T01:20:35+00:00,extract facts,50-cleaning-and-closing-wounds/3 r2,20691,745,0,0.00607,True
+2026-12-25T01:20:36+00:00,extract facts,61-canning-times-by-food/3 r2,22934,745,0,0.00675,True
+2026-12-25T01:20:36+00:00,extract facts,48-bleeding-after-birth/2 r2,19851,745,0,0.00599,True
+2026-12-25T01:20:36+00:00,extract facts,50-cleaning-and-closing-wounds/4 r2,21311,745,0,0.00635,True
+2026-12-25T01:20:37+00:00,extract facts,65-missing-vitamins/3 r2,20460,745,0,0.00638,True
+2026-12-25T01:20:37+00:00,check facts,52-broken-bones/5 r2,7668,550,0,0.00203,True
+2026-12-25T01:20:37+00:00,extract facts,61-canning-times-by-food/2 r2,23784,745,0,0.00726,True
+2026-12-25T01:20:37+00:00,extract facts,64-wild-and-bitter-food/5 r2,20386,745,0,0.00624,True
+2026-12-25T01:20:38+00:00,extract facts,49-newborn-first-day/1 r2,21596,745,0,0.00667,True
+2026-12-25T01:20:38+00:00,check facts,49-newborn-first-day/4 r2,12951,550,0,0.00388,True
+2026-12-25T01:20:38+00:00,extract facts,63-mouldy-grain/2 r2,18615,745,0,0.006,True
+2026-12-25T01:20:38+00:00,extract facts,52-broken-bones/1 r2,21553,745,0,0.00653,True
+2026-12-25T01:20:39+00:00,extract facts,51-burns/1 r2,21290,745,0,0.0065,True
+2026-12-25T01:20:39+00:00,extract facts,64-wild-and-bitter-food/3 r2,21854,745,0,0.00673,True
+2026-12-25T01:20:40+00:00,extract facts,48-bleeding-after-birth/4 r2,22248,745,0,0.00672,True
+2026-12-25T01:20:40+00:00,extract facts,51-burns/2 r2,20957,745,0,0.00649,True
+2026-12-25T01:20:41+00:00,extract facts,63-mouldy-grain/4 r2,21083,745,0,0.00662,True
+2026-12-25T01:20:41+00:00,check facts,65-missing-vitamins/1 r2,10264,550,0,0.00283,True
+2026-12-25T01:20:41+00:00,extract facts,49-newborn-first-day/2 r2,22687,745,0,0.00695,True
+2026-12-25T01:20:41+00:00,check facts,63-mouldy-grain/3 r2,9174,550,0,0.00235,True
+2026-12-25T01:20:41+00:00,extract facts,49-newborn-first-day/5 r2,20682,745,0,0.00667,True
+2026-12-25T01:20:41+00:00,check facts,65-missing-vitamins/2 r2,7427,550,0,0.00212,True
+2026-12-25T01:20:42+00:00,extract facts,62-curing-meat-and-fish/1 r2,20986,745,0,0.00688,True
+2026-12-25T01:20:42+00:00,extract facts,64-wild-and-bitter-food/4 r2,22955,745,0,0.0075,True
+2026-12-25T01:20:43+00:00,extract facts,65-missing-vitamins/5 r2,21467,745,0,0.00706,True
+2026-12-25T01:20:43+00:00,extract facts,51-burns/5 r2,22438,745,0,0.00696,True
+2026-12-25T01:20:44+00:00,extract facts,61-canning-times-by-food/4 r2,26016,745,0,0.00822,True
+2026-12-25T01:20:44+00:00,extract facts,52-broken-bones/2 r2,22832,745,0,0.00715,True
+2026-12-25T01:20:44+00:00,extract facts,65-missing-vitamins/4 r2,22272,745,0,0.00719,True
+2026-12-25T01:20:44+00:00,extract facts,51-burns/4 r2,21691,745,0,0.00694,True
+2026-12-25T01:20:44+00:00,extract facts,63-mouldy-grain/5 r2,22290,745,0,0.00731,True
+2026-12-25T01:20:45+00:00,check facts,52-broken-bones/3 r2,9059,550,0,0.00249,True
+2026-12-25T01:20:45+00:00,check facts,64-wild-and-bitter-food/1 r2,10044,550,0,0.00284,True
+2026-12-25T01:20:45+00:00,check facts,50-cleaning-and-closing-wounds/2 r2,9650,550,0,0.00276,True
+2026-12-25T01:20:45+00:00,extract facts,62-curing-meat-and-fish/4 r2,24702,745,0,0.00792,True
+2026-12-25T01:20:46+00:00,check facts,65-missing-vitamins/3 r2,10059,550,0,0.00267,True
+2026-12-25T01:20:46+00:00,extract facts,52-broken-bones/4 r2,22786,745,0,0.0074,True
+2026-12-25T01:20:48+00:00,extract facts,50-cleaning-and-closing-wounds/5 r2,22795,745,0,0.00755,True
+2026-12-25T01:20:48+00:00,check facts,64-wild-and-bitter-food/3 r2,8161,550,0,0.00219,True
+2026-12-25T01:20:48+00:00,check facts,51-burns/1 r2,10111,550,0,0.00266,True
+2026-12-25T01:20:48+00:00,check facts,52-broken-bones/1 r2,10293,550,0,0.00265,True
+2026-12-25T01:20:48+00:00,check facts,64-wild-and-bitter-food/5 r2,8742,550,0,0.00246,True
+2026-12-25T01:20:48+00:00,check facts,63-mouldy-grain/2 r2,10097,550,0,0.00273,True
+2026-12-25T01:20:49+00:00,extract facts,50-cleaning-and-closing-wounds/1 r2,24293,745,0,0.00795,True
+2026-12-25T01:20:49+00:00,check facts,50-cleaning-and-closing-wounds/3 r2,11855,550,0,0.00333,True
+2026-12-25T01:20:49+00:00,extract facts,48-bleeding-after-birth/1 r2,23889,745,0,0.00788,True
+2026-12-25T01:20:49+00:00,check facts,48-bleeding-after-birth/2 r2,11321,550,0,0.00317,True
+2026-12-25T01:20:50+00:00,check facts,61-canning-times-by-food/1 r2,18132,550,0,0.00581,True
+2026-12-25T01:20:50+00:00,extract facts,62-curing-meat-and-fish/2 r2,23283,745,0,0.00792,True
+2026-12-25T01:20:51+00:00,check facts,50-cleaning-and-closing-wounds/4 r2,11410,550,0,0.00328,True
+2026-12-25T01:20:51+00:00,check facts,62-curing-meat-and-fish/3 r2,12625,550,0,0.00388,True
+2026-12-25T01:20:51+00:00,check facts,52-broken-bones/2 r2,7156,550,0,0.00188,True
+2026-12-25T01:20:51+00:00,danger check,45-canning-again 0,7345,4236,0,0.00351,True
+2026-12-25T01:20:51+00:00,extract facts,63-mouldy-grain/1 r2,25045,745,0,0.00844,True
+2026-12-25T01:20:52+00:00,check facts,51-burns/2 r2,9909,550,0,0.00273,True
+2026-12-25T01:20:52+00:00,extract facts,49-newborn-first-day/3 r2,25357,745,0,0.00859,True
+2026-12-25T01:20:53+00:00,check facts,64-wild-and-bitter-food/4 r2,10526,550,0,0.00287,True
+2026-12-25T01:20:53+00:00,check facts,63-mouldy-grain/4 r2,9412,550,0,0.00273,True
+2026-12-25T01:20:54+00:00,check facts,49-newborn-first-day/5 r2,11076,550,0,0.00313,True
+2026-12-25T01:20:54+00:00,check facts,49-newborn-first-day/1 r2,11705,550,0,0.00343,True
+2026-12-25T01:20:54+00:00,check facts,48-bleeding-after-birth/4 r2,10062,550,0,0.00289,True
+2026-12-25T01:20:55+00:00,check facts,61-canning-times-by-food/3 r2,12489,550,0,0.0038,True
+2026-12-25T01:20:55+00:00,check facts,52-broken-bones/4 r2,8554,550,0,0.00231,True
+2026-12-25T01:20:55+00:00,check facts,65-missing-vitamins/5 r2,11021,550,0,0.00299,True
+2026-12-25T01:20:55+00:00,check facts,51-burns/5 r2,10129,550,0,0.00278,True
+2026-12-25T01:20:56+00:00,check facts,65-missing-vitamins/4 r2,9303,550,0,0.00262,True
+2026-12-25T01:20:56+00:00,check facts,63-mouldy-grain/5 r2,9615,550,0,0.00271,True
+2026-12-25T01:20:57+00:00,check facts,51-burns/4 r2,10974,550,0,0.00304,True
+2026-12-25T01:20:58+00:00,check facts,50-cleaning-and-closing-wounds/1 r2,10078,550,0,0.00262,True
+2026-12-25T01:20:59+00:00,check facts,61-canning-times-by-food/2 r2,16935,550,0,0.00489,True
+2026-12-25T01:21:00+00:00,check facts,61-canning-times-by-food/4 r2,16942,550,0,0.00445,True
+2026-12-25T01:21:02+00:00,check facts,62-curing-meat-and-fish/1 r2,12540,550,0,0.00382,True
+2026-12-25T01:21:04+00:00,check facts,48-bleeding-after-birth/1 r2,11775,550,0,0.00336,True
+2026-12-25T01:21:05+00:00,probe: rate,64-wild-and-bitter-food 0,5918,566,0,0.00199,True
+2026-12-25T01:21:05+00:00,check facts,49-newborn-first-day/3 r2,10940,550,0,0.00318,True
+2026-12-25T01:21:07+00:00,probe: rate,52-broken-bones 0,6786,566,0,0.00231,True
+2026-12-25T01:21:07+00:00,check facts,62-curing-meat-and-fish/2 r2,11664,550,0,0.00354,True
+2026-12-25T01:21:08+00:00,check facts,50-cleaning-and-closing-wounds/5 r2,12066,550,0,0.00384,True
+2026-12-25T01:21:08+00:00,check facts,62-curing-meat-and-fish/4 r2,13981,550,0,0.00437,True
+2026-12-25T01:21:09+00:00,probe: rate,65-missing-vitamins 0,7054,566,0,0.00237,True
+2026-12-25T01:21:09+00:00,probe: rate,51-burns 0,6556,566,0,0.00218,True
+2026-12-25T01:21:10+00:00,probe: rate,52-broken-bones 60,1763,566,0,0.00048,True
+2026-12-25T01:21:11+00:00,probe: rate,51-burns 60,1680,566,0,0.00044,True
+2026-12-25T01:21:12+00:00,probe: rate,61-canning-times-by-food 0,7329,566,0,0.00234,True
+2026-12-25T01:21:12+00:00,probe: rate,65-missing-vitamins 60,1953,566,0,0.00056,True
+2026-12-25T01:21:12+00:00,check facts,63-mouldy-grain/1 r2,13950,550,0,0.0043,True
+2026-12-25T01:21:13+00:00,danger check,45-canning-again 0,5774,4236,0,0.00273,True
+2026-12-25T01:21:16+00:00,probe: rate,49-newborn-first-day 0,6442,566,0,0.00211,True
+2026-12-25T01:21:21+00:00,probe: rate,50-cleaning-and-closing-wounds 0,6968,566,0,0.0024,True
+2026-12-25T01:21:22+00:00,extract facts,48-bleeding-after-birth/5 r2,33226,745,0,0.01242,True
+2026-12-25T01:21:23+00:00,probe: rate,62-curing-meat-and-fish 0,7586,566,0,0.00262,True
+2026-12-25T01:21:25+00:00,probe: rate,50-cleaning-and-closing-wounds 60,2067,566,0,0.00059,True
+2026-12-25T01:21:25+00:00,probe: rate,63-mouldy-grain 0,6635,566,0,0.00226,True
+2026-12-25T01:21:26+00:00,extract facts,66-felling-trees/3 r2,11114,745,0,0.004,True
+2026-12-25T01:21:27+00:00,extract facts,66-felling-trees/1 r2,14311,745,0,0.00461,True
+2026-12-25T01:21:28+00:00,extract facts,66-felling-trees/5 r2,19471,745,0,0.00575,True
+2026-12-25T01:21:28+00:00,extract facts,55-instruments-without-power/4 r2,16191,745,0,0.00428,True
+2026-12-25T01:21:31+00:00,extract facts,54-isolation-at-home/4 r2,18014,745,0,0.0051,True
+2026-12-25T01:21:31+00:00,probe: rate,63-mouldy-grain 60,2567,566,0,0.00081,True
+2026-12-25T01:21:33+00:00,check facts,66-felling-trees/3 r2,9379,550,0,0.00233,True
+2026-12-25T01:21:33+00:00,extract facts,54-isolation-at-home/2 r2,18595,745,0,0.00543,True
+2026-12-25T01:21:33+00:00,extract facts,53-sick-child/2 r2,18232,745,0,0.00556,True
+2026-12-25T01:21:35+00:00,check facts,66-felling-trees/1 r2,9436,550,0,0.00249,True
+2026-12-25T01:21:35+00:00,extract facts,53-sick-child/5 r2,20468,745,0,0.0061,True
+2026-12-25T01:21:37+00:00,extract facts,55-instruments-without-power/3 r2,20762,745,0,0.00584,True
+2026-12-25T01:21:38+00:00,check facts,66-felling-trees/5 r2,9611,550,0,0.00261,True
+2026-12-25T01:21:39+00:00,extract facts,54-isolation-at-home/3 r2,18905,745,0,0.00589,True
+2026-12-25T01:21:39+00:00,extract facts,54-isolation-at-home/1 r2,24546,13492,0,0.00713,True
+2026-12-25T01:21:39+00:00,extract facts,54-isolation-at-home/5 r2,20264,745,0,0.00614,True
+2026-12-25T01:21:39+00:00,extract facts,68-electric-shock/1 r2,20201,745,0,0.00623,True
+2026-12-25T01:21:40+00:00,extract facts,69-lead-acid-batteries/4 r2,8687,745,0,0.00315,True
+2026-12-25T01:21:41+00:00,extract facts,56-bites-and-tetanus/3 r2,18305,745,0,0.00492,True
+2026-12-25T01:21:42+00:00,check facts,54-isolation-at-home/2 r2,9728,550,0,0.00253,True
+2026-12-25T01:21:42+00:00,extract facts,53-sick-child/1 r2,21944,745,0,0.00676,True
+2026-12-25T01:21:43+00:00,extract facts,69-lead-acid-batteries/1 r2,9441,745,0,0.00349,True
+2026-12-25T01:21:43+00:00,extract facts,68-electric-shock/4 r2,21810,745,0,0.00699,True
+2026-12-25T01:21:44+00:00,extract facts,66-felling-trees/2 r2,22756,745,0,0.00771,True
+2026-12-25T01:21:44+00:00,check facts,55-instruments-without-power/4 r2,13616,550,0,0.0038,True
+2026-12-25T01:21:44+00:00,extract facts,68-electric-shock/2 r2,21398,745,0,0.00686,True
+2026-12-25T01:21:44+00:00,check facts,54-isolation-at-home/4 r2,10766,550,0,0.0031,True
+2026-12-25T01:21:45+00:00,extract facts,53-sick-child/3 r2,22869,745,0,0.00742,True
+2026-12-25T01:21:46+00:00,check facts,53-sick-child/2 r2,9644,550,0,0.00275,True
+2026-12-25T01:21:46+00:00,extract facts,55-instruments-without-power/2 r2,22372,745,0,0.00696,True
+2026-12-25T01:21:46+00:00,extract facts,68-electric-shock/3 r2,22772,745,0,0.00728,True
+2026-12-25T01:21:47+00:00,check facts,55-instruments-without-power/3 r2,8943,550,0,0.00244,True
+2026-12-25T01:21:47+00:00,extract facts,66-felling-trees/4 r2,35917,745,0,0.01086,True
+2026-12-25T01:21:47+00:00,extract facts,67-lifting-heavy-loads/1 r2,24214,745,0,0.00757,True
+2026-12-25T01:21:47+00:00,check facts,53-sick-child/5 r2,10656,550,0,0.00294,True
+2026-12-25T01:21:48+00:00,extract facts,55-instruments-without-power/1 r2,22563,745,0,0.00706,True
+2026-12-25T01:21:48+00:00,check facts,54-isolation-at-home/3 r2,8561,550,0,0.00227,True
+2026-12-25T01:21:49+00:00,check facts,69-lead-acid-batteries/4 r2,8907,550,0,0.0024,True
+2026-12-25T01:21:49+00:00,check facts,56-bites-and-tetanus/3 r2,8019,550,0,0.00214,True
+2026-12-25T01:21:50+00:00,extract facts,53-sick-child/4 r2,25124,745,0,0.00822,True
+2026-12-25T01:21:51+00:00,check facts,69-lead-acid-batteries/1 r2,10033,550,0,0.00247,True
+2026-12-25T01:21:51+00:00,check facts,54-isolation-at-home/5 r2,10148,550,0,0.00284,True
+2026-12-25T01:21:52+00:00,check facts,68-electric-shock/1 r2,10224,550,0,0.00292,True
+2026-12-25T01:21:52+00:00,check facts,54-isolation-at-home/1 r2,8179,550,0,0.00255,True
+2026-12-25T01:21:53+00:00,check facts,48-bleeding-after-birth/5 r2,15916,550,0,0.00543,True
+2026-12-25T01:21:53+00:00,extract facts,70-burying-the-dead/3 r2,18156,745,0,0.00539,True
+2026-12-25T01:21:53+00:00,extract facts,70-burying-the-dead/1 r2,18000,745,0,0.00533,True
+2026-12-25T01:21:53+00:00,extract facts,56-bites-and-tetanus/4 r2,21020,745,0,0.00657,True
+2026-12-25T01:21:54+00:00,extract facts,56-bites-and-tetanus/1 r2,21128,745,0,0.0065,True
+2026-12-25T01:21:55+00:00,check facts,53-sick-child/3 r2,12446,550,0,0.00318,True
+2026-12-25T01:21:55+00:00,extract facts,69-lead-acid-batteries/3 r2,20783,745,0,0.00669,True
+2026-12-25T01:21:56+00:00,check facts,68-electric-shock/2 r2,10555,550,0,0.00293,True
+2026-12-25T01:21:56+00:00,extract facts,67-lifting-heavy-loads/3 r2,25367,745,0,0.00873,True
+2026-12-25T01:21:57+00:00,extract facts,56-bites-and-tetanus/2 r2,23810,745,0,0.00743,True
+2026-12-25T01:21:57+00:00,check facts,66-felling-trees/2 r2,10378,550,0,0.00301,True
+2026-12-25T01:21:57+00:00,check facts,53-sick-child/1 r2,10133,550,0,0.00311,True
+2026-12-25T01:21:58+00:00,extract facts,67-lifting-heavy-loads/4 r2,25757,745,0,0.0089,True
+2026-12-25T01:21:59+00:00,check facts,68-electric-shock/4 r2,11724,550,0,0.00346,True
+2026-12-25T01:21:59+00:00,extract facts,69-lead-acid-batteries/2 r2,24277,745,0,0.00781,True
+2026-12-25T01:21:59+00:00,check facts,66-felling-trees/4 r2,15445,550,0,0.0039,True
+2026-12-25T01:21:59+00:00,extract facts,55-instruments-without-power/5 r2,24596,745,0,0.00847,True
+2026-12-25T01:22:00+00:00,check facts,55-instruments-without-power/2 r2,11134,550,0,0.00318,True
+2026-12-25T01:22:02+00:00,check facts,68-electric-shock/3 r2,11713,550,0,0.0034,True
+2026-12-25T01:22:02+00:00,probe: rate,48-bleeding-after-birth 0,5311,566,0,0.00169,True
+2026-12-25T01:22:03+00:00,extract facts,56-bites-and-tetanus/5 r2,24055,745,0,0.00786,True
+2026-12-25T01:22:03+00:00,extract facts,67-lifting-heavy-loads/2 r2,31128,745,0,0.01055,True
+2026-12-25T01:22:04+00:00,extract facts,70-burying-the-dead/2 r2,22008,745,0,0.00693,True
+2026-12-25T01:22:05+00:00,probe: rate,54-isolation-at-home 0,6729,566,0,0.00228,True
+2026-12-25T01:22:06+00:00,check facts,69-lead-acid-batteries/3 r2,9633,550,0,0.00266,True
+2026-12-25T01:22:07+00:00,check facts,55-instruments-without-power/1 r2,12407,550,0,0.00384,True
+2026-12-25T01:22:07+00:00,check facts,56-bites-and-tetanus/4 r2,11308,550,0,0.00325,True
+2026-12-25T01:22:08+00:00,check facts,67-lifting-heavy-loads/1 r2,10828,550,0,0.00355,True
+2026-12-25T01:22:08+00:00,check facts,69-lead-acid-batteries/2 r2,9769,550,0,0.00261,True
+2026-12-25T01:22:09+00:00,check facts,70-burying-the-dead/3 r2,12141,550,0,0.00355,True
+2026-12-25T01:22:09+00:00,check facts,56-bites-and-tetanus/1 r2,11008,550,0,0.00326,True
+2026-12-25T01:22:09+00:00,probe: rate,54-isolation-at-home 60,2025,566,0,0.00059,True
+2026-12-25T01:22:10+00:00,probe: rate,66-felling-trees 0,6109,566,0,0.002,True
+2026-12-25T01:22:13+00:00,check facts,67-lifting-heavy-loads/3 r2,10607,550,0,0.00325,True
+2026-12-25T01:22:13+00:00,probe: rate,68-electric-shock 0,6588,566,0,0.00214,True
+2026-12-25T01:22:13+00:00,check facts,70-burying-the-dead/2 r2,7285,550,0,0.00201,True
+2026-12-25T01:22:13+00:00,check facts,55-instruments-without-power/5 r2,10037,550,0,0.00303,True
+2026-12-25T01:22:14+00:00,check facts,56-bites-and-tetanus/2 r2,17540,550,0,0.00471,True
+2026-12-25T01:22:14+00:00,write cards,52-broken-bones,18147,0,0,0.0071,True
+2026-12-25T01:22:15+00:00,check facts,67-lifting-heavy-loads/4 r2,11177,550,0,0.00334,True
+2026-12-25T01:22:15+00:00,probe: rate,66-felling-trees 60,2811,566,0,0.0009,True
+2026-12-25T01:22:16+00:00,probe: rate,68-electric-shock 60,1851,566,0,0.00051,True
+2026-12-25T01:22:17+00:00,write cards,50-cleaning-and-closing-wounds,19624,0,0,0.00777,True
+2026-12-25T01:22:17+00:00,check facts,56-bites-and-tetanus/5 r2,11309,550,0,0.00328,True
+2026-12-25T01:22:21+00:00,write cards,64-wild-and-bitter-food,18874,0,0,0.0076,True
+2026-12-25T01:22:21+00:00,probe: rate,69-lead-acid-batteries 0,6280,566,0,0.00213,True
+2026-12-25T01:22:22+00:00,check facts,53-sick-child/4 r2,15333,550,0,0.00537,True
+2026-12-25T01:22:22+00:00,probe: rate,70-burying-the-dead 0,4111,566,0,0.0014,True
+2026-12-25T01:22:24+00:00,extract facts,57-heat-and-cold/5 r2,19791,745,0,0.00575,True
+2026-12-25T01:22:24+00:00,probe: rate,69-lead-acid-batteries 60,1883,566,0,0.00054,True
+2026-12-25T01:22:26+00:00,probe: rate,55-instruments-without-power 0,6986,566,0,0.00235,True
+2026-12-25T01:22:27+00:00,check facts,67-lifting-heavy-loads/2 r2,14597,550,0,0.00458,True
+2026-12-25T01:22:27+00:00,extract facts,57-heat-and-cold/3 r2,21383,745,0,0.00622,True
+2026-12-25T01:22:28+00:00,write cards,65-missing-vitamins,22902,0,0,0.00921,True
+2026-12-25T01:22:30+00:00,extract facts,71-storing-fuel/2 r2,17944,745,0,0.00471,True
+2026-12-25T01:22:30+00:00,probe: rate,55-instruments-without-power 60,2334,566,0,0.00068,True
+2026-12-25T01:22:30+00:00,write cards,61-canning-times-by-food,24335,0,0,0.00984,True
+2026-12-25T01:22:30+00:00,probe: rate,56-bites-and-tetanus 0,7079,566,0,0.00239,True
+2026-12-25T01:22:31+00:00,check facts,57-heat-and-cold/5 r2,9530,550,0,0.00239,True
+2026-12-25T01:22:32+00:00,write cards,51-burns,22767,0,0,0.00937,True
+2026-12-25T01:22:32+00:00,probe: rate,53-sick-child 0,5999,566,0,0.00194,True
+2026-12-25T01:22:32+00:00,extract facts,57-heat-and-cold/1 r2,23653,745,0,0.00723,True
+2026-12-25T01:22:32+00:00,write cards,49-newborn-first-day,22902,0,0,0.00953,True
+2026-12-25T01:22:35+00:00,audit cards,52-broken-bones,18032,608,0,0.00526,True
+2026-12-25T01:22:35+00:00,check facts,57-heat-and-cold/3 r2,7559,550,0,0.00205,True
+2026-12-25T01:22:35+00:00,write cards,62-curing-meat-and-fish,23789,0,0,0.0097,True
+2026-12-25T01:22:37+00:00,check facts,71-storing-fuel/2 r2,6167,550,0,0.0017,True
+2026-12-25T01:22:38+00:00,extract facts,57-heat-and-cold/4 r2,25252,745,0,0.00793,True
+2026-12-25T01:22:38+00:00,probe: rate,67-lifting-heavy-loads 0,5886,566,0,0.00196,True
+2026-12-25T01:22:38+00:00,probe: rate,56-bites-and-tetanus 60,2808,566,0,0.00092,True
+2026-12-25T01:22:38+00:00,extract facts,57-heat-and-cold/2 r2,24460,745,0,0.00784,True
+2026-12-25T01:22:39+00:00,extract facts,72-living-in-the-cold/4 r2,19877,745,0,0.00584,True
+2026-12-25T01:22:41+00:00,extract facts,58-digging-without-cave-ins/4 r2,20632,745,0,0.00652,True
+2026-12-25T01:22:41+00:00,extract facts,59-is-this-water-safe/2 r2,15433,745,0,0.00392,True
+2026-12-25T01:22:42+00:00,extract facts,72-living-in-the-cold/2 r2,21663,745,0,0.00641,True
+2026-12-25T01:22:43+00:00,extract facts,58-digging-without-cave-ins/1 r2,22575,745,0,0.00714,True
+2026-12-25T01:22:43+00:00,extract facts,58-digging-without-cave-ins/2 r2,22099,745,0,0.00689,True
+2026-12-25T01:22:44+00:00,extract facts,58-digging-without-cave-ins/5 r2,22595,745,0,0.00736,True
+2026-12-25T01:22:45+00:00,extract facts,58-digging-without-cave-ins/3 r2,24120,745,0,0.00762,True
+2026-12-25T01:22:46+00:00,extract facts,72-living-in-the-cold/3 r2,21350,745,0,0.00675,True
+2026-12-25T01:22:47+00:00,check facts,57-heat-and-cold/2 r2,9779,550,0,0.00255,True
+2026-12-25T01:22:48+00:00,check facts,58-digging-without-cave-ins/2 r2,4872,550,0,0.00127,True
+2026-12-25T01:22:48+00:00,check facts,58-digging-without-cave-ins/4 r2,6378,550,0,0.00179,True
+2026-12-25T01:22:48+00:00,audit cards,64-wild-and-bitter-food,20115,608,0,0.00616,True
+2026-12-25T01:22:49+00:00,check facts,72-living-in-the-cold/2 r2,8894,550,0,0.00225,True
+2026-12-25T01:22:50+00:00,check facts,57-heat-and-cold/1 r2,11807,550,0,0.00361,True
+2026-12-25T01:22:51+00:00,extract facts,71-storing-fuel/3 r2,22793,745,0,0.00755,True
+2026-12-25T01:22:53+00:00,extract facts,71-storing-fuel/1 r2,23343,745,0,0.00776,True
+2026-12-25T01:22:54+00:00,extract facts,59-is-this-water-safe/4 r2,19766,745,0,0.00587,True
+2026-12-25T01:22:55+00:00,check facts,72-living-in-the-cold/4 r2,11437,550,0,0.0034,True
+2026-12-25T01:22:55+00:00,extract facts,59-is-this-water-safe/6 r2,18347,745,0,0.00559,True
+2026-12-25T01:22:55+00:00,audit cards,50-cleaning-and-closing-wounds,22301,608,0,0.00745,True
+2026-12-25T01:22:55+00:00,check facts,59-is-this-water-safe/2 r2,12236,550,0,0.00346,True
+2026-12-25T01:22:56+00:00,check facts,57-heat-and-cold/4 r2,12304,550,0,0.00366,True
+2026-12-25T01:22:56+00:00,check facts,58-digging-without-cave-ins/3 r2,10491,550,0,0.00286,True
+2026-12-25T01:22:57+00:00,check facts,58-digging-without-cave-ins/5 r2,10991,550,0,0.00306,True
+2026-12-25T01:22:58+00:00,check facts,58-digging-without-cave-ins/1 r2,9809,550,0,0.00309,True
+2026-12-25T01:22:59+00:00,extract facts,60-stoves-and-carbon-monoxide/4 r2,20428,745,0,0.00607,True
+2026-12-25T01:23:00+00:00,check facts,72-living-in-the-cold/3 r2,10890,550,0,0.00307,True
+2026-12-25T01:23:00+00:00,extract facts,59-is-this-water-safe/1 r2,19731,745,0,0.00622,True
+2026-12-25T01:23:03+00:00,danger check,52-broken-bones 0,19711,608,0,0.00607,True
+2026-12-25T01:23:04+00:00,extract facts,59-is-this-water-safe/3 r2,20958,745,0,0.00685,True
+2026-12-25T01:23:04+00:00,check facts,59-is-this-water-safe/6 r2,7588,550,0,0.00213,True
+2026-12-25T01:23:04+00:00,check facts,59-is-this-water-safe/4 r2,9835,550,0,0.00264,True
+2026-12-25T01:23:05+00:00,extract facts,59-is-this-water-safe/5 r2,23361,745,0,0.00745,True
+2026-12-25T01:23:05+00:00,extract facts,72-living-in-the-cold/1 r2,26381,745,0,0.00916,True
+2026-12-25T01:23:06+00:00,probe: rate,57-heat-and-cold 0,5869,566,0,0.00189,True
+2026-12-25T01:23:07+00:00,danger check,64-wild-and-bitter-food 0,16909,608,0,0.00478,True
+2026-12-25T01:23:07+00:00,check facts,71-storing-fuel/1 r2,11372,550,0,0.00329,True
+2026-12-25T01:23:09+00:00,check facts,71-storing-fuel/3 r2,11681,550,0,0.00362,True
+2026-12-25T01:23:09+00:00,probe: rate,58-digging-without-cave-ins 0,5927,566,0,0.00199,True
+2026-12-25T01:23:09+00:00,check facts,60-stoves-and-carbon-monoxide/4 r2,7435,550,0,0.00222,True
+2026-12-25T01:23:10+00:00,audit cards,49-newborn-first-day,24542,608,0,0.00788,True
+2026-12-25T01:23:10+00:00,probe: rate,57-heat-and-cold 60,2680,566,0,0.0008,True
+2026-12-25T01:23:11+00:00,extract facts,60-stoves-and-carbon-monoxide/5 r2,24326,745,0,0.00816,True
+2026-12-25T01:23:11+00:00,check facts,59-is-this-water-safe/1 r2,8900,550,0,0.00263,True
+2026-12-25T01:23:13+00:00,extract facts,60-stoves-and-carbon-monoxide/2 r2,23217,745,0,0.00783,True
+2026-12-25T01:23:13+00:00,audit cards,62-curing-meat-and-fish,26880,608,0,0.00846,True
+2026-12-25T01:23:13+00:00,extract facts,60-stoves-and-carbon-monoxide/1 r2,23805,745,0,0.00802,True
+2026-12-25T01:23:14+00:00,extract facts,60-stoves-and-carbon-monoxide/3 r2,24555,745,0,0.00835,True
+2026-12-25T01:23:14+00:00,write cards,70-burying-the-dead,13603,0,0,0.00569,True
+2026-12-25T01:23:16+00:00,check facts,59-is-this-water-safe/5 r2,10635,550,0,0.00289,True
+2026-12-25T01:23:16+00:00,write cards,68-electric-shock,17949,0,0,0.00681,True
+2026-12-25T01:23:17+00:00,probe: rate,71-storing-fuel 0,4405,566,0,0.00141,True
+2026-12-25T01:23:17+00:00,check facts,72-living-in-the-cold/1 r2,9991,550,0,0.00277,True
+2026-12-25T01:23:18+00:00,audit cards,61-canning-times-by-food,30993,608,0,0.01003,True
+2026-12-25T01:23:21+00:00,check facts,60-stoves-and-carbon-monoxide/2 r2,9813,550,0,0.00248,True
+2026-12-25T01:23:22+00:00,check facts,59-is-this-water-safe/3 r2,8715,550,0,0.00305,True
+2026-12-25T01:23:23+00:00,check facts,60-stoves-and-carbon-monoxide/1 r2,10966,550,0,0.0029,True
+2026-12-25T01:23:24+00:00,write cards,48-bleeding-after-birth,18980,0,0,0.00775,True
+2026-12-25T01:23:25+00:00,write cards,69-lead-acid-batteries,19181,0,0,0.00774,True
+2026-12-25T01:23:25+00:00,write cards,54-isolation-at-home,19927,0,0,0.00789,True
+2026-12-25T01:23:27+00:00,audit cards,51-burns,28606,608,0,0.00994,True
+2026-12-25T01:23:27+00:00,check facts,60-stoves-and-carbon-monoxide/5 r2,12243,550,0,0.00359,True
+2026-12-25T01:23:28+00:00,danger check,52-broken-bones 14,19860,608,0,0.00575,True
+2026-12-25T01:23:29+00:00,probe: rate,72-living-in-the-cold 0,6150,566,0,0.00209,True
+2026-12-25T01:23:30+00:00,check facts,60-stoves-and-carbon-monoxide/3 r2,12513,550,0,0.00351,True
+2026-12-25T01:23:33+00:00,audit cards,65-missing-vitamins,35514,608,0,0.01247,True
+2026-12-25T01:23:34+00:00,danger check,49-newborn-first-day 0,20703,608,0,0.006,True
+2026-12-25T01:23:35+00:00,probe: rate,59-is-this-water-safe 0,7170,566,0,0.00238,True
+2026-12-25T01:23:37+00:00,audit cards,70-burying-the-dead,13913,608,0,0.00455,True
+2026-12-25T01:23:38+00:00,write cards,66-felling-trees,23303,0,0,0.00952,True
+2026-12-25T01:23:40+00:00,danger check,62-curing-meat-and-fish 0,19401,608,0,0.00587,True
+2026-12-25T01:23:42+00:00,probe: rate,60-stoves-and-carbon-monoxide 0,7151,566,0,0.00242,True
+2026-12-25T01:23:42+00:00,probe: rate,59-is-this-water-safe 60,3426,566,0,0.00114,True
+2026-12-25T01:23:43+00:00,danger check,50-cleaning-and-closing-wounds 0,26154,608,0,0.00873,True
+2026-12-25T01:23:45+00:00,probe: rate,60-stoves-and-carbon-monoxide 60,2070,566,0,0.00057,True
+2026-12-25T01:23:46+00:00,audit cards,48-bleeding-after-birth,18427,608,0,0.00545,True
+2026-12-25T01:23:49+00:00,write cards,63-mouldy-grain,25724,0,0,0.01077,True
+2026-12-25T01:23:51+00:00,audit cards,69-lead-acid-batteries,19262,608,0,0.00589,True
+2026-12-25T01:23:51+00:00,danger check,64-wild-and-bitter-food 14,19259,608,0,0.00696,True
+2026-12-25T01:23:53+00:00,audit cards,68-electric-shock,21998,608,0,0.00728,True
+2026-12-25T01:23:54+00:00,danger check,51-burns 0,20881,608,0,0.00613,True
+2026-12-25T01:23:56+00:00,danger check,52-broken-bones 28,17073,608,0,0.00547,True
+2026-12-25T01:23:58+00:00,write cards,55-instruments-without-power,28085,0,0,0.01179,True
+2026-12-25T01:23:59+00:00,danger check,49-newborn-first-day 14,19917,608,0,0.00591,True
+2026-12-25T01:24:00+00:00,audit cards,66-felling-trees,20410,608,0,0.00585,True
+2026-12-25T01:24:01+00:00,danger check,70-burying-the-dead 0,15949,608,0,0.00496,True
+2026-12-25T01:24:03+00:00,danger check,61-canning-times-by-food 0,23751,608,0,0.00803,True
+2026-12-25T01:24:03+00:00,audit cards,54-isolation-at-home,23410,608,0,0.00776,True
+2026-12-25T01:24:12+00:00,danger check,65-missing-vitamins 0,25591,608,0,0.00804,True
+2026-12-25T01:24:14+00:00,danger check,50-cleaning-and-closing-wounds 14,18803,608,0,0.00608,True
+2026-12-25T01:24:15+00:00,danger check,69-lead-acid-batteries 0,16952,608,0,0.00515,True
+2026-12-25T01:24:17+00:00,danger check,51-burns 14,18115,608,0,0.00533,True
+2026-12-25T01:24:18+00:00,danger check,66-felling-trees 0,16412,608,0,0.00459,True
+2026-12-25T01:24:18+00:00,audit cards,63-mouldy-grain,20688,608,0,0.00645,True
+2026-12-25T01:25:32+00:00,danger check,45-canning-again 0,8156,608,0,0.00295,True
+2026-12-25T01:25:55+00:00,danger check,45-canning-again 0,9346,608,0,0.00355,True
+2026-12-25T01:26:08+00:00,danger check,45-canning-again 0,3551,3694,0,0.00161,True
+2026-12-25T01:26:37+00:00,danger check,45-canning-again 0,4187,3694,0,0.00193,True
+2026-12-25T01:27:03+00:00,danger check,45-canning-again 0,9961,608,0,0.00385,True
+2026-12-25T01:27:14+00:00,danger check,45-canning-again 0,3237,3694,0,0.00145,True
+2026-12-25T01:27:16+00:00,write cards,50-cleaning-and-closing-wounds,14083,6094,0,0.00689,True
+2026-12-25T01:27:28+00:00,write cards,49-newborn-first-day,17664,5680,0,0.00867,True
+2026-12-25T01:27:28+00:00,write cards,58-digging-without-cave-ins,21986,0,0,0.00926,True
+2026-12-25T01:27:54+00:00,danger check,49-newborn-first-day 0,23869,608,0,0.00677,True
+2026-12-25T01:27:59+00:00,danger check,50-cleaning-and-closing-wounds 0,27476,608,0,0.0089,True
+2026-12-25T01:28:04+00:00,danger check,58-digging-without-cave-ins 0,23219,608,0,0.0074,True
+2026-12-25T01:28:27+00:00,danger check,49-newborn-first-day 26,22695,608,0,0.0071,True
+2026-12-25T01:28:28+00:00,danger check,58-digging-without-cave-ins 26,19218,608,0,0.00559,True
+2026-12-25T01:28:40+00:00,danger check,50-cleaning-and-closing-wounds 26,23842,608,0,0.00789,True
+2026-12-25T01:28:41+00:00,danger check,49-newborn-first-day 52,8592,608,0,0.00264,True
+2026-12-25T01:30:07+00:00,danger check,50-cleaning-and-closing-wounds 0,15534,16078,0,0.00772,True
+2026-12-25T01:30:51+00:00,danger check,50-cleaning-and-closing-wounds 26,11719,13398,0,0.00579,True
+2026-12-25T01:31:03+00:00,danger check,50-cleaning-and-closing-wounds 52,5975,608,0,0.00197,True
+2026-12-25T01:32:31+00:00,danger check,58-digging-without-cave-ins 0,13289,13967,0,0.00658,True
+2026-12-25T01:32:54+00:00,danger check,58-digging-without-cave-ins 26,6268,13348,0,0.00306,True
+2026-12-25T01:33:12+00:00,danger check,58-digging-without-cave-ins 52,10298,608,0,0.00329,True

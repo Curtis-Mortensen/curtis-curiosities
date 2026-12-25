@@ -1,0 +1,332 @@
+{
+ "question": "How do we handle and bury the dead safely and with dignity?",
+ "parts": [
+  "Real and imagined infection risks",
+  "Protecting the people who handle bodies",
+  "Graves: depth, distance from water, and layout",
+  "Recording who died, and where they lie",
+  "Storing bodies, and respect for families"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Environmental Health in Emergencies (WHO, 2007)",
+   "link": "https://iris.who.int/items/3e041efe-60d2-4218-8076-bc70b0941564",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "The document states: \"© World Health Organization, March 2007. This document is not a formal publication of the World Health Organization (WHO), and all rights are reserved by the Organization. The document may, however, be freely reviewed, abstracted, reproduced or translated, in part or in whole, but not for sale or for use in conjunction with commercial purposes.\"",
+   "facts_kept": 0
+  },
+  {
+   "id": "S2",
+   "title": "Unit Field Sanitation Team, FM 4-25.12 (US Army, 2002)",
+   "link": "https://archive.org/details/FM4-25.12",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "DISTRIBUTION RESTRICTION: Approved for public release; distribution is unlimited.",
+   "facts_kept": 9
+  },
+  {
+   "id": "S3",
+   "title": "Management of Dead Bodies after Disasters (PAHO, WHO, ICRC, 2016)",
+   "link": "https://archive.org/details/MgmtOfDeadBodiesAfterDisasters2ndEd",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "© Pan American Health Organization, 2016. All rights reserved. Publications of the Pan American Health Organization enjoy copyright protection in accordance with the provisions of Protocol 2 of the Universal Copyright Convention. Requests to reproduce or translate should go to the PAHO Publications Program.",
+   "facts_kept": 14
+  }
+ ],
+ "facts": [
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Treat and disinfect all water thoroughly before use.",
+   "quote": "all water must be thoroughly treated and disinfected before use",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Field units that cannot test water for coliform bacteria",
+   "part": 1,
+   "id": "F1",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Keep the latrine box clean, keep its lids closed, and seal all cracks to prevent fly breeding and reduce odors.",
+   "quote": "To prevent fly breeding and to reduce odors, the latrine box must be kept clean, the lids closed, and all cracks sealed.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Deep pit latrine",
+   "part": 1,
+   "id": "F2",
+   "usefulness": 0
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Do not spray pit contents with pesticide on a routine basis, because flies can develop resistance.",
+   "quote": "Pit contents should not be sprayed routinely since flies can develop resistance to pesticides if used over and over.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Deep pit latrine pit contents",
+   "part": 1,
+   "id": "F3",
+   "usefulness": 0
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Scrub latrine boxes and seats daily with soap and water.",
+   "quote": "The latrine boxes and seats are scrubbed daily with soap and water.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Deep pit latrine boxes and seats",
+   "part": 1,
+   "id": "F4",
+   "usefulness": 0
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "In a hot climate, people doing only sedentary duty may need 3 or 4 gallons (11.355 to 15.14 liters) of water per person per day.",
+   "quote": "In a hot climate, 3 or 4 gallons (11.355 to 15.14 liters) per man per day may be required when they are engaged in only sedentary duty.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Hot climate; sedentary duty only",
+   "part": 2,
+   "id": "F5",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Hot conditions with a WBGT index over 85 call for extra precautions for the people working in them.",
+   "quote": "Hot temperature (WBGT index over 85).",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Field exercises or contingencies in hot temperatures, with WBGT index as measured",
+   "part": 2,
+   "id": "F6",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Dig a deep pit latrine 1 foot (30 centimeters) deep for each week of estimated use, plus 1 foot (30 centimeters) of depth for dirt cover.",
+   "quote": "a depth of 1 foot (30 centimeters) is allowed for each week of estimated use, plus 1 foot (30 centimeters) of depth for dirt cover.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Deep pit latrine; depth depends on estimated length of use; rocks or high ground water may limit depth",
+   "part": 3,
+   "id": "F7",
+   "usefulness": 0
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Space straddle trench latrines at least 2 feet (60 centimeters) apart.",
+   "quote": "are spaced at least 2-feet (60-centimeters) apart",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Straddle trench latrines constructed parallel to one another",
+   "part": 3,
+   "id": "F8",
+   "usefulness": 0
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Dig a straddle trench latrine 1 foot (30 centimeters) wide, 2.5 feet (75 centimeters) deep, and 4 feet (120 centimeters) long.",
+   "quote": "The trench is dug 1-foot (30-centimeters) wide, 21/2-feet (75-centimeters) deep, and 4-feet (120-centimeters) long.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Straddle trench latrine; two feet of trench length allowed per person",
+   "part": 3,
+   "id": "F9",
+   "usefulness": 0
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Many infectious organisms do not survive beyond 48 hours in dead bodies, but some do, including HIV and Ebola.",
+   "quote": "Many do not survive beyond 48 hours but others do.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Dead bodies in general; survival time varies by organism and the document does not give a figure for each one.",
+   "part": 1,
+   "id": "F10",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Body handlers should use basic personal protection equipment, including at least waterproof gloves, an apron and boots.",
+   "quote": "use basic personal protection equipment, including at least waterproof gloves, an apron and boots",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Workers should be trained, preferably before the disaster; health and safety precautions must account for existing environmental hazards.",
+   "part": 2,
+   "id": "F11",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Allow time for fresh air to ventilate confined spaces before recovering bodies from them.",
+   "quote": "Time should be allowed for fresh air to ventilate confined spaces.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Recovery from confined, unventilated spaces, especially after some days of decomposition when toxic gases such as ammonia can build up.",
+   "part": 2,
+   "id": "F12",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Temporary burial sites should have bodies buried 1.5 m deep and at least 200 m from drinking water sources.",
+   "quote": "Burial should be 1 .5 m deep and at least 200 m from drinking water sources.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Temporary burial sites, as recommended in the temporary storage section of the document.",
+   "part": 3,
+   "id": "F13",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "In trench burials, place each body 0.4 m apart from the next, in a single row.",
+   "quote": "Trench burial should consist of a trench holding a single row of bodies, each placed parallel to the other, 0.4 m apart.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Trench burial, which is for extreme disasters or when individual graves cannot be dug.",
+   "part": 3,
+   "id": "F14",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Burial sites should be at least 30 m from springs or watercourses and at least 200 m from any well or source of drinking water.",
+   "quote": "Burial sites should be at least 30 m from springs or watercourses and 200 m from any well or source of drinking water.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Burial sites in long-term grave construction.",
+   "part": 3,
+   "id": "F15",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Graves should be between 1.5 m and 3 m deep.",
+   "quote": "Graves should be between 1.5 m and 3 m deep.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Suggested range; the document says there are no standard recommendations for grave depth and distances may need to be increased with soil conditions.",
+   "part": 3,
+   "id": "F16",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "For graves holding fewer than five people, leave at least 1.2 m between the bottom of the grave and the water table, or 1.5 m if the burial is in sand.",
+   "quote": "Graves with fewer than five people should allow for at least 1.2 m (1.5 m if the burials are in sand) between the bottom of the grave and the water table, or any level to which groundwater rises.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Graves with fewer than five people; 1.5 m applies when burials are in sand.",
+   "part": 3,
+   "id": "F17",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "For communal graves, the water table should be at least 2.5 m deep and the bottom of the grave should be at least 0.7 m above the saturated zone.",
+   "quote": "For communal graves, the water table should be at least 2.5 m deep and the bottom of the grave at least 0.7 m above the saturated zone.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Communal graves; the document says these distances may have to be increased according to soil conditions.",
+   "part": 3,
+   "id": "F18",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Surround the burial site with a buffer zone at least 10 m wide, planted with deep-rooted vegetation.",
+   "quote": "The burial site should be clearly marked and surrounded by a buffer zone that is at least 10 m wide to allow planting of deep-rooted vegetation",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Burial sites for long-term storage and disposal.",
+   "part": 3,
+   "id": "F19",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Cover each body with a thick layer of soil, 90 cm to 1.2 m deep, to keep scavengers away.",
+   "quote": "The body should be covered with a thick layer of soil (90cm- 1 ,2m) to prevent scavenger access.",
+   "context_quote": "Criteria / risks to be taken into account | Measures",
+   "kind": "data",
+   "limits": "Burial sites; enclosing the site may also keep out large scavengers.",
+   "part": 3,
+   "id": "F20",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Do not use dry ice on dead bodies, because it produces toxic carbon dioxide, can cause cold burns, and is a major logistical problem.",
+   "quote": "The use of dry ice (frozen carbon dioxide) is not recommended as it produces toxic carbon dioxide, can cause cold “burns”, and is a major logistical problem.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Temporary storage of dead bodies.",
+   "part": 5,
+   "id": "F21",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Clearly mark each temporarily buried body and its position at ground level, including its unique body code.",
+   "quote": "Clearly mark each body and mark their positions at ground level including the unique body code.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Temporary burial sites built to help ensure future location and recovery of bodies.",
+   "part": 4,
+   "id": "F22",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Create a sketch map of the burial site that records each body's location by its unique code.",
+   "quote": "Create a sketch map of the burial site recording the location of bodies using the unique code",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Temporary burial sites.",
+   "part": 4,
+   "id": "F23",
+   "usefulness": 3
+  }
+ ],
+ "quotes_not_found": 11,
+ "rejected_by_checker": [
+  {
+   "id": "S2/8",
+   "why": "Source says 'Generally, it is not desirable' to dig past 6 feet; the claim drops the hedge and states an absolute 'Do not'."
+  },
+  {
+   "id": "S3/11",
+   "why": "250 m figure is asterisked: distances may vary with local geology and hydrology; claim omits this caveat."
+  },
+  {
+   "id": "S3/12",
+   "why": "Asterisked 30 m and 10 m distances may vary with local geology and hydrology; claim omits this caveat."
+  }
+ ]
+}

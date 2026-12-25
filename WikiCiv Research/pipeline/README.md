@@ -10,7 +10,9 @@ This folder turns survival questions into short answer cards, where every statem
 4. A second Haiku judges whether the quote really supports the claim.
 5. Haiku writes the card from the surviving facts, and code removes lines without a fact number.
 6. A third Haiku compares every line with its quotes, and corrects or removes the bad ones.
-7. A larger AI model reads the card. For cards 01 to 21 its changes are in `review_notes.py`, and they go through steps 3 and 6 too. For the test cards (22 to 47) it only added safety notes, kept in `safety_notes.py`.
+7. A larger AI model reads the card. For cards 01 to 21 its changes are in `review_notes.py`, and they go through steps 3 and 6 too. For the test cards (22 to 47) and the life cards (48 on) it only added safety notes, kept in `safety_notes.py`.
+
+For the life cards, step 6 is stricter: `danger_check.py` shows the checker the page around each quote, not just the quote, so it can spot a made-up method. Their books and questions are in `life_plans.py`. Run `probe.py`, then `probe_card.py`, then `safety_notes.py`, each with card numbers where it asks for them.
 
 ## Round 1: ten questions, found by searching
 

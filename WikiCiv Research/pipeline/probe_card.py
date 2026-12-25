@@ -1,14 +1,15 @@
 # Why this file exists: it turns a probe's facts into an answer card. It works like write_cards.py
-# and uses the same checks, but asks for two extra sections Curtis wanted for the companion:
+# but checks every line against the page around its quote (danger_check.py), and asks for two extra sections Curtis wanted for the companion:
 #   the fork   "if you see this, do that", the raw material of the decision tree
 #   the test   a sheet for finding out the answer in your own place, with a form to write it down on
 # The form lines come from the AI, not from a source, so they need no fact number.
 import re, sys
+import danger_check
 from concurrent.futures import ThreadPoolExecutor
 from haiku import ask
-from paths import INDEX, load
+from paths import CACHE, INDEX, load, save
 from probe_plans import PROBES
-from write_cards import audit, publish
+from write_cards import publish
 
 FREE = ("Still unknown", "Write down")  # sections whose lines need no fact number
 MOST = 110  # facts shown to the writer, most useful first
@@ -21,7 +22,9 @@ def write(probe):
     best = sorted(found["facts"], key=lambda f: -f["usefulness"])[:MOST]
     listing = "\n".join(f"{f['id']} ({f['source']}, {f['kind']}, part {f['part']}) {f['claim']} [limits: {f['limits']}]" for f in best)
     years = "; ".join(f"{s['id']} {s['arm']}" for s in found["sources"])
-    draft = ask("write cards", probe["id"], f"""Write a practical answer card in Markdown for: {found['question']}
+    saved = CACHE / "drafts" / f"{probe['id']}.json"  # kept on disk, so a stopped program never loses a paid draft
+    if not saved.exists():
+        save(saved, ask("write cards", probe["id"], f"""Write a practical answer card in Markdown for: {found['question']}
 The reader has few tools, no internet, and must act on this. Use ONLY the facts below, no outside knowledge.
 Sections, in this order:
 "## Short answer" 3-5 bullets with the most useful numbers or steps.
@@ -38,7 +41,8 @@ Rules:
 - Under 1,100 words. No title and no closing remarks.
 Kind of each source: {years}
 
-{listing}""", effort="medium")
+{listing}""", effort="medium"))
+    draft = load(saved)
     real = {f["id"] for f in found["facts"]}
     kept, removed, section, lines = [], 0, "", draft.splitlines()
     for line, below in zip(lines, lines[1:] + [""]):
@@ -49,9 +53,9 @@ Kind of each source: {years}
             removed += 1
         else:
             kept.append(line)
-    kept, wrong = audit(probe, found, kept)
+    kept, changed = danger_check.check(probe["id"], found, kept, danger_check.tagged)
     publish(probe["id"], found, kept, reviewed=False)
-    print(f"  {probe['id']}: card written, {removed} untagged and {wrong} unsupported lines removed", flush=True)
+    print(f"  {probe['id']}: card written, {removed} untagged lines removed, {changed} changed by the danger check", flush=True)
 
 if __name__ == "__main__":
     with ThreadPoolExecutor(8) as pool:
