@@ -1,8 +1,15 @@
 # How do we build and tyre a wooden wagon wheel?
 
 > Written by a small AI model from 3 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
+> and a second model checked each line against its quotes. A larger AI model then read it for missing dangers and added the reviewer's notes, but did not check every line.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
+
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Boiling oil over an open fire can ignite or boil over, above all when damp wood goes in. Work outdoors, heat gently, have a lid ready, and never use water on an oil fire. Used engine oil is also harmful to skin and lungs.
+- This card had the wrong sources and mostly covers bearings. Card 46 answers the wheel question much better.
 
 ## Short answer
 - Hand-carve the wheel with an axe from an entire cross-section of oak, starting from one large, heavy oak block [F1, F2].

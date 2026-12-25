@@ -1,8 +1,15 @@
 # When is electricity worth the work for a community, and what should it be used for first?
 
 > Written by a small AI model from 10 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
+> and a second model checked each line against its quotes. A larger AI model then read it for missing dangers and added the reviewer's notes, but did not check every line.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
+
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- The voltage, current and cable limits come from the manual of one controller. Use the limits printed on your own equipment.
+- Solar panels make power whenever there is light, and direct current makes long arcs. Cover the panels before working on the wires. Lead-acid batteries give off explosive hydrogen, so ventilate them.
 
 ## Short answer
 - Plan for productive end-uses, not only household access [F83]. Pairing a daytime high-load user, such as a processing plant, with household evening demand improves micro-hydro cost efficiency [F105].

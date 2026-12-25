@@ -1,5 +1,6 @@
 topic,series,title,year,link
 T001,US Army technical manuals,"DTIC ADA109688: Cooperative Flood Loss reduction, A Technical Manual for Communities and Industry,",1981,https://archive.org/details/DTIC_ADA109688
+T002,Extension bulletins,Soils and Soil Associations of New York,1955,https://archive.org/details/sim_cornell-extension-bulletin_1955-05_930
 T002,Project Gutenberg,"Pressure, Resistance, and Stability of Earth American Society of Civil Engineers: Transactions, Paper No. 1174, Volume LXX, December 1910",,https://www.gutenberg.org/ebooks/16938
 T002,Project Gutenberg,Lessons on Soil,,https://www.gutenberg.org/ebooks/21022
 T002,Project Gutenberg,The English Husbandman The First Part: Contayning the Knowledge of the true Nature of euery Soyle within this Kingdome: how to Plow it; and ,,https://www.gutenberg.org/ebooks/22973
@@ -8,6 +9,8 @@ T003,Project Gutenberg,An Essay on the Encroachments of the German Ocean Along t
 T003,US Army technical manuals,A Technical Manual Slope Analysis With XSTABL,1992,https://archive.org/details/nfsl_2_318170
 T003,US Army technical manuals,Geotechnical Analysis for Review of Dike Stability (GARDS). Technical Manual,1986,https://archive.org/details/micro_IA41159407_0348
 T004,Appropriate technology,Rain Water Catchment Tank,,https://archive.org/details/fa_Rain_Water_Catchment_Tank
+T004,Extension bulletins,Extension Bulletin 186,1951,https://archive.org/details/extension-bulletin-university-of-idaho_1951-05_186
+T004,USDA Farmers' Bulletins,Planting and Care of Shelter Belts on the Northern Great Plains,1929,https://archive.org/details/sim_farmers-bulletin_1929-08_1603
 T005,Project Gutenberg,"In Fashions: for Him, for Her, in Knits, in Crochets",,https://www.gutenberg.org/ebooks/62842
 T005,Project Gutenberg,"Soil and Water Pollution : Presented to the American Public Health Association at New Orleans, Dec. 1880",,https://www.gutenberg.org/ebooks/64143
 T008,International Correspondence Schools,"Excavating, shoring and piling, footings and foundations, areas, vaults, and retaining walls, cements, concrete construction, stone maonry, ",1909,https://archive.org/details/excavatingshori00unkngoog
@@ -16,6 +19,7 @@ T008,Trades,A PRACTICAL TREATISE ON FOUNDATIONS EXPLAINING FULLY THE PRINCIPLES 
 T008,Trades,"A practical treatise on foundations, explaining fully the priciples involved. With descriptions of all of the most recent structures ..",1904,https://archive.org/details/apracticaltreat01pattgoog
 T008,Trades,"A practical treatise on foundations, explaining fully the principals involved ..",1893,https://archive.org/details/apracticaltreat02pattgoog
 T008,Trades,"A Practical Treatise on Foundations, Explaining Fully the Principles ...",1893,https://archive.org/details/apracticaltreat03pattgoog
+T010,Extension bulletins,Farm Drainage,1953,https://archive.org/details/sim_cornell-extension-bulletin_1953-03_875
 T010,International Correspondence Schools,"Hydromechanics, mine drainage",1906,https://archive.org/details/hydromechanicsmi00inte
 T010,Project Gutenberg,"Farm drainage The Principles, Processes, and Effects of Draining Land with Stones, Wood, Plows, and Open Ditches, and Especially with Tiles",,https://www.gutenberg.org/ebooks/23435
 T010,Project Gutenberg,Mine Pumping in Agricola's Time and Later,,https://www.gutenberg.org/ebooks/31024
@@ -27,7 +31,9 @@ T010,Trades,"Domestic sanitary drainage and plumbing. Lectures on practical sani
 T010,Trades,"Sanitary house drainage : its principles and practice : a handbook for the use of architects, engineers, and builders / by T.E. Coleman",1896,https://archive.org/details/sanitaryhousedra00colerich
 T010,Trades,How to drain a house : practical information for householders,1885,https://archive.org/details/howtodrainhousep01wari
 T010,Trades,The removal of sewage and the drainage of dwellings [microform] : with practical hints on the proper situation and care of domestic plumbing,1881,https://archive.org/details/cihm_93348
+T010,USDA Farmers' Bulletins,Making Cellars Dry,1929,https://archive.org/details/sim_farmers-bulletin_1929-07_1572
 T013,Project Gutenberg,"Cottage Building in Cob, Pisé, Chalk and Clay: A Renaissance (2nd edition)",,https://www.gutenberg.org/ebooks/32048
+T014,USDA Farmers' Bulletins,RAMMED EARTH WALLS FOR BUILDINGS,1926,https://archive.org/details/sim_farmers-bulletin_1926-08_1500
 T016,Project Gutenberg,"The Mechanical Properties of Wood Including a Discussion of the Factors Affecting the Mechanical Properties, and Methods of Timber Testing",,https://www.gutenberg.org/ebooks/12299
 T017,Appropriate technology,Ecological Building: building with stone part 2,,https://archive.org/details/eb_building_with_stone_part_2
 T017,Project Gutenberg,Woodwork joints,,https://www.gutenberg.org/ebooks/21531
@@ -38,7 +44,11 @@ T018,Project Gutenberg,"Bamboo, Considered as a Paper-making Material With remar
 T020,International Correspondence Schools,"Loads in structures, properties of sections, materials of structural engineering, beams and girders, columns and struts, details of construc",1905,https://archive.org/details/loadsinstructur00schogoog
 T022,Trades,"Masonry construction; a guide to approved American practice in the selection of building stone, brick, cement, and other masonry materials, ",1908,https://archive.org/details/masonryconstruct00amerrich
 T023,Trades,"A treatise on ceramic industries; a complete manual for pottery, tile, and brick manufacturers",1911,https://archive.org/details/treatiseoncerami00bouriala
+T024,Extension bulletins,Know Your Concrete,1954,https://archive.org/details/sim_cornell-extension-bulletin_1954-01_847
 T024,Project Gutenberg,Concrete Construction for the Home and the Farm,,https://www.gutenberg.org/ebooks/62312
+T024,USDA Farmers' Bulletins,PLAIN CONCRETE for FARM USE,1922,https://archive.org/details/USDeptAgPlainConcreteFarmUse0001
+T024,USDA Farmers' Bulletins,Concrete,1926,https://archive.org/details/sim_farmers-bulletin_1926-05_1480
+T024,USDA Farmers' Bulletins,Concrete for Farm Use,1922,https://archive.org/details/sim_farmers-bulletin_1922-10_1279
 T025,Appropriate technology,ERIC ED307485: Appropriate Community Technology: A Training Manual. Training for Development. Peace Corps Information Collection & Exchange ,1982,https://archive.org/details/ERIC_ED307485
 T025,International Correspondence Schools,"Building stone, lathing, plastering, and tiling, common brickwork, ornamental brickwork and terra cotta : lighting fixtures, use and design ",1909,https://archive.org/details/buildingstonelat159inte
 T025,International Correspondence Schools,Elements of Stone and Brick Masonry,1930,https://archive.org/details/InternationalCorrespondenceSchoolsC1930
@@ -80,21 +90,40 @@ T032,Homesteading,Rocket Mass Heaters: Superefficient Woodstoves YOU can build,,
 T032,Homesteading,Waste Oil Heater Assembly with Diagram and Pictures,,https://archive.org/details/waste-oil-heater-assembly-diagrams-and-photos
 T032,Household manuals,HOUSEHOLD Stoves Construction Manual Nov 2004,,https://archive.org/details/HOUSEHOLD_Stoves_Construction_Manual_Nov_2004
 T032,Project Gutenberg,"A Description of a New-Invented Stove-Grate Shewing Its Uses and Advantages Over All Others, Both in Point of Expence, and Every Purpose of ",,https://www.gutenberg.org/ebooks/64077
+T033,USDA Farmers' Bulletins,Construction of Chimneys and Fireplaces,1930,https://archive.org/details/sim_farmers-bulletin_1930-11_1649
+T034,USDA Farmers' Bulletins,SAFEGUARDS FOR THE FARM,1930,https://archive.org/details/sim_farmers-bulletin_1930-11_1643
+T035,Extension bulletins,Ventilate Your Poultry House with Electric Fans,1955,https://archive.org/details/sim_cornell-extension-bulletin_1955-10_947
 T035,Project Gutenberg,Lectures on Ventilation Being a Course Delivered in the Franklin Institute of Philadelphia,,https://www.gutenberg.org/ebooks/36936
 T035,Project Gutenberg,"Hand-book of Sanitary Information for Householders Containing facts and suggestions about ventilation, drainage, care of contageous diseases",,https://www.gutenberg.org/ebooks/67768
 T035,Trades,"Healthy houses : a handbook to the history, defects, and remedies of drainage, ventilation, warming, and kindred subjects : with estimates f",1872,https://archive.org/details/healthyhouseshan00eass
 T035,Trades,"Healthy houses : a handbook to the history, defects and remedies of drainage, ventilation, warming and kindred subjects, with estimates for ",1872,https://archive.org/details/b23982585
 T035,Trades,"Healthy houses : A handbook to the history, defects, and remedies of drainage, ventilation, warming, and kindred subjects. With estimates fo",1872,https://archive.org/details/healthyhousesah00eassgoog
+T035,USDA Farmers' Bulletins,Principles of Dairy-Barn Ventilation,1924,https://archive.org/details/sim_farmers-bulletin_1924-04_1393
 T038,Trades,Crater Stone Masonry Preservation Guide 0001,,https://archive.org/details/CraterStoneMasonryPreservationGuide0001
 T038,Trades,DTIC ADA308473: Guide for Pressure Grouting Cracked Concrete and Masonry Structures with Epoxy Resins. Appendix.,1971,https://archive.org/details/DTIC_ADA308473
 T040,Project Gutenberg,"A treatise on the origin, progress, prevention, and cure of dry rot in timber",,https://www.gutenberg.org/ebooks/55541
+T045,USDA Farmers' Bulletins,Fire-Protective Construction,1929,https://archive.org/details/sim_farmers-bulletin_1929-04_1590
+T047,Extension bulletins,Weevil Control in Farm-Stored Wheat,1956,https://archive.org/details/sim_cornell-extension-bulletin_1956_967
+T047,Extension bulletins,Storing Corn,1961,https://archive.org/details/sim_cornell-extension-bulletin_1961-04_1057
 T047,FAO on the Internet Archive,Construction and operation of small solid-wall bins,1987,https://archive.org/details/bub_gb_RVNO7iT_e5YC
 T047,Project Gutenberg,A treatise on grain stacking,,https://www.gutenberg.org/ebooks/34586
 T047,Project Gutenberg,A revised and illustrated treatise on grain stacking,,https://www.gutenberg.org/ebooks/37034
+T047,USDA Farmers' Bulletins,THE BULK HANDLING OF GRAIN,1922,https://archive.org/details/sim_farmers-bulletin_1922-10_1290
+T047,USDA Farmers' Bulletins,Stored-Grain Pests,1922,https://archive.org/details/sim_farmers-bulletin_1922-04_1260
+T047,USDA Farmers' Bulletins,Control of Insect Pests,1926,https://archive.org/details/sim_farmers-bulletin_1926-06_1483
+T047,USDA Farmers' Bulletins,Farm Bulk Storage for Small Grains,1930,https://archive.org/details/sim_farmers-bulletin_1930-10_1636
+T048,Extension bulletins,"Grading, Packing, Holding",1958,https://archive.org/details/sim_cornell-extension-bulletin_1958-06_1007
+T048,Extension bulletins,Egg-Holding Room,1954,https://archive.org/details/sim_cornell-extension-bulletin_1954-10_920
+T048,Extension bulletins,Farm Refrigerated Apple Storages,1955,https://archive.org/details/sim_cornell-extension-bulletin_1955-07_786
 T048,Project Gutenberg,"The Ice Crop: How to Harvest, Store, Ship and Use Ice",,https://www.gutenberg.org/ebooks/65269
+T049,Extension bulletins,Farm Building Construction,1952,https://archive.org/details/extension-bulletin-university-of-idaho_1952_194
 T049,Project Gutenberg,Plank Frame Barn Construction,,https://www.gutenberg.org/ebooks/65399
+T050,Extension bulletins,Tools for the Beginner (title inferred from contents; not clearly printed),1956,https://archive.org/details/sim_cornell-extension-bulletin_1956-11_840
+T052,Extension bulletins,Expansible House,1955,https://archive.org/details/sim_cornell-extension-bulletin_1955-02_22
+T052,Extension bulletins,FARMHOUSE FOR COMFORTABLE LIVING,1954,https://archive.org/details/sim_cornell-extension-bulletin_1954-01_18
 T052,Project Gutenberg,"Shelters, Shacks and Shanties",,https://www.gutenberg.org/ebooks/28255
 T052,Project Gutenberg,Farmhouse Plans,,https://www.gutenberg.org/ebooks/59599
+T052,USDA Farmers' Bulletins,THE FARMHOUSE PLANS,1934,https://archive.org/details/USDepartmentofAgricultureFarmhouseplans0001
 T053,International Correspondence Schools,Design of roof trusses and mill buildings / by I.C.S. staff,1907,https://archive.org/details/designrotrusses00schogoog
 T053,Project Gutenberg,Building with logs,,https://www.gutenberg.org/ebooks/59380
 T053,Trades,Complete Book Of Framing: An Illustrated Guide For Residential Construction,,https://archive.org/details/complete-book-of-framing
@@ -103,10 +132,12 @@ T053,Trades,Builder's essentials. Framing & rough carpentry : the illustrated gu
 T053,US Army technical manuals,THE_ARMY_TECHNICAL_MANUAL_TM5-460_CARPENTRY_AND_BUILDING_CONSTRUCTION,1960,https://archive.org/details/armytechnicalman003487mbp
 T054,Project Gutenberg,The Preservation of the Exterior of Wooden Buildings,,https://www.gutenberg.org/ebooks/62444
 T054,Trades,Black & Decker The Complete Guide to Roofing & Siding,,https://archive.org/details/black-decker-roofing-siding
+T054,USDA Farmers' Bulletins,PAINTING THE FARM,1925,https://archive.org/details/sim_farmers-bulletin_1925-04_1452
 T055,Project Gutenberg,Making a Fireplace,,https://www.gutenberg.org/ebooks/26670
 T055,Project Gutenberg,Chimneys & Fireplaces They Contribute to the Health Comfort and Happiness of the Farm Family - How to Build Them,,https://www.gutenberg.org/ebooks/48360
 T055,Project Gutenberg,Fireplaces and Chimneys,,https://www.gutenberg.org/ebooks/48378
 T055,USDA Farmers' Bulletins,"Fireplaces and chimneys, farmers' bulletin no. 1889",1941,https://archive.org/details/USDeptAgFireplacesandChimneys0001
+T055,USDA Farmers' Bulletins,CHIMNEYS & FIREPLACES,1921,https://archive.org/details/sim_farmers-bulletin_1921-12_1230
 T058,US Army technical manuals,DT Swiss Ratchet EXP Hubs Technical Manual v2022.01 PDF,2022,https://archive.org/details/dt-swiss-ratchet-exp-hubs-technical-manual-pdf
 T061,Project Gutenberg,Harness making,,https://www.gutenberg.org/ebooks/70169
 T061,Project Gutenberg,The harness makers' illustrated manual,,https://www.gutenberg.org/ebooks/78603
@@ -114,8 +145,10 @@ T063,International Correspondence Schools,"Ponies, asses, and mules",1921,https:
 T067,US Army technical manuals,Campagnolo Technical Manual 2017 - Rear derailleur - mechanical units (035-260),2017,https://archive.org/details/035-260-technical-manual-mechanical-units-rear-derailleur-campagnolo-rev-03-07-17
 T067,US Army technical manuals,Campagnolo Technical Manual 2017 - Front derailleur - mechanical groupsets (035-207),2017,https://archive.org/details/035-207-technical-manual-front-derailleur-for-dual-mechanical-units-campagnolo-rev-04-08-17
 T069,US Army technical manuals,"Campagnolo Technical Manual - Disc Brake Hydraulic System for 11s / 12s / 13s (035-2362, Rev 04., 2022 May)",2022,https://archive.org/details/035-2362-campagnolo-technical-manual-disc-brake-campagnolo-rev-04-05-2022
+T071,USDA Farmers' Bulletins,MOTOR TRUCKS ON CORN BELT FARMS,1923,https://archive.org/details/sim_farmers-bulletin_1923-03_1314
 T074,Project Gutenberg,"Tractor Principles The Action, Mechanism, Handling, Care, Maintenance and Repair of the Gas Engine Tractor",,https://www.gutenberg.org/ebooks/67569
 T074,US Army technical manuals,"JOHN DEERE TECHNICAL MANUAL 5225, 5325, 5425, 5525, 5625 And 5603 Tractor Repair",,https://archive.org/details/john-deere-technical-manual-5225-5325-5425-5525-5625-and-5603-tractor-repair
+T082,USDA Farmers' Bulletins,Clearing Brush from Farm Land,1927,https://archive.org/details/sim_farmers-bulletin_1927-05_1526
 T083,Project Gutenberg,The Road and the Roadside,,https://www.gutenberg.org/ebooks/28607
 T083,Project Gutenberg,"Remarks on the Present System of Road Making With Observations, Deduced from Practice and Experience, With a View to a Revision of the Exist",,https://www.gutenberg.org/ebooks/65022
 T083,Project Gutenberg,The construction and maintenance of earth roads,,https://www.gutenberg.org/ebooks/69016
@@ -129,10 +162,13 @@ T089,Project Gutenberg,Hoisting Appliances,,https://www.gutenberg.org/ebooks/678
 T093,Project Gutenberg,The Art of Horse-Shoeing: A Manual for Farriers,,https://www.gutenberg.org/ebooks/49077
 T093,Trades,"The Gentleman's new jockey, or, Farrier's approved guide; 1696",1696,https://archive.org/details/the-gentlemans-new-jockey-1696
 T093,Trades,"A Manual of Modern Farriery, 1846",1846,https://archive.org/details/a-manual-of-modern-farriery-1846
+T093,USDA Farmers' Bulletins,Farm Horseshoeing,1927,https://archive.org/details/sim_farmers-bulletin_1927-07_1535
+T096,Extension bulletins,Score Card for Draft Horses,1919,https://archive.org/details/extension-circular-nc_1919-10_100
 T096,International Correspondence Schools,Horse judging,1912,https://archive.org/details/horsejudging00inte
 T096,Project Gutenberg,"The horse's mouth, showing the age by the teeth",,https://www.gutenberg.org/ebooks/47162
 T096,USDA Farmers' Bulletins,"How teachers in rural elementary schools may use Farmers' Bulletin 779, how to select a sound horse",1917,https://archive.org/details/CAT31415231
 T099,Trades,"The stable book : being a treatise on the management of horses, in relation to stabling, grooming, feeding, watering and working. Constructi",1858,https://archive.org/details/stablebookbeingt00stew
+T099,USDA Farmers' Bulletins,Care and Management of Farm Work Horses,1924,https://archive.org/details/sim_farmers-bulletin_1924-06_1419
 T100,Blacksmithing,The improved art of farriery and complet farmer's guide : containing the history of the horse and of the veterinary science ... a treatise o,1843,https://archive.org/details/perkins59582876
 T100,Blacksmithing,The horse shoeing book,1995,https://archive.org/details/horseshoeingbook0000hump
 T100,Blacksmithing,"The horse: the foot, shoeing & lameness",1995,https://archive.org/details/horsefootshoeing0000breg
@@ -160,28 +196,111 @@ T100,Trades,"A Practical Treatise On Farriery (1784) by William Griffiths, groom
 T100,Trades,Leg and hoof care for horses : a complete illustrated guide,2009,https://archive.org/details/leghoofcareforho0000myer
 T100,Trades,"A Practical Treatise on Farriery, 1784",1784,https://archive.org/details/a-practical-treatise-on-farriery-1784-hun
 T101,International Correspondence Schools,"Types, breeds, and market classes of horses",1921,https://archive.org/details/typesbreedsmarke02inte
+T101,USDA Farmers' Bulletins,Standard Varieties of Chickens IV,1921,https://archive.org/details/sim_farmers-bulletin_1921-10_1221
+T101,USDA Farmers' Bulletins,Miscellaneous Breeds and Varieties of Chickens,1926,https://archive.org/details/sim_farmers-bulletin_1926-11_1507
+T101,USDA Farmers' Bulletins,The American Class of Chickens,1923,https://archive.org/details/sim_farmers-bulletin_1923-07_1347
+T101,USDA Farmers' Bulletins,Standard Varieties of Chickens V. The Bantam Breeds and Varieties,1921,https://archive.org/details/sim_farmers-bulletin_1921-12_1251
+T101,USDA Farmers' Bulletins,BREEDS OF HOGS (partly legible in scan),1922,https://archive.org/details/sim_farmers-bulletin_1922-06_1263
+T101,USDA Farmers' Bulletins,The Bourbon Red,1924,https://archive.org/details/sim_farmers-bulletin_1924-04_1409
+T102,Extension bulletins,Brooding Chickens in Colony Houses,1960,https://archive.org/details/sim_cornell-extension-bulletin_1960-03_114
+T102,Extension bulletins,Brooding and Pullet Development,1934,https://archive.org/details/extension-bulletin-university-of-idaho_1934-12_96
+T102,Extension bulletins,Natural and Artificial Incubation and Brooding of Chickens,1926,https://archive.org/details/extension-circular-nc_1926-02_155
+T102,Extension bulletins,Raising Replacement Pullets in New York,1961,https://archive.org/details/sim_cornell-extension-bulletin_1961-03_1062
+T102,Extension bulletins,Natural and Artificial Incubation,1922,https://archive.org/details/extension-circular-nc_1922-05_130
 T102,Project Gutenberg,Natural and Artificial Duck Culture,,https://www.gutenberg.org/ebooks/38467
 T102,Trades,The eccaleobion : a treatise on artificial incubation and the general management of poultry,1844,https://archive.org/details/101638274.nlm.nih.gov
+T102,USDA Farmers' Bulletins,Natural and Artificial Brooding of Chickens,1924,https://archive.org/details/sim_farmers-bulletin_1924-01_1376
+T102,USDA Farmers' Bulletins,Hatching Chicks (title partly illegible in scan),1923,https://archive.org/details/sim_farmers-bulletin_1923-10_1363
+T102,USDA Farmers' Bulletins,Incubation and Brooding of Chickens,1928,https://archive.org/details/sim_farmers-bulletin_1928-01_1538
+T103,Extension bulletins,Housing Farm Poultry,1920,https://archive.org/details/extension-bulletin-university-of-idaho_1920-09_42
+T103,Extension bulletins,The Duck Industry in New York State,1954,https://archive.org/details/sim_cornell-extension-bulletin_1954-07_354
+T103,Extension bulletins,Poultry Demonstrations,1953,https://archive.org/details/sim_cornell-extension-bulletin_1953-08_99
+T103,Extension bulletins,Poultry Housing,1939,https://archive.org/details/extension-bulletin-university-of-idaho_1939-12_133
+T103,Extension bulletins,North Carolina Poultry,1926,https://archive.org/details/extension-circular-nc_1926-05_161
 T103,International Correspondence Schools,Poultry houses ; Poultry-house management ; Poultry feeding ; Natural incubation ; Natural brooding ; Artificial incubation ; Artificial bro,1909,https://archive.org/details/poultryhousespo00schogoog
 T103,Project Gutenberg,Making a Poultry House,,https://www.gutenberg.org/ebooks/44472
+T103,USDA Farmers' Bulletins,Poultry Houses and Fixtures,1928,https://archive.org/details/sim_farmers-bulletin_1928-03_1554
+T103,USDA Farmers' Bulletins,HOUSE CONSTRUCTION,1924,https://archive.org/details/sim_farmers-bulletin_1924-09_1413
+T104,Extension bulletins,Rations for Your Laying Hens,1949,https://archive.org/details/extension-bulletin-university-of-idaho_1949-03_177
+T104,Extension bulletins,Feeding Potatoes to Livestock,1940,https://archive.org/details/extension-bulletin-university-of-idaho_1940-06_134
+T104,Extension bulletins,Feeding for Egg Production and Fattening Fowls,1926,https://archive.org/details/extension-circular-nc_1926-04_158-159
+T104,USDA Farmers' Bulletins,CHICK FEED RECOMMENDATIONS,1918,https://archive.org/details/bristolcountyfar1120192837bris
+T104,USDA Farmers' Bulletins,Efficient Feeding Practices,1927,https://archive.org/details/sim_farmers-bulletin_1927-10_1541
+T105,Extension bulletins,Prevention and Control of Poultry Diseases,1939,https://archive.org/details/extension-bulletin-university-of-idaho_1939-06_119
+T105,Extension bulletins,Healthy Hens—Increased Income,1942,https://archive.org/details/extension-bulletin-university-of-idaho_1942-08_142
+T105,Extension bulletins,Common Diseases of Poultry,1925,https://archive.org/details/extension-circular-nc_1925-12_154
 T105,Project Gutenberg,"Poultry diseases Causes, symptoms and treatment, with notes on post-mortem examinations",,https://www.gutenberg.org/ebooks/67465
 T105,Trades,"A guide to-- basic health & disease in birds : their management, care & well-being",2002,https://archive.org/details/guidetobasicheal00mich
+T105,USDA Farmers' Bulletins,DISEASES OF POULTRY,1923,https://archive.org/details/sim_farmers-bulletin_1923-07_1337
+T105,USDA Farmers' Bulletins,Tuberculosis of Fowls,1921,https://archive.org/details/sim_farmers-bulletin_1921-06_1200
+T106,Extension bulletins,"Killing, Plucking and Cooling Poultry",1955,https://archive.org/details/sim_cornell-extension-bulletin_1955-03_933
+T107,Extension bulletins,Suggestions for Profitable Dairying,1928,https://archive.org/details/extension-bulletin-university-of-idaho_1928-07_72
+T107,Extension bulletins,Beef Production in New York State,1954,https://archive.org/details/sim_cornell-extension-bulletin_1954_901
 T107,Project Gutenberg,"Milch Cows and Dairy Farming Comprising the Breeds, Breeding, and Management, in Health and Disease, of Dairy and Other Stock, the Selection",,https://www.gutenberg.org/ebooks/58592
+T107,USDA Farmers' Bulletins,Brahman (Zebu) Cattle,1923,https://archive.org/details/sim_farmers-bulletin_1923-10_1361
+T107,USDA Farmers' Bulletins,Breeds,1925,https://archive.org/details/sim_farmers-bulletin_1925-02_1443
+T107,USDA Farmers' Bulletins,Dairy Farming for Beginners,1929,https://archive.org/details/sim_farmers-bulletin_1929-11_1610
+T108,Extension bulletins,The Sanitary Care of Milking Equipment on the Farm,1955,https://archive.org/details/sim_cornell-extension-bulletin_1955-08_941
+T108,Extension bulletins,Recommended Milking Practices,1960,https://archive.org/details/sim_cornell-extension-bulletin_1960-02_996
+T108,Extension bulletins,Development of Pipeline Milking in New York,1959,https://archive.org/details/sim_cornell-extension-bulletin_1959-02_1024
+T108,Extension bulletins,Recommended Milking Practices,1961,https://archive.org/details/sim_cornell-extension-bulletin_1961_996
+T108,Extension bulletins,Bulk Cooling and Storage of Milk on the Farm,1954,https://archive.org/details/sim_cornell-extension-bulletin_1954_899
+T108,Extension bulletins,Handling the Products of the Family Cow,1922,https://archive.org/details/extension-circular-nc_1922-03_128
 T108,FAO on the Internet Archive,Benefits and potential risks of the lactoperoxidase system of raw milk preservation : report of an FAO/WHO Technical Meeting ; FAO Headquate,2006,https://archive.org/details/bub_gb_hZNxTYm40LUC
 T108,Project Gutenberg,Hints on Dairying,,https://www.gutenberg.org/ebooks/44477
 T108,USDA Farmers' Bulletins,"How teachers may use Farmers' bulletin 602 : Clean milk, production and handling",1920,https://archive.org/details/howteachersmayus67dill
 T108,USDA Farmers' Bulletins,"How teachers in rural elementary schools may use Farmers' Bulletin 602, clean milk, production and handling",1917,https://archive.org/details/teachur00unit
+T108,USDA Farmers' Bulletins,CLEANING MILKING MACHINES,1923,https://archive.org/details/sim_farmers-bulletin_1923-03_1315
+T108,USDA Farmers' Bulletins,Farm Dairy Houses,1921,https://archive.org/details/sim_farmers-bulletin_1921-10_1214
+T108,USDA Farmers' Bulletins,Washing and Sterilizing Farm Milk Utensils,1926,https://archive.org/details/sim_farmers-bulletin_1926-03_1473
+T109,Extension bulletins,Raising Dairy Calves and Heifers,1956,https://archive.org/details/sim_cornell-extension-bulletin_1956-02_761
+T109,Extension bulletins,Raising Dairy Calves and Heifers,1960,https://archive.org/details/sim_cornell-extension-bulletin_1960-06_761
+T109,Extension bulletins,Important Facts to Remember in Raising Dairy Calves,1929,https://archive.org/details/extension-circular-nc_1929-12_177
+T109,Extension bulletins,Selecting and Feeding 4-H Beef Calves,1939,https://archive.org/details/extension-bulletin-university-of-idaho_1939-12_128
 T109,Project Gutenberg,"Complete Treatise on the mare and foal at the time of delivery, with illustrations. Also on cows and calves, with stallion and mare, when di",,https://www.gutenberg.org/ebooks/53203
 T109,Trades,Handbook Of Veterinary Obstetrics 2nd Edition ( Vetbooks.ir),,https://archive.org/details/handbookofveterinaryobstetrics2ndeditionvetbooks.ir
 T109,Trades,"A practical treatise on the parturition of the cow, or, The extraction of the calf; and also on the diseases of neat cattle in general, with",1807,https://archive.org/details/b33519900
+T109,USDA Farmers' Bulletins,Title not visible in scan,1923,https://archive.org/details/sim_farmers-bulletin_1923-06_1336
+T110,Extension bulletins,"Forages: Production, Harvesting, Utilization",1961,https://archive.org/details/sim_cornell-extension-bulletin_1961-02_39
+T110,Extension bulletins,Feeding the Dairy Cow Efficiently,1960,https://archive.org/details/sim_cornell-extension-bulletin_1960-06_363
+T110,Extension bulletins,Quality Roughage for Dairy Cattle,1957,https://archive.org/details/sim_cornell-extension-bulletin_1957-10_994
+T110,Extension bulletins,Irrigated Pastures for Idaho Farms,1952,https://archive.org/details/extension-bulletin-university-of-idaho_1952-03_190
+T110,Extension bulletins,Feeding Beef Cattle,1922,https://archive.org/details/extension-circular-nc_1922-10_134
 T110,FAO on the Internet Archive,Guidelines : land evaluation for extensive grazing,1991,https://archive.org/details/bub_gb_6TolV8Q4lHAC
 T110,Peace Corps manuals,Grazing and Rangeland Development for Livestock Production. A Handbook for Volunteers. Agriculture Technology for Developing Countries. Appr,1982,https://archive.org/details/micro_IA41153448_0073
+T110,USDA Farmers' Bulletins,Legume Hays for Milk Production,1928,https://archive.org/details/sim_farmers-bulletin_1928-10_1573
+T110,USDA Farmers' Bulletins,Beef-Cattle Production in the Range Area,1925,https://archive.org/details/sim_farmers-bulletin_1925-01_1395
+T110,USDA Farmers' Bulletins,Beef Production on the Farm,1929,https://archive.org/details/sim_farmers-bulletin_1929-05_1592
+T110,USDA Farmers' Bulletins,BEEF PRODUCTION IN THE CORN BELT,1921,https://archive.org/details/sim_farmers-bulletin_1921-11_1218
+T110,USDA Farmers' Bulletins,Beef Production in the Cotton Belt,1923,https://archive.org/details/sim_farmers-bulletin_1923-11_1379
+T110,USDA Farmers' Bulletins,FORAGE CROPS AND THEIR CULTURE IN NORTHERN NEBRASKA AND THE DAKOTAS,1927,https://archive.org/details/sim_farmers-bulletin_1927-04_1511
 T111,Trades,Dairy herd health and management : a guide for veterinarians and dairy professionals,2012,https://archive.org/details/dairyherdhealthm0000noor
+T111,USDA Farmers' Bulletins,UDDER DISEASES,1924,https://archive.org/details/sim_farmers-bulletin_1924-05_1422
+T112,USDA Farmers' Bulletins,The Angora Goat,1921,https://archive.org/details/sim_farmers-bulletin_1921-12_1203
+T112,USDA Farmers' Bulletins,Karakul Sheep,1930,https://archive.org/details/sim_farmers-bulletin_1930-08_1632
 T113,Trades,Practical lambing and lamb care : a veterinary guide,1995,https://archive.org/details/practicallambing0000eale
+T116,Extension bulletins,From Wool to Cloth,1916,https://archive.org/details/extension-circular-nc_1916-09_23
 T116,Trades,The Ashford book of carding : a handspinners guide to fibre preparation,2007,https://archive.org/details/ashfordbookofcar0000reev
+T117,Extension bulletins,Successful Swine Production,1960,https://archive.org/details/sim_cornell-extension-bulletin_1960-08_1045
+T117,Extension bulletins,Swine Production,1956,https://archive.org/details/sim_cornell-extension-bulletin_1956-06_727
+T117,Extension bulletins,Large Litters Are Essential for Normal Profits,1936,https://archive.org/details/extension-bulletin-university-of-idaho_1936-11_103
+T117,Extension bulletins,Large Litters Are Essential for Normal Profits,1932,https://archive.org/details/extension-bulletin-university-of-idaho_1932-06_86
+T117,Extension bulletins,Care of the Brood Sow,1927,https://archive.org/details/extension-circular-nc_1927-08_151
+T117,Extension bulletins,Market Hog and Ton Litter Projects for 4-H Club Members,1930,https://archive.org/details/extension-circular-nc_1930-11_181
 T117,Project Gutenberg,"The Pig: Breeding, Rearing, and Marketing",,https://www.gutenberg.org/ebooks/33074
+T118,Extension bulletins,Soybean Pastures for Hogs,1919,https://archive.org/details/extension-circular-nc_1919-04_85
+T118,Extension bulletins,The School Pig,1918,https://archive.org/details/extension-circular-nc_1918-10_81
 T118,Project Gutenberg,Pig Raising: A Manual for Pig Clubs,,https://www.gutenberg.org/ebooks/61711
+T118,USDA Farmers' Bulletins,Swine Production,1925,https://archive.org/details/sim_farmers-bulletin_1925-03_1437
+T118,USDA Farmers' Bulletins,SELF-FEEDING VERSUS HAND-FEEDING SOWS AND LITTERS,1926,https://archive.org/details/sim_farmers-bulletin_1926-08_1504
+T119,Extension bulletins,Dehorning Cattle,1916,https://archive.org/details/extension-circular-nc_1916-09_22
+T119,Extension bulletins,A Colony Hog House,1919,https://archive.org/details/extension-circular-nc_1919-05_89
+T119,Extension bulletins,A Colony Hog House,1922,https://archive.org/details/extension-circular-nc_1922-08_132
 T119,International Correspondence Schools,Swine houses and equipment ; Types and breeds of swine ; Swine feeding and judging ; Swine breeding ; Types and breeds of sheep ; Sheep judg,1911,https://archive.org/details/swinehousesande00schogoog
+T119,USDA Farmers' Bulletins,Hog-Lot Equipment,1926,https://archive.org/details/sim_farmers-bulletin_1926-05_1490
+T119,USDA Farmers' Bulletins,PRACTICAL HOG HOUSES,1926,https://archive.org/details/sim_farmers-bulletin_1926-05_1487
+T120,Extension bulletins,Hog Cholera in Idaho,1913,https://archive.org/details/extension-bulletin-university-of-idaho_1913-12_5
+T120,Extension bulletins,Swine Disease Prevention and Control,1942,https://archive.org/details/extension-bulletin-university-of-idaho_1942-10_143
 T120,Project Gutenberg,Contagious Abortion of Cows,,https://www.gutenberg.org/ebooks/35258
 T120,Project Gutenberg,"On the cattle plague: or, Contagious typhus in horned cattle. Its history, origin, description, and treatment",,https://www.gutenberg.org/ebooks/36496
 T120,Project Gutenberg,"Notes on Diseases of Swine, Sheep, Poultry and the Dog Cause, Symptoms and Treatments",,https://www.gutenberg.org/ebooks/59663
@@ -190,8 +309,15 @@ T120,Trades,"J.B. Shook's practical treatise on hog cholera, swine fever, pneumo
 T120,Trades,A manual of veterinary sanitary science and police ...,1875,https://archive.org/details/manualofveterina01flem
 T120,Trades,Animal health : a layperson's guide to disease control,1992,https://archive.org/details/animalhealthlayp0000gree
 T120,Trades,Handbook on stock diseases,1982,https://archive.org/details/handbookonstockd0000monn
+T120,USDA Farmers' Bulletins,Diseases and Abnormal Conditions of Swine,1923,https://archive.org/details/sim_farmers-bulletin_1923-06_1244
+T120,USDA Farmers' Bulletins,Rabbit Parasites and Diseases,1928,https://archive.org/details/sim_farmers-bulletin_1928-12_1568
+T120,USDA Farmers' Bulletins,LACKLEG,1923,https://archive.org/details/sim_farmers-bulletin_1923-06_1355
+T120,USDA Farmers' Bulletins,ABORTION DISEASE OF CATTLE,1927,https://archive.org/details/sim_farmers-bulletin_1927-08_1536
+T121,Extension bulletins,Preparation of Pork on the Farm,1921,https://archive.org/details/extension-circular-nc_1921-12_119
 T121,Project Gutenberg,Home Pork Making,,https://www.gutenberg.org/ebooks/32414
 T121,Project Gutenberg,"Pork Slaughtering, Cutting, Preserving, and Cooking on the Farm",,https://www.gutenberg.org/ebooks/62859
+T121,USDA Farmers' Bulletins,"Beef on the Farm: Slaughtering, Cutting and Curing (first word garbled in scan)",1924,https://archive.org/details/sim_farmers-bulletin_1924-05_1415
+T122,Extension bulletins,Wintering Honeybees in New York State,1960,https://archive.org/details/sim_cornell-extension-bulletin_1960-11_1054
 T122,Peace Corps manuals,ERIC ED307468: La Apaicultura de Pequena Escala (Small Scale Beekeeping). Appropriate Technologies for Development. Peace Corps Information ,1984,https://archive.org/details/ERIC_ED307468
 T122,Peace Corps manuals,ERIC ED307469: Apiculture de Petite Eschelle (Small Scale Beekeeping). Appropriate Technologies for Development. Peace Corps Information Col,1984,https://archive.org/details/ERIC_ED307469
 T122,Peace Corps manuals,Small Scale Beekeeping. Appropriate Technologies for Development. Manual M-17.,1982,https://archive.org/details/micro_IA41153448_0063
@@ -242,7 +368,12 @@ T122,Trades,Storey's guide to keeping honey bees,2010,https://archive.org/detail
 T122,Trades,Keeping bees : :a complete practical guide,2010,https://archive.org/details/keepingbeesacomp0000peac
 T122,Trades,Bee Books Collection Beekeeping Hive Howto Guide,,https://archive.org/details/beebooks
 T122,Trades,Backyard bees : a guide for the beginner beekeeper,2014,https://archive.org/details/libcat-backyard-bees-a-guide-for-the-beginner-b-129-14ebe
+T122,USDA Farmers' Bulletins,Beekeeping in the Buckwheat Region,1922,https://archive.org/details/sim_farmers-bulletin_1922-01_1216
+T122,USDA Farmers' Bulletins,BEE- [rest of title illegible in scan],1922,https://archive.org/details/sim_farmers-bulletin_1922-01_1222
+T123,Extension bulletins,The Care of Rabbits,1961,https://archive.org/details/sim_cornell-extension-bulletin_1961-01_284
 T123,Peace Corps manuals,A Complete Handbook on Backyward and Commercial Rabbit Production = Sa Kalusugan ng Bayan Rabbit Ang Alagaan. Appropriate Technologies for D,1982,https://archive.org/details/micro_IA41153448_0071
+T124,Extension bulletins,Raising Bait Fish and Crayfish in New York Ponds,1957,https://archive.org/details/sim_cornell-extension-bulletin_1957_986
+T124,Extension bulletins,Raising Bait Fish and Crayfish in New York Ponds,1959,https://archive.org/details/sim_cornell-extension-bulletin_1959_986
 T124,FAO on the Internet Archive,Handbook on fish culture in the Indo-Pacific region;,1962,https://archive.org/details/zusammenstellun00helfgoog
 T124,FAO on the Internet Archive,Report of the FAO/CIFA/NACA Expert Consultation on the Intensification of Food Production in Low Income Food Deficit Countries Through Aquac,2003,https://archive.org/details/reportoffaocifann718000faoc
 T124,Peace Corps manuals,ERIC ED327732: Peace Corps Aquaculture Training Manual. Training Manual T0057.,1990,https://archive.org/details/ERIC_ED327732
@@ -252,6 +383,10 @@ T124,Peace Corps manuals,Aquaculture Training Manual,,https://archive.org/detail
 T124,Peace Corps manuals,Cultivo y Manejo de Estanques Pesqueros de Agua Fresca (Freshwater Fish Pond Culture and Management). Appropriate Technologies for Developme,1983,https://archive.org/details/micro_IA41153461_0611
 T124,Peace Corps manuals,Joseph eleve des poissons au Gabon. Guide pour l'elevage des poissons (Joseph Raises Fish in Gabon. Guide for Raising Fish).,1983,https://archive.org/details/micro_IA41153058_0717
 T124,Project Gutenberg,Amateur Fish Culture,,https://www.gutenberg.org/ebooks/24719
+T126,Extension bulletins,Managing Farm Ponds for Trout Production,1960,https://archive.org/details/sim_cornell-extension-bulletin_1960-01_1036
+T126,Extension bulletins,Farm Ponds in New York,1958,https://archive.org/details/sim_cornell-extension-bulletin_1958-04_949
+T127,Extension bulletins,Weeds and Algae in Farm Ponds,1956,https://archive.org/details/sim_cornell-extension-bulletin_1956-08_910
+T127,Extension bulletins,How to Control Weeds and Algae in Ponds,1959,https://archive.org/details/sim_cornell-extension-bulletin_1959-03_1014
 T128,FAO on the Internet Archive,Common carp,1985,https://archive.org/details/bub_gb_IcF7t_pYl1gC
 T129,FAO on the Internet Archive,"Aquaculture Development, 5 : Supplement 5 No. 5: Use of Wild Fish As Feed in Aquaculture",2013,https://archive.org/details/aquaculturedevel0000food
 T130,Project Gutenberg,New England Salmon Hatcheries and Salmon Fisheries in the Late 19th Century,,https://www.gutenberg.org/ebooks/17171
@@ -304,16 +439,61 @@ T133,Trades,Pocket handbook for the recognition and diagnosis of certain animal 
 T133,Trades,The smallholder's guide to animal ailments,2009,https://archive.org/details/smallholdersvete0000unse
 T134,Project Gutenberg,A Treatise on Regional Iodine Therapy for the Veterinary Clinician,,https://www.gutenberg.org/ebooks/67772
 T134,Trades,Handbook of equine wound management,2003,https://archive.org/details/handbookofequine0000knot
+T135,Extension bulletins,Parasites of Poultry,1926,https://archive.org/details/extension-circular-nc_1926-04_160
+T135,Extension bulletins,Grubs and Lice on Cattle,1945,https://archive.org/details/extension-bulletin-university-of-idaho_1945-09_155
 T135,FAO on the Internet Archive,"Ticks and tick-borne disease control : proceedings of a Joint OAU, FAO, and ILRAD Workshop held in Kampala, Uganda, 12-14 September 1991",1993,https://archive.org/details/tickstickbornedi0000join
 T135,FAO on the Internet Archive,Eradicating the Screwworm,1994,https://archive.org/details/micro_IA41948431_0483
 T135,Trades,A treatise on the parasites and parasitic diseases of the domesticated animals,1892,https://archive.org/details/treatiseonparasi00neum
+T135,USDA Farmers' Bulletins,"LICE, MANGE, AND TICKS OF HORSES AND METHODS OF CONTROL AND ERADICATION",1926,https://archive.org/details/sim_farmers-bulletin_1926-06_1493
+T135,USDA Farmers' Bulletins,PARASITIC DISEASES OF SHEEP,1923,https://archive.org/details/sim_farmers-bulletin_1923-04_1330
+T135,USDA Farmers' Bulletins,CATTLE GRUBS OR HEEL FLIES: SUGGESTIONS FOR THEIR CONTROL,1929,https://archive.org/details/sim_farmers-bulletin_1929-06_1596
+T135,USDA Farmers' Bulletins,Tick Fever and Eradication of the Cattle Tick (title partly illegible in scan),1930,https://archive.org/details/sim_farmers-bulletin_1930-04_1625
+T135,USDA Farmers' Bulletins,Horse Bots and Their Control,1926,https://archive.org/details/sim_farmers-bulletin_1926-09_1503
+T139,Extension bulletins,Use Records to Improve Your Dairy Herd,1960,https://archive.org/details/sim_cornell-extension-bulletin_1960-12_1037
+T139,Extension bulletins,Evaluation of A.B. Production-Tested Sires,1957,https://archive.org/details/sim_cornell-extension-bulletin_1957-11_999
+T139,Extension bulletins,Score Card for Beef Cattle,1926,https://archive.org/details/extension-circular-nc_1926-04_26
+T139,Extension bulletins,Score Card for Mutton Sheep,1918,https://archive.org/details/extension-circular-nc_1918-09_27
+T139,Extension bulletins,Score Card for Swine,1916,https://archive.org/details/extension-circular-nc_1916-09_25
+T139,Extension bulletins,Judging Livestock and Poultry (Young Folks Edition),1922,https://archive.org/details/extension-circular-nc_1922-06_131
+T139,Extension bulletins,How to Cull the Poultry Flocks,1926,https://archive.org/details/extension-circular-nc_1926-03_156
 T139,Project Gutenberg,"How to Select Cows or, The Guenon system simplified, explained, and practically applied",,https://www.gutenberg.org/ebooks/62852
 T139,Trades,"A treatise on cattle : shewing the most approved methods of breeding, rearing, and fitting for use, horses, asses, mules, horned cattle, she",1776,https://archive.org/details/treatiseoncattle00mill
+T139,USDA Farmers' Bulletins,Improvement Associations and Records (remainder of title garbled in scan),1929,https://archive.org/details/sim_farmers-bulletin_1929-10_1604
+T139,USDA Farmers' Bulletins,DAIRY-HERD IMPROVEMENT THROUGH COOPERATIVE BULL ASSOCIATIONS,1927,https://archive.org/details/sim_farmers-bulletin_1927-06_1532
+T139,USDA Farmers' Bulletins,COW-TESTING ASSOCIATIONS AND STORIES THE RECORDS TELL,1925,https://archive.org/details/sim_farmers-bulletin_1925-06_1446
+T141,Extension bulletins,Sterility and Delayed Breeding in Dairy Cattle,1959,https://archive.org/details/sim_cornell-extension-bulletin_1959-09_737
+T141,Extension bulletins,Reproduction of Farm Animals,1959,https://archive.org/details/sim_cornell-extension-bulletin_1959-09_305
+T142,Extension bulletins,Don't Gamble,1954,https://archive.org/details/sim_cornell-extension-bulletin_1954-01_781
+T142,Extension bulletins,Making Better Forage Seedings,1960,https://archive.org/details/sim_cornell-extension-bulletin_1960-07_1048
+T142,Extension bulletins,Hay and Pasture Seedings for 1959,1959,https://archive.org/details/sim_cornell-extension-bulletin_1959-01_781
+T142,Extension bulletins,Pasture Improvement and Management,1957,https://archive.org/details/sim_cornell-extension-bulletin_1957_979
+T142,Extension bulletins,Hay and Pasture Seedings,1956,https://archive.org/details/sim_cornell-extension-bulletin_1956-01_781
+T142,Extension bulletins,Hay and Pasture for Seedings,1955,https://archive.org/details/sim_cornell-extension-bulletin_1955-01_781
+T142,Extension bulletins,Pasture Improvement and Management,1961,https://archive.org/details/sim_cornell-extension-bulletin_1961-01_979
+T142,USDA Farmers' Bulletins,IMPORTANT CULTIVATED GRASSES,1922,https://archive.org/details/sim_farmers-bulletin_1922-02_1254
+T142,USDA Farmers' Bulletins,FAILURE OF RED CLOVER STAND (partly legible in scan),1924,https://archive.org/details/sim_farmers-bulletin_1924-01_1365
+T142,USDA Farmers' Bulletins,CULTIVATED GRASSES OF SECONDARY IMPORTANCE,1925,https://archive.org/details/sim_farmers-bulletin_1925-02_1433
+T143,Extension bulletins,Woodlot Grazing,1955,https://archive.org/details/sim_cornell-extension-bulletin_1955-06_939
+T143,Extension bulletins,Woodlot Grazing,1961,https://archive.org/details/sim_cornell-extension-bulletin_1961-08_939
+T143,USDA Farmers' Bulletins,SAVING LIVESTOCK FROM STARVATION ON SOUTHWESTERN RANGES,1924,https://archive.org/details/sim_farmers-bulletin_1924-12_1428
+T143,USDA Farmers' Bulletins,Temporary Pastures for Sheep,1921,https://archive.org/details/sim_farmers-bulletin_1921-03_1181
+T144,Extension bulletins,Mow Hay Dryers,1958,https://archive.org/details/sim_cornell-extension-bulletin_1958-04_1008
+T144,USDA Farmers' Bulletins,Preparing Johnson Hay for Market in the Black Prairie Belt of Alabama and Mississippi,1928,https://archive.org/details/sim_farmers-bulletin_1928-11_1574
+T144,USDA Farmers' Bulletins,Soybean Hay and Seed Production,1929,https://archive.org/details/sim_farmers-bulletin_1929-10_1605
+T144,USDA Farmers' Bulletins,High-Grade Alfalfa Hay,1929,https://archive.org/details/sim_farmers-bulletin_1929-02_1539
 T145,Extension bulletins,Cornell Extension Bulletin #228: What Farmers Want to Know About Silage-Crop Production (1932),1932,https://archive.org/details/whatFarmersWant
 T146,FAO on the Internet Archive,Cactus (Opuntia spp.) as forage,2001,https://archive.org/details/bub_gb_e_bIoAXLdKgC
+T148,Extension bulletins,Land Judging in New York State,1954,https://archive.org/details/sim_cornell-extension-bulletin_1954-02_904
+T149,Extension bulletins,Soil Testing for Lime Needs,1954,https://archive.org/details/sim_cornell-extension-bulletin_1954-02_903
+T151,Extension bulletins,How North Carolina Soil Survey Is Being Used to Help the Farmers,1916,https://archive.org/details/extension-circular-nc_1916-11_32
 T152,Project Gutenberg,Organic Gardener's Composting,,https://www.gutenberg.org/ebooks/4342
 T153,Project Gutenberg,"Farmers of Forty Centuries; Or, Permanent Agriculture in China, Korea, and Japan",,https://www.gutenberg.org/ebooks/5350
 T153,Project Gutenberg,Manures and the principles of manuring,,https://www.gutenberg.org/ebooks/27274
+T154,Extension bulletins,Vetch for North Carolina,1919,https://archive.org/details/extension-circular-nc_1919-09_96
+T154,Extension bulletins,Winter Legumes for Soil Improvement,1930,https://archive.org/details/extension-circular-nc_1930-09_178
+T154,Extension bulletins,Crimson Clover for North Carolina,1919,https://archive.org/details/extension-circular-nc_1919-10_98
+T154,Extension bulletins,Growing Red Clover,1923,https://archive.org/details/extension-circular-nc_1923-02_136
+T154,Extension bulletins,Seventy-Six Clover Questions Answered,1931,https://archive.org/details/76clover-questions
 T154,Project Gutenberg,Clovers and How to Grow Them,,https://www.gutenberg.org/ebooks/19905
 T154,Project Gutenberg,Crops and Methods for Soil Improvement,,https://www.gutenberg.org/ebooks/23682
 T154,Project Gutenberg,"Nitrogen Bacteria and Legumes With special reference to red clover, cowpeas, soy beans, alfalfa, and sweet clover, on Illinois soils",,https://www.gutenberg.org/ebooks/56472
@@ -322,24 +502,147 @@ T154,Project Gutenberg,Growing Crimson Clover,,https://www.gutenberg.org/ebooks/
 T154,Project Gutenberg,Crimson Clover [1938],,https://www.gutenberg.org/ebooks/63169
 T154,Project Gutenberg,Crimson Clover [1947],,https://www.gutenberg.org/ebooks/63170
 T154,Project Gutenberg,"The Book of Alfalfa: History, Cultivation and Merits Its Uses as a Forage and Fertilizer",,https://www.gutenberg.org/ebooks/67533
+T154,USDA Farmers' Bulletins,THE CULTIVATION OF LEGUMES,1926,https://archive.org/details/sim_farmers-bulletin_1926-08_1496
+T154,USDA Farmers' Bulletins,Green Manuring,1922,https://archive.org/details/sim_farmers-bulletin_1922-04_1250
+T155,Extension bulletins,"Farmers' Limestone, Shell and Marl Grinding Plants",1917,https://archive.org/details/extension-circular-nc_1917-03_38
 T155,Project Gutenberg,Right Use of Lime in Soil Improvement,,https://www.gutenberg.org/ebooks/25389
+T156,Extension bulletins,Study Soil Fertility New York Farms,1961,https://archive.org/details/sim_cornell-extension-bulletin_1961-05_1063
+T158,USDA Farmers' Bulletins,Cleaning Grain in Country Elevators,1927,https://archive.org/details/sim_farmers-bulletin_1927-08_1542
+T158,USDA Farmers' Bulletins,FOREIGN MATERIAL IN SPRING WHEAT,1922,https://archive.org/details/sim_farmers-bulletin_1922-12_1287
+T160,USDA Farmers' Bulletins,Weevils in Beans and Peas,1922,https://archive.org/details/sim_farmers-bulletin_1922-08_1275
 T161,Appropriate technology,Small-scale milling : a guide for development workers,1994,https://archive.org/details/smallscalemillin0000unse
+T162,Extension bulletins,Seed Potato Certification in Oregon,1918,https://archive.org/details/extension-bulletin-oregon_1918-05_295
+T162,USDA Farmers' Bulletins,Seed Potatoes and How to Produce Them,1923,https://archive.org/details/sim_farmers-bulletin_1923-05_1332
+T163,Extension bulletins,Cucumbers,1954,https://archive.org/details/sim_cornell-extension-bulletin_1954-05_917
+T163,Extension bulletins,Recommendations for the Production of Peas,1955,https://archive.org/details/sim_cornell-extension-bulletin_1955-04_942
+T164,Extension bulletins,Control of Diseases and Insect Pests of Potatoes on Long Island,1934,https://archive.org/details/cornell-extension-bulletin_1934-04_288
+T164,Extension bulletins,Potato Diseases and Their Control,1926,https://archive.org/details/cornell-extension-bulletin_1926-03_135
+T164,Extension bulletins,Control of Diseases and Insect Pests of Potatoes in Up-State New York,1932,https://archive.org/details/cornell-extension-bulletin_1932-06_238
+T164,Extension bulletins,Control of Potato Diseases in Oregon,1917,https://archive.org/details/extension-bulletin-oregon_1917-04_186
+T164,Extension bulletins,Potato Control,1945,https://archive.org/details/extension-bulletin-university-of-idaho_1945-02_150
+T164,Extension bulletins,Spraying Irish Potatoes,1920,https://archive.org/details/extension-circular-nc_1920-03_103
 T164,USDA Farmers' Bulletins,"How teachers in rural elementary schools may use Farmers' Bulletin 868, How to increase potato crops by spraying",1918,https://archive.org/details/CAT31415315
+T164,USDA Farmers' Bulletins,Increasing the Potato Crop by Spraying,1923,https://archive.org/details/sim_farmers-bulletin_1923-10_1349
+T164,USDA Farmers' Bulletins,Control of Potato-Tuber Diseases,1924,https://archive.org/details/sim_farmers-bulletin_1924-01_1367
+T164,USDA Farmers' Bulletins,The Potato Leafhopper and How to Control It,1926,https://archive.org/details/sim_farmers-bulletin_1926-05_1462
+T164,USDA Farmers' Bulletins,POTATO DISEASES AND THEIR TREATMENT,1899,https://archive.org/details/potatodiseasesth0000btga
+T165,Extension bulletins,Potato Greening under Artificial Light,1959,https://archive.org/details/sim_cornell-extension-bulletin_1959-06_1033
+T165,USDA Farmers' Bulletins,THE STORAGE OF SWEET POTATOES,1925,https://archive.org/details/sim_farmers-bulletin_1925-02_1442
 T166,Project Gutenberg,"Carrots, mangold wurtzels and sugar beets",,https://www.gutenberg.org/ebooks/75965
 T166,Project Gutenberg,Ten years' experience in raising carrots and cabbage,,https://www.gutenberg.org/ebooks/77128
 T166,Project Gutenberg,"How to make sweet potato flour, starch, sugar, bread and mock cocoanut",,https://www.gutenberg.org/ebooks/77397
+T166,USDA Farmers' Bulletins,"PREPARATION OF BUNCHED BEETS, CARROTS AND TURNIPS FOR MARKET",1929,https://archive.org/details/sim_farmers-bulletin_1929-05_1594
 T167,USDA Farmers' Bulletins,How teachers may use Farmers' bulletin 1148 : Cowpeas : culture and varieties,1921,https://archive.org/details/howteachersmayus157merr
+T168,USDA Farmers' Bulletins,Crimson Clover Seed Production,1924,https://archive.org/details/sim_farmers-bulletin_1924-08_1411
+T170,Extension bulletins,Harvesting Field Peas With the Combine,1932,https://archive.org/details/extension-bulletin-university-of-idaho_1932-03_85
 T171,Homesteading,"The Complete Guide To Seed And Nut Oils: Growing, Foraging, And Pressing",2022,https://archive.org/details/the-complete-guide-to-seed-and-nut-oils
+T172,USDA Farmers' Bulletins,Vegetable Seeds for the Home and Market Garden,1924,https://archive.org/details/sim_farmers-bulletin_1924-04_1390
+T173,Extension bulletins,The Home Vegetable Garden,1959,https://archive.org/details/sim_cornell-extension-bulletin_1959-01_696
 T173,US Army technical manuals,"Soils and soil cultivation, a non-technical manual on the management of soil for the production and maintenance of fertility",1918,https://archive.org/details/soilssoilcultiva00gardrich
+T174,Extension bulletins,Potatoes: a Bargain in Nutrition,1961,https://archive.org/details/sim_cornell-extension-bulletin_1961-01_1058
+T174,Extension bulletins,Vegetable Gardening for Home and Defense,1941,https://archive.org/details/extension-bulletin-university-of-idaho_1941-12_139
+T174,Extension bulletins,Home Garden Food Budget and Planting Schedule,1928,https://archive.org/details/extension-circular-nc_1928-02_167
 T175,US Army technical manuals,Technical Manual for IDEal Micro Irrigation Systems,,https://archive.org/details/manualzilla-id-5844706
+T176,Extension bulletins,Vegetable Diseases,1959,https://archive.org/details/sim_cornell-extension-bulletin_1959-09_1034
+T176,Extension bulletins,The Control of Diseases and Insects Affecting Vegetable Crops,1953,https://archive.org/details/sim_cornell-extension-bulletin_1953-07_206
+T176,Extension bulletins,The Control of Diseases and Insects Affecting Vegetable Crops,1931,https://archive.org/details/cornell-extension-bulletin_1931-02_206
+T176,Extension bulletins,Identification and Control of Tomato Diseases in the Home Garden,1961,https://archive.org/details/sim_cornell-extension-bulletin_1961-08_1076
+T176,Extension bulletins,The Control of Diseases and Insects Affecting Vegetable Crops,1934,https://archive.org/details/cornell-extension-bulletin_1934-01_278
+T176,Extension bulletins,Disease Control in the Vegetable Garden,1942,https://archive.org/details/cornell-extension-bulletin_1942-06_507
+T176,Extension bulletins,Combating Diseases of Vegetables,1928,https://archive.org/details/cornell-extension-bulletin_1928-05_171
+T176,Extension bulletins,"Diseases, Insects and Other Pests of the Field Bean in New York",1923,https://archive.org/details/cornell-extension-bulletin_1923-02_58
+T176,Extension bulletins,Control of Diseases and Insects of Onions,1958,https://archive.org/details/sim_cornell-extension-bulletin_1958-12_1018
+T176,Extension bulletins,Some Important Diseases of Tomato in North Carolina,1915,https://archive.org/details/extension-circular-nc_1915-06_1
+T176,Extension bulletins,Green Clover Worm as a Pest of Spy bean,1920,https://archive.org/details/extension-circular-nc_1920-07_105
+T176,Extension bulletins,The Mormon Cricket with Suggestions For Its Control,1936,https://archive.org/details/extension-bulletin-university-of-idaho_1936-02_100
+T176,Extension bulletins,Pea Weevil Control,1940,https://archive.org/details/extension-bulletin-university-of-idaho_1940-02_132
+T176,Extension bulletins,Dusting of Cabbage and Collards to Control Worms,1923,https://archive.org/details/extension-circular-nc_1923-01_135
+T176,Extension bulletins,Dusting Cantaloupes for the Control of Some Diseases and Insects,1924,https://archive.org/details/extension-circular-university-of-delaware-extension-service_1924-04_16
 T176,FAO on the Internet Archive,Status and Management on Major Vegetable Pests...Asia-Pacific...,1991,https://archive.org/details/micro_IA41948424_0158
 T176,Project Gutenberg,"Garden Pests in New Zealand A Popular Manual for Practical Gardeners, Farmers and Schools",,https://www.gutenberg.org/ebooks/45957
+T176,USDA Farmers' Bulletins,Diseases of Watermelons,1921,https://archive.org/details/sim_farmers-bulletin_1921-1922_1277
+T176,USDA Farmers' Bulletins,Diseases and Insects of Garden Vegetables,1924,https://archive.org/details/sim_farmers-bulletin_1924-01_1371
+T176,USDA Farmers' Bulletins,THE MELON APHID CONTROL,1926,https://archive.org/details/sim_farmers-bulletin_1926-06_1499
+T176,USDA Farmers' Bulletins,CABBAGE DISEASES,1923,https://archive.org/details/sim_farmers-bulletin_1923-09_1351
+T176,USDA Farmers' Bulletins,Diseases of Cabbage and Related Plants,1927,https://archive.org/details/sim_farmers-bulletin_1927-02_1439
+T176,USDA Farmers' Bulletins,The Mexican Bean Beetle,1930,https://archive.org/details/sim_farmers-bulletin_1930-03_1624
+T176,USDA Farmers' Bulletins,The Common Cabbage Worm,1926,https://archive.org/details/sim_farmers-bulletin_1926-05_1461
+T176,USDA Farmers' Bulletins,Tobacco Cutworms and Their Control,1926,https://archive.org/details/sim_farmers-bulletin_1926-08_1494
+T177,Extension bulletins,BRIDGE-GRAFTING TREES,1953,https://archive.org/details/sim_cornell-extension-bulletin_1953-06_882
 T177,Project Gutenberg,"A New Orchard And Garden or, The best way for planting, grafting, and to make any ground good, for a rich Orchard: Particularly in the North",,https://www.gutenberg.org/ebooks/29058
+T177,USDA Farmers' Bulletins,PROPAGATION OF TREES AND SHRUBS,1929,https://archive.org/details/sim_farmers-bulletin_1929-04_1567
+T177,USDA Farmers' Bulletins,Nut-Tree Propagation,1926,https://archive.org/details/sim_farmers-bulletin_1926-08_1501
+T178,Extension bulletins,The Home Fruit Planting,1954,https://archive.org/details/sim_cornell-extension-bulletin_1954-07_913
+T178,Extension bulletins,Blueberries in the Home Garden,1957,https://archive.org/details/sim_cornell-extension-bulletin_1957-06_900
+T178,Extension bulletins,Growing Plums,1958,https://archive.org/details/sim_cornell-extension-bulletin_1958-04_1010
+T178,Extension bulletins,The Home Fruit Planting,1960,https://archive.org/details/sim_cornell-extension-bulletin_1960-01_913
+T178,Extension bulletins,Peach Growing,1953,https://archive.org/details/sim_cornell-extension-bulletin_1953-01_869
+T178,USDA Farmers' Bulletins,Culture of Citrus Fruits in the Gulf States,1923,https://archive.org/details/sim_farmers-bulletin_1923-07_1343
+T178,USDA Farmers' Bulletins,Citrus Fruit Growing in the Southwest,1925,https://archive.org/details/sim_farmers-bulletin_1925-07_1447
+T178,USDA Farmers' Bulletins,ESTABLISHING CRANBERRY FIELDS,1924,https://archive.org/details/sim_farmers-bulletin_1924-03_1400
+T178,USDA Farmers' Bulletins,APPLE GROWING EAST OF THE MISSISSIPPI,1924,https://archive.org/details/sim_farmers-bulletin_1924-07_1360
+T179,Extension bulletins,Pruning and Training Young Apple Trees,1925,https://archive.org/details/extension-circular-nc_1925-02_147
+T179,USDA Farmers' Bulletins,Pruning Citrus Trees in the Southwest,1923,https://archive.org/details/sim_farmers-bulletin_1923-06_1333
+T179,USDA Farmers' Bulletins,APPLE-ORCHARD RENOVATION,1922,https://archive.org/details/sim_farmers-bulletin_1922-10_1284
+T179,USDA Farmers' Bulletins,Tree Surgery,1920,https://archive.org/details/sim_farmers-bulletin_1920-09_1178
+T180,Extension bulletins,Diseases and Insects in the Orchard,1954,https://archive.org/details/sim_cornell-extension-bulletin_1954-04_711
+T180,Extension bulletins,Small Fruits,1960,https://archive.org/details/sim_cornell-extension-bulletin_1960-06_306
+T180,Extension bulletins,Spray for Fruits,1958,https://archive.org/details/sim_cornell-extension-bulletin_1958-02_812
+T180,Extension bulletins,"Japanese Beetle: Importance, Life and Control",1958,https://archive.org/details/sim_cornell-extension-bulletin_1958-03_770
+T180,Extension bulletins,"Spray Schedules for Tree Fruit Pests and Diseases (partly legible in scan: ""Its for Tree Fru ills"")",1956,https://archive.org/details/sim_cornell-extension-bulletin_1956-04_812
+T180,Extension bulletins,Spray Schedules for Tree Fruits,1957,https://archive.org/details/sim_cornell-extension-bulletin_1957-02_812
+T180,Extension bulletins,Orchard Spraying,1918,https://archive.org/details/extension-circular-nc_1918-03_66
+T180,Extension bulletins,Spray Schedule for Tree Fruits,1960,https://archive.org/details/sim_cornell-extension-bulletin_1960-02_812
+T180,Extension bulletins,Protecting Orchard Crops from Diseases and Insects in Western New York,1937,https://archive.org/details/cornell-extension-bulletin_1937-01_313
+T180,Extension bulletins,Protecting Orchard Crops from Diseases and Insects in Western New York,1935,https://archive.org/details/cornell-extension-bulletin_1935-01_313
+T180,Extension bulletins,Diseases and Insect Pests of Stone Fruits in Oregon,1961,https://archive.org/details/extension-circular-oregon-state-extension-service_1961-02_675
+T180,Extension bulletins,Diseases and Insects of Small Fruits,1937,https://archive.org/details/cornell-extension-bulletin_1937-03_306
+T180,Extension bulletins,Protecting Orchard Crops From Diseases and Insects In the Hudson Valley,1937,https://archive.org/details/cornell-extension-bulletin_1937-01_314
+T180,Extension bulletins,Protecting Orchard Crops From Diseases and Insects In the Hudson Valley,1935,https://archive.org/details/cornell-extension-bulletin_1935-01_314
+T180,Extension bulletins,1954 Spray Schedules for Tree Fruits,1954,https://archive.org/details/sim_cornell-extension-bulletin_1954-02_812
+T180,Extension bulletins,Protecting the Home Apple Orchard by Dusting,1916,https://archive.org/details/cornell-extension-bulletin_1916-05_1
+T180,Extension bulletins,1951 Spray Schedule for Tree Fruits,1951,https://archive.org/details/cornell-extension-bulletin_1951-02_812
+T180,Extension bulletins,Commercial Fruit Growers Handbook: A Guide for Use of Chemicals in Fruit Production,1914,https://archive.org/details/extension-circular-purdue-university_1914_515
+T180,Extension bulletins,Spray Program For Apples And Pears In The Willamette Valley,1961,https://archive.org/details/extension-circular-oregon-state-extension-service_1961-03_677
+T180,Extension bulletins,Orchard Spray Materials,1956,https://archive.org/details/cornell-extension-bulletin_1956-07_957
+T180,Extension bulletins,Fire Blight on Pome Fruits and Its Control,1956,https://archive.org/details/sim_cornell-extension-bulletin_1956-05_966
+T180,Extension bulletins,Filbert Blight and Its Control,1936,https://archive.org/details/extension-bulletin-oregon_1936-01_486
+T180,Extension bulletins,Diseases and Insects of Small Fruits,1934,https://archive.org/details/cornell-extension-bulletin_1934-09_306
+T180,Extension bulletins,Planting Practices for Control of Cherry Yellows Virus Complex,1961,https://archive.org/details/sim_cornell-extension-bulletin_1961-03_1066
+T180,Extension bulletins,Spray Program for Apples and Pears in the Willamette Valley,1960,https://archive.org/details/extension-circular-oregon-state-extension-service_1960-03_664
+T180,Extension bulletins,Spraying Calendar for Apples in North Carolina,1920,https://archive.org/details/extension-circular-nc_1920-01_101
+T180,Extension bulletins,Peach Insects: Getting Rid of the Peach Tree Borer,1925,https://archive.org/details/extension-circular-nc_1925-12_153
+T180,Extension bulletins,Spraying Tree Fruits,1928,https://archive.org/details/nebraska-agricultural-college-extension-circular_1928-03_36
+T180,Extension bulletins,Control of Wildlife Damage in Orchards,1961,https://archive.org/details/sim_cornell-extension-bulletin_1961_1055
+T180,Extension bulletins,Control Methods for Insects Injurious to the Peach,1922,https://archive.org/details/extension-circular-nc_1922-05_129
+T180,Extension bulletins,The Plum Curculio on Peaches and Its Control,1924,https://archive.org/details/extension-circular-nc_1924-03_144
+T180,Extension bulletins,Spray and Dust Schedule for Peaches,1928,https://archive.org/details/extension-circular-nc_1928-02_168
 T180,Project Gutenberg,Pecan Diseases and Pests and Their Control,,https://www.gutenberg.org/ebooks/65808
+T180,USDA Farmers' Bulletins,CONTROL IN FIELD AND ORCHARD,1924,https://archive.org/details/sim_farmers-bulletin_1924-03_1397
+T180,USDA Farmers' Bulletins,PEACH BROWN ROT AND SCAB,1927,https://archive.org/details/sim_farmers-bulletin_1927-04_1527
+T180,USDA Farmers' Bulletins,Apple Blotch,1926,https://archive.org/details/sim_farmers-bulletin_1926-04_1479
+T180,USDA Farmers' Bulletins,The Avocado: Its Insect Enemies and How to Combat Them,1922,https://archive.org/details/sim_farmers-bulletin_1922-04_1261
+T180,USDA Farmers' Bulletins,Common Mealybug on Citrus in California,1923,https://archive.org/details/sim_farmers-bulletin_1923-02_1309
+T180,USDA Farmers' Bulletins,INSECTS ATTACKING THE PEACH IN THE SOUTH AND HOW TO CONTROL THEM,1928,https://archive.org/details/sim_farmers-bulletin_1928-05_1557
+T180,USDA Farmers' Bulletins,APPLE SCAB,1926,https://archive.org/details/sim_farmers-bulletin_1926-02_1478
+T180,USDA Farmers' Bulletins,THE GIPSY MOTH AND THE BROWN-TAIL MOTH,1930,https://archive.org/details/sim_farmers-bulletin_1930-12_1623
+T180,USDA Farmers' Bulletins,IMPORTANT PECAN INSECTS AND THEIR CONTROL,1924,https://archive.org/details/sim_farmers-bulletin_1924-01_1364
+T180,USDA Farmers' Bulletins,Fumigation of Citrus Trees for Control of Insect Pests,1923,https://archive.org/details/sim_farmers-bulletin_1923-07_1321
+T180,USDA Farmers' Bulletins,Control of Brown-Rot,1924,https://archive.org/details/sim_farmers-bulletin_1924-03_1410
+T180,USDA Farmers' Bulletins,CONTROL OF THE CODLING MOTH IN THE PACIFIC NORTHWEST,1924,https://archive.org/details/sim_farmers-bulletin_1924-03_1326
+T180,USDA Farmers' Bulletins,"PREPARATION, USES, AND DESIGNS FOR SPRAYING PLANTS",1922,https://archive.org/details/sim_farmers-bulletin_1922-12_1285
+T180,USDA Farmers' Bulletins,THE PARA-DICHLOROBENZENE TREATMENT,1921,https://archive.org/details/sim_farmers-bulletin_1921-10_1246
+T181,Extension bulletins,Controlled-Atmosphere Storage,1958,https://archive.org/details/sim_cornell-extension-bulletin_1958-05_759
+T181,Extension bulletins,Storage of Apples,1958,https://archive.org/details/sim_cornell-extension-bulletin_1958-05_44
+T181,Extension bulletins,Apple Time in Idaho,1934,https://archive.org/details/extension-bulletin-university-of-idaho_1934-05_87
 T181,Homesteading,Home-built Electric Dehydrator 1944,1944,https://archive.org/details/HomebuiltElectricDehydrator1944
 T181,Project Gutenberg,Fig Culture Edible Figs: Their Culture and Curing. Fig Culture in the Gulf States.,,https://www.gutenberg.org/ebooks/53136
 T181,US Army technical manuals,Handling and preservation of fruits and vegetables by combined methods for rural areas : technical manual,2003,https://archive.org/details/bub_gb_IKsaRY9sb_AC
+T181,USDA Farmers' Bulletins,NORTHWESTERN APPLE PACKING HOUSES,1921,https://archive.org/details/sim_farmers-bulletin_1921-06_1204
+T181,USDA Farmers' Bulletins,Apple Scald: Control,1923,https://archive.org/details/sim_farmers-bulletin_1923-10_1380
+T184,USDA Farmers' Bulletins,Community Production,1924,https://archive.org/details/sim_farmers-bulletin_1924-08_1384
 T185,Project Gutenberg,Sweet Clover: Harvesting and Thrashing the Seed Crop,,https://www.gutenberg.org/ebooks/62921
+T188,Extension bulletins,Water Supply and Plumbing for the Farm Home,1934,https://archive.org/details/extension-bulletin-university-of-idaho_1934-12_95
 T188,Peace Corps manuals,Wells Construction. Hand Dug and Hand Drilled. Appropriate Technologies for Development. Manual M-9.,1982,https://archive.org/details/micro_IA41153448_0058
 T188,Project Gutenberg,Water Supply: the Present Practice of Sinking and Boring Wells With Geological Considerations and Examples of Wells Executed,,https://www.gutenberg.org/ebooks/45703
 T189,Project Gutenberg,Water pollution—Wells,,https://www.gutenberg.org/ebooks/62174
@@ -347,6 +650,7 @@ T190,FAO on the Internet Archive,Water lifting devices for irrigation,1956,https
 T190,Project Gutenberg,"Pumps and Hydraulics, Part 1 (of 2)",,https://www.gutenberg.org/ebooks/56339
 T190,Trades,"Cottage water systems : an out-of-the-city guide to pumps, plumbing, water purification, and privies",1993,https://archive.org/details/cottagewatersyst00maxb
 T190,Trades,Manual Water Well Pump: How It Works & Benefits​,2025,https://archive.org/details/how-does-a-manual-water-well-pump-work
+T191,Extension bulletins,Farm Water Measure,1948,https://archive.org/details/extension-bulletin-university-of-idaho_1948-05_170
 T191,Peace Corps manuals,"ERIC ED378400: Irrigation Training Manual. Planning, Design, Operation, and Management of Small-Scale Irrigation Systems [and] Irrigation Re",1994,https://archive.org/details/ERIC_ED378400
 T191,Peace Corps manuals,ERIC ED307464: Small Scale Irrigation Systems for Peace Corps Volunteers. Appropriate Technologies for Development. Peace Corps Information ,1983,https://archive.org/details/ERIC_ED307464
 T191,Peace Corps manuals,ERIC ED307481: Small Scale Irrigation Systems: A Training Manual. Planning--Construction--Operation and Maintenance of Small Scale Irrigatio,1983,https://archive.org/details/ERIC_ED307481
@@ -354,16 +658,48 @@ T191,Peace Corps manuals,"Irrigation Training Manual. Planning, Design, Operatio
 T191,Peace Corps manuals,Small Scale Irrigation Systems for Peace Corps Volunteers. Appropriate Technologies for Development. Peace Corps Information Collection & Ex,1983,https://archive.org/details/micro_IA41153301_0059
 T191,Peace Corps manuals,Small Scale Irrigation Systems: A Training Manual. Planning--Construction--Operation and Maintenance of Small Scale Irrigation Systems. A Tw,1983,https://archive.org/details/micro_IA41153301_0075
 T191,Project Gutenberg,Irrigation works,,https://www.gutenberg.org/ebooks/56113
+T191,USDA Farmers' Bulletins,Corrugation Method of Irrigation,1923,https://archive.org/details/sim_farmers-bulletin_1923-08_1348
+T191,USDA Farmers' Bulletins,BORDER METHOD OF IRRIGATION,1922,https://archive.org/details/sim_farmers-bulletin_1922-02_1243
+T191,USDA Farmers' Bulletins,IRRIGATION OF SMALL GRAIN,1928,https://archive.org/details/sim_farmers-bulletin_1928-06_1556
+T191,USDA Farmers' Bulletins,Irrigation Practices in Growing Alfalfa,1930,https://archive.org/details/sim_farmers-bulletin_1930-06_1630
+T191,USDA Farmers' Bulletins,Surface Irrigation in the Eastern States (title partly legible),1930,https://archive.org/details/sim_farmers-bulletin_1930-09_1635
 T192,Project Gutenberg,"Draining for Profit, and Draining for Health",,https://www.gutenberg.org/ebooks/19465
+T193,Extension bulletins,"Using 2,4-D for Selective and Non-Selective Weed Control",1948,https://archive.org/details/extension-bulletin-university-of-idaho_1948-04_172
+T193,Extension bulletins,Weed Control in Field Crops,1955,https://archive.org/details/sim_cornell-extension-bulletin_1955-01_821
+T193,Extension bulletins,Weed Control in Field Crops,1954,https://archive.org/details/sim_cornell-extension-bulletin_1954-02_821
+T193,Extension bulletins,Weed Control in Field Crops,1961,https://archive.org/details/sim_cornell-extension-bulletin_1961_821
 T193,Project Gutenberg,Horse-hoeing husbandry,,https://www.gutenberg.org/ebooks/74741
 T193,USDA Farmers' Bulletins,"How teachers of rural elementary schools may use Farmers' Bulletin 660, weeds, how to control them",1917,https://archive.org/details/CAT31415237
+T193,USDA Farmers' Bulletins,JOHNSON GRASS AS A WEED,1927,https://archive.org/details/sim_farmers-bulletin_1927-03_1537
+T193,USDA Farmers' Bulletins,Quackgrass,1923,https://archive.org/details/sim_farmers-bulletin_1923-03_1307
+T194,Extension bulletins,Mulches for the Home Garden,1953,https://archive.org/details/sim_cornell-extension-bulletin_1953-05_886
+T194,Extension bulletins,Mulches for the Home Garden,1954,https://archive.org/details/sim_cornell-extension-bulletin_1954-02_886
+T197,Extension bulletins,Crop Rotations for the Coastal Plain Section of North Carolina,1927,https://archive.org/details/extension-circular-nc_1927-02_165
+T197,USDA Farmers' Bulletins,The Chinch Bug and Its Control,1922,https://archive.org/details/sim_farmers-bulletin_1922-02_1223
+T197,USDA Farmers' Bulletins,The Green Bug or Spring Grain Aphid,1921,https://archive.org/details/sim_farmers-bulletin_1921-06_1217
+T197,USDA Farmers' Bulletins,FARM PRACTICES UNDER CORN-BORER CONDITIONS,1928,https://archive.org/details/sim_farmers-bulletin_1928-01_1562
+T197,USDA Farmers' Bulletins,THE EUROPEAN CORN BORER AND ITS CONTROL,1921,https://archive.org/details/sim_farmers-bulletin_1921-1922_1294
+T197,USDA Farmers' Bulletins,HUSKER-SHREDDER ON EASTERN CORN BELT FARMS,1929,https://archive.org/details/sim_farmers-bulletin_1929-12_1589
+T198,Extension bulletins,Seed Treatment of Irish Potatoes,1929,https://archive.org/details/extension-circular-nc_1929-01_172
+T198,USDA Farmers' Bulletins,Smuts of Wheat and Rye and Their Control,1927,https://archive.org/details/sim_farmers-bulletin_1927-11_1540
 T202,FAO on the Internet Archive,Manual on the employment of draught animals in agriculture,1972,https://archive.org/details/manual-on-the-employment-of-draught-animals-in-agriculture
+T207,USDA Farmers' Bulletins,UTILIZATION OF FLUE-HEATED TOBACCO BARNS FOR SWEET-POTATO STORAGE,1922,https://archive.org/details/sim_farmers-bulletin_1922-05_1267
 T209,Homesteading,DIY Solar Food Dehydrator Plans,,https://archive.org/details/diy-solar-food-dehydrator-plans_202609
 T209,Peace Corps manuals,Preserving Food by Drying. A Math/Science Teaching Manual. Appropriate Technologies for Development. Manual No. M-10.,1982,https://archive.org/details/micro_IA41153448_0820
 T209,Project Gutenberg,"The Raisin Industry A practical treatise on the raisin grapes, their history, culture and curing",,https://www.gutenberg.org/ebooks/54790
+T210,Extension bulletins,Meat Curing,1918,https://archive.org/details/extension-circular-nc_1918-11_82
 T210,Project Gutenberg,"Secrets of meat curing and sausage making how to cure hams, shoulders, bacon, corned beef, etc., and how to make all kinds of sausage, etc. ",,https://www.gutenberg.org/ebooks/58495
 T210,Project Gutenberg,Butchering and curing meats in China,,https://www.gutenberg.org/ebooks/68282
 T210,Project Gutenberg,"The art and mystery of curing, preserving, and potting all kinds of meats, game, and fish; also, the art of pickling and the preservation of",,https://www.gutenberg.org/ebooks/71687
+T212,Extension bulletins,HOME CANNING Fruits and Vegetables,1956,https://archive.org/details/sim_cornell-extension-bulletin_1956-08_792
+T212,Extension bulletins,First Year Canning,1939,https://archive.org/details/extension-bulletin-university-of-idaho_1939-03_110
+T212,Extension bulletins,Second Year Canning,1939,https://archive.org/details/extension-bulletin-university-of-idaho_1939-03_111
+T212,Extension bulletins,Canning and Preserving with 4-H Recipes,1916,https://archive.org/details/extension-circular-nc_1916-06_11
+T212,Extension bulletins,Fifth Year Canning,1939,https://archive.org/details/extension-bulletin-university-of-idaho_1939-03_114
+T212,Extension bulletins,Third Year Canning,1939,https://archive.org/details/extension-bulletin-university-of-idaho_1939-03_112
+T212,Extension bulletins,The Canning of Fruits and Vegetables,1918,https://archive.org/details/extension-circular-nc_1918-08_76
+T212,Extension bulletins,Fourth Year Canning,1939,https://archive.org/details/extension-bulletin-university-of-idaho_1939-03_113
+T212,Extension bulletins,Home Canning,1941,https://archive.org/details/cornell-extension-bulletin-261
 T212,Homesteading,Complete Guide To Home Canning,1994,https://archive.org/details/complete-guide-to-home-canning
 T212,Homesteading,"Tin Canning Recipes for Fruits, Vegetables, Meat and Poultry",1976,https://archive.org/details/tin-canning-recipes
 T212,Homesteading,Water Bath Canning Altitude Chart,2026,https://archive.org/details/water-bath-canning-altitude-chard
@@ -376,14 +712,19 @@ T212,Project Gutenberg,Home Canning of Meat and Poultry,,https://www.gutenberg.o
 T212,Project Gutenberg,Home Canning of Fruits and Vegetables,,https://www.gutenberg.org/ebooks/66136
 T212,USDA Farmers' Bulletins,Canned_Fruit_Preserves_And_Jellies_USDA_Farmers_Bulletin_203,1917,https://archive.org/details/Canned_Fruit_Preserves_And_Jellies_USDA_Farmers_Bulletin_203
 T212,USDA Farmers' Bulletins,"Canned Fruit, Preserves, and Jellies: Household Methods of Preparation U.S. Department of Agriculture Farmers' Bulletin No. 203",,https://archive.org/details/cannedfruitprese30441gut
+T212,USDA Farmers' Bulletins,CANNING,1926,https://archive.org/details/sim_farmers-bulletin_1926-05_1471
 T213,Project Gutenberg,Making Fermented Pickles,,https://www.gutenberg.org/ebooks/48722
 T213,USDA Farmers' Bulletins,"How teachers of elementary schools may use Farmers' Bulletin 881, Salting, fermentation, and pickling of vegetables",1918,https://archive.org/details/CAT31415309
+T213,USDA Farmers' Bulletins,Making Fermented Pickles,1924,https://archive.org/details/sim_farmers-bulletin_1924-08_1438
 T218,Homesteading,Cast Iron Dutch Oven Coal Temperature Chart,2026,https://archive.org/details/cast-iron-dutch-oven-coal-temperature-chart
 T218,Project Gutenberg,"The Fireless Cook Book A Manual of the Construction and Use of Appliances for Cooking by Retained Heat, with 250 Recipes",,https://www.gutenberg.org/ebooks/60598
 T218,USDA Farmers' Bulletins,"How teachers in rural elementary schools may use Farmers' Bulletin 771, home-made fireless cookers and their use",1917,https://archive.org/details/inrur00unit
+T219,Extension bulletins,Some Common Edible and Poisonous Mushrooms,1955,https://archive.org/details/sim_cornell-extension-bulletin_1955-11_386
+T219,Extension bulletins,Some Common Edible and Poisonous Mushrooms,1960,https://archive.org/details/sim_cornell-extension-bulletin_1960-01_386
 T219,Homesteading,Edible Wild Plants Wild Foods From Dirt To Plate Rivendell Village ( PDFDrive.com ),,https://archive.org/details/EdibleWildPlantsWildFoodsFromDirtToPlateRivendellVillagePDFDrive.com
 T219,Homesteading,Foraging as a Way of Life: A Year-Round Field Guide to Wild Plants,2024,https://archive.org/details/foraging-as-a-way-of-life
 T219,Homesteading,The Foragers Guide To Wild Foods,,https://archive.org/details/the-foragers-guide-to-wild-foods_202604
+T221,Extension bulletins,Trapping and Fur Management,1960,https://archive.org/details/sim_cornell-extension-bulletin_1960-07_101
 T221,Project Gutenberg,Camp Life in the Woods and the Tricks of Trapping and Trap Making,,https://www.gutenberg.org/ebooks/17093
 T221,Project Gutenberg,"Fox Trapping: A Book of Instruction Telling How to Trap, Snare, Poison and Shoot A Valuable Book for Trappers",,https://www.gutenberg.org/ebooks/34076
 T221,Project Gutenberg,Mink Trapping: A Book of Instruction Giving Many Methods of Trapping A Valuable Book for Trappers.,,https://www.gutenberg.org/ebooks/34093
@@ -394,12 +735,22 @@ T221,Project Gutenberg,"Steel Traps Describes the Various Makes and Tells How to
 T221,Project Gutenberg,"Wolf and Coyote Trapping: An Up-to-Date Wolf Hunter's Guide Giving the Most Successful Methods of Experienced ""Wolfers"" for Hunting and Trap",,https://www.gutenberg.org/ebooks/34501
 T221,Project Gutenberg,Studies in the Art of Rat-catching,,https://www.gutenberg.org/ebooks/41133
 T221,Project Gutenberg,"How to Make and Set Traps Including Hints on How to Trap Moles, Weasels, Otter, Rats, Squirrels and Birds; Also How to Cure Skins",,https://www.gutenberg.org/ebooks/50600
+T222,USDA Farmers' Bulletins,Game Laws for the Season 1923-24,1923,https://archive.org/details/sim_farmers-bulletin_1923-09_1375
+T223,Extension bulletins,Game: Care and Preparation in the Field and Home,1961,https://archive.org/details/sim_cornell-extension-bulletin_1961_1068
 T223,US Army technical manuals,TECHNICAL MANUAL DISTELL FISH FRESHNESS,,https://archive.org/details/manualzilla-id-5984185
 T224,USDA Farmers' Bulletins,"Save seed for victory start right now-in the field : from unknown seed defeat : good seed wins, from home grown, field-selected, well-preser",1914,https://archive.org/details/CAT31123678
 T224,USDA Farmers' Bulletins,How teachers may use Farmers' bulletin 1175 : Better seed corn,1921,https://archive.org/details/howteachersmayus156merr
+T225,Extension bulletins,Freezing Temperatures New York State,1959,https://archive.org/details/sim_cornell-extension-bulletin_1959-08_33
+T225,Extension bulletins,Vegetable Planting Guide for Western North Carolina,1925,https://archive.org/details/extension-circular-nc_1925-12_152
+T226,USDA Farmers' Bulletins,FROST AND THE PREVENTION OF FROST DAMAGE,1929,https://archive.org/details/sim_farmers-bulletin_1929-04_1588
+T227,Extension bulletins,Indoor Gardening,1953,https://archive.org/details/sim_cornell-extension-bulletin_1953-07_70
+T227,Extension bulletins,Indoor Gardening,1954,https://archive.org/details/sim_cornell-extension-bulletin_1954-07_70
 T228,Appropriate technology,ERIC ED532396: The NMC Horizon Report: 2011 K-12 Edition,2011,https://archive.org/details/ERIC_ED532396
 T228,Project Gutenberg,Gardening without irrigation,,https://www.gutenberg.org/ebooks/4512
 T228,Project Gutenberg,Dry-Farming : A System of Agriculture for Countries under a Low Rainfall,,https://www.gutenberg.org/ebooks/4924
+T228,USDA Farmers' Bulletins,Farming Methods and Practices in Wheat Growing in the Columbia and Snake River Basins,1927,https://archive.org/details/sim_farmers-bulletin_1927-11_1545
+T237,Extension bulletins,Making and Using Wood Fuel,1955,https://archive.org/details/sim_cornell-extension-bulletin_1955-06_940
+T239,USDA Farmers' Bulletins,MESQUITE CORDWOOD AND POSTS,1921,https://archive.org/details/sim_farmers-bulletin_1921-05_1197
 T248,International Correspondence Schools,"Machine molding; foundry appliances, malleable casting, brass founding, blacksmith-shop equipment, iron forging, tool dressing, hardening & ",1906,https://archive.org/details/machinemoldingfo00inteuoft
 T248,International Correspondence Schools,"The mechanics' handbook : a convenient reference book for all persons interested in mechanical engineering, steam engineering, electrical en",1904,https://archive.org/details/mechanicshandbo00schogoog
 T248,International Correspondence Schools,The stenographer's and correspondent's handbook ..,1910,https://archive.org/details/stenographerscor00interich
@@ -489,6 +840,11 @@ T299,Trades,The cotton weaver's handbook,1908,https://archive.org/details/cotton
 T299,Trades,"Weaving is fun : a guide for teachers, children & beginning weavers about yarns, baskets, cloth & tapestry",1978,https://archive.org/details/weavingisfunguid0000wils_q0t8
 T299,Trades,The Art Of Tapestry Weaving: A Complete Guide To Mastering The Techniques For Making Images With Yarn,2020,https://archive.org/details/the-art-of-tapestry-weaving
 T299,US Army technical manuals,Weaving : technical manual,1985,https://archive.org/details/weavingtechnical00albe
+T300,Extension bulletins,First Clothing Bulletin (Revised),1935,https://archive.org/details/extension-bulletin-university-of-idaho_1935-04_74
+T300,Extension bulletins,Second Clothing Bulletin (Revised),1939,https://archive.org/details/extension-bulletin-university-of-idaho_1939-06_116
+T300,Extension bulletins,Fourth Clothing Bulletin (Revised),1938,https://archive.org/details/extension-bulletin-university-of-idaho_1938-05_108
+T300,Extension bulletins,Simplified Sewing,1956,https://archive.org/details/sim_cornell-extension-bulletin_1956-12_960
+T300,Extension bulletins,Clothing Work,1924,https://archive.org/details/extension-circular-nc_1924-03_145
 T300,Project Gutenberg,It's Fun to Sew with a Sewing Machine,,https://www.gutenberg.org/ebooks/61167
 T300,Project Gutenberg,It's Fun to Sew Aprons and Skirts,,https://www.gutenberg.org/ebooks/61260
 T300,Project Gutenberg,It's Fun to Sew a Cotton School Dress,,https://www.gutenberg.org/ebooks/61261
@@ -496,9 +852,11 @@ T300,Project Gutenberg,Cutting and draping,,https://www.gutenberg.org/ebooks/705
 T300,Project Gutenberg,Garment cutting in the twentieth century,,https://www.gutenberg.org/ebooks/72835
 T300,Project Gutenberg,Handbook on dress and cloak cutting,,https://www.gutenberg.org/ebooks/74716
 T300,Project Gutenberg,"The ""Keystone"" jacket and dress cutter",,https://www.gutenberg.org/ebooks/78496
+T300,USDA Farmers' Bulletins,Index to Fitting Problems,1927,https://archive.org/details/sim_farmers-bulletin_1927-05_1530
 T301,Trades,"Home tanning and leather making guide : a book of information for those who wish to tan and make leather from cattle, horse, calf, sheep, go",1950,https://archive.org/details/hometanningleath0000farn
 T301,US Army technical manuals,The Techniques of Hides and Skins Preservation -A Technical Manual,2025,https://archive.org/details/httpsmsipublishers.comwp-contentuploads202510msijmr1982025-gs.pdf
 T302,Trades,Fellmongers handbook,1960,https://archive.org/details/fellmongers-handbook-dsir-1960
+T303,USDA Farmers' Bulletins,HOME TANNING OF HIDES AND SMALL FUR SKINS,1923,https://archive.org/details/sim_farmers-bulletin_1923-08_1334
 T304,Project Gutenberg,"A Text-book of Tanning A treatise on the conversion of skins into leather, both practical and theoretical.",,https://www.gutenberg.org/ebooks/56601
 T304,Trades,The American Practical Brewer and Tanner,,https://archive.org/details/theamericanpract20663gut
 T306,Project Gutenberg,Hemp Hurds as Paper-Making Material,,https://www.gutenberg.org/ebooks/17855
@@ -513,6 +871,9 @@ T311,Project Gutenberg,Soap-making manual,,https://www.gutenberg.org/ebooks/3411
 T314,Homesteading,Making Cider Vinegar At Home,1904,https://archive.org/details/MakingCiderVinegarAtHome
 T314,Project Gutenberg,The Production of Vinegar from Honey,,https://www.gutenberg.org/ebooks/24510
 T314,Project Gutenberg,Home-made cider vinegar,,https://www.gutenberg.org/ebooks/72394
+T314,USDA Farmers' Bulletins,Making Vinegar in the Home and on the Farm,1924,https://archive.org/details/sim_farmers-bulletin_1924-06_1424
+T317,Extension bulletins,Preserves,1958,https://archive.org/details/sim_cornell-extension-bulletin_1958-01_824
+T317,Extension bulletins,Candied Fruits and Fruit Candy,1953,https://archive.org/details/sim_cornell-extension-bulletin_1953-05_817
 T317,Project Gutenberg,"The Art of Confectionary Shewing the Various Methods of Preserving All Sorts of Fruits, Dry and Liquid; viz. Oranges, Lemons, Citrons, Golde",,https://www.gutenberg.org/ebooks/30121
 T317,Project Gutenberg,Certo: A Short Cut to Better Jams and Jellies,,https://www.gutenberg.org/ebooks/65506
 T318,Project Gutenberg,"Alcoholic Fermentation Second Edition, 1914",,https://www.gutenberg.org/ebooks/44985
@@ -539,19 +900,25 @@ T339,Project Gutenberg,"Getting Gold: A Practical Treatise for Prospectors, Mine
 T339,Project Gutenberg,The A B C of Mining: A Handbook for Prospectors,,https://www.gutenberg.org/ebooks/45287
 T339,Project Gutenberg,Underground Treasures: How and Where to Find Them A Key for the Ready Determination of All the Useful Minerals Within the United States,,https://www.gutenberg.org/ebooks/53562
 T340,Appropriate technology,Appropriate technology fuelwood harvesting,,https://archive.org/details/micro_IA40243509_2565
+T340,Extension bulletins,Pulpwood,1930,https://archive.org/details/extension-circular-nc_1930-08_180
 T340,FAO on the Internet Archive,Regional code of practice for reduced-impact forest harvesting in tropical moist forests of West and Central Africa,2005,https://archive.org/details/bub_gb_X4SdI55rBnQC
 T340,Project Gutenberg,Forestry for Farmers,,https://www.gutenberg.org/ebooks/62686
 T340,Project Gutenberg,"Preservation of forests as a measure of public safety Address before the 17th National Irrigation Congress, Spokane, Wash., August, 1909",,https://www.gutenberg.org/ebooks/69881
 T340,Project Gutenberg,Webster's practical forestry,,https://www.gutenberg.org/ebooks/76876
 T340,USDA Farmers' Bulletins,"How teachers in rural elementary schools may use Farmers' Bulletin 711, the care and improvement of the wood lot",1917,https://archive.org/details/inrural00unit
+T340,USDA Farmers' Bulletins,LONG-LEAF PINE PRIMER,1926,https://archive.org/details/sim_farmers-bulletin_1926-05_1486
+T340,USDA Farmers' Bulletins,Improvement Cuttings (title partly legible),1920,https://archive.org/details/sim_farmers-bulletin_1920-11_1177
 T343,Appropriate technology,Root Simple Technical Bulletin: How To Build a Rocket Stove,,https://archive.org/details/RootSimpleTechnicalBulletinHowToBuildARocketStove
 T343,Appropriate technology,Pelton Micro Hydro Prototype,,https://archive.org/details/fe_Pelton_Micro_Hydro_Prototype
 T343,Peace Corps manuals,Improved Cookstove Training Manual. No. T-40.,1984,https://archive.org/details/micro_IA41153345_0711
 T344,Appropriate technology,Biogas technology in the third world : a multidisciplinary review,1978,https://archive.org/details/biogastechnology0000barn
 T344,Peace Corps manuals,"Chinese Biogas Digester. A Potential Model for Small-Scale, Rural Applications. (A Manual for Construction and Operation). Reprint No. R-51.",1985,https://archive.org/details/micro_IA41152941_0223
+T345,Extension bulletins,The Measurement of Irrigation Waters,1912,https://archive.org/details/extension-bulletin-university-of-idaho_1912-05_3
 T345,Hesperian and village health,"Calculations Relating to Grist and Saw Mills, for Determining the Quantity of Water Necessary to Produce the Desired Effect When the Head an",1799,https://archive.org/details/jstor-1005114
 T345,Project Gutenberg,Water Power for the Farm and Country Home,,https://www.gutenberg.org/ebooks/62117
+T345,USDA Farmers' Bulletins,POWER FOR THE FARM FROM SMALL STREAMS,1925,https://archive.org/details/sim_farmers-bulletin_1925-01_1430
 T346,Appropriate technology,Ralph Borsodi Learning And Living Book,2021,https://archive.org/details/ralph-borsodi-learning-and-living-book
+T349,Extension bulletins,Emergency Equipment for Electric Power Failures,1953,https://archive.org/details/sim_cornell-extension-bulletin_1953-05_879
 T349,International Correspondence Schools,"Operation of dynamo-electric machinery,",1922,https://archive.org/details/operationofdynam00inte
 T349,Project Gutenberg,"Electricity for the farm Light, heat and power by inexpensive methods from the water wheel or farm engine",,https://www.gutenberg.org/ebooks/27257
 T350,Project Gutenberg,"River and Canal Engineering, the characteristics of open flowing streams, and the principles and methods to be followed in dealing with them",,https://www.gutenberg.org/ebooks/56909
@@ -578,6 +945,8 @@ T376,Appropriate technology,ERIC ED287740: Wind Systems for Pumping Water: A Tra
 T376,Project Gutenberg,The BYU Solar Cooker/Cooler,,https://www.gutenberg.org/ebooks/5889
 T378,Project Gutenberg,The Automobile Storage Battery: Its Care And Repair,,https://www.gutenberg.org/ebooks/29718
 T386,Project Gutenberg,"On the relation which ought to subsist between the strength of an electric current and the diameter of conductors, to prevent overheating A ",,https://www.gutenberg.org/ebooks/69374
+T387,Extension bulletins,Electric Motor Protection and Controls,1958,https://archive.org/details/sim_cornell-extension-bulletin_1958-05_673
+T387,Extension bulletins,Safe Home Wiring Electric Cords,1954,https://archive.org/details/sim_cornell-extension-bulletin_1954-07_857
 T390,Project Gutenberg,"Shafting, Pulleys, Belting and Rope Transmission",,https://www.gutenberg.org/ebooks/61123
 T397,Homesteading,Clay Pot Cooler,2014,https://archive.org/details/movement-clay-pot-cooler-english
 T397,Homesteading,Nigeria Pot-In-Pot Enterprise: Fridge for the Poor,2011,https://archive.org/details/nigeria_pot_in_pot_enterprise
@@ -646,15 +1015,21 @@ T478,USDA Farmers' Bulletins,"How teachers of rural elementary schools may use F
 T478,USDA Farmers' Bulletins,"How teachers in rural elementary schools may use Farmers' Bulletin 642, tomato growing in the South",1917,https://archive.org/details/CAT31415241
 T480,Peace Corps manuals,Pictorial Apprenticeship Program Handbook: A Project Planning Strategy for Preliterate Communities. Women in Development.,1991,https://archive.org/details/micro_IA41153538_0623
 T481,Peace Corps manuals,Water Sources in Cape Verde and West Africa. Water in Africa.,2000,https://archive.org/details/micro_IA41155160_0439
+T481,USDA Farmers' Bulletins,Title not visible in scan,1924,https://archive.org/details/sim_farmers-bulletin_1924-05_1404
 T483,Appropriate technology,Rainwater Harvesting for Domestic Water Supply,,https://archive.org/details/fa_Rainwater_Harvesting_for_Domestic_Water_Supply
 T484,Project Gutenberg,Chlorination of Water,,https://www.gutenberg.org/ebooks/37389
 T485,Project Gutenberg,"The filtration of public water-supplies Third edition, revised and enlarged.",,https://www.gutenberg.org/ebooks/69025
 T486,US Army technical manuals,ERIC ED243720: Sanitary Survey Training. The Need-to-Know Material. Instructor's Technical Manual.,1983,https://archive.org/details/ERIC_ED243720
 T490,Project Gutenberg,"Bad Drains; and How to Test Them With notes on the ventilation of sewers, drains, and sanitary fittings, and the origin and transmission of ",,https://www.gutenberg.org/ebooks/60721
+T494,USDA Farmers' Bulletins,MOSQUITOES,1928,https://archive.org/details/sim_farmers-bulletin_1928-08_1570
+T494,USDA Farmers' Bulletins,The Yellow-Fever Mosquito (title partly illegible in scan),1923,https://archive.org/details/sim_farmers-bulletin_1923-10_1354
 T496,Project Gutenberg,House Flies,,https://www.gutenberg.org/ebooks/59554
 T496,USDA Farmers' Bulletins,The House Fly and How to Suppress It: U. S. Department of Agriculture Farmers' Bulletin No. 1408,,https://archive.org/details/thehouseflyandho18050gut
+T496,USDA Farmers' Bulletins,HOUSE FLY,1924,https://archive.org/details/sim_farmers-bulletin_1924-04_1408
 T497,Project Gutenberg,"Scurvy, Past and Present",,https://www.gutenberg.org/ebooks/40505
+T498,USDA Farmers' Bulletins,CORN AND ITS USES AS FOOD,1923,https://archive.org/details/sim_farmers-bulletin_1923-02_1236
 T499,Project Gutenberg,"Essay on the effects of iodine on the human constitution With practical observation on its use in the cure of bronchocele, scrophula, and th",,https://www.gutenberg.org/ebooks/68406
+T502,Extension bulletins,Farm Sewage Disposal for Idaho Conditions,1918,https://archive.org/details/extension-bulletin-university-of-idaho_1918-02_20
 T502,Household manuals,Household Sewage Treatment Manual,,https://archive.org/details/manualzilla-id-5956333
 T502,International Correspondence Schools,Water closets : instruction paper with examination questions,1905,https://archive.org/details/waterclosetsinst00inte
 T502,Peace Corps manuals,Americans Do Their Business Abroad: The Peace Corps Latrine Reader,2008,https://archive.org/details/americansdotheir0000unse
@@ -697,13 +1072,20 @@ T533,Project Gutenberg,Extraction of the Teeth,,https://www.gutenberg.org/ebooks
 T545,Project Gutenberg,Artificial Limbs,,https://www.gutenberg.org/ebooks/55739
 T545,Project Gutenberg,The Making of a Man: Being a Description of Artificial Limbs and How They May Be Adopted by Those Who Have Suffered Loss of Their Natural Li,,https://www.gutenberg.org/ebooks/65975
 T550,Project Gutenberg,"Measles, diphtheria, scarlet fever, chicken pox, and whooping cough",,https://www.gutenberg.org/ebooks/78158
+T559,Extension bulletins,Common Poisonous Plants,1955,https://archive.org/details/sim_cornell-extension-bulletin_1955-01_538
+T559,Extension bulletins,Common Poisonous Plants,1956,https://archive.org/details/sim_cornell-extension-bulletin_1956-08_538
+T559,Extension bulletins,Some Plants Poisonous,1954,https://archive.org/details/sim_cornell-extension-bulletin_1954-07_441
+T559,Extension bulletins,Poison Ivy and Poison Sumac,1957,https://archive.org/details/sim_cornell-extension-bulletin_1957-02_191
 T559,Project Gutenberg,A Book of Simples,,https://www.gutenberg.org/ebooks/53951
 T559,Project Gutenberg,Weeds used in medicine,,https://www.gutenberg.org/ebooks/76922
+T559,USDA Farmers' Bulletins,STOCK-POISONING,1922,https://archive.org/details/sim_farmers-bulletin_1922-07_1273
+T560,USDA Farmers' Bulletins,Drying Crude Drugs (title partly illegible in scan),1921,https://archive.org/details/sim_farmers-bulletin_1921-11_1231
 T561,Project Gutenberg,"Madame Young's Guide to Health Her experience and practice for nearly forty years; a true family herbal, wherein is displayed the true prope",,https://www.gutenberg.org/ebooks/53875
 T563,Homesteading,"The Homesteader Herbal Handbook: 5 Simple Steps To Grow, Harvest, And Store 25 Backyard Medicinal Herbs To Craft Your Own Natural Remedies",2022,https://archive.org/details/the-homesteader-herbal-handbook
 T563,Homesteading,Medicinal Garden Kit: Grow Your Own Herbal Medicine,,https://archive.org/details/medicinal-garden-kit-1
 T563,Project Gutenberg,"Ginseng and Other Medicinal Plants A Book of Valuable Information for Growers as Well as Collectors of Medicinal Roots, Barks, Leaves, Etc.",,https://www.gutenberg.org/ebooks/34570
 T563,Project Gutenberg,Drug Plants Under Cultivation,,https://www.gutenberg.org/ebooks/62715
+T563,USDA Farmers' Bulletins,GINSENG CULTURE,1921,https://archive.org/details/sim_farmers-bulletin_1921-04_1184
 T566,US Army technical manuals,Bicron Surveyor M Portable Cout Rate Meter Technical Manual 1986,1986,https://archive.org/details/bicron-surveyor-m-portable-cout-rate-meter-technical-manual-1986
 T566,US Army technical manuals,Eberline PRS-1 & PRS-2 RASCAL Technical Manual,1983,https://archive.org/details/eberline-prs-1-prs-2-rascal-technical-manual
 T566,US Army technical manuals,Bicron Surveyor 50 Survey Meter Technical Manual,1986,https://archive.org/details/bicron-surveyor-50-survey-meter-technical-manual_202312
@@ -717,17 +1099,29 @@ T566,US Army technical manuals,Eberline AMS-4 Beta Particulate Monitor Technical
 T566,US Army technical manuals,Eberline PRM-7 Micro R/h Meter Technical Manual,1984,https://archive.org/details/eberline-prm-7-micro-r-h-meter-technical-manual
 T571,Appropriate technology,PLANNING THE ENVIRONMENT - THE SHAHDOL GROUP,,https://archive.org/details/PlanningTheEnvironment-TheShahdolGroup
 T572,Trades,"Handbook of doormaking, windowmaking, and staircasing",1980,https://archive.org/details/handbookofdoorma0000unse
+T573,Extension bulletins,Lightweight Building Material,1947,https://archive.org/details/extension-bulletin-university-of-idaho_1947_179
 T573,US Army technical manuals,"Weatherization technical manual, 1988",1988,https://archive.org/details/weatherizationte00mass
 T573,US Army technical manuals,Weatherization Assistance Program Technical Manual 2023,2023,https://archive.org/details/2023MoWeatherizationManual
 T574,Project Gutenberg,House Rats and Mice,,https://www.gutenberg.org/ebooks/35542
 T574,Project Gutenberg,Rat Proofing Buildings and Premises,,https://www.gutenberg.org/ebooks/62608
 T574,USDA Farmers' Bulletins,House Rats and Mice Farmers' Bulletin 896,,https://archive.org/details/houseratsandmice35542gut
+T574,USDA Farmers' Bulletins,"Protection of Log Cabins, Rustic Work and Unseasoned Wood from Injurious Insects",1929,https://archive.org/details/sim_farmers-bulletin_1929-07_1582
+T574,USDA Farmers' Bulletins,Rat Control,1927,https://archive.org/details/sim_farmers-bulletin_1927-06_1533
+T574,USDA Farmers' Bulletins,BUILDINGS AND PREMISES RAT PROOFING,1930,https://archive.org/details/sim_farmers-bulletin_1930-12_1638
+T574,USDA Farmers' Bulletins,PREVENTING DAMAGE BY LYCTUS POWDERPOST BEETLES,1926,https://archive.org/details/sim_farmers-bulletin_1926-05_1477
 T584,US Army technical manuals,Technical Manual TM 9-238 Deepwater Fording,,https://archive.org/details/TechnicalManualTm9-238DeepwaterFording
 T584,US Army technical manuals,The Army Technical Manual Tm5-270 Cableways Tramways And Suspension Brides,,https://archive.org/details/in.ernet.dli.2015.204100
 T584,US Army technical manuals,THE_ARMY_TECHNICAL_MANUAL_TM5-270_CABLEWAYS_TRAMWAYS_AND_SUSPENSION_BRIDES,1964,https://archive.org/details/armytechnicalman003465mbp
 T585,Homesteading,Sheep Shelters And Equipment For Southern States,1955,https://archive.org/details/SheepSheltersAndEquipmentForSouthernStates
+T585,USDA Farmers' Bulletins,Beef-Cattle Barns,1923,https://archive.org/details/sim_farmers-bulletin_1923-09_1350
+T585,USDA Farmers' Bulletins,"Dairy Barn Plan, Construction and Equipment",1923,https://archive.org/details/sim_farmers-bulletin_1923-10_1342
 T587,Appropriate technology,ERIC ED292661: The Management of Chemical Waste in a University Setting.,1987,https://archive.org/details/ERIC_ED292661
+T587,Extension bulletins,Farm Fencing,1921,https://archive.org/details/extension-circular-nc_1921-10_118
+T588,USDA Farmers' Bulletins,Sheep-Killing Dogs,1922,https://archive.org/details/sim_farmers-bulletin_1922-06_1268
 T591,Appropriate technology,APPROPRIATE TECHNOLOGY FOR THE MANUFACTURE OF DAIRY PRODUCTS,,https://archive.org/details/APPROPRIATETECHNOLOGYFORTHEMANUFACTUREOFDAIRYPRODUCTS
+T591,Extension bulletins,The Manufacture of Buttermilk,1957,https://archive.org/details/sim_cornell-extension-bulletin_1957-01_723
+T591,Extension bulletins,Dairy Products for Health and Economy,1942,https://archive.org/details/extension-bulletin-university-of-idaho_1942-12_144
+T591,Extension bulletins,Milk and Cheese,1938,https://archive.org/details/cornell-extension-bulletin-389
 T591,Project Gutenberg,The Complete Book of Cheese,,https://www.gutenberg.org/ebooks/14293
 T591,Project Gutenberg,"The Bacillus of Long Life A Manual of the Preparation and Souring of Milk for Dietary Purposes, Together with an Historical Account of the U",,https://www.gutenberg.org/ebooks/31691
 T591,Project Gutenberg,The book of cheese,,https://www.gutenberg.org/ebooks/40318
@@ -737,6 +1131,21 @@ T591,Project Gutenberg,"Dairying exemplified, or, The business of cheese-making 
 T591,Project Gutenberg,Hand-book on cheese making,,https://www.gutenberg.org/ebooks/70813
 T591,Project Gutenberg,Neufchâtel and cream cheese,,https://www.gutenberg.org/ebooks/77282
 T591,USDA Farmers' Bulletins,How teachers may use Farmers' Bulletin 876 making butter on the farm,1919,https://archive.org/details/howteachersmayus00shin
+T591,USDA Farmers' Bulletins,STAR VALLEY DAIRY FARMERS' BULLETIN,1916,https://archive.org/details/starvalleydairyf00wyom
+T591,USDA Farmers' Bulletins,AMERICAN CHEESE,1921,https://archive.org/details/sim_farmers-bulletin_1921-06_1191
+T591,USDA Farmers' Bulletins,Making and Using Cottage Cheese in the Home,1925,https://archive.org/details/sim_farmers-bulletin_1925-05_1451
+T593,Extension bulletins,GROWING TURKEYS for Market,1953,https://archive.org/details/sim_cornell-extension-bulletin_1953-11_884
+T593,Extension bulletins,Cannibalism in Your Poultry by Debeaking,1957,https://archive.org/details/sim_cornell-extension-bulletin_1957-08_992
+T593,Extension bulletins,Poultry Farming,1954,https://archive.org/details/sim_cornell-extension-bulletin_1954-08_679
+T593,Extension bulletins,Broiler Growing in New York State,1953,https://archive.org/details/sim_cornell-extension-bulletin_1953-07_889
+T593,Extension bulletins,Range-Rearing Chickens,1953,https://archive.org/details/sim_cornell-extension-bulletin_1953-11_885
+T593,Extension bulletins,Egg Production,1954,https://archive.org/details/sim_cornell-extension-bulletin_1954-07_887
+T593,Extension bulletins,Culling for Egg Production,1953,https://archive.org/details/sim_cornell-extension-bulletin_1953-08_887
+T593,Extension bulletins,Laying Flock Management,1961,https://archive.org/details/sim_cornell-extension-bulletin_1961-04_1061
+T593,Extension bulletins,Profitable Layers,1953,https://archive.org/details/extension-bulletin-university-of-idaho_1953-06_196
+T593,Extension bulletins,The Culling and Feeding of Poultry,1922,https://archive.org/details/extension-circular-nc_1922-03_126
+T593,Extension bulletins,Turkey Raising in North Carolina,1929,https://archive.org/details/extension-circular-nc_1929-11_176
+T593,Extension bulletins,Six Lessons in Poultry Keeping for Poultry Club Members,1924,https://archive.org/details/extension-circular-nc_1924-02_142
 T593,International Correspondence Schools,The poultryman's handbook; a convenient reference book for all persons interested in the production of eggs and poultry for marketing and th,1920,https://archive.org/details/poultrymanshandb01inte
 T593,International Correspondence Schools,The poultryman's handbook; a convenient reference book for all persons interested in the production of eggs and poultry for market and the b,1920,https://archive.org/details/poultrymansbook00interich
 T593,Peace Corps manuals,ERIC ED307475: Crianza Practica de Aves (Practical Poultry Raising). Appropriate Technologies for Development. Peace Corps Information Colle,1987,https://archive.org/details/ERIC_ED307475
@@ -757,13 +1166,30 @@ T593,Project Gutenberg,Profitable poultry,,https://www.gutenberg.org/ebooks/7487
 T593,Project Gutenberg,Poultry for profit,,https://www.gutenberg.org/ebooks/75419
 T593,USDA Farmers' Bulletins,"How teachers in rural elementary schools may use Farmers' Bulletin 767, Goose raising",1917,https://archive.org/details/howteach00eami
 T593,USDA Farmers' Bulletins,"How teachers in elementary schools may use Farmers' Bulletin No. 889, Backyard poultry keeping",1918,https://archive.org/details/CAT31415314
+T593,USDA Farmers' Bulletins,Back-Yard Poultry Keeping,1923,https://archive.org/details/sim_farmers-bulletin_1923-05_1331
+T593,USDA Farmers' Bulletins,Records for Poultry Raisers (partly garbled in scan),1929,https://archive.org/details/sim_farmers-bulletin_1929-12_1614
+T593,USDA Farmers' Bulletins,Farm Poultry Raising,1927,https://archive.org/details/sim_farmers-bulletin_1927-04_1524
+T593,USDA Farmers' Bulletins,The Guinea Fowl,1924,https://archive.org/details/sim_farmers-bulletin_1924-03_1391
+T593,USDA Farmers' Bulletins,Poultry Keeping in Back Yards,1926,https://archive.org/details/sim_farmers-bulletin_1926-11_1508
+T593,USDA Farmers' Bulletins,[title only partly legible; body begins 'The breeds and varieties of chickens'],1926,https://archive.org/details/sim_farmers-bulletin_1926-10_1506
+T595,Extension bulletins,Measuring Hay in Ricks or Stacks,1918,https://archive.org/details/extension-bulletin-university-of-idaho_1918-10_23
+T595,USDA Farmers' Bulletins,The Stacker,1929,https://archive.org/details/sim_farmers-bulletin_1929-11_1615
+T595,USDA Farmers' Bulletins,EFFECTIVE HAYING EQUIPMENT AND PRACTICES FOR NORTHERN GREAT PLAINS AND INTERMOUNTAIN REGIONS,1927,https://archive.org/details/sim_farmers-bulletin_1927-02_1525
+T597,Extension bulletins,Soil Erosion on Long Island,1956,https://archive.org/details/sim_cornell-extension-bulletin_1956-09_968
+T597,Extension bulletins,Control Soil Erosion in New York,1961,https://archive.org/details/sim_cornell-extension-bulletin_1961_438
+T597,Extension bulletins,Strip-Cropping,1950,https://archive.org/details/sim_cornell-extension-bulletin_1950-12_800
+T597,Extension bulletins,Use the Farm Level for Better [partly illegible] and Soil Conservation,1950,https://archive.org/details/extension-bulletin-university-of-idaho_1950-03_171
+T597,Extension bulletins,Terracing Farm Lands,1928,https://archive.org/details/extension-circular-nc_1928-12_173
 T597,FAO on the Internet Archive,Soil conservation for small farmers in the humid tropics,1989,https://archive.org/details/bub_gb_uLX80osg3rUC
 T597,FAO on the Internet Archive,Soil erosion by wind and measures for its control on agricultural lands,1960,https://archive.org/details/soilerosionbywin0000food
 T597,Peace Corps manuals,ERIC ED288044: Soil Conservation Techniques for Hillside Farms. A Guide for Peace Corps Volunteers. Appropriate Technologies for Development,1986,https://archive.org/details/ERIC_ED288044
 T597,Peace Corps manuals,Soil Conservation Techniques for Hillside Farms. A Guide for Peace Corps Volunteers. Appropriate Technologies for Development. Peace Corps I,1986,https://archive.org/details/micro_IA41153324_0234
 T597,Peace Corps manuals,A Manual on Conservation of Soil and Water. Appropriate Technologies for Development. R-38.,1985,https://archive.org/details/micro_IA41153301_0667
 T597,USDA Farmers' Bulletins,How To Control A Gully USDA Farmers Bulletin No. 2171,1973,https://archive.org/details/how-to-control-a-gully-usda-farmers-bulletin-no.-2171
+T597,USDA Farmers' Bulletins,Terracing Farm Land,1924,https://archive.org/details/sim_farmers-bulletin_1924-02_1386
+T597,USDA Farmers' Bulletins,Gullies: How to Control and Reclaim Them,1922,https://archive.org/details/sim_farmers-bulletin_1922-02_1234
 T598,Project Gutenberg,Hemp,,https://www.gutenberg.org/ebooks/59625
+T602,Extension bulletins,Home-Grown Lumber for Buildings,1961,https://archive.org/details/sim_cornell-extension-bulletin_1961_747
 T602,Homesteading,TM 5-342 Logging and Sawmill Operation,1972,https://archive.org/details/TM5-342
 T602,Homesteading,Small Sawmills: A Pocket Guide,1954,https://archive.org/details/SmallSawmills
 T602,Project Gutenberg,Seasoning of Wood,,https://www.gutenberg.org/ebooks/26598
@@ -775,6 +1201,7 @@ T606,Trades,"The boot and shoe manufacturers' assistant and guide. : Containing 
 T608,US Army technical manuals,Technical Manual TM 9-867 Maintenance and Care of Hand Tools,,https://archive.org/details/Technical_manual_tm_9-867_maintenanceAndCareOfHandTools
 T612,Project Gutenberg,"Lightning Conductors: Their History, Nature, and Mode of Application",,https://www.gutenberg.org/ebooks/54576
 T612,Project Gutenberg,"Lightning Rod Conference Report of the Delegates from the Following Societies, Viz.: Meteorological Society, Royal Institute of British Arch",,https://www.gutenberg.org/ebooks/58367
+T612,USDA Farmers' Bulletins,PROTECTION OF BUILDINGS AND FARM PROPERTY FROM LIGHTNING,1926,https://archive.org/details/sim_farmers-bulletin_1926-11_1512
 T621,Peace Corps manuals,"TO ESTABLISH POLICIES AND PROCEDURES IN THE PEACE CORPS TO PROVIDE FOR THE SAFETY AND SECURITY OF VOLUNTEERS FROM RAPE AND SEXUAL ASSAULT, A",2011,https://archive.org/details/gov.gpo.fdsys.CHRG-112hhrg68445
 T628,Project Gutenberg,On Snake-Poison: Its Action and Its Antidote,,https://www.gutenberg.org/ebooks/32947
 T629,Trades,The BMA guide to rabies,1995,https://archive.org/details/bmaguidetorabies0000unse
@@ -783,18 +1210,51 @@ T631,Project Gutenberg,Prof. Koch's Method to Cure Tuberculosis Popularly Treate
 T631,Project Gutenberg,"Nurses' Papers on Tuberculosis : read before the Nurses' Study Circle of the Dispensary Department, Chicago Municipal Tuberculosis Sanitariu",,https://www.gutenberg.org/ebooks/38090
 T631,Project Gutenberg,The Tuberculosis Nurse: Her Function and Her Qualifications A Handbook for Practical Workers in the Tuberculosis Campaign,,https://www.gutenberg.org/ebooks/67640
 T631,Project Gutenberg,The suppression of tuberculosis,,https://www.gutenberg.org/ebooks/70133
+T633,Extension bulletins,The Growing of Wheat in Eastern North Carolina,1918,https://archive.org/details/extension-circular-nc_1918-07_71
 T633,Project Gutenberg,Wheat Growing in Australia,,https://www.gutenberg.org/ebooks/24994
 T633,USDA Farmers' Bulletins,"How teachers in rural elementary schools may use Farmers' Bulletin 756, culture of rye in the eastern half of the United States",1917,https://archive.org/details/CAT31415234
+T633,USDA Farmers' Bulletins,EMMER AND SPELT,1924,https://archive.org/details/sim_farmers-bulletin_1924-07_1429
+T633,USDA Farmers' Bulletins,BARLEY,1925,https://archive.org/details/sim_farmers-bulletin_1925-10_1464
+T633,USDA Farmers' Bulletins,GROWING RYE,1923,https://archive.org/details/sim_farmers-bulletin_1923-09_1358
+T633,USDA Farmers' Bulletins,COMMON WHITE WHEATS,1922,https://archive.org/details/sim_farmers-bulletin_1922-12_1301
+T633,USDA Farmers' Bulletins,Fall-Sown Oats (title partly legible: 'All-Sown Oats'),1930,https://archive.org/details/sim_farmers-bulletin_1930-11_1640
+T634,Extension bulletins,CORN IN NEW YORK,1958,https://archive.org/details/sim_cornell-extension-bulletin_1958_32
+T634,Extension bulletins,Growing Corn,1919,https://archive.org/details/extension-circular-nc_1919-05_88
+T634,USDA Farmers' Bulletins,GROWING SWEET CORN FOR THE CANNERY,1930,https://archive.org/details/sim_farmers-bulletin_1930-12_1634
 T635,Appropriate technology,"Experiments on energy, the environment, and sustainability",2011,https://archive.org/details/experimentsonene0000unse
 T635,Peace Corps manuals,Rice Production. A Training Manual and Field Guide to Small-Farm Irrigated Rice Production. Appropriate Technologies for Development. Reprin,1982,https://archive.org/details/micro_IA41153448_0070
+T635,USDA Farmers' Bulletins,Grow Rice in the Sacramento Valley,1924,https://archive.org/details/sim_farmers-bulletin_1924-03_1240
+T635,USDA Farmers' Bulletins,Insects Injurious to the Rice Crop,1927,https://archive.org/details/sim_farmers-bulletin_1927-12_1543
+T635,USDA Farmers' Bulletins,HANDLING ROUGH RICE TO PRODUCE HIGH GRADES,1924,https://archive.org/details/sim_farmers-bulletin_1924-06_1420
+T636,Extension bulletins,Sugar Drip Sorghum,1920,https://archive.org/details/extension-circular-nc_1920-02_102
+T636,USDA Farmers' Bulletins,HARVESTING GRAIN SORGHUMS,1928,https://archive.org/details/sim_farmers-bulletin_1928-09_1577
+T637,Extension bulletins,Potatoes,1954,https://archive.org/details/sim_cornell-extension-bulletin_1954-09_80
+T637,Extension bulletins,Potato Production in New York State,1953,https://archive.org/details/sim_cornell-extension-bulletin_1953_890
+T637,Extension bulletins,Growing the Idaho Potato,1933,https://archive.org/details/extension-bulletin-university-of-idaho_1933-03_90
+T637,Extension bulletins,Growing the Idaho Potato,1942,https://archive.org/details/extension-bulletin-university-of-idaho_1942-07_141
 T637,Project Gutenberg,"The $100 Prize Essay on the Cultivation of the Potato. Prize offered by W. T. Wylie and awarded to D. H. Compton. How to Cook the Potato, Fu",,https://www.gutenberg.org/ebooks/25905
+T637,USDA Farmers' Bulletins,AN ACRE OF POTATOES,1921,https://archive.org/details/sim_farmers-bulletin_1921-03_1190
+T637,USDA Farmers' Bulletins,Potato Production in the South,1921,https://archive.org/details/sim_farmers-bulletin_1921-06_1205
+T637,USDA Farmers' Bulletins,Potato Production in the Far Western States,1930,https://archive.org/details/sim_farmers-bulletin_1930-11_1639
 T638,Project Gutenberg,"Ten Acres Enough A practical experience, showing how a very small farm may be made to keep a very large family",,https://www.gutenberg.org/ebooks/48753
+T639,USDA Farmers' Bulletins,Successful Farming on Eighty-Acre Farms in Central Indiana,1924,https://archive.org/details/sim_farmers-bulletin_1924-07_1421
+T640,Extension bulletins,Fertilizer Needs of North Carolina Soils,1924,https://archive.org/details/extension-circular-nc_1924-01_141
 T640,FAO on the Internet Archive,Fertilizer strategies,1999,https://archive.org/details/bub_gb_AL4ngLUVYdAC
+T642,Extension bulletins,VEGETABLE Plants,1955,https://archive.org/details/sim_cornell-extension-bulletin_1955-03_448
+T642,Extension bulletins,Slugs and Snails in New York Greenhouses,1958,https://archive.org/details/sim_cornell-extension-bulletin_1958-01_1004
+T642,Extension bulletins,Structures for Starting and Growing Ornamental Plants,1953,https://archive.org/details/sim_cornell-extension-bulletin_1953-06_468
+T642,Extension bulletins,Home Greenhouse Gardening Structures,1961,https://archive.org/details/sim_cornell-extension-bulletin_1961_1043
+T642,Extension bulletins,Commercial Production of Vegetable and Flower Plants,1961,https://archive.org/details/sim_cornell-extension-bulletin_1961-02_1056
+T642,Extension bulletins,Home Greenhouse Gardening Structures,1961,https://archive.org/details/sim_cornell-extension-bulletin_1961-07_1043
 T642,FAO on the Internet Archive,Protected cultivation in the Mediterranean climate,1990,https://archive.org/details/bub_gb_zxJP5iknOToC
 T642,Project Gutenberg,Woodward's Graperies and Horticultural Buildings,,https://www.gutenberg.org/ebooks/25373
 T642,Project Gutenberg,"In-Door Gardening for Every Week in the Year Showing the Most Successful Treatment for all Plants Cultivated in the Greenhouse, Conservatory",,https://www.gutenberg.org/ebooks/31423
 T642,Project Gutenberg,"Theory and Practice, Applied to the Cultivation of the Cucumber in the Winter Season To Which Is Added a Chapter on Melons",,https://www.gutenberg.org/ebooks/32818
+T642,USDA Farmers' Bulletins,GREENHOUSE CONSTRUCTION AND HEATING,1923,https://archive.org/details/sim_farmers-bulletin_1923-05_1318
+T642,USDA Farmers' Bulletins,Greenhouse Tomatoes,1924,https://archive.org/details/sim_farmers-bulletin_1924-12_1431
+T642,USDA Farmers' Bulletins,The Production of Cucumbers in Greenhouses,1923,https://archive.org/details/sim_farmers-bulletin_1923-05_1320
 T644,Project Gutenberg,"The Mule: A Treatise on the Breeding, Training, and Uses to Which He May Be Put",,https://www.gutenberg.org/ebooks/10878
+T644,USDA Farmers' Bulletins,The Mule (title partly illegible in scan),1923,https://archive.org/details/sim_farmers-bulletin_1923-08_1341
 T645,FAO on the Internet Archive,Breeding strategies for sustainable management of animal genetic resources,2010,https://archive.org/details/isbn_9789251063910
 T646,Trades,A manual of animal vaccination : preceded by considerations on vaccination in general,1885,https://archive.org/details/b21931781
 T650,Appropriate technology,A GOLDEN THREAD- 2500 YEARS OF SOLAR ARCHITECTURE AND TECHNOLOGY,,https://archive.org/details/AGoldenThread-2500YearsOfSolarArchitectureAndTechnology
@@ -811,6 +1271,7 @@ T651,Project Gutenberg,Horse Training by Modern Methods,,https://www.gutenberg.o
 T651,Project Gutenberg,The Horse's Friend The Only Practical Method of Educating the Horse and Eradicating Vicious Habits; Followed by a Variety of Valuable Recipe,,https://www.gutenberg.org/ebooks/63098
 T651,Project Gutenberg,On horse-breaking,,https://www.gutenberg.org/ebooks/71409
 T651,Trades,"A guide to the methods of handling horses, and the treatment of their diseases",1892,https://archive.org/details/guidetomethodsof00holl
+T651,USDA Farmers' Bulletins,BREAKING AND TRAINING COLTS,1923,https://archive.org/details/sim_farmers-bulletin_1923-10_1368
 T654,Project Gutenberg,Minimum Gauge Railways,,https://www.gutenberg.org/ebooks/44341
 T654,Project Gutenberg,Locomotive Engine Running and Management,,https://www.gutenberg.org/ebooks/62609
 T674,Project Gutenberg,"A Short Discourse Concerning Pestilential Contagion, and the Methods to Be Used to Prevent It",,https://www.gutenberg.org/ebooks/54843

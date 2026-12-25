@@ -1,8 +1,15 @@
 # How do we build earth walls that survive rain and earthquakes?
 
 > Written by a small AI model from 13 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
+> and a second model checked each line against its quotes. A larger AI model then read it for missing dangers and added the reviewer's notes, but did not check every line.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
+
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- In earthquake country, height divided by thickness of 18 is far too slender for plain earth walls. Common guidance for such areas is about 8 or less, one storey, a light roof, small openings and reinforcement.
+- Freshly built or soaked earth walls can fall without warning. Prop them and keep people from the foot.
 
 ## Short answer
 - Test the soil with the ribbon test. A break at 5 to 15 cm suits adobe. Under 5 cm, add clay. Over 15 cm, add sand. [F38, F39, F40]

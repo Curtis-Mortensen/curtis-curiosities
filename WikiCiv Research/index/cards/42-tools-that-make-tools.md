@@ -1,8 +1,16 @@
 # In what order do we build a workshop, from hand tools to a lathe, using scrap?
 
 > Written by a small AI model from 10 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
+> and a second model checked each line against its quotes. A larger AI model then read it for missing dangers and added the reviewer's notes, but did not check every line.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
+
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- **Water and molten metal explode.** Every tool, mould, scrap piece and the ground itself must be bone dry. Sealed tubes and closed cans must never go in the melt. Wear a face shield, leather and boots, and pour over dry sand, never concrete.
+- Old files are brittle. A file ground into a chisel, or struck with a hammer, can shatter unless it has been softened and tempered.
+- Melt outdoors. Charcoal fires make carbon monoxide.
 
 ## Short answer
 - The sources give no build order. They separately cover: keeping hand tools sharp [F1]; burr files [F21] and tools from old files [F77]; surface plate scraping and testing [F27, F13]; furnace and charging [F97, F103]; lathe tailstock alignment [F34].

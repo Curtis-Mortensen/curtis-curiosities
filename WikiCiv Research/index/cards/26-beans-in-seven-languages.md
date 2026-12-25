@@ -1,8 +1,16 @@
 # How do we grow, dry and store beans, and how much do they give?
 
 > Written by a small AI model from 11 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
+> and a second model checked each line against its quotes. A larger AI model then read it for missing dangers and added the reviewer's notes, but did not check every line.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
+
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Raw or undercooked kidney beans are poisonous. Soak them, throw the water away, and boil hard for at least 10 minutes (30 is safer). A slow cooker alone is not hot enough.
+- Phostoxin gives off phosphine gas, which kills people. It is only for trained users, never in or beside a home. Benomyl has been withdrawn in many countries.
+- Never eat seed that has been treated with chemicals.
 
 ## Short answer
 - Sow for the rains: Rwanda short rains run Sept–Dec and long rains Mar–Jun [F3]. Rwandan trials sowed 18–23 Oct 2013 [F2].

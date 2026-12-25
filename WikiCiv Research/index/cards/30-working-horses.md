@@ -1,8 +1,15 @@
 # How do we feed, harness and work a horse without hurting it?
 
 > Written by a small AI model from 13 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
+> and a second model checked each line against its quotes. A larger AI model then read it for missing dangers and added the reviewer's notes, but did not check every line.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
+
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Many of these sources are about 100 years old. The rule against cold water for a hot horse is one example: modern practice is to offer water in small, frequent amounts and to cool an overheated horse with plenty of water on its skin.
+- Strapping up or throwing down a horse that refuses work can injure horse and handler. Look for pain or a badly fitting harness first.
 
 ## Short answer
 - Feed a working horse small quantities [F8]. Give fresh rations daily in a clean container [F11]. Bring a stallion to full feed gradually, starting from small portions [F63].

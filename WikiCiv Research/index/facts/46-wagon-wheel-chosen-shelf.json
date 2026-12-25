@@ -1,0 +1,494 @@
+{
+ "question": "How do we build and tyre a wooden wagon wheel?",
+ "parts": [
+  "Choosing and seasoning wood for hub, spokes and rim",
+  "Sizes: diameter, spoke count, dish",
+  "Cutting joints and assembling the wheel",
+  "Shrinking on the iron tyre",
+  "Checking, repairing and using the wheel"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Practical Blacksmithing, a volume with wheel and tire work (Richardson, 1889 to 1891)",
+   "link": "https://archive.org/download/practicalblacks03richgoog/practicalblacks03richgoog_djvu.txt",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "Public domain book digitised by Google. The text includes Google usage guidelines asking for non-commercial use, no automated querying, retention of the Google watermark, and compliance with local copyright law.",
+   "facts_kept": 1
+  },
+  {
+   "id": "S2",
+   "title": "Practical Blacksmithing (Richardson, 1888)",
+   "link": "https://archive.org/download/practicalblacksm00richrich/practicalblacksm00richrich_djvu.txt",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "not stated",
+   "facts_kept": 0
+  },
+  {
+   "id": "S3",
+   "title": "Practical Blacksmithing, another volume (Richardson, 1889 to 1891)",
+   "link": "https://archive.org/download/practicalblacks02richgoog/practicalblacks02richgoog_djvu.txt",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "Public domain (Google Books digital copy; Richardson, Practical Blacksmithing, 1889-1891). Google usage guidelines apply: non-commercial use, keep attribution watermark.",
+   "facts_kept": 13
+  },
+  {
+   "id": "S4",
+   "title": "Modern Blacksmithing, Rational Horse Shoeing and Wagon Making (Holmstrom, 1904)",
+   "link": "https://archive.org/download/modernblacksmith00holm/modernblacksmith00holm_djvu.txt",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "Copyright line in the text: \"COPYRIGHT, 1904 BY JOHN G. HOLMSTROM\". No open licence stated.",
+   "facts_kept": 15
+  },
+  {
+   "id": "S5",
+   "title": "The Coach-Makers' Illustrated Hand-Book (1875)",
+   "link": "https://archive.org/download/gri_33125000005005/gri_33125000005005_djvu.txt",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "not stated",
+   "facts_kept": 4
+  }
+ ],
+ "facts": [
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "When buying wheel stock for a wagon shop, order it in sets matched to the tire size, for example 5 sets for a 1-inch tire.",
+   "quote": "I would order wheel stock for 25 sets of wheels, as follows: 5 sets for 1-inch tire, 10 sets for if-inch tire, 5 sets for 1-inch tire, and 5 sets for H-inch tire",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Shop stock ordering example from a 1889-1891 blacksmithing book. The text is OCR-garbled: the second and fourth tire sizes are unreadable and the first and third both read 1-inch, so the exact sizes are unclear.",
+   "part": 2,
+   "id": "F1",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "For a hind wheel, allow about nine-sixteenths of an inch draw on the tire; for a front wheel, about seven-sixteenths of an inch.",
+   "quote": "For a\nhind wheel I give about nine-sixteenths of an inch \ndraw, for a front wheel about seven-sixteenths.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "depends on the condition of the wheel",
+   "part": 4,
+   "id": "F2",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "For new heavy wheels such as job or road wagon wheels, allow one-eighth of an inch draw when the tire is red-hot.",
+   "quote": "For new heavy wheels, such as\nthose used on job or road wagons, I allow an eighth \nof an inch for draw when the tire is red-hot.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "new heavy wheels, tire at red heat",
+   "part": 4,
+   "id": "F3",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Clip the spokes about one-sixteenth of an inch below the tread of the felloe before setting the tire.",
+   "quote": "then I clip the spokes one-sixteenth of an inch \nbelow the tread of the felloe.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "setting tire on wheels; rim wedged tight on spoke first",
+   "part": 5,
+   "id": "F4",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Saw the felloe joint open by one-eighth to one-quarter of an inch, then drive a wedge into the open joint to close the other joints tightly.",
+   "quote": "I saw the felloe joint\nopen from one-eighth to one-quarter of an inch, according to the size of the wheel. I then drive a wedge in\nthe open joint",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "depends on wheel size",
+   "part": 5,
+   "id": "F5",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "If a set of wheels is badly dished, screw them down on the back side and keep the screw in place until the tire is cold.",
+   "quote": "If a set of wheels is badly dished they can be screwed down to\nthe back side of the wheel. Keep the screw there un- \ntil the tire is cold",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "wheels badly dished",
+   "part": 5,
+   "id": "F6",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "For a light tire on a wheel with three-quarter inch tread felloe, the felloe should have a depth of one and three-sixteenths inches, and the steel tire should not exceed one-eighth of an inch thick.",
+   "quote": "If the felloe\nhas a three-quarter inch tread, it should have a depth\nof one and three-sixteenths inches. For such a felloe \nthe tire should not exceed one-eighth of an inch in thick- \nness of steel",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "three-quarter inch tread felloe",
+   "part": 2,
+   "id": "F7",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Light tires should measure the same as the wheel while hot from the weld; heavy tires should have from one-eighth inch to one-half inch solid draft for cart wheels.",
+   "quote": "Light tires should measure the same as the wheel \nwhile hot from the weld ; heavy tires should have \nfrom one-eighth inch solid draft for medium to one- \nhalf inch for cart wheels",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "solid draft after joints of the wheel are drawn together",
+   "part": 4,
+   "id": "F8",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "On old wheels, cut off spoke ends that rest on the tire a little below the outside of the rim.",
+   "quote": "these should \nbe cut off a little below the outside of the rim.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "old wheels where spoke ends rest on the tire",
+   "part": 5,
+   "id": "F9",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Set the spindle taper by moving the gauge bar up one-half of the taper; for a nine-inch spindle with three-sixteenths inch taper, move the bar up three thirty-seconds of an inch.",
+   "quote": "At nine inches, ascertained as above, \nmove the bar upward three thirty-seconds of an inch, \nor, in other words, just one-half of the taper.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "nine-inch spindle with three-sixteenths inch taper",
+   "part": 3,
+   "id": "F10",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Allow about one-eighth inch gather on buggy axles, and set them about three-eighths inch under the desired track width.",
+   "quote": "I do not give my buggy axles over \none-eighth inch gather. I set them about three-J \neighths inch under what I want them to track",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "buggy axles",
+   "part": 3,
+   "id": "F11",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Cut the hub so the box projects one-eighth of an inch beyond the hub, which makes the wagon rattle; avoid this to keep the wagon running quietly.",
+   "quote": "cutting away the hub \nso that the box will project one-eighth of an inch be- \nyond the hub",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "lumber wagon hub and box",
+   "part": 5,
+   "id": "F12",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Set axles so the faces of the spoke stand plumb, so the width under the hub and the track on the floor are equal; otherwise the wheel binds on the arm and runs hard.",
+   "quote": "Set your axles so that the faces of the spoke will \nstand plumb, that is, so that the width close under \nthe hub and the track on the floor will be the same",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "wagon axles and wheels",
+   "part": 3,
+   "id": "F13",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Before shrinking the tire, check that the tire iron is free of twists and kinks, and mark the rim at the starting point of the tire.",
+   "quote": "After seeing that the tire iron is clear of twists and\nkinks, I lay it on the floor of the shop, then take up\nmy wheel and set the face of it on the tire at one end\nof it. I next draw a pencil mark on the side of the\nrim exactly at the starting point",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "measuring tire length before tiring",
+   "part": 4,
+   "id": "F14",
+   "usefulness": 3
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "A four-foot-diameter tire expands about two and a quarter inches, or three-sixteenths of an inch per foot, when it is at red heat.",
+   "quote": "A tire four feet in diameter will expand two inches and a quarter, or three-sixteenths of an inch to the foot.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Iron tire heated to red heat; steel tire expands less",
+   "part": 4,
+   "id": "F15",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "Cut a heavy tire three inches longer than the wheel, and a thin tire two inches longer, before bending it.",
+   "quote": "If a heavy tire cut it three inches longer than the wheel, if a thin tire, two inches.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Cutting a new tire to length before bending and welding",
+   "part": 2,
+   "id": "F16",
+   "usefulness": 3
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "For a heavy wagon tire on a straight wheel, cut the tire one-fourth of an inch shorter than the wheel.",
+   "quote": "if it is a heavy wagon tire and a straight wheel cut the tire one-fourth of an inch shorter than the wheel.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Heavy wagon tire on a wheel that is straight",
+   "part": 2,
+   "id": "F17",
+   "usefulness": 3
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "For a buggy tire, cut the tire to exactly the size of the wheel.",
+   "quote": "If it is a buggy tire cut it the size of the wheel.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Buggy tire",
+   "part": 2,
+   "id": "F18",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "On a straight wheel, give the tire a half-inch draw when shrinking it on.",
+   "quote": "If the wheel is straight give it half an inch draw",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Wagon tire on a straight wheel; draw is how much the tire is shortened when shrunk on",
+   "part": 4,
+   "id": "F19",
+   "usefulness": 3
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "On a poor, dished wheel, give the tire no more than a one-fourth-inch draw.",
+   "quote": "But if the wheel is poor and dished, do not give it more than one-fourth-inch draw.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Wagon tire on a poor, dished wheel",
+   "part": 4,
+   "id": "F20",
+   "usefulness": 3
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "A buggy tire will take at most one-eighth of an inch draw, and most wheels will take only one-sixteenth of an inch.",
+   "quote": "In a buggy tire one-eighth of an inch draw is the most that it will stand, while most wheels will stand only one-sixteenth.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Buggy tires shrunk on wheels",
+   "part": 4,
+   "id": "F21",
+   "usefulness": 3
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "On a badly dished wheel, give the tire no draw at all; the tire should measure the same as the wheel, and the heat in the tire is enough.",
+   "quote": "If the wheel is badly dished don't give it any draw at all, the tire should then measure the same as the wheel, the heat in the tire is enough.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Badly dished wheel, buggy tire",
+   "part": 4,
+   "id": "F22",
+   "usefulness": 3
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "Heat a single lightly drawn tire in the forge, but heat several tires in an outside fire made for the purpose or in a tire heater.",
+   "quote": "One tire only with a little draw can be heated in the forge, but if there is more than one tire heat them outside in a fire made for this purpose, or in a tire heater.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Shrinking tires on wheels",
+   "part": 4,
+   "id": "F23",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "Do not build a wood-fired tire-heating furnace inside the shop, because heat and smoke blow back into your face when the furnace doors are opened.",
+   "quote": "Don't build a tire-heating furnace in the shop if wood is to be used for fuel, because the heat and smoke will turn in your face as soon as the doors of the furnace are opened.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Tire-heating furnace burning wood",
+   "part": 4,
+   "id": "F24",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "If the wheel is fellow-bound, cut the fellows so they let down onto the spokes.",
+   "quote": "If the wheel is fellow-bound cut the fellows to let them down on the spokes.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Wheel with fellow plates binding against the tire or spokes",
+   "part": 3,
+   "id": "F25",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "If the spokes are loose on the tenon, wedge them up tight.",
+   "quote": "If the spokes are loose on the tenon wedge them up tight.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Spokes seated in hub tenons",
+   "part": 5,
+   "id": "F26",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "To lengthen a short tire, draw it out with a wide fuller and smooth it down with the hammer, not with a sharp fuller that cuts into the tire.",
+   "quote": "Draw it out with a wide fuller and smooth it down with the hammer.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Tire that is too short",
+   "part": 5,
+   "id": "F27",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "A back-dished wheel needs more draw on its tire than a wheel that is right.",
+   "quote": "The tire for such a wheel should have more draw than for a wheel that is right.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Back-dished wheel",
+   "part": 5,
+   "id": "F28",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "For welding an iron or soft steel tire, use sand as the welding compound and use borax only if the first heat is lost.",
+   "quote": "No matter whether it is an iron or soft steel tire, sand is the best welding compound and nothing else should be used; but if you lose the first heat then borax might be used",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Welding a wagon or buggy tire",
+   "part": 4,
+   "id": "F29",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "A front wheel should be between 3 feet 4 inches and 3 feet 6 inches high.",
+   "quote": "To give a front wheel its proper height (between 3 feet 4 inches and 3 feet 6 inches), and have it turn a full circle, we sweep the body",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Front wheel of a carriage with a turning front carriage part; not a general rule for all wagon wheels.",
+   "part": 2,
+   "id": "F30",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "Fit the iron to the wood while it is hot but only just bearable to the hand, and keep a red-hot piece away from the wood.",
+   "quote": "A careful workman will avoid bringing a red-hot plate too close to the wood, and do the rest of the fitting in a state of heating, just bearable to the hand.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Rocker plates fitted to a wooden carriage body; the source gives no tyre-shrinking procedure, so apply this only as a general caution for hot iron on wood.",
+   "part": 4,
+   "id": "F31",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "To fix a loose screw in soft wood, dip a stick in thick glue, insert it in the hole, and drive the screw home as quickly as possible.",
+   "quote": "is to be first immersed in a thick glue, and then inserted in the hole prepared for the screw, which is then to be driven home as quickly as possible.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Screws in soft wood under strain; the stick should be about half the screw's diameter (the source line is broken at that point).",
+   "part": 5,
+   "id": "F32",
+   "usefulness": 0
+  },
+  {
+   "source": "S5",
+   "arm": "chosen shelf",
+   "claim": "Check the wheels for a true curve by placing a strong straight edge under them and measuring up to the axle at equal distances.",
+   "quote": "Place a strong straight edge under the wheels, and measure up to the axle, at equal distances, to get your curve true.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Bent axle beds and carriage springs; a check on the axle and wheel setup, not a wheel-rim test.",
+   "part": 5,
+   "id": "F33",
+   "usefulness": 3
+  }
+ ],
+ "quotes_not_found": 0,
+ "rejected_by_checker": [
+  {
+   "id": "S1/2",
+   "why": "Quote gives a range 'i^ to 2 inch' with garbled lower bound, not a single 2-inch thickness."
+  },
+  {
+   "id": "S3/1",
+   "why": "Omits the quoted warning to cool the tire so it will not burn the rim, and the 'light wheels' condition."
+  },
+  {
+   "id": "S3/2",
+   "why": "The 1 7/8 inch allowance applies only to a specific tire thickness, which the claim omits; the passage says to allow more or less otherwise."
+  },
+  {
+   "id": "S3/13",
+   "why": "Passage says a very small gather suffices for ordinary axles; the 1 to 3/4 inch range is for heavier work, so 'ordinary' misstates it."
+  },
+  {
+   "id": "S3/16",
+   "why": "Quote says the iron is one-half inch thick at the first hole and tapers to three-eighths, not three-eighths at the first hole."
+  },
+  {
+   "id": "S3/18",
+   "why": "The author says 'I make my tire very hot'; the 'some blacksmiths' are those who avoid burning the wood, so the attribution is reversed."
+  },
+  {
+   "id": "S4/1",
+   "why": "The thickness rule sits in the buggy-tire discussion, not wagon tires; the claim assigns it to wagon tires."
+  },
+  {
+   "id": "S5/1",
+   "why": "Fraction glyphs (1}, If, 4|) are garbled scan characters, so the hub and felloe sizes are doubtful."
+  },
+  {
+   "id": "S5/3",
+   "why": "Omits that straight or slightly curved bottoms use a different (2-inch) adjustment; 4 inches is not unconditional."
+  }
+ ]
+}

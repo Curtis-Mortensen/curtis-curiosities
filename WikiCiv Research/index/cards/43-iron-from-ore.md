@@ -1,8 +1,16 @@
 # Can a village make its own iron from ore, and is it worth it compared with scrap?
 
 > Written by a small AI model from 5 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
+> and a second model checked each line against its quotes. A larger AI model then read it for missing dangers and added the reviewer's notes, but did not check every line.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
+
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- **A charcoal furnace pours out carbon monoxide,** which has no smell and kills. Smelt outdoors or under an open-sided roof, and never lean over the throat unless the gas there is burning.
+- Do not throw hot slag into water. It can explode into steam and splinters. Let it cool on dry ground first.
+- Looking into a white-hot furnace harms the eyes. Use dark welding glass. Dry the furnace fully, or trapped water can burst the wall.
 
 ## Short answer
 - Yes, by the bloomery method: roast the ore, charge charcoal and ore, blow air, and collect a spongy bloom. [F45, F54]

@@ -95,6 +95,13 @@ def candidates():
         for r in csv.DictReader(f):
             if r["useful_0_to_2"] == "2" and r["full_text_address"] and r["library"] in ("Internet Archive", "WHO IRIS", "CGSpace", "ERIC", "Open Library", "OSTI", "NASA NTRS"):
                 books.append({"source": r["library"], "title": r["title"], "year": r["year"], "link": r["link"], "fulltext": r["full_text_address"], "licence": r["licence"], "topic": r["topic"], "branch": branch[r["topic"]]})
+    if (ATLAS / "series.csv").exists():  # books from series.py, those for thinly covered topics first; bulletins are too short to need mapping
+        with open(ATLAS / "cost-map.csv", newline="") as f:
+            mapped = {r["topic"]: int(r["handbooks_mapped"]) for r in csv.DictReader(f)}
+        with open(ATLAS / "series.csv", newline="") as f:
+            found = [r for r in csv.DictReader(f) if "ulletin" not in r["series"]]
+        for r in sorted(found, key=lambda r: mapped.get(r["topic"], 0)):
+            books.append({**r, "source": r["series"], "fulltext": text_address(r["link"]), "licence": "", "branch": branch[r["topic"]]})
     return list({b["fulltext"]: b for b in books}.values())
 
 if __name__ == "__main__":

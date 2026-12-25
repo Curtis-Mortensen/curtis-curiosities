@@ -2427,3 +2427,208 @@ time_utc,stage,job,counted_tokens,cache_reads,web_searches,list_price_usd,ok
 2026-12-24T22:14:38+00:00,extract facts,37-digging-a-well/9 r2,0,0,0,0,False
 2026-12-24T22:14:39+00:00,extract facts,37-digging-a-well/10 r2,0,0,0,0,False
 2026-12-24T22:15:05+00:00,check facts,37-digging-a-well/6 r2,0,0,0,0,False
+2026-12-25T01:02:33+00:00,extract facts,46-wagon-wheel-chosen-shelf/2 r2,15504,0,0,0.00339,True
+2026-12-25T01:02:38+00:00,extract facts,46-wagon-wheel-chosen-shelf/3 r2,16724,0,0,0.00417,True
+2026-12-25T01:02:39+00:00,extract facts,37-digging-a-well/1 r2,16409,0,0,0.00419,True
+2026-12-25T01:02:41+00:00,extract facts,46-wagon-wheel-chosen-shelf/1 r2,18913,14071,0,0.00472,True
+2026-12-25T01:02:43+00:00,extract facts,44-wool-and-cloth/9 r2,11562,0,0,0.00348,True
+2026-12-25T01:02:45+00:00,extract facts,37-digging-a-well/5 r2,17994,0,0,0.00491,True
+2026-12-25T01:02:48+00:00,check facts,46-wagon-wheel-chosen-shelf/1 r2,3865,550,0,0.00122,True
+2026-12-25T01:02:48+00:00,extract facts,37-digging-a-well/6 r2,17776,0,0,0.00511,True
+2026-12-25T01:02:51+00:00,extract facts,37-digging-a-well/8 r2,18933,0,0,0.00562,True
+2026-12-25T01:02:53+00:00,extract facts,47-growing-wheat-chosen-shelf/6 r2,20474,745,0,0.00606,True
+2026-12-25T01:02:54+00:00,check facts,46-wagon-wheel-chosen-shelf/3 r2,13348,0,0,0.00374,True
+2026-12-25T01:02:55+00:00,check facts,44-wool-and-cloth/9 r2,9095,550,0,0.00258,True
+2026-12-25T01:02:55+00:00,extract facts,37-digging-a-well/2 r2,18139,745,0,0.00574,True
+2026-12-25T01:02:56+00:00,extract facts,37-digging-a-well/4 r2,19993,0,0,0.00622,True
+2026-12-25T01:02:57+00:00,check facts,37-digging-a-well/5 r2,6302,550,0,0.00201,True
+2026-12-25T01:02:58+00:00,extract facts,47-growing-wheat-chosen-shelf/5 r2,21405,0,0,0.00667,True
+2026-12-25T01:02:59+00:00,check facts,37-digging-a-well/1 r2,13962,550,0,0.00418,True
+2026-12-25T01:03:00+00:00,extract facts,47-growing-wheat-chosen-shelf/4 r2,22111,0,0,0.00688,True
+2026-12-25T01:03:02+00:00,check facts,37-digging-a-well/8 r2,10752,550,0,0.00289,True
+2026-12-25T01:03:02+00:00,extract facts,47-growing-wheat-chosen-shelf/2 r2,24995,0,0,0.00767,True
+2026-12-25T01:03:03+00:00,probe: rate,46-wagon-wheel-chosen-shelf 0,5378,0,0,0.00168,True
+2026-12-25T01:03:04+00:00,extract facts,37-digging-a-well/11 r2,12351,745,0,0.00255,True
+2026-12-25T01:03:05+00:00,check facts,37-digging-a-well/6 r2,9191,550,0,0.00297,True
+2026-12-25T01:03:06+00:00,probe: rate,44-wool-and-cloth 0,6334,566,0,0.00208,True
+2026-12-25T01:03:08+00:00,check facts,37-digging-a-well/4 r2,8472,550,0,0.00247,True
+2026-12-25T01:03:10+00:00,write cards,29-group-size,19179,0,0,0.00672,True
+2026-12-25T01:03:11+00:00,check facts,47-growing-wheat-chosen-shelf/5 r2,10832,550,0,0.00306,True
+2026-12-25T01:03:12+00:00,check facts,37-digging-a-well/2 r2,12261,550,0,0.00359,True
+2026-12-25T01:03:14+00:00,check facts,47-growing-wheat-chosen-shelf/2 r2,7274,550,0,0.00219,True
+2026-12-25T01:03:14+00:00,check facts,47-growing-wheat-chosen-shelf/6 r2,11706,550,0,0.00373,True
+2026-12-25T01:03:15+00:00,probe: rate,44-wool-and-cloth 60,5071,566,0,0.00161,True
+2026-12-25T01:03:19+00:00,extract facts,37-digging-a-well/10 r2,15494,745,0,0.00472,True
+2026-12-25T01:03:19+00:00,check facts,47-growing-wheat-chosen-shelf/4 r2,11660,550,0,0.00356,True
+2026-12-25T01:03:19+00:00,write cards,38-land-and-labour-to-feed-us,23214,0,0,0.00825,True
+2026-12-25T01:03:19+00:00,extract facts,37-digging-a-well/9 r2,13735,745,0,0.0045,True
+2026-12-25T01:03:25+00:00,check facts,37-digging-a-well/10 r2,9091,550,0,0.00223,True
+2026-12-25T01:03:26+00:00,write cards,39-motors-into-generators,23662,0,0,0.009,True
+2026-12-25T01:03:27+00:00,check facts,37-digging-a-well/9 r2,8732,550,0,0.00222,True
+2026-12-25T01:03:28+00:00,write cards,40-roads-carts-and-fuel,22608,0,0,0.00878,True
+2026-12-25T01:03:33+00:00,probe: rate,47-growing-wheat-chosen-shelf 0,7019,566,0,0.00241,True
+2026-12-25T01:03:38+00:00,probe: rate,37-digging-a-well 0,6357,566,0,0.00209,True
+2026-12-25T01:03:39+00:00,probe: rate,47-growing-wheat-chosen-shelf 60,3329,566,0,0.00104,True
+2026-12-25T01:03:40+00:00,write cards,41-keeping-records-a-hundred-years,28475,0,0,0.01114,True
+2026-12-25T01:03:47+00:00,probe: rate,37-digging-a-well 60,5198,566,0,0.0017,True
+2026-12-25T01:03:52+00:00,audit cards,38-land-and-labour-to-feed-us,21973,608,0,0.00701,True
+2026-12-25T01:03:56+00:00,audit cards,29-group-size,22701,0,0,0.00827,True
+2026-12-25T01:03:57+00:00,audit cards,39-motors-into-generators,20070,608,0,0.0064,True
+2026-12-25T01:04:02+00:00,audit cards,40-roads-carts-and-fuel,23748,608,0,0.00758,True
+2026-12-25T01:04:11+00:00,audit cards,41-keeping-records-a-hundred-years,23161,608,0,0.00724,True
+2026-12-25T01:04:28+00:00,series titles,bulletins,27849,0,0,0.00723,True
+2026-12-25T01:04:28+00:00,series titles,bulletins,29900,0,0,0.00779,True
+2026-12-25T01:04:31+00:00,series titles,bulletins,28369,0,0,0.00764,True
+2026-12-25T01:04:33+00:00,series titles,bulletins,28785,0,0,0.00777,True
+2026-12-25T01:04:33+00:00,series titles,bulletins,27706,0,0,0.00747,True
+2026-12-25T01:04:35+00:00,series titles,bulletins,29681,0,0,0.00814,True
+2026-12-25T01:04:36+00:00,series titles,bulletins,29982,0,0,0.00826,True
+2026-12-25T01:04:39+00:00,series titles,bulletins,31105,0,0,0.00888,True
+2026-12-25T01:04:43+00:00,series titles,bulletins,31548,0,0,0.00911,True
+2026-12-25T01:04:43+00:00,series titles,bulletins,31887,0,0,0.00922,True
+2026-12-25T01:04:45+00:00,series titles,bulletins,32338,0,0,0.00949,True
+2026-12-25T01:04:46+00:00,series titles,bulletins,25348,609,0,0.00632,True
+2026-12-25T01:04:50+00:00,series titles,bulletins,33691,0,0,0.01016,True
+2026-12-25T01:04:52+00:00,series titles,bulletins,27215,609,0,0.00716,True
+2026-12-25T01:04:54+00:00,series titles,bulletins,27982,609,0,0.00731,True
+2026-12-25T01:04:58+00:00,series titles,bulletins,28310,609,0,0.00755,True
+2026-12-25T01:04:59+00:00,series titles,bulletins,28623,609,0,0.00779,True
+2026-12-25T01:05:06+00:00,series titles,bulletins,30398,609,0,0.00831,True
+2026-12-25T01:05:07+00:00,series titles,bulletins,31544,609,0,0.00869,True
+2026-12-25T01:05:11+00:00,series titles,bulletins,32110,609,0,0.00862,True
+2026-12-25T01:05:13+00:00,series titles,bulletins,32642,609,0,0.00905,True
+2026-12-25T01:05:31+00:00,pages: choose,T100,33758,0,0,0.14326,True
+2026-12-25T01:05:33+00:00,pages: choose,T287,41980,646,0,0.17631,True
+2026-12-25T01:05:39+00:00,pages: review,T100,6420,0,0,0.03132,True
+2026-12-25T01:05:40+00:00,pages: choose,T651,43808,646,0,0.18491,True
+2026-12-25T01:05:40+00:00,pages: choose,T505,39065,646,0,0.16989,True
+2026-12-25T01:05:43+00:00,pages: review,T287,5992,559,0,0.03106,True
+2026-12-25T01:05:46+00:00,pages: choose,T212,31494,646,0,0.13959,True
+2026-12-25T01:05:50+00:00,pages: review,T651,6399,559,0,0.03252,True
+2026-12-25T01:05:51+00:00,pages: choose,T180,52396,646,0,0.22376,True
+2026-12-25T01:05:53+00:00,pages: review,T505,7022,559,0,0.03778,True
+2026-12-25T01:05:57+00:00,pages: review,T180,6048,559,0,0.02766,True
+2026-12-25T01:05:57+00:00,pages: review,T212,5931,559,0,0.03216,True
+2026-12-25T01:05:58+00:00,pages: choose,T108,47233,646,0,0.20015,True
+2026-12-25T01:06:06+00:00,pages: choose,T478,28490,646,0,0.12387,True
+2026-12-25T01:06:07+00:00,pages: choose,T597,37621,646,0,0.15855,True
+2026-12-25T01:06:09+00:00,pages: review,T108,6096,559,0,0.03211,True
+2026-12-25T01:06:11+00:00,pages: choose,T299,49088,646,0,0.2024,True
+2026-12-25T01:06:12+00:00,pages: choose,T248,51255,646,0,0.21313,True
+2026-12-25T01:06:14+00:00,pages: review,T478,5259,559,0,0.02646,True
+2026-12-25T01:06:15+00:00,pages: review,T299,4097,559,0,0.01923,True
+2026-12-25T01:06:16+00:00,pages: review,T597,5644,559,0,0.02875,True
+2026-12-25T01:06:16+00:00,pages: choose,T110,52417,646,0,0.2177,True
+2026-12-25T01:06:21+00:00,pages: review,T248,5963,559,0,0.03031,True
+2026-12-25T01:06:24+00:00,pages: review,T110,5093,559,0,0.0263,True
+2026-12-25T01:06:33+00:00,pages: choose,T300,51494,646,0,0.21664,True
+2026-12-25T01:06:34+00:00,pages: choose,T027,34186,646,0,0.1493,True
+2026-12-25T01:06:37+00:00,pages: choose,T135,44672,646,0,0.19223,True
+2026-12-25T01:06:40+00:00,pages: choose,T511,46074,646,0,0.19628,True
+2026-12-25T01:06:41+00:00,pages: review,T300,6787,559,0,0.03276,True
+2026-12-25T01:06:46+00:00,pages: review,T135,5124,559,0,0.02666,True
+2026-12-25T01:06:46+00:00,pages: review,T027,6992,559,0,0.03754,True
+2026-12-25T01:06:47+00:00,pages: choose,T107,55407,646,0,0.23048,True
+2026-12-25T01:06:48+00:00,pages: choose,T164,54178,646,0,0.22922,True
+2026-12-25T01:06:48+00:00,pages: review,T511,5150,559,0,0.02736,True
+2026-12-25T01:06:49+00:00,pages: choose,T102,49529,646,0,0.214,True
+2026-12-25T01:06:49+00:00,write cards,46-wagon-wheel-chosen-shelf,17413,0,0,0.00733,True
+2026-12-25T01:06:53+00:00,pages: review,T107,5053,559,0,0.02369,True
+2026-12-25T01:06:59+00:00,pages: review,T164,6381,559,0,0.0335,True
+2026-12-25T01:06:59+00:00,pages: review,T102,6597,559,0,0.03403,True
+2026-12-25T01:07:06+00:00,pages: choose,T510,52015,646,0,0.21775,True
+2026-12-25T01:07:09+00:00,pages: choose,T221,46925,646,0,0.19752,True
+2026-12-25T01:07:10+00:00,write cards,37-digging-a-well,37865,0,0,0.01605,True
+2026-12-25T01:07:12+00:00,probe: pick,45-canning-again papers,6522,0,0,0.00145,True
+2026-12-25T01:07:12+00:00,pages: review,T510,5275,559,0,0.02605,True
+2026-12-25T01:07:12+00:00,write cards,47-growing-wheat-chosen-shelf,26538,0,0,0.01087,True
+2026-12-25T01:07:18+00:00,pages: choose,T559,46136,646,0,0.19279,True
+2026-12-25T01:07:18+00:00,pages: review,T221,7048,559,0,0.03484,True
+2026-12-25T01:07:18+00:00,pages: choose,T054,34801,646,0,0.147,True
+2026-12-25T01:07:19+00:00,audit cards,46-wagon-wheel-chosen-shelf,16936,608,0,0.00576,True
+2026-12-25T01:07:24+00:00,write cards,44-wool-and-cloth,30388,0,0,0.0122,True
+2026-12-25T01:07:24+00:00,pages: choose,T191,16746,646,0,0.07413,True
+2026-12-25T01:07:30+00:00,pages: choose,T178,34194,646,0,0.14872,True
+2026-12-25T01:07:34+00:00,pages: review,T559,6609,559,0,0.03866,True
+2026-12-25T01:07:42+00:00,audit cards,37-digging-a-well,21920,608,0,0.00693,True
+2026-12-25T01:07:48+00:00,handbook contents,Transport T083,13336,873,0,0.00364,True
+2026-12-25T01:07:49+00:00,handbook contents,Buildings T047,19051,0,0,0.0056,True
+2026-12-25T01:07:50+00:00,audit cards,47-growing-wheat-chosen-shelf,23554,608,0,0.00759,True
+2026-12-25T01:07:54+00:00,handbook contents,Buildings T032,16896,873,0,0.00489,True
+2026-12-25T01:07:55+00:00,handbook contents,Buildings T017,11849,873,0,0.00333,True
+2026-12-25T01:07:56+00:00,handbook contents,Transport T084,16489,873,0,0.00455,True
+2026-12-25T01:07:58+00:00,handbook contents,Buildings T049,18591,873,0,0.00532,True
+2026-12-25T01:07:59+00:00,handbook contents,Buildings T574,20529,873,0,0.00597,True
+2026-12-25T01:08:05+00:00,audit cards,44-wool-and-cloth,26970,608,0,0.00869,True
+2026-12-25T01:08:05+00:00,handbook contents,Livestock T093,16466,873,0,0.00446,True
+2026-12-25T01:08:08+00:00,extract facts,45-canning-again/6 r2,20370,745,0,0.00589,True
+2026-12-25T01:08:08+00:00,handbook contents,Buildings T005,15972,873,0,0.00419,True
+2026-12-25T01:08:10+00:00,handbook contents,Buildings T003,16299,873,0,0.00471,True
+2026-12-25T01:08:12+00:00,handbook contents,Transport T058,17229,873,0,0.00459,True
+2026-12-25T01:08:12+00:00,handbook contents,Transport T063,15224,873,0,0.00393,True
+2026-12-25T01:08:14+00:00,handbook contents,Transport T584,16459,873,0,0.00447,True
+2026-12-25T01:08:15+00:00,handbook contents,Buildings T650,16219,873,0,0.00509,True
+2026-12-25T01:08:18+00:00,extract facts,45-canning-again/1 r2,22755,745,0,0.00723,True
+2026-12-25T01:08:19+00:00,extract facts,45-canning-again/3 r2,23706,745,0,0.00757,True
+2026-12-25T01:08:19+00:00,handbook contents,Buildings T035,18708,873,0,0.0054,True
+2026-12-25T01:08:20+00:00,handbook contents,Buildings T008,17058,873,0,0.00482,True
+2026-12-25T01:08:20+00:00,handbook contents,Buildings T022,16987,873,0,0.00503,True
+2026-12-25T01:08:21+00:00,handbook contents,Livestock T100,17415,873,0,0.00462,True
+2026-12-25T01:08:22+00:00,extract facts,45-canning-again/4 r2,23747,745,0,0.00771,True
+2026-12-25T01:08:22+00:00,extract facts,45-canning-again/2 r2,26100,745,0,0.00825,True
+2026-12-25T01:08:28+00:00,extract facts,45-canning-again/5 r2,24939,745,0,0.00834,True
+2026-12-25T01:08:30+00:00,check facts,45-canning-again/6 r2,14842,550,0,0.00454,True
+2026-12-25T01:08:31+00:00,check facts,45-canning-again/1 r2,11136,550,0,0.00312,True
+2026-12-25T01:08:32+00:00,handbook contents,Agricultu T221,12817,873,0,0.00321,True
+2026-12-25T01:08:36+00:00,check facts,45-canning-again/3 r2,14295,550,0,0.00412,True
+2026-12-25T01:08:36+00:00,handbook contents,Agricultu T171,12908,873,0,0.00355,True
+2026-12-25T01:08:38+00:00,handbook contents,Livestock T587,15483,873,0,0.00423,True
+2026-12-25T01:08:38+00:00,handbook contents,Agricultu T191,18073,873,0,0.00481,True
+2026-12-25T01:08:41+00:00,handbook contents,Livestock T128,10673,873,0,0.00278,True
+2026-12-25T01:08:41+00:00,check facts,45-canning-again/5 r2,8780,550,0,0.00258,True
+2026-12-25T01:08:41+00:00,handbook contents,Buildings T053,16755,873,0,0.00537,True
+2026-12-25T01:08:44+00:00,handbook contents,Livestock T116,13648,873,0,0.00382,True
+2026-12-25T01:08:45+00:00,check facts,45-canning-again/4 r2,14679,550,0,0.00453,True
+2026-12-25T01:08:46+00:00,check facts,45-canning-again/2 r2,14881,550,0,0.0046,True
+2026-12-25T01:08:46+00:00,handbook contents,Agricultu T637,16198,873,0,0.00437,True
+2026-12-25T01:08:50+00:00,handbook contents,Livestock T134,14376,873,0,0.0041,True
+2026-12-25T01:08:52+00:00,handbook contents,Agricultu T221,17211,873,0,0.0046,True
+2026-12-25T01:08:53+00:00,handbook contents,Agricultu T190,18526,873,0,0.00553,True
+2026-12-25T01:08:53+00:00,handbook contents,Livestock T100,11887,873,0,0.0033,True
+2026-12-25T01:08:54+00:00,handbook contents,Livestock T100,16126,873,0,0.00439,True
+2026-12-25T01:08:56+00:00,handbook contents,Livestock T100,18281,873,0,0.00543,True
+2026-12-25T01:08:57+00:00,extract facts,45-canning-again/10 r2,6853,745,0,0.00246,True
+2026-12-25T01:09:01+00:00,check facts,45-canning-again/10 r2,4393,550,0,0.00106,True
+2026-12-25T01:09:01+00:00,extract facts,45-canning-again/7 r2,23409,745,0,0.0073,True
+2026-12-25T01:09:02+00:00,handbook contents,Livestock T111,9971,873,0,0.00297,True
+2026-12-25T01:09:02+00:00,extract facts,45-canning-again/8 r2,22135,745,0,0.00698,True
+2026-12-25T01:09:03+00:00,extract facts,45-canning-again/9 r2,18998,745,0,0.00591,True
+2026-12-25T01:09:04+00:00,handbook contents,Agricultu T209,9042,873,0,0.00238,True
+2026-12-25T01:09:06+00:00,extract facts,45-canning-again/11 r2,16542,745,0,0.00494,True
+2026-12-25T01:09:06+00:00,handbook contents,Agricultu T161,12982,873,0,0.00346,True
+2026-12-25T01:09:06+00:00,handbook contents,Agricultu T212,16916,873,0,0.00464,True
+2026-12-25T01:09:08+00:00,handbook contents,Agricultu T218,12254,873,0,0.00335,True
+2026-12-25T01:09:10+00:00,extract facts,45-canning-again/12 r2,14620,745,0,0.00484,True
+2026-12-25T01:09:10+00:00,handbook contents,Livestock T100,17775,873,0,0.005,True
+2026-12-25T01:09:11+00:00,check facts,45-canning-again/8 r2,9694,550,0,0.00253,True
+2026-12-25T01:09:11+00:00,handbook contents,Agricultu T210,15582,873,0,0.0044,True
+2026-12-25T01:09:12+00:00,handbook contents,Livestock T100,12631,873,0,0.00346,True
+2026-12-25T01:09:15+00:00,check facts,45-canning-again/11 r2,6649,550,0,0.00184,True
+2026-12-25T01:09:15+00:00,handbook contents,Agricultu T213,15136,873,0,0.00388,True
+2026-12-25T01:09:16+00:00,handbook contents,Agricultu T642,20605,873,0,0.0058,True
+2026-12-25T01:09:17+00:00,check facts,45-canning-again/7 r2,11899,550,0,0.00345,True
+2026-12-25T01:09:19+00:00,check facts,45-canning-again/9 r2,12078,550,0,0.00359,True
+2026-12-25T01:09:23+00:00,handbook contents,Agricultu T166,16097,873,0,0.00447,True
+2026-12-25T01:09:25+00:00,check facts,45-canning-again/12 r2,9747,550,0,0.00307,True
+2026-12-25T01:09:25+00:00,extract facts,45-canning-again/13 r2,17845,745,0,0.00555,True
+2026-12-25T01:09:26+00:00,handbook contents,Agricultu T212,18823,873,0,0.00533,True
+2026-12-25T01:09:26+00:00,handbook contents,Tools and T251,17858,873,0,0.00519,True
+2026-12-25T01:09:29+00:00,handbook contents,Tools and T306,19120,873,0,0.00522,True
+2026-12-25T01:09:30+00:00,handbook contents,Agricultu T223,16916,873,0,0.00419,True
+2026-12-25T01:09:31+00:00,extract facts,45-canning-again/15 r2,7676,745,0,0.00279,True
+2026-12-25T01:09:35+00:00,check facts,45-canning-again/15 r2,2919,550,0,0.00084,True
+2026-12-25T01:09:37+00:00,extract facts,45-canning-again/14 r2,16434,745,0,0.00526,True
+2026-12-25T01:09:37+00:00,handbook contents,Tools and T339,16140,873,0,0.00428,True
+2026-12-25T01:09:38+00:00,handbook contents,Tools and T300,15672,873,0,0.00388,True
+2026-12-25T01:09:40+00:00,handbook contents,Agricultu T597,24765,873,0,0.00815,True
+2026-12-25T01:09:41+00:00,check facts,45-canning-again/13 r2,11143,550,0,0.00337,True

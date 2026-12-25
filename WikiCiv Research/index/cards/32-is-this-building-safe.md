@@ -1,8 +1,16 @@
 # Is this old or damaged building safe to live in, and should we repair it or build new?
 
 > Written by a small AI model from 9 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
+> and a second model checked each line against its quotes. A larger AI model then read it for missing dangers and added the reviewer's notes, but did not check every line.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
+
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Smell gas? Leave, touch no switches, and shut the gas off from outside if you can. Aftershocks can bring down a building that looked safe an hour ago.
+- Disturbing old insulation, ceiling texture or cement sheet can release asbestos. Keep it wet and unbroken, and leave it alone if possible.
+- These checks tell you when to stay out. Passing them does not prove a building is safe.
 
 ## Short answer
 

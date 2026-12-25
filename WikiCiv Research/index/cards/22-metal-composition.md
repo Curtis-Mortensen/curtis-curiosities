@@ -1,8 +1,17 @@
 # What is a piece of salvaged metal made of, and what is it good for?
 
 > Written by a small AI model from 10 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
+> and a second model checked each line against its quotes. A larger AI model then read it for missing dangers and added the reviewer's notes, but did not check every line.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
+
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Never heat, weld or melt galvanized (zinc-coated) or cadmium-plated metal in a closed place. The white zinc smoke causes fever, and cadmium fumes can kill.
+- Sealed parts such as shock absorbers, gas struts and closed tubes can burst when heated or cut.
+- Lead dust and lead smoke poison slowly. Keep that work away from food and children, and wash afterwards.
+- Do not grind aluminium or magnesium on the wheel you use for steel: the dust can clog the wheel or catch fire. Always wear eye protection at a grinder.
 
 ## Short answer
 - Carbon content classes steel: about 0.15% or less is ingot iron, 0.15 to 0.35% is machinery steel, 0.35 to 0.60% is crucible machinery steel, and 0.60% or more is tool steel [F85, F86, F92].

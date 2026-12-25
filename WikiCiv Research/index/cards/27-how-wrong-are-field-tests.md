@@ -1,8 +1,14 @@
 # How often are cheap field tests wrong, for seed dryness, soil, and drinking water?
 
 > Written by a small AI model from 11 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
+> and a second model checked each line against its quotes. A larger AI model then read it for missing dangers and added the reviewer's notes, but did not check every line.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
+
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- No simple water test proves that water is safe. If in doubt, treat it, whatever the test says. No test here detects chemicals such as arsenic.
 
 ## Short answer
 

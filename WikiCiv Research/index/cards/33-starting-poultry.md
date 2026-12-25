@@ -1,8 +1,15 @@
 # How do we start a small flock of chickens and keep it alive without bought feed or medicine?
 
 > Written by a small AI model from 11 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
+> and a second model checked each line against its quotes. A larger AI model then read it for missing dangers and added the reviewer's notes, but did not check every line.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
+
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Birds can pass bird flu and Salmonella to people. Wash hands after handling them, never eat birds that were sick or found dead, and keep children away from sick flocks.
+- Carbolic acid burns skin and is poisonous. Soap, sunlight, drying and lime or bleach are safer ways to clean a coop.
 
 ## Short answer
 - Start with local indigenous chickens, which 99% of surveyed households in rural Boussouma commune, Burkina Faso kept [F111].

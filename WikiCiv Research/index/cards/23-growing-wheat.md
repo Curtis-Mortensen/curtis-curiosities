@@ -1,8 +1,16 @@
 # How do we grow wheat, barley, rye and oats by hand, and how much will we get?
 
 > Written by a small AI model from 9 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
+> and a second model checked each line against its quotes. A larger AI model then read it for missing dangers and added the reviewer's notes, but did not check every line.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
+
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Formaldehyde is a strong poison and irritant. Work outdoors, protect eyes and skin, and never eat or feed treated seed.
+- Ergot (hard purple-black grains, most often in rye) is poisonous to people and animals. Do not eat or mill grain that contains it.
+- This card had poor sources. Card 47 answers the same question better.
 
 ## Short answer
 - Fall oats: sow 2 to 3 bushels per acre, at least 3 inches deep, between 15 September and 15 November, depending on locality [F42, F45, F43].

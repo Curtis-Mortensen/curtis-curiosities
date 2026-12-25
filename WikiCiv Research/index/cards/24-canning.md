@@ -1,8 +1,16 @@
 # How do we can and bottle food at home without poisoning anyone?
 
 > Written by a small AI model from 12 sources. Every quote was found word for word in its source,
-> and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
+> and a second model checked each line against its quotes. A larger AI model then read it for missing dangers and added the reviewer's notes, but did not check every line.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
+
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- The sources disagree about altitude. When two rules differ, use the longer time or the higher pressure.
+- Discard any jar that bulges, leaks, spurts or smells wrong. Boiling is an extra safeguard for jars that look right. It does not rescue spoiled food.
+- Some old bulletins gave boiling-water times for beans, corn and meat. Those times can leave botulism spores alive.
 
 ## Short answer
 - **Acid foods** (pH 4.6 or lower, such as fruit, jams, jellies, pickles, sauerkraut): process in a boiling-water canner at 212°F (100°C). [F1, F19, F30]
