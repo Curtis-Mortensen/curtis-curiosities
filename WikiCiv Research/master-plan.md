@@ -25,3 +25,5 @@ Only add to this file. Never rewrite what is already here.
 - Free first: UN harvest figures and crop temperature and rain limits, joined by script into tables by country.
 - About 50 crop cards by climate (12M), Chinese sources with a 0.5M trial first (up to 5M), danger check on cards 01 to 47 (2M), thin topics such as trades, livestock and organising people (8M), reserve (3M).
 - Farm cards get the strict check too where a mistake can kill: poisons, treated seed, mould, poisonous crops, gas, large animals.
+- Changed by Curtis during the run: expand the index first, above all with regional colleges, grey papers and foreign languages. The crop cards by climate were therefore not written.
+- Outcome: 30.9M tokens used, 0.9M over the approved 30M. Hunts 11M, titles 17.3M, danger check 2.2M, choosing subjects 0.5M. Result in `atlas/world/` and `atlas/crops/`.

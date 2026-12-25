@@ -145,3 +145,34 @@ Curtis approved up to 1.5M more Haiku tokens. About 1.47M were used. All 25 card
 
 **Not done**
 - The danger check has not been run on cards 01 to 47.
+
+## 2026-12-25: world farming run and world map (complete)
+
+Curtis approved 30M Haiku tokens and no Sonnet, then asked for the index to come first: regional colleges, grey papers and foreign languages, mapped in broad terms.
+
+**Decisions**
+- Used OpenAlex's own subjects, because it sorts works in every language the same way. No search had to be translated.
+- Free counting first, paid reading second. Reading all 111,000 titles would have cost about 20M, so the best subjects came first.
+- One web search per country in its local languages (133 searches). Weak places, such as China, were searched again with narrower questions.
+- Crop facts that exist as public tables were joined by script, not written by AI.
+- Assumption: farm topics need the strict check only where a mistake can kill.
+
+**Result**
+- `atlas/world/`: 36,412 useful titles in 40 languages, 26,684 colleges, 1,445 archives, 971 local sites, and a page per region.
+- `atlas/crops/`: four public tables, plus crop titles by climate.
+- Danger check on cards 01 to 47: 482 lines changed, mostly by putting back limits and conditions.
+
+**Bugs and problems met**
+- **Over budget by 0.9M tokens (3%).** Two readers with 20 helpers each were running when the budget ran out, and the margin was set for fewer. `ROOM_TO_FINISH` is now 1,000,000.
+- The danger check removed the household bleach dose from card 08 because a condition was missing. It is back, with the condition, and so are lines on cards 14, 16, 17 and 44. The check is now told to add a missing condition, not remove the line. Other removed lines were read, and were right or not important to safety.
+- 11 older cards crashed the check, because some of their pages were never saved. Those facts are now judged by quote only.
+- Haiku lost count in two batches, so notes landed on the wrong works. Found by reading a sample. `world_slips.py` now looks for it.
+- Batches of 180 titles made Haiku skip the middle. 120 works.
+- Haiku's safety filter refused 19 batches of titles. They were left out, and no attempt was made to get around it.
+- The first list of local sites read PDFs as gibberish and could not open addresses with Arabic or Chinese letters. Both fixed.
+- OpenAlex asks scripts to use at most 10 subjects per question. We broke that for a minute, got refused, and now keep to it.
+- Running many browsers and helpers at once filled the memory once. Nothing was lost.
+
+**Not done**
+- The 50 crop cards by climate, and the thin topics such as trades and organising people.
+- About 31,000 collected titles were not read. None of the foreign works has been read in full.

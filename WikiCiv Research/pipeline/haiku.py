@@ -17,7 +17,9 @@ from paths import INDEX
 
 BUDGET = 76_243_434
 PAGES_BUDGET = 5_000_000  # a separate purse for Sonnet, a stronger model, which chooses extracts for pages
-ROOM_TO_FINISH = 150_000  # helpers already running still finish, so we stop starting new ones early
+# Helpers already running still finish, so we stop starting new ones early. This was 150,000 until 40 helpers
+# at once ran the world farming run 0.9 million over its budget.
+ROOM_TO_FINISH = 1_000_000
 LEDGER = INDEX / "token-ledger.csv"
 lock = threading.Lock()  # stops two helpers from writing to the ledger at the same moment
 

@@ -86,3 +86,24 @@ python3 nz_model_test.py
 - `haiku.py` stops new calls at 39.8M Haiku tokens in all, and at 5M for the Sonnet pages. Raise `BUDGET` or `PAGES_BUDGET` there to go on.
 - The model test needs one extra package: `pip install "setuptools<70" wheel`, then `pip install --no-build-isolation pcse`.
 - In a cloud session, the environment must allow the web addresses used in `harvesters/`, `find_pages.py` and `nz_trials.py`.
+
+## Round 5: the world map
+
+```
+world_topics.py -> world_counts.py -> world_titles.py -> world_slips.py -> world_open.py -> world_map.py
+(Haiku)            (script)           (script + Haiku)   (free check)      (script)         (free)
+                                      world_hunts.py searches the local web on the side (Haiku)
+```
+
+| File | What it does | Uses tokens? |
+|---|---|---|
+| `world_topics.py` | Picks the practical subjects out of OpenAlex's 4,516 | yes |
+| `world_counts.py` | Counts free works by language, country, college and archive | no |
+| `world_titles.py` | Collects titles in 40 languages, and Haiku judges and translates them. Add `tables` to only rewrite the tables | yes |
+| `world_slips.py` | Finds batches where Haiku lost count, so notes landed on the wrong work | no |
+| `world_hunts.py` | One web search per country, in its own languages, for farm-advice sites and archives | yes |
+| `world_open.py` | Tries 40 downloads per language | no |
+| `world_map.py` | Writes the readable pages in `atlas/world/` | no |
+| `crop_tables.py` | Joins free tables on harvests, plant limits and planting dates | no |
+
+`danger_check.py` has now been run on all the older cards too.
