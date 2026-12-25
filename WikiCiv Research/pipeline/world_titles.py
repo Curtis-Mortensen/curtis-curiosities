@@ -18,9 +18,10 @@ BATCH = 120  # at 180 Haiku started to skip the middle of the list
 # Reading every title would cost about 20 million tokens. So the best subjects (score 2) came first,
 # in every branch. The "useful in part" subjects (score 1) came next, in the branches with few papers.
 # These branches are full of clinic and laboratory papers, so their score 1 titles are read last, in
-# batches of their own called "<branch> more". A branch in UNREAD was collected but not read.
+# batches of their own called "<branch> more". A branch in UNREAD was collected but not read:
+# health and organization waited there until the crop card run had tokens to spare.
 READ_LAST = ["Health", "Agriculture", "Organization"]
-UNREAD = ["Health", "Organization"]
+UNREAD = []
 FIELDS = "id,title,abstract_inverted_index,publication_year,language,type,best_oa_location,authorships"
 # Countries where much farm and health teaching is written in English but rarely found.
 SOUTH = "NG|IN|KE|ET|GH|TZ|UG|ZW|ZM|MW|BD|PK|NP|LK|PH|SD|RW|CM|BW|NA|LS|SZ|MZ|SL|LR|GM|PG|FJ|MM|KH|JM|TT|BT|EG|IQ|YE|AF"
