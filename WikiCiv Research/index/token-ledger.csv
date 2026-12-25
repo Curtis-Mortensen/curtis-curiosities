@@ -2632,3 +2632,24 @@ time_utc,stage,job,counted_tokens,cache_reads,web_searches,list_price_usd,ok
 2026-12-25T01:09:38+00:00,handbook contents,Tools and T300,15672,873,0,0.00388,True
 2026-12-25T01:09:40+00:00,handbook contents,Agricultu T597,24765,873,0,0.00815,True
 2026-12-25T01:09:41+00:00,check facts,45-canning-again/13 r2,11143,550,0,0.00337,True
+2026-12-25T01:09:44+00:00,handbook contents,Tools and T298,14689,873,0,0.00393,True
+2026-12-25T01:09:46+00:00,check facts,45-canning-again/14 r2,6049,550,0,0.0018,True
+2026-12-25T01:09:46+00:00,handbook contents,Tools and T606,19845,873,0,0.00503,True
+2026-12-25T01:09:47+00:00,handbook contents,Tools and T295,11770,873,0,0.00314,True
+2026-12-25T01:09:48+00:00,handbook contents,Tools and T311,21851,873,0,0.0066,True
+2026-12-25T01:09:55+00:00,handbook contents,Tools and T287,10453,873,0,0.00281,True
+2026-12-25T01:10:02+00:00,handbook contents,Tools and T317,18370,873,0,0.00463,True
+2026-12-25T01:10:03+00:00,handbook contents,Tools and T325,15339,873,0,0.00394,True
+2026-12-25T01:10:04+00:00,handbook contents,Tools and T276,16936,873,0,0.00469,True
+2026-12-25T01:10:05+00:00,probe: rate,45-canning-again 0,8198,566,0,0.00293,True
+2026-12-25T01:10:07+00:00,handbook contents,Tools and T299,17930,873,0,0.0048,True
+2026-12-25T01:10:10+00:00,handbook contents,Tools and T337,16433,873,0,0.00449,True
+2026-12-25T01:10:11+00:00,handbook contents,Tools and T300,12529,873,0,0.00335,True
+2026-12-25T01:10:13+00:00,handbook contents,Tools and T301,14626,873,0,0.00388,True
+2026-12-25T01:10:17+00:00,handbook contents,Tools and T281,12156,873,0,0.00323,True
+2026-12-25T01:10:19+00:00,handbook contents,Tools and T318,18269,873,0,0.00482,True
+2026-12-25T01:10:20+00:00,probe: rate,45-canning-again 60,7319,566,0,0.00255,True
+2026-12-25T01:10:20+00:00,handbook contents,Power and T340,13788,873,0,0.00357,True
+2026-12-25T01:10:31+00:00,probe: rate,45-canning-again 120,6143,566,0,0.00205,True
+2026-12-25T01:12:07+00:00,write cards,45-canning-again,33961,0,0,0.01367,True
+2026-12-25T01:12:41+00:00,audit cards,45-canning-again,27851,608,0,0.00825,True

@@ -1,4 +1,4 @@
-# The 10M token pipeline
+# The pipeline
 
 This folder turns survival questions into short answer cards, where every statement points to an exact quote in a real source.
 
@@ -10,7 +10,7 @@ This folder turns survival questions into short answer cards, where every statem
 4. A second Haiku judges whether the quote really supports the claim.
 5. Haiku writes the card from the surviving facts, and code removes lines without a fact number.
 6. A third Haiku compares every line with its quotes, and corrects or removes the bad ones.
-7. A larger AI model reads the whole card. Its changes are in `review_notes.py`, and they go through steps 3 and 6 too.
+7. A larger AI model reads the card. For cards 01 to 21 its changes are in `review_notes.py`, and they go through steps 3 and 6 too. For the test cards (22 to 47) it only added safety notes, kept in `safety_notes.py`.
 
 ## Round 1: ten questions, found by searching
 
@@ -38,10 +38,32 @@ gather.py  ->  deepen.py  ->  write_cards.py  ->  fill_gaps.py  ->  finish_cards
 | `review_notes.py` | The reviewer's own facts and corrections | - |
 | `harvesters/` | One small file per library we search | no |
 | `haiku.py` | The only door to the AI. Counts tokens and stops at the budget | - |
-| `catalog.py` | Grows the source list to 150. Written but never run | yes, about 1M |
 | `citation_map.py` | Finds the works each subject leans on | no |
 | `nz_trials.py` | Collects real New Zealand wheat harvests | yes |
 | `nz_model_test.py` | Compares a crop model with those harvests | no |
+
+## Round 3: the atlas
+
+```
+topics.py -> catalogs.py + map_topics.py -> handbooks.py -> thin_topics.py -> series.py -> bulletins.py -> atlas.py
+(Haiku)      (script)      (Haiku)          (Haiku)         (Haiku)           (Haiku)      (Haiku)         (free)
+```
+
+| File | What it does | Uses tokens? |
+|---|---|---|
+| `subjects.py`, `topics.py` | Split eight branches into 682 topics | yes |
+| `catalogs.py` | Asks twelve libraries what they have | no |
+| `map_topics.py` | Judges top results and random dips for every topic | yes |
+| `hunts.py`, `sources.py` | Finds and describes the libraries themselves | yes |
+| `handbooks.py` | Maps books by their contents page | yes |
+| `thin_topics.py` | Searches again for topics with few handbooks | yes |
+| `series.py`, `bulletins.py` | Matches famous series and farm bulletins to topics by title | yes |
+| `wikipedia.py`, `wikipedia_topics.py` | Reads Wikipedia from its free download and matches articles | a little |
+| `probe_plans.py`, `probe.py`, `probe_card.py` | The tests: which sources answer a question best | yes |
+| `planted_errors.py` | Hides errors in facts to see if the checker finds them | yes |
+| `safety_notes.py` | Adds the larger model's warnings to the test cards | no |
+| `pages.py` | Builds the extract pages with Sonnet | yes, its own budget |
+| `atlas.py` | Adds everything up into the cost map and branch pages | no |
 
 ## Running it
 
@@ -59,6 +81,6 @@ python3 nz_model_test.py
 
 - Finished steps are skipped, so you can stop and start freely. To redo a question, delete its files in `cache/`, `../index/facts/` and `../index/cards/`.
 - You need Claude Code signed in, plus the free tools `pdftotext`, `pdftoppm` and `tesseract` (for scanned books). Helpers use your Claude plan.
-- `haiku.py` stops new calls at 9.85M tokens. Raise `BUDGET` there to go on.
+- `haiku.py` stops new calls at 39.8M Haiku tokens in all, and at 5M for the Sonnet pages. Raise `BUDGET` or `PAGES_BUDGET` there to go on.
 - The model test needs one extra package: `pip install "setuptools<70" wheel`, then `pip install --no-build-isolation pcse`.
 - In a cloud session, the environment must allow the web addresses used in `harvesters/`, `find_pages.py` and `nz_trials.py`.

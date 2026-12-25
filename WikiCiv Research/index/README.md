@@ -1,6 +1,6 @@
 # The index: start here
 
-21 answer cards for a community rebuilding after a global catastrophe. Statements carry a fact number that leads to an exact quote and its source. The few lines without one are marked as a reviewer's note or as our own test.
+47 answer cards for a community rebuilding after a global catastrophe: 21 finished cards, and 26 test cards made to find out which sources work best. For the wider map of 662 topics, see [the atlas](../atlas/README.md). Statements carry a fact number that leads to an exact quote and its source. The few lines without one are marked as a reviewer's note or as our own test.
 
 **These cards are a starting point, not a manual.** AI wrote and checked them. No human expert has. Before staking a life on one, read the quoted source and ask someone who knows the subject.
 
@@ -42,6 +42,36 @@
 
 The "how useful" column is the judgement of the AI model that reviewed the cards, not a measurement.
 
+## Test cards
+
+These 26 were written to test sources, so they are rougher. A larger AI model read them for missing dangers and added a labelled box of safety notes to most of them. It did not check every line. One dangerous mistake was found and corrected in the second canning card, so check any risky number in its source.
+
+| Card | How useful | Main gap |
+|---|---|---|
+| [Canning food safely](cards/24-canning.md), [run again](cards/45-canning-again.md) | Strong. Modern rules win over old ones | Times for each vegetable |
+| [Digging and sealing a well](cards/37-digging-a-well.md) | Good. Read its safety notes first | Shoring and gas testing |
+| [Earth walls](cards/25-earth-walls.md) | Good | Wall layout for earthquakes |
+| [Starting poultry](cards/33-starting-poultry.md) | Good | Vaccines |
+| [Old and missing medicines](cards/36-old-and-missing-medicines.md) | Good on insulin and storage | Most other medicines past their date |
+| [Is this building safe?](cards/32-is-this-building-safe.md) | Good for knowing when to stay out | Telling when it is safe |
+| [Growing wheat, chosen shelf](cards/47-growing-wheat-chosen-shelf.md) | Good. Use this one, not [the automatic one](cards/23-growing-wheat.md) | Hours of work |
+| [Wagon wheel, chosen shelf](cards/46-wagon-wheel-chosen-shelf.md) | Good on fitting the tyre. Skip [the automatic one](cards/28-wagon-wheel.md) | Choosing wood, number of spokes |
+| [Herd size and inbreeding](cards/34-herd-size-and-inbreeding.md) | Good | A clear smallest herd |
+| [Working horses](cards/30-working-horses.md) | Fair. Many sources are 100 years old | Loads and rations for horses |
+| [What is this metal?](cards/22-metal-composition.md) | Good, with real error rates | Axles, rails and wire |
+| [How wrong are field tests?](cards/27-how-wrong-are-field-tests.md) | Good on water tests | Soil acidity |
+| [Iron from ore](cards/43-iron-from-ore.md) | Good | Compared with using scrap |
+| [Wool and cloth](cards/44-wool-and-cloth.md) | Good on spinning | Weaving, yarn per hour |
+| [Motors into generators](cards/39-motors-into-generators.md) | Fair | Capacitor sizes |
+| [Is electricity worth it?](cards/31-is-electricity-worth-it.md) | Fair. Mostly small-grid studies | Comparing jobs with hand work |
+| [Keeping records 100 years](cards/41-keeping-records-a-hundred-years.md) | Good on wet paper | Making lasting paper and ink |
+| [Tools that make tools](cards/42-tools-that-make-tools.md) | Fair | The order to build things in |
+| [Beans in seven languages](cards/26-beans-in-seven-languages.md) | Fair. Papers only, so it reads like scattered trials | Safe storage dryness |
+| [Roads, carts and fuel](cards/40-roads-carts-and-fuel.md) | Weak | How long fuel keeps |
+| [Land and labour to feed us](cards/38-land-and-labour-to-feed-us.md) | Weak | Calories per person, potatoes |
+| [When imports stopped](cards/35-when-imports-stopped.md) | Weak as advice, good as history | How people farmed through it |
+| [Group size](cards/29-group-size.md) | Weak. Does not answer its question | Group sizes |
+
 ## What we learned about crop models
 
 A free crop model (WOFOST) was compared with 19 real irrigated wheat harvests in New Zealand. It missed by about 2.6 tonnes per hectare. Guessing the average of the other trials missed by only 1.9. The model was not tuned for New Zealand, and this was three seasons of one crop. So **local yield records are worth saving**: today, a downloaded model does not replace them.
@@ -58,4 +88,4 @@ A free crop model (WOFOST) was compared with 19 real irrigated wheat harvests in
 | [failed-downloads.csv](failed-downloads.csv) | Documents that could not be opened |
 | [token-ledger.csv](token-ledger.csv) | What every AI call cost |
 
-A list of 150 source libraries was planned but not built. The earlier list of 92 is in `../report/`.
+The list of 408 source libraries is in [the atlas](../atlas/sources.csv).

@@ -54,3 +54,43 @@
 - **Correction:** the entry above says 1,941 screened papers gave few practical facts. That was not a fair conclusion. Only titles and summaries were screened, 505 looked useful, and only 31 of those were read. Papers that were read gave the most test methods per document. The new plan tests papers against handbooks fairly.
 - User preference: the broad index matters most, meaning where the practical knowledge is and what it would cost to compile. Deep probes should test assumptions and steer later research.
 - Assumption: 20M means new tokens on top of the 9.8M used.
+
+## 2026-12-24 and 25: ran the atlas (complete)
+
+Approved plan: `master-plan.md`. Results: `atlas/README.md`. What changed on the way: the end of `plans/atlas-plan.md`.
+
+**Decisions**
+- Two purses: 30M new Haiku tokens for the index, and 5M Sonnet tokens for pages. `haiku.py` counts them apart, by stage name.
+- User preference: no review stop, run many helpers side by side, and update the plan while learning.
+- Pages copy text only from works that are public domain, US government or Creative Commons. Other works are listed under "Read next".
+- Libraries that refuse scripts were left alone. Nothing was done to get around a refusal.
+- `safety_notes.py` holds warnings from the larger model's own knowledge. They have no quote, so every card shows them in a separate, labelled box.
+- The last Haiku tokens went to mapping books found through `series.py`, thin topics first. It was stopped by hand to leave room for the last test card.
+
+**Assumptions**
+- "Useful" is Haiku's opinion from a title and summary. Good for comparing, not for counting.
+- Works found are counted per topic and per library, so the same work can be counted more than once.
+
+**Bugs and problems met**
+- Haiku renumbered sources and lost count, so profiles landed on the wrong library. Now matched by web address.
+- Source profiles first saw only website menus. Menus are now removed, and 37 pages built by scripts are opened in a real browser.
+- DataCite took 18 seconds a search. Libraries are now asked side by side.
+- Many Wikipedia titles were only forwarding pages. A second pass follows them.
+- Archive.org text files are not always named after the book. The script now asks for the real name.
+- `probe.py` crashed when it read `handbooks.csv` while another script was writing it. Run again, it worked. Do not run the two together.
+- The plan's 5-hour limit stopped everything once. Finished steps are kept, so it continued where it was.
+- The automatic search gave probes 23 and 28 the wrong books. Probes 46 and 47 repeat them with chosen books.
+- **A dangerous error passed both Haiku checks.** Card 45 told readers to can green beans in boiling water. The quote held only the time, and Haiku added the method. The book meant a pressure canner. Fixed by hand, along with a misplaced altitude rule on card 24. The other boiling-water times on cards 24 and 45 were compared with their quotes. Next time: the quote must contain the method as well as the number, and every dangerous number should be checked against its page.
+- Card 26 first said a larger model had reviewed it. That was false and was fixed.
+- Some numbered steps are missing on the test cards (22, 24, 43 and others), because lines without a fact number are removed.
+
+**Checks**
+- 87 of 95 planted errors were caught, and 11 of 105 true facts were wrongly rejected.
+- All programs compile. There are no automated tests, as the repo rules ask.
+
+**Not done**
+- No table of numbers was loaded without AI, and there was no separate picture test.
+- 1,281 books and bulletins in `series.csv` were matched by title. Most have not been opened further.
+- The two-column PDF fix in `web.py` has not been confirmed on a real two-column paper.
+- No human expert has checked anything.
+

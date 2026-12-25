@@ -21,25 +21,29 @@ Which tyre type, fitting method and width best balances durability, traction and
 
 Which axle material, bushing and grease mix keeps a loaded wheel turning longest with least maintenance?
 
-- **Handbook cover:** fair (2 mapped). Works found: 69, likely useful: 2 to 4.
+- **Handbook cover:** fair (4 mapped). Works found: 69, likely useful: 2 to 4.
 - **Needs first:** hardwood or iron stock, lathe or hand reamer, animal fat or tallow
 - [Chevrolet Repair Manual: Showing Short Cuts and Methods for Repairing Chevrolet Motor Cars (1919), Chevrolet Motor Company](https://archive.org/details/ChevroletRepairManual), 1919. Leans on its drawings. Careful: Dated 1919 methods; hammering bearings out risks damage to parts.
 - [Automobile Troubles and Repairs, Welding-Vulcanizing: A Practical Guide (1916); author not shown in sample](https://archive.org/details/automobiletroub00cravgoog), 1916
+- [Tractor Principles: The Action, Mechanism, Handling, Care, Maintenance and Repair of the Gas Engine Tractor; author not shown in sample](https://www.gutenberg.org/ebooks/67569), no year. Leans on its drawings
+- [DT Swiss Ratchet EXP Hubs Technical Manual v2022.01 (DT Swiss, 2022)](https://archive.org/details/dt-swiss-ratchet-exp-hubs-technical-manual-pdf), 2022. Leans on its drawings
 
 ## T059 Cart and wagon frame design
 
 What frame dimensions and box size carry our target load safely on the terrain we actually cross?
 
-- **Handbook cover:** thin (1 mapped). Works found: 151, likely useful: 4 to 9.
+- **Handbook cover:** fair (2 mapped). Works found: 151, likely useful: 4 to 9.
 - **Needs first:** seasoned timber, bolts and iron straps, measuring tape and level
 - [A Practical Treatise on Coach-Building, James W. Burgess (1881)](https://archive.org/details/practicaltreatis00burg), 1881
+- [Minimum Gauge Railways (Project Gutenberg eBook; author not shown in sample)](https://www.gutenberg.org/ebooks/44341), no year
 
 ## T060 Draft hitching for animals and people
 
 Which yoke, collar or harness layout lets our draft animals or haulers pull without injury or slipping?
 
-- **Handbook cover:** fair (5 mapped). Works found: 70, likely useful: 5 to 9.
+- **Handbook cover:** rich (6 mapped). Works found: 70, likely useful: 5 to 9.
 - **Needs first:** leather or strong cord, padding material, a spring scale for pull tests
+- [Harness Making (Project Gutenberg eBook; author not shown in sample)](https://www.gutenberg.org/ebooks/70169), no year. Leans on its drawings
 - [Gleason's horse book: the only authorized work by America's king of horse tamers; history, breeding, training, breaking (1902). Author not shown in extract.](https://archive.org/details/cu31924003170168), 1902. Leans on its drawings. Careful: Revolver-shooting and horse-throwing methods are dangerous; shoeing and tooth-pulling advice is dated.
 - [Illustrated Horse-Breaking, M. Horace Hayes, third edition (1908)](https://archive.org/details/hayesillustrate00hayerich), 1908. Leans on its drawings. Careful: Head-and-tail tying, forced lying down, and twitches can injure horses; use caution.
 - [Gleason's horse book: the only authorized work by America's king of horse tamers (Sibley Press, copyright 1893, reprinted 1902)](https://archive.org/details/gleasonshorseboo02glea), 1902. Leans on its drawings. Careful: Revolver-over-back training and horse-throwing are dangerous; tooth-pulling and shoeing advice dated.
@@ -50,8 +54,9 @@ Which yoke, collar or harness layout lets our draft animals or haulers pull with
 
 Which harness design fits our draft animal's body and our load, and does it pass a sized fit test?
 
-- **Handbook cover:** fair (2 mapped). Works found: 110, likely useful: 7 to 12.
+- **Handbook cover:** fair (3 mapped). Works found: 110, likely useful: 7 to 12.
 - **Needs first:** leather or strong webbing, awl and stitching thread, measuring tape
+- [Harness Making (Project Gutenberg eBook; author not shown in sample)](https://www.gutenberg.org/ebooks/70169), no year. Leans on its drawings
 - [Gleason's horse book: the only authorized work by America's king of horse tamers (Sibley Press, copyright 1893, reprinted 1902)](https://archive.org/details/gleasonshorseboo02glea), 1902. Leans on its drawings. Careful: Revolver-over-back training and horse-throwing are dangerous; tooth-pulling and shoeing advice dated.
 - [The Book of the Horse, S. Sidney (1880)](https://archive.org/details/bookofhorsethoro00sidn), 1880. Careful: Docking, cropping and 1880 veterinary remedies are outdated and harmful.
 
@@ -95,8 +100,10 @@ Which cart frame, wheel and axle design carries the heaviest safe load on local 
 
 At what chain and cassette wear measurement should a sprocket or chain be replaced to avoid slipping under load?
 
-- **Handbook cover:** thin (0 mapped). Works found: 74, likely useful: 2 to 5.
+- **Handbook cover:** fair (2 mapped). Works found: 74, likely useful: 2 to 5.
 - **Needs first:** chain wear gauge or ruler, chain breaker tool, spare chain links
+- [Campagnolo Components Technical Manual: Rear Derailleur, mechanical units (035-260), Rev. 03/07-2017](https://archive.org/details/035-260-technical-manual-mechanical-units-rear-derailleur-campagnolo-rev-03-07-17), 2017. Leans on its drawings
+- [Campagnolo Components Technical Manual: Front Derailleur, mechanical groupsets (035-207), Rev. 04/08-2017](https://archive.org/details/035-207-technical-manual-front-derailleur-for-dual-mechanical-units-campagnolo-rev-04-08-17), 2017. Leans on its drawings
 
 ## T068 Tire and inner tube patching
 
@@ -112,8 +119,9 @@ Which patch material and glue method holds longest on salvaged tubes, and which 
 
 How much brake pad and cable wear is safe before a loaded bicycle or cart must stop on a downhill?
 
-- **Handbook cover:** thin (0 mapped). Works found: 138, likely useful: 2 to 6.
+- **Handbook cover:** thin (1 mapped). Works found: 138, likely useful: 2 to 6.
 - **Needs first:** spare brake cable, brake pad material, hex wrench set
+- [Campagnolo Components Technical Manual: Disc Brake Hydraulic System for 11s/12s/13s (035-2362), Rev. 04/05-2022](https://archive.org/details/035-2362-campagnolo-technical-manual-disc-brake-campagnolo-rev-04-05-2022), 2022. Leans on its drawings
 
 ## T070 Bicycle and cart fleet tracking
 
@@ -128,6 +136,7 @@ Which vehicles deserve scarce parts, fuel and labor, judged by use, fuel per kil
 
 - **Handbook cover:** thin (0 mapped). Works found: 9,177, likely useful: 176 to 444.
 - **Needs first:** vehicle list, fuel use log, parts stock list
+- **Known by title only, nobody has opened these yet:** [MOTOR TRUCKS ON CORN BELT FARMS](https://archive.org/details/sim_farmers-bulletin_1923-03_1314)
 
 ## T072 Testing and charging lead-acid batteries
 
@@ -141,20 +150,23 @@ Which voltage, hydrometer and load test results show a battery can still start a
 
 Which container, settling and filter method keeps salvaged gasoline or diesel usable longest?
 
-- **Handbook cover:** thin (1 mapped). Works found: 1,031, likely useful: 20 to 49.
+- **Handbook cover:** fair (2 mapped). Works found: 1,031, likely useful: 20 to 49.
 - **Needs first:** clean sealed drums, fuel filter cloth, settling tank
+- [John Deere Technical Manual TM2187: 5225, 5325, 5425, 5525, 5625 and 5603 Tractor Repair](https://archive.org/details/john-deere-technical-manual-5225-5325-5425-5525-5625-and-5603-tractor-repair), no year. Leans on its drawings
 - [The Safe Use and Storage of Gasoline and Kerosene on the Farm, USDA Farmers' Bulletin 1678 (1932)](https://archive.org/details/CAT87204868), 1932. Careful: Recommends carbon tetrachloride extinguishers, now known toxic; do not use.
 
 ## T074 Compression testing and engine repair
 
 Which compression and leak-down readings justify rebuilding an engine rather than running it as is?
 
-- **Handbook cover:** fair (4 mapped). Works found: 12k, likely useful: 340 to 726.
+- **Handbook cover:** rich (6 mapped). Works found: 12k, likely useful: 340 to 726.
 - **Needs first:** compression gauge, feeler gauges, torque wrench
 - [TM 9-1803A Engine and Engine Accessories for 1/4-ton 4x4 Truck, War Department (1944)](https://archive.org/details/TM9-1803A), 1944
 - [Engine Compression and Cylinder Leakage Testing, ERIC ED017681, Illinois Univ. (1967)](https://archive.org/details/ERIC_ED017681), 1967
 - [Engine Compression and Cylinder Leakage Testing, ERIC ED017681 (1967), second scan of book 3](https://eric.ed.gov/?id=ED017681), 1967
+- [John Deere Technical Manual TM2187: 5225, 5325, 5425, 5525, 5625 and 5603 Tractor Repair](https://archive.org/details/john-deere-technical-manual-5225-5325-5425-5525-5625-and-5603-tractor-repair), no year. Leans on its drawings
 - [Practical Hand Book of Gas, Oil and Steam Engines, by John B. Rathbun (1916)](https://archive.org/details/practicalhandboo00rath), 1916
+- [Tractor Principles: The Action, Mechanism, Handling, Care, Maintenance and Repair of the Gas Engine Tractor; author not shown in sample](https://www.gutenberg.org/ebooks/67569), no year. Leans on its drawings
 
 ## T075 Patching tubes and repairing car tires
 
@@ -219,25 +231,31 @@ How many crew-hours per kilometre does clearing a blocked road take with hand to
 
 - **Handbook cover:** thin (0 mapped). Works found: 346, likely useful: 8 to 19.
 - **Needs first:** crosscut saw, felling wedges, wheelbarrows
+- **Known by title only, nobody has opened these yet:** [Clearing Brush from Farm Land](https://archive.org/details/sim_farmers-bulletin_1927-05_1526)
 
 ## T083 Gravel surface and roadside ditches
 
 Which surface and ditch fixes keep a track passable through the wettest month? (Culverts excluded; see bridges topic.)
 
-- **Handbook cover:** fair (3 mapped). Works found: 1,687, likely useful: 81 to 127.
+- **Handbook cover:** fair (4 mapped). Works found: 1,687, likely useful: 81 to 127.
 - **Needs first:** shovels, rakes, hand tamper
 - [Manual for Design, Construction and Maintenance of Gravel Roads, IRC:SP:77-2008 (Indian Roads Congress)](https://archive.org/details/govlawircy2008sp77), 2008
 - [Engineer Field Manual, Parts I-VII (War Department, United States Army, 1917)](https://archive.org/details/engineerfieldma00deptgoog), 1917. Leans on its drawings. Careful: 1917 bridge and load standards are outdated; verify before any use.
 - [Development of the Unsurfaced Roads Rating Methodology, Special Report 88-5 (Robert A. Eaton, 1988)](https://archive.org/details/DTIC_ADA195837), 1988
+- [The Construction and Maintenance of Earth Roads, Utah Engineering Experiment Station Bulletin No. 3, by Richard R. Lyman (1910)](https://www.gutenberg.org/ebooks/69016), no year. Careful: 1910 cost figures and machinery assumptions are outdated
 
 ## T084 Building small timber bridges and culverts
 
 Which span, material, and foundation keep a new crossing standing under expected loads and floods?
 
-- **Handbook cover:** fair (2 mapped). Works found: 1,590, likely useful: 35 to 83.
+- **Handbook cover:** rich (6 mapped). Works found: 1,590, likely useful: 35 to 83.
 - **Needs first:** salvaged beams or lumber, bow saw, rope and block-and-tackle
+- [TM 5-270 Cableways, Tramways and Suspension Bridges (US Army, 1964)](https://archive.org/details/in.ernet.dli.2015.204100), no year
+- [The Army Technical Manual TM5-270 Cableways, Tramways and Suspension Bridges (1964)](https://archive.org/details/armytechnicalman003465mbp), 1964
 - [Engineer Field Manual, Parts I-VII (War Department, United States Army, 1917)](https://archive.org/details/engineerfieldma00deptgoog), 1917. Leans on its drawings. Careful: 1917 bridge and load standards are outdated; verify before any use.
 - [TM 3-34.343 (FM 5-446) Military Nonstandard Fixed Bridging, Department of the Army (2002)](https://archive.org/details/ost-military-doctrine-fm3_34x343), 2002. Leans on its drawings. Careful: 2002 military design loads and timber stresses; verify before relying on them.
+- [Fences, Gates and Bridges: A Practical Manual (author not shown)](https://www.gutenberg.org/ebooks/58452), no year. Careful: Wood preservative section is 19th-century; check chemicals and safety before use.
+- [Bridge Specifications; Design of Plate Girders; ...; Wooden Bridges; Roof Trusses (International Textbook Co., 1908)](https://archive.org/details/bridgespecificat00inte), 1908. Leans on its drawings. Careful: 1908 working stresses and load assumptions are outdated; check before any real use.
 
 ## T085 Inspecting and posting existing bridge limits
 
@@ -258,7 +276,7 @@ Which local plant fiber makes rope strong enough for our loads, and how many str
 
 Which small set of knots will we tie correctly every time, and which of them hold under load without slipping?
 
-- **Handbook cover:** rich (12 mapped). Works found: 424, likely useful: 25 to 45.
+- **Handbook cover:** rich (13 mapped). Works found: 424, likely useful: 25 to 45.
 - **Needs first:** sample rope, tying practice time, knot chart
 - [The Ultimate Encyclopedia of Knots & Ropework, by Geoffrey Budworth](https://archive.org/details/the-ultimate-encyclopedia-of-knots-and-ropework), no year. Leans on its drawings. Careful: Climbing and abseil hitches shown; book itself urges training before risky use.
 - [Knots: More than 50 of the most useful knots for camping, sailing, fishing and climbing, by Peter Owen (1993)](https://archive.org/details/knots-more-than-50-of-the-most-useful), no year. Leans on its drawings
@@ -272,8 +290,9 @@ Which small set of knots will we tie correctly every time, and which of them hol
 
 Which pulley arrangement gives the mechanical advantage we need, and how much does friction reduce it in practice?
 
-- **Handbook cover:** fair (2 mapped). Works found: 13k, likely useful: 223 to 561.
+- **Handbook cover:** fair (3 mapped). Works found: 13k, likely useful: 223 to 561.
 - **Needs first:** wooden sheaves, rope, spring scale
+- [The Use of Ropes and Tackle, Washington State College Engineering Experiment Station (author not shown)](https://www.gutenberg.org/ebooks/56585), no year. Leans on its drawings
 - [Handbook of Knots and Splices and other work with hempen and wire ropes, Charles E. Gibson (1995)](https://archive.org/details/Handbook_of_Knots_Splices_-_Charles_Gibson), 1995. Leans on its drawings
 - [Basic Machines, NAVPERS 10624, US Navy Bureau of Naval Personnel, 1946](https://archive.org/details/BasicMachines10624), 1946. Leans on its drawings
 
@@ -290,13 +309,14 @@ How do we estimate a load's weight, pick anchor points, and prevent tipping befo
 
 Which salvaged rope is still safe to load, and how do we repair or join it with a splice we can trust?
 
-- **Handbook cover:** fair (5 mapped). Works found: 662, likely useful: 46 to 79.
+- **Handbook cover:** rich (8 mapped). Works found: 662, likely useful: 46 to 79.
 - **Needs first:** salvaged rope, fid or marlinspike, test weights
 - [Knots, Splices and Rope Work: A Practical Treatise, by A. Hyatt Verrill (1912)](https://archive.org/details/knotssplicesrope00verr), 1912. Leans on its drawings
 - [Rope Splicing, Wellington Puritan Mills, Inc. (1984)](https://archive.org/details/rope-splicing), 1984. Leans on its drawings
+- [The Use of Ropes and Tackle, Washington State College Engineering Experiment Station (author not shown)](https://www.gutenberg.org/ebooks/56585), no year. Leans on its drawings
+- [TM 5-270 Cableways, Tramways and Suspension Bridges (US Army, 1964)](https://archive.org/details/in.ernet.dli.2015.204100), no year
+- [The Army Technical Manual TM5-270 Cableways, Tramways and Suspension Bridges (1964)](https://archive.org/details/armytechnicalman003465mbp), 1964
 - [Handbook of Knots and Splices and other work with hempen and wire ropes, Charles E. Gibson (1995)](https://archive.org/details/Handbook_of_Knots_Splices_-_Charles_Gibson), 1995. Leans on its drawings
-- [The Ashley Book of Knots, Clifford W. Ashley, 1944](https://archive.org/details/the-ashley-book-of-knots-clifford-ashley-1944), 1944. Leans on its drawings
-- [Knots And How To Tie Them, Boy Scouts of America (1962)](https://archive.org/details/knots-and-how-to-tie-them), 1962. Leans on its drawings
 
 ## T579 Litters and carrying chairs for frail people
 
@@ -339,8 +359,10 @@ Which waterproofing method keeps cargo dry through a week of rain without trappi
 
 Which crossing method is safe at each river depth, flow speed and season?
 
-- **Handbook cover:** thin (1 mapped). Works found: 192, likely useful: 9 to 16.
+- **Handbook cover:** fair (3 mapped). Works found: 192, likely useful: 9 to 16.
 - **Needs first:** strong rope, long lengths, pulleys or blocks, sounding pole for depth
+- [TM 5-270 Cableways, Tramways and Suspension Bridges (US Army, 1964)](https://archive.org/details/in.ernet.dli.2015.204100), no year
+- [The Army Technical Manual TM5-270 Cableways, Tramways and Suspension Bridges (1964)](https://archive.org/details/armytechnicalman003465mbp), 1964
 - [TM 3-34.343 (FM 5-446) Military Nonstandard Fixed Bridging, Department of the Army (2002)](https://archive.org/details/ost-military-doctrine-fm3_34x343), 2002. Leans on its drawings. Careful: 2002 military design loads and timber stresses; verify before relying on them.
 
 ## T651 Breaking and driving a horse or ox safely
@@ -355,6 +377,8 @@ Which training steps and harness checks let a green animal pull a cart without i
 - [Illustrated Horse-Breaking, M. Horace Hayes, third edition (1908)](https://archive.org/details/hayesillustrate00hayerich), 1908. Leans on its drawings. Careful: Head-and-tail tying, forced lying down, and twitches can injure horses; use caution.
 - [Gleason's horse book: the only authorized work by America's king of horse tamers (Sibley Press, copyright 1893, reprinted 1902)](https://archive.org/details/gleasonshorseboo02glea), 1902. Leans on its drawings. Careful: Revolver-over-back training and horse-throwing are dangerous; tooth-pulling and shoeing advice dated.
 - [Illustrated Horse-Breaking, M. Horace Hayes (1889, Thacker & Co.); library stamp shows Cummings School copy](https://openlibrary.org/works/OL4990872W), 1889
+- **Known by title only, nobody has opened these yet:** [On Horsemanship](https://www.gutenberg.org/ebooks/1176); [The Arabian Art of Taming and Training Wild & Vicious Horses](https://www.gutenberg.org/ebooks/14776); [A New Illustrated Edition of J. S. Rarey's Art of Taming Horses With the Substan](https://www.gutenberg.org/ebooks/28612); [New Method of Horsemanship Including the Breaking and Training of Horses, with I](https://www.gutenberg.org/ebooks/38184); [Tachyhippodamia; Or, The new secret of taming horses To which is added The break](https://www.gutenberg.org/ebooks/52098); [Hints on Driving](https://www.gutenberg.org/ebooks/28090)
+- **Page built:** [Breaking and driving a horse or ox safely](../../pages/transport/T651-breaking-and-driving-a-horse-or-ox-safely.md)
 
 ## T652 Bicycle freight compared with animals and carts
 
@@ -374,6 +398,7 @@ Which boat type and crew size carry the most cargo per tonne-kilometre safely?
 
 Which track condition and locomotive type can run safely on local wood fuel?
 
-- **Handbook cover:** thin (1 mapped). Works found: 6,777, likely useful: 127 to 311.
+- **Handbook cover:** fair (2 mapped). Works found: 6,777, likely useful: 127 to 311.
 - **Needs first:** salvaged rail and ties, wood fuel supply, water supply tank
 - [Practical Locomotive Operating, by Clarence Roberts and Russell M. Smith (1913)](https://archive.org/details/robecl0001praloc), 1913. Leans on its drawings
+- [Minimum Gauge Railways (Project Gutenberg eBook; author not shown in sample)](https://www.gutenberg.org/ebooks/44341), no year

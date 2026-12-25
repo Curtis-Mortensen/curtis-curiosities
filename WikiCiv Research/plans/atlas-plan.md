@@ -148,3 +148,16 @@ Haiku's work on the last run took about 1¼ hours for 9.8M tokens. At that pace,
 - **Handbooks beat catalogs for cost.** Reading a contents page and one middle page costs about 3,300 tokens a book. Tokens saved elsewhere go here first.
 - **Wikipedia** limits searches, so articles come from its free bulk download instead. No limits and no tokens.
 - **Pages:** Curtis added 5M Sonnet tokens for pages made only of extracts. Sonnet picks paragraph numbers and a script copies the text, so nothing on a page is written by an AI except headings.
+
+## How it ended (25 December 2026)
+
+- **Spent:** about 29.8M of the 30M Haiku tokens, and 4.9M of the 5M Sonnet tokens for pages.
+- **Built:** 662 topics, 408 libraries, 26,892 works judged, 1,963 books mapped (885 practical), 1,281 more matched by title, 26 test cards with about 3,000 checked facts, and 87 extract pages.
+- **A chosen shelf beats automatic searching.** This was not in the plan. Two tests got the wrong books (car manuals for a wagon wheel), so the supervisor chose a shelf by hand and ran them again. The wheel test went from 9 top-rated facts out of 12 documents to 17 out of 5.
+- **Handbooks do not always win.** They won clearly for canning, earth walls and building checks. Papers won for trials, tests, medicines and iron. The plan's guess that handbooks are simply better was wrong.
+- **Running a question twice gave the same ranking of sources**, so one run per question is enough.
+- **Titles of old bulletins hide their subject.** 1,259 were opened by script to read the real title.
+- **Dropped:** the test that loads whole number tables without AI, and a separate test of what is lost without pictures. The money went to mapping more books. The count of books that lean on drawings (239 of 885) answers part of the second one.
+- **Promise not fully kept:** rule 4 said the larger model reads every card. It read the test cards for missing dangers, some only in part, and did not check every line. Their headers say so.
+- **Next:** see the ranked list in `atlas/README.md`.
+

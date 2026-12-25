@@ -5,7 +5,7 @@
 #                       per topic is far too few to trust alone, so each topic borrows from the
 #                       other topics in its branch (this is called shrinking towards the average).
 #   how good the books are, how open they are, and what finishing the topic would cost.
-# Saves atlas/cost-map.csv and one readable page per branch in atlas/branches/.
+# Saves atlas/cost-map.csv, one readable page per branch in atlas/branches/, and the list in pages/README.md.
 import csv, math, re
 from collections import Counter, defaultdict
 from catalogs import CATALOGS
@@ -47,6 +47,10 @@ books = defaultdict(list)
 for b in rows("handbooks.csv"):
     for t in b["topics"].split() if b["practical"] in "23" else []:
         books[t].append(b)
+mapped, booklets = {b["link"] for b in rows("handbooks.csv")}, defaultdict(list)
+for b in rows("series.csv"):  # books and bulletins from famous series, see series.py and bulletins.py
+    if b["link"] not in mapped:
+        booklets[b["topic"]].append(b)
 wiki = Counter(w["topic"] for w in rows("wikipedia.csv"))
 pages = {p.name[:4]: p for p in (HERE.parent / "pages").glob("*/*.md")}
 
@@ -83,8 +87,16 @@ for branch in dict.fromkeys(branch_of.values()):
         text.append(f"## {r['topic']} {r['name']}\n\n{r['question']}\n\n- **Handbook cover:** {r['handbook_cover']} ({r['handbooks_mapped']} mapped). Works found: {short(r['works_found'])}, likely useful: {short(r['useful_low'])} to {short(r['useful_high'])}."
                     + (f"\n- **Needs first:** {r['needs_first']}" if r["needs_first"] else ""))
         text += [f"- [{b['real_title'].replace('[', '(').replace(']', ')')}]({b['link']}), {b['year'] or 'no year'}" + (". Leans on its drawings" if b["pictures"] == "essential" else "") + (f". Careful: {b['warning']}" if b["warning"] else "") for b in sorted(books[r["topic"]], key=lambda b: -int(b["practical"]))[:6]]
+        if booklets[r["topic"]]:
+            text.append("- **Known by title only, nobody has opened these yet:** " + "; ".join(f"[{b['title'].replace('[', '(').replace(']', ')')[:80]}]({b['link']})" for b in booklets[r["topic"]][:6]))
         if r["topic"] in pages:
             text.append(f"- **Page built:** [{r['name']}](../../{pages[r['topic']].relative_to(HERE.parent)})")
         text.append("")
     (ATLAS / "branches" / (re.sub(r"\W+", "-", branch.lower()) + ".md")).write_text("\n".join(text))
     print(f"{branch:24}{len(mine):4} topics  rich {sum(r['handbook_cover'] == 'rich' for r in mine):3} fair {sum(r['handbook_cover'] == 'fair' for r in mine):3} thin {sum(r['handbook_cover'] == 'thin' for r in mine):3}  useful {short(sum(r['likely_useful'] for r in mine))} of {short(sum(r['works_found'] for r in mine))}")
+
+# A contents list for the pages made only of extracts.
+listing = ["# Pages made only of extracts\n", "Every passage was copied from its source by a script. An AI chose the passages and wrote only the headings. No human expert has checked the choice.\n"]
+for branch in dict.fromkeys(branch_of.values()):
+    listing += [f"\n## {branch}\n"] + [f"- [{t['name']}]({pages[t['id']].relative_to(HERE.parent / 'pages')})" for t in topics if t["branch"] == branch and t["id"] in pages]
+(HERE.parent / "pages" / "README.md").write_text("\n".join(listing) + "\n")

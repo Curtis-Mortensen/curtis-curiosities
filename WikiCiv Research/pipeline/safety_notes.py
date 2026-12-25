@@ -14,6 +14,7 @@ NOTES = {
 "23": ["Formaldehyde is a strong poison and irritant. Work outdoors, protect eyes and skin, and never eat or feed treated seed.",
        "Ergot (hard purple-black grains, most often in rye) is poisonous to people and animals. Do not eat or mill grain that contains it.",
        "This card had poor sources. Card 47 answers the same question better."],
+# Card 45 repeats card 24, so it gets the same notes (set below the list).
 "24": ["The sources disagree about altitude. When two rules differ, use the longer time or the higher pressure.",
        "Discard any jar that bulges, leaks, spurts or smells wrong. Boiling is an extra safeguard for jars that look right. It does not rescue spoiled food.",
        "Some old bulletins gave boiling-water times for beans, corn and meat. Those times can leave botulism spores alive."],
@@ -61,6 +62,7 @@ NOTES = {
 "47": ["Even a little ergot is dangerous. The salt-water method is for cleaning seed. If you cannot remove every black grain, do not eat the crop.",
        "Hot-water seed treatment kills the seed if it runs a few degrees too hot. Use a good thermometer and test a handful first."],
 }
+NOTES["45"] = NOTES["24"]
 
 if __name__ == "__main__":
     for number, notes in NOTES.items():

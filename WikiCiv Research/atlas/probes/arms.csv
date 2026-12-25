@@ -29,3 +29,47 @@ probe,arm,documents,facts,facts_scored_3,instructions,tests,data,hazards,rejecte
 30-working-horses,handbooks,5,59,4,26,1,26,6,8
 30-working-horses,old books,5,51,8,32,1,10,8,5
 30-working-horses,papers,5,58,8,23,6,21,8,10
+31-is-electricity-worth-it,handbooks,2,24,0,9,4,8,3,5
+31-is-electricity-worth-it,papers,4,39,2,10,0,29,0,5
+31-is-electricity-worth-it,reports,4,17,2,5,0,12,0,0
+31-is-electricity-worth-it,wikis,4,28,4,16,3,9,0,4
+32-is-this-building-safe,handbooks,5,64,14,40,4,15,5,7
+32-is-this-building-safe,papers,4,33,1,13,3,9,8,2
+33-starting-poultry,handbooks,4,43,10,20,2,15,6,5
+33-starting-poultry,old books,4,43,9,23,0,15,5,5
+33-starting-poultry,papers,4,51,6,28,2,16,5,4
+34-herd-size-and-inbreeding,handbooks,5,64,6,34,2,24,4,6
+34-herd-size-and-inbreeding,papers,5,53,4,27,2,19,5,10
+35-when-imports-stopped,handbooks,3,8,0,4,0,3,1,1
+35-when-imports-stopped,papers,4,38,0,1,0,31,6,4
+36-old-and-missing-medicines,handbooks,5,29,0,17,0,8,4,4
+36-old-and-missing-medicines,papers,5,64,5,21,1,22,20,5
+37-digging-a-well,handbooks,4,44,13,31,3,10,0,7
+37-digging-a-well,papers,3,14,0,5,2,3,4,4
+37-digging-a-well,wikis,4,44,11,27,1,13,3,2
+38-land-and-labour-to-feed-us,handbooks,5,47,0,23,0,18,6,5
+38-land-and-labour-to-feed-us,old books,3,32,0,15,0,17,0,6
+38-land-and-labour-to-feed-us,papers,5,39,5,12,0,26,1,2
+39-motors-into-generators,handbooks,2,10,2,10,0,0,0,0
+39-motors-into-generators,papers,5,41,3,12,4,23,2,9
+39-motors-into-generators,wikis,5,52,8,19,5,20,8,7
+40-roads-carts-and-fuel,papers,4,31,1,5,2,21,3,6
+40-roads-carts-and-fuel,wikis,4,47,4,26,3,13,5,3
+41-keeping-records-a-hundred-years,handbooks,5,60,7,38,2,5,15,12
+41-keeping-records-a-hundred-years,papers,5,40,4,15,6,11,8,1
+42-tools-that-make-tools,handbooks,3,34,5,15,3,12,4,1
+42-tools-that-make-tools,old books,5,56,0,35,2,19,0,4
+42-tools-that-make-tools,wikis,5,46,0,28,2,11,5,9
+43-iron-from-ore,handbooks,1,9,0,3,0,5,1,1
+43-iron-from-ore,old books,1,0,0,0,0,0,0,0
+43-iron-from-ore,papers,4,58,5,29,2,23,4,6
+43-iron-from-ore,wikis,1,14,1,7,0,5,2,2
+44-wool-and-cloth,handbooks,2,13,0,8,0,5,0,1
+44-wool-and-cloth,old books,2,8,0,2,0,6,0,1
+44-wool-and-cloth,papers,4,37,4,19,0,15,3,4
+44-wool-and-cloth,wikis,4,48,6,31,1,12,4,2
+45-canning-again,handbooks,5,67,40,34,1,22,10,11
+45-canning-again,old books,5,68,17,35,3,24,6,3
+45-canning-again,papers,5,32,3,10,0,8,14,8
+46-wagon-wheel-chosen-shelf,chosen shelf,5,33,17,17,1,13,2,9
+47-growing-wheat-chosen-shelf,chosen shelf,6,79,18,37,5,30,7,8

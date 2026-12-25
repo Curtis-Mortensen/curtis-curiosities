@@ -62,7 +62,7 @@ Boiling-water canner:
 - 1,001 to 3,000 ft: add 5 minutes. [F9]
 - 3,001 to 6,000 ft: add 10 minutes. [F10]
 - Example: at 5,000 ft, a 35-minute tomato time becomes 45 minutes. [F34]
-- A different rule says add 1 minute per additional 1,000 ft at and above 1,000 ft. The two rules do not match. [F25]
+- When boiling suspect food in an open pot, add 1 minute per additional 1,000 ft at and above 1,000 ft. This is not a canning time. (Corrected by the reviewer.) [F25]
 - Older rule: add 10% per additional 500 ft. [F115]
 
 Pressure canner:

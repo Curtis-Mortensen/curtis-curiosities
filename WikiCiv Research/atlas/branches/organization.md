@@ -116,6 +116,7 @@ Which parcel boundaries and holder names will the community survey, mark, and re
 - **Needs first:** chain and tape, stakes and string, old deeds or maps
 - [A Treatise on Land-Surveying, W. M. Gillespie (New York: D. Appleton, 1870; metadata says 1855)](https://archive.org/details/atreatiseonland00gillgoog), 1855. Careful: Its 1814 declination table is out of date; use current local magnetic variation.
 - [A Treatise on Land-Surveying, by W. M. Gillespie (1883)](https://archive.org/details/cu31924003646159), 1883. Leans on its drawings
+- **Known by title only, nobody has opened these yet:** [Access to rural land and land administration after violent conflicts](https://archive.org/details/bub_gb_6nw09Q9YxkYC)
 
 ## T416 Drinking water source testing
 
@@ -173,6 +174,7 @@ What credit limit and repayment period apply before a household debt is written 
 
 - **Handbook cover:** thin (0 mapped). Works found: 221, likely useful: 3 to 6.
 - **Needs first:** notched hazel sticks, notching knife, household register
+- **Known by title only, nobody has opened these yet:** [How to keep household accounts : a manual of family finance](https://archive.org/details/howtokeephouseho00hask_0); [How to keep household accounts (microform); a manual of family finance](https://archive.org/details/howtokeephouseho00hask)
 
 ## T423 Trade with outside groups
 
@@ -202,6 +204,7 @@ Which birth-attendant training, clean-delivery steps and cord care reduce newbor
 
 - **Handbook cover:** thin (0 mapped). Works found: 1,263, likely useful: 15 to 31.
 - **Needs first:** clean cloth, soap and clean water, birth record book
+- **Known by title only, nobody has opened these yet:** [Un libro para parteras](https://archive.org/details/unlibroparaparte0000hesp); [ERIC ED289004: Preparation for Childbirth. A Health Workers Manual. Appropriate ](https://archive.org/details/ERIC_ED289004); [Preparation for Childbirth. A Health Workers Manual. Appropriate Technologies fo](https://archive.org/details/micro_IA41153325_0215); [Emergency Childbirth A Reference Guide for Students of the Medical Self-help Tra](https://www.gutenberg.org/ebooks/26923); [A System of Midwifery](https://www.gutenberg.org/ebooks/40654); [The Matron's Manual of Midwifery, and the Diseases of Women During Pregnancy and](https://www.gutenberg.org/ebooks/47836)
 
 ## T427 Screening children for malnutrition
 
@@ -246,6 +249,7 @@ Which lesson order gets a novice to safe, correct saw and plane use within the f
 
 - **Handbook cover:** thin (0 mapped). Works found: 1,440, likely useful: 71 to 115.
 - **Needs first:** sharp hand saws and planes, a stable workbench, scrap lumber for practice
+- **Known by title only, nobody has opened these yet:** [The Economy of Workshop Manipulation A logical method of learning constructive m](https://www.gutenberg.org/ebooks/57120)
 
 ## T433 Competence checks and sign-off
 
@@ -256,6 +260,7 @@ What scored practical test proves a learner can work unsupervised, and how often
 - [Surveying, with Sections on Map Reading, Military Sketching and Topographic Drawing, War Department Committee on Education and Special Training, 1919](https://archive.org/details/surveyingwithsec00unitrich), 1919. Leans on its drawings
 - [Carpentry Specialist (Air Force Training Command, 1986), ERIC ED 272 751](https://eric.ed.gov/?id=ED272751), 1986
 - [National Occupational Competency Testing Project: Handbook for Developing and Administering Occupational Competency Tests, Adolf Panitz and C. Thomas Olivo (1971)](https://eric.ed.gov/?id=ED057217), 1971
+- **Known by title only, nobody has opened these yet:** [Performance evaluation guide : assessing competency-based training in agricultur](https://archive.org/details/performanceevalu0000food)
 
 ## T434 Recording elders' practical knowledge
 
@@ -331,6 +336,7 @@ Which teaching method gets most people reading a simple text within one season, 
 
 - **Handbook cover:** thin (0 mapped). Works found: 64k, likely useful: 3,659 to 5,640.
 - **Needs first:** paper and pencils, slates and chalk, a literate teacher
+- **Known by title only, nobody has opened these yet:** [ERIC ED307474: Manuel d'Alphabetisation du Peace Corps (Peace Corps Literacy Han](https://archive.org/details/ERIC_ED307474); [ERIC ED251696: Peace Corps Literacy Handbook. Appropriate Technologies for Devel](https://archive.org/details/ERIC_ED251696); [ERIC ED307471: Manual de Alfabetizacion del Cuerpo de Paz (Peace Corps Literacy ](https://archive.org/details/ERIC_ED307471); [ERIC ED317800: A Peace Corps Guide to Literacy, Adult Learning, and Nonformal Ed](https://archive.org/details/ERIC_ED317800); [ERIC ED591328: The Building Blocks of Literacy: A Literacy Resource Manual for P](https://archive.org/details/ERIC_ED591328); [Peace Corps Literacy Handbook. Appropriate Technologies for Development. Manual ](https://archive.org/details/micro_IA41155153_0812)
 
 ## T443 Translating key instructions
 
@@ -370,6 +376,7 @@ How far off does a compass-and-pace route log drift, and how often must the team
 - [The Seaman's Complete Daily Assistant and New Mariner's Compass (1796)](https://archive.org/details/seamanscompleted00moor), 1796. Careful: 1796 magnetic variation and log-line methods are obsolete; verify with current data.
 - [American Practical Navigator: An Epitome of Navigation, Vol. 1 (DMA, 1977; frontispiece Nathaniel Bowditch)](https://archive.org/details/DTIC_ADA082196), 1977. Careful: Radio and satellite navigation chapters describe superseded systems; use current publications.
 - [Daboll's Practical Navigation (1820), revised by Samuel Green](https://archive.org/details/dabollspractical00dabo), 1820. Careful: 1820 directions for restoring the drowned are obsolete; use current first-aid guidance.
+- **Known by title only, nobody has opened these yet:** [ERIC ED132263: Quartermaster 3 & 2. Rate Training Manual and Nonresident Career ](https://archive.org/details/ERIC_ED132263); [ERIC ED088693: Quartermaster 1 and C, Rate Training Manual.](https://archive.org/details/ERIC_ED088693); [ERIC ED070571: Quartermaster 1 and C, Rate Training Manual.](https://archive.org/details/ERIC_ED070571)
 - **Page built:** [Compass routes and dead reckoning](../../pages/organization/T446-compass-routes-and-dead-reckoning.md)
 
 ## T448 Latitude and time from the sun
@@ -381,6 +388,7 @@ Which simple sun or star sighting gives a latitude within a few kilometres, and 
 - [The New American Practical Navigator (Bowditch), 1802; author not shown in excerpt](https://openlibrary.org/works/OL4256463W), 1802. Careful: Relies on 1800s almanac tables and sextant methods; current almanac data needed.
 - [American Practical Navigator: An Epitome of Navigation, Vol. 1 (DMA, 1977; frontispiece Nathaniel Bowditch)](https://archive.org/details/DTIC_ADA082196), 1977. Careful: Radio and satellite navigation chapters describe superseded systems; use current publications.
 - [Daboll's Practical Navigation (1820), revised by Samuel Green](https://archive.org/details/dabollspractical00dabo), 1820. Careful: 1820 directions for restoring the drowned are obsolete; use current first-aid guidance.
+- **Known by title only, nobody has opened these yet:** [Nautical astronomy, latitude, longitude & azimuth, Sumner's method, Marcq St. Hi](https://archive.org/details/NauticalAstronomy); [ICS Practical Astronomy Part 1](https://archive.org/details/ics-practical-astronomy-part-1); [ICS Practical Astronomy Part 2](https://archive.org/details/ics-practical-astronomy-part-2); [THE_ARMY_TECHNICAL_MANUAL_TM5-442_PRECISE_ASTRONOMIC_SURVEYS](https://archive.org/details/armytechnicalman003486mbp); [Space Navigation Handbook NAVPERS 29888](https://archive.org/details/space-navigation-handbook-navpers-29888-searchable)
 
 ## T449 Reading and recovering old maps
 
@@ -401,6 +409,7 @@ Which field-built levelling method gives a reliable fall for irrigation channels
 - [Surveying: A Plane Table Manual, D. B. Wainwright, U.S. Coast and Geodetic Survey (1899)](https://archive.org/details/surveyingplaneta00wainrich), 1899
 - [FM 3-25.26 (FM 21-26) Map Reading and Land Navigation, US Army (2001)](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation), no year. Leans on its drawings. Careful: Dated 2001: GPS and declination figures need current updates.
 - [FM 3-25.26 (FM 21-26) Map Reading and Land Navigation, US Army, 2001](https://archive.org/details/Map_Reading_and_Land_Navigation_FM_3-25.26), no year. Leans on its drawings. Careful: GPS and declination details are 2001-era; check current receiver and map data.
+- **Known by title only, nobody has opened these yet:** [Surveying and Levelling Instruments, Theoretically and Practically Described. Fo](https://www.gutenberg.org/ebooks/63834)
 
 ## T451 Sundial and noon marking for time of day
 
@@ -440,6 +449,7 @@ Which local sky and wind signs predict rain or frost within a day, and how often
 - [The Shepherd of Banbury's Rules to Judge of the Changes of the Weather, John Claridge, 1744 (MDCCXLIV printing)](https://archive.org/details/b3053625x), 1744. Careful: Folk weather signs and 1744 causal theories are unreliable as sole forecasts.
 - [American Practical Navigator: An Epitome of Navigation, Vol. 1 (DMA, 1977; frontispiece Nathaniel Bowditch)](https://archive.org/details/DTIC_ADA082196), 1977. Careful: Radio and satellite navigation chapters describe superseded systems; use current publications.
 - [Weather Folk-lore and Local Weather Signs, Edward B. Garriott, U.S. Weather Bureau Bulletin 33 (1903)](https://openlibrary.org/works/OL1464551W), 1903. Careful: Many sayings the book itself calls superstition; regional signs may not transfer.
+- **Known by title only, nobody has opened these yet:** [ERIC ED132310: Aerographer's Mate 3 & 2. Rate Training Manual and Nonresident Ca](https://archive.org/details/ERIC_ED132310); [ERIC ED105253: Aerographers Mate 1 & C: Rate Training Manual.](https://archive.org/details/ERIC_ED105253)
 
 ## T456 Receiving distant broadcasts with salvaged radios
 
@@ -458,6 +468,7 @@ Which wire length, height, and insulator layout gives usable range with the wire
 - **Needs first:** copper or aluminum wire, ceramic or wood insulators, tall poles
 - [Experimental Wireless Stations: Their Theory, Design, Construction and Operation (1912), author not shown in sample](https://openlibrary.org/works/OL17319825W), 1912. Leans on its drawings. Careful: High-voltage spark apparatus and 1912 grounding advice; verify before use.
 - [A Practical Guide to the Design and Construction of a Single Wire Beverage Antenna, H. L. Spong, RAE-TM-RAD-NAV-137 (1980)](https://archive.org/details/DTIC_ADA095852), 1980
+- **Known by title only, nobody has opened these yet:** [TM 11-666 Department of the Army Technical Manual: Antennas and Radio Propagatio](https://archive.org/details/tm11666departmen00depa)
 
 ## T458 Powering radio sets without the grid
 
@@ -475,6 +486,7 @@ Which daytime signal method, such as flags or mirrors, reaches the next village 
 - **Needs first:** cloth for flags, polished mirror glass, relay runners and posts
 - [Manual of Visual Signaling of the U.S. Signal Corps (Manual No. 6), 1905, Daniel John Carr](https://openlibrary.org/works/OL17333510W), 1905. Leans on its drawings. Careful: Acetylene carbide lantern handling; gas and fire hazards, outdated methods.
 - [An Improved Method in the Art of Signalling for Military & Scientific Purposes (Finley's Heliotrope), 1887, American Helio-Telegraph Co.](https://archive.org/details/animprovedmetho00finlgoog), 1887
+- **Known by title only, nobody has opened these yet:** [Signaling: Merit Badge Series](https://archive.org/details/signalingmeritba0000unse); [ERIC ED106512: Signalman 1 and C: Rate Training Manual. Revised.](https://archive.org/details/ERIC_ED106512)
 
 ## T460 Message format and delivery tracking
 
@@ -504,6 +516,7 @@ Which checks, in what order, locate the failed part fastest using only a multime
 - [IBM Mobile Systems HMM Vol 1 (1995); same text as Book 2, file labeled Compaq](https://archive.org/details/compaq-service-manual-cl57-1405x-45sl-n51xx-series.pdf), no year. Leans on its drawings. Careful: Describes 1995 laptops; parts and procedures are obsolete
 - [Amiga Computer Model 1000 Assembly Level Repair, Commodore-Amiga (1985)](https://archive.org/details/Amiga_Computer_Model_1000_Assembly_Level_Repair_1985_Commodore), 1985. Leans on its drawings
 - [Atari 600XL Computer Field Service Manual, Rev 1 (1983)](https://archive.org/details/Atari600XLComputerFieldServiceManualRev1), 1983. Leans on its drawings
+- **Known by title only, nobody has opened these yet:** [Troubleshooting Electronic Equipment V1, NAVPERS 93083A-1](https://archive.org/details/TroubleshootingElectronicEquipmentV193083A1); [Troubleshooting Electronic Equipment V2, NAVPERS 93083A-2](https://archive.org/details/TroubleshootingElectronicEquipmentV293083A2); [Troubleshooting Electronic Equipment V3, NAVPERS 93083A-3](https://archive.org/details/TroubleshootingElectronicEquipmentV393083A3)
 - **Page built:** [Diagnosing faults on circuit boards](../../pages/organization/T462-diagnosing-faults-on-circuit-boards.md)
 
 ## T463 Soldering and rework with hand tools
@@ -561,6 +574,7 @@ Which common faults, such as failed capacitors, dead fans, or worn batteries, ca
 - [Epson QX-10 Technical Manual: Troubleshooting (1983)](https://archive.org/details/bitsavers_epsonQX10QroubleshootingMay83_2689958), 1983. Careful: Discharge resistor value garbled in scan; verify before handling CRT anode.
 - [AN/GRR-17 R-1490 Shortwave receiver Operation and Maintenance Manual (1968)](https://archive.org/details/tm-05866-a-15-sep-1968), 1968. Leans on its drawings
 - [Technical Service Manual for Micromoog/Multimoog synthesizers (Manual No. 993 040188 002), Moog](https://archive.org/details/synthmanual-moog-micromoog-and-multimoog-service-notes), no year. Leans on its drawings
+- **Known by title only, nobody has opened these yet:** [Television servicing/repair](https://archive.org/details/televisionservic00belt)
 - **Page built:** [Hand-tool repair of electronics](../../pages/organization/T468-hand-tool-repair-of-electronics.md)
 
 ## T469 Verifying digital data backups
@@ -610,6 +624,7 @@ Which mix of hand tools and water carriers holds a small fire to under ten minut
 - **Needs first:** beaters and rakes, buckets and cistern, drill timing sheet
 - [Fire Safety Training Handbook, Montgomery County Dept. of Fire and Rescue Services (1970s; author not printed)](https://eric.ed.gov/?id=ED145260), no year
 - [Water in Fire Control: Basic Training Course, Bureau of Land Management and Forest Service, 1975](https://eric.ed.gov/?id=ED112050), 1975
+- **Known by title only, nobody has opened these yet:** [Fire prevention and fire extinction](https://www.gutenberg.org/ebooks/26440); [THE_ARMY_TECHNICAL_MANUAL_TM5-315_FIREFIGHTING_AND_RESCUE_PROCEDURES_IN_THEATERS](https://archive.org/details/armytechnicalman003468mbp); [The Army Technical Manual Tm5-315 Firefighting And Rescue Procedures In Theaters](https://archive.org/details/in.ernet.dli.2015.204102)
 
 ## T475 Night watch and neighborhood patrols
 
@@ -627,6 +642,7 @@ Which nearby water source can be made safe with the fewest boiling or filtering 
 - [Water and its Purification: a handbook for local authorities, sanitary officers and others (1902), author not shown in sample](https://archive.org/details/wateranditspuri00ridegoog), 1902. Careful: 1902 water standards and treatments are outdated; verify before use.
 - [Healthy villages: a guide for communities and community health workers (WHO, 2002)](https://archive.org/details/healthyvillagesg00howarich), 2002
 - [Water Supplies: their purification, filtration, and sterilisation; a handbook for the use of local and municipal authorities (1914). Author not shown in sample.](https://archive.org/details/watersuppliesth00ridegoog), 1914. Careful: Dated 1914 chemistry; some chemical dosing and sterilisation methods are obsolete or unsafe.
+- **Known by title only, nobody has opened these yet:** [Cholera and the Water Supply in the South Districts of London in 1854](https://www.gutenberg.org/ebooks/66507)
 
 ## T477 Salvaging and reusing building materials
 
@@ -645,6 +661,8 @@ Which crops give the most calories per labour hour in this climate, given the se
 - [Victory Garden Leader's Handbook, U.S. Department of Agriculture (1943), library copy](https://archive.org/details/VictoryGardenLeadersHandbook-nsia), 1943. Careful: 1943 food-preservation methods are outdated; use current tested guidance.
 - [Renovation of Worn-Out Soils, W. J. Spillman, USDA Farmers' Bulletin No. 245 (1906)](https://archive.org/details/CAT87201666), 1906. Careful: Pre-1910 soil science; check fertility advice before relying on it.
 - [Planning the Home Vegetable Garden: Growing Early Plants, Cornell Reading Course, Robert Bier, 1919](https://archive.org/details/PlanningTheHomeVegetableGardenGrowingEarlyPlants), 1919. Careful: 1919 fertilizer ratios and crop advice are dated; verify before use.
+- **Known by title only, nobody has opened these yet:** [Three Acres and Liberty](https://www.gutenberg.org/ebooks/4509); [The Home Acre](https://www.gutenberg.org/ebooks/5418); [Home Vegetable Gardening A Complete and Practical Guide to the Planting and Care](https://www.gutenberg.org/ebooks/7123); [The Practical Garden-Book Containing the Simplest Directions for the Growing of ](https://www.gutenberg.org/ebooks/34602); [Farm Gardening with Hints on Cheap Manuring Quick Cash Crops and How to Grow The](https://www.gutenberg.org/ebooks/36064); [The Vegetable Garden: What, When, and How to Plant](https://www.gutenberg.org/ebooks/43531)
+- **Page built:** [Growing food with hand tools](../../pages/organization/T478-growing-food-with-hand-tools.md)
 
 ## T479 Building latrines to stop epidemics
 
@@ -660,6 +678,7 @@ Which trades are most urgent to revive, and how many apprentices per master can 
 
 - **Handbook cover:** thin (0 mapped). Works found: 671, likely useful: 8 to 18.
 - **Needs first:** surviving master craftspeople, basic hand tools, skills census list
+- **Known by title only, nobody has opened these yet:** [Pictorial Apprenticeship Program Handbook: A Project Planning Strategy for Preli](https://archive.org/details/micro_IA41153538_0623)
 
 ## T617 Community health workers and medicine stores
 
@@ -697,6 +716,7 @@ What private reporting path, safe sleeping space and outside referral will prote
 
 - **Handbook cover:** thin (0 mapped). Works found: 16k, likely useful: 173 to 408.
 - **Needs first:** private reporting room, lockable sleeping space, trained listeners
+- **Known by title only, nobody has opened these yet:** [TO ESTABLISH POLICIES AND PROCEDURES IN THE PEACE CORPS TO PROVIDE FOR THE SAFET](https://archive.org/details/gov.gpo.fdsys.CHRG-112hhrg68445)
 
 ## T622 Disability access in work and meetings
 
@@ -782,6 +802,7 @@ What quarantine length and trigger rules reduce disease spread without halting t
 - **Handbook cover:** thin (1 mapped). Works found: 1,084, likely useful: 12 to 25.
 - **Needs first:** health log, isolation shelter, water test kit
 - [A Manual of Nursing, Medical and Surgical (1885)](https://archive.org/details/amanualnursingm01cullgoog), 1885. Careful: 1885 remedies (carbolic antisepsis, purgatives) are outdated; verify before use.
+- **Known by title only, nobody has opened these yet:** [A Short Discourse Concerning Pestilential Contagion, and the Methods to Be Used ](https://www.gutenberg.org/ebooks/54843); [An Authentick Account of the Measures and Precautions Used at Venice By the Magi](https://www.gutenberg.org/ebooks/65479)
 
 ## T675 keeping a library useful for a hundred years
 
