@@ -4,6 +4,13 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Standing water in rice fields can breed malaria mosquitoes and, in some regions, carry bilharzia worms and leptospirosis. Cover cuts, and use nets at night.
+- Rice husks are not digestible, and people who live mostly on white rice can get beriberi. Eat it brown or parboiled when you can.
+
 ## Short answer
 - Upland rice before terracing averaged 142 kg/rai at Doi Om Pai, Mae Chaem, Chiang Mai [F10]. Shifting-cultivation plots above 800 m in Mae Tuen, Omkoi, averaged 354.8 kg/rai per year [F5].
 - Terracing sloping highland fields in northern Thailand can double rice yield [F11].

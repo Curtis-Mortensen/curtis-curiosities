@@ -4,6 +4,12 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Some trials used factory pesticides. This card is not a guide to using them safely, and most communities will have none. Look first for the weeding, rotation and clean-seed steps.
+
 ## Short answer
 - In the Colombian Caribbean dry tropical forest (Bolívar, Córdoba, Magdalena, Sucre), sow in September to October so harvest falls in the dry season, which helps dry the capsules and collect seed [F59, F49].
 - Sow 5 to 7 seeds per spot, then thin to one plant 10 days after sowing. Plant rows 0.5 m apart with 0.25 m between plants, about 80,000 plants per hectare [F50, F51].

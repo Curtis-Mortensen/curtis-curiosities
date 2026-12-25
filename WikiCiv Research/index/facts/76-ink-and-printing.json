@@ -1,0 +1,343 @@
+{
+ "question": "How do we make lasting ink and print pages by hand?",
+ "parts": [
+  "Carbon ink and iron gall ink recipes",
+  "Will the ink last, and how to test it",
+  "Printing ink",
+  "Setting type and printing on a hand press",
+  "Cleaning, paper and care"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "The American Handbook of Printing (1909)",
+   "link": "https://archive.org/details/TheAmericanHandbookOfPrinting",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "not stated",
+   "facts_kept": 10
+  },
+  {
+   "id": "S2",
+   "title": "Inks: Their Composition and Manufacture (Mitchell and Hepworth, 1904)",
+   "link": "https://archive.org/details/inkstheircomposi00mitcrich",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "The document carries \"[All rights reserved]\" on its title page (Mitchell and Hepworth, 1904, printed by Ballantyne, Hanson, London and Edinburgh).",
+   "facts_kept": 15
+  }
+ ],
+ "facts": [
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "The most common size of book paper is 25 by 38 inches.",
+   "quote": "The most common size of book paper is 25x38 inches.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Book papers (books, catalogs, pamphlets); the most common size only",
+   "part": 5,
+   "id": "F1",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Book paper in the 25 by 38 inch size is available from 30 to 120 pounds per ream of 500 sheets, with lighter weights in machine finish and heavier weights in coated stock.",
+   "quote": "All of the weights from 30 to 120 pounds to the ream (500 sheets) can be had in this size, the lighter weights being in machine finish and the heavier weights in coated stock.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Book paper, 25x38 inch size only",
+   "part": 5,
+   "id": "F2",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Writing paper is sized by mixing glue, alum and starch into the pulp so that writing ink does not spread.",
+   "quote": "A sizing composed of glue, alum, starch, etc., is mixed with the pulp to prevent the writing ink from spreading.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Writing papers; the document gives no proportions",
+   "part": 2,
+   "id": "F3",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Early printed books used paper made from linen rags and sized by dipping each sheet in a tub of thin glue solution.",
+   "quote": "made from linen rags and sized by dipping each sheet in a tub containing a thin solution of glue.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Paper of Gutenberg and other early printed books; the document gives no glue strength",
+   "part": 5,
+   "id": "F4",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Lithographic printing ink is made from soap, tallow, wax, shellac and lampblack, as a liquid for pen work or a solid chalk.",
+   "quote": "The ink now used is composed of the same ingredients as that used by Senefelder one hundred years ago: Soap, tallow, wax, shellac and lampblack. It is made as a liquid for use with the pen, and in solid state for use as a chalk.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Lithographic ink only; no amounts or proportions are given",
+   "part": 3,
+   "id": "F5",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Lithographic stones are three or four inches thick, with the edges generally rounded.",
+   "quote": "Stones are three or four inches thick, and the edges are generally rounded.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Stones used for lithographing",
+   "part": 4,
+   "id": "F6",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "To grain a lithographic stone for a stipple or crayon effect, rub silver sand onto the surface with a circular piece of stone.",
+   "quote": "if it is to be grained (a stipple or crayon effect) silver sand is rubbed on it with a circular piece of stone.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Only when a stipple or crayon effect is wanted",
+   "part": 4,
+   "id": "F7",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Ordinary lithographic transfer paper is coated with plaster-of-paris to which flour and glue are added to make the surface slightly adhesive.",
+   "quote": "Ordinary transfer paper is coated with plaster-of-paris, to which is added flour and glue to make the surface slightly adhesive.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Ordinary transfer paper; the document says other papers suit other transfer methods",
+   "part": 4,
+   "id": "F8",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "To transfer a drawing to a lithograph stone, dampen the drawing or print, lay it face down on the stone, and apply pressure.",
+   "quote": "The drawings or prints are transferred to the lithograph stone by being dampened, laid face down and subjected to pressure.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Transfer method; design drawn on paper in natural position",
+   "part": 4,
+   "id": "F9",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "To keep non-image areas from printing, wash the lithographic stone with aqua fortis (nitric acid and water) and gum arabic, which slightly etches the stone.",
+   "quote": "the surface is washed with aqua fortis (a solution of nitric acid and water) and gum arabic. The acid etches, or roughens, the stone slightly",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Preparing a lithographic stone; the acid dilution is not given, and nitric acid is corrosive",
+   "part": 4,
+   "id": "F10",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Dioscorides gave the proportion of soot to gum for an ancient carbon ink as three parts soot to one part gum.",
+   "quote": "Dioscorides * gives the proportions of soot to gum as three to one.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Greek and Latin carbon inks, as described by Dioscorides",
+   "part": 1,
+   "id": "F11",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "To make Baudrimont's soluble glass ink, intimately mix sodium silicate with 10 per cent lamp-black.",
+   "quote": "This is an intimate mixture of soluble glass (sodium silicate) with 10 per cent, of lamp-black.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Baudrimont's soluble glass ink",
+   "part": 1,
+   "id": "F12",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Dilute the soluble glass ink until its specific gravity is about 1.270, so it flows freely from the pen.",
+   "quote": "Ink having a specific gravity of 1.270 flows freely from the pen and gives very black writing.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Ink prepared from commercial sodium silicate; the commercial silicate ink was too thick and needed dilution",
+   "part": 1,
+   "id": "F13",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "After writing with soluble glass ink, treat the dried paper with dilute acetic acid, then wash it thoroughly with water to remove sodium carbonate.",
+   "quote": "by first treating the written paper with dilute acetic acid, and then thoroughly washing it with water.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Baudrimont's soluble glass ink, to remove sodium carbonate formed by carbon dioxide in the air",
+   "part": 1,
+   "id": "F14",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "For the Schluttig and Neumann standard ink, dissolve 23.4 g gallotannic acid, 7.7 g gallic acid, 10 g gum, 2.5 g hydrochloric acid and 30 g ferrous sulphate in one litre of water.",
+   "quote": "Gallotannic acid, 23.4 grms. ; gallic acid, 7.7 grms. ; gum, 10 grms. ; hydrochloric acid, 2.5 grrns. ; and ferrous sulphate, 30 grms. in a litre of water.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Schluttig and Neumann's standard ink for the colorimetric comparison",
+   "part": 1,
+   "id": "F15",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Let the standard ink stand for not less than four days, then decant it.",
+   "quote": "standing for not less than four days, this ink is decanted",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Schluttig and Neumann's standard ink",
+   "part": 1,
+   "id": "F16",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "When comparing an unknown ink in the stripe test, use 10 to 15 c.c. of it against the standard ink.",
+   "quote": "In testing an unknown ink, 10 to 15 c.c. are compared with the standard ink",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Schluttig and Neumann's stripe test",
+   "part": 2,
+   "id": "F17",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Set the dried stripe test paper in light and air, then compare the stains with the standard after eight days.",
+   "quote": "after eight days the stains are compared with the standard stains with regard to their colour",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Schluttig and Neumann's stripe test, paper exposed to light and air",
+   "part": 2,
+   "id": "F18",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Rub a Chinese ink stick on the palette: a faint sound means good quality, while a loud noise means inferior ink.",
+   "quote": "rubbing the tablet on the palette. If only a faint sound is heard the ink is considered to be of good quality",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Chinese Indian ink tablets, as tested by the Chinese",
+   "part": 2,
+   "id": "F19",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Rub Indian ink with water; good ink gives a uniform liquid free from coarse particles or flakes.",
+   "quote": "When rubbed with water, Indian ink should yield a uniform liquid, free from coarse particles or flakes.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Indian ink rubbed with water",
+   "part": 2,
+   "id": "F20",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "To test ink made from pine soot, float a fragment in water and time how long it stays submerged; the longer, the better the quality.",
+   "quote": "leaving a fragment in water, and noting the time before it rose to the surface. The better the quality the longer the ink was said to remain submerged.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Ink made from pine soot, test recommended by Julien",
+   "part": 2,
+   "id": "F21",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "A good Indian ink should not lose its intensity or brilliancy on keeping and should colour paper a brilliant black.",
+   "quote": "A good ink should not lose its intensity or brilliancy on keeping, and should colour paper a brilliant black.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Chinese Indian ink",
+   "part": 2,
+   "id": "F22",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Add strong hydrochloric acid: an ordinary iron gall ink fades quickly, but ink containing indigo stays blue even after boiling.",
+   "quote": "An ordinary iron gall ink is rapidly decolorised on tbe addition of strong hydrochloric acid, but if indigo be present the liquid remains blue, even after being boiled with the reagent.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Iron gall inks, with and without indigo",
+   "part": 2,
+   "id": "F23",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Logwood in an ink is identified when the colour turns bright red after adding hydrochloric acid.",
+   "quote": "The presence of logwood in an ink is readily identified by the colour changing to bright red on the addition of hydrochloric acid",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Inks containing logwood",
+   "part": 2,
+   "id": "F24",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "If dried Baudrimont ink writing is left twelve hours before immersion in water, much less pigment is washed out.",
+   "quote": "If the writing be left for twelve hours before immersion in water much less of the pigment is removed.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Baudrimont's soluble glass ink writing on paper",
+   "part": 2,
+   "id": "F25",
+   "usefulness": 2
+  }
+ ],
+ "quotes_not_found": 1,
+ "rejected_by_checker": [
+  {
+   "id": "S1/4",
+   "why": "Quote ties wetting paper to the time before halftone/coated papers (late 19th c.), not to the end of the hand press era. Time reference differs."
+  },
+  {
+   "id": "S2/9",
+   "why": "Drops the condition that such ink must also give equally satisfactory test results; 0.6% iron is not sufficient alone."
+  }
+ ]
+}

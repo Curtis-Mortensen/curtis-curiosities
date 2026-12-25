@@ -4,6 +4,13 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- **Mouldy maize can carry poisons that cooking does not destroy.** Dry it well, sort out mouldy grains and see [card 63](../63-mouldy-grain.md).
+- People who live mostly on maize can get pellagra. Cooking the grain with lime or clean wood ash, and eating beans, helps prevent it. See [card 65](../65-missing-vitamins.md).
+
 ## Short answer
 - Sow later than spring grains, because maize is a heat-loving crop [F15]. Trial sowing dates: 2 May 2013 and 24 April 2014 at 1,200 m in Yozgat [F1]. North Caucasus trials sowed in the third decade of April; South Urals trials in the second decade of May [F26].
 - Plant 70 cm between rows and 17 cm between plants in the row [F2]. Handbook optimum under adequate moisture and fertility: 40,000–60,000 plants per hectare [F67].
@@ -117,7 +124,7 @@ Tools: a sieve, a ruler, a container, and a scale if you have one.
 - 1 acre is 0.4 hectare, and 1 pound per acre is about 1.1 kg per hectare.
 - 1 US bushel is about 35 litres: roughly 27 kg of wheat, 25 kg of shelled maize or 20 kg of rice in the husk.
 - 1 metric quintal is 100 kg.
-- 1 centner (also written s/ha, c/ha or hwt) is 100 kg in these sources.
+- 1 centner (also written s/ha or c/ha) is 100 kg in these sources.
 - 1 tonne per hectare is 100 grams per square metre.
 
 ## Sources

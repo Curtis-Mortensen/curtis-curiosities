@@ -1,0 +1,150 @@
+{
+ "question": "How do we teach adults to read and write with almost no materials?",
+ "parts": [
+  "Finding out what a learner can already do",
+  "First lessons: from speech and stories to print",
+  "Letters and sounds",
+  "Writing",
+  "Class size, timing and checking progress"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Teaching ESL Literacy to Adults: A Guide for Adult Literacy Teachers (1993)",
+   "link": "https://files.eric.ed.gov/fulltext/ED376745.pdf",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "© Language Training Centre 1993 (text in the document: \"© Language Training Centre 1993\"). Source is ERIC ED 376 745, Colman and Schiffmann, University of New England.",
+   "facts_kept": 10
+  }
+ ],
+ "facts": [
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Each stage has two assessment tasks for reading and writing, and a learner who completes both tasks has finished that stage.",
+   "quote": "Two assessment tasks are provided at each stage for both reading and writing. The successful completion of both tasks by a learner would indicate that the learner has completed that stage of development.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "ESL literacy assessment in the English literacy stages described in Section 3.3 of this guide",
+   "part": 1,
+   "id": "F1",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "If a learner cannot yet talk well in English, use the first-language literacy form, which is available in 15 community languages in Appendix 1.",
+   "quote": "a simple form in 15 community languages is included in Appendix 1.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Used when assessment in the learner's first language (L1) is not possible due to limited oral English ability; the form shows whether the learner has completed Stage 1 of literacy in L1",
+   "part": 1,
+   "id": "F2",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "A Stage 1 writer should be able to copy all letters of the English alphabet in upper and lower case.",
+   "quote": "Can copy all letters of the English alphabet in upper and lower case.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "English writing at Stage 1 of the ESL literacy assessment",
+   "part": 1,
+   "id": "F3",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Band B learners have completed at least six years of schooling.",
+   "quote": "Students referred to in this book as Band B learners-have all completed at least six years of schooling",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Learners classed as Band B in this guide, whatever their first language",
+   "part": 1,
+   "id": "F4",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "At Stage 2 of English writing, a learner should be able to write two or three sentences on a familiar topic with few mistakes in spelling, punctuation, sentence structure or script.",
+   "quote": "Can write two or three sentences on a familiar topic with few mistakes in spelling, punctuation, sentence structure or script.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "English writing at Stage 2 of the ESL literacy assessment",
+   "part": 4,
+   "id": "F5",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "At Stage 2, a learner should be able to write two or three sentences describing a picture.",
+   "quote": "Can write two or three sentences (as above), describing a picture.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "English writing at Stage 2 of the ESL literacy assessment",
+   "part": 4,
+   "id": "F6",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "For Band A learners, use pictures and other contextual clues to help them work out the meaning of texts.",
+   "quote": "The use of contextual clues, especially pictures, will provide hints to the meaning of texts.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Band A learners (limited or no literacy in first language, and/or a non-Roman script for L1)",
+   "part": 2,
+   "id": "F7",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Tell Band B learners that reading does not require understanding every word.",
+   "quote": "Discourage the attitude that reading involves understanding every word.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Band B learners, who have at least six years of schooling and literacy in their first language",
+   "part": 2,
+   "id": "F8",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Learners at Stage 2 and 3 can usually be taught in an ordinary adult literacy class if the teacher plans carefully.",
+   "quote": "Generally speaking the Stage 2 and 3 learner can be accommodated, with careful planning, in the adult literacy class.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Learners at Stage 2 and 3 of English literacy; Stage 1 learners may need separate help such as the AMES Home Tutor program",
+   "part": 5,
+   "id": "F9",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Band A learners may need to be taught separately at first.",
+   "quote": "it may be necessary initially to work separately with these students since they may lack many of the",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Band A learners, who have limited or no literacy in their first language and/or use a non-Roman script for L1",
+   "part": 5,
+   "id": "F10",
+   "usefulness": 2
+  }
+ ],
+ "quotes_not_found": 0,
+ "rejected_by_checker": [
+  {
+   "id": "S1/7",
+   "why": "The quote is step (vi) of a sequence; the source places copying after discussion, analysis, cloze and reconstruction, so it does not start the lesson."
+  }
+ ]
+}

@@ -4,6 +4,14 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- **Mouldy maize can carry poisons that cooking does not destroy.** Dry it well, sort out mouldy grains and see [card 63](../63-mouldy-grain.md).
+- People who live mostly on maize can get pellagra. Cooking the grain with lime or clean wood ash, and eating beans, helps prevent it. See [card 65](../65-missing-vitamins.md).
+- Some trials used factory pesticides. This card is not a guide to using them safely, and most communities will have none. Look first for the weeding, rotation and clean-seed steps.
+
 ## Short answer
 - Sow maize at 3 kg of seed per decare (kg/da), which is 30 kg per hectare, in the Antalya trials [F2].
 - Trial plots in Antalya used rows 70 cm apart [F5]. Under adequate moisture and fertility, optimum populations are about 40,000–60,000 plants per hectare [F44]; a Dutch trial thinned to 9.2 plants per m² (about 92,000/ha), above that range [F39].

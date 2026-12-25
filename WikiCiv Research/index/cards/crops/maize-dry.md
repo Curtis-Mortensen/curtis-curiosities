@@ -4,6 +4,13 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- **Mouldy maize can carry poisons that cooking does not destroy.** Dry it well, sort out mouldy grains and see [card 63](../63-mouldy-grain.md).
+- People who live mostly on maize can get pellagra. Cooking the grain with lime or clean wood ash, and eating beans, helps prevent it. See [card 65](../65-missing-vitamins.md).
+
 ## Short answer
 - Local sowing calendars (calculated from many years of temperature data, not field observations): daily mean temperature is estimated to pass 3 °C on 19 Feb in Bukhara and 17 Feb in Qorako‘l [F41]. In an irrigated Uzbek trial, main-crop sowing on 12 March gave the highest yield, 66.5 to 69.8 s/ha [F13].
 - Plant 40,000 to 60,000 plants per hectare when moisture and fertility are adequate. Plant fewer when moisture is low [F55].
@@ -117,7 +124,7 @@ Tools: a 1/4 m² quadrat (for example, a 50 × 50 cm frame), a pen and paper.
 ## Units on this card
 - 1 acre is 0.4 hectare, and 1 pound per acre is about 1.1 kg per hectare.
 - 1 US bushel is about 35 litres: roughly 27 kg of wheat, 25 kg of shelled maize or 20 kg of rice in the husk.
-- 1 centner (also written s/ha, c/ha or hwt) is 100 kg in these sources.
+- 1 centner (also written s/ha or c/ha) is 100 kg in these sources.
 - 1 hm² is 1 hectare.
 - 1 tonne per hectare is 100 grams per square metre.
 

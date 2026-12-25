@@ -4,6 +4,14 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Do not eat grain with hard, dark purple grains in it. That is ergot, and it is poisonous.
+- **Formalin (formaldehyde) is a strong poison.** Work outdoors, protect eyes and skin, and never eat or feed treated seed.
+- **Phosphine gas and phosphide tablets kill people**, also in rooms next to the store. Never use them in or near a home. Airtight containers do the same job.
+
 ## Short answer
 - In one 2012 Trelleborg (Skåne) trial with variety Julius, 190 kg/ha seed gave 309 viable kernels/m² (thousand-kernel weight 59 g, germination 95%) [F4].
 - Drill no deeper than 2 inches; 1.5 inches is better for winter grain, and where soil is mellow in some places and hard in others, drills can sow too deep [F50]. In light, dry soil, sow no shallower than 2 inches [F51].

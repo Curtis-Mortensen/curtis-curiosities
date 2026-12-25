@@ -4,6 +4,14 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- **Mouldy maize can carry poisons that cooking does not destroy.** Dry it well, sort out mouldy grains and see [card 63](../63-mouldy-grain.md).
+- People who live mostly on maize can get pellagra. Cooking the grain with lime or clean wood ash, and eating beans, helps prevent it. See [card 65](../65-missing-vitamins.md).
+- Some trials used factory pesticides. This card is not a guide to using them safely, and most communities will have none. Look first for the weeding, rotation and clean-seed steps.
+
 ## Short answer
 - Sow at the start of the rains. Sierra Norte of Ecuador highlands: September to mid-January [F1]. Embu, Kenya: October for the short rains, harvest in April [F11]. Tenejapa highland area (Huixtán-Larraizar), Mexico: sow after the last frost, which falls in February or March [F29].
 - In Ecuadorian highlands, using a digging stick (espeque) carefully, plant one seed per hill, rows 0.7–0.8 m apart and plants 0.18–0.25 m apart, to reach over 60,000 plants per hectare [F3]. A Kenya trial used 75 cm between rows and 25 cm between plants [F12].

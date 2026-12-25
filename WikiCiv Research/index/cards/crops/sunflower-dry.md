@@ -111,6 +111,7 @@ Tools: tape measure or string marked in cm, a stick, notebook, pencil.
 
 ## Units on this card
 - 1 acre is 0.4 hectare, and 1 pound per acre is about 1.1 kg per hectare.
+- 1 centner (also written s/ha or c/ha) is 100 kg in these sources.
 - 1 tonne per hectare is 100 grams per square metre.
 
 ## Sources

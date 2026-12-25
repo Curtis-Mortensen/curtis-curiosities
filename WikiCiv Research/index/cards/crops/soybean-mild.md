@@ -4,6 +4,13 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Never eat soybeans raw. They need long boiling, or fermenting after boiling.
+- Some trials used factory pesticides. This card is not a guide to using them safely, and most communities will have none. Look first for the weeding, rotation and clean-seed steps.
+
 ## Short answer
 - In the 2009 Jyndevad organic trial, sowing depth was 4 cm and the target was 70 plants per m² [F4, F2].
 - The 2009 Danish trial used expected emergence of 90–95% for Austrian varieties and 80% for others [F2, F3]. The page gives no seed-rate formula for other densities; its only example is 65 kg/ha for 450,000 plants/ha at 9,000 seeds/kg [F37].

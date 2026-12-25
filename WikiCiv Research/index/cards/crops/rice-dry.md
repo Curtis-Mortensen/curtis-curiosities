@@ -4,6 +4,14 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Standing water in rice fields can breed malaria mosquitoes and, in some regions, carry bilharzia worms and leptospirosis. Cover cuts, and use nets at night.
+- Rice husks are not digestible, and people who live mostly on white rice can get beriberi. Eat it brown or parboiled when you can.
+- Some trials used factory pesticides. This card is not a guide to using them safely, and most communities will have none. Look first for the weeding, rotation and clean-seed steps.
+
 ## Short answer
 - Sow between 20 April and 5 May, the window that gave the best yield in the Diyarbakir trial (Southeastern Anatolia, 1988–1991). Sowing on 20 May or 5 June gave significantly lower yield. [F1, F2]
 - Dry-sowing seed rate: about 86 kg per dunum at the Mishkhab station (Najaf/Qadisiyah study), or 120 kg/ha hand-sown in drilled rows in an irrigated Nicaragua trial. These use different units and trials, so do not mix them. [F34, F22]

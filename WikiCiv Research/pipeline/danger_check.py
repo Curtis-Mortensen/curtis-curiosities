@@ -57,7 +57,8 @@ def check(card, found, lines, choose):
         if path.exists():
             answer = load(path)
         else:
-            answer = ask("danger check", f"{card} {start}", f"""People will stake their lives on this card: {found['question']}
+            try:
+                answer = ask("danger check", f"{card} {start}", f"""People will stake their lives on this card: {found['question']}
 A LINE may contain details that nobody ever read in the source. Go through each LINE word by word. For every method, tool, material, food, medicine, strength, body part, age, time, amount, unit, place and direction in it, find where the QUOTE or the PAGE AROUND IT of its facts says so. Report the line when:
 - a number, unit, material or direction differs from its quote,
 - it names a method, tool or condition that the page does not state (for example the page gives only a time, and the line says how to cook it),
@@ -70,6 +71,10 @@ LINES:
 
 FACTS BEHIND THEM:
 {shown}""", AUDIT, effort="medium")["problems"]
+            except RuntimeError:
+                # Haiku's safety filter sometimes refuses a group, for example about poisons. We do not work
+                # around it. Lines that nobody could check do not belong on a card, so they are left out.
+                answer = [{"id": str(n), "why": "the checker refused to read this group", "corrected_line": ""} for n in group]
             save(path, answer)
         with open(INDEX / "audited-lines.csv", "a", newline="") as f:
             for p in answer:

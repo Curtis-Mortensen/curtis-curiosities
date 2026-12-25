@@ -1,0 +1,395 @@
+{
+ "question": "How do we make and test grease and oil for wheels and machines from fats and seeds?",
+ "parts": [
+  "Rendering tallow and lard",
+  "Oils from seeds and animals",
+  "Grease and axle grease recipes",
+  "Which oil for which machine",
+  "Tests: thickness, acid, gumming, flash"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "A Treatise on the Manufacture of Soap and Candles, Lubricants and Glycerin (Carpenter, 1885)",
+   "link": "https://archive.org/details/cu31924031231610",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "There are no known copyright restrictions in the United States on the use of the text. (Source: archive.org, Cornell University Library scan.)",
+   "facts_kept": 13
+  },
+  {
+   "id": "S2",
+   "title": "A Practical Treatise on Friction, Lubrication, Fats and Oils (Dieterichs, 1916)",
+   "link": "https://archive.org/details/practicaltreatis00dietuoft",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "not stated",
+   "facts_kept": 16
+  }
+ ],
+ "facts": [
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "To remove colour from cotton-seed oil with caustic alkali, use a caustic soda solution at about 20° Tw. (13° B.).",
+   "quote": "A solution of caustic soda at about 20° Tw. (13° B.) is a suitable strength.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Refining and bleaching cotton-seed oil; the amount of alkali depends on the crude oil and should be found by a small preliminary test.",
+   "part": 2,
+   "id": "F1",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Cotton-seed oil can be decolourised by agitating it at about 140° F. (60° C.) with a sodium carbonate solution.",
+   "quote": "may be removed by agitation at about 140° F. (60° C.) with a solution of sodium carbonate.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Cotton-seed oil; the document says caustic alkali gives a better result.",
+   "part": 2,
+   "id": "F2",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "When washing an alkali-treated oil, repeat the clear-water washing and settling until the liquid at the bottom of the settlers is only slightly milky.",
+   "quote": "till the liquid at the bottom of the settlers is only slightly milky.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Purifying oil by alkaline washing and settling, with slightly alkaline water and then clear water.",
+   "part": 2,
+   "id": "F3",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "To remove lime from bone grease, boil it with a weak solution of sulphuric acid in lead-lined wooden tanks, then let the lime sulphate settle out.",
+   "quote": "with a weak solution of sulphuric acid, in lead-lined wooden tanks.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Bone fat (bone grease) after removal from the extractors.",
+   "part": 1,
+   "id": "F4",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "For the Dalican titration of tallow fatty acids, when the acids begin to crystallise, turn the thermometer three times to the right and three times to the left.",
+   "quote": "a rotary movement thrice to the right and thrice to the left, is given to the thermometer.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Dalican's titration (melting/solidification point) of fatty acids from tallow; the thermometer stem is divided into fifths of a degree C.",
+   "part": 5,
+   "id": "F5",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Record the titre as the temperature at which the thermometer stays stationary for at least 2 minutes.",
+   "quote": "to a point at which it remains stationary for at least 2 minutes.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Dalican's titration of fatty acids; the reading is the point of solidification.",
+   "part": 5,
+   "id": "F6",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Before weighing fatty acids for a tallow test, dry them by heating to at least 120 °C (248 °F) to remove water.",
+   "quote": "freed from water by exposure to at least 248° P. (120° C.)",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Weighing fatty acids from a weighed sample of tallow to detect impurities or fraudulent admixture.",
+   "part": 5,
+   "id": "F7",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "For the Chateau colour test, let 5 drops of the reagent act on 10 drops of the oil in a white capsule and observe at short intervals.",
+   "quote": "allow 5 drops of the reagent to act upon 10 drops of the oil in a white capsule",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Colour tests on oils; results can be disturbed by free fatty acids in the oil.",
+   "part": 5,
+   "id": "F8",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Fatty acids of refined cotton-seed oil melt at 97 °F (36 °C), while those of pure olive oil melt lower, so the melting point can show adulteration of olive oil.",
+   "quote": "The fatty acids of refined cotton-seed-oil melt at 97° F. (36° C), while those of pure olive-oil are fusible",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Melting-point test of fatty acids; the document warns that results depend on the method, so one method must be kept.",
+   "part": 5,
+   "id": "F9",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "To purify raw glycerin, heat it in a jacketed pan with ivory-black (animal charcoal), then distil it, and repeat the treatment as needed.",
+   "quote": "is heated in a jacketed pan with that kind of animal charcoal known as",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Raw glycerin of sp. gr. 1.240-1.245 as practised at Price's Candle Company's works.",
+   "part": 2,
+   "id": "F10",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Distil raw glycerin at as low a temperature as possible, usually about 227 °C (440 °F), in a copper still with superheated steam.",
+   "quote": "usually aboui; 440° F. (227° C).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Glycerin distillation at Price's Candle Company; the document notes the still is also heated externally.",
+   "part": 2,
+   "id": "F11",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Evaporate spent lye to about 44° Tw. (26° B., sp. gr. 1.220) to obtain raw glycerin.",
+   "quote": "Evaporation is continued to 44° Tw. (26° B., or 1 ■ 220 sp. gr.)",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Concentrating sweet-water to raw glycerin in an evaporateur universel or similar pan.",
+   "part": 2,
+   "id": "F12",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "In a six-run glycerin distillation, runs 1, 2 and 3 usually give pure glycerin.",
+   "quote": "Of the 6 runs, Nos. 1, 2, and 3 usually give pure glycerin,",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Price's Candle Company distillation; the number of runs depends on raw glycerin quality and purity required.",
+   "part": 2,
+   "id": "F13",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "To obtain tallow oil (liquid olein), melt the tallow and keep it in a warm room at about 80° to 90° F. for some hours so the stearin crystallizes.",
+   "quote": "keeping it in a warm room at a temperature of about 80° to 90° F. for some hours",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Tallow oil separation from tallow by melting and warm-room crystallization, before pressing in canvas or hair-cloth bags",
+   "part": 1,
+   "id": "F14",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Tallow melts between 113° F and 122° F and congeals between 98° F and 104° F.",
+   "quote": "It melts between 113° and 122° F. and congeals between 98° and 104° F.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Tallow from sheep and oxen",
+   "part": 2,
+   "id": "F15",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Lard oil becomes opaque at or below 32° F.",
+   "quote": "it becomes opaque at or below the temperature of 32° F.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Lard oil as obtained from lard",
+   "part": 2,
+   "id": "F16",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Bone fat can be obtained by steaming the bones at 50 to 60 pounds pressure in digesters for half an hour to an hour, then drawing off the fat.",
+   "quote": "they are subjected to steam heat of from 50 to 60 pounds pressure in digesters for from half an hour to an hour",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Bone fat from shank bones of cows, bullocks and horses, steam digester method",
+   "part": 1,
+   "id": "F17",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Neatsfoot oil solidifies at about 32° to 33° F.",
+   "quote": "and solidifies at about 32° to 33° F.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Neatsfoot oil from feet of cows, sheep and horses",
+   "part": 2,
+   "id": "F18",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "For a lubricating grease, heat 500 pounds of common red rosin oil for about one hour with about two pounds of calcium hydrate, then let it cool and skim it.",
+   "quote": "Common red rosin oil, say five hundred pounds, is heated for about one hour with about two pounds of calcium hydrate.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Most greases for lubricating, rosin oil and lime method",
+   "part": 3,
+   "id": "F19",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "To make lime soap, slowly heat and mix 100 pounds of crude rosin oil with about 80 pounds of hydrate of lime, boiling to a molasses-like consistency.",
+   "quote": "Lime soap is made by slowly heating and mixing 100 pounds of crude rosin oil with some 80 pounds of hydrate of lime",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Lime soap for rosin oil grease",
+   "part": 3,
+   "id": "F20",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "For rosin grease lime paste, slake about 10 pounds of quicklime with about 40 pounds of water, then sieve and let the fine paste settle.",
+   "quote": "lime paste is made by slaking say 10 pounds of quicklime with about 40 pounds of water",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Rosin grease lime paste; coarse particles removed by sieve",
+   "part": 3,
+   "id": "F21",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "For cold-process axle grease, saponification is most readily achieved at 64° to 68° F, using lime that contains 96 to 98 per cent calcium hydrate.",
+   "quote": "The lime used must be fat and contain up from 96 to 98 per cent, calcium hydrate.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Axle grease prepared in the cold way with slaked lime powder and rosin oil; the 64° to 68° F figure is from the same passage",
+   "part": 3,
+   "id": "F22",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "For a soap grease, heat about 15 to 20 pounds of filtered cylinder stock and about 15 pounds of heavy petroleum oil with 10 pounds of dried, cut common soap to about 230° to 240° F and stir until the soap dissolves.",
+   "quote": "are heated to about 230° to 240° F., and well stirred until all the soap is dissolved",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Soap and petroleum grease formula; the ingredient amounts are from the preceding sentence",
+   "part": 3,
+   "id": "F23",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Palm oil grease formula I: melt together 150 parts tallow, 100 parts palm oil, 25 parts soda and 160 parts water.",
+   "quote": "Melt together, tallow. 150 parts, palm oil 100, soda 25, water 160.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "German palm oil grease formula I; parts by weight as given",
+   "part": 3,
+   "id": "F24",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Lubricating oil running on machinery takes about twenty-five per cent less power than grease, and runs at about thirty to thirty-five per cent lower temperature.",
+   "quote": "it takes some twenty-five per cent less power to move machinery lubricated with oil than when lubricated with grease, and at a some thirty to thirty-five per cent lower temperature",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Machinery lubricated with oil compared with grease; based on the document's experiments",
+   "part": 4,
+   "id": "F25",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Tallow oil has a flash point of about 475° F to 500° F, depending on its quality.",
+   "quote": "Varying with its quality, it has a flash point of from 475° to 500° F.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Tallow oil",
+   "part": 5,
+   "id": "F26",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "To test sperm oil for cetin, add three ounces of distilled water after the acid step, shake well, and let it stand sixteen to twenty hours.",
+   "quote": "add three ounces of distilled water, shake well and allow to stand sixteen to twenty hours",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Sperm oil cetin test after shaking one part sulphuric acid of 1.84 specific gravity with four parts of oil",
+   "part": 5,
+   "id": "F27",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "For the alkali test, shake two volumes of caustic soda or potash solution of specific gravity 1.340 with four volumes of the oil to be tested, then let it stand.",
+   "quote": "A solution of caustic soda or potash of a specific gravity of 1.340 is prepared and two volumes of this solution are shaken up with four volumes of the oil to be tested.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Alkali test to tell pure fatty oil from hydrocarbon oil or a mixture",
+   "part": 5,
+   "id": "F28",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "In the alkali test, a mineral oil content as small as 2 per cent shows up as turbidity in the boiled solution with potash, alcohol and water.",
+   "quote": "Mineral oil will cause the solution to be turbid and even as small a quantity as 2 per cent, present will show itself this way.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Small-quantity test: boil a few drops of oil with a pea-size piece of caustic potash in 5 c.c. of alcohol, then add 3 to 4 c.c. of distilled water",
+   "part": 5,
+   "id": "F29",
+   "usefulness": 3
+  }
+ ],
+ "quotes_not_found": 0,
+ "rejected_by_checker": [
+  {
+   "id": "S1/8",
+   "why": "Olive-oil-smallest and linseed-largest rise is not in the quote or visible passage; essential test conditions are also omitted."
+  },
+  {
+   "id": "S2/12",
+   "why": "Omits the 'sufficient rosin' component the source formula requires for consistency; the ingredient list is incomplete."
+  },
+  {
+   "id": "S2/18",
+   "why": "Omits the step of boiling the mixture, constantly stirring, for about one hour; the procedure is incomplete without it."
+  }
+ ]
+}

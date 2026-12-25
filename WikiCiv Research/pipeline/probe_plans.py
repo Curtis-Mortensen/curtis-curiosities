@@ -166,3 +166,7 @@ P("47-growing-wheat-chosen-shelf", "How do we grow wheat, barley, rye and oats b
 
 # ---- The 25 life questions, each with a shelf chosen by the supervising model. See life_plans.py. ----
 PROBES += [P(id, question, "Chosen shelves give safer, fuller cards", topics, [], parts, {"chosen shelf": [BOOKS[b] for b in books]}, len(books)) for id, question, topics, parts, books in LIFE]
+
+# ---- 14 cards for topics that had nothing, with shelves chosen by hand. See thin_plans.py. ----
+from thin_plans import BOOKS as MORE_BOOKS, THIN
+PROBES += [P(id, question, "Topics with nothing at all can be filled from hand-picked books", topics, [], parts, {"chosen shelf": [MORE_BOOKS[b] for b in books]}, len(books)) for id, question, topics, parts, books in THIN]

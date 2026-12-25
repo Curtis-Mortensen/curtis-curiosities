@@ -4,6 +4,12 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Fresh olives are too bitter to eat and must be cured first. Lye used for curing burns skin and eyes.
+
 ## Short answer
 
 - Expect roughly 15 to 50 kg of olives per tree per harvest, varying with planting density, irrigation, cultivar and tree age; unpruned olive tends to bear one year in two. Expect unproductive establishment in years 1 to 7, which can double in drought [F33, F34].

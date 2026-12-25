@@ -1,0 +1,341 @@
+{
+ "question": "How do we ration food fairly for a whole town?",
+ "parts": [
+  "Counting people and issuing cards",
+  "Counting stocks and planning supply",
+  "Ration size, and extra for children, mothers and heavy workers",
+  "Shops, weighing and checks",
+  "Cheating, complaints and trust",
+  "Kitchens and camp life"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "The Baqubah Refugee Camp (1920)",
+   "link": "https://archive.org/details/baqubahrefugeecamp",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "not stated",
+   "facts_kept": 8
+  },
+  {
+   "id": "S2",
+   "title": "Food Rationing and the War (1943)",
+   "link": "https://archive.org/details/foodrationingwar00davi",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "not stated",
+   "facts_kept": 2
+  },
+  {
+   "id": "S3",
+   "title": "A Manual on the Organisation of Food Control and Rationing (India, 1944)",
+   "link": "https://archive.org/details/in.ernet.dli.2015.72311",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "not stated",
+   "facts_kept": 14
+  }
+ ],
+ "facts": [
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "The camp held a community of some 45,000 people, which is the scale planners had to provide for.",
+   "quote": "it is inevitable that in a community of some’ 45,000 souls. there",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Baqubah Refugee Camp, 1919 population as described by the author",
+   "part": 1,
+   "id": "F1",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Register and classify the people by fitness for work, because about 7,000 of the stronger males had already been taken for labour in Persia.",
+   "quote": "Since, however, some 7,000 of the more robust males had already been drawn upon in Persia, a very large",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Refugees arriving at Baqubah after earlier drafts of robust males in Persia; a careful registration and classification was judged essential",
+   "part": 1,
+   "id": "F2",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Issue flour, salt, rice, beans, peas, ghee, oil, tins of bully beef and vegetables to the tents, almost all of them daily.",
+   "quote": "they gave us in sufficient quantity flour, salt, rice, beans, pease, ghee, oil; tins of bully beef (often fresh meat)’ and .vegetables. Almost all these were issued daily.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Ration items at Baqubah camp; the document gives no quantity per person",
+   "part": 2,
+   "id": "F3",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Lay out each camp section with about fifty to sixty tents.",
+   "quote": "in each from fifty to ‘sixty ‘tents, were arranged",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Camp sections at Baqubah, as described in the thanksgiving text",
+   "part": 2,
+   "id": "F4",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Give every person one blanket and clothing material, cotton, needles and buttons.",
+   "quote": "Every one was given a blanket.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Refugees at Baqubah camp, soon after arrival",
+   "part": 2,
+   "id": "F5",
+   "usefulness": 0
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Build cookhouses and ovens in sufficient number in every camp section.",
+   "quote": "Cookhouses and ovens in sufficient quantity were built in each section.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Baqubah camp sections",
+   "part": 6,
+   "id": "F6",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Make all men wash once a week, with soap taken from the stores and hot water prepared for them.",
+   "quote": "and all men once a ‘week were ‘ordered to take soap frqm the stores’ and go",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Bathing places by the canal at Baqubah camp; men only, as described",
+   "part": 6,
+   "id": "F7",
+   "usefulness": 0
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Set up one dispensary tent for every two or three camp sections, with motor-cars collecting the sick in the morning and afternoon.",
+   "quote": "one .for each: ‘two “or. three ‘sections",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Baqubah camp; motor-cars to take sick people to the general hospitals",
+   "part": 6,
+   "id": "F8",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Point rationing needs the cooperation of about one and a half million local OPA volunteers, along with thousands of wholesalers and hundreds of thousands of retail grocers.",
+   "quote": "the million and a half of local OPA volunteers",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Point rationing of canned and dried foods in the United States, as described in a December 27, 1942 broadcast; the document gives no per-town figure.",
+   "part": 4,
+   "id": "F9",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "The rationing program could be wrecked if there were much hoarding.",
+   "quote": "The program could be wrecked, of course, if there were much hoarding",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Point rationing in the United States during the 1943 wartime program; the document gives no amount that counts as much hoarding.",
+   "part": 5,
+   "id": "F10",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "In Bombay, each adult is given two ration units and each child one unit per week.",
+   "quote": "Each adult in Bombay is given two units and child one unit per week",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Bombay ration scheme as described in the manual; ration is in units per week",
+   "part": 3,
+   "id": "F11",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "In Bombay, a person aged 12 or over counts as an adult, and a person under 12 but not under 2 counts as a child.",
+   "quote": "A person of 12 years and above IS taken as an adult and a person below 12 but not below 2 as a child",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Bombay ration scheme",
+   "part": 3,
+   "id": "F12",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Most provinces other than Bombay can maintain a foodgrains ration of at least 1 lb per adult per day.",
+   "quote": "Most other Provinees can maintain a foodgrams ration of at least 1 lb per adult per daj",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Most other provinces, as stated in the manual; adults only",
+   "part": 3,
+   "id": "F13",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "At the start of Bombay rationing, sugar was 12 ozs for adults and 6 ozs for children.",
+   "quote": "Sugar 12 ozs for adults and 6 ozs",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Bombay, at the commencement of rationing; extra sugar for children issued on application",
+   "part": 3,
+   "id": "F14",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "In Bombay, one bread unit equals 28 ozs of baker's bread.",
+   "quote": "1 bread unit is equal to l|4 paylee of wheat or 28'ozs.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Bombay; obtained against bread tickets",
+   "part": 3,
+   "id": "F15",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "A heavy manual labourer receives one supplementary unit on top of the two units allotted to an adult.",
+   "quote": "In addition to the two units allotted to an adult, a supplementary unit is allotted to a heavy manual labourer",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Bombay ration scheme; heavy manual labourers",
+   "part": 3,
+   "id": "F16",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Domestic servants, shop boys and office peons do not get the supplementary ration.",
+   "quote": "Domestic servants, shop boys, office peons, etc., are not given a supplementary ration.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Bombay ration scheme",
+   "part": 3,
+   "id": "F17",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "When checking cards, one clerk reads out the enumeration slip while the other scrutinises the ration card.",
+   "quote": "One clerk will read out the details from the enumeration slip whilst the other clerk will scrutinise",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Checking of ration cards at the rationing office",
+   "part": 1,
+   "id": "F18",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "When handing over a ration card, the sub-inspector should get the holder's signature or thumb impression.",
+   "quote": "On making over the card.s the Sub-Inspector should secure the signature or the thumb impression of the holder of each card",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Delivery of ration cards to holders; for a minor, the head of the family signs",
+   "part": 1,
+   "id": "F19",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Tell card holders to keep their ration cards very carefully, because fresh cards cannot be given without enquiry.",
+   "quote": "They should be warned to keep their cards very carefully as fresh cards cannot be given without enquiry",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "At the time the ration card is given out",
+   "part": 1,
+   "id": "F20",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Keep a statistical balance sheet of supply and distribution, adjusted day by day.",
+   "quote": "its planning supported by an accurate statistical “ balance sheet ” ad.iusted day by day",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Distribution of foodstuffs under rationing",
+   "part": 2,
+   "id": "F21",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Buffer reserve stocks should be turned over so that they do not deteriorate.",
+   "quote": "“ turned over ” in order to prevent deterioration",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Reserve stocks of essential rationed foods",
+   "part": 2,
+   "id": "F22",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "At Government grain shops, each bag is filled with four large measures and sold as 32 small measures.",
+   "quote": "cacli bag with four, large measures and selling goods with 32 small measures per bag",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Government grain shops and stores; bags of grain sent out from the godowns",
+   "part": 4,
+   "id": "F23",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Inspectors and managers inspect Government grain shops and stores daily.",
+   "quote": "the method of inspection of shops and stores by Inspectors and Managers daily",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Government grain shops and stores",
+   "part": 4,
+   "id": "F24",
+   "usefulness": 2
+  }
+ ],
+ "quotes_not_found": 0,
+ "rejected_by_checker": [
+  {
+   "id": "S2/2",
+   "why": "The February start is stated for the new point system generally, not for canned and dried foods; the excerpt never names those foods."
+  },
+  {
+   "id": "S3/3",
+   "why": "Same passage says 12 ozs weekly sugar is issued to children below 2 on application, contradicting the absolute 'no ration' claim."
+  }
+ ]
+}

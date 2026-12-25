@@ -4,6 +4,12 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Some trials used factory pesticides. This card is not a guide to using them safely, and most communities will have none. Look first for the weeding, rotation and clean-seed steps.
+
 ## Short answer
 - Plant so the crop matures in dry weather, which gives high yield and good seed [F71]. Early-maturing types can escape rain that stops from March in dry-season crops in the Cerrado [F50].
 - Sow about 10 seeds per linear metre of furrow, 3 cm deep [F1]. Across a hectare, 15–30 kg of seed is needed, depending on variety [F70].

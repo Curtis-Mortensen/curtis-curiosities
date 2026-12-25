@@ -4,6 +4,13 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- **Mouldy maize can carry poisons that cooking does not destroy.** Dry it well, sort out mouldy grains and see [card 63](../63-mouldy-grain.md).
+- People who live mostly on maize can get pellagra. Cooking the grain with lime or clean wood ash, and eating beans, helps prevent it. See [card 65](../65-missing-vitamins.md).
+
 ## Short answer
 - For hybrid Pionner Blanco 4082 in the Valle del Sinú Medio trial (Córdoba, Colombia), the seed company recommends 1 m between rows and 0.20 m between plants, for about 55,000 plants per hectare [F1].
 - Apply 2 t/ha of bocashi or compost once, 10 days after emergence, as in one trial on medium-fertility soil in Colombia [F2, F3]. On low-nutrient soils, a cited study suggests 20–30 t/ha of organic manure, with less complementary fertiliser [F3].

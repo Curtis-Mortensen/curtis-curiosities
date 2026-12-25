@@ -1,0 +1,529 @@
+{
+ "question": "How do we grow barley by hand in dry places, and how much will we get?",
+ "parts": [
+  "When to sow or plant, and how much seed",
+  "Spacing and depth",
+  "Feeding the soil with manure, compost, ash and legumes",
+  "Water: when it matters most, and how much",
+  "Weeds, pests and disease: signs, losses, and control by hand",
+  "Yields to expect with poor and good care, and which varieties did best",
+  "Harvesting, drying and storing"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Barley and Oat Response to Supplemental Irrigation Water (2024, in Arabic)",
+   "link": "https://doi.org/10.64489/5fpqsn95",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 0
+  },
+  {
+   "id": "S2",
+   "title": "Winter barley water use by variety and nutrition (Ukraine, 2021, in Ukrainian)",
+   "link": "https://doi.org/10.32848/agrar.innov.2020.4.2",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 8
+  },
+  {
+   "id": "S3",
+   "title": "Climate change and wheat and barley diseases in Thi-Qar (Iraq, 2024, in Arabic)",
+   "link": "https://midad-aladab.org/index.php/midadaladab/article/view/1516",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 3
+  },
+  {
+   "id": "S4",
+   "title": "Climate and water effects on wheat and barley, Najaf (Iraq, 2020, in Arabic)",
+   "link": "https://doi.org/10.31185/lark.vol2.iss37.1418",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 4
+  },
+  {
+   "id": "S5",
+   "title": "Desertification effects on wheat and barley yields in Maysan (Iraq, 2026, in Arabic)",
+   "link": "https://doi.org/10.25130/jfa.conf.11.4.2",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "The document header states: \"THIS AN OPEN ACCESS ARTICLE UNDER THE CCBY LICENSE http:// creativecommons.org/licenses/by/4.0\"",
+   "facts_kept": 4
+  },
+  {
+   "id": "S6",
+   "title": "Barley: Culture, Uses, and Varieties (USA, 1925)",
+   "link": "https://archive.org/details/CAT87204960",
+   "found_through": "hand-picked",
+   "arm": "handbooks",
+   "licence": "not stated",
+   "facts_kept": 16
+  }
+ ],
+ "facts": [
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "For winter barley, choose the variety, sowing date and seeding rate carefully, since these matter for the crop.",
+   "quote": "правильно обрати сорти, строки сівби і норму висіву",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "winter barley in the Southern Steppe of Ukraine; the document gives no numeric sowing date or seed rate",
+   "part": 1,
+   "id": "F1",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Winter barley needs the most water in the critical period from the end of stem elongation until the start of heading.",
+   "quote": "у критичний період – з кінця виходу рослин у трубку до",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "winter barley grown without irrigation in the Southern Steppe of Ukraine",
+   "part": 4,
+   "id": "F2",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Soil moisture in the 0–100 cm layer was measured before sowing and again after harvest.",
+   "quote": "Вологість у шарі ґрунту 0–100 см визначали перед",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "research trial on southern chernozem in the Southern Steppe of Ukraine, 2016–2019; measured by the thermostatic-weight method",
+   "part": 4,
+   "id": "F3",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "In the 2016–2017 and 2017–2018 seasons, total water use by winter barley was 2668 and 2843 m3/ha.",
+   "quote": "і склало 2668 та 2843 м3/га відповідно",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "winter barley, rainfed trial on southern chernozem in the Southern Steppe of Ukraine",
+   "part": 4,
+   "id": "F4",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Winter barley grain yield can reach 7–8 and even 9–10 t/ha.",
+   "quote": "гати 7–8 і навіть 9–10 т/га",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "winter barley in general, as stated in the introduction; not a yield measured in this trial",
+   "part": 6,
+   "id": "F5",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "On this southern chernozem after a pea predecessor, no mineral fertilizer was applied to the winter barley.",
+   "quote": "ральні добрива під ячмінь озимий не вносили",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "trial with pea as predecessor on chernozem with medium nutrient supply in the Southern Steppe of Ukraine",
+   "part": 3,
+   "id": "F6",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "For foliar feeding of winter barley, use 200 g of preparation per hectare in 200 litres of working solution per hectare.",
+   "quote": "паратів складала 200 г/га, а робочого розчину 200 л/га",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "foliar sprays with biopreparations and growth regulators in this trial; the document does not give a dose for manure, compost, ash or legumes",
+   "part": 3,
+   "id": "F7",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Foliar sprays with biopreparations reduced winter barley water use per tonne of grain by 10.8–30.1% compared with the water-only control.",
+   "quote": "сприяло зменшенню цього показника на 10,8–30,1%.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "winter barley, averaged across the trial varieties and years; the reduction varied by preparation",
+   "part": 6,
+   "id": "F8",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "The average annual rainfall at the An-Nasiriya main station in Thi-Qar Governorate is 122.9 mm.",
+   "quote": "وقد بلغ المعدل السنوي للتساقط المطري في محطة الناصرية األساسية لمحافظة ذي قار ( ‪ )122,9‬ملم",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "An-Nasiriya main monitoring station, Thi-Qar Governorate; long-term station average as reported in the study, not a barley water requirement",
+   "part": 4,
+   "id": "F9",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Air in Thi-Qar is considered dry when its relative humidity is below 50%.",
+   "quote": "إذ يعد المناخ جافاً إذا كانت رطوبته النسبية اقل من (‪ )%50‬ومتوسط",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Classification used in the study for climate humidity; a definition, not a watering instruction",
+   "part": 4,
+   "id": "F10",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Dust storms form when the wind speed is above 7 m/s and the soil is dry.",
+   "quote": "تتكون نتيجة وجود سرعة رياح تزيد عن (‪ )7‬م‪/‬ثا ووجود تربة جافة",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Dust storms in Thi-Qar as described in the study; the document gives no hand-control measures for them",
+   "part": 5,
+   "id": "F11",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "In irrigated areas of Iraq, barley is harvested in the first half of May.",
+   "quote": "العراق في النصف االول من شهر مايس ومن الضروري",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Irrigated areas of Iraq, as stated for the study area",
+   "part": 7,
+   "id": "F12",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "Wheat needs about 400 to 1200 mm of water during its growth and ripening.",
+   "quote": "كميات مياه مقدارها (‪)1200-400‬ملم خالل مدة نموه",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Wheat, over the whole growing and ripening period",
+   "part": 4,
+   "id": "F13",
+   "usefulness": 0
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "Annual rainfall in the study area is below the 300 mm limit for rainfed farming, so crops must depend on irrigation water.",
+   "quote": "(‪) 300‬ملم سنويا ولهذا ينبغي االعتماد على مياه الري",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Najaf study area; 300 mm per year is the rainfed-farming limit cited in the document",
+   "part": 4,
+   "id": "F14",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "Annual rainfall in the study area does not exceed 91.4 mm.",
+   "quote": "ومتذبذبة اليزيد مجموعها السنوي عن (‪)91,4‬ملم",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Najaf study area, per the text; the document's climate table lists 91.1 mm",
+   "part": 4,
+   "id": "F15",
+   "usefulness": 1
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "Barley planting in Maysan, Iraq, begins during October and November.",
+   "quote": "وتبدا زراعته خالل شهري تشرين األول وتشرين الثاني",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Barley in Iraq (Maysan Governorate), as stated in the document; the document gives no seed rate or spacing for barley",
+   "part": 1,
+   "id": "F16",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "Barley can be grown in desert areas that are poor in organic matter.",
+   "quote": "وتنجح زراعته في المناطق الصحراوية الفقيرة بالمادة العضوية",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Desert areas poor in organic matter; no amount of manure or compost is given",
+   "part": 3,
+   "id": "F17",
+   "usefulness": 1
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "Berseem needs 3 to 7 irrigations (waterings) during its growth.",
+   "quote": "ويحتاج إلى (7-3) ريات وتكون له قابلية عالية على تحمل ملوحة التربة",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Berseem (clover) only; the document does not give the water amount per irrigation",
+   "part": 4,
+   "id": "F18",
+   "usefulness": 0
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "Barley can be planted in saline soils or in soils that are under reclamation.",
+   "quote": "يمكن زراعته في الترب الملحية او التي تكون تحت االستصالح",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Barley; yield in such soils is expected to be lower, per the document's wording on saline soils",
+   "part": 3,
+   "id": "F19",
+   "usefulness": 1
+  },
+  {
+   "source": "S6",
+   "arm": "handbooks",
+   "claim": "Sow barley as early in spring as the ground can be worked well.",
+   "quote": "barley should be seeded as eailv as the ground can be worked well in the spring.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "spring seeding; do not work soil wet to reach an early date",
+   "part": 1,
+   "id": "F20",
+   "usefulness": 2
+  },
+  {
+   "source": "S6",
+   "arm": "handbooks",
+   "claim": "On heavy, cold soil, sow barley a little later than on lighter soils, because the soil must have some warmth at seeding time.",
+   "quote": "If the soil is of \"a liea^y, cold character it should bo seeded a little later than the lighter soils",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "heavy, cold soils",
+   "part": 1,
+   "id": "F21",
+   "usefulness": 1
+  },
+  {
+   "source": "S6",
+   "arm": "handbooks",
+   "claim": "In humid regions, sow barley about 1 1/2 inches deep.",
+   "quote": "the best conditions are found at a deptli of about 11/2 inches",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "humid regions",
+   "part": 2,
+   "id": "F22",
+   "usefulness": 1
+  },
+  {
+   "source": "S6",
+   "arm": "handbooks",
+   "claim": "On the northern Plains, sow barley about 2 inches deep.",
+   "quote": "On the northern Plains this should be increased to 2 inches.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "northern Plains, instead of the humid-region depth",
+   "part": 2,
+   "id": "F23",
+   "usefulness": 1
+  },
+  {
+   "source": "S6",
+   "arm": "handbooks",
+   "claim": "In drier regions, place barley seed at some depth below the surface, using a drill, to get even germination.",
+   "quote": "In the drier regions the grain must be placed at some depth beneath the surface to secure an even germination.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "drier regions; drill is the best method of seeding",
+   "part": 2,
+   "id": "F24",
+   "usefulness": 3
+  },
+  {
+   "source": "S6",
+   "arm": "handbooks",
+   "claim": "Do not broadcast barley seed on dry ground; part of it may lie for days waiting for rain and the stand will be very uneven.",
+   "quote": "It is particularly undosirable to broadcast seed on dry ground,",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "dry ground; broadcasting is acceptable only on moist soil",
+   "part": 2,
+   "id": "F25",
+   "usefulness": 2
+  },
+  {
+   "source": "S6",
+   "arm": "handbooks",
+   "claim": "In the humid-spring region, apply manure to the crop before barley, preferably corn.",
+   "quote": "In th(> humid-si)ring region it is best applied to the croj) preceding barley, preferably corn.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "humid-spring region",
+   "part": 3,
+   "id": "F26",
+   "usefulness": 1
+  },
+  {
+   "source": "S6",
+   "arm": "handbooks",
+   "claim": "Grow clover, alfalfa, or cowpeas in the rotation to supply nitrogen from the air.",
+   "quote": "can be secured free from the air hy the u.se of clover, alfalfa, cowpeas",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "as part of the crop rotation",
+   "part": 3,
+   "id": "F27",
+   "usefulness": 1
+  },
+  {
+   "source": "S6",
+   "arm": "handbooks",
+   "claim": "Summer fallowing after harvest destroys many weeds, and one season of this treatment markedly reduces the weed population.",
+   "quote": "Siimnier fallowing after the harvest destroys many more, and a single season of such treatment results in a marked decrea.se of the weed population.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "where summer fallow is used",
+   "part": 5,
+   "id": "F28",
+   "usefulness": 2
+  },
+  {
+   "source": "S6",
+   "arm": "handbooks",
+   "claim": "A good, thick stand of barley smothers many weed species completely.",
+   "quote": "as a good ^'rowth of barley smothers niftnv species completely.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "new breaking or weedy land",
+   "part": 5,
+   "id": "F29",
+   "usefulness": 1
+  },
+  {
+   "source": "S6",
+   "arm": "handbooks",
+   "claim": "Harvest barley when the kernel can be dented with the thumbnail and the dent stays for some time.",
+   "quote": "The kernel at this time can be dented with the thumb-nail and retains the dent for some time.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "grain for seed, brewing, or feed; maturity means material has stopped being added to the kernel",
+   "part": 7,
+   "id": "F30",
+   "usefulness": 3
+  },
+  {
+   "source": "S6",
+   "arm": "handbooks",
+   "claim": "Harvest shattering types promptly, before they lose grain.",
+   "quote": "The types which shatter must be harvested promptly.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "types that shatter, such as hooded and awnless sorts; the Coast type shatters much less",
+   "part": 7,
+   "id": "F31",
+   "usefulness": 2
+  },
+  {
+   "source": "S6",
+   "arm": "handbooks",
+   "claim": "If the straw is too green when cut in a humid climate, it will not dry properly.",
+   "quote": "If the straw is too groon it will not dry properly in a humid climate,",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "humid climate",
+   "part": 7,
+   "id": "F32",
+   "usefulness": 0
+  },
+  {
+   "source": "S6",
+   "arm": "handbooks",
+   "claim": "After heavy rain, if shocks are wet inside, open them and spread the bundles out to dry.",
+   "quote": "After heavy rains, if the shocks have become wet inside they must be opened and the bundles spread out to dry.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "after heavy rains",
+   "part": 7,
+   "id": "F33",
+   "usefulness": 1
+  },
+  {
+   "source": "S6",
+   "arm": "handbooks",
+   "claim": "In the semiarid region, the best-yielding varieties were Coast, Hannehen, Club Mariout, White Smyrna, Clicvalier, and Trebi.",
+   "quote": "and Coast, Hannehen, Club Mariout, White Smyrna, Clicvalier, and Trebi in the semiarid region.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "semiarid region; names spelled as printed in the OCR text",
+   "part": 6,
+   "id": "F34",
+   "usefulness": 2
+  },
+  {
+   "source": "S6",
+   "arm": "handbooks",
+   "claim": "Barley produces more pounds per acre than oats or wheat.",
+   "quote": "It produces more pounds to tlie acre than oats or wheat.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "general comparison, as stated in the 1925 bulletin",
+   "part": 6,
+   "id": "F35",
+   "usefulness": 1
+  }
+ ],
+ "quotes_not_found": 9,
+ "rejected_by_checker": [
+  {
+   "id": "S1/1",
+   "why": "Barley column headers are garbled; cannot tell whether 3158 is grain yield (4592 may be) or which column 308.1 belongs to."
+  },
+  {
+   "id": "S1/2",
+   "why": "Water column is labelled m³/ha in the table header, not mm as claimed; the unit differs."
+  },
+  {
+   "id": "S2/5",
+   "why": "The 4638 m3/ha figure matches, but the 400.8 mm rain value is not visible, and the table reports rain in m3/ha, not mm."
+  },
+  {
+   "id": "S4/1",
+   "why": "Source says barley is sown early only sometimes, as needed; the claim drops this qualifier and presents it as routine."
+  },
+  {
+   "id": "S4/3",
+   "why": "Source gives 2 ±5 °C (the ± is garbled as '5'); the claim states exactly 2 °C and drops the tolerance range."
+  },
+  {
+   "id": "S4/5",
+   "why": "Text cuts off after 'does not tolerate'; the excess-moisture sentence that follows refers to wheat, not barley."
+  },
+  {
+   "id": "S4/8",
+   "why": "Source gives 38 ±5 °C (the ± is garbled as '5'); the claim states exactly 38 °C and drops the range."
+  },
+  {
+   "id": "S5/3",
+   "why": "Source says barley does not need wheat's water amount; it never says water is limited in Maysan, which cites salinity and drainage problems instead."
+  },
+  {
+   "id": "S5/6",
+   "why": "Source says barley cultivation is 'not good' in heavy clay, not a prohibition; 'Do not plant' overstates it."
+  }
+ ]
+}

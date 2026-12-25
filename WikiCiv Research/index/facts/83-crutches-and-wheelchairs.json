@@ -1,0 +1,210 @@
+{
+ "question": "How do we make crutches, walkers and wheelchairs that fit?",
+ "parts": [
+  "Crutches and canes: length and fit",
+  "Walkers and parallel bars",
+  "Wheelchairs and seats: sizes",
+  "Pressure sores",
+  "Exercises that keep arms and legs usable"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Disabled Village Children (Werner, Hesperian)",
+   "link": "https://archive.org/details/DisabledVillageChildren-CommunityHealthGuide",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "Copyright © 1987, 2009 by the Hesperian Foundation. Reproduction or adaptation is allowed if the parts are distributed free or at cost, not for profit. Commercial use requires permission from the Hesperian Foundation.",
+   "facts_kept": 15
+  }
+ ],
+ "facts": [
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "When standing on crutches, the crutch top should sit 2 or 3 fingers' width below the armpit.",
+   "quote": "When the child stands, the crutch should be 2 or 3 fingers' width below the armpit.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "child standing with crutches; fit check",
+   "part": 1,
+   "id": "F1",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "When using crutches, the elbow should be bent a little so the child can lift herself up to swing her feet.",
+   "quote": "The elbow should be bent a little so that the child can lift herself up to swing her feet",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "child using crutches",
+   "part": 1,
+   "id": "F2",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "When walking with crutches, move the right crutch forward together with the left leg, then the left crutch together with the right leg.",
+   "quote": "For better balance and position, move the right crutch forward together with the left leg, and then the left crutch together with the right leg.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "walking with crutches",
+   "part": 1,
+   "id": "F3",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "If the shoulder pushes down strongly but the elbow-straightening muscles are weak, a crutch with an elbow support may be used.",
+   "quote": "If the shoulder pushes down strongly but her elbow-straightening muscles are weak, she may be able to use a crutch with an elbow support.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "child whose elbow-straightening muscles are weak",
+   "part": 1,
+   "id": "F4",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "When making a chair from the drawings, adjust the measurements to fit the child.",
+   "quote": "Review drawings. Adjust measurements to fit child.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "wheelchair designs in this book for a specific child",
+   "part": 3,
+   "id": "F5",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "For a canvas wheelchair seat or back, cut the canvas twice as wide as the seat or back, with 4 cm extra on each side and at least 20 cm extra in length.",
+   "quote": "Cut canvas twice as wide as seat or back, allowing 4 cm. extra on sides (for seams) and at least 20 cm. longer on length.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "canvas seat and back of wheelchair; extra allowed for seams",
+   "part": 3,
+   "id": "F6",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Mount the caster axle at least 7 cm behind the bolt to prevent flutter at higher speeds.",
+   "quote": "Mount the caster axle at least 7 cm. behind bolt. This helps prevent 'flutter' at higher speeds.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "homemade wheelchair caster fork",
+   "part": 3,
+   "id": "F7",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "For tall persons, place the casters farther from the big wheels to help prevent tipping.",
+   "quote": "For tall persons, place the casters farther from the big wheels to help prevent tipping.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "wheelchair with big wheels and casters; tall persons",
+   "part": 3,
+   "id": "F8",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "A child with weak stomach and back muscles may need braces with a body support, or a wheelchair.",
+   "quote": "If a child's stomach and back muscles are weak, he may need braces with a body support — or a wheelchair.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "child with weak trunk muscles",
+   "part": 3,
+   "id": "F9",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "On a folding wheelchair, measure the seat and back carefully, because their width sets the width of the chair.",
+   "quote": "CAUTION: Measure carefully. On a folding chair, the width of the seat and back control the width of the chair.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "folding wheelchair with canvas seat and back",
+   "part": 3,
+   "id": "F10",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Pad a wheelchair lying board well with thick foam rubber.",
+   "quote": "Lying board should be well padded with thick foam rubber.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "wheelchair with lying board",
+   "part": 4,
+   "id": "F11",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "A wheelchair with a lying board lets an active child lie face down to heal pressure sores.",
+   "quote": "This is useful for an active child who must lie face down to heal pressure sores",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "active child with pressure sores",
+   "part": 4,
+   "id": "F12",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Repeat each hand exercise 10 to 20 times, at least 2 times every day.",
+   "quote": "Repeat each exercise 10 to 20 times, at least 2 times every day.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "hand exercise sheet 9",
+   "part": 5,
+   "id": "F13",
+   "usefulness": 0
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "For knee-straightening exercise with a weight, use only as much weight as lets the child straighten the knee completely, then add weight as the leg gets stronger.",
+   "quote": "Use only as much weight as will let the child straighten her knee completely.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "weight device for knee-straightening muscles; child's leg strength",
+   "part": 5,
+   "id": "F14",
+   "usefulness": 0
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "To help prevent knock-knee contractures, have the child lie on the back and swing the leg outward to one side.",
+   "quote": "Also have the child do exercises lying on his back and swinging his leg outward (to one side). This helps prevent knock-knee contractures.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "child lying on back",
+   "part": 5,
+   "id": "F15",
+   "usefulness": 0
+  }
+ ],
+ "quotes_not_found": 0,
+ "rejected_by_checker": [
+  {
+   "id": "S1/4",
+   "why": "Source limits this test to severely paralyzed legs with FAIR or better trunk strength; the claim drops that condition."
+  }
+ ]
+}

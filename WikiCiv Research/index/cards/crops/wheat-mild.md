@@ -4,6 +4,12 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Do not eat grain with hard, dark purple grains in it. That is ergot, and it is poisonous.
+
 ## Short answer
 - Sow winter wheat at 200 kg seed/ha in rows 16.6 or 33 cm apart [F16], or by hand at 450–650 live seeds/m² [F31]. These use different units, and the facts give no conversion [F16, F31].
 - Prepare the soil in autumn and winter so you can sow early [F83]. Under favourable conditions wheat emerges in 6–8 days [F82].
@@ -108,6 +114,7 @@
 ## Units on this card
 - 1 decare (da) is 1,000 square metres, so 100 kg/da is 1 tonne per hectare.
 - 1 acre is 0.4 hectare, and 1 pound per acre is about 1.1 kg per hectare.
+- 1 US bushel is about 35 litres: roughly 27 kg of wheat, 25 kg of shelled maize or 20 kg of rice in the husk.
 - 1 tonne per hectare is 100 grams per square metre.
 
 ## Sources

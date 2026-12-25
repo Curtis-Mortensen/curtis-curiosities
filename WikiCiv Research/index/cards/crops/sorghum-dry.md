@@ -4,6 +4,13 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- **Young, wilted, frosted or drought-stunted sorghum plants can kill cattle, sheep and goats** with cyanide. Do not graze plants under about 60 cm, or new shoots after cutting. Sprouted sorghum seedlings are not safe to eat raw.
+- **Formalin (formaldehyde) is a strong poison.** Work outdoors, protect eyes and skin, and never eat or feed treated seed.
+
 ## Short answer
 - In the Bukhara oasis conditions described, sow in spring when temperature reaches 13–15 °C, in rows, aiming for 70,000–100,000 plants per hectare; the source does not say whether this is soil or air temperature [F42].
 - Seed needs soil at about 7–9 °C to germinate (northern Karakalpakstan) [F10]. Sown 10 April, white sorghum takes about 20 days to emerge [F8].
@@ -105,7 +112,7 @@ Tool: a thermometer and a notebook.
 - 1 decare (da) is 1,000 square metres, so 100 kg/da is 1 tonne per hectare.
 - 1 acre is 0.4 hectare, and 1 pound per acre is about 1.1 kg per hectare.
 - 1 US bushel is about 35 litres: roughly 27 kg of wheat, 25 kg of shelled maize or 20 kg of rice in the husk.
-- 1 centner (also written s/ha, c/ha or hwt) is 100 kg in these sources.
+- 1 centner (also written s/ha or c/ha) is 100 kg in these sources.
 - 1 tonne per hectare is 100 grams per square metre.
 
 ## Sources

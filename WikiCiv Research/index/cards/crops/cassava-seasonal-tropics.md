@@ -4,6 +4,13 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- **Bitter cassava can paralyse or kill.** Peel it, grate it, let it ferment for 3 days or more, squeeze it dry and roast it. Or soak peeled roots in water for 3 to 5 days until soft, then dry and cook them. Boiling whole bitter roots is not enough. If you do not know the variety, treat it as bitter. See [card 64](../64-wild-and-bitter-food.md).
+- Some trials used factory pesticides. This card is not a guide to using them safely, and most communities will have none. Look first for the weeding, rotation and clean-seed steps.
+
 ## Short answer
 
 - Generally plant cuttings in a square grid at 1 m × 1 m, about 10,000 plants per hectare; upright varieties that do not branch may use 1 m × 0.5 m or 1 m × 0.75 m [F45].

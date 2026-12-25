@@ -4,6 +4,12 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Do not eat grain with hard, dark purple grains in it. That is ergot, and it is poisonous.
+
 ## Short answer
 - In southern Odesa oblast, winter wheat under strong drought (HTK 0.51) yielded 1.4 t/ha, 44% below the long-term average [F51]. Under very strong drought (HTK 0.39–0.25) it yielded 0.7–0.8 t/ha [F52]. On irrigated wheat farms in semi-arid and warm-temperate regions, conventional farms average about 3 t/ha and leading farms up to 12 t/ha; these are field observations, not guaranteed yields [F6].
 - On irrigated wheat, use the dual-stage protocol: broadcast 100 kg/ha with base fertilizer, disk it in, then drill 150–180 kg/ha [F1].

@@ -1,0 +1,379 @@
+{
+ "question": "How do we make tar, pitch and turpentine from trees, and use them safely?",
+ "parts": [
+  "Which trees and which wood",
+  "Tapping resin without killing the tree",
+  "Burning a tar kiln",
+  "Making pitch, rosin and turpentine",
+  "Uses, yields and fire danger"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "The Naval Stores Industry (US Department of Agriculture, 1915)",
+   "link": "https://archive.org/details/navalstoresindus229scho",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "not stated",
+   "facts_kept": 15
+  },
+  {
+   "id": "S2",
+   "title": "The Composition and Utilization of Wood Tar (1911)",
+   "link": "https://archive.org/details/compositionutili00jame",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "not stated",
+   "facts_kept": 13
+  }
+ ],
+ "facts": [
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Tap only pines for resin; longleaf pine is the main species tapped in the United States, with slash pine tapped to a small extent.",
+   "quote": "only pines yield resin abundantly, and of these only two species, longleaf pine (Pinus palustris)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Naval stores resin in the United States, as the document describes it",
+   "part": 1,
+   "id": "F1",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "A typical box for collecting gum is 12 to 14 inches wide and 7 inches deep.",
+   "quote": "Usually a box is 12 to 14 inches wide, 7 inches deep",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Typical size; the dimensions vary with the size of the tree",
+   "part": 2,
+   "id": "F2",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "When cornering a box, remove a triangular chip about 1 inch thick above its corners with an ordinary ax.",
+   "quote": "removing a triangular chip about 1 inch thick above the corners of the box",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Boxed trees, done two or three weeks before the chipping season opens",
+   "part": 2,
+   "id": "F3",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Plan on about 32 chippings per season, and expect between 28 and 35 depending on weather and labor.",
+   "quote": "although owing to weather or labor conditions it may vary between 28 and 35",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Boxed trees; chipping runs from early spring, usually March, to October",
+   "part": 2,
+   "id": "F4",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Each streak removes two strips of wood and bark one-half to three-fourths of an inch wide.",
+   "quote": "two strips of wood and bark one-half to three-fourths of an inch wide",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Made with a No. 1 size hack",
+   "part": 2,
+   "id": "F5",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "A crude gum distillation takes from 2 to 2½ hours.",
+   "quote": "A distillation requires from 2 to 2% hours",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Distilling crude gum in a still; the document prints the upper figure as '2%', which is OCR-garbled",
+   "part": 4,
+   "id": "F6",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Leave the rosin in the barrels about 24 hours to become solid.",
+   "quote": "The rosin requires about 24 hours to become solid",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Rosin dipped into crude barrels",
+   "part": 4,
+   "id": "F7",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Strain the rosin through screens of 6 to 8 mesh at the top, 14 mesh second, 32 mesh third and 60 mesh at the bottom.",
+   "quote": "from 6 to 8 mesh, the second 14 mesh, the third 32 mesh, and the bottom 60 mesh",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Standard four-screen set; one, two or three screens may be used instead",
+   "part": 4,
+   "id": "F8",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Dip the rosin into crude barrels holding about 450 pounds net.",
+   "quote": "holding about 450 pounds net",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Barrels made on the spot",
+   "part": 4,
+   "id": "F9",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Keep the temperature of crude resin below 90° to 100° C when purifying it in a pan, and never let it exceed that range.",
+   "quote": "the temperature should never be allowed to exceed 90° to 100° C",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Open-pan purification of crude resin, heated slowly and stirred with a wooden paddle",
+   "part": 4,
+   "id": "F10",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Purifying resin in an open pan loses 2 to 3 per cent of turpentine and carries considerable fire danger.",
+   "quote": "Purification in an open pan results in the loss of from 2 to 3 per cent of turpentine, and there is considerable danger of fire",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Open pans; the document notes covered pans were designed to reduce these problems",
+   "part": 5,
+   "id": "F11",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "The distance from the ground to the apex of the first streak should not exceed 10 inches.",
+   "quote": "The distance from the ground to the apex of the first streak shall not exceed 10 inches",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Suggested specifications for hanging cups",
+   "part": 2,
+   "id": "F12",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Do not tap trees under 10 inches in diameter; a tree of 10 inches carries one face and a tree of 16 inches carries two.",
+   "quote": "Minimum diameter of tree to carry one face, 10 inches; minimum diameter of tree to carry two faces, 16 inches; no tree shall carry more than two faces",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Suggested specifications for chipping",
+   "part": 2,
+   "id": "F13",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "The gutter streak for a cup should not cut into the wood of the tree more than one-half inch.",
+   "quote": "shall not penetrate the wood of the tree more than one-half inch",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Measured from the dividing line between wood and bark; suggested specification for hanging cups",
+   "part": 2,
+   "id": "F14",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Chipping every 3 days yields over twice as much gum as chipping every 7 days.",
+   "quote": "Over twice as much gum was obtained by chipping at 3-day intervals as at 7-day intervals",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "California test with three sets of 50 faces, chipped in 1912",
+   "part": 2,
+   "id": "F15",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "For tar distillation, use a copper still of about 10 lb capacity.",
+   "quote": "The distillation was conducted in an copper still of 10 lbs, capacity.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Laboratory distillation of crude wood tar in the thesis; the still was cylindrical with a flat head.",
+   "part": 3,
+   "id": "F16",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Cool the glass Liebig condenser with water at about 20°C.",
+   "quote": "It was supplied with cold water at about 20°C.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Glass Liebig condenser, 1/2 inch inside diameter and 30 inches long, used in the tar distillation.",
+   "part": 3,
+   "id": "F17",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Heat the still gradually; the first distillate, a clear liquid smelling of wood alcohol, comes over at about 85°C.",
+   "quote": "The still was gradually heated and the first distillate came over at 85°C.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Distillation of crude wood tar in a 10 lb copper still.",
+   "part": 3,
+   "id": "F18",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Change the receiver when the still temperature reaches 118° to separate cut no. 1.",
+   "quote": "The receiver was changed when the temperature reached 118°.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Tar distillation in the 10 lb still; temperature given in the document as 118°.",
+   "part": 4,
+   "id": "F19",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "If distillate solidifies in the condenser, shut off the cooling water and draw a current of air through the condenser jacket.",
+   "quote": "To prevent the distillate from solidifying in the condenser the water was shut off and a current of air drawn thry the condenser jacket.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Collection of the solidifying final fraction (cut no. 6) in the tar distillation.",
+   "part": 4,
+   "id": "F20",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Continue collecting the last fraction (cut no. 6) up to 263°C.",
+   "quote": "This fraction was continued up to 263° C and weighed .610 lbs.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Tar distillation; cut no. 6, which started at about 250°.",
+   "part": 4,
+   "id": "F21",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "The paraffin-like solid filtered from the last fraction melts at 62°C.",
+   "quote": "Is a paraffin like body melting at 62° Ct",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Solid filtered out of the last fraction (mark 62) in the tar distillation.",
+   "part": 4,
+   "id": "F22",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "The first distillate from wood distillation contains about 10% tar, which slowly settles out on standing and can be separated.",
+   "quote": "The first distillate was a strong smelling dark brown liquid mixed with about 10 % of tar v;hich slowly settled out on standing.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "First distillate from maple distillation in the small copper retort.",
+   "part": 4,
+   "id": "F23",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Add milk of lime to the acid liquor until the mixture turns an orange color, which marks the end point.",
+   "quote": "Milk of lime, the calculated amouftt, was added and enough more until tho mixture assumed an orange color.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Neutralizing the acid distilled liquor from maple distillation.",
+   "part": 4,
+   "id": "F24",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "The distilled liquor from wood distillation contains about 8.17% acid, calculated as acetic acid.",
+   "quote": "The distilled liquor was titrated and found to contain 162 gms. or 8.17 % acid calculated to acetic acid.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Liquor from the maple distillation in the thesis; 162 gms of acid in the sample.",
+   "part": 4,
+   "id": "F25",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "After neutralizing, collect everything that comes over below 96°C, then redistil it through a Glinsky column until the temperature reaches 68°.",
+   "quote": "Everything which came over below 96 C was taken and this distillate redistilled with a Glinsky column Till the temperature reached 68°.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Recovery of alcohol and acetone from the neutralized aqueous liquor of maple distillation.",
+   "part": 4,
+   "id": "F26",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Crude wood tar has a specific gravity of 1.045.",
+   "quote": "It was a thick, dark colored, viscous material of specific gravity 1.045.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Crude tar taken directly from the tar separators in the thesis.",
+   "part": 3,
+   "id": "F27",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "The heavy oils from wood tar have a heating value of about 9350 BTU per pound.",
+   "quote": "A B.T.D. determination made on the heavy oils showed 9350 B.TU. per pound.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Heavy oils from the maple tar fractions in the thesis.",
+   "part": 5,
+   "id": "F28",
+   "usefulness": 1
+  }
+ ],
+ "quotes_not_found": 2,
+ "rejected_by_checker": [
+  {
+   "id": "S1/12",
+   "why": "Omits condition: applies only when scrape is distilled alone and the still is hot from the previous run; claim applies generally."
+  },
+  {
+   "id": "S2/14",
+   "why": "Numbers match the table, but 'maple' appears nowhere in the quote or passage, so the material is unverifiable."
+  }
+ ]
+}

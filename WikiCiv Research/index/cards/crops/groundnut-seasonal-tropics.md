@@ -4,6 +4,14 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- **Mouldy groundnuts can carry aflatoxin, a poison that damages the liver.** Cooking does not destroy it. Dry the pods quickly after lifting, keep them dry, and throw out mouldy, shrivelled or discoloured nuts. Do not press them for food oil or feed them to animals. See [card 63](../63-mouldy-grain.md).
+- **Carbon disulphide explodes from a hot pipe or a spark and poisons the nerves.** Dry the grain well and use airtight containers instead.
+- Some trials used factory pesticides. This card is not a guide to using them safely, and most communities will have none. Look first for the weeding, rotation and clean-seed steps.
+
 ## Short answer
 - Sow after 10 July, the date advised in one 2004 Senegal trial to harvest outside the rains and avoid regermination of non-dormant early varieties [F48]. An old 1931 US Southeast handbook gives April 10 to May 10 for its own climate, and in no case before the soil is reasonably warm [F72].
 - Use about 125 kg/ha of in-shell seed in the Senegal trial [F49]. Separately, plant 45,000–100,000 plants/ha for improved varieties grown alone in West Africa [F62]; these are different measures, not alternatives.

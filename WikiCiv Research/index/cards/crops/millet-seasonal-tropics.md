@@ -4,6 +4,12 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Pearl millet can carry ergot: sticky drops on the head, then dark grains. Do not eat those grains. People who live mostly on millet need iodine, because it can worsen goitre.
+
 ## Short answer
 
 - Senegal's upper Casamance and eastern regions have a rainy season from June to October and a dry season from November to May [F30, F31].

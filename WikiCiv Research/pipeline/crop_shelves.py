@@ -7,13 +7,17 @@ import csv, random, re, subprocess
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from paths import ATLAS, CACHE, load, save
+from crop_books import BOOKS
 from world_map import CROPS, OTHER_NAMES
 from web import has_two_columns
 
 CLIMATES = ["wet tropics", "seasonal tropics", "dry", "mild", "cold", "highland"]
 # Food first. Coffee, cotton, tobacco and the like can wait.
 SKIP = "tobacco vanilla coffee cacao tea cotton oil_palm mulberry clover alfalfa bamboo grape jute sisal flax hemp turmeric ginger orange".split()
-ENOUGH = 6  # a shelf with fewer readable works than this makes a poor card
+
+def enough(crop):
+    """A shelf with too few readable works makes a poor card. A crop with its own growing manual can do with fewer."""
+    return 4 if crop in BOOKS else 6
 
 # Haiku guessed the climate from the title, and put about 1 title in 70 from these countries in the tropics.
 NOT_TROPICAL = re.compile(r"Turkey|Ukraine|Poland|Germany|Netherlands|Russia|Sweden|Norway|Hungary|Romania|Croatia|Serbia|Italy|Spain|France|Japan|Korea|Uzbekistan|Kazakhstan|Iran|Bulgaria|Austria|Switzerland|Portugal")
@@ -25,7 +29,7 @@ def is_about(crop, title):
     name = OTHER_NAMES.get(crop, crop.replace("_", " ") + "(s|es)?")
     title = re.sub(r"sweet[ -]?potato(es)?", "sweetroot", title, flags=re.I) if crop == "potato" else title
     if crop == "bean":  # these are other plants, and mung bean has cards of its own
-        title = re.sub(r"(mung|soy|soya|faba|fava|broad|cocoa|cacao|coffee|castor|velvet|vanilla|jack|winged|yam|lablab|locust|adzuki|guar|cluster)[ -]*beans?", "", title, flags=re.I)
+        title = re.sub(r"(mung|soy|soya|faba|fava|broad|cocoa|cacao|coffee|castor|velvet|vanilla|jack|winged|yam|lablab|locust|adzuki|guar|cluster|yardlong|stink|black-?eyed)[ -]*beans?|cacao.*|cocoa.*", "", title, flags=re.I)
     return re.search(rf"\b({name})\b", title, re.I)
 
 def readable(work):
@@ -51,7 +55,7 @@ if __name__ == "__main__":
             found = [w for w in works if w["climate"] == climate and climate_fits(w, climate) and is_about(crop, w["english"])]
             # Directly usable works first, then guides and trials before plain measurements.
             found.sort(key=lambda w: (w["score"] != "2", w["kind"] == "measured facts"))
-            if len(found) >= ENOUGH:
+            if len(found) >= enough(crop):
                 shelves[f"{crop.replace('_', '-')}-{climate.replace(' ', '-')}"] = found[:45]
     jobs = list({w["pdf"]: w for shelf in shelves.values() for w in shelf}.values())
     random.Random(3).shuffle(jobs)  # so that no single college gets many requests at once
@@ -59,7 +63,7 @@ if __name__ == "__main__":
     with ThreadPoolExecutor(40) as pool:
         text_of = dict(zip([w["pdf"] for w in jobs], pool.map(readable, jobs)))
     kept = {name: [w | {"text": text_of[w["pdf"]]} for w in shelf if text_of[w["pdf"]]] for name, shelf in shelves.items()}
-    kept = {name: shelf for name, shelf in kept.items() if len(shelf) >= ENOUGH}
+    kept = {name: shelf for name, shelf in kept.items() if len(shelf) >= enough(name.split('-')[0])}
     save(CACHE / "crops" / "shelves.json", kept)
     print(sum(map(bool, text_of.values())), "papers opened,", len(kept), "shelves are full enough")
     for name, shelf in kept.items():

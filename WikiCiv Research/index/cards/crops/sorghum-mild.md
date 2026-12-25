@@ -4,6 +4,12 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- **Young, wilted, frosted or drought-stunted sorghum plants can kill cattle, sheep and goats** with cyanide. Do not graze plants under about 60 cm, or new shoots after cutting. Sprouted sorghum seedlings are not safe to eat raw.
+
 ## Short answer
 - In a 2000–2001 Antalya forage trial, sorghum was sown at 1.5 kg seed per decare (kg/da) [F1]. For hand-sown sweet sorghum, the Çanakkale irrigated trial set 17,500 plants per decare on 70 cm rows [F46, F47].
 - Sow 2–3 cm deep [F34]. When plants are about 15 cm tall, thin to 10 cm within the row [F19, F20].
@@ -109,6 +115,7 @@ Tools: scale, 1000 g sample, oven that holds 105 °C.
 ## Units on this card
 - 1 decare (da) is 1,000 square metres, so 100 kg/da is 1 tonne per hectare.
 - 1 acre is 0.4 hectare, and 1 pound per acre is about 1.1 kg per hectare.
+- 1 US bushel is about 35 litres: roughly 27 kg of wheat, 25 kg of shelled maize or 20 kg of rice in the husk.
 - 1 tonne per hectare is 100 grams per square metre.
 
 ## Sources

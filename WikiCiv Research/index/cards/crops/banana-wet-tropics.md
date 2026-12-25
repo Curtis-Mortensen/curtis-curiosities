@@ -4,6 +4,12 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Some trials used factory pesticides. This card is not a guide to using them safely, and most communities will have none. Look first for the weeding, rotation and clean-seed steps.
+
 ## Short answer
 
 - Pot plantlets in 5 cm x 8 cm polybags filled with a 1:1 mix of garden soil and coconut coir dust [F6]. Transplant them to the field at about 8 weeks old, with 4-5 leaves [F5].

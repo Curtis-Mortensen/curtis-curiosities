@@ -1,0 +1,484 @@
+{
+ "question": "How do we make strong rope and string from plant fibre, and join it safely?",
+ "parts": [
+  "Which plants and how to get the fibre out",
+  "Spinning yarn, making strands and laying rope",
+  "How strong rope is, by size",
+  "Knots, splices and whipping",
+  "Tarring, storing and checking old rope"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Knots, Splices and Rope Work (Verrill, 1917)",
+   "link": "https://www.gutenberg.org/ebooks/13510",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "Project Gutenberg License (the document says you may copy it, give it away or re-use it under the terms of that license)",
+   "facts_kept": 10
+  },
+  {
+   "id": "S2",
+   "title": "Primitive Rope-Making in Mexico (1897)",
+   "link": "https://archive.org/details/jstor-658634",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "JSTOR Early Journal Content: \"People may post this content online or redistribute in any way for non-commercial purposes.\" Source is McGee, \"Primitive Rope-Making in Mexico,\" The American Anthropologist, Vol. X (April 1897).",
+   "facts_kept": 12
+  },
+  {
+   "id": "S3",
+   "title": "A Treatise on Ropemaking, as Practised in Public and Private Ropeyards (Chapman, 1869)",
+   "link": "https://archive.org/details/treatiseonropema00chap",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "not stated",
+   "facts_kept": 12
+  }
+ ],
+ "facts": [
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Manila and hemp are the rope fibres commonly used; jute, sisal flax, grass and silk are also used considerably.",
+   "quote": "These figures apply to Manila or hemp rope, which is the kind commonly used, but jute, sisal-flax, grass, and silk are also used considerably.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rope made from these fibres",
+   "part": 1,
+   "id": "F1",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Lay ordinary rope with three strands that turn from left to right, with the sun.",
+   "quote": "Rope is usually three-stranded and the strands turn from left to right or \"with the sun,\"",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Ordinary rope; cable is laid the opposite way",
+   "part": 2,
+   "id": "F2",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "To make a rope, twist the strands in the opposite direction to the twist of the yarns that make them up.",
+   "quote": "to form a rope the strands are twisted in the opposite direction from the yarns of the strands",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Fibre rope built from yarns and strands",
+   "part": 2,
+   "id": "F3",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Twist two or more yarns together to form a strand, then twist three or more strands together to form a rope.",
+   "quote": "When two or more yarns are twisted together they form a \"strand\" (_C_, Fig. 1). Three or more strands form a rope",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Fibre rope construction",
+   "part": 2,
+   "id": "F4",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Estimate a rope's safe load in tons by multiplying its circumference in inches by itself and taking one-fifth of the product.",
+   "quote": "Roughly, the strength of ropes may be calculated by multiplying the circumference of the rope in inches by itself and the fifth part of the product will be the number of tons the rope will sustain.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rough estimate for Manila or hemp rope",
+   "part": 3,
+   "id": "F5",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Estimate the weight of ordinary right-hand rope by multiplying its circumference in inches by itself, then by its length in fathoms, and dividing by 3.75.",
+   "quote": "To ascertain the weight of ordinary \"right hand\" rope, multiply the circumference in inches by itself and multiply, the result by the length of rope in fathoms and divide the product by 3.75.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Ordinary right-hand rope; figures apply to Manila or hemp rope",
+   "part": 3,
+   "id": "F6",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Make a fisherman's knot from two simple overhand knots, each slipped over one of the two ropes.",
+   "quote": "The \"Fisherman's Knot,\" shown in Fig. 17, is a good knot and is formed by two simple overhand knots slipped over each rope",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Joining two lines; useful for anglers",
+   "part": 4,
+   "id": "F7",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "For a short splice, untwist the rope ends for a few inches and seize them with twine before splicing.",
+   "quote": "Untwist the ends of the rope for a few inches and seize with twine to prevent further unwinding",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Short splice",
+   "part": 4,
+   "id": "F8",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "For a long splice, unlay the rope ends about four times as far as for a short splice, roughly four to five feet.",
+   "quote": "unlay the ends of the rope about four times as much as for the short splice, or from four to five feet",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Long splice; it runs through any block that admits the rope itself",
+   "part": 4,
+   "id": "F9",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "In a splice, tuck the reduced strands under the whole strands of the other rope for two or three lays, then cut off the projecting ends.",
+   "quote": "pass these reduced strands through under the whole strands of the rope--the strands of the left under the strands of the right rope and _vice versa_--for two or three lays",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Short splice, after cutting about half the yarns from each strand",
+   "part": 4,
+   "id": "F10",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Expect each adult harvester to gather about seventy-five pounds of clean lechuguilla fiber per week.",
+   "quote": "Each adult harvester has a weekly stint of seventy-five pounds of clean fiber",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Adult harvesters in the lechuguilla district of Mexico as observed in 1891",
+   "part": 1,
+   "id": "F11",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Store cleaned fiber in its original sheaves or bundles until a quantity has built up, then pack it for transport.",
+   "quote": "in the original sheaves or bundles until a quantity is accumulated, then packed on burro trains to the nearest seaport",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Fiber held on a hacienda before shipment, as described for the lechuguilla district",
+   "part": 5,
+   "id": "F12",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Make the rope walk a well-trodden path about a hundred feet long, cleared of shrubbery.",
+   "quote": "perhaps a hundred feet long, from which the greasewood and other shrubbery have been cleared",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "The typical rope walk in this district; length given as approximate",
+   "part": 2,
+   "id": "F13",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Make the upper pulley about twelve inches in diameter by two inches thick, and the lower pulley about fifteen inches in diameter by two and a half inches thick.",
+   "quote": "The average dimensions may be, for the upper pulley twelve inches in diameter by two inches in thickness, and for the lower fifteen inches in diameter and two and a half inches in thickness",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Average dimensions only; the document says the dimensions are otherwise immaterial and set by the maker's convenience",
+   "part": 2,
+   "id": "F14",
+   "usefulness": 0
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Use a strap about six to eight feet long laid over the upper pulley and under the lower pulley.",
+   "quote": "a strap or harness (a rope six or eight feet long) laid over the upper pulley and bent under the lower",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "The driving strap of the primitive rope-making apparatus",
+   "part": 2,
+   "id": "F15",
+   "usefulness": 0
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Pull the driving strap about thirty inches on each stroke, with the other end cast slack.",
+   "quote": "At the end of this pull (ordinarily about thirty inches) the right-hand end is cast quite slack",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Ordinary pull length with the described apparatus; the document says it is ordinary, not fixed",
+   "part": 2,
+   "id": "F16",
+   "usefulness": 0
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Make each strand about a fifth or a quarter of an inch in diameter, depending on the size of the rope you want.",
+   "quote": "say a fifth or a quarter of an inch in diameter, according to the size of the pro- jected rope",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Strands for two-strand cord; size chosen to match the projected rope",
+   "part": 2,
+   "id": "F17",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Fasten a fiber wisp over each shaft end with the pins, letting the ends rest against the fiber bundle before starting the machine.",
+   "quote": "he with his right hand doubles a wisp over each of the shaft ends and fastens them by means of the pins, allowing the ends of the wisps to lie in contact with the truss",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Starting step with the single-machine strand-twisting method described",
+   "part": 2,
+   "id": "F18",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Square and center each pulley on its shaft by driving wooden wedges into the roughly chopped eyes.",
+   "quote": "subsequently squared and centered on the shafts by means of wooden, wedges driven into the rudely chopped eyes",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Pulleys made without a lathe, as in the described primitive apparatus",
+   "part": 2,
+   "id": "F19",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Build the apparatus from mesquite or ironwood using only a machete, an ax, and an awl.",
+   "quote": "hewn out of mesquite and ironwood and put together with no other tools than machete, ax, and awl",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "The primitive rope-making apparatus as built in the district",
+   "part": 2,
+   "id": "F20",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Double two-strand cords to make four-strand rope.",
+   "quote": "These cords are commonly doubled to form four-strand ropes.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Typical practice in the described primitive rope walks",
+   "part": 2,
+   "id": "F21",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Expect ropes made on a single machine to be generally inferior to those made on a double apparatus.",
+   "quote": "The ropes made by the single machine are generally inferior to those of the double apparatus",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Comparison of single and double rope-making machines as observed by the author",
+   "part": 2,
+   "id": "F22",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Harvest male hemp about August; female hemp is not ready until Michaelmas.",
+   "quote": "The harvest for pulling the male is about August, the female not being fit until Michaelmas.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "hemp plants, male and female as described in the document's cultivation section",
+   "part": 1,
+   "id": "F23",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Twelve hands make one bundle, head, or layer of dressed hemp.",
+   "quote": "twelve hands form a bundle, head, or layer.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "after the flowers and leaves are dressed off the harvested hemp",
+   "part": 1,
+   "id": "F24",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "For forty-thread yarn from Italian hemp, take sixteen pounds of shorts from one hundred and twelve pounds of hemp, about fourteen and a quarter per cent.",
+   "quote": "To spin forty-thread yarn, you take sixteen pounds of shorts from one hundred and twelve pounds of hemp, or about fourteen and a quarter per cent.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Italian hemp, forty-thread yarn",
+   "part": 1,
+   "id": "F25",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Take out eight per cent of the hemp as waste for common rope and fourteen per cent for fine rope.",
+   "quote": "Eight per cent, taken out for common rope ; fourteen per cent, taken out for fine rope.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "hemp prepared for common rope versus fine rope at the ropeyard",
+   "part": 1,
+   "id": "F26",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "In a four-strand rope, make the heart one-thirteenth of the number of yarns in the rope.",
+   "quote": "one-thirteenth of the number of the yarns that compose a four-strand rope is a base called a heart",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "four-strand rope",
+   "part": 2,
+   "id": "F27",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Apply a press of one barrel of 3 cwt. for every 6 threads in the strand, once the strands are properly stretched.",
+   "quote": "the rule generally is, one barrel of 3 cwt. to every 6 threads the strand contains",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "press on the drags after strands are stretched; depends on state of ground and atmosphere",
+   "part": 2,
+   "id": "F28",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Place stake heads every five fathoms to support the strands and rope.",
+   "quote": "which are placed at every five fathoms to support the strands and rope",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "during closing of the rope",
+   "part": 2,
+   "id": "F29",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Estimate the breaking strength of a three-strand hawser in tons by squaring its size in inches and dividing by 3.",
+   "quote": "Square the size of rope, and divide by 3.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "three-strand hawsers; size in inches",
+   "part": 3,
+   "id": "F30",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Estimate the breaking strength of a three-strand cable in tons by squaring its size in inches and dividing by 5.",
+   "quote": "Square the size of the cable, and divide by 5.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "three-strand cables; size in inches",
+   "part": 3,
+   "id": "F31",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "To find the weight in pounds of white (untarred) yarn, divide its length in fathoms by the thread size, multiply by seven, and divide by seventeen.",
+   "quote": "Divide length by size and multiply by seven, and divide the quotient by seventeen.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "untarred yarn; the document's example is 170 fathoms of 20-thread yarn",
+   "part": 3,
+   "id": "F32",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Keep the tar at or above 212 degrees Fahrenheit while yarn passes through it.",
+   "quote": "it never should descend while in operation below 212 degrees to evaporate that moisture",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "during tarring of yarn",
+   "part": 5,
+   "id": "F33",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Pass yarn through the tar at no more than fifteen feet per minute.",
+   "quote": "fifteen feet per minute, to allow it to imbibe a sufficient quantity to prevent decay",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "during tarring of yarn",
+   "part": 5,
+   "id": "F34",
+   "usefulness": 2
+  }
+ ],
+ "quotes_not_found": 1,
+ "rejected_by_checker": [
+  {
+   "id": "S1/6",
+   "why": "Source says \"roughly\" and strength depends on fibre, twist, bleaching; claim omits this caveat."
+  },
+  {
+   "id": "S1/8",
+   "why": "Source says these weight figures apply to Manila or hemp rope; claim drops that material condition."
+  },
+  {
+   "id": "S1/9",
+   "why": "Source warns open-hand knot may break at the knot under too great strain; claim omits this warning."
+  },
+  {
+   "id": "S1/11",
+   "why": "Source says whipping merely makes the knot neat; the joining method is interlacing, which the claim omits."
+  },
+  {
+   "id": "S2/1",
+   "why": "Passage says lechuguilla fiber is mainly exported; only a portion is used locally for cordage."
+  },
+  {
+   "id": "S3/3",
+   "why": "Worked example gives shorts plus waste of about 5.56 lb and 64.44 lb to spinner, contradicting the stated 7 lb and 63 lb; OCR garbled."
+  },
+  {
+   "id": "S3/6",
+   "why": "Source says the 500 fathoms holds 'or in proportion to the size of the yarn'; the claim omits that size condition."
+  },
+  {
+   "id": "S3/15",
+   "why": "Worked example adds 0.7 to 3.5 lb (one-fifth, giving 4.2 lb), contradicting 'one sixth'; the fraction is doubtful."
+  }
+ ]
+}

@@ -4,6 +4,13 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Tomato leaves and stems are poisonous. Home canning of tomatoes needs added acid: see [card 61](../61-canning-times-by-food.md).
+- Copper sulphate burns eyes and is poisonous to swallow. Do not mix or keep the spray in iron. Wash the crop, and do not spray near fish ponds.
+
 ## Short answer
 - Sow directly in the field between 25 and 30 April in southern Ukraine. Sowing late cuts yield by 20–25% [F1, F2].
 - At a soil temperature of 15 °C, emergence takes 14–22 days [F3, F4]. Odesa oblast observations for 2005–2019 averaged 16 days, but the period varied between years [F3, F4].
@@ -109,6 +116,7 @@ Test: stem slit for wilt. Tools: a clean knife.
 ## Units on this card
 - 1 decare (da) is 1,000 square metres, so 100 kg/da is 1 tonne per hectare.
 - 1 acre is 0.4 hectare, and 1 pound per acre is about 1.1 kg per hectare.
+- 1 centner (also written s/ha or c/ha) is 100 kg in these sources.
 
 ## Sources
 

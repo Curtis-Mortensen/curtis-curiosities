@@ -4,6 +4,14 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Tomato leaves and stems are poisonous. Home canning of tomatoes needs added acid: see [card 61](../61-canning-times-by-food.md).
+- Copper sulphate burns eyes and is poisonous to swallow. Do not mix or keep the spray in iron. Wash the crop, and do not spray near fish ponds.
+- Some trials used factory pesticides. This card is not a guide to using them safely, and most communities will have none. Look first for the weeding, rotation and clean-seed steps.
+
 ## Short answer
 
 - In Zulia, Venezuela, avoid planting Río Grande in May to July, when constant high temperatures reduced vegetative growth and fruit did not set [F5].

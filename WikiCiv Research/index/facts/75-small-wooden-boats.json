@@ -1,0 +1,532 @@
+{
+ "question": "How do we build, seal, load and handle a small wooden boat?",
+ "parts": [
+  "Wood and building steps",
+  "Caulking and sealing seams",
+  "Stability and how much to load",
+  "Rowing and sailing",
+  "Rough water, landing, anchoring and rescue"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Manual of Seamanship, Volume 1 (British Admiralty, 1951)",
+   "link": "https://archive.org/details/manual-seamanship-1951-v1",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "Crown Copyright Reserved",
+   "facts_kept": 14
+  },
+  {
+   "id": "S2",
+   "title": "Practical Motor Boat Handling, Seamanship and Piloting (Chapman, 1917)",
+   "link": "https://archive.org/details/practicalmotorbo00chap",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "Copyright, 1917 By International Magazine Co. (title page; the document does not state a licence)",
+   "facts_kept": 10
+  },
+  {
+   "id": "S3",
+   "title": "Handbook of Artisanal Boat Building",
+   "link": "https://archive.org/details/Handbook_of_Artisanal_Boat_Building-Spanish_and_English",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "Reproduced with permission (FAO/UNIPUB microfiche reference, per document front matter); reproduction subject to the restrictions of the original document.",
+   "facts_kept": 15
+  }
+ ],
+ "facts": [
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "In a single-skinned carvel-built boat, fasten the planks fore-and-aft to the boat's timbers with copper nails clenched over roves.",
+   "quote": "In single-skinned carvel-built boats the planks run fore-and-aft and are fastened to the timbers of the boat by copper nails clenched over roves",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "single-skinned carvel-built boats",
+   "part": 1,
+   "id": "F1",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "In a double-skinned carvel-built boat, the planks of both skins may run diagonally in opposite directions, crossing each other at right angles.",
+   "quote": "the planks of both skins may run diagonally in opposite directions, the inner skin aft and the outer skin forward, crossing each other at right angles",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "double-skinned carvel-built boats",
+   "part": 1,
+   "id": "F2",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Either back the seams with a wooden edge strip or caulk them with spun oakum or cotton.",
+   "quote": "The seams may be backed by a strip of wood called an “ edge strip,”’ or be caulked with spun oakum or cotton.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "single-skinned carvel-built boats",
+   "part": 2,
+   "id": "F3",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "In a double-skinned carvel-built boat, spread a single thickness of calico over the inner skin and paint it to make it water-tight.",
+   "quote": "In both types a single thickness of calico is spread over the inner skin and then painted to make it water-tight",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "double-skinned carvel-built boats",
+   "part": 2,
+   "id": "F4",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "When under way in an open boat, the crew should sit on the bottom boards and not on the thwarts.",
+   "quote": "When under way the crew should sit on the bottom boards and not on the thwarts.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "open boats under way",
+   "part": 4,
+   "id": "F5",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "When beating to windward or reaching in an open boat, the crew should sit on the windward side.",
+   "quote": "When beating to windward, or reaching, the crew should sit on the windward side, and the bowman should always keep a good lookout",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "open boats sailing close hauled or reaching",
+   "part": 4,
+   "id": "F6",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "When sailing an open boat, keep sheets in hand and do not belay them.",
+   "quote": "Sheets should always be kept in hand (not belayed).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "open boats under sail",
+   "part": 4,
+   "id": "F7",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Do not ship or use oars when under sail, except that in an emergency the bow oars may help put the boat about.",
+   "quote": "Oars should never be shipped or used when under sail, except that in emergency the bow oars may be used to help to put the boat about",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "boats under sail; emergency exception for bow oars",
+   "part": 4,
+   "id": "F8",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "When the wind falls, furl the sails, lower the masts, ship the oars and pull the boat to her destination.",
+   "quote": "when the wind falls the sails should be furled, the masts lowered, the oars shipped and the boat be pulled to her destination.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "boats caught in a flat calm with sails set",
+   "part": 4,
+   "id": "F9",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Most boats cannot be sailed to windward on a course making a lesser angle than about 40 to 50 degrees with the direction the wind blows from.",
+   "quote": "Most boats cannot be sailed to windward on a course which makes a lesser angle than about 40 to 50 degrees with the direction from which the wind is blowing",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "most sailing boats, depends on type and rig",
+   "part": 4,
+   "id": "F10",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Apart from the sailing dinghy, no Service boat will sail closer than about 50 degrees off the wind.",
+   "quote": "no Service boat other than the sailing dinghy will sail closer than about 50 degrees off the wind",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Service boats; sailing dinghy excepted",
+   "part": 4,
+   "id": "F11",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "When mooring with two anchors, let them go in the line of the prevailing wind, current or tidal stream, whichever is usually the stronger.",
+   "quote": "When mooring the two anchors should therefore be let go in the line of the prevailing wind, current, or tidal stream, whichever is usually the stronger.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "ships moored with two anchors",
+   "part": 5,
+   "id": "F12",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "With a single anchor, if the holding ground is good and enough cable is veered, the ship will ride easily to her anchor in bad weather.",
+   "quote": "if the holding ground is good and sufficient cable is veered the ship will ride easily to her anchor in bad weather",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "ship at single anchor with good holding ground",
+   "part": 5,
+   "id": "F13",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "A moored ship riding at a large angle to the anchor line risks anchor drag, because the cables form a taut span with heavy stress.",
+   "quote": "if she rides at.a large angle with this line the cables form a taut span and the resulting heavy stress in them may cause the anchors to drag",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "ship moored with two anchors, riding at a large angle to the line of anchors",
+   "part": 5,
+   "id": "F14",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Generally, a boat can be turned through eight points with a fore and aft advance of about four boat lengths.",
+   "quote": "Generally speaking, a boat may be turned through eight points with a fore and aft \"advance\" of four boat lengths.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "General rule only; the document gives no boat size or speed for this figure",
+   "part": 4,
+   "id": "F15",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "To avoid a stationary object close ahead, put the helm hard to port, reverse as soon as the bow starts to swing, then put the helm hard to starboard.",
+   "quote": "The safest method is to put the helm hard to port, and, as soon as the bow bgeins to swing, to reverse, immediately putting the helm hard to starboard.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Stationary object close ahead; the document says reversing is generally safer than putting the helm hard over to clear it",
+   "part": 4,
+   "id": "F16",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "When backing, keep the helm to port to steer a straight course.",
+   "quote": "Note: To steer a straight course when backing have helm to port.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Boat going astern with propeller ahead",
+   "part": 4,
+   "id": "F17",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "On light-draft boats, the steering results described above may be reversed, especially when the propeller is poorly or incompletely submerged.",
+   "quote": "On boats of light draft, the whole conditions described above may be reversed, especially when the propeller is poorly or incompletely submerged.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Light-draft boats; strongest when the propeller is poorly or incompletely submerged",
+   "part": 4,
+   "id": "F18",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "After an accident, give the person in charge of the other boat the name of your craft and the port to which she belongs.",
+   "quote": "He must also give to the person in charge of the other boat the name of his own craft, and the port to which she belongs.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "After a collision or accident",
+   "part": 5,
+   "id": "F19",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "On a chart, soundings are in fathoms, except on tinted areas where they are in feet, and all show depth at mean low water.",
+   "quote": "The soundings are in fathoms except o'rv the tinted surfaces, where they are in feet, and show the depth at mean low water.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Charts as described in the document; read the chart's own soundings legend",
+   "part": 5,
+   "id": "F20",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "On a chart, a red buoy is to be left to starboard when entering.",
+   "quote": "Red. buoy,- to be left to starboard in entering",
+   "context_quote": "SIGNS AND ABBREVIATIONS",
+   "kind": "instructions",
+   "limits": "Buoy legend on the chart; applies when entering",
+   "part": 5,
+   "id": "F21",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "On a chart, a black buoy is to be left to port when entering.",
+   "quote": "Black buoy,- to be left to port in entering.",
+   "context_quote": "SIGNS AND ABBREVIATIONS",
+   "kind": "instructions",
+   "limits": "Buoy legend on the chart; applies when entering",
+   "part": 5,
+   "id": "F22",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Carry 200 feet of one-inch (diameter) line in the boat.",
+   "quote": "200 feet one-inch (diameter) line Bow and stern lines Line for halyards",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Boat equipment list for a motor boat; the document gives no load or sea condition for this amount",
+   "part": 5,
+   "id": "F23",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Check that the chart is of recent issue, or that it bears corrections of recent date.",
+   "quote": "The motor boatman should be especially careful that the chart is of recent issue, or bears corrections of recent date",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Before relying on a chart for a landing or passage",
+   "part": 5,
+   "id": "F24",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Keep wood dry, because rot is mainly caused by fungus when wood humidity is more than 20 percent.",
+   "quote": "Decomposition of wood caused by fungus, mainly due to more than 20$ humidity.",
+   "context_quote": "GLOSSARY entry 'Rotting'",
+   "kind": "hazard",
+   "limits": "Wood in general, as stated in the glossary of the handbook",
+   "part": 1,
+   "id": "F25",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Make the bottom planks 70 to 75 mm wide to shorten the initial swelling time.",
+   "quote": "c) les planches du fend dovraiont avoir une lar^our de 70 a 75 mm, afin de reVluire",
+   "context_quote": "ADDENDUM (recommendations written after the handbook, in French)",
+   "kind": "instructions",
+   "limits": "Kossou I canoe built as described in the handbook",
+   "part": 1,
+   "id": "F26",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Cut the inner keel 3 cm short of the stems and keep the stiffeners 1 cm from the bottom planks so moisture does not build up.",
+   "quote": "b) la carlingue devrait 8tre ooupfie a 3 cm dea fitravea et lea renforts a un cm des planches du fond, afin de ne pas accumuler d'humidite",
+   "context_quote": "ADDENDUM (recommendations written after the handbook, in French)",
+   "kind": "instructions",
+   "limits": "Kossou I canoe; the addendum says the inner keel and stems should use a more durable wood",
+   "part": 1,
+   "id": "F27",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Plane the stem timbers to 6 x 9 x 80 cm before applying the stem pattern to their ends.",
+   "quote": "Apres avoir dreBae lea boia d'etrave aux dimensions 6 x 9 x 80 cm, appliquer le gabarit sur lea bouts du boia",
+   "context_quote": "CONSTRUCTION DE LA PIROGUE, Fabrication des etraves (Fig. 83)",
+   "kind": "instructions",
+   "limits": "Kossou I canoe stems; the English caption gives different dimensions in inches",
+   "part": 1,
+   "id": "F28",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Fasten a 2,5 x 5 x 20 cm block to the base of the stem triangle pattern.",
+   "quote": "A la base du trit lfcle fixer un bois de 2,5 x 5 x 20 cm",
+   "context_quote": "GABARIT D'ETRAVES (Fig. 82, stem pattern)",
+   "kind": "instructions",
+   "limits": "Kossou I canoe stem pattern",
+   "part": 1,
+   "id": "F29",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Fasten the inner keel to the lower frame braces with two 2 3/4 in. nails.",
+   "quote": "Fasten inner keel to the lower braces of the frame with two 2 3/4\" nails",
+   "context_quote": "CONSTRUCTION DE LA PIROGUE, Pose de la carlingue et des etraves (Fig. 89)",
+   "kind": "instructions",
+   "limits": "Kossou I canoe construction",
+   "part": 1,
+   "id": "F30",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Make several wedges 20 cm long and 3 cm high for holding planks.",
+   "quote": "On devra fabriquer plusieurs coins ayant une longueur de 20 cm et une hauteur de 3 cm",
+   "context_quote": "ORGANISATION DU CHANTIER, Liste d'outillage (French text)",
+   "kind": "instructions",
+   "limits": "Boatyard equipment for the Kossou I canoe",
+   "part": 1,
+   "id": "F31",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Caulk a Kossou I canoe with about 2.2 lb of oakum.",
+   "quote": "Caulking 2.2 lb oakum 500 2.00",
+   "context_quote": "COST ESTIMATION (material plus labour) | headings: CFA.f. | US$ | row: Caulking 2.2 lb oakum",
+   "kind": "data",
+   "limits": "Kossou I canoe, cost estimate of materials and labour",
+   "part": 2,
+   "id": "F32",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Use Masticon putty only to fill cracks narrower than 1/32 inch.",
+   "quote": "Since Mastioon has limited elasticity it should be used only to fill cracks of less than l/32\".",
+   "context_quote": "TRIALS, PUTTY, MASTICON remarks",
+   "kind": "instructions",
+   "limits": "Plank joints of canoes; Masticon has limited elasticity",
+   "part": 2,
+   "id": "F33",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "One canoe needs about 6.6 lb of Masticon putty.",
+   "quote": "As 6.6 lb are required for one oanoe, the cost is",
+   "context_quote": "TRIALS, PUTTY, MASTICON, Cost per canoe",
+   "kind": "data",
+   "limits": "Kossou I-type canoe in the trials",
+   "part": 2,
+   "id": "F34",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "If a joint leaks because it was poorly made, caulk the crack with oakum.",
+   "quote": "When there is leakage caused by a poor joint, the crack should be caulked with oakum.",
+   "context_quote": "TRIALS, PUTTY (introduction)",
+   "kind": "instructions",
+   "limits": "Canoe plank joints with leakage",
+   "part": 2,
+   "id": "F35",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "The Kossou I must not carry more than three fishermen at a time.",
+   "quote": "le KOSSOU I ne doit paa transporter pluB de troia pficheura a la foia.",
+   "context_quote": "DESCRIPTION DE LA PIROGUE KOSSOU I, footnote 3 (French text)",
+   "kind": "instructions",
+   "limits": "Operating in a protected area, on a river or small lake",
+   "part": 3,
+   "id": "F36",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Haul the canoes ashore every night and turn them over so the inside can dry.",
+   "quote": "The canoes should be hauled ashore every night and turned over to allow the inside to dry.",
+   "context_quote": "ADDENDUM (English text, recommendation d)",
+   "kind": "instructions",
+   "limits": "Kossou I canoe, from the addendum",
+   "part": 5,
+   "id": "F37",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "On a lateen rig, standing rigging is needed only on boats over 7 metres long.",
+   "quote": "The mast is short and standing rigging is only needed on boats over 7 metres long.",
+   "context_quote": "LATEEN RIG, Mast and Rigging",
+   "kind": "instructions",
+   "limits": "Lateen rig sail",
+   "part": 4,
+   "id": "F38",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "In strong wind, reduce a lateen sail by lowering the spar and tying off the loose sail along its bottom edge.",
+   "quote": "The sail is reduced in strong winds by lowering the spar and tying off the loose sail along the bottom edge.",
+   "context_quote": "LATEEN RIG, Reefing",
+   "kind": "instructions",
+   "limits": "Lateen rig sail in strong winds",
+   "part": 4,
+   "id": "F39",
+   "usefulness": 2
+  }
+ ],
+ "quotes_not_found": 0,
+ "rejected_by_checker": [
+  {
+   "id": "S2/4",
+   "why": "Quotes only step 3 of a multi-step method; omits the required first step (helm hard a-port, go ahead) and the later reversal steps."
+  },
+  {
+   "id": "S2/5",
+   "why": "Quotes only step 2; omits the preceding 'helm hard a-starboard' step and the light-draft reversal caveat."
+  },
+  {
+   "id": "S2/6",
+   "why": "Omits the 'stop propeller' step shown in the example, and the helm directions (opposite side first) that the table specifies."
+  },
+  {
+   "id": "S2/8",
+   "why": "Omits the qualifier 'so far as he can do so, without danger to his own boat, crew, or passengers'."
+  },
+  {
+   "id": "S3/11",
+   "why": "Quantity matches, but the source says its high price forbids its use and it is no longer used locally; the claim omits this."
+  }
+ ]
+}

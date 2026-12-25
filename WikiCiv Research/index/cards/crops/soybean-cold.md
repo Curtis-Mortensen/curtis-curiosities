@@ -4,6 +4,12 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Never eat soybeans raw. They need long boiling, or fermenting after boiling.
+
 ## Short answer
 - In a 2019–2021 Perlina trial at Steppe farm, the seeding rate was 700,000 germinating seeds per ha [F1]. For 450,000 plants/ha at 9,000 seeds/kg, sow 65 kg seed/ha [F65].
 - In the 2019–2021 Perlina trial at Steppe farm, rows were 15 cm apart [F2]. In most cases, plant at 2.5–3.8 cm depth and never deeper than 5.1 cm; some varieties are especially sensitive to deep planting [F17]. Emergence typically occurs 1–2 weeks after planting, depending on soil moisture, soil temperature and planting depth [F18].
@@ -107,6 +113,7 @@ Tools: a 1-foot marker (string or tape), stakes, notebook, pencil.
 
 ## Units on this card
 - 1 acre is 0.4 hectare, and 1 pound per acre is about 1.1 kg per hectare.
+- 1 US bushel is about 35 litres: roughly 27 kg of wheat, 25 kg of shelled maize or 20 kg of rice in the husk.
 - 1 tonne per hectare is 100 grams per square metre.
 
 ## Sources

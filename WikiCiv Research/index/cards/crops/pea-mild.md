@@ -4,6 +4,13 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- **Carbon disulphide explodes from a hot pipe or a spark and poisons the nerves.** Dry the grain well and use airtight containers instead.
+- Some trials used factory pesticides. This card is not a guide to using them safely, and most communities will have none. Look first for the weeding, rotation and clean-seed steps.
+
 ## Short answer
 - Winter pea (Cherkasy trial, cultivar Moroz NV): sow on 25 September. Sowing on 15 September gave 0.18 t/ha less, and on 5 October 0.49 t/ha less [F17, F18, F19].
 - Seed: the Cherkasy winter pea trial used 1.4 million seeds/ha, which is 140 seeds per m² [F14]. For Madonna pea under sufficient moistening, 1.0 to 1.1 million/ha (100 to 110 per m²) gave the best yields [F1, F5].

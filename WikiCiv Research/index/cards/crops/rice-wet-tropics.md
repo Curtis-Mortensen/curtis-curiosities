@@ -4,6 +4,14 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Standing water in rice fields can breed malaria mosquitoes and, in some regions, carry bilharzia worms and leptospirosis. Cover cuts, and use nets at night.
+- Rice husks are not digestible, and people who live mostly on white rice can get beriberi. Eat it brown or parboiled when you can.
+- Some trials used factory pesticides. This card is not a guide to using them safely, and most communities will have none. Look first for the weeding, rotation and clean-seed steps.
+
 ## Short answer
 - Papua trial at Kampung Desay (variety Cigeulis; 4 m² plots): jajar legowo 4:1 gave about 5.63 t/ha dry milled grain, and conventional planting about 4.98 t/ha [F14, F16].
 - Pre-germinate seed 3 to 4 days before sowing, and sow while the first roots are still short (the length is lost in the scan: the page prints 4 with an inch mark, most likely 1/4 inch), before they grow longer; newly emerged radicles are very sensitive to drought stress [F57, F56].

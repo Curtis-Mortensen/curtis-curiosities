@@ -4,6 +4,12 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- **Mouldy groundnuts can carry aflatoxin, a poison that damages the liver.** Cooking does not destroy it. Dry the pods quickly after lifting, keep them dry, and throw out mouldy, shrivelled or discoloured nuts. Do not press them for food oil or feed them to animals. See [card 63](../63-mouldy-grain.md).
+
 ## Short answer
 
 - Sow the main crop from April 10 to May 10, and not until the soil is reasonably warm. These dates come from the historic US commercial area, so check them against your local season. [F49]

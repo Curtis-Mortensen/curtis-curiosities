@@ -1,0 +1,360 @@
+{
+ "question": "How do we grow rice by hand in places with cold winters, and how much will we get?",
+ "parts": [
+  "When to sow or plant, and how much seed",
+  "Spacing and depth",
+  "Feeding the soil with manure, compost, ash and legumes",
+  "Water: when it matters most, and how much",
+  "Weeds, pests and disease: signs, losses, and control by hand",
+  "Yields to expect with poor and good care, and which varieties did best",
+  "Harvesting, drying and storing"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Rice husk mixed into red clay soil for drainage (Japan (Noto), 1976, in Japanese)",
+   "link": "http://ci.nii.ac.jp/naid/110000044779/",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 2
+  },
+  {
+   "id": "S2",
+   "title": "Rice stored below freezing four years: germination and quality (Japan, 2004, in Japanese)",
+   "link": "http://hdl.handle.net/2115/735",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 6
+  },
+  {
+   "id": "S3",
+   "title": "Phytohormones and rice seedling vigour under cold conditions (2017, in Japanese)",
+   "link": "https://doi.org/10.1626/jcs.86.367",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 1
+  },
+  {
+   "id": "S4",
+   "title": "Forecasting rice harvest in northern Japan (Japan, 1922, in German)",
+   "link": "https://archive.org/download/crossref-pre-1923-scholarly-works/10.1007%252Fbf01551896.zip/10.1007%252Fbf01565087.pdf",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 0
+  },
+  {
+   "id": "S5",
+   "title": "Rice Production: Training Manual and Field Guide to Small-Farm Irrigated Rice, Peace Corps (1982)",
+   "link": "https://archive.org/details/micro_IA41153448_0070",
+   "found_through": "hand-picked",
+   "arm": "handbooks",
+   "licence": "not stated",
+   "facts_kept": 15
+  }
+ ],
+ "facts": [
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Mixing rice hulls into dried red clay soil at about 0.8% (20 g hulls per 2439 g dried soil) or more greatly reduces the soil's runoff coefficient.",
+   "quote": "The run-off coefficient of the soil decreasesgreatly when the rice hullcontent of the soil ismore than O.8% (20g rice hulls/2439g driedsoil).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Red light clay soil from the Okunoto region, Japan; laboratory column tests on dried soil, rice hulls mixed in; the document does not describe field use or how to mix by hand.",
+   "part": 3,
+   "id": "F1",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Adding rice hulls to the soil increases its air-filled pore volume without changing total porosity, and the effect is stronger when the soil is wet.",
+   "quote": "Application of rice hulls to the soil increases the vapor phase per cent of the soil without giving any effect to itsporosity as evident in Figure 5. The trend is more marked when the soil is wet.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Red light clay soil, laboratory tests in Japan; no rate or amount given in this sentence.",
+   "part": 3,
+   "id": "F2",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Rough rice (paddy) kept at an average temperature below 5°C for four years tasted the same as newly harvested rice.",
+   "quote": "Eating quality of rice stored at temperatures less than 5°C for four years was the same as that of newly harvested rice.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rough rice (paddy) of the Hoshinoyume cultivar from Hokkaido; sensory test done after 48 months of storage in sealed 20 L polyethylene containers; based on the study's abstract and storage tests.",
+   "part": 7,
+   "id": "F3",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "For farm-scale silos, keep the average temperature of stored rough rice below 5°C during storage to keep its quality for several years.",
+   "quote": "preservation of rough rice quality in farm scale silos for several years is possible by storing rice at an average temperature below 5°C during storage.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Rough rice in farm-scale silos; the average storage temperature matters, not a fixed temperature.",
+   "part": 7,
+   "id": "F4",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Rice with moisture content of 17.8% or less does not suffer freezing injury, even at -80°C.",
+   "quote": "水 分 が  17.8％ 以 下 の 米 は － 80℃ に お い て も 凍 結 傷 害 を 起 こ さ な い こ と が 明 ら か に な っ て い る",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rice (grain moisture 17.8% or less); the document states this as established background knowledge, not a result of this study.",
+   "part": 7,
+   "id": "F5",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "In that silo, the average grain temperature from late November to mid-August was 0.7°C at the centre and 3.5°C near the inner wall.",
+   "quote": "籾 の 平 均 穀 温 は サ イ ロ 中 心 部 で  0 . 7 ℃ ，内 壁 付 近 で  3 . 5 ℃ で あ っ た 。",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Silo trial in Hokkaido, 378 t of rough rice, storage period from late November to the following mid-August.",
+   "part": 7,
+   "id": "F6",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Rough rice stored at 25°C lost all germination ability: germination fell below 90% by 6 months and reached 0% at 12 months.",
+   "quote": "2 5 ℃ 貯 蔵 の 試 料 の 発 芽 率 は ，1 0 0 ％ か ら  6 ヵ 月 後 に は  90％ を 下 回 り ，1 2 ヵ 月 後 に  0 ％ と な っ た 。",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rough rice (Hoshinoyume) stored at a constant 25°C in 20 L polyethylene containers; 25°C is much warmer than the 5°C-or-below storage recommended.",
+   "part": 7,
+   "id": "F7",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "To test seed viability, soak 100 whole brown rice grains in 0.3% (w/w) hydrogen peroxide solution and keep them in a 20°C incubator.",
+   "quote": "玄 米 の 整 粒  100 粒 を  0.3%（ w/w）の 過 酸 化 水 素 水 に 浸 漬 し て  20℃ の 恒 温 器 内 に 静 置 し た 。",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Brown rice germination test following the Japanese Food Agency standard method; grains are hulled first, with 100 whole grains per test, repeated 3 times.",
+   "part": 1,
+   "id": "F8",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Rice seedlings of the varieties Dunghan Shali and Italica Livorno showed more vigorous initial growth than Oboroduki and Nipponbare at both 27°C and 12°C.",
+   "quote": "The initial growth of “Dunghan Shali” and “Italica Livorno” was superior to that of “Oboroduki” and “Nipponbare” at both 27°C and 12°C.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Seedling stage only, in a laboratory study of initial (early seedling) growth at 27°C and 12°C; no yield, sowing, spacing or field data are given.",
+   "part": 6,
+   "id": "F9",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "Start pre-germinating seed about 3-4 days before sowing.",
+   "quote": "When the seed is ready to be pre-germinated (approximately 3-4 days prior to sowing), a specific-gravity cleaning method",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Seed rice to be sown on seedbeds or directly into tilled soil",
+   "part": 1,
+   "id": "F10",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "After discarding the grains that float, soak the remaining seed in clean water for 24 hours.",
+   "quote": "When the floating grains have been removed, soak the remaining seed in clean water for 24 hours.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "After the floating (empty or light) grains are removed by the specific-gravity cleaning",
+   "part": 1,
+   "id": "F11",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "Incubate soaked seed in a warm, shady place for about three days, moistening the sack several times each day.",
+   "quote": "Incubate the seed in a warm, shady place for approximately three days, making sure to moisten the sack several times each day.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Seed kept loosely filled in a burlap sack (or leaf-lined basket)",
+   "part": 1,
+   "id": "F12",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "Count out exactly 100 grains for each rag in the rag doll germination test.",
+   "quote": "From the seed sample, count out exactly 100 grains for each rag",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Rag Doll Test using 3-5 rags",
+   "part": 1,
+   "id": "F13",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "Keep finished rag dolls in a warm, moist place for five days before counting sprouted seeds.",
+   "quote": "store the finished Rag Dolls in a warm moist place for five (5) days.",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Rag Doll Test; the cloth must be kept moist, since dried seeds die",
+   "part": 1,
+   "id": "F14",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "Seed with a germination rate of at least 80% in the rag doll test is generally acceptable.",
+   "quote": "A germination rate of at least 80% is generally considered acceptable.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rag Doll Test result for seed of unknown age and quality",
+   "part": 1,
+   "id": "F15",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "Have each farmer first sow a small trial amount of seed, perhaps 5-15 lbs, then measure the area it planted to set seed needs.",
+   "quote": "Begin by encouraging each farmer to sow a small amount of seed -- perhaps 5-15 lbs.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "When seed requirements cannot be worked out by formula; applies to each individual farmer",
+   "part": 1,
+   "id": "F16",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "For planning seed in advance, about 1 bushel of seed per acre of swamp is a generous ball-park figure for transplanted rice.",
+   "quote": "a useful \"ball-park\" figure to work with is 1 bushel seed/acre of swamp (for transplanted rice).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Swamp fields with transplanted rice; the document says this tends to be a bit generous",
+   "part": 1,
+   "id": "F17",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "Do not let a farmer eat rejected seed rice unless it is certain it was not treated with pesticide.",
+   "quote": "do not encourage a farmer to eat it unless you and s/he are certain that the seed has not been treated with pesticide.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Seed samples with an unacceptable germination rate",
+   "part": 1,
+   "id": "F18",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "Do not let dry-bed nursery beds dry out, even for one day.",
+   "quote": "If the beds dry out for even one day, the growth of the seedlings may be seriously impaired.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Dry-bed nurseries, which depend on rain and hand watering",
+   "part": 4,
+   "id": "F19",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "Apply 40 kg/ha each of nitrogen, phosphorus, and potassium, the generally recommended rate.",
+   "quote": "the application of 40 kg/ha (36 lbs/acre) each of nitrogen, phosphorus, and potassium gives optimum results under most local conditions.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Under most local conditions; the document says smaller amounts give more modest yields",
+   "part": 3,
+   "id": "F20",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "The 40 kg/ha rate refers to kilograms of nutrient, not kilograms of fertilizer product.",
+   "quote": "(Important: that's 40 kg/ha of nutrient, not of fertilizer.)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Nitrogen, phosphorus and potassium rate of 40 kg/ha",
+   "part": 3,
+   "id": "F21",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "Plan for rodents to take about 15% of stored rice as a rough loss estimate.",
+   "quote": "15% seems reasonable. In some instances, the loss is",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rough estimate of annual crop loss to rodents in mud, adobe or wood storage; the document says actual loss may be much higher",
+   "part": 5,
+   "id": "F22",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "If salt mixed with a handful of grain in a sealed jar clumps together, the rice is too wet to mill or store.",
+   "quote": "If the salt clumps together, the rice is too wet",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Salt test: a handful of grains and a spoonful of ordinary salt in a sealed glass jar, examined after 24 hours",
+   "part": 7,
+   "id": "F23",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "Two to three days of uninterrupted sunshine is enough to dry threshed rice.",
+   "quote": "Two to three days uninterrupted sunshine will suffice.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Threshed rice spread in the sun; the grain must be turned constantly for even drying",
+   "part": 7,
+   "id": "F24",
+   "usefulness": 2
+  }
+ ],
+ "quotes_not_found": 0,
+ "rejected_by_checker": [
+  {
+   "id": "S2/4",
+   "why": "Quote gives the dates and 1.5 months, but neither quote nor passage names Hokkaido; the location is unsupported."
+  },
+  {
+   "id": "S5/16",
+   "why": "Factor 1000 holds only for the 10 m² sample; the claim omits that area condition."
+  }
+ ]
+}

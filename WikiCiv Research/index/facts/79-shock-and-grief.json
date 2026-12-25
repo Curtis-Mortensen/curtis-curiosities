@@ -1,0 +1,363 @@
+{
+ "question": "How do we help adults and children through shock, loss and grief?",
+ "parts": [
+  "The first talk: what to say and what not to say",
+  "Signs that someone needs more help",
+  "Helping children by age",
+  "Children who lost their parents",
+  "Death, burial and mourning"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Children in War: Child-to-Child Activities in the Care of Displaced Unaccompanied Children (1995)",
+   "link": "https://archive.org/details/ChildrenInWar",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "not stated",
+   "facts_kept": 12
+  },
+  {
+   "id": "S2",
+   "title": "Psychological First Aid: Field Operations Guide (2006)",
+   "link": "https://archive.org/details/psychological-first-aid-field-operations-guide",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "Copyright © 2006 Brymer M, Jacobs A, Layne C, Pynoos R, Ruzek J, Steinberg A, Vernberg E, Watson P, (National Child Traumatic Stress Network and National Center for PTSD). All rights reserved. Copying or redistributing is allowed in print or electronically if the text is not modified, the authors, NCTSN and NCPTSD are cited, and no fee is charged. Commercial publication or exploitation is prohibited without prior written permission from the NCTSN.",
+   "facts_kept": 15
+  }
+ ],
+ "facts": [
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Do not explore anxieties with a child on a one-to-one basis until trained professionals are available; instead use small group play and games suited to the child's developmental age, and larger drama, song and dance activities for the whole centre.",
+   "quote": "but do not explore anxieties on a one-to-one basis until trained professionals are available.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Children in centres for unaccompanied children in a refugee setting (Ndosho, Goma), where trained professionals are not available",
+   "part": 1,
+   "id": "F1",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Carers should watch for sleep disturbance, outbursts of anger, mutism or reluctance to talk, reluctance to eat or drink, inappropriate attachment to one adult, and withdrawal from all activities.",
+   "quote": "Those supervising the care of the children should be aware of the significance of:",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Children in a centre for unaccompanied children; the document gives these as signs that a child is distressed and needs help",
+   "part": 2,
+   "id": "F2",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "For a child identified as at risk, begin with gentle encouragement to talk, more physical contact with an adult or older child, and special care in its broadest sense.",
+   "quote": "gentle encouragement to talk, more physical contact with an adult or older child, special care in its broadest sense.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Children identified as at risk of psychological distress; management is non-specific at first, before specialist help is available",
+   "part": 2,
+   "id": "F3",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "A child who seems to have adjusted may still be under stress, and psychological problems may continue to develop.",
+   "quote": "However, apparent adjustment may not indicate resolution of stresses, and psychological problems may continue to develop.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Children living in uncertain, war-affected circumstances",
+   "part": 2,
+   "id": "F4",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Uncertainty about the fate of family members will prolong a child's anxiety.",
+   "quote": "Uncertainty about the fate of family members will prolong anxiety.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Children whose family members are missing or whose fate is unknown",
+   "part": 2,
+   "id": "F5",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Form small groups of children under the care of encadreurs, each with close links to a named adult, to create a cohesive community.",
+   "quote": "Form small groups of children under care of encadreurs with close links to named adults",
+   "context_quote": "Issue | Child-to-Child correlation (table columns, no units)",
+   "kind": "instructions",
+   "limits": "Centres for unaccompanied children; the document presents this as a child-to-child correlation for children separated from parents",
+   "part": 4,
+   "id": "F6",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Where parents are absent, a teacher may be the adult a child can turn to for affection and support.",
+   "quote": "The teacher may be the adult to whom a child can turn to for affection and support where the parents are absent.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Unaccompanied children in a community where the family network is absent",
+   "part": 4,
+   "id": "F7",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Younger children are at high risk of disease, malnutrition and emotional disturbances without special care.",
+   "quote": "younger children are at high risk of disease, malnutrition and emotional disturbances without special care.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Unaccompanied children in refugee camps and centres; the document refers to younger children as the group at highest risk",
+   "part": 3,
+   "id": "F8",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Children under five need help reaching latrines, because they cannot get to the pits unaided.",
+   "quote": "the children under five years, the group with the highest incidence of diarrhoeal disease, were unable to get to the pits unaided",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Ndosho centre, Goma, 1994; children under five years of age",
+   "part": 3,
+   "id": "F9",
+   "usefulness": 0
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Young children must be trained to use latrines, which requires an understanding of the normal child-toileting patterns of that culture.",
+   "quote": "Young children must be trained to use them. This requires an understanding of the normal child-toileting patterns of that culture.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Young children in a refugee camp or centre; the training must match the child-toileting patterns of that culture",
+   "part": 3,
+   "id": "F10",
+   "usefulness": 0
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Younger children should have supervised drink times during the day, and each child should ideally have their own cup.",
+   "quote": "Each child should ideally have their own cup. Younger children would have supervised drink times during the day.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Children in a centre for unaccompanied children, as proposed for the Ndosho centre",
+   "part": 3,
+   "id": "F11",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "With younger children, encourage some ritualised behaviour patterns through play and song.",
+   "quote": "with younger children, it is appropriate to encourage some ritualised behaviour patterns through play and song.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Younger children in a centre for unaccompanied children; learning should be fun and not place excessive demands on a fragile child",
+   "part": 3,
+   "id": "F12",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Speak slowly, in simple concrete terms, and do not use acronyms or jargon when talking with survivors.",
+   "quote": "Speak slowly, in simple concrete terms; don’t use acronyms or jargon.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "When speaking with survivors during Psychological First Aid",
+   "part": 1,
+   "id": "F13",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Do not ask survivors for details of what happened.",
+   "quote": "Do not “debrief” by asking for details of what happened.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "When giving Psychological First Aid to survivors of a disaster",
+   "part": 1,
+   "id": "F14",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Do not speculate or offer possibly inaccurate information; if you cannot answer a survivor's question, do your best to learn the facts.",
+   "quote": "Do not speculate or offer possibly inaccurate information. If you cannot answer a survivor’s question, do your best to learn the facts.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "When answering survivors' questions after a disaster",
+   "part": 1,
+   "id": "F15",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Give information that is accurate and age-appropriate for your audience.",
+   "quote": "Give information that is accurate and age-appropriate for your audience.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "When providing information to survivors",
+   "part": 1,
+   "id": "F16",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Seek immediate medical support if a person shows signs of shock, such as pale, clammy skin, a weak or rapid pulse, dizziness, or irregular breathing.",
+   "quote": "Shock-If an individual is showing signs of shock (pale, clammy skin; weak or rapid pulse; dizzy; irregular breathing; dull or glassy eyes; unresponsive to communication; lack of bladder or bowel control; restless, agitated, or confused), seek immediate medical support.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Survivors after a disaster; signs listed are the document's examples",
+   "part": 2,
+   "id": "F17",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "If a person may hurt themselves or others, look for signs such as intense anger or extreme agitation and seek immediate support from medical, EMT, or a security team.",
+   "quote": "Look for signs that persons may hurt themselves or others (for example, the person expresses intense anger towards self or others, exhibits extreme agitation). If so, seek immediate support for containment and management by medical, EMT assistance, or a security team.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Survivors after a disaster",
+   "part": 2,
+   "id": "F18",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "If a survivor has medical concerns needing urgent attention or an immediate need for medication, contact the appropriate unit leader or medical professional immediately.",
+   "quote": "If there are medical concerns requiring urgent attention or immediate need for medication, contact the appropriate unit leader or medical professional immediately.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Survivors after a disaster; remain with the person or find someone to stay with them until help is obtained",
+   "part": 2,
+   "id": "F19",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Arrange for a child-friendly space to be staffed by caregivers with experience and skill in working with children of different ages.",
+   "quote": "Arrange for this space to be staffed by caregivers with experience and skill in working with children of different ages.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Child-friendly space set up in a disaster setting",
+   "part": 3,
+   "id": "F20",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Monitor who comes in and out of the child-friendly area to ensure that children do not leave with an unauthorized person.",
+   "quote": "Monitor who comes in and out of the child area to ensure that children do not leave with an unauthorized person.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Child-friendly space in a disaster setting",
+   "part": 3,
+   "id": "F21",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Invite older children or adolescents to serve as mentors or role models for younger children, as appropriate.",
+   "quote": "Invite older children or adolescents to serve as mentors/role models for younger children, as appropriate.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Child-friendly space; only as appropriate",
+   "part": 3,
+   "id": "F22",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Encourage parents to monitor and limit their children’s exposure to media coverage and to discuss any concerns after such viewing.",
+   "quote": "Encourage parents to monitor and limit their children’s exposure to the media, and to discuss any concerns after such viewing.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Children and adolescents with access to media coverage after a disaster",
+   "part": 3,
+   "id": "F23",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Children whose parents, caregivers, family members, or friends have died are at special risk after a disaster.",
+   "quote": "Whose parents/caregivers, family members, or friends have died",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Children after a disaster; listed among other at-risk groups",
+   "part": 4,
+   "id": "F24",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Avoid making promises you may not be able to keep, such as promising that a child will see their caregiver soon.",
+   "quote": "not be able to keep, such as promising that they will see their caregiver soon.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Children separated from caregivers while caregivers are being located",
+   "part": 4,
+   "id": "F25",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Family members may request visits to the affected site or memorial services.",
+   "quote": "Family members may request visits to the affected site or memorial services.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Family Assistance Centers after a disaster involving mass casualties or fatalities",
+   "part": 5,
+   "id": "F26",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Family Assistance Centers are usually located away from the immediate disaster site.",
+   "quote": "Family Assistance Centers are usually located away from the immediate disaster site.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Disasters involving mass casualties or fatalities",
+   "part": 5,
+   "id": "F27",
+   "usefulness": 1
+  }
+ ],
+ "quotes_not_found": 0,
+ "rejected_by_checker": [
+  {
+   "id": "S1/13",
+   "why": "Omits that identifying diarrhoeal children and continuing oral rehydration happens with a designated health worker's help, a safety-relevant condition."
+  }
+ ]
+}

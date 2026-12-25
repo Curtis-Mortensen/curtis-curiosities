@@ -4,6 +4,15 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Do not eat green, bitter or heavily sprouted potatoes, and do not feed the leaves to people. Cooking does not destroy the poison.
+- Save seed only from healthy plants. Potatoes grown year after year from the same stock slowly fill with virus diseases.
+- **Do not use arsenic, lead or mercury sprays or seed dressings**, whatever an old manual says. They poison people and stay in the soil for generations.
+- Copper sulphate burns eyes and is poisonous to swallow. Do not mix or keep the spray in iron. Wash the crop, and do not spray near fish ponds.
+
 ## Short answer
 - Plant medium seed tubers of 30 to 60 g each [F33]. For 1 ha at 2000 kg of seed, with 50 g tubers, about 40000 tubers are needed [F34].
 - Space ware potato rows 75 cm apart [F37]. Plough the soil to 30 cm before planting [F38].
@@ -107,6 +116,7 @@ Tool: a clean knife and one seed tuber.
 
 ## Units on this card
 - 1 acre is 0.4 hectare, and 1 pound per acre is about 1.1 kg per hectare.
+- 1 US bushel is about 35 litres: roughly 27 kg of wheat, 25 kg of shelled maize or 20 kg of rice in the husk.
 - 1 tonne per hectare is 100 grams per square metre.
 
 ## Sources

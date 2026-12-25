@@ -4,6 +4,14 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Standing water in rice fields can breed malaria mosquitoes and, in some regions, carry bilharzia worms and leptospirosis. Cover cuts, and use nets at night.
+- Rice husks are not digestible, and people who live mostly on white rice can get beriberi. Eat it brown or parboiled when you can.
+- Some trials used factory pesticides. This card is not a guide to using them safely, and most communities will have none. Look first for the weeding, rotation and clean-seed steps.
+
 ## Short answer
 - Bafra trial plots (21 m²) were hand-broadcast at 500 seeds per m² [F1]. For transplanting, the seed rate is calculated at about 4 kg per decare [F2].
 - In Rio Grande do Sul (dry seed in dry soil), start sowing when average bare-soil temperature at 5 cm is 20°C or higher, in that ten-day period [F31].

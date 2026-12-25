@@ -4,6 +4,14 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- **Young, wilted, frosted or drought-stunted sorghum plants can kill cattle, sheep and goats** with cyanide. Do not graze plants under about 60 cm, or new shoots after cutting. Sprouted sorghum seedlings are not safe to eat raw.
+- **Formalin (formaldehyde) is a strong poison.** Work outdoors, protect eyes and skin, and never eat or feed treated seed.
+- Some trials used factory pesticides. This card is not a guide to using them safely, and most communities will have none. Look first for the weeding, rotation and clean-seed steps.
+
 ## Short answer
 
 - Sow 6 to 8 sorghum seeds per hill, hills 0.5 m apart, rows 0.75 m apart [F3, F5]. Thin later (see the spacing section) [F6].

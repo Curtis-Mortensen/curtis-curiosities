@@ -4,6 +4,15 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Do not eat green, bitter or heavily sprouted potatoes, and do not feed the leaves to people. Cooking does not destroy the poison.
+- Save seed only from healthy plants. Potatoes grown year after year from the same stock slowly fill with virus diseases.
+- **Do not use arsenic, lead or mercury sprays or seed dressings**, whatever an old manual says. They poison people and stay in the soil for generations.
+- Copper sulphate burns eyes and is poisonous to swallow. Do not mix or keep the spray in iron. Wash the crop, and do not spray near fish ponds.
+
 ## Short answer
 - Planting is generally considered optimal when the soil at 10 cm depth has warmed to 7–8 °C. Calendar dates are only a base for calculations. [F10]
 - Use seed tubers of about 30–60 g, with sprouts facing up. [F55, F56]

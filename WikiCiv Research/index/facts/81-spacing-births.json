@@ -1,0 +1,465 @@
+{
+ "question": "How can couples space births when there are no clinics or factory supplies?",
+ "parts": [
+  "Why spacing matters",
+  "Breastfeeding as protection: the exact conditions",
+  "Fertile days: counting and mucus",
+  "Withdrawal and barriers, and how often they fail",
+  "Dangerous methods and false beliefs"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Family Planning Services: A Guide for Client Education (1980)",
+   "link": "https://files.eric.ed.gov/fulltext/ED210588.pdf",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "not stated",
+   "facts_kept": 6
+  },
+  {
+   "id": "S2",
+   "title": "Where Women Have No Doctor (Hesperian)",
+   "link": "https://archive.org/details/WhereWomenHaveNoDoctor",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "Copyright © 1997,2010 by Hesperian Foundation. All rights reserved. The Foundation encourages others to copy, reproduce, or adapt parts of the book to meet local needs, provided the parts reproduced are distributed free or at cost, not for profit. Commercial use requires permission.",
+   "facts_kept": 13
+  },
+  {
+   "id": "S3",
+   "title": "A Book for Midwives (Hesperian)",
+   "link": "https://archive.org/details/ABookForMidwives",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "Copyright © 2004, 2009, 2010 by the Hesperian Foundation. All rights reserved. The Hesperian Foundation encourages others to copy, reproduce, or adapt any or all parts of the book, provided the parts reproduced are distributed free or at cost, not for profit; commercial use requires permission from the Hesperian Foundation.",
+   "facts_kept": 2
+  },
+  {
+   "id": "S4",
+   "title": "Where There Is No Doctor (Werner, Hesperian)",
+   "link": "https://archive.org/details/where-there-is-no-doctor",
+   "found_through": "hand-picked",
+   "arm": "chosen shelf",
+   "licence": "Hesperian encourages others to copy, reproduce, or adapt to meet local needs, any or all parts of this book, including the illustrations, provided the parts reproduced are distributed free or at cost—not for profit. Commercial use requires permission from Hesperian.",
+   "facts_kept": 12
+  }
+ ],
+ "facts": [
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Spacing children until the couple is financially able to support an additional family member is a benefit of contraception.",
+   "quote": "spacing of children until financially able to support an additional family member",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Listed as a benefit of family planning methods in general; no numbers given.",
+   "part": 1,
+   "id": "F1",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "A condom is about 90% effective if it is not used exactly right all the time.",
+   "quote": "It is 90% effective if not used exactly right all the time.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Condoms, not used exactly right all the time.",
+   "part": 4,
+   "id": "F2",
+   "usefulness": 0
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Condoms can be bought in any drugstore without a prescription.",
+   "quote": "Men or women can buy condoms in any drugstore without a prescription.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Condoms, in the document's setting (no prescription needed).",
+   "part": 4,
+   "id": "F3",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "The sympto-thermal method is about 98% effective if it is used exactly right each time.",
+   "quote": "The Sympto Thermal Method is 98% if used exactly right each time.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Sympto-thermal method (ovulation plus basal body temperature), used exactly right each time.",
+   "part": 3,
+   "id": "F4",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Vaginal infections may interfere with observing cervical mucus when using natural family planning.",
+   "quote": "Vaginal infections may interfere with mucus observation.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Natural family planning methods that rely on mucus observation.",
+   "part": 3,
+   "id": "F5",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "chosen shelf",
+   "claim": "Women with irregular periods may have difficulty using natural family planning methods.",
+   "quote": "Women with irregular periods may",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Natural family planning methods.",
+   "part": 3,
+   "id": "F6",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "After the first baby is born, a woman should wait 2 or more years between each pregnancy.",
+   "quote": "Then, after her first baby is born, she should wait 2 or more years between each pregnancy.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "child spacing after the first birth, as the document advises",
+   "part": 1,
+   "id": "F7",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "If you must be away from your baby for more than 6 hours and cannot remove milk from your breasts, switch to another family planning method.",
+   "quote": "You must be away from the baby for more than 6 hours and cannot remove milk from your breasts during that time.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "breastfeeding method (LAM)",
+   "part": 2,
+   "id": "F8",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Use the counting days method only if your monthly cycles last between 26 and 32 days.",
+   "quote": "This method can be used only if you have regular cycles that last between 26 and 32 days.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "counting days method; requires regular cycles",
+   "part": 3,
+   "id": "F9",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "The egg lives about 24 hours after it is released from the ovary.",
+   "quote": "The egg lives for about 24 hours ( I day and I night) after it has been released from the ovary.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "fertility awareness methods (mucus and counting days)",
+   "part": 3,
+   "id": "F10",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Sperm can live up to 2 days inside a woman's body.",
+   "quote": "The man's sperm (seed) can live up to 2 days inside the woman's body.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "fertility awareness methods (mucus and counting days)",
+   "part": 3,
+   "id": "F11",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "With the mucus method, wait 2 days after the last day of clear, slippery mucus before having sex.",
+   "quote": "Do not have sex until 2 days after the last day of clear; slippery mucus.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "mucus method",
+   "part": 3,
+   "id": "F12",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "On days when you see wet or slippery mucus and want sex, use a condom or a diaphragm without spermicide.",
+   "quote": "if you want to have sex on those days, use a condom or a diaphragm without spermicide",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "mucus method; spermicide would change the mucus",
+   "part": 3,
+   "id": "F13",
+   "usefulness": 0
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Learning fertility awareness methods usually takes about 3 to 6 months of practice.",
+   "quote": "It usually takes about 3 to 6 months of practice to learn how to use these methods.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "mucus method and counting days method",
+   "part": 3,
+   "id": "F14",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Do not douche or wash out your vagina at any time when using the mucus method, because it washes the mucus away.",
+   "quote": "Do not douche or wash out your vagina at any time.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "mucus method",
+   "part": 5,
+   "id": "F15",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Use condoms whenever you are not sure whether you are fertile.",
+   "quote": "Use condoms whenever you are not sure if you are fertile, or do not have sex.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "natural methods of family planning",
+   "part": 4,
+   "id": "F16",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "After childbirth, wait 6 weeks before getting an IUD so the womb can return to its normal size and shape.",
+   "quote": "After childbirth, it is best to wait 6 weeks for the womb to return to its normal size and shape before getting an IUD.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "IUD, after childbirth",
+   "part": 4,
+   "id": "F17",
+   "usefulness": 0
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "An IUD must be removed by a trained health worker, and you should never try to remove an IUD yourself.",
+   "quote": "it must be removed by a trained health worker Never try to remove an IUD yourself.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "IUD",
+   "part": 5,
+   "id": "F18",
+   "usefulness": 0
+  },
+  {
+   "source": "S2",
+   "arm": "chosen shelf",
+   "claim": "Natural methods of family planning do not protect against STIs, including HIV.",
+   "quote": "Natural methods of family planning do not protect against STIs, including HIV.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "breastfeeding, mucus method, and counting days method",
+   "part": 5,
+   "id": "F19",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Women who have had 1 or 2 babies that were born alive and healthy usually have the fewest problems giving birth.",
+   "quote": "Women who have had 1 or 2 babies and whose children were born alive and healthy usually have the fewest problems giving birth.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Women who have had 1 or 2 babies whose children were born alive and healthy",
+   "part": 1,
+   "id": "F20",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "chosen shelf",
+   "claim": "Girls who become pregnant before they are 17 years old may not have finished growing themselves, and their pelvis may not be grown enough to give birth normally.",
+   "quote": "Girls who become pregnant before they are 17 years old may not have finished growing themselves. A girl's pelvis might not be grown enough to give birth normally.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Girls who become pregnant before they are 17 years old",
+   "part": 1,
+   "id": "F21",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "Couples may choose to space their children several years apart so that both the children and the mother will be healthier.",
+   "quote": "Others may want to space their children several years apart",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "General reason for spacing births; no method or number of years is prescribed in this passage beyond 'several years'.",
+   "part": 1,
+   "id": "F22",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "For the counting days method, avoid sex for 11 fertile days that begin 8 days after the first day of menstrual bleeding.",
+   "quote": "These 11 days come midway between her periods, beginning 8 days after the first day of menstrual bleeding.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Counting days method; the document says it is more likely to work when periods come very regularly, about once every 28 days.",
+   "part": 3,
+   "id": "F23",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "The counting days method is more likely to work for a woman whose periods come very regularly, about once every 28 days.",
+   "quote": "It is more likely to work for a woman whose periods come very regularly, more or less once every 28 days.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Counting days method only; not reliable for irregular cycles.",
+   "part": 3,
+   "id": "F24",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "With the mucus method, do not have sex while the mucus is slippery or stretchy, and for 2 days after it has become sticky again.",
+   "quote": "or until 2 days after it has stopped being slippery or stretchy and has become sticky again.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Mucus method; check mucus every day except during the period.",
+   "part": 3,
+   "id": "F25",
+   "usefulness": 3
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "Even when the man pulls out in time, sperm-containing fluid can leak before ejaculation and cause pregnancy, so withdrawal is not fully reliable.",
+   "quote": "Even if the man pulls out in time, some liquid that contains sperm can leak out of his penis before ejaculation and cause pregnancy.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Withdrawal (pulling out) method.",
+   "part": 4,
+   "id": "F26",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "Put spermicide tablets in the vagina 10 to 15 minutes before having sex.",
+   "quote": "Tablets should be put in the vagina 10 to 15 minutes before having sex.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Spermicide tablets; foam, jelly or cream work best when put in just before sex.",
+   "part": 4,
+   "id": "F27",
+   "usefulness": 0
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "After sex, do not douche or wash out spermicide for at least 6 hours.",
+   "quote": "After sex, do not douche or wash the spermicide out for at least 6 hours.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Spermicide use.",
+   "part": 4,
+   "id": "F28",
+   "usefulness": 0
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "Replace a diaphragm if there is even a tiny hole found when checked by holding it up to the light.",
+   "quote": "If there is even a tiny hole, get a new one.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Diaphragm; check regularly by holding it up to the light.",
+   "part": 4,
+   "id": "F29",
+   "usefulness": 0
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "Pills do not prevent pregnancy immediately, so use condoms or another method during the first 7 days on pills.",
+   "quote": "prevent pregnancy immediately. So, during the first 7 days on pills, use condoms or another method to avoid pregnancy.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Birth control pills (oral contraceptives).",
+   "part": 4,
+   "id": "F30",
+   "usefulness": 0
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "With a packet of 21 pills, wait 7 days after finishing the packet before starting the next packet.",
+   "quote": "After finishing the packet, wait 7 days before taking any more pills.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Birth control pills in packets of 21 tablets.",
+   "part": 4,
+   "id": "F31",
+   "usefulness": 0
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "Traditional home practices such as washing out the vagina or urinating after sex do not prevent pregnancy.",
+   "quote": "For example, washing out the vagina or urinating after sex will not prevent pregnancy.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Traditional home methods of preventing pregnancy.",
+   "part": 5,
+   "id": "F32",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "chosen shelf",
+   "claim": "Home methods to end a pregnancy can cause severe bleeding, infection, and death.",
+   "quote": "can cause severe bleeding, infection, and death.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Methods such as inserting sticks or hard objects into the vagina, squeezing the womb, or using modern drugs or plant medicines.",
+   "part": 5,
+   "id": "F33",
+   "usefulness": 1
+  }
+ ],
+ "quotes_not_found": 7,
+ "rejected_by_checker": [
+  {
+   "id": "S2/2",
+   "why": "Claim makes under-6-months the only condition; passage requires three, including no monthly bleeding and exclusive feeding."
+  },
+  {
+   "id": "S2/3",
+   "why": "Quote gives only the feeding condition; omits the under-6-months and no-monthly-bleeding conditions that determine when breastfeeding protects."
+  },
+  {
+   "id": "S4/2",
+   "why": "Omits two other required conditions (no monthly bleeding, exclusive breast milk); 'only if' under-states them."
+  },
+  {
+   "id": "S4/3",
+   "why": "Omits the baby-under-6-months and exclusive breast milk conditions; all three must hold for effectiveness."
+  }
+ ]
+}

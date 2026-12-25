@@ -4,6 +4,12 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Do not eat grain with hard, dark purple grains in it. That is ergot, and it is poisonous.
+
 ## Short answer
 - Sow in spring, as early as the ground can be worked well; on heavy, cold soil sow a little later than on light soils. Avoid ground that must be worked wet, and cold, backward springs [F40].
 - Sow about 1½ inches deep in humid regions and 2 inches on the northern Plains [F42].

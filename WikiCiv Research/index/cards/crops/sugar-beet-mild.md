@@ -4,6 +4,12 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Some trials used factory pesticides. This card is not a guide to using them safely, and most communities will have none. Look first for the weeding, rotation and clean-seed steps.
+
 ## Short answer
 
 - Sow when the soil is warm enough. Count a temperature sum from sowing: each day's mean temperature minus 3, with negative days counted as zero. About half the seed should have emerged when the sum reaches 80 to 90 degrees [F1, F2]. Very early sowing makes little sense because of low temperatures, and night frost is a greater risk on humus-rich soils [F3].

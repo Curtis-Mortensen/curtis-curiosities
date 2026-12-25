@@ -4,6 +4,12 @@
 > and a second model checked each line against its quotes. No larger model has reviewed the whole card yet.
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
+## Reviewer's safety notes
+
+From a larger AI model's general knowledge, not from a quoted source.
+
+- Do not eat grain with hard, dark purple grains in it. That is ergot, and it is poisonous.
+
 ## Short answer
 - Sow winter barley between 1 and 10 October, and finish by 15 October [F1].
 - Use 300 to 500 germinating seeds per m², depending on variety [F2].
@@ -118,6 +124,7 @@ No fact describes storage methods.
 - How often the thumbnail test is wrong, and whether the oats threshold for cereal leaf beetle applies to barley.
 
 ## Units on this card
+- 1 centner (also written s/ha or c/ha) is 100 kg in these sources.
 - 1 tonne per hectare is 100 grams per square metre.
 
 ## Sources
