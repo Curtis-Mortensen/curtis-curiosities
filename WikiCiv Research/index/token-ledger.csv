@@ -2993,3 +2993,80 @@ time_utc,stage,job,counted_tokens,cache_reads,web_searches,list_price_usd,ok
 2026-12-25T01:32:31+00:00,danger check,58-digging-without-cave-ins 0,13289,13967,0,0.00658,True
 2026-12-25T01:32:54+00:00,danger check,58-digging-without-cave-ins 26,6268,13348,0,0.00306,True
 2026-12-25T01:33:12+00:00,danger check,58-digging-without-cave-ins 52,10298,608,0,0.00329,True
+2026-12-25T01:38:57+00:00,danger check,49-newborn-first-day 0,7791,17170,0,0.00386,True
+2026-12-25T01:39:30+00:00,write cards,61-canning-times-by-food,16209,7030,0,0.00796,True
+2026-12-25T01:39:31+00:00,write cards,51-burns,15741,5985,0,0.00771,True
+2026-12-25T01:39:31+00:00,danger check,49-newborn-first-day 26,9510,14107,0,0.00469,True
+2026-12-25T01:39:48+00:00,danger check,49-newborn-first-day 52,4579,5476,0,0.00214,True
+2026-12-25T01:40:17+00:00,danger check,51-burns 0,29560,608,0,0.00935,True
+2026-12-25T01:40:42+00:00,danger check,61-canning-times-by-food 0,35848,608,0,0.01283,True
+2026-12-25T01:40:44+00:00,danger check,51-burns 26,22020,608,0,0.00638,True
+2026-12-25T01:40:51+00:00,danger check,51-burns 52,3946,608,0,0.00122,True
+2026-12-25T01:41:30+00:00,danger check,61-canning-times-by-food 26,30330,608,0,0.00963,True
+2026-12-25T01:42:00+00:00,danger check,61-canning-times-by-food 52,17005,608,0,0.00565,True
+2026-12-25T01:42:27+00:00,write cards,52-broken-bones,13298,5847,0,0.00649,True
+2026-12-25T01:42:35+00:00,write cards,57-heat-and-cold,22625,0,0,0.0092,True
+2026-12-25T01:42:39+00:00,write cards,64-wild-and-bitter-food,16680,5386,0,0.00818,True
+2026-12-25T01:42:40+00:00,write cards,55-instruments-without-power,16682,6777,0,0.00819,True
+2026-12-25T01:42:43+00:00,write cards,53-sick-child,22803,0,0,0.00955,True
+2026-12-25T01:42:47+00:00,write cards,60-stoves-and-carbon-monoxide,26380,0,0,0.01086,True
+2026-12-25T01:42:56+00:00,write cards,48-bleeding-after-birth,21956,5069,0,0.01081,True
+2026-12-25T01:42:58+00:00,danger check,52-broken-bones 0,22145,608,0,0.00684,True
+2026-12-25T01:43:01+00:00,write cards,56-bites-and-tetanus,29159,0,0,0.01236,True
+2026-12-25T01:43:05+00:00,danger check,55-instruments-without-power 0,20749,608,0,0.00603,True
+2026-12-25T01:43:13+00:00,danger check,57-heat-and-cold 0,26396,608,0,0.00819,True
+2026-12-25T01:43:14+00:00,danger check,64-wild-and-bitter-food 0,23327,608,0,0.00723,True
+2026-12-25T01:43:20+00:00,danger check,60-stoves-and-carbon-monoxide 0,22382,608,0,0.00685,True
+2026-12-25T01:43:21+00:00,danger check,48-bleeding-after-birth 0,20202,608,0,0.00596,True
+2026-12-25T01:43:27+00:00,danger check,52-broken-bones 26,20937,608,0,0.00636,True
+2026-12-25T01:43:30+00:00,danger check,53-sick-child 0,26201,608,0,0.0088,True
+2026-12-25T01:43:31+00:00,danger check,56-bites-and-tetanus 0,21784,608,0,0.00656,True
+2026-12-25T01:43:32+00:00,danger check,55-instruments-without-power 26,20950,608,0,0.00616,True
+2026-12-25T01:43:36+00:00,danger check,57-heat-and-cold 26,19320,608,0,0.0055,True
+2026-12-25T01:43:43+00:00,danger check,55-instruments-without-power 52,7691,608,0,0.00227,True
+2026-12-25T01:43:44+00:00,danger check,64-wild-and-bitter-food 26,19511,608,0,0.00606,True
+2026-12-25T01:43:45+00:00,danger check,60-stoves-and-carbon-monoxide 26,20150,608,0,0.00602,True
+2026-12-25T01:43:58+00:00,danger check,56-bites-and-tetanus 26,22803,608,0,0.00657,True
+2026-12-25T01:43:59+00:00,danger check,52-broken-bones 52,15879,608,0,0.00549,True
+2026-12-25T01:44:03+00:00,danger check,64-wild-and-bitter-food 52,11744,608,0,0.00369,True
+2026-12-25T01:44:04+00:00,danger check,57-heat-and-cold 52,20341,608,0,0.00608,True
+2026-12-25T01:44:06+00:00,danger check,53-sick-child 26,23648,608,0,0.00758,True
+2026-12-25T01:44:09+00:00,danger check,48-bleeding-after-birth 26,24713,608,0,0.00857,True
+2026-12-25T01:44:18+00:00,danger check,60-stoves-and-carbon-monoxide 52,19690,608,0,0.00634,True
+2026-12-25T01:44:19+00:00,danger check,57-heat-and-cold 78,6707,608,0,0.00233,True
+2026-12-25T01:44:21+00:00,danger check,48-bleeding-after-birth 52,5199,608,0,0.00181,True
+2026-12-25T01:44:23+00:00,danger check,56-bites-and-tetanus 52,13483,608,0,0.00451,True
+2026-12-25T01:44:37+00:00,danger check,53-sick-child 52,13027,608,0,0.00476,True
+2026-12-25T01:45:36+00:00,write cards,54-isolation-at-home,14339,6190,0,0.00701,True
+2026-12-25T01:45:46+00:00,write cards,62-curing-meat-and-fish,17088,6587,0,0.00839,True
+2026-12-25T01:45:52+00:00,write cards,65-missing-vitamins,19544,6744,0,0.00962,True
+2026-12-25T01:45:55+00:00,write cards,63-mouldy-grain,19273,6254,0,0.00948,True
+2026-12-25T01:45:56+00:00,write cards,66-felling-trees,18797,6369,0,0.00925,True
+2026-12-25T01:46:00+00:00,danger check,63-mouldy-grain 0,16577,608,0,0.00353,False
+2026-12-25T01:46:05+00:00,danger check,54-isolation-at-home 0,20093,608,0,0.00623,True
+2026-12-25T01:46:08+00:00,write cards,59-is-this-water-safe,30390,0,0,0.01269,True
+2026-12-25T01:46:10+00:00,write cards,68-electric-shock,22728,6492,0,0.01121,True
+2026-12-25T01:46:20+00:00,danger check,62-curing-meat-and-fish 0,22447,608,0,0.00702,True
+2026-12-25T01:46:23+00:00,danger check,63-mouldy-grain 0,948,15813,0,0.00043,False
+2026-12-25T01:46:33+00:00,danger check,54-isolation-at-home 26,21210,608,0,0.00628,True
+2026-12-25T01:46:39+00:00,danger check,59-is-this-water-safe 0,23848,608,0,0.00712,True
+2026-12-25T01:46:40+00:00,danger check,66-felling-trees 0,30935,608,0,0.00949,True
+2026-12-25T01:46:41+00:00,danger check,68-electric-shock 0,20986,608,0,0.00649,True
+2026-12-25T01:46:46+00:00,write cards,70-burying-the-dead,10208,2969,0,0.00492,True
+2026-12-25T01:46:49+00:00,write cards,71-storing-fuel,15362,0,0,0.00627,True
+2026-12-25T01:46:49+00:00,danger check,65-missing-vitamins 0,33217,608,0,0.01097,True
+2026-12-25T01:46:54+00:00,danger check,54-isolation-at-home 52,12360,608,0,0.00406,True
+2026-12-25T01:47:06+00:00,danger check,62-curing-meat-and-fish 26,27671,608,0,0.009,True
+2026-12-25T01:47:07+00:00,write cards,72-living-in-the-cold,21207,0,0,0.00885,True
+2026-12-25T01:47:13+00:00,danger check,68-electric-shock 26,21861,608,0,0.0068,True
+2026-12-25T01:47:18+00:00,danger check,68-electric-shock 52,3132,608,0,0.00095,True
+2026-12-25T01:47:19+00:00,write cards,69-lead-acid-batteries,18727,5456,0,0.0092,True
+2026-12-25T01:47:20+00:00,danger check,62-curing-meat-and-fish 52,10141,608,0,0.00299,True
+2026-12-25T01:47:24+00:00,danger check,66-felling-trees 26,28845,608,0,0.00911,True
+2026-12-25T01:47:28+00:00,danger check,59-is-this-water-safe 26,31376,608,0,0.01003,True
+2026-12-25T01:47:38+00:00,danger check,65-missing-vitamins 26,26002,608,0,0.0089,True
+2026-12-25T01:47:42+00:00,danger check,59-is-this-water-safe 52,7517,608,0,0.0025,True
+2026-12-25T01:47:52+00:00,danger check,66-felling-trees 52,18265,608,0,0.00563,True
+2026-12-25T01:47:57+00:00,danger check,63-mouldy-grain 0,1327,15813,0,0.00062,False
+2026-12-25T01:47:58+00:00,write cards,67-lifting-heavy-loads,33529,0,0,0.01501,True
+2026-12-25T01:48:07+00:00,danger check,65-missing-vitamins 52,17755,608,0,0.00581,True

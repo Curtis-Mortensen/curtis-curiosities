@@ -1,6 +1,6 @@
 # The index: start here
 
-49 answer cards for a community rebuilding after a global catastrophe: 21 finished cards, 26 test cards made to find out which sources work best, and the first 2 of 25 "life" cards. For the wider map of 662 topics, see [the atlas](../atlas/README.md). Statements carry a fact number that leads to an exact quote and its source. The few lines without one are marked as a reviewer's note or as our own test.
+72 answer cards for a community rebuilding after a global catastrophe: 21 finished cards, 26 test cards made to find out which sources work best, and 25 "life" cards on questions where a mistake can kill. For the wider map of 662 topics, see [the atlas](../atlas/README.md). Statements carry a fact number that leads to an exact quote and its source. The few lines without one are marked as a reviewer's note or as our own test.
 
 **These cards are a starting point, not a manual.** AI wrote and checked them. No human expert has. Before staking a life on one, read the quoted source and ask someone who knows the subject.
 
@@ -17,12 +17,37 @@
 
 ### The life cards
 
-25 questions where a mistake can kill, each read from books chosen on purpose. The reading is done: 1,456 checked facts wait in `facts/`, files 48 to 72. Only two cards are written so far, because the tokens ran out. A larger AI model read both for missing dangers, but did not check every line.
+25 questions where a mistake can kill, each answered from books chosen on purpose.
+
+**Read the safety notes at the top of each card first.** The checks only prove that a card matches its books, and some of the books are old or wrong. A larger AI model read all 25 for dangers, took out the worst old advice, and added warnings from its own general knowledge. No doctor, electrician or other expert has checked any of it.
 
 | Card | How useful | Main gap |
 |---|---|---|
-| [Cleaning and closing wounds](cards/50-cleaning-and-closing-wounds.md) | Good. Read its safety notes first: the sources disagree about tourniquets | How much water to use |
-| [Digging without cave-ins](cards/58-digging-without-cave-ins.md) | Good on edges and supports. Read its safety notes first | Slope angles for each soil |
+| [Birth and heavy bleeding](cards/48-bleeding-after-birth.md) | Good, but partly needs drugs and training | Twins, and testing blood clotting |
+| [A newborn's first day](cards/49-newborn-first-day.md) | Good | Chest compressions, feeding without any breast milk |
+| [Signs that a sick child may die](cards/53-sick-child.md) | Fair. Its safety notes hold the most important signs | Doses for children |
+| [Cleaning and closing wounds](cards/50-cleaning-and-closing-wounds.md) | Good. The sources disagree about tourniquets | How much water to use |
+| [Burns](cards/51-burns.md) | Good, partly for trained staff | Care without a drip |
+| [Broken bones](cards/52-broken-bones.md) | Fair | How long to splint each bone |
+| [Germ-free instruments without power](cards/55-instruments-without-power.md) | Good | Checking that it worked |
+| [Nursing without spreading disease](cards/54-isolation-at-home.md) | Fair. Heavy on smallpox and plague, light on common illnesses | Measles, cholera |
+| [Snake and animal bites, tetanus](cards/56-bites-and-tetanus.md) | Good on rabies | Nursing tetanus at home |
+| [Scurvy, pellagra, beriberi, goitre, night blindness](cards/65-missing-vitamins.md) | Good on prevention | Cure doses |
+| [Heat and cold injury](cards/57-heat-and-cold.md) | Good | How fast to cool someone |
+| [Living through winter](cards/72-living-in-the-cold.md) | Fair | Sealing one warm room, toilets |
+| [Is this water safe?](cards/59-is-this-water-safe.md) | Good, with real error rates | Testing for chemicals |
+| [Digging without cave-ins](cards/58-digging-without-cave-ins.md) | Good on edges and supports | Slope angles for each soil |
+| [Stoves and carbon monoxide](cards/60-stoves-and-carbon-monoxide.md) | Good on stoves and chimneys | Signs of gas poisoning |
+| [Storing fuel](cards/71-storing-fuel.md) | Fair. Sources from 1932 and 1945 | Diesel |
+| [Canning times by food](cards/61-canning-times-by-food.md) | Good. Use with [card 24](cards/24-canning.md) | Fruit other than tomatoes |
+| [Curing meat and fish](cards/62-curing-meat-and-fish.md) | Fair. Old recipes, and nothing on botulism | A modern salt rule |
+| [Mouldy grain](cards/63-mouldy-grain.md) | Good | Safe dryness for each grain |
+| [Wild plants and cassava](cards/64-wild-and-bitter-food.md) | Weak on cassava, good on mushrooms | Steps for bitter cassava |
+| [Felling trees](cards/66-felling-trees.md) | Good | Working in pairs |
+| [Lifting heavy loads](cards/67-lifting-heavy-loads.md) | Good | Synthetic rope |
+| [Working on wiring](cards/68-electric-shock.md) | Good | Which tester to use |
+| [Lead-acid batteries](cards/69-lead-acid-batteries.md) | Fair. Leans on a 1922 book | Charging voltages |
+| [Burying the dead](cards/70-burying-the-dead.md) | Good on graves | Recording who died |
 
 ## Grow food
 

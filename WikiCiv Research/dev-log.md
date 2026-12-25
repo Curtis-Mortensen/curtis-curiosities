@@ -119,3 +119,29 @@ Approved plan: `master-plan.md`. About 5.2M new Haiku tokens were used.
 **Not done**
 - 23 cards still to write from their saved facts: about 1.3M tokens. Card 49 has a saved draft.
 - The danger check has not been run on the older cards.
+
+## 2026-12-25: the other 23 life cards (complete)
+
+Curtis approved up to 1.5M more Haiku tokens. About 1.47M were used. All 25 cards are written.
+
+**Decisions**
+- The most dangerous topics went first, and every draft was saved before its check.
+- Checking cost two to three times as much as writing, about 45,000 tokens a card. So five cards (67, 69, 70, 71, 72) were checked line by line by the larger model instead of Haiku.
+- Haiku's safety filter refused to check card 63, because of its mould poisons. The prompt was not reworded to get around that. The larger model checked the card itself.
+- When a book's advice is unsafe today, the line is changed or removed on the card, not only contradicted in a note. These changes have no quote behind them. `audited-lines.csv` marks them "larger model check".
+- User preference: spend in small batches, and ask before going past a budget.
+
+**Unsafe advice that was faithful to its book, so no quote check could catch it**
+- Aspirin for small children (53) and for people in shock (52), bands around a snake bite (56), a pencil between the teeth in a tetanus fit (56), making a poisoned person vomit with salt water (64), scrubbing and saving meat from rotten brine (62), oil in the eye after acid (69), and carbon tetrachloride on fires (71).
+- **Lesson:** old books need a "is this still taught?" check by someone who knows, on top of the quote check.
+
+**Bugs and problems met**
+- The check once pasted its own label ("48 LINE:") into card 66. Fixed on the card and in `danger_check.py`.
+- One fact about foam extinguishers (71) said the opposite of its page, and both early Haiku checks passed it. Fixed in the card and in the fact's limits.
+- `safety_notes.py` still holds the notes, but the changed card lines live only in the cards. Writing a card again from its draft would bring the old lines back.
+
+**Checks**
+- Every fact number on the 25 cards has a quote in its card. All programs compile. No human expert has checked anything.
+
+**Not done**
+- The danger check has not been run on cards 01 to 47.

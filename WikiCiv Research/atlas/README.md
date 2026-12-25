@@ -46,7 +46,7 @@ In the bean test, Portuguese and Spanish papers were as rich as English ones. Ad
 
 ## What to do next, in order
 
-1. **Finish the 25 life cards.** Larger-model shelves were chosen and read (facts 48 to 72), and cards 50 and 58 are written. The other 23 need about 1.3M more Haiku tokens. Reading cost more than expected, about 34,000 tokens per book, so plan on about 225,000 per new card in all.
+1. **Have experts check the 25 life cards** (48 to 72), most of all the medical ones. They are written, but reading them turned up unsafe advice that came straight from the books, and only a person who does the work can find the rest. A new card costs about 240,000 Haiku tokens in all.
 2. **Fill the trades by title.** Blacksmith, wheelwright, harness, foundry and boat books exist, but the automatic search missed them. 226 thin topics still have no promising title at all.
 3. **Keep the pictures.** Save the page images for the 239 books that depend on drawings.
 4. **Change the approach for Organization.** Handbooks are nearly absent (71 of 98 topics are thin). Papers gave the better results, together with case histories.

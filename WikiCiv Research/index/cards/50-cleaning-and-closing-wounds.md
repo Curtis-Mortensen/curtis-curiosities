@@ -8,7 +8,7 @@
 
 From a larger AI model's general knowledge, not from a quoted source.
 
-- **The sources disagree about tourniquets, and the older advice can kill.** This card repeats an old village handbook that says never to use one. Current practice: if blood is spurting or pouring from an arm or leg, or the limb is partly cut off, put a wide tourniquet on at once, above the wound and not on a joint. Tighten it until the bleeding stops, write down the time, and get help. Never use thin cord or wire.
+- **The sources disagree about tourniquets, and the older advice can kill.** An old village handbook behind this card says never to use one. Current practice: if blood is spurting or pouring from an arm or leg, or the limb is partly cut off, put a wide tourniquet on at once, above the wound and not on a joint. Tighten it until the bleeding stops, write down the time, and get help. Never use thin cord or wire.
 - **The 20 ml lidocaine limit is for a big adult at most, and may already be too much.** 20 ml of 2 percent holds 400 mg. A common limit for plain lidocaine is about 4.5 mg per kg of body weight, and never over 300 mg. That is 15 ml for a big adult and only about 2 ml for a 10 kg child. Draw back before injecting, so it does not go into a vein.
 - After a bite from a dog, bat or other mammal, wash the wound with soap and running water for 15 minutes and get rabies vaccine that day if there is any. Rabies is almost always fatal once signs appear.
 - Clean running water that is safe to drink is good enough to wash out a wound, and plenty of it matters more than what it is. Never take more than 4 g of acetaminophen (paracetamol) in a day, counting every product that contains it. Children need a dose by weight.
@@ -33,7 +33,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 | If you see or measure this | Do this | Facts |
 |---|---|---|
 | Wound bleeds and direct pressure has not yet stopped it | Press directly with a clean thick cloth, or your hand. Keep pressing until it stops. | F37 |
-| Still bleeding after direct pressure, especially a large wound or a cut-off arm or leg | Use pressure points or bandaged pressure. Keep pressing 20 minutes before checking. Do not use a tourniquet, rope or wire to stop this bleeding; this usually results in total loss of the arm or leg. | F38 |
+| Still bleeding after direct pressure, especially a large wound or a cut-off arm or leg | Use pressure points or bandaged pressure. Keep pressing 20 minutes before checking. If blood is spurting or pouring from an arm or leg, use a wide tourniquet at once (see the safety notes). Never use thin rope or wire. | F38 |
 | Limb bleeding continues after dressings, pressure, elevation and pressure dressing have failed | Apply a tourniquet, not directly over the wound. Use the upper arm for an arm; if a leg tourniquet fails, move it to the thigh. Mark the time. Sources disagree: another source says to apply a tourniquet early for external bleeding from extremity wounds in tactical field care. | F26, F25, F2, F3, F5, F1 |
 | Bleeding from a high groin, pelvis or armpit wound (junctional) | Start with direct pressure and pack the wound with hemostatic agent. Hold direct pressure for 3 minutes after applying the agent. | F4 |
 | Bite or puncture wound | Clean with soap and water or saline. Suturing is rarely appropriate, since it can increase infection risk. If the wound is dirty or a puncture and the person was never immunized against tetanus, get a tetanus immunization within 2 days. For an animal bite, consult medical facilities promptly about rabies risk. | F15, F16, F45 |
@@ -80,7 +80,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Test it yourself
 **Test 1: Does direct pressure stop the bleeding?** Tools: clean thick cloth or your hand, and a watch.
 1. Raise the injured part. With a clean thick cloth (or your hand if there is no cloth) press directly on the wound. [F37]
-2. If it is still bleeding, use pressure points or bandaged pressure and keep pressing 20 minutes before checking again. Do not use a tourniquet, rope or wire, and never use dirt, kerosene, lime or coffee to stop bleeding. [F38]
+2. If it is still bleeding, use pressure points or bandaged pressure and keep pressing 20 minutes before checking again. Never use rope or wire, or dirt, kerosene, lime or coffee to stop bleeding. [F38]
 
 
 **Test 2: Is the wound infected, and can it be closed?** Tools: clean hands and good light.

@@ -14,3 +14,6 @@ Only add to this file. Never rewrite what is already here.
 - Books and questions: `pipeline/life_plans.py`. New extra check for made-up details: `pipeline/danger_check.py`, also to be run on the older test cards.
 - The larger model reads every one of these cards and adds missing warnings.
 - Outcome: all 25 shelves were read, but only cards 50 and 58 were written before the 5M ran out. The danger check has not been run on the older cards. See `dev-log.md`.
+
+- 2026-12-25: Curtis approved up to 1.5M more Haiku tokens to write the remaining 23 cards, a few at a time.
+- Outcome: all 25 life cards are written. The danger check has still not been run on cards 01 to 47.

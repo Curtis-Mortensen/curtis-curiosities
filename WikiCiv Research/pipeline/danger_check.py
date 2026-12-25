@@ -67,7 +67,7 @@ FACTS BEHIND THEM:
             for p in answer:
                 n = int(re.sub(r"\D", "", p["id"]) or -1)
                 if n in group:
-                    tags, new = set(re.findall(r"F\d+", group[n])), p["corrected_line"].strip()
+                    tags, new = set(re.findall(r"F\d+", group[n])), re.sub(r"^\d+ LINE:\s*", "", p["corrected_line"].strip())
                     new = new if set(re.findall(r"F\d+", new)) and set(re.findall(r"F\d+", new)) <= tags else ""
                     csv.writer(f).writerow([card, group[n], new or "(removed)", "danger check: " + p["why"]])
                     lines[n] = new or None
