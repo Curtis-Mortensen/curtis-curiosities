@@ -14,9 +14,9 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Short answer
 - Winter pea (Cherkasy trial, cultivar Moroz NV): sow on 25 September. Sowing on 15 September gave 0.18 t/ha less, and on 5 October 0.49 t/ha less [F17, F18, F19].
 - Seed: the Cherkasy winter pea trial used 1.4 million seeds/ha, which is 140 seeds per m² [F14]. For Madonna pea under sufficient moistening, 1.0 to 1.1 million/ha (100 to 110 per m²) gave the best yields [F1, F5].
-- Trial yields under sufficient moisture: Madonna 6.52 to 6.55 t/ha [F5]; winter Moroz NV 2.42 to 2.91 t/ha across sowing dates [F17, F19]. These are field trial values, not garden targets.
-- Spacing for kouseband: about 10 cm apart in the row, 1 m between rows, 2 to 3 seeds per hole [F37, F38].
-- Over-sowing cuts yield: 6.15 t/ha at 1.4 million/ha against 6.55 t/ha at 1.1 million/ha [F7, F5].
+- Trial yields: Madonna 6.52 to 6.55 t/ha under sufficient moisture [F5]; winter Moroz NV 2.42 to 2.91 t/ha across sowing dates, moisture not stated [F17, F19]. These are field trial values, not garden targets.
+- Spacing for kouseband in Suriname bed cultivation: about 10 cm apart in the row, 1 m between rows, 2 to 3 seeds per hole [F37, F38].
+- Over-sowing cut yield in the Madonna trial under sufficient moisture: 6.15 t/ha at 1.4 million/ha against 6.55 t/ha at 1.1 million/ha [F7, F5].
 
 ## Dangers
 - Carbon disulphide vapour explodes if flame or spark is near it [F70]. Its dose depends on container tightness and temperature [F67].
@@ -29,8 +29,8 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Emergence is irregular after a dry spell | Drought made emergence very irregular in the trial; the page gives no remedy for it. For Madonna, 1.0 to 1.1 million/ha was optimal under sufficient moistening. | F1, F27 |
-| Seed count is above 110 per m² for Madonna pea | Reduce to 100 to 110 per m². Denser sowing lowered yield in the trial. | F3, F7 |
+| Emergence is irregular after a dry spell | Drought made emergence very irregular in the trial; the page gives no remedy for it. The Madonna optimum of 1.0 to 1.1 million/ha applies only under sufficient moistening and is not a drought fix. | F1, F27 |
+| Seed count is above 110 per m² for Madonna pea | In the Madonna trial under sufficient or excessive moistening, rates above 1.0 to 1.1 million/ha (100 to 110 per m²) lowered yield; the page gives no guidance beyond that trial. | F3, F7 |
 | Dark, translucent spots on seed | Spots show full-grown weevil grubs inside the seed. If weevil injury is expected, shell and treat the seed. Small farm or garden lots: oven at 120° to 145° F for several hours. Planting seed (old remedy): dip in boiling water for one minute only, as longer injures planting value; then spread and dry quickly. | F73, F64, F65, F66 |
 | Light leafminer damage (kouseband and bush bean in Suriname) | Remove the damaged parts and burn them. Clear the old crop before the next planting. | F43, F44 |
 | Birds are in the field | Net the plots. | F57, F29 |
@@ -42,7 +42,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Beitem 2014: pea and bean mixed with cereal were sown on 3 and 4 April [F23].
 
 ## Spacing and depth
-- Kouseband: about 1 m between rows and about 10 cm within the row [F37]. Sow 2 to 3 seeds per hole [F38]. Beds 3 to 5 m wide [F39].
+- Kouseband in Suriname on beds: about 1 m between rows and about 10 cm within the row [F37]. Sow 2 to 3 seeds per hole [F38]. Beds 3 to 5 m wide [F39].
 - Forage pea plots in the Hatay (Turkey) trial had rows 20 cm apart [F53]. The Cherkasy winter trial row width was 15 cm [F14].
 
 ## Feeding the soil with manure, compost, ash and legumes
@@ -54,7 +54,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Yield figures for the optimal rate assume sufficient moistening [F1, F5].
 
 ## Weeds, pests and disease: signs, losses, and control by hand
-- Weeding: peas were weeded on 30 April in Beitem 2014. The method is not stated [F28].
+- Weeding: peas were weeded on 30 April in Beitem 2014; the method for that weeding is not stated. Some large perennial weeds were removed by hand [F28].
 - Herbicide Pulsar 40 at 1 l/ha (0.1 ml per m²) against broadleaf and grass weeds at the three-trifoliate-leaf stage [F11].
 - Fungicide Fox at 0.5 l/ha (0.05 ml per m²) at early bud formation [F12].
 - Insecticide Fastak at 0.20 l/ha (0.02 ml per m²) at start of flowering [F13].
@@ -82,8 +82,8 @@ Test: emergence count, to check your seed rate.
 
 Tools: four stakes, string, a tape measure, 100 seeds, a notebook.
 
-2. Sow 100 seeds evenly in the square. 100 seeds/m² equals 1.0 million seeds/ha only if the square is 1 m²; the page gives 1.0 million/ha as the optimal Madonna rate under sufficient moisture [F1].
-4. Compare with the trial averages: 64% in pure crop and 57% with a cereal [F26].
+2. 100 seeds/m² equals 1.0 million seeds/ha (1 ha = 10,000 m²). The page gives 1.0 and 1.1 million/ha as the optimal Madonna rates under sufficient moistening in the western Forest-Steppe [F1].
+4. Compare your legume emergence with the Beitem 2014 averages: 64% in pure crop and 57% with cereal, which the page calls rather low [F26].
 
 Reliability: no fact gives an error rate for square counts. Drought made emergence irregular [F27].
 

@@ -9,7 +9,7 @@
 - Thai farms: replant old or damaged palms with the variety now grown, and install a water system in the orchard to help raise yield per rai; no timing, volume or system details are given [F27, F28].
 - Copra yield: professional planters with gardens (Vanuatu, 2–5 ha) reached 1–2 t/ha [F4]. Diversified low-intensity plantations without gardens gave under 1 t/ha [F5].
 - Thailand's national average was 762 kg per rai, and 1,128 kg per rai in 2005 [F23, F24]. Keep rai units; do not convert them to t/ha.
-- On peat, young hybrid palms need urea (46% N), and copper fertilizer is indispensable [F17, F22].
+- In one Pulau Burung trial on peat, young PB 121 hybrid palms received urea (46% N); the rate per tree is not stated [F17]. The source calls copper fertilization indispensable but defers its details to a later article [F22].
 - A cocoa trial used coconut gardens spaced 7.5 m × 7.5 m [F7].
 
 ## Dangers
@@ -59,7 +59,7 @@ Weed control, disease signs, and hand control methods are unknown.
 - Professional planters with gardens (Vanuatu, 1998 sales data): 1–2 t copra/ha [F4].
 - Diversified low-intensity plantations without gardens: under 1 t copra/ha. Yields fall as plantations get larger [F5].
 - Half of surveyed Vanuatu farms produced under 1 t copra per family worker. Hired labour was not recorded, so this overstates productivity for farms that hire [F6].
-- National averages, not targets: Thailand 762 kg per rai [F23]; Thailand 2005, 1,128 kg per rai [F24]; world average about 906 nuts per rai [F25]. Indonesia reports 1 t per rai, with no growing conditions given [F26].
+- Averages reported in the paper: Thailand 762 kg per rai, which the paper says is not a recommended target [F23]; Thailand 2005, 1,128 kg per rai [F24]; world average about 906 nuts per rai [F25]. Indonesia reports 1 t per rai, with no growing conditions given [F26].
 - Coconut variety comparison: unknown. In a 2018–2020 Assam trial, cocoa clone VTLC-20 (not coconut) had the highest dry bean yield (about 2.2 kg per tree) and most pods per tree per year (38.0) [F11, F13].
 
 ## Harvesting, drying and storing
@@ -69,7 +69,7 @@ Harvest timing for nuts and copra drying are unknown. For crushed green coconut:
 1. Crushed green coconuts: about 832 pieces fit in 1 m³ in the source's trial, but the amount varies with fruit size [F30].
 2. Dry the crushed coconut for one week on a covered patio [F31]. Expect 60–80% loss of the original fruit mass [F32].
 3. Stack crushed coconut at 1 m height and turn it at least once or twice a day so it dries evenly [F42]. Mattos et al. spread fibers and dust in 5–10 cm layers on a concrete floor, as a space estimate for 10,000 coconuts per day [F41].
-4. Sort dried material by hand, because the available vibrating sieves did not separate the materials; 3, 2 and 1 mm sieve sizes were judged suitable for green coconut dust [F33, F34]. Hand-sorted dried material (only crushed) was about 70% fiber and 30% dust [F33].
+4. Sort dried material by hand, because the available vibrating sieves did not separate the materials. Sieve openings of 3, 2 and 1 mm were judged suitable for green coconut dust in rotary sieves [F33, F34]. Hand-sorted dried material (only crushed) was about 70% fiber and 30% dust [F33].
 5. Mill fibers until under 2 cm long [F35].
 6. In this case, the document proposes mature coconut dust for at least 90 days before using it as substrate [F40]. Adding about 2 g urea per kg of dust at 50% moisture speeds maturation (to 60 days, per Mattos et al.), but urea is not widely used for coconut substrate [F39].
 
@@ -78,9 +78,8 @@ Harvest timing for nuts and copra drying are unknown. For crushed green coconut:
 
 1. Weigh the whole green coconuts before crushing. This is the original fruit mass [F32].
 2. Crush them. Dry on a covered patio (under a roof) for one week [F31]. The source specifies turning at least once or twice a day for material stacked at 1 m [F42].
-3. Weigh the dried crushed material. Loss (%) = (original − dried) ÷ original × 100 [F32].
+3. Weigh the dried crushed material and compare it with the original fruit mass. The source reports 60–80% mass loss after one week but gives no formula for calculating loss [F32].
 
-How to read it: a loss of 60–80% matches the study result [F32]. Fiber near 70% and dust near 30% match the hand-sorted result [F33]. Outside these ranges, the facts give no explanation. No fact states how often this test is wrong.
 
 ## Write down
 

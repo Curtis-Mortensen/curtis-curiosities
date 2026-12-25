@@ -27,7 +27,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Untreated diarrhoea may kill. Children dehydrate even faster. [F8]
 - A weak, rapid pulse above 100 a minute is a sign of shock. Normal adult resting pulse is 70–80. [F51, F6]
 - A tiny infant under 2 months is a priority sign needing prompt assessment. [F41]
-- Fever with a stiff neck suggests meningitis. Fever with a positive malaria test in or from a malaria area suggests cerebral malaria. [F25, F26]
+- Fever with a stiff neck suggests an infection in or around the brain, such as meningitis. Fever with a positive malaria test in or from a malaria area suggests cerebral malaria. [F25, F26]
 - Measles case fatality as high as 33% has been reported in refugee camps in eastern Sudan. In one study, the risk of death from measles in undernourished children was reported to be more than twice that of well-nourished children. [F15, F14]
 - Unconsciousness, seizures, or a high fever that does not come down soon need medical help at once. [F52]
 
@@ -36,8 +36,8 @@ From a larger AI model's general knowledge, not from a quoted source.
 | If you see or measure this | Do this | Facts |
 |---|---|---|
 | Older child or adult has stopped breathing | Blow air into the patient about 15–20 times a minute | F7 |
-| Newborn or young infant breathing 60 a minute, or temperature above 38 °C or below 35.5 °C | Treat as a danger sign; get urgent care. Below 36 °C may mean serious infection | F34, F35, F49 |
-| Fever with a stiff neck | Suspect meningitis. Do not move the neck if trauma is suspected | F25 |
+| Newborn or young infant breathing 60 a minute, or temperature above 38 °C or below 35.5 °C | Treat as a danger sign; get urgent care. In newborns, temperature below 36 °C may mean serious infection | F34, F35, F49 |
+| Fever with a stiff neck | Suspect an infection in or around the brain, such as meningitis. Do not move the neck if trauma is suspected | F25 |
 | High fever that does not come down soon, unconsciousness, or seizures | Seek medical help at once | F52 |
 | Fever under 24 hours, no other complaint, no malaria in the area | Adult: 2 aspirins at once. Never aspirin for a child. If fever continues, 2 more doses, one before bed and one in the morning | F3, F4 |
 | Watery diarrhoea: give ORS as much as needed to quench thirst, plus 1–2 cupfuls per watery stool. Dehydration signs (sunken fontanelle in infants, small dark urine, slow skin-pinch return) need prompt fluids; very severe dehydration may cause rapid weak pulse, fever or seizures | F10, F27, F53, F54 |
@@ -59,7 +59,7 @@ Row for breathing fast with pneumonia is in the cough section below.
 - Adults and older children at rest: 12–20 per minute. [F45]
 - Adult with more than 30 shallow breaths a minute usually has pneumonia. [F43]
 - Newborn breathing 60 a minute usually means pneumonia. This is also a danger sign. [F44, F34]
-- Oral amoxicillin for pneumonia without signs of severe pneumonia: first dose at the clinic, then at home at least 40 mg/kg per dose, twice a day. Give it for 3 days in low HIV prevalence areas, or 5 days in high HIV settings. [F38, F39]
+- Oral amoxicillin for pneumonia without signs of severe pneumonia: first dose at the clinic, then at home at least 40 mg/kg per dose, twice a day. Give it for 3 days in low HIV prevalence areas, or 5 days in high HIV settings. Advise the mother to return immediately if severe pneumonia signs (such as chest indrawing) appear. [F38, F39]
 
 ## Fever, malaria and meningitis
 
@@ -67,7 +67,7 @@ Row for breathing fast with pneumonia is in the cough section below.
 - When you find fever, ask how long it has lasted. [F1]
 - Leave a mouth or armpit thermometer in place for about 2 minutes. [F5]
 - With fever, the heartbeat usually rises about 20 beats per minute for each °C of rise. [F48]
-- Adults only: aspirin for fever under 24 hours, with no other complaint and no malaria in the area. [F3]
+- Aspirin for fever under 24 hours, with no other complaint and no malaria in the area: 2 aspirins for an adult; small children use the dosages in Annex 1. [F3]
 - Fever over 40 °C: lower at once. Keep cooling with cool water until below 38 °C. [F46, F47]
 - Fever with a positive rapid malaria test or smear, in or from a malaria area, suggests cerebral malaria. [F26]
 - Fever with a stiff neck suggests an infection in or around the brain, such as meningitis; if trauma is suspected, do not move the neck. [F25]
@@ -105,7 +105,7 @@ Row for breathing fast with pneumonia is in the cough section below.
 
 1. Lift a fold of skin between two fingers. [F53]
 2. Let go and watch whether it falls right back. [F53]
-3. If it does not fall back to normal, the child is dehydrated: give ORS as above. If the child also has a rapid weak pulse, fast deep breathing, fever or seizures, the dehydration is very severe and needs urgent care (see Shock, p. 77). [F53, F10]
+3. If it does not fall back to normal, the child is dehydrated: start ORS as above at once, without waiting for more signs. If the child also has a rapid weak pulse, fast deep breathing, fever or seizures, this may mean very severe dehydration, which needs urgent care (see Shock, p. 77). [F53, F10]
 
 ## Write down
 

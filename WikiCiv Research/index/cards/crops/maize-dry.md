@@ -10,6 +10,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 - **Mouldy maize can carry poisons that cooking does not destroy.** Dry it well, sort out mouldy grains and see [card 63](../63-mouldy-grain.md).
 - People who live mostly on maize can get pellagra. Cooking the grain with lime or clean wood ash, and eating beans, helps prevent it. See [card 65](../65-missing-vitamins.md).
+- Some trials used factory pesticides. This card is not a guide to using them safely, and most communities will have none. Look first for the weeding, rotation and clean-seed steps.
 
 ## Short answer
 - Local sowing calendars (calculated from many years of temperature data, not field observations): daily mean temperature is estimated to pass 3 °C on 19 Feb in Bukhara and 17 Feb in Qorako‘l [F41]. In an irrigated Uzbek trial, main-crop sowing on 12 March gave the highest yield, 66.5 to 69.8 s/ha [F13].
@@ -20,7 +21,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Dangers
 - One pigweed every meter along the row can cut maize yield by 440 kg/ha [F64].
-- Frequent, shallow irrigation increases evaporation, limits root depth, and favors fungal and bacterial disease; avoid it except early in crop growth, when frequent irrigation may be needed until roots establish [F59].
+- Frequent, shallow irrigation increases evaporation, limits root depth, and favors fungal and bacterial disease; in furrow irrigation in dry climates, avoid it except early in crop growth, when frequent irrigation may be needed until roots establish [F59].
 - When shelling and grading seed corn, throw out every ear that shows any sign of mold [F79].
 - Shelled maize above 14% moisture in the tropics will not store more than a week to a few months without spoilage [F67].
 - Shelling too roughly or too wet damages kernels, which spoil two to five times faster in storage [F69].
@@ -32,12 +33,12 @@ From a larger AI model's general knowledge, not from a quoted source.
 | If you see or measure this | Do this | Facts |
 |---|---|---|
 | Weeds: one pigweed per meter of row can cut maize yield by 440 kg/ha; Physalis averaged about 2 plants per m² in a 2015 Şanlıurfa maize survey (a density, not a damage threshold) | Weed early. Hand pulling and hoeing suit limited areas only | F64, F29, F32 |
-| Large field, hand pulling and hoeing impractical | Use weed-free seed to keep new weeds out; the source gives no other large-field control method | F32, F33 |
+| Large field, hand pulling and hoeing impractical | Use weed-free seed to keep new weeds out. The source names one pre-emergence herbicide (dimethenamid-P, the only licensed active for Physalis in maize in Turkey), advises following herbicide labels and not repeatedly using herbicides with the same mode of action; it gives no other large-field method | F32, F33 |
 | You have plastic film and a dry, rainfed site | Make double ridges with 1.2 m wide, 0.01 mm film | F1, F5 |
 | No plastic film, drier area | Spread a 5.0 to 7.5 mm layer of crop residue on the soil surface; can substantially increase yields | F57 |
 | Seed germination test gives 60% | Sow five kernels per hill, not three (used for 100%) | F70 |
 | Moisture is low | Plant fewer plants; high populations hurt yield when moisture is low | F55 |
-| Low yield base of 1000 to 1500 kg/ha (not a soil-fertility test) | Expect roughly 25 to 50 kg more shelled maize per kg of N, up to a yield of about 4000 to 5000 kg/ha, only if moisture, P, K and a responsive variety are adequate | F62 |
+| Low yield base of 1000 to 1500 kg/ha (not a soil-fertility test) | Expect roughly 25 to 50 kg more shelled maize per kg of N, up to a yield of about 4000 to 5000 kg/ha; at higher N rates response falls below this ratio. Such increases are obtained when P and K are supplied as needed, soil moisture is adequate and a responsive variety is used | F62 |
 
 ## When to sow or plant, and how much seed
 - Repeat crop after winter wheat: 30 Jun, 10 Jul, 20 Jul or 30 Jul. The recommended date is 20 July [F10, F12]. Repeat sowing on 20 July gave 63.6 to 68.8 s/ha [F14].
@@ -66,7 +67,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Water: when it matters most, and how much
 - Before planting, pre-irrigate to the full depth of maximum expected root development (furrow irrigation) [F58].
 - Avoid frequent, shallow irrigation. It may need to be fairly frequent only in early growth [F59].
-- Soil water in the 0 to 200 cm layer is highest at jointing, then falls as the crop uses it [F3].
+- In a 2020 Gansu rainfed spring maize trial, soil water in the 0 to 200 cm layer was highest at jointing; it then fell as crop water use and temperature rose, and rose slowly again with rainfall [F3].
 - White-film double-ridge mulching (BM) reached 32.3 water use efficiency (unit as printed in the table: kg·hm⁻²·m⁻¹), compared with 23.1 for the unmulched open-field control (CK), in a wet year (2020, Gansu) [F8].
 - Drought strongly reduced maize yield under fertilized conditions [F50]. Drought did not reduce maize yield when nutrients were limited [F51].
 - To measure soil water, dry samples in an oven at 105 ±0.5 °C to constant weight [F4].
@@ -88,13 +89,13 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Rainfed foothill zone: about 15 centners grain and 100 to 115 centners silage green mass per hectare [F43]. An irrigated farm in Quva district did not exceed 250 centners of maize per hectare [F44].
 
 ## Harvesting, drying and storing
-- Forage: harvest when the cob reaches three-quarters of the milk line [F21]. Days from sowing on 14 April: RX-717 about 110, HT-6806Y about 109, DAS-2306 about 114 [F22].
+- Forage quality sampling in the 2014 Laguna trial was done when cobs reached three-quarters of the milk line [F21]. Days from sowing on 14 April: RX-717 about 110, HT-6806Y about 109, DAS-2306 about 114 [F22].
 - Ears drying in the field lose about 0.25 to 0.5% moisture per day. This ranges from 0.1 to 1.0%, depending on weather and whether ears point downward [F65].
 - Husked ears can be stored safely in narrow cribs at up to 30 to 32% kernel moisture [F66]. Do not store ear corn in an ordinary crib above 30% [F74].
 - Husked ears need less space and resist insects better, but they may rot more easily at high moisture [F68].
 - Ear corn at 25% moisture or less shells readily [F75].
 - Shelled maize in the tropics above 14% moisture: rapid drying is essential; otherwise it will not store more than a week to a few months without spoilage [F67].
-- Seed corn: dry it enough to withstand winter within fifty days after picking [F72]. Store it in a well-ventilated room, at or above 26 °F [F71].
+- Seed corn stored under good conditions should be dry enough to withstand winter within fifty days after picking [F72]. Store it in a well-ventilated room whose temperature does not fall below 26 °F [F71].
 - Ordinary corn stored in a crib shrinks about 17% in weight during the first year (range 8 to 20%, depending on conditions) [F78].
 
 ## Test it yourself
@@ -105,7 +106,6 @@ Tools: a 1/4 m² quadrat (for example, a 50 × 50 cm frame), a pen and paper.
 1. Throw four quadrats across about 1 dekar of the field (unit as printed) [F31].
 2. Count the weeds inside each quadrat. Note the species [F29].
 3. Add the four counts. Because four quadrats total 1 m², the total is the number of weeds per m² [F31].
-4. Compare: one pigweed per meter along the row can cost 440 kg/ha [F64]. Physalis in Şanlıurfa surveys was found in 64% of maize fields, at a density of about 2 per m² [F29]. The facts give no threshold for action.
 
 ## Write down
 - Date and place:

@@ -6,7 +6,7 @@
 
 ## Australia
 
-- **Free practical works:** 233,875. **Useful titles we collected:** 88
+- **Free practical works:** 233,875. **Useful titles we collected:** 112
 - **Strong in:** Thermoregulation and physiological responses; Pasture and Agricultural Systems; Pressure Ulcer Prevention and Management; Horticultural and Viticultural Research; Veterinary Equine Medical Research; Dermatological diseases and infestations
 - **Biggest colleges and institutes:** [The University of Melbourne](https://www.unimelb.edu.au) (Melbourne); [The University of Queensland](https://www.uq.edu.au) (Brisbane); [The University of Sydney](https://www.sydney.edu.au) (Sydney); [Monash University](https://www.monash.edu) (Melbourne); [UNSW Sydney](https://www.unsw.edu.au/) (Sydney)
 - **Smaller and practical:** [Centre for Crop Health](https://www.unisq.edu.au/research/institutes-centres/institute-for-agriculture-climate-and-the-environment/centre-for-crop-health) (Toowoomba); [Kanyana Wildlife Rehabilitation Centre](https://kanyanawildlife.org.au/) (Lesmurdie); [DataGene](https://www.datagene.com.au) (Bundoora); [PoultryHub Australia](http://www.poultryhub.org) (Armidale); [Australian Centre for Pacific Islands Research](https://www.unisc.edu.au/research/australian-centre-for-pacific-islands-research) (Petrie); [Agriculture and Food](https://www.csiro.au/en/about/people/research-units/Agriculture-and-Food) (Canberra)
@@ -16,14 +16,14 @@
 
 ## Fiji
 
-- **Free practical works:** 1,585. **Useful titles we collected:** 12
+- **Free practical works:** 1,585. **Useful titles we collected:** 18
 - **Strong in:** Dermatological diseases and infestations; Marine Bivalve and Aquaculture Studies; Cassava research and cyanide; Banana Cultivation and Research; Sugarcane Cultivation and Processing; Climate change impacts on agriculture
 - **Biggest colleges and institutes:** [University of the South Pacific](https://www.usp.ac.fj/) (Suva); [Fiji National University](http://www.fnu.ac.fj/new/) (Suva); [Ministry Of Health](http://www.health.gov.fj/) (Suva); [Ministry of Agriculture](http://www.agriculture.gov.fj/) (Suva); [University of Fiji](https://www.unifiji.ac.fj/) (Lautoka)
 - **Smaller and practical:** [Wildlife Conservation Society Fiji](https://fiji.wcs.org/) (Suva)
 
 ## French Polynesia
 
-- **Free practical works:** 926. **Useful titles we collected:** 6
+- **Free practical works:** 926. **Useful titles we collected:** 9
 - **Strong in:** Marine Bivalve and Aquaculture Studies; Urban Agriculture and Sustainability; Ethnobotanical and Medicinal Plants Studies; Agriculture, Land Use, Rural Development; Disaster Management and Resilience
 - **Biggest colleges and institutes:** [University of French Polynesia](https://www.upf.pf) (Punaauia); [Institut Louis Malardé](http://www.ilm.pf/) (Papeete); [Santé et Services des Ecosytèmes Polynésiens](https://www.umr-secopol.com) (Faaa); [Centre de Recherches Insulaires et Observatoire de l'Environnement](http://www.criobe.pf/) (Papetoai); [Géopôle du Pacifique Sud](https://recherche.upf.pf/fr/laboratoire/gepasud) (Faaa)
 
@@ -47,7 +47,7 @@
 
 ## New Zealand
 
-- **Free practical works:** 57,616. **Useful titles we collected:** 15
+- **Free practical works:** 57,616. **Useful titles we collected:** 22
 - **Strong in:** Pasture and Agricultural Systems; Marine Bivalve and Aquaculture Studies; Insect Pheromone Research and Control; Disaster Management and Resilience; Masonry and Concrete Structural Analysis; Ruminant Nutrition and Digestive Physiology
 - **Biggest colleges and institutes:** [University of Auckland](https://www.auckland.ac.nz/en.html) (Auckland); [Massey University](https://www.massey.ac.nz) (Palmerston North); [University of Otago](http://www.otago.ac.nz/) (Dunedin); [University of Canterbury](https://www.canterbury.ac.nz) (Christchurch); [AgResearch](https://www.agresearch.co.nz/) (Lincoln)
 - **Smaller and practical:** [AbacusBio (New Zealand)](https://abacusbio.com) (Dunedin); [DairyNZ](http://www.dairynz.co.nz/) (Hamilton); [Livestock Improvement Corporation](http://www.lic.co.nz/) (Hamilton); [PGG Wrightson Seeds (New Zealand)](https://pggwrightsonseeds.com) (Lincoln); [Foundation for Arable Research](https://www.far.org.nz/) (Christchurch); [New Zealand Agricultural Greenhouse Gas Research Centre](https://www.nzagrc.org.nz) (Palmerston North)
@@ -64,7 +64,7 @@
 
 ## Papua New Guinea
 
-- **Free practical works:** 1,565. **Useful titles we collected:** 19
+- **Free practical works:** 1,565. **Useful titles we collected:** 22
 - **Strong in:** Cocoa and Sweet Potato Agronomy; Banana Cultivation and Research; Insect-Plant Interactions and Control; Disaster Response and Management; Urban and Rural Development Challenges; Soil Management and Crop Yield
 - **Biggest colleges and institutes:** [Papua New Guinea Institute of Medical Research](http://www.pngimr.org.pg/) (Goroka); [Papua New Guinea University of Technology](http://www.unitech.ac.pg/) (Lae); [University of Papua New Guinea](https://www.upng.ac.pg/) (Port Moresby); [National Agricultural Research Institute](http://www.nari.org.pg/) (Lae); [National Department of Health](http://www.health.gov.pg/) (Port Moresby)
 - **Smaller and practical:** [Papua New Guinea University of Natural Resources and Environment](http://www.unre.ac.pg/) (Kokopo); [New Guinea Binatang Research Center](http://baloun.entu.cas.cz/png/parataxoweb.htm) (Madang)
@@ -76,13 +76,13 @@
 
 ## Samoa
 
-- **Free practical works:** 401. **Useful titles we collected:** 4
+- **Free practical works:** 401. **Useful titles we collected:** 6
 - **Strong in:** Banana Cultivation and Research; Pasture and Agricultural Systems; Animal Nutrition and Physiology; Agricultural Science and Fertilization; Ruminant Nutrition and Digestive Physiology; Disaster Management and Resilience
 - **Biggest colleges and institutes:** [University of the South Pacific - Samoa Campus](https://www.usp.ac.fj/samoa/) (Apia); [National University of Samoa](https://www.nus.edu.ws) (Apia); [Ministry of Agriculture and Fisheries](http://www.maf.gov.ws/) (Apia); [Oceania University of Medicine](https://oum.edu.ws) (Apia); [Secretariat of the Pacific Regional Environment Programme](https://www.sprep.org/) (Apia)
 
 ## Solomon Islands
 
-- **Free practical works:** 280. **Useful titles we collected:** 5
+- **Free practical works:** 280. **Useful titles we collected:** 7
 - **Strong in:** Dermatological diseases and infestations; Disaster Management and Resilience
 - **Biggest colleges and institutes:** [Solomon Islands National University](https://www.sinu.edu.sb) (Honiara)
 - **Local keepers:**
@@ -93,13 +93,13 @@
 
 ## Tonga
 
-- **Free practical works:** 124. **Useful titles we collected:** 1
+- **Free practical works:** 124. **Useful titles we collected:** 3
 - **Strong in:** Marine Bivalve and Aquaculture Studies; Disaster Response and Management
 - **Biggest colleges and institutes:** [Ministry of Health](http://www.health.gov.to/) (Nuku'alofa); [Ministry of Agriculture and Forestry and Food](http://mafff.gov.to/) (Nuku'alofa)
 
 ## Vanuatu
 
-- **Free practical works:** 211. **Useful titles we collected:** 6
+- **Free practical works:** 211. **Useful titles we collected:** 7
 - **Strong in:** Disaster Management and Resilience
 - **Biggest colleges and institutes:** [Vanuatu Cultural Centre](https://vanuatuculturalcentre.gov.vu/) (Port Vila); [University of the South Pacific - Emalus Campus](https://www.usp.ac.fj/emalus) (Port Vila); [Vanuatu Environmental Science Society](https://vanuatuconservation.org) (Port Vila)
 - **Local keepers:**

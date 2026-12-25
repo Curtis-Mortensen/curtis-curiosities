@@ -12,10 +12,10 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Short answer
 - Dense layer: the authors' Blue Ox build used approximately 2:1 sand to clay, but their clay was very wet so they added more sand; add sand until a tossed ball holds its shape. [F18, F21]
-- A 27-inch diameter oven needs a sand mold 14-18 inches tall, and the height should be no more than 2/3 of the diameter. [F23, F24]
+- The authors' 27-inch diameter oven used a sand mold 14-18 inches tall. The height should be no more than 2/3 of the diameter (18 inches for 27 inches). [F23, F24]
 - Layers: dense layer about 3-4 inches (hand-width) thick. Insulation: one passage gives a 2-inch straw layer and another gives about 6 inches; the page does not say these are separate builds. [F27, F43, F26]
 - A new oven: several small fires over a couple of days are a good idea, especially in a moist climate. After completion the authors let the oven dry about a week; drying conditions are not stated. [F29, F45]
-- A typical 2-3 ft cob oven takes about 3 hours to reach 450 °F; each oven differs in size and layer thickness. Remove the coals and ash with a shovel, wait 15-30 minutes for heat to even out, then bake. [F61, F62, F63]
+- A typical 2-3 ft cob oven takes about 3 hours to reach 450 °F; each oven differs in size and layer thickness. Remove the coals and ash with a shovel into a nonflammable container, taking care not to damage the oven edges. Wait 15-30 minutes for heat to even out, then bake. [F61, F62, F63]
 
 ## Dangers
 - Lime is caustic. Wear safety gloves when applying lime plaster. [F48]
@@ -77,7 +77,7 @@ Toss test on the dense mix. It settles the sand-to-clay choice.
 
 Tools: sand, clay, water, hands, and a five-gallon bucket for measuring.
 
-1. For the dense layer, use river, plaster, or masonry sand, not ocean beach sand. Measure about 1 bucket of sand to 1/2 bucket of clay (roughly 2:1, approximate; add more sand until the consistency is right), and mix with water. [F19, F18]
+1. For the dense layer, use river, plaster, or masonry sand, not ocean beach sand. The authors' Blue Ox oven used about 1 bucket of sand to 1/2 bucket of clay (roughly 2:1, approximate). Their clay was extremely wet, so they added more sand until the consistency was right. [F19, F18]
 2. Ball a fistful up in your hand. [F21]
 3. Toss the ball about a foot in the air and let it fall back into your hand. [F21]
 4. Read the result: a ball that holds its shape is the goal. If it crumbles apart, add a little clay and repeat from step 2. If it deforms and flattens out, add sand and repeat from step 2. [F21, F18]

@@ -12,7 +12,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Short answer
 - In the Colombian Caribbean dry tropical forest (Bolívar, Córdoba, Magdalena, Sucre), sow in September to October so harvest falls in the dry season, which helps dry the capsules and collect seed [F59, F49].
-- Sow 5 to 7 seeds per spot, then thin to one plant 10 days after sowing. Plant rows 0.5 m apart with 0.25 m between plants, about 80,000 plants per hectare [F50, F51].
+- Chochó, Sucre trial: 5 to 7 seeds sown per spot, of which 3 to 6 germinated, then thinned to one plant 10 days after sowing; rows 0.5 m apart with 0.25 m between plants, about 80,000 plants per hectare [F50, F51].
 - In north-west Benin's traditional harvest, cut the stems about three months after sowing, before the pods open [F1].
 - Weed by hand at 2 and 6 weeks after planting [F17].
 - These facts give no yield for your own plot. Reference points: 665 kg/ha pooled sole sesame yield at Baruipur, 1997–1998 (units read from a garbled source) [F25], and a Benin national average of 691 kg/ha in 2021 [F14].
@@ -30,10 +30,10 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Rain for the whole crop cycle is under 300 mm, the estimated minimum at Chochó (2015 study) | Treat the site as below the estimated minimum | [F52] |
+| Rain for the whole crop cycle is under 300 mm, the estimated minimum at Chochó (2015 study) | Expect water deficit, as observed at Chochó in 2015; the page gives no remedy and 300 mm is one site's estimate | [F52] |
 | Pods are close to opening | Cut stems now, before pods open, and harvest quickly | [F1, F4] |
 | Wilting is a risk in your area | Choose ICA Matoso, which tolerates wilting, over Chino Rojo | [F55, F56] |
-| You want higher productivity, in a Sudan savanna-type setting | Plant 530-6-1 or Type 4, not Ex-Sudan | [F23, F20, F21, F22] |
+| You want higher productivity, in a Sudan savanna-type setting | Plant 530-6-1 or Type 4, not Ex-Sudan; this rests on one 2024 season at two Borno State sites, and poor versus good care was not tested | [F23, F20, F21, F22] |
 | Unapproved insecticides are offered in local markets | Avoid them: they have many negative effects, including on grain quality; no approved sesame-specific product exists in north-west Benin | [F13] |
 | Cynodon dactylon or Cyperus rotundus is in the field | Expect them in harvested seed, since they are hard to separate; hand hoe is the most used method, by 84% of surveyed farmers in Middle Shabelle, Somalia | [F48, F47] |
 
@@ -42,10 +42,10 @@ From a larger AI model's general knowledge, not from a quoted source.
 2. Place 5 to 7 seeds per spot; in one Chochó trial, 3 to 6 germinated [F50].
 3. Thin to one plant per spot 10 days after sowing [F50].
 4. In a sesame and sweet sorghum intercrop in Indonesia, sow sesame first with 4 seeds per hole, then sow sorghum at 2 weeks after planting with 3 seeds per hole [F26, F27].
-5. Save seed from your previous harvest; this is common practice but is linked to low yields compared with Burkina Faso and Nigeria [F6].
+5. Producers commonly save seed from the previous harvest; this practice is linked to low yields compared with Burkina Faso and Nigeria [F6].
 
 ## Spacing and depth
-- Plant rows 0.5 m apart, with 0.25 m between plants: about 80,000 plants per hectare [F51].
+- The Chochó, Sucre trial planted rows 0.5 m apart with 0.25 m between plants: about 80,000 plants per hectare [F51].
 - Sow in rows, which makes weeding and harvesting easier [F7].
 - A Nigeria trial used 75 cm by 20 cm spacing [F16].
 - Sesame and sweet sorghum at 60 cm by 25 cm: two sesame rows between sorghum rows at 30 cm by 25 cm [F30].
@@ -54,15 +54,15 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Balai Penelitian Tanaman Serealia (2013), cited in the literature review, recommends 75 cm by 25 cm for sweet sorghum; the same review says sweet sorghum is commonly planted at 70 cm by 25 cm or 75 cm by 20 cm [F29].
 
 ## Feeding the soil with manure, compost, ash and legumes
-- Apply about 6 t/ha of manure at the start of land preparation as a basal dose [F33].
-- Indonesian inorganic option, after the manure basal dose: 300 kg/ha urea, 100 kg/ha SP-36 and 75 kg/ha KCl [F34].
+- In the Indonesian sweet sorghum–sesame trial, manure was applied as a basal dose at the start of land preparation: 7.2 kg per plot, stated as equal to 6 t/ha [F33].
+- In the same trial, after the manure basal dose, inorganic fertilizer was applied: 300 kg/ha urea, 100 kg/ha SP-36 and 75 kg/ha KCl [F34].
 - Split the urea into two equal halves: one at 1 week after planting, one at 1 month old [F35].
 - Place the fertilizer in a furrow about 2 cm deep [F36].
 - Intercrop options observed in Benin: okra, groundnut, common bean or voandzou [F8].
 - Sesame with groundnut at a 3:2 sesame-to-groundnut row ratio gave about 947 kg/ha of sesame-equivalent yield in a two-year rainfed rice-fallow trial at Baruipur, West Bengal [F24].
 
 ## Water: when it matters most, and how much
-- Estimated minimum rainfall for the crop cycle is 300 mm at the Chochó site in Sucre [F52].
+- Estimated minimum rainfall for the crop cycle is 300 mm at the Chochó site in Sucre. In the October–December 2015 study season, accumulated rainfall fell below this limit, and final-stage accumulation was insufficient [F52].
 - Water deficit was most severe after 76 days after sowing at that site [F53].
 
 ## Weeds, pests and disease: signs, losses, and control by hand
@@ -100,8 +100,8 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Test it yourself
 **Test 1: rainfall against the 300 mm minimum.** Tools: a straight-sided container and a ruler marked in millimetres.
 1. In Colombia's Caribbean departments in dry tropical forest (bs-T), sow in September to October so harvest falls in the dry season [F59].
-3. Sum the rain from sowing to the end of the cycle and compare it with 300 mm [F52].
-4. Note the total at day 76; at Chochó the water deficit became more pronounced after 76 days after sowing (DDS) [F53].
+3. Sum the rain from sowing to the end of the cycle and compare it with the 300 mm estimated minimum used in the Chochó (Sucre, Colombia) study; the document gives it as a site estimate, not a general standard [F52].
+4. At Chochó, the environmental water deficit (from combined rainfall, temperature and VPD data in Oct–Dec 2015) became more pronounced after 76 days after sowing (DDS); the page does not give a rainfall-total checkpoint at day 76 [F53].
 5. Reading: a total below 300 mm means you are below the estimated minimum [F52]. No fact says how often this estimate is wrong.
 
 **Test 2: seed count at thinning.** Tools: a stick or marker for each spot.

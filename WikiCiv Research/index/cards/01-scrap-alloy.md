@@ -15,7 +15,7 @@
 ## Dangers
 
 - Constant observation of spark streams with an unprotected eye is harmful. Wear coloured glasses when watching spark streams [F87].
-- Thoriated tungsten scrap is radioactive because of its thorium. Handle with care [F100].
+- Thoriated tungsten scrap is radioactive because thorium is radioactive, and it posed special environmental challenges when recycled [F100].
 - Zinc beryllium silicate and beryllium oxide were used in fluorescent tube phosphors until 1949, when that use was abandoned because of considerable health hazards [F27].
 - Beryllium extraction and production plants emitted beryl ore dust and beryllium oxide acid fume and dust, per 1971-1973 US EPA data [F28].
 
@@ -39,8 +39,7 @@
 ## Spark test: what each steel, cast iron and alloy looks like on a grinder
 
 1. Run the alundum abrasive wheel of the RP605 set-up at a working peripheral speed of about 5,000 feet per minute, wearing coloured glasses because constant unprotected viewing of spark streams is harmful [F86].
-2. Sieve the collected pellets. Keep those that do not pass a 100-mesh screen and examine them under a microscope at x 35 [F95].
-3. If needed, grind an alloy on the abrasive wheel and analyse the spark pattern it generates [F99].
+2. Sieve the collected pellets. Keep those that do not pass a 100-mesh screen and examine them under a microscope at x 35. This test is supplementary to the spark test and not a complete one in itself [F95].
 
 | Steel or condition | Spark appearance | Facts |
 |---|---|---|
@@ -68,7 +67,7 @@ To test for magnesium:
 
 1. Place several drops of 3 M hydrochloric acid on the surface to be tested [F7].
 2. After about thirty seconds, transfer two drops of the reacted acid to each of two depressions in a spot plate [F8].
-3. Add other chemicals to the spot plate. A colour change indicates magnesium or its alloy [F9].
+3. Add other chemicals to the spot plate. Specific colour changes, for chemicals and colour codes the document does not give, indicate magnesium or its alloy [F9].
 
 Other checks:
 

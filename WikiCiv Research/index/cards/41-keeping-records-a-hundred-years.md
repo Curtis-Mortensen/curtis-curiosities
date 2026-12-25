@@ -12,9 +12,9 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Short answer
 
-- Keep archival tape dust-free and out of temperature cycling between 12.8°C (55°F) and 35°C (95°F) [F1, F2].
+- Keep archival tape dust-free and protected from long-term temperature cycling, such as between 12.8°C (55°F) and 35°C (95°F); large variations can damage the tape pack even if they remain almost within a specified range [F1, F2].
 - Exercise each stored tape with a full forward and reverse pass at normal speed every year or six months. Read a random sample from each tape file yearly, and if permanent errors appear, recopy the whole file [F8, F9].
-- For dried, water-damaged material, keep the rehabilitation area at 35 to 45% relative humidity and no higher than 65°F, with adjustable controls [F14, F49]. Another source gives 30 to 40% relative humidity and below 65°F [F27]. Keep dried material there at least six months, if possible, before returning it to the stacks [F28, F50].
+- For dried, water-damaged material, keep the rehabilitation area at 35 to 45% relative humidity and no higher than 65°F, with adjustable controls [F14, F49]. Another source gives 30 to 40% relative humidity and below 65°F [F27]. Keep dried material there for at least six months if at all possible, and return it to the stacks only if no mold growth has occurred [F28, F50].
 - Water-soaked material begins to be rapidly affected by mould after 72 hours [F29]. In warm, humid weather, mould can appear within 48 hours [F16].
 - Under ideal environmental conditions, modern computer tape is estimated at about 20 years of effective life, against 10 to 12 years for 1960s tape. This is an intuitive estimate, not a guarantee [F7].
 
@@ -25,8 +25,8 @@ From a larger AI model's general knowledge, not from a quoted source.
 - High acidity in some iron gall inks breaks down the paper's polymer chains [F99]. Soluble Fe2+ ions in the ink may catalyse oxidative breakdown of paper cellulose [F100].
 - Wood or metal supports for wet paper accelerate paper acidity [F39].
 - Do not open wet books, separate wet sheets, remove covers, or disturb wet file boxes, prints, drawings or photographs. Such handling can cause irreparable damage [F18, F36].
-- Never hang a book while it is saturated. This causes mechanical damage and gelatin spine adhesive staining [F56].
-- Do not immerse sized papers or papers with weakened fibre networks without a pretreatment assessment [F94].
+- Never hang a book while it is saturated with water. This risks mechanical damage, and some spine adhesives, especially gelatin ones, can migrate through the wet book and cause staining and leaf adhesion [F56].
+- Do not immerse sized papers or papers with weakened fibre networks in a nanoparticle dispersion without a pretreatment assessment; immersion may cause fibre swelling, ink bleeding or further mechanical damage [F94].
 - Wear gloves when handling dry ice, to avoid burning hands [F55].
 - Wear rubber gloves and a mask when handling O-PP fungicide, acetone or ethanol [F33].
 - Benzotriazole (BTA) is highly toxic, even though it stabilises paper [F82].
@@ -46,12 +46,12 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 - Protect colour prints from temperature, humidity, gaseous pollutants, water, light and mechanical damage [F66].
 - Put items in a custom-fitted protective box. It buffers temperature and humidity swings and keeps out dust, light and pollutants. It must fit the item exactly and allow easy removal [F47].
-- Build enclosures from alkaline boxboard 0.040 to 0.060 thick (the source gives no unit) [F45].
+- Build enclosures from alkaline boxboard 0.040 to 0.060 inch thick (thousandths of an inch) [F45].
 - Use soft pencil for notes on paper slips, and never write on wet paper [F37].
 
 ## Storage: heat, damp, insects, mould
 
-- Heat: avoid temperature cycling between 12.8°C (55°F) and 35°C (95°F). Cycling creates damaging stresses in the tape pack [F1].
+- Heat: avoid long-term temperature cycling, such as between 12.8°C (55°F) and 35°C (95°F). Large variations can produce damaging stresses in the tape pack even if they remain almost within a specified range [F1].
 - Damp: the rehabilitation area can be 35 to 45% relative humidity and no higher than 65°F [F14], or 30 to 40% relative humidity and below 65°F [F27]. Both humidity and temperature controls must be adjustable [F27, F49].
 - Dust: keep archival tapes dust-free to reduce dropout accumulation [F2].
 - Mould: in warm, humid conditions, expect mould within 48 hours of water damage [F16]. Trained staff can carry out a random inspection of the rehabilitation area daily [F57].
@@ -79,9 +79,9 @@ From a larger AI model's general knowledge, not from a quoted source.
 2. Do not open wet books or separate wet sheets [F18]. Water-soaked materials begin to be rapidly affected by mold after about 72 hours [F29].
 3. Most swelling damage to a soaked bound volume happens within the first eight hours [F19, F53].
 4. Pack wet material in cartons or milk crates about three-quarters full, not tightly, so it freezes and dries faster [F21, F54]. Do not leave packed material on or near the site more than a few hours [F30].
-5. Wrap sheet materials in packages no thicker than about two inches before freezing [F20]. Set the freezer to at least -20°F. Colder temperatures do no damage [F13]. Frozen materials can be held for years before drying, and some large collections stayed frozen up to six years with little or no permanent damage [F51].
+5. Wrap sheet materials in packages no thicker than about two inches before freezing [F20]. Set the freezer to -20°F or colder. Colder temperatures do no damage [F13]. Frozen materials can be held for years before drying, and some large collections stayed frozen up to six years with little or no permanent damage [F51].
 6. Absorb moisture with thick, white, unsized blotting paper so wet paper dries without cockling [F40].
-7. For paperbacks and bound volumes under six pounds that are slightly damp, hang them on fishing line [F34]. Open a damp book no more than 20 to 30 degrees [F31]. Place interleaving sheets about every 40 to 50 pages, and replace them as they become wet [F32].
+7. For larger paperbacks and bound volumes under six pounds that are slightly damp, hang them on fishing line [F34]. Carefully open a damp book no more than 20 to 30 degrees, keeping it upright [F31]. Place interleaving sheets about every 40 to 50 pages without distorting the volume, and replace them as they become wet [F32].
 8. Weight a mended sheet for one hour or longer, sandwiched between blotters with release paper and glass, using about one pound of weight [F41]. Keep a heat-set tissue mend's surface at 180°F when pressing large areas [F42].
 9. Do not return dried volumes to the stacks until they are thoroughly dry, or mould may develop along inner margins [F60].
 10. Do not force-dry tape packs with heated airflow [F11].
@@ -92,7 +92,7 @@ Test: measure the pH of a water extract from a paper sample.
 
 Tools:
 - Deionised water, measured at 3 mL [F81]
-- Balance able to weigh 42.00 ± 0.75 mg [F81]
+- Paper sample weighed to 42.00 ± 0.75 mg; balance specification not stated in the facts [F81]
 - Scissors, to cut paper finely [F81]
 - Container and a pH reading tool (the facts name no specific instrument) [F81]
 

@@ -21,7 +21,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Cold, waterlogged soil often makes seed rot [F23].
 - On acid soil, NK212 yielded 1.97 t/ha against 9.95 t/ha on normal soil, an 80% reduction [F57].
 - Shelled maize above 14% moisture spoils within a week to a few months in tropical storage [F71].
-- Shelling above 28–30% or below 15–18% moisture may seriously damage kernels, especially if done roughly; damaged kernels spoil two to five times faster [F72, F73].
+- Mechanical shelling above 28–30% or below 15–18% moisture may seriously damage kernels, especially if done roughly; damaged kernels spoil two to five times faster in storage [F72, F73].
 
 ## The fork
 
@@ -31,7 +31,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Soil holds under 5% available water (sandy, low water-retention) | Sow after the third ten-day period of October, except in Tocantins, where maize is not recommended on such soil at any time. | F31, F36 |
 | Accumulated water deficit of 25–50 mm in the sensitive period, or ISNA below 0.4 | Yield is at risk: the deficit can cut yield by up to 50%; ISNA below 0.4 means no economic return. In one Uberlândia trial, the second crop was irrigated by sprinkler from week 15 after planting; the first crop needed no irrigation. | F33, F35, F46 |
 | Husked ears at 30–32% kernel moisture | Hand harvest at or soon after maturity, if desired. Narrow cribs hold husked ears safely up to 30–32% kernel moisture; an ordinary crib is not safe above 30%. | F70, F81 |
-| Shelled grain above 14% moisture | Dry it before storage. Keep it at 14% or below in the tropics. Another handbook says not to bin above 19%, and at 17.5% or below if stored beyond April 15. | F71, F79 |
+| Shelled grain above 14% moisture | Rapid drying is essential in the tropics; large volumes usually need forced-air or heated dryers. Shelled maize above 14% will not store more than a week to a few months without spoilage. Another (US Corn Belt) handbook says not to bin above 19%, and at 17.5% or below if stored beyond April 15. | F71, F79 |
 | Weeds in the rows | Weed, loosen and earth up. One Indonesian study did this twice a week. | F24, F68 |
 | Perennial weeds that spread by underground parts | Keep top growth cut so the roots starve. Do not cultivate root pieces. | F87 |
 
@@ -56,9 +56,9 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Cattle manure compost: 4 t/ha gave the best growth and production tested [F8].
 - Gliricidia green manure: 108 kg per 20 m x 20 m plot (fresh or dry weight not stated). Cut when new shoots reach 1 m, and lay prunings between maize and rambutan plants [F17, F18].
 - Cowpea is grown as an intercrop with maize [F5].
-- For maize, nitrogen is applied in three doses: 25% basal, 50% at first earthing up, 25% at second earthing up; other crops got basal fertilizer [F7].
+- In one trial, maize nitrogen was applied in three doses: 25% basal, 50% at first earthing up, 25% at second earthing up; other crops got basal fertilizer [F7].
 - Bontobili trial: 350 kg urea, 200 kg SP36 and 100 kg KCl per ha. Apply half the urea with all the SP36 and KCl at 7 days after planting, and the rest of the urea at 35 days [F52, F53, F54].
-- Indonesian trial: 8.4 g NPK per clump of two plants, one week after planting, in a band 10 cm from the plants [F19, F20].
+- Indonesian trial: 8.4 g NPK (15-15-15 with 10% S) per clump of two plants, one week after planting, in a band 10 cm from the plants [F19, F20].
 - Recommended average per ha: 200–300 kg urea, 100–200 kg SP-36 and 50–100 kg KCl, depending on variety and soil fertility [F21].
 
 ## Water: when it matters most, and how much

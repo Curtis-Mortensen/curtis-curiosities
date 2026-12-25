@@ -8,9 +8,8 @@
 
 - **Oral rehydration salts (ORS)** are glucose and salts dissolved in drinking water. The new formula per litre is 2.6 g sodium chloride, 13.5 g anhydrous glucose, 1.5 g potassium chloride and 2.9 g trisodium citrate dihydrate [F1, F14].
 - **No ORS packets?** Stir one level teaspoon of salt (3 g) and 18 g of common sugar into 1 litre of safe water. It is effective but not generally recommended [F134].
-- **Alcohol hand rub:** a 1000 ml WHO Formulation II batch uses 751.5 ml of 99.8% isopropyl alcohol [F126].
 - **Antiseptic eye drops:** 0.5% povidone iodine is 5.0 ml of 10% solution made up to 100 ml with sterile saline [F87].
-- **Expired medicines** sometimes keep most of their potency. In bench studies of four drugs (albuterol, aspirin, epinephrine, naloxone) under varying storage, albuterol kept 98% of its active drug 20–30 years past expiry [F48]. Shelf-life extension is only feasible with sufficient pharmaceutical analysis capacity [F26].
+- **Expired medicines** sometimes keep most of their potency. In a review of 17 studies on four drugs (albuterol, aspirin, epinephrine, naloxone), albuterol retained 98% of its active drug 20–30 years past expiry, though this came from only two albuterol studies [F48]. Shelf-life extension is only feasible with sufficient pharmaceutical analysis capacity [F26].
 
 ## Dangers
 
@@ -40,7 +39,6 @@ Keep feeding, and never stop breastfeeding [F143, F144].
 **Rice-based ORS (used in clinical studies, needs the ORS salts):**
 
 1. In experimental clinical studies, cook rice powder at 50–80 g per litre for at least 10 minutes [F15].
-2. Add salts at the same concentrations as WHO ORS [F15].
 3. Keep the mixture hermetically packed in an appropriate aluminium laminate; polyethylene bags only for immediate use. Theoretical shelf life is estimated at about one year, not a tested value [F16, F17].
 4. If glucose is unavailable, sucrose at 40 g per litre may replace it, in exceptional cases decided by health authorities [F7, F41].
 5. For children with diarrhoea at home, give zinc 10–20 mg every day for 10 to 14 days [F22].
@@ -61,7 +59,7 @@ Keep feeding, and never stop breastfeeding [F143, F144].
 2. Top up to the 10-litre mark with sterile distilled or cold boiled water [F902].
 3. Bottle it, then keep the bottles for 72 hours before use [F903].
 2. If heat-resistant, thermally disinfect reusable handrub bottles by boiling in water [F83, F124].
-5. Drops stay stable at ambient temperature, even in the tropics [F117]. Still, prepare them fresh each month if kept at ambient temperature [F88]. Refrigerated at 2–8°C, they can be used for 6 months [F89].
+5. Povidone iodine is described as very stable and storable at ambient temperature, even in the tropics [F117]. If kept at ambient temperature, prepare freshly each month [F88]. Refrigerated at 2–8°C, they can be used for 6 months [F89]. Once opened, use within 1 month [F88, F89].
 
 - In a 2011 survey of 34 health-care facilities and 5 private companies in 29 countries, local production of one WHO formulation was feasible at every site. 21 sites (54%) replaced a previously used rub [F128, F129]. Barriers include skilled staff, training, and ingredient and dispenser supply [F132].
 
@@ -74,9 +72,8 @@ No method, concentration or safety steps for this are available.
 1. For povidone iodine 0.5% eye drops, use 0.9% sodium chloride solution from an intravenous solution pack [F86].
 2. Turn the water still on at least 2 hours before use [F112]. Distilled water should start to flow after about 10 minutes and must not be so hot that it carries steam [F114].
 3. Use freshly distilled water the same day. Water kept until the next day is for washing and rinsing only [F113].
-4. Before autoclaving, vent air from the open exhaust valve for about 5 minutes [F110]. Then autoclave at 121–124°C and 200 kPa (about 15 psi) for 15 minutes [F84, F109]. Start timing only once pressure is reached and steady, and cool slowly before opening [F85, F111].
 5. Without an autoclave, steam sealed bottles in a 100°C water bath for 30 minutes, adjusting for altitude [F108]. Do not autoclave dexamethasone 0.1% drops. Steam them at 100°C for 30 minutes instead [F122].
-6. For hypoglycaemia in severely malnourished children when only 50% glucose is available, dilute one part glucose with four parts sterile water [F104].
+6. For hypoglycaemia in severely malnourished children who are conscious or can be roused and able to drink, if only 50% glucose is available, dilute one part 50% glucose with four parts sterile water to replace the 10% glucose dose [F104]. Children who are losing consciousness, cannot be roused or have convulsions get 5 ml/kg of sterile 10% glucose IV instead [F104].
 
 ## Which stored drugs last past expiry and which turn dangerous
 

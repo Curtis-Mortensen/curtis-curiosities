@@ -29,16 +29,15 @@ From a larger AI model's general knowledge, not from a quoted source.
 | If you see or measure this | Do this | Facts |
 |---|---|---|
 | Light, dry soil | Place seed at least 2 inches deep | [F78] |
-| Winter grain on other soils | Drill at 1.5 inches; this is better than 2 inches | [F79] |
+| Winter grain on other soils | With an ordinary drill on uniform soil, drill at 1.5 inches; this is better than 2 inches | [F79] |
 | Dry, cold spring (2004 spring-wheat trial) | Irrigate 29 mm on 18–19 May and again on 29 June–1 July, as done in that season | [F8] |
 | Drier region / moister site | Late organic liquid-manure top-dressing at end of stem elongation / at ear emergence; must not be done too early | [F19] |
-| Strong weed pressure after a spring crop | Till emerged weeds in twice in autumn instead of sowing a cover crop | [F11] |
+| Strong weed pressure after a spring crop | In one 2004 trial after spring wheat, no cover crop was sown; emerged weeds were tilled in twice in autumn. The source reports no results for this choice. | [F11] |
 | Very high spring soil N | Mildew susceptibility rises (mainly on durum, one organic trial); check straw for white fungal spots | [F24, F87] |
 
 ## When to sow or plant, and how much seed
 - Prepare soil in autumn and winter, then sow early in the season [F83].
 - Hand-sow winter wheat at 450, 550 or 650 live seeds/m² [F31].
-- Alternatively, sow 200 kg seed/ha in rows 16.6 or 33 cm apart [F16].
 - A Hatay, Turkey trial sowed on 19 November 2018 [F33].
 - Avoid late or broadcast sowing, which wastes seed [F34].
 - Save seed from heads that ripen early, keep them apart, and plant them alone [F88].
@@ -54,7 +53,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Feeding the soil with manure, compost, ash and legumes
 - Faba bean meal contained 3.88% N in fresh matter; composted cattle manure contained 0.93% (2004) [F3].
 - Grind faba beans about 14 days before fertilising, and moisten them before applying [F2].
-- At 100 kg N/ha, faba bean meal gave 4 dt/ha more yield than farmyard manure, but lower crude protein and gluten [F12].
+- In 2004 spring wheat at 100 kg N/ha, faba bean meal gave 4 dt/ha more wheat yield than farmyard manure, but lower crude protein and gluten; potato yields were the same, and the authors say faba bean meal cannot be generally recommended [F12].
 - Do not top-dress too early. An early application mainly raises yield and barely raises protein [F20].
 - Grow winter wheat after two years of legume-grass forage, or at least one. The year after ploughing under the legume gives the most mineralised N [F21].
 - In the Hatay-Reyhanlı trial (2017–2018), base fertiliser was DAP (18-46) at 20 kg/da [F40].
@@ -88,7 +87,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Atkı-2 gave the highest grain yield in both organic and conventional rain-fed durum trials at Diyarbakır [F64].
 
 ## Harvesting, drying and storing
-- Cut by hand and thresh [F44]. Use cut samples from 3 m² areas [F60].
+- Cut by hand from 3 m² areas [F44, F60]. The trial threshed with a plot combine or spike threshing machine; no hand threshing method is given [F44, F60].
 - Weigh grain and straw from a 20 m² net plot to measure yield [F14].
 - Durum: harvest at about 20% grain moisture, then dry gently as seed [F28].
 
@@ -107,7 +106,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Weed counts per 1 m² quadrat, if taken:
 
 ## Still unknown
-- Rates for compost, ash and legumes as sources of N in hand plots are not given. The only N rate is 100 kg N/ha for rotted manure and faba bean meal in a German field trial, not a hand-plot rate [F1, F40].
+- Rates for compost, ash and legumes as sources of N in hand plots are not given. The page gives 100 kg N/ha for rotted manure, faba bean meal and mineral fertiliser, and 170 kg N/ha for manure, all in a German field trial, not hand-plot rates [F1, F40].
 - How to convert seed in kg/ha to live seeds/m². No weight per seed is given [F16, F31].
 - Weed, pest and disease thresholds, or the losses they cause, for hand-grown wheat. The Hatay trial used chemical weeding with no hand method described [F42, F43].
 

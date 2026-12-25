@@ -22,7 +22,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Mid-December sowing in some southern areas carries whitefly (*Bemisia tabaci* biotype B) risk [F2].
 - Thrips damage to flowers is highest when a dry period coincides with flowering [F36].
 - High temperatures in March can cause flower drop [F39].
-- Bean virus (BCMV) limited a fertilised, irrigated Zambian crop to never more than 400 kg/ha [F42].
+- Bean virus (BCMV) was blamed for a fertilised, irrigated Zambian grower never achieving about 400 kg/ha, per one grower's account [F42].
 - Water shortage cut recent Zimbabwe ARDA estate yields to 1.2–1.5 t/ha [F41].
 
 ## The fork
@@ -35,7 +35,6 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Yield target up to 2 t/ha of grain | Apply 20 kg/ha S; for high-yield targets, 30 kg/ha S | [F10] |
 | Manure or compost applied with the recommended fertiliser | Credit 50% of N and P and 80% of K when reducing the fertiliser dose | [F5] |
 | Weeds only in patches | Spot-treat them with herbicide using a knapsack sprayer, or hoe; do not treat the whole field | [F15] |
-| Soil moisture low at planting | Do not rely on an organochlorine seed dressing against bean fly | [F38] |
 
 ## When to sow or plant, and how much seed
 1. Choose the sowing window for your site: January to early February for rain-fed Zambian seed beans [F31]; mid-June at low-altitude Zimbabwe ARDA estates [F32]; February to April for irrigated low-veld smallholders [F33].
@@ -46,19 +45,17 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Spacing and depth
 - Climbing bean (MAC 44 trial in Rwanda): 50 cm between rows, 20 cm between plants [F16].
-- Bush bean grown alone: rows about 30 cm apart, plants about 9 cm apart in the row, for the highest yield. An option is 45 cm rows with 60 cm between plants [F45].
+- Bush bean grown alone: in CIAT studies in Colombia, rows about 30 cm apart with plants about 9 cm apart in the row gave the highest yields. An option is 45 cm rows with 60 cm between plants [F45].
 - Depth in no-till direct seeding: 4 cm in moist clay, 6 cm in sandy soil. Avoid sowing too deep [F4].
 
 ## Feeding the soil with manure, compost, ash and legumes
-- Lime to base saturation (V) of 70% and magnesium to at least 4 mmolc/dm³. Very acid soils may need more than one application [F6].
 - Monitoring target after liming: soil pH in CaCl₂ near 5.5 and V above 50% [F7].
 - In the Bugesera trial, fields were hand-tilled with hoes and the seedbed raked before sowing [F19].
-- At planting, apply 50 kg/ha of diammonium phosphate and 5 t/ha of organic manure (MAC 44 trial) [F18].
-- Apply no more than 50 kg/ha of K₂O in the sowing furrow. Put any excess on as topdressing with N, no later than 25 days after emergence [F8, F9].
+- Apply no more than 50 kg/ha of K₂O in the sowing furrow, especially important in rainfed (sequeiro) crops. Put any excess on as topdressing with N, no later than 25 days after emergence [F8, F9].
 - At NT1 and NT2, apply topdressed N once, 25–30 days after emergence, in a band beside the plants, on moist soil [F12].
 - Zinc: 3 kg/ha when Zn-DTPA is below 0.7 mg/dm³. Boron: 1 kg/ha when hot-water B is below 0.2 mg/dm³ [F11].
 - Molybdenum, where deficiency is a concern: a foliar spray of 60 g/ha of Mo is reported as more efficient (comparator not stated). Best timing coincides with topdressed N [F13].
-- Rhizobium inoculum (a Zambian factory product): one unit treats 42 kg of bean seed. Most farmers there did not know the inoculum dose [F40].
+- Inoculum (a Zambian factory product): one unit treats 42 kg of bean seed. Most farmers there did not know the inoculum dose [F40].
 - Green manure: plough in cowpea around flowering time. No harvest is taken, and the effect is short-lived under tropical conditions [F49].
 
 ## Water: when it matters most, and how much
@@ -74,7 +71,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Weeds, pests and disease: signs, losses, and control by hand
 - Weed and hoe when needed. The source gives no fixed interval [F27].
 - Maize, unweeded: lost 41–86% of yield in U.S. trials [F51]. In one Kenya trial, unweeded maize gave 370 kg/ha against about 3000 kg/ha weeded [F53].
-- Insects: losses to each pest in Tanzanian bean crops ran 30–50% in the survey [F37].
+- Pod borer and Heliothis group: losses to each pest ran 30–50% in the Tanzanian survey [F37].
 - Bean fly: one informant said a seed dressing is not effective if soil moisture is low at planting [F38].
 - Thrips: flower damage is highest in a dry spell at flowering [F36].
 - Virus (BCMV): yields stayed low even with irrigation and fertiliser [F42].

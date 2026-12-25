@@ -37,21 +37,21 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Load more than one bicycle carries | Tow a bicycle trailer with a rubber-ball hitch in a steel socket | F63, F65 |
 | Heavy load or rough track | Fit strengthened wheels that take standard bicycle tyres | F68, F70 |
 | Team of oxen ploughing sandy soil at about 15 cm | Keep the team's live weight at least about 890 kg, assuming oxen sustain 11 kgf per 100 kg live weight over a working day | F3 |
-| Long river leg on the route | Use a ferry; in hot hours (10:00 to 16:00) spray cattle with river water | F17, F19 |
+| Long river leg on the route | Use a ferry (as in one Amazon study); in the hottest hours (10:00 to 16:00) spray cattle with river water, as done on that ferry at 23.8–29.1 °C lairage air | F17, F19 |
 | Animals on a road haul | At refuelling or driver meal stops, inspect the load for about 5 minutes for downed, injured or dead animals; cattle had no water on the road leg | F21, F22 |
 
 ## Load, speed and range of each way
 - Foot: the lab load was a rucksack at 30% of body weight, walked on slopes from 0% to 15% [F26]. The lab treadmill speed was 3 mph, which is not a field figure [F25]. A load walk was to run until exhaustion or 40 minutes, the maximum duration [F28].
 - Bicycle: a bicycle with its rider weighs about 100 kg, and a cargo trailer combination can weigh more than 250 kg [F12].
-- Trailer: design cargo is at least 100 lb [F32]. A 155-lb payload was towed up a hill, though the source says this is not a simple task [F41].
+- Trailer: one SCRAP Humboldt bike trailer had a design goal of at least 100 lb of cargo [F32]. A 155-lb payload was towed up a hill, though the source says this is not a simple task [F41].
 - Oxen: walked at an average 0.92 m/s while ploughing sandy soil [F2].
 - Ferry: 390 nautical miles in 42 to 56 hours [F17].
-- Truck: a double-deck trailer measures 21.2 × 2.4 × 4.8 m with 101.5 m² of usable floor across both decks [F18].
+- Truck: a specific double-deck articulated truck used in one commercial road system measures 21.2 × 2.4 × 4.8 m with 101.5 m² of usable floor across both decks [F18].
 
 ## Food, fuel or upkeep each needs
-- Oxen on millet stover ate 4.6 to 4.8 kg dry matter per day, whether they worked 0, 2 or 4 hours [F5].
-- Oxen on millet stover drank about 30 litres of water per day [F6].
-- Oxen worked 4 hours a day, 3 days a week, lost 2.19 kg per week. Oxen not worked gained 3.72 kg per week [F4].
+- Oxen of about 300 kg live weight on millet stover ate 4.6 to 4.8 kg dry matter per day, whether they worked 0, 2 or 4 hours per day (3 days a week) [F5].
+- Oxen of about 300 kg live weight on millet stover drank about 30 litres of water per day [F6].
+- In a 9-week trial of oxen fed millet stover, oxen worked 4 hours a day, 3 days a week, lost 2.19 kg per week. Oxen not worked gained 3.72 kg per week [F4].
 - Plan total energy expenditure at about 0.70 times maintenance energy requirements, the optimum suggested by Lawrence (1985) for oxen working most of the week [F8].
 - Cattle pulling carts 5 hours a day had extra work energy costs of 0.74 to 0.78 times maintenance [F9].
 - Trailer upkeep should stay under one hour of maintenance per 15 days of use [F34].
@@ -79,7 +79,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Panniers: make them as light as possible, from sacks, baskets, wood or steel frames [F71, F72]. Fill the base and sides with wire mesh, slats or canvas [F74]. Fold-up panniers should not have filled ends [F75].
 - Wood bush bearing: at least 50 mm long for a 25 mm axle [F47]. A tested design, made at Zaria for a 1/2-inch pipe journal, was 2.5 in long, 1.550 in outside diameter and 0.855 in bore [F49].
 - Timber: use dry wood, and choose the hardest timber from the main trunk just below the first branch [F57, F60].
-- Oil-soaking: fill a 20-litre drum three-quarters full with used engine oil, bring to the boil over an open fire, and take great care handling the hot oil [F53]. Leave the drum and contents to cool slowly overnight [F53]. In the groundnut-oil dehydration method, heating ran until only single streams of pin-size bubbles rose, which took 30 minutes to 2 hours depending on wood moisture [F54, F55].
+- Oil-soaking: fill a 20-litre drum three-quarters full with used engine oil, bring to the boil over an open fire, and take great care handling the hot oil [F53]. Leave the drum and contents to cool slowly overnight [F53]. In the groundnut-oil dehydration method, heating may take 30 minutes to 2 hours, depending on wood moisture, until only single streams of pin-size bubbles rise [F54, F55]. Do not let the oil get too hot after the bubbles stop, or the wood will char and the bearings will be ruined [F54].
 - Bore the shaft hole square, with the blocks clamped together [F62].
 - Bush bearings take four equally spaced lubrication holes at the midpoint [F58]. Animal fat, soap or tallow is preferred to grease [F59].
 - Split-block bearings for ox-carts were field tested at loads up to 2 tons [F50]. Leave about 1 mm of radial clearance [F51]. If carefully run in at low speed (ox work), clearance grows to 1.5 to 2.0 mm and the bearing surface becomes highly polished [F52].

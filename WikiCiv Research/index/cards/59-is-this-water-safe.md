@@ -16,11 +16,11 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Short answer
 - Treat all water from any source in the field as contaminated before use, and do not trust water just because it looks, smells, or tastes good [F13, F15].
 - For highly turbid water containing settleable solids, let it settle in a basin before filtering. Where a two-bucket filter is used, chlorinate before filtration [F6, F4].
-- Disinfect with a 2 mg/l chlorine residual after 30 minutes total contact for ROWPU-treated water [F19], or 5 mg/l after 30 minutes for emergency water not treated by a ROWPU [F20]. Or boil to a full rolling boil for at least 1 full minute [F49].
+- Disinfect with a 2 mg/l chlorine residual after 30 minutes total contact for ROWPU-treated water [F19], or 5 mg/l after 30 minutes for emergency water not treated by a ROWPU [F20]; then wait an additional 20 minutes before the water is consumed [F19, F20]. Or boil to a full rolling boil for at least 1 full minute [F49].
 - Check the chlorine residual with the DPD kit. Without a bacteriological test, judge potability by the residual [F22, F59].
 
 ## Dangers
-- Water from oceans, salty seas, or salty lakes cannot be drunk until it is distilled or demineralized [F14].
+- Water from oceans or salty seas cannot be drunk until it is distilled or demineralized [F14].
 - Bacteria are too small to be readily removed by plain settling [F11]. Viruses are about 20 to 100 nanometers and are the hardest waterborne microbes to remove by filtration [F12].
 - Free chlorine does not reliably inactivate Cryptosporidium parvum oocysts or Mycobacteria species [F10].
 - A sudden drop in free chlorine may indicate contamination and reduced protection [F28].
@@ -31,10 +31,10 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Salty water from seas, oceans, or salty lakes | Do not drink until distilled or demineralized | [F14] |
+| Salty water from seas or oceans | Do not drink until distilled or demineralized | [F14] |
 | Cloudy water with settleable solids | Settle in a basin before the filter; chlorinate before a two-bucket filter | [F6, F4] |
-| Water treated by a ROWPU | Dose to a 2 mg/l chlorine residual with 30 minutes total contact | [F19, F21] |
-| Emergency water not treated by a ROWPU, chlorine available | Dose to a 5 mg/l chlorine residual with 30 minutes total contact | [F20, F21] |
+| Water treated by a ROWPU | Dose to a 2 mg/l chlorine residual with 30 minutes total contact, then wait an additional 20 minutes before drinking | [F19, F21] |
+| Emergency water not treated by a ROWPU, chlorine available | Dose to a 5 mg/l chlorine residual with 30 minutes total contact, then wait an additional 20 minutes before drinking | [F20, F21] |
 | DPD test: 1 mg/l window lighter than the reference | Repeat chlorination, wait 10 minutes, and retest | [F23] |
 | No bacteriological test available | Treat all water thoroughly and disinfect before use; judge by chlorine residual | [F16, F59] |
 | Cryptosporidium or Mycobacteria are a concern | Chlorine is not reliable; boil to a full rolling boil for at least 1 full minute, and drink soon after it cools, preferably the same day | [F10, F49, F1] |
@@ -59,8 +59,8 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Commercial two-bucket filter: two 5-gallon lidded plastic buckets holding a particulate filter and a carbon filter; water should be chlorinated before filtration [F5].
 - Roughing filters have been reported to remove 90 to 99% of indicator bacteria. Virus removal is expected to be lower [F7].
 - Slow sand filter: about 12 to 18 inches of graded gravel, largest at the bottom, under about three feet of sand [F60]. When cleaning, never let sand depth fall below 24 to 30 inches [F61].
-- Biosand flow test: a 1 L bottle should take 2 minutes 30 seconds or longer to fill; over 3 minutes 20 seconds means the sand was not washed enough [F41]. If flow exceeds 450 mL/minute, replace the sand [F39]. If flow is too slow and not faster after 4 Swirl and Dumps, wash the sand more [F40].
-- Biosand installation: keep 4 to 6 cm of water above the sand [F42]. When flushing, it may take 40 to 80 litres before the water runs clear [F43].
+- Biosand flow test: a 1 L bottle should take 2 minutes 30 seconds or longer to fill; over 3 minutes 20 seconds means the sand was not washed enough [F41]. If flow exceeds 450 mL/minute, replace the sand [F39]; flow above 400 mL/minute may mean the filter does not remove as many pathogens [F39]. If flow is too slow and not faster after 4 Swirl and Dumps, wash the sand more [F40].
+- Biosand installation: keep 4 to 6 cm of water above the sand [F42]. When flushing, it may take up to 40 to 80 litres (10 to 20 gallons) before the water runs clear [F43]. If the water still does not clear after more than 10 buckets (124 litres or 30 gallons), see the page's 'What if the water never gets clear?' section [F42].
 - Biosand daily use: after flow stops, wait at least 1 hour before pouring more water in [F37]. Never go more than 2 days without pouring water in [F38]. Try to use all the filtered water within 1 day [F46].
 - Biosand filters do not remove all pathogens, so disinfect the filtered water [F50].
 - Three-pot system: keep stored water and always draw from pot 3, which has been stored for at least two days [F32].
@@ -68,7 +68,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Chlorine: dose, waiting time and checking what is left
 - Free chlorine at a few mg/l with about 30 minutes contact generally inactivates more than 99.99% of enteric bacteria and viruses, but not Cryptosporidium parvum oocysts or Mycobacteria species [F8].
 - Free chlorine remains for days if there is no appreciable chlorine-demanding material. The residual is lower when demand is high [F9].
-- Contact time must be at least 30 minutes [F21]. After the residual is confirmed, wait 20 more minutes before drinking [F24].
+- Contact time must be at least 30 minutes [F21]. If the residual is confirmed after a 10-minute contact, wait 20 more minutes before drinking [F24].
 - Calcium hypochlorite ampules: each 0.5 gram gives about 2 mg/l in a 36-gallon Lyster bag after initial chlorine demand is met [F26]. For 5 mg/l, add ampules, wait 10 minutes, then wait an additional 20 minutes before use [F25].
 - At the point of consumption, water must show a trace residual. A 400-gallon trailer should have about 1 ppm free available chlorine [F27]. A small communal supply should keep the residual between 0.3 and 0.5 mg/l [F33].
 - Chlorine demand test: add a 5 ppm test dose (1 ml reagent to 1,000 ml water) to a 1-liter raw water sample [F64]. Wait 30 minutes before the color test [F65]. If no residual remains, the test is invalid; repeat, raising the reagent 5 ppm each time [F66].
@@ -85,14 +85,14 @@ From a larger AI model's general knowledge, not from a quoted source.
 2. Wait 10 minutes, then fill the comparator with the water [F22].
 3. Add one DPD tablet and wait 2 minutes [F22].
 4. Cover the opening and invert the comparator 3 times before reading [F22].
-5. Read the color against the 1 mg/l window (if a 1 mg/l residual is desired) or the window for the required higher level. If the water is lighter than that window, repeat chlorination, wait 10 minutes, and retest [F23].
+5. Read the color against the 1 mg/l window (if a 1 mg/l residual is desired) or the window for the required higher level. If the water is lighter than that window, repeat chlorination, wait 10 minutes, and retest [F23]. Follow the kit's own steps for higher levels.
 6. Total contact must be at least 30 minutes [F21]. If the DPD test shows the residual after a 10-minute contact, wait an additional 20 minutes before drinking; if the color is lighter than the 1-mg/l window, repeat chlorination, wait 10 minutes, and retest [F24].
 
 **Test 2: H2S paper strip (optional, for bacterial signal).**
 1. Incubate the sample; typical incubation is 1 to 2 days [F74].
 2. Check within a few minutes to one hour of incubation [F68].
 3. If black darkening appears within minutes, it is likely that the sample already contained sulfides [F69]; such a result is not readily interpretable as either positive or negative for fecal contamination.
-4. In one study (Manja et al., 2001) of 686 water samples in India, the H2S test agreed with the coliform MPN test in 90% of samples, with 4.9% false negatives and 4.7% false positives [F71].
+4. In one study (Manja et al., 2001) of 686 water samples in India, the H2S test agreed with the coliform MPN test in 90% of samples, with 4.9% false negatives and 4.7% false positives [F71]. However, 21 of 23 'false positive' samples had coliforms in the H2S bottles, so the label may not be accurate [F71].
 
 ## Write down
 - Date and place:

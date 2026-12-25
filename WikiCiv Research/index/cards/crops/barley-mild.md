@@ -31,7 +31,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 | If you see or measure this | Do this | Facts |
 |---|---|---|
 | Heavy, cold soil at sowing time | Sow a little later than on lighter soils, but only once the soil has some warmth | [F55] |
-| Ground is dry at sowing | Do not broadcast. Use a drill, the best seeding method | [F59, F56] |
+| Ground is dry at sowing | Do not broadcast. Use a drill on a well-prepared seed bed, the best seeding method | [F59, F56] |
 | Stubble after summer barley, with leftover grain | Plough 10 to 15 cm deep rather than only cultivating | [F30, F34] |
 | You leave the soil undisturbed (no-till) | In a 2016–2020 Poltava trial on spring barley, no-till gave 8.8 mm more soil moisture at sowing and 6.5 mm more at harvest, but 0.36 t/ha (8.7%) less grain than classical tillage | [F37, F38, F45] |
 | Perennial weeds such as alfalfa or Rumex | In one Spanish trial (2015–2016), delaying sowing with its associated tillage controlled them | [F50] |

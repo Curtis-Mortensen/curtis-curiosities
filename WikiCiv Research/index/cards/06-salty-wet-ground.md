@@ -8,7 +8,6 @@
 
 - Rice is the crop described as adapted to waterlogged ground, but complete submergence can kill it. Most varieties survive submergence for only 3-4 days, and some rainfed lowland varieties up to 14 days, depending on water depth, temperature and turbidity [F1, F2].
 - Cultivated rice shows little yield reduction under waterlogging, while maize is described as highly sensitive [F75].
-- Barley is considered the most salt-tolerant cereal [F4]. From late seedling stage to maturity it keeps 100% yield up to 8.0 dS/m root-zone ECe, but it is less tolerant during germination and seeding [F14]. Cotton keeps 100% yield up to 7.7 dS/m [F15], and sugarbeet up to 7.0 dS/m [F16].
 - Rice yield reduction starts at 3 dS/m ECe [F3].
 - Very few species are adapted to long-term waterlogged soil [F73], and waterlogging makes salinity effects worse [F78].
 
@@ -21,19 +20,18 @@
 - Maize: about 15% of South-East Asian maize areas face waterlogging, which may cost 25-30% of yield annually [F60].
 - Surface soil salinity above 4 dS/m in the seeding area may inhibit or delay germination [F21].
 - Sugar cane is sensitive, with a yield-loss threshold of 1.8 dS/m at 25°C [F28].
-- Salinity problems are very frequently associated with a water table within 1-2 m of the ground surface [F19].
+- Salinity problems are very frequently associated with an uncontrolled water table within 1-2 m of the ground surface [F19].
 - Waterlogging rapidly cuts oxygen to roots, forcing a switch to less efficient fermentation that gives only short-term energy [F80].
 
 ## What to do
 
-1. Check whether the water table is within 1-2 m of the ground surface. If it is, expect a salinity risk [F19].
+1. Check whether the water table is within 1-2 m of the ground surface and uncontrolled. If so, salinity problems are very frequently associated with it [F19].
 2. Leach salts only if drainage below the root zone is adequate. Otherwise the water table may rise and become a salt source [F20].
 3. Before sowing, check surface salinity in the seeding area. Keep it at or below 4 dS/m [F21].
 4. Match crops to root-zone ECe. Tolerant crops fall in 6.0-10.0 dS/m, moderately tolerant in 3.0-6.0 dS/m, and sensitive crops are below 1.3 dS/m. This is a broad planning guide only [F18].
 5. Lowland rice is usually grown in fields with standing water of 5–25 cm [F56]. Seasonal flash floods of about 50 cm or more can submerge the whole field [F56].
-6. For rice in flood-prone fields, Sub1-type varieties gave a clear yield advantage when flooded for 1-2 weeks [F57]. Traditional flood-adapted landraces survive 10 days or more [F54], but usually yield no more than 2 t/ha, against 6-8 t/ha for semidwarf varieties [F67].
 7. If irrigation water is too saline for conventional crops, consider halophytes [F49]. They grow better at low to moderate salinity, while conventional salt-tolerant crops decline after a threshold [F48].
-8. In the Kafr el Sheikh and Beheira pilots, drainage water of 2–2.5 dS/m was safely used with appropriate management such as crop selection, soil amendments, deep ploughing, leaching, mulching and organic manure [F43]. In the separate Fayoum pilot (1985–1987), drainage water at 2.8 dS/m was used: salt-tolerant crops such as wheat, cotton and sugarbeet can be irrigated directly with it, while sensitive crops should use fresh Nile water [F44].
+8. In the Kafr el Sheikh and Beheira pilots, drainage water of 2–2.5 dS/m was safely used with appropriate management such as crop selection, soil amendments, deep ploughing, leaching, mulching and organic manure [F43]. In the separate Fayoum pilot (1985–1987), drainage water at 2.8 dS/m (SAR 22) was used: salt-tolerant crops such as wheat, cotton and sugarbeet can be irrigated directly with it, while sensitive crops should use fresh Nile water [F44].
 9. On saline, waterlogged land, the Pakistan lists include Eucalyptus camaldulensis (Saphaida), tolerant of salinity, waterlogging and drought [F31], and Arjan (Terminalia arjuna), tolerant of salinity and waterlogging [F32]. Saltbush Suaeda fruticosa (Lana) is tolerant of salinity and sodicity [F33], as is Kallar grass (Leptochloa fusca) [F34].
 10. Avoid sugar cane on saline ground [F28].
 11. Plant fodder trees and shrubs to lower shallow saline groundwater tables [F50].
@@ -64,9 +62,9 @@
 | Crop | Loss | Facts |
 |---|---|---|
 | Rice (cultivated) | Little yield reduction under waterlogging | F75 |
-| Wheat | 39-40% | F58 |
-| Barley | 20-25%, may exceed 50% | F59 |
-| Maize | 25-30% annually, where about 15% of South-East Asian areas are waterlogged | F60 |
+| Wheat | 39-40% yield loss under waterlogging | F58 |
+| Barley | 20-25% yield loss depending on plant damage; may exceed 50% due to waterlogging | F59 |
+| Maize | In tropical/subtropical South-East Asia, about 15% of maize areas face waterlogging, which may cause about 25-30% annual yield loss | F60 |
 | Soybean | 18% after 2 days of flooding at late vegetative stage; may exceed 26% at early reproductive stage | F61 |
 | All crops, average | About one-third | F79 |
 

@@ -34,11 +34,11 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Child burn over 10% of body surface; burn on face, hands, feet, perineum or a joint, or circumferential burn in a child; adult over 15%; any size in a very young or elderly patient | Admit children with these burns (F3). Burns over 15% in an adult, or any burn in a very young or elderly patient, are serious; for severe burns, transport to hospital as soon as possible (F36, F38). | F3, F36, F38 |
-| Child burn over 10% of total body surface | Start burn fluid: Ringer's lactate or normal saline with 5% glucose. Add 4 ml/kg per 1% burnt to maintenance in the first 24 h. Give half in the first 8 h and the rest over the next 16 h. Maintenance is Ringer's lactate with 5% glucose or half-normal saline with 5% glucose. Worked example: a 20 kg child with 25% burn needs 3440 ml in 24 h, 1720 ml in the first 8 h. | F5, F6, F7, F8, F9 |
+| Child burn over 10% of total body surface | Start burn fluid: Ringer's lactate or normal saline with 5% glucose. Add 4 ml/kg per 1% burnt to maintenance in the first 24 h. Give half in the first 8 h and the rest over the next 16 h. Maintenance is Ringer's lactate with 5% glucose or half-normal saline with 5% glucose. Worked example: a 20 kg child with 25% burn needs 3440 ml in 24 h, 1720 ml in the first 8 h. Children under 20% may not need a drip: judge by thirst, urine and pulse. | F5, F6, F7, F8, F9 |
+| Child burn over 10% of body surface; burn on face, hands, feet, perineum or a joint, or circumferential burn in a child; adult over 15%; any size in a very young or elderly patient | Admit children with burns over 10% of body surface, burns on the face, hands, feet, perineum or joints, or circumferential burns (F3). Burns over 15% in an adult, or any burn in a very young or elderly patient, are serious; for severe burns, transport to hospital as soon as possible (F36, F38). | F3, F36, F38 |
 | Child burn of 20% TBSA or more | Fluid resuscitation may be initiated using the modified Brooke formula: 2 mL/kg × %TBSA × weight (kg), over 24 h, with the percentage given in the first 8 h. Facts also give 4 ml/kg per 1% (for burns over 10%); no fact says which applies when both do. | F27, F7 |
-| Adult burn, starting fluid | Estimate the starting LR rate by the Rule of Tens, then adjust hourly. Example: 40% TBSA gives 400 mL/h. Above 80 kg, add 100 mL/h for each 10 kg over 80 kg. The formula is only an initial estimate; inhalation injury, predominantly full-thickness burns, or delayed resuscitation need higher fluid. | F19, F20, F21 |
-| Urine output below target for 1–2 consecutive hours | Adjust the LR rate by about 25%, increasing or decreasing it based on response. | F22, F23, F24 |
+| Adult burn, starting fluid | Count only second- and third-degree burns in %TBSA; overestimation is common and may lead to overresuscitation. Estimate the starting LR rate by the Rule of Tens, then adjust hourly. Example: 40% TBSA gives 400 mL/h. Above 80 kg, add 100 mL/h for each 10 kg over 80 kg. The formula is only an initial estimate; inhalation injury, predominantly full-thickness burns, or delayed resuscitation need higher fluid. | F19, F20, F21 |
+| Urine output below target for 1–2 consecutive hours | Increase the LR rate by about 25%. If urine output is above target, decrease the LR rate by about 25%. | F22, F23, F24 |
 | Weak, rapid pulse above 100/min. Note: F25 calls an adult burn heart rate of 100–130 normal in the first 24 h; F48 gives over 100/min as a shock sign with no age group. | If conscious and able to drink, give sips of water or other drinks. If dehydrated, give plenty of liquid, including Rehydration Drink (p. 152). If the person does not respond quickly, give IV fluids if you know how. | F48, F25, F50, F51, F52 |
 | Pus, foul odour or cellulitis in a burn | Amoxicillin 15 mg/kg by mouth three times a day, plus cloxacillin 25 mg/kg by mouth four times a day. If septicaemia is suspected: gentamicin 7.5 mg/kg IM or IV once a day, plus cloxacillin 25–50 mg/kg IM or IV four times a day. | F13, F14 |
 
@@ -59,7 +59,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - For mixed depth, base fluid on the total of second- and third-degree burns. Base local treatment on the thickness at each site [F40].
 
 ## Fluids by mouth or vein, and how to tell they are enough
-- Use the fluid plans for children (over 10% TBSA: 4 mL/kg per 1% burned added to maintenance, half in first 8 h) and adults (Rule of Tens: 10 mL/h per %TBSA as initial estimate) [F5, F7, F8, F20].
+- Use the fluid plans for children (over 10% TBSA: 4 mL/kg per 1% burned added to maintenance, half in first 8 h) and adults (Rule of Tens: 10 mL/h per %TBSA as initial estimate) [F5, F7, F8, F20]. Children with burns under 20% may not need a drip: judge by their condition.
 - Check hourly urine output. The target is 30–50 mL/h in adults and 1 mL/kg/h in children [F24]. Adjust by about 25% if below target for 1–2 consecutive hours [F23, F22].
 - Do not overresuscitate; it may lead to edema-related complications such as compartment syndrome or pulmonary edema [F26].
 - In adult burn patients, a heart rate of 100–130 is normal in the first 24 h of resuscitation [F25]. For shock in general, a weak, rapid pulse above 100/min is a sign [F48].
@@ -70,7 +70,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - After initial debridement, gently cleanse with 0.25% chlorhexidine (2.5 g/litre) or 0.1% cetrimide (1 g/litre), or another mild water-based antiseptic. Do not use alcohol-based solutions [F45].
 - Give tetanus prophylaxis in all burn cases [F11].
 - For burn pain in children, give paracetamol 10–15 mg/kg by mouth every 6 hours [F15].
-- For severe burn pain in children, give IV morphine sulfate 0.05–0.1 mg/kg every 4 hours. IM injections are painful, so prefer IV or oral routes [F16, F15].
+- For severe burn pain in children, give IV morphine sulfate 0.05–0.1 mg/kg every 4 hours. IM injections are painful, so give narcotic analgesics IV rather than IM [F16, F15].
 - Cellulitis is a better sign of burn wound infection than fever [F46].
 
 ## Stopping stiff joints and scars
@@ -82,7 +82,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 **Test 1: burn size (settles whether this is serious and whether fluids are needed)**
 Tools: the patient's own palm, a way to see the burned areas.
-1. Use the patient's palm as about 1% of body surface. For a child, the palm alone. For an adult, the palm and fingers together [F4, F39].
+1. For children, the palm is an alternative to the age-based body surface chart: a child's palm is about 1%. For adults, the outstretched palm and fingers together are about 1% [F4, F39].
 2. Count only second- and third-degree areas. Ignore first-degree areas [F18].
 3. Add the palm-units to get the percent of total body surface [F18].
 4. Read: a child over 10%, or an adult over 15%, or any burn size in a very young or elderly patient means serious; go to hospital now [F38, F36]. A child over 10% needs burn fluid [F5].
@@ -91,8 +91,8 @@ Tools: the patient's own palm, a way to see the burned areas.
 Tools: a scale to weigh the patient, a marked container, a clock.
 1. Weigh the patient in kg [F24].
 2. Measure the hourly urine output in mL [F24].
-3. Compare with the target: 30–50 mL/h for adults, 1 mL/kg/h for children [F24].
-4. If urine output is below target for 1–2 consecutive hours, increase the LR infusion rate by about 25%, based on response [F23, F22].
+- Compare with the target during the first 24 hours of resuscitation: 30–50 mL/h for adults, 1 mL/kg/h for children [F24].
+- If urine output is below target for 1–2 consecutive hours, increase the LR infusion rate by about 25%, based on response; if above target, decrease it by about 25%, and avoid overresuscitation [F23, F22].
 
 ## Write down
 - Date and place:

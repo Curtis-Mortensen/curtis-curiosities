@@ -27,7 +27,7 @@
 3. A rotary kiln also suits gas firing [F3].
 4. Heat to 900 to 1,100 °C (1,652 to 2,012 °F) [F26]. Under ordinary conditions, calcium carbonate gives off carbon dioxide at 910 °C (1,670 °F) [F1].
 5. Adding steam to wood-fired kiln gases may lower the minimum decomposition temperature to 790 °C (1,454 °F) [F2].
-6. For coal-fired shaft kilns, when gas analysis is not practicable, judge stack gases by appearance; a rather dark gray appearance gives the greatest economy [F15].
+6. For coal-fired shaft kilns, when gas analysis is not practicable, judge stack gases by appearance: a rather dark gray appearance seems to give the greatest economy, and appearance is only a fair indication of gas composition [F15].
 7. In one coal-fired plant with a battery of shaft kilns, the interior reached about 1,250 °C (2,282 °F) [F13].
 8. The most common drawing interval among 231 surveyed shaft kilns was every 4 hours (112 kilns) [F14].
 9. Batch-fire a village kiln, where firing time can vary from 36 to 70 hours and the kiln is usually fired 2 to 3 times a month [F41]. Such kilns are normally no more than 3 m high and 2 m wide [F42].
@@ -64,14 +64,14 @@
 5. For brick soil, use 25 to 50% clay and silt, with 50 to 75% coarser material, as checked by a simple sedimentation test [F39].
 6. In the bar shrinkage test, a suitable soil shows no or little surface cracking and shrinks less than 7% (under 20 mm over a 300 mm mould) [F38].
 7. Hang a hand-rolled cylinder (10 mm diameter, from moistened soil) from one end. Suitable soil breaks off a piece 50 to 150 mm long [F40].
-8. Fire bricks with wood at cherry-red heat (875 to 900 °C) and hold that heat for about 6 hours [F27]. Make sure enough fuel is available when burning starts, since the whole load may be lost if the fires die down [F27]. Expect the firing to take four to five days [F28].
+8. In a small-scale periodic kiln, fire bricks with wood at cherry-red heat (875 to 900 °C) and hold that heat for about 6 hours [F27]. Make sure enough fuel is available when burning starts, since the whole load may be lost if the fires die down [F27]. Expect the firing to take four to five days [F28].
 9. Seal the top of the stack with mud, leaving openings for combustion gases [F30].
 
 ## Mix proportions and simple strength and setting tests
 
 | Use | Ratio | Basis | Facts |
 |---|---|---|---|
-| High-calcium lime paste with sand | 3 parts sand to 1 part lime paste | By volume; beyond 3:1 the mortar weakens | F7 |
+| High-calcium lime paste with sand | 3 parts sand to 1 part lime paste | By volume; 1:1 is stronger than neat lime, 3:1 only about neat-lime strength, beyond 3:1 the mortar weakens | F7 |
 | Standard lime-sand test mortar | 1 part lime to 3 parts sand | By weight of dry lime | F8 |
 | Portland cement with hydrated lime | Up to 15% of cement replaced | No material change in strength, even under water | F12 |
 

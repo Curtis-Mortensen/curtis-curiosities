@@ -6,7 +6,7 @@
 
 ## Afghanistan
 
-- **Free practical works:** 4,084. **Useful titles we collected:** 27
+- **Free practical works:** 4,084. **Useful titles we collected:** 32
 - **Strong in:** Agricultural Science and Fertilization; Sunflower and Safflower Cultivation; Climate change impacts on agriculture; Crop Yield and Soil Fertility; Livestock and Poultry Management; Rangeland Management and Livestock Ecology
 - **Biggest colleges and institutes:** [Kabul University](http://ku.edu.af) (Kabul); [Nangarhar University](https://nu.edu.af/ps) (Jalalabad); [Kandahar University](https://kdru.edu.af/ps) (Kandahar); [Kabul University of Medical Sciences Abu Ali Ibn Sina](https://kums.edu.af) (Kabul); [Kabul Polytechnic University](https://www.kpu.edu.af/) (Kabul)
 - **Smaller and practical:** [Afghanistan National Agricultural Sciences and Technology University](https://anastu.edu.af/en) (Kandahar); [Helmand University](https://helu.edu.af) (Lashkar Gah); [Afghan International Islamic University](https://aiiu.edu.af) (Kabul); [Alberoni University](http://www.au.edu.af/) (Ḩişah-ye Awal-e Kōhistān District); [Paktia University](http://pu.edu.af/ps) (Gardez); Sayed Jamaluddin Afghani University
@@ -19,7 +19,7 @@
 
 ## Armenia
 
-- **Free practical works:** 3,658. **Useful titles we collected:** 6
+- **Free practical works:** 3,658. **Useful titles we collected:** 7
 - **Strong in:** Horticultural and Viticultural Research; Animal Disease Management and Epidemiology; Engineering and Agricultural Innovations; Water and Wastewater Treatment; Fermentation and Sensory Analysis; Metallurgy and Cultural Artifacts
 - **Biggest colleges and institutes:** [Yerevan State University](https://www.ysu.am) (Yerevan); [Armenian National Agrarian University](https://anau.am) (Yerevan); [National Academy of Sciences of Armenia](http://www.sci.am/) (Yerevan); [National University of Architecture and Construction of Armenia](https://nuaca.am) (Yerevan); [National Institute of Health](https://nih.am/) (Yerevan)
 - **Smaller and practical:** [Ministry of Economy of the Republic of Armenia](https://www.mineconomy.am) (Yerevan); [Institute of Water Problems and Hydro-Engineering Named After I.V. Yeghiazarov](https://jhhi.am) (Yerevan); [Scientific Center of Zoology and Hydroecology](http://www.sczhe.sci.am/) (Yerevan); [Scientific and Production Center “Armbiotechnology” NAS RA](https://armbiotech.sci.am) (Yerevan); [Institute of Botany](http://www.botany.sci.am/) (Yerevan); [Institute of Molecular Biology](http://molbiol.sci.am/) (Yerevan)
@@ -28,7 +28,7 @@
 
 ## Azerbaijan
 
-- **Free practical works:** 9,351. **Useful titles we collected:** 17
+- **Free practical works:** 9,351. **Useful titles we collected:** 20
 - **Strong in:** Soil Science and Environmental Management; Water and Land Management; Engineering and Agricultural Innovations; Horticultural and Viticultural Research; Silkworms and Sericulture Research; Rangeland Management and Livestock Ecology
 - **Biggest colleges and institutes:** [Western Caspian University](https://wcu.edu.az/) (Baku); [Azerbaijan National Academy of Sciences](https://science.gov.az) (Baku); [Azerbaijan State University of Economics](https://unec.edu.az) (Baku); [Azerbaijan State Oil and Industry University](https://asoiu.edu.az/) (Baku); [Baku State University](http://bsu.edu.az/en/) (Baku)
 - **Smaller and practical:** [Mərkəzi Nəbatat Bağı](https://armnb.az) (Baku); Baytarlıq Elmi-Tədqiqat İnstitutu; [Torpaqşünaslıq və Aqrokimya İnstitutu](https://tai.az/) (Baku); [Dendrologiya Bağı](https://dendrologiya.gov.az) (Mǝrdǝkan); [Genetic Resources Institute of the Ministry of Science and Education of the Republic of Azerbaijan](https://genres.az) (Baku); [Əkinçilik Elmi Tədqiqat İnstitutu](https://eeti.az) (Pirşağı)
@@ -47,7 +47,7 @@
 
 ## Bangladesh
 
-- **Free practical works:** 62,737. **Useful titles we collected:** 271
+- **Free practical works:** 62,737. **Useful titles we collected:** 363
 - **Strong in:** Agricultural Systems and Practices; Rice Cultivation and Yield Improvement; Livestock and Poultry Management; Fisheries and Aquaculture Studies; Agricultural Science and Fertilization; Agricultural Innovations and Practices
 - **Biggest colleges and institutes:** [International Centre for Diarrhoeal Disease Research](https://www.icddrb.org) (Dhaka); [Bangladesh Agricultural University](https://bau.edu.bd) (Mymensingh); [University of Dhaka](https://www.du.ac.bd/) (Dhaka); [University of Rajshahi](https://www.ru.ac.bd/) (Rajshahi); [Bangladesh Agricultural Research Institute](https://bari.gov.bd/) (Dhaka)
 - **Smaller and practical:** [International Maize and Wheat Improvement Center](https://www.cimmyt.org/location/asia/bangladesh/) (Dhaka); [Bangladesh Wheat and Maize Research Institute](http://www.bwmri.gov.bd/) (Rangpur City); [Bangladesh Livestock Research Institute](http://www.blri.gov.bd/) (Dhaka); [Bangladesh Rice Research Institute](http://www.brri.gov.bd/) (Dhaka); [Soil Resource Development Institute](https://www.srdi.gov.bd) (Dhaka); [Department of Fisheries of the Government of the People's Republic of Bangladesh](https://www.fisheries.gov.bd) (Dhaka)
@@ -57,7 +57,7 @@
 
 ## Bhutan
 
-- **Free practical works:** 1,274. **Useful titles we collected:** 7
+- **Free practical works:** 1,274. **Useful titles we collected:** 9
 - **Strong in:** Rangeland Management and Livestock Ecology; Livestock Farming and Management; Livestock and Poultry Management; Ethnobotanical and Medicinal Plants Studies; Forest Ecology and Conservation; Climate change impacts on agriculture
 - **Biggest colleges and institutes:** [Royal University of Bhutan](http://www.rub.edu.bt/) (Thimphu); [Ministry of Agriculture and Livestock](https://www.moal.gov.bt/) (Thimphu); [Ministry of Health](http://www.health.gov.bt/) (Thimphu); [College of Science and Technology](https://www.cst.edu.bt) (Phuntsholing); [Khesar Gyalpo University of Medical Sciences of Bhutan](https://www.kgumsb.edu.bt) (Thimphu)
 - **Smaller and practical:** [National Biodiversity Centre](https://nbc.gov.bt) (Thimphu); [Sherubtse College](https://www.sherubtse.edu.bt) (Kanglung)
@@ -79,7 +79,7 @@
 
 ## Cambodia
 
-- **Free practical works:** 3,525. **Useful titles we collected:** 30
+- **Free practical works:** 3,525. **Useful titles we collected:** 45
 - **Strong in:** Rice Cultivation and Yield Improvement; Agricultural Productivity and Crop Improvement; Agricultural Innovations and Practices; Cassava research and cyanide; Animal Disease Management and Epidemiology; Dengue and Mosquito Control Research
 - **Biggest colleges and institutes:** [Institut Pasteur du Cambodge](http://www.pasteur-kh.org/) (Phnom Penh); [Cambodia National Malaria Center](http://www.cnm.gov.kh/) (Phnom Penh); [Ministry of Health](http://www.hiscambodia.org/public/homepage_kh.php) (Phnom Penh); [Institute of Technology of Cambodia](https://itc.edu.kh/) (Phnom Penh); [Angkor Hospital for Children](https://angkorhospital.org) (Siem Reap)
 - **Smaller and practical:** [Cambodian Agricultural Research and Development Institute](http://www.cardi.org.kh) (Phnom Penh); Royal University of Agriculture, Cambodia; [Ministry of Agriculture Forestry and Fisheries](http://maff.gov.kh/) (Phnom Penh); [Svay Rieng University](http://www.sru.edu.kh/) (Svay Rieng); [National University of Battambang](https://nubb.edu.kh) (Battambang); [National Polytechnic Institute of Cambodia](https://npic.edu.kh) (Phnom Penh)
@@ -90,7 +90,7 @@
 
 ## China
 
-- **Free practical works:** 932,634. **Useful titles we collected:** 820
+- **Free practical works:** 932,634. **Useful titles we collected:** 899
 - **Strong in:** Safety and Risk Management; Bamboo properties and applications; Solar-Powered Water Purification Methods; Geotechnical Engineering and Soil Stabilization; Facility Location and Emergency Management; Advanced Thermodynamic Systems and Engines
 - **Biggest colleges and institutes:** [Chinese Academy of Sciences](https://www.cas.cn) (Beijing); [University of Chinese Academy of Sciences](https://www.ucas.ac.cn) (Beijing); [Chinese Academy of Agricultural Sciences](http://www.caas.cn/en/) (Beijing); [Zhejiang University](https://www.zju.edu.cn) (Hangzhou); [China Agricultural University](https://en.cau.edu.cn/) (Beijing)
 - **Smaller and practical:** [National Center for International Research on Animal Gut Nutrition](https://iragn.njau.edu.cn) (Nanjing); State Key Laboratory of Animal Nutrition; [Institute of Animal Sciences](https://ias.caas.cn) (Beijing); [Feed Research Institute](http://www.caasfri.com.cn/sites/en/) (Beijing); [Wen's Food Group (China)](https://www.wens.com.cn/) (Yunfu); [Institute of Crop Sciences](http://ics.caas.cn/) (Beijing)
@@ -110,7 +110,7 @@
 
 ## Cyprus
 
-- **Free practical works:** 10,716. **Useful titles we collected:** 8
+- **Free practical works:** 10,716. **Useful titles we collected:** 9
 - **Strong in:** Solar Energy Systems and Technologies; Metallurgy and Cultural Artifacts; Solar Thermal and Photovoltaic Systems; Heat Transfer Mechanisms; Solar-Powered Water Purification Methods; Masonry and Concrete Structural Analysis
 - **Biggest colleges and institutes:** [Eastern Mediterranean University](https://www.emu.edu.tr/) (Famagusta); [Near East University](http://www.neu.edu.tr/en) (Nicosia); [Cyprus University of Technology](https://www.cut.ac.cy) (Limassol); [University of Cyprus](https://www.ucy.ac.cy) (Nicosia); [University of Nicosia](https://www.unic.ac.cy) (Nicosia)
 - **Smaller and practical:** [Agricultural Research Institute](https://www.moa.gov.cy/moa/ari/ari.nsf/index_en/index_en?OpenDocument) (Nicosia); [Ministry of Agriculture, Natural Resources and Environment](http://www.moa.gov.cy/moa/agriculture.nsf/index_en/index_en?OpenDocument) (Nicosia); [Agruicultural Research Institute](http://www.moa.gov.cy/moa/ari/ari.nsf/index_en/index_en?OpenDocument) (Nicosia); [Department of Fisheries and Marine Research](http://www.moa.gov.cy/moa/dfmr/dfmr.nsf/index_en/index_en?OpenDocument) (Nicosia); [ERATOSTHENES Centre of Excellence](https://eratosthenes.org.cy) (Limassol); [PHAETHON Centre of Excellence](https://www.phaethon.ucy.ac.cy) (Nicosia)
@@ -120,7 +120,7 @@
 
 ## Georgia
 
-- **Free practical works:** 4,255. **Useful titles we collected:** 4
+- **Free practical works:** 4,255. **Useful titles we collected:** 5
 - **Strong in:** Ethnobotanical and Medicinal Plants Studies; Metallurgy and Cultural Artifacts; Horticultural and Viticultural Research; Fermentation and Sensory Analysis; Plant Names and Ethnobotany; Construction Engineering and Safety
 - **Biggest colleges and institutes:** [Ilia State University](https://iliauni.edu.ge/) (Tbilisi); [Georgian Technical University](http://gtu.ge/Eng/) (Tbilisi); [National Center for Disease Control and Public Health](http://www.ncdc.ge/) (Tbilisi); [Tbilisi State University](https://www.tsu.ge/) (Tbilisi); [Tbilisi State Medical University](https://tsmu.edu/) (Tbilisi)
 - **Smaller and practical:** [Ministry of Environment Protection and Agriculture of Georgia](https://mepa.gov.ge) (Tbilisi); [LEPL G.Tsulukizde Mining Institute](http://mining.org.ge) (Tbilisi); [Agricultural University of Georgia](http://www.agruni.edu.ge/en) (Tbilisi); [National Environmental Agency](http://nea.gov.ge/en) (Tbilisi); [Vakhushti Bagrationi Institute of Geography](https://vbig.ge) (Tbilisi); [Agladze Inorganic Chemistry and Electrochemistry](http://www.iice.ge/) (Tbilisi)
@@ -138,7 +138,7 @@
 
 ## India
 
-- **Free practical works:** 611,222. **Useful titles we collected:** 1,672
+- **Free practical works:** 611,222. **Useful titles we collected:** 2,131
 - **Strong in:** Livestock Management and Performance Improvement; Silkworms and Sericulture Research; Agricultural Science and Fertilization; Agricultural Systems and Practices; Agricultural pest management studies; Fluoride Effects and Removal
 - **Biggest colleges and institutes:** [Indian Council of Agricultural Research](http://www.icar.org.in/) (New Delhi); [Saveetha University](https://www.saveetha.com) (Chennai); [Tamil Nadu Agricultural University](https://tnau.ac.in) (Coimbatore); [Indian Agricultural Research Institute](https://www.iari.res.in/) (New Delhi); [Banaras Hindu University](https://www.bhu.ac.in/) (Varanasi)
 - **Smaller and practical:** [International Maize and Wheat Improvement Center](https://www.cimmyt.org/) (New Delhi); [National Academy of Agricultural Sciences](http://naasindia.org/) (New Delhi); [Borlaug Institute for South Asia](https://bisa.org/) (New Delhi); [International Crops Research Institute for the Semi-Arid Tropics](http://www.icrisat.org/) (Patancheru); [Department of Animal Husbandry](http://www.mpdah.gov.in) (Bhopal); [Professor Jayashankar Telangana Agricultural University](https://www.pjtau.edu.in) (Hyderabad)
@@ -158,7 +158,7 @@
 
 ## Indonesia
 
-- **Free practical works:** 1,119,756. **Useful titles we collected:** 3,466
+- **Free practical works:** 1,119,756. **Useful titles we collected:** 4,161
 - **Strong in:** Shallot Cultivation and Analysis; Waste Management and Recycling; Dengue and Mosquito Control Research; Agriculture, Plant Science, Crop Management; Forest Ecology and Conservation; Water and Wastewater Treatment
 - **Biggest colleges and institutes:** [Hasanuddin University](https://www.unhas.ac.id) (Makassar); [IPB University](https://www.ipb.ac.id) (Bogor); [Diponegoro University](https://undip.ac.id/) (Semarang); [Universitas Gadjah Mada](https://ugm.ac.id) (Yogyakarta); [University of Brawijaya](http://www.ub.ac.id/) (Malang)
 - **Smaller and practical:** [National Measurement Standards Unit](https://bsn.go.id) (Banten); [Institut Pertanian Stiper](https://home.instiperjogja.ac.id) (Sleman); [Center for International Forestry Research](http://www.cifor.org/) (Bogor); [Politeknik Pertanian Negeri Kupang](https://politanikoe.ac.id) (Kupang); [Direktorat Jenderal Bina Marga](https://binamarga.pu.go.id) (Jakarta); [Politeknik Pertanian Negeri Pangkajene Kepulauan](https://polipangkep.ac.id) (Pangkajene)
@@ -172,7 +172,7 @@
 
 ## Iran
 
-- **Free practical works:** 203,175. **Useful titles we collected:** 736
+- **Free practical works:** 203,175. **Useful titles we collected:** 772
 - **Strong in:** Facility Location and Emergency Management; Sunflower and Safflower Cultivation; Irrigation Practices and Water Management; Geotechnical Engineering and Soil Stabilization; Disaster Response and Management; Heat Transfer Mechanisms
 - **Biggest colleges and institutes:** [Islamic Azad University](https://iau.ir/fa) (Tehran); [University of Tehran](https://ut.ac.ir) (Tehran); [Tehran University of Medical Sciences](https://tums.ac.ir/) (Tehran); [Tarbiat Modares University](https://www.modares.ac.ir) (Tehran); [Shahid Beheshti University of Medical Sciences](https://sbmu.ac.ir) (Tehran)
 - **Smaller and practical:** [Iran Water Resources Management Company](https://www.wrm.ir) (Tehran); [Agricultural Research & Education Organization](http://www.areo.ir/) (Tehran); [Agricultural Sciences and Natural Resources University of Khuzestan](https://asnrukh.ac.ir) (Mollās̄ānī); [Ramin Agriculture and Natural Resources University of Khouzestan](http://ramin.ac.ir/English/) (Ahvāz); [Kurdistan Agricultural and Natural Resources Research and Education Center](https://kurdistan.areeo.ac.ir) (Sanandaj); [Sari Agricultural Sciences and Natural Resources University](https://sanru.ac.ir) (Sari)
@@ -181,14 +181,14 @@
 
 ## Iraq
 
-- **Free practical works:** 82,233. **Useful titles we collected:** 229
+- **Free practical works:** 82,233. **Useful titles we collected:** 264
 - **Strong in:** Heat Transfer Mechanisms; Solar Energy Systems and Technologies; Solar-Powered Water Purification Methods; Geotechnical Engineering and Soil Stabilization; Recycled Aggregate Concrete Performance; Solar Thermal and Photovoltaic Systems
 - **Biggest colleges and institutes:** [University of Baghdad](https://uobaghdad.edu.iq) (Baghdad); [University of Mosul](https://uomosul.edu.iq/) (Mosul); [University of Technology - Iraq](https://www.uotechnology.edu.iq) (Baghdad); [Mustansiriyah University](https://uomustansiriyah.edu.iq/) (Baghdad); [University of Basrah](https://www.uobasrah.edu.iq) (Basra)
 - **Smaller and practical:** [Directorate of Agricultural Research](http://ijarmoa.gov.iq) (Baghdad); [University of Warith Al-Anbiyaa](https://www.uowa.edu.iq) (Karbala); [Al-Qasim Green University](https://uoqasim.edu.iq) (al-Qasim); [Northern Technical University](https://ntu.edu.iq/) (Mosul); [Al-Mustaqbal University](https://uomus.edu.iq) (Hillah); [Al-Furat Al-Awsat Technical University](https://atu.edu.iq/) (Najaf)
 
 ## Israel
 
-- **Free practical works:** 25,874. **Useful titles we collected:** 10
+- **Free practical works:** 25,874. **Useful titles we collected:** 15
 - **Strong in:** Metallurgy and Cultural Artifacts; Disaster Response and Management; Postharvest Quality and Shelf Life Management; Effects of Environmental Stressors on Livestock; Pressure Ulcer Prevention and Management; Plant Physiology and Cultivation Studies
 - **Biggest colleges and institutes:** [Tel Aviv University](https://english.tau.ac.il/) (Tel Aviv); [Hebrew University of Jerusalem](http://new.huji.ac.il/en) (Jerusalem); [Ben-Gurion University of the Negev](https://www.bgu.ac.il) (Beersheba); [Agricultural Research Organization](http://www.agri.gov.il/en/home/default.aspx) (Rishon LeZiyyon); [Technion – Israel Institute of Technology](http://www.technion.ac.il/) (Haifa)
 - **Smaller and practical:** [Hachaklait (Israel)](http://www.hachaklait.org.il/) (Caesarea); [Veterinary Services and Animal Health](https://www.gov.il/en/departments/Units/2vet) (Bet Dagan); [Dead Sea and Arava Science Center](https://www.adssc.org) (Jerusalem); [Ministry of Agriculture and Rural Development](http://www.moag.gov.il/agri/English/) (Bet Dagan); [Arava Institute for Environmental Studies](https://arava.org) (Eilat); [Israel Water Authority](http://www.water.gov.il/Hebrew/Pages/Water-Authority-Info.aspx) (Jerusalem)
@@ -199,7 +199,7 @@
 
 ## Japan
 
-- **Free practical works:** 628,930. **Useful titles we collected:** 1,911
+- **Free practical works:** 628,930. **Useful titles we collected:** 2,352
 - **Strong in:** Urban and spatial planning; Silkworms and Sericulture Research; Freezing and Crystallization Processes; Welding Techniques and Residual Stresses; Advanced Thermodynamic Systems and Engines; Thermoregulation and physiological responses
 - **Biggest colleges and institutes:** [The University of Tokyo](https://www.u-tokyo.ac.jp) (Tokyo); [Kyoto University](http://www.kyoto-u.ac.jp/en) (Kyoto); [Hokkaido University](https://www.global.hokudai.ac.jp/) (Sapporo); [Kyushu University](http://www.kyushu-u.ac.jp/english/) (Fukuoka); [Tohoku University](http://www.tohoku.ac.jp/en/) (Sendai)
 - **Smaller and practical:** [Xyence Corporation (Japan)](https://www.xyence.co.jp) (Chiyoda City); [The Holstein Cattle Association of Japan](https://info.gbiz.go.jp/hojin/ichiran?hojinBango=7011205000050) (Tokyo); [Building Research Institute](http://www.kenken.go.jp/english/) (Tsukuba); [TOKO Geotech Corporation (Japan)](https://www.toko-geo.co.jp) (Tokyo); [Japan Society of Civil Engineers](https://www.jsce-int.org) (Tokyo); [National Tax Agency](https://www.nta.go.jp) (Tokyo)
@@ -219,14 +219,14 @@
 
 ## Jordan
 
-- **Free practical works:** 16,328. **Useful titles we collected:** 15
+- **Free practical works:** 16,328. **Useful titles we collected:** 17
 - **Strong in:** Solar-Powered Water Purification Methods; Solar Energy Systems and Technologies; Solar Thermal and Photovoltaic Systems; Recycled Aggregate Concrete Performance; Heat Transfer Mechanisms; Infection Control in Healthcare
 - **Biggest colleges and institutes:** [University of Jordan](http://ju.edu.jo/home.aspx) (Amman); [Jordan University of Science and Technology](https://www.just.edu.jo/) (Irbid); [Applied Science Private University](https://www.asu.edu.jo) (Amman); [Al-Ahliyya Amman University](https://www.ammanu.edu.jo/) (Amman); [Al-Balqa Applied University](https://www.bau.edu.jo/) (Salt)
 - **Smaller and practical:** [National Agricultural Research Center](https://narc.gov.jo) (Amman); [German Jordanian University](https://www.gju.edu.jo/) (Amman); [Al Hussein Technical University](https://www.htu.edu.jo) (Amman); [Tafila Technical University](http://www.ttu.edu.jo) (Aţ Ţafīlah); [Aqaba University of Technology](https://www.aut.edu.jo) (Aqaba); [Princess Sumaya University for Technology](https://www.psut.edu.jo) (Amman)
 
 ## Kazakhstan
 
-- **Free practical works:** 27,042. **Useful titles we collected:** 85
+- **Free practical works:** 27,042. **Useful titles we collected:** 94
 - **Strong in:** Tillage Implements and Earthmoving Machinery Design; Water and Land Management; Engineering and Agricultural Innovations; Animal Nutrition and Health; Soil Science and Environmental Management; Rangeland Management and Livestock Ecology
 - **Biggest colleges and institutes:** [Al-Farabi Kazakh National University](https://farabi.university) (Almaty); [L. N. Gumilyov Eurasian National University](https://www.enu.kz) (Astana); [Satbayev University](https://satbayev.university) (Almaty); [S.Seifullin Kazakh Agro Technical University](http://kazatu.kz) (Astana); [Kazakh National Agrarian Research University](https://www.kaznaru.edu.kz) (Almaty)
 - **Smaller and practical:** [TOO Solid Research Group (Kazakhstan)](https://srgllp2020.kz) (Astana); [Kazakh Research Institute of Agriculture and Plant growing](http://kazniizr.kz/en/) (Almaty); [A.N. Bukeikhan Kazakh Research Institute of Forestry and Agroforestry](http://kazniilha.kz) (Shchūchīnsk); [Institute of Geography](https://ingeo.kz/?lang=en) (Almaty); [PLASMASCIENCE](https://www.plasmascience.kz) (Ust-Kamenogorsk); [Kazakh Research and Design Institute of Construction and Architecture](https://kazniisa.kz) (Almaty)
@@ -245,7 +245,7 @@
 
 ## Kyrgyzstan
 
-- **Free practical works:** 3,738. **Useful titles we collected:** 10
+- **Free practical works:** 3,738. **Useful titles we collected:** 12
 - **Strong in:** Animal Nutrition and Health; Rangeland Management and Livestock Ecology; Soil Science and Environmental Management; Forest Ecology and Conservation; Crafts, Textile, and Design; Ethnobotanical and Medicinal Plants Studies
 - **Biggest colleges and institutes:** [Osh State University](https://www.oshsu.kg) (Osh); [Kyrgyz-Türkish Manas Üniversity](https://www.manas.edu.kg) (Bishkek); [Kyrgyz State Medical Academy](https://kgma.kg/ru) (Bishkek); [National Academy of Sciences of the Republic of Kyrgyzstan](http://www.nas.aknet.kg/eng/index.php?menu=0) (Bishkek); [Kyrgyz State Technical University](https://www.kstu.kg) (Bishkek)
 - **Smaller and practical:** [Kyrgyz National Agrarian University named after K.I. Skryabin](http://knau.kg) (Bishkek); Kyrgyz State University of Construction, Transport and Architecture named after N. Isanov; [University of Central Asia](http://www.ucentralasia.org/index.asp) (Bishkek); [Osh Technological University](https://oshtu.kg) (Osh); [Central-Asian Institute for Applied Geosciences](https://caiag.kg) (Bishkek); [Issyk-Kul State University](http://main.iksu.kg) (Karakol)
@@ -257,7 +257,7 @@
 
 ## Laos
 
-- **Free practical works:** 2,599. **Useful titles we collected:** 22
+- **Free practical works:** 2,599. **Useful titles we collected:** 26
 - **Strong in:** Animal Disease Management and Epidemiology; Silkworms and Sericulture Research; Indigenous Knowledge Systems and Agriculture; Agricultural Productivity and Crop Improvement; Rice Cultivation and Yield Improvement; Ethnobotanical and Medicinal Plants Studies
 - **Biggest colleges and institutes:** [Lao-Oxford-Mahosot Hospital-Wellcome Trust Research Unit](https://www.tropmedres.ac/units/lomwru-lao-pdr) (Vientiane); Mahosot Hospital; [Ministry of Health](http://www.moh.gov.la/) (Vientiane); [National University of Laos](https://www.nuol.edu.la) (Vientiane); [University of Health Sciences Vientiane](http://www.uhs.edu.la/) (Vientiane)
 - **Smaller and practical:** [Ministry of Agriculture and Forestry](http://www.maf.gov.la/) (Vientiane); [National Agriculture and Forestry Research Institute](https://nafri.org.la) (Vientiane); [Savannakhet University](https://sku.edu.la) (Savannakhet); [Champasack University](https://www.cu.edu.la) (Pakse); [Souphanouvong University](http://www.su.edu.la) (Luang Prabang)
@@ -268,7 +268,7 @@
 
 ## Lebanon
 
-- **Free practical works:** 11,856. **Useful titles we collected:** 9
+- **Free practical works:** 11,856. **Useful titles we collected:** 16
 - **Strong in:** Livestock Management and Performance Improvement; Agricultural Research and Practices; Rangeland Management and Livestock Ecology; Disaster Response and Management; Solar Energy Systems and Technologies; Heat Transfer Mechanisms
 - **Biggest colleges and institutes:** [American University of Beirut](https://aub.edu.lb) (Beirut); [International Center for Agricultural Research in the Dry Areas](https://icarda.org) (Beirut); [Lebanese University](http://www.ul.edu.lb/) (Beirut); [Lebanese American University](https://www.lau.edu.lb) (Beirut); [Beirut Arab University](https://www.bau.edu.lb/) (Beirut)
 - **Smaller and practical:** [Lebanese Agricultural Research Institute](http://lari.gov.lb) (Beirut); [International University of Beirut](http://www.b-iu.edu.lb/) (Beirut); [Lebanese International University](http://www.liu.edu.lb/lb/index.php) (Beirut); [University of Tripoli Lebanon](http://www.ut.edu.lb/) (Tripoli); [National Council for Scientific Research](http://www.cnrs.edu.lb/) (Beirut); [Rafik Hariri University](http://www.rhu.edu.lb/home) (Beirut)
@@ -282,7 +282,7 @@
 
 ## Malaysia
 
-- **Free practical works:** 127,958. **Useful titles we collected:** 81
+- **Free practical works:** 127,958. **Useful titles we collected:** 99
 - **Strong in:** Biodiesel Production and Applications; Bamboo properties and applications; Solar Energy Systems and Technologies; Coagulation and Flocculation Studies; Geotechnical Engineering and Soil Stabilization; Solar Thermal and Photovoltaic Systems
 - **Biggest colleges and institutes:** [Universiti Putra Malaysia](https://upm.edu.my) (Seri Kembangan); [Universiti Teknologi MARA](https://uitm.edu.my) (Shah Alam); [Universiti Sains Malaysia](https://www.usm.my) (George Town); [University of Technology Malaysia](https://www.utm.my) (Johor Bahru); [University of Malaya](https://www.um.edu.my/) (Kuala Lumpur)
 - **Smaller and practical:** [WorldFish](http://www.worldfishcenter.org/) (George Town); [Construction Research Institute of Malaysia](http://www.cream.my/) (Kuala Lumpur); [UTM Construction Research Centre](https://research.utm.my/crc/) (Johor Bahru); [Forest Department Sarawak](https://forestry.sarawak.gov.my/) (Kuching); [Malaysian Agricultural Research and Development Institute](https://www.mardi.gov.my/) (Kuala Selangor); [Institut Marin Borneo](https://www.ums.edu.my/imb/) (Kota Kinabalu)
@@ -304,7 +304,7 @@
 
 ## Mongolia
 
-- **Free practical works:** 3,225. **Useful titles we collected:** 40
+- **Free practical works:** 3,225. **Useful titles we collected:** 43
 - **Strong in:** Rangeland Management and Livestock Ecology; Seedling growth and survival studies; Crafts, Textile, and Design; Agricultural Productivity and Crop Improvement; Animal Disease Management and Epidemiology; Metallurgy and Cultural Artifacts
 - **Biggest colleges and institutes:** [National University of Mongolia](https://www.num.edu.mn) (Ulaanbaatar); [Mongolian Academy of Sciences](http://www.mas.ac.mn/index.php?lang=mn) (Ulaanbaatar); [Mongolian University of Life Sciences](https://www.muls.edu.mn) (Ulaanbaatar); [Mongolian University of Science and Technology](https://www.must.edu.mn/) (Ulaanbaatar); [Mongolian National University](http://muis.mn/) (Ulaanbaatar)
 - **Smaller and practical:** [Research Institute of Animal Husbandry](http://www.riah.mn/index.php/en/) (Ulaanbaatar); [Information and Research Institute of Meteorology, Hydrology and Environment](https://irimhe.namem.gov.mn/en) (Ulaanbaatar); [Institute of Archaeology, Mongolian Academy of Sciences](https://archaeology.ac.mn) (Ulaanbaatar); [Mongolian National University of Education](https://msue.edu.mn) (Ulaanbaatar)
@@ -315,7 +315,7 @@
 
 ## Myanmar
 
-- **Free practical works:** 2,406. **Useful titles we collected:** 21
+- **Free practical works:** 2,406. **Useful titles we collected:** 22
 - **Strong in:** Rice Cultivation and Yield Improvement; Dengue and Mosquito Control Research; Agricultural Innovations and Practices; Helminth infection and control; Agricultural Science and Fertilization; Marine Bivalve and Aquaculture Studies
 - **Biggest colleges and institutes:** [Yezin Agricultural University](http://www.yau.edu.mm/) (Pyinmana); [Ministry of Health and Sports](http://www.mohs.gov.mm/) (Nay Pyi Taw); [Myanmar Oxford Clinical Research Unit](https://www.tropicalmedicine.ox.ac.uk/research/mocru-myanmar-moru-network) (Yangon); [Ministry of Health](http://www.moh.gov.mm/) (Yangon); [University of Veterinary Science](https://uvs.edu.mm) (Pyinmana)
 - **Smaller and practical:** [Livestock Breeding and Veterinary Department](http://www.lbvd.gov.mm) (Nay Pyi Taw); [Mawlamyine University](http://mawlamyineuni.moe.edu.mm/) (Mawlamyine); [Myanmar Timber Enterprise](http://www.myanmatimber.com.mm/) (Yangon); [Yangon Technological University](http://www.ytu.edu.mm/) (Yangon); [Mandalay Technological University](http://mtu.moe.edu.mm//) (Mandalay); [Technological University, Mandalay](https://www.tum.edu.mm) (Mandalay)
@@ -327,7 +327,7 @@
 
 ## Nepal
 
-- **Free practical works:** 26,110. **Useful titles we collected:** 113
+- **Free practical works:** 26,110. **Useful titles we collected:** 152
 - **Strong in:** Forest Ecology and Conservation; Ethnobotanical and Medicinal Plants Studies; Rice Cultivation and Yield Improvement; Agricultural Innovations and Practices; Climate change impacts on agriculture; Indigenous Knowledge Systems and Agriculture
 - **Biggest colleges and institutes:** [Tribhuvan University](https://tu.edu.np/) (Kathmandu); [Agriculture and Forestry University](https://www.afu.edu.np/) (Bharatpur); [Kathmandu University](https://ku.edu.np/) (Kathmandu); [Nepal Agricultural Research Council](http://www.narc.org.np/narc/index.php) (Kathmandu); [Institute of Agriculture and Animal Science](https://iaas.tu.edu.np) (Kathmandu)
 - **Smaller and practical:** [Himalayan College of Agricultural Sciences and Technology](https://hicast.edu.np) (Kathmandu); [National Society for Earthquake Technology](http://www.nset.org.np/nset2012/) (Patan); [ICAR – National Research Centre on Litchi](https://nrclitchi.org.in) (Mushahari); [National Zoonoses and Food Hygiene Research Centre](http://nzfhrc.org.np/) (Kathmandu); [Institute of Engineering Thapathali Campus](https://tcioe.edu.np/) (Kathmandu); [Purwanchal Campus](https://www.ioepc.edu.np) (Dharān)
@@ -340,7 +340,7 @@
 
 ## North Korea
 
-- **Free practical works:** 344. **Useful titles we collected:** 2
+- **Free practical works:** 344. **Useful titles we collected:** 3
 - **Strong in:** too few works to say
 - **Biggest colleges and institutes:** [Kim Chaek University of Technology](http://www.kut.edu.kp/) (Pyongyang); [Kim Il-sung University](http://www.ryongnamsan.edu.kp) (Pyongyang); Pyongyang Medical University; [Pyongyang University of Science and Technology](https://pust.co/) (Pyongyang)
 - **Local keepers:**
@@ -360,7 +360,7 @@
 
 ## Pakistan
 
-- **Free practical works:** 92,245. **Useful titles we collected:** 244
+- **Free practical works:** 92,245. **Useful titles we collected:** 302
 - **Strong in:** Sunflower and Safflower Cultivation; Sugarcane Cultivation and Processing; Ethnobotanical and Medicinal Plants Studies; Insect Pest Control Strategies; Animal Nutrition and Health; Burn Injury Management and Outcomes
 - **Biggest colleges and institutes:** [University of Agriculture Faisalabad](https://web.uaf.edu.pk/) (Faisalabad); [Aga Khan University](https://www.aku.edu/) (Karachi); [COMSATS University Islamabad](https://www.comsats.edu.pk/) (Islamabad); [Bahauddin Zakariya University](https://bzu.edu.pk/) (Multan); [University of the Punjab](https://www.pu.edu.pk) (Lahore)
 - **Smaller and practical:** [Ayub Agriculture Research Institute](https://aari.punjab.gov.pk) (Faisalabad); [Sindh Agriculture University](https://www.sau.edu.pk) (Tando Jam); [The University of Agriculture, Peshawar](https://www.aup.edu.pk/) (Peshawar); [Pakistan Agricultural Research Council](https://www.parc.gov.pk) (Islamabad); [Nuclear Institute of Agriculture, Tandojam](https://nia.org.pk) (Tando Jam); [Central Cotton Research Institute](http://www.ccri.gov.pk/) (Multan)
@@ -370,7 +370,7 @@
 
 ## Palestine
 
-- **Free practical works:** 4,826. **Useful titles we collected:** 6
+- **Free practical works:** 4,826. **Useful titles we collected:** 8
 - **Strong in:** Recycled Aggregate Concrete Performance; Pressure Ulcer Prevention and Management; Heat Transfer Mechanisms; Coagulation and Flocculation Studies; Disaster Response and Management; Infection Control in Healthcare
 - **Biggest colleges and institutes:** [An-Najah National University](https://www.najah.edu/) (Nablus); [Islamic University of Gaza](https://www.iugaza.edu.ps) (Gaza); [Al-Quds University](https://www.alquds.edu/en/) (East Jerusalem); [Birzeit University](http://www.birzeit.edu/) (Birzeit); [Arab American University](https://www.aaup.edu/) (Jenin)
 - **Smaller and practical:** National Agriculture Research Center; Ministry of Agriculture; [Palestine Technical College](https://www.ptcdb.edu.ps) (Deir el-Balah)
@@ -381,7 +381,7 @@
 
 ## Philippines
 
-- **Free practical works:** 33,966. **Useful titles we collected:** 194
+- **Free practical works:** 33,966. **Useful titles we collected:** 244
 - **Strong in:** Rice Cultivation and Yield Improvement; Disaster Management and Resilience; Indigenous Knowledge Systems and Agriculture; Bamboo properties and applications; Banana Cultivation and Research; Agricultural Systems and Practices
 - **Biggest colleges and institutes:** [International Rice Research Institute](http://irri.org/) (Los Baños); [University of the Philippines Los Baños](http://www.uplb.edu.ph/) (Los Baños); [University of the Philippines Manila](https://www.upm.edu.ph) (Manila); [University of the Philippines Diliman](https://upd.edu.ph/) (Quezon City); [De La Salle University](https://www.dlsu.edu.ph/) (Manila)
 - **Smaller and practical:** [National Fisheries Research and Development Institute](http://www.nfrdi.da.gov.ph/) (Quezon City); [Forest Products Research and Development Institute](https://fprdi.dost.gov.ph) (Los Baños); [University of the Philippines Visayas](https://www.upv.edu.ph) (Miagao); [Department of Agriculture](http://www.da.gov.ph/) (Quezon City); [Philippine Rice Research Institute](http://www.philrice.gov.ph/) (Maligaya); [Bureau of Plant Industry](http://bpi.da.gov.ph/bpi/index.php) (Manila)
@@ -391,14 +391,14 @@
 
 ## Qatar
 
-- **Free practical works:** 10,280. **Useful titles we collected:** 0
+- **Free practical works:** 10,280. **Useful titles we collected:** 1
 - **Strong in:** Energy and Environmental Systems; Thermoregulation and physiological responses; Solar Energy Systems and Technologies; Metallurgy and Cultural Artifacts; Solar-Powered Water Purification Methods; Disaster Response and Management
 - **Biggest colleges and institutes:** [Qatar University](https://www.qu.edu.qa/) (Doha); [Hamad Medical Corporation](https://www.hamad.qa/EN/Pages/default.aspx) (Doha); [Hamad bin Khalifa University](https://www.hbku.edu.qa/) (Doha); [Qatar Foundation](https://www.qf.org.qa) (Doha); [Weill Cornell Medical College in Qatar](http://qatar-weill.cornell.edu/) (Doha)
 - **Smaller and practical:** [Ashghal](http://www.ashghal.gov.qa/en) (Doha); [Ministry of Municipality](https://www.mme.gov.qa) (Doha); [Equine Veterinary Medical Center](https://evmc.qa/) (Doha); [Gulf Organisation for Research & Development](https://www.gord.qa) (Doha); [Ministry of Environment and Climate Change](https://www.mecc.gov.qa) (Doha); [Qatar Shell Research and Technology Centre (Qatar)](https://www.shell.com.qa/energy-and-innovation/qatar-shell-research-and-technology-centre.html) (Doha)
 
 ## Saudi Arabia
 
-- **Free practical works:** 86,293. **Useful titles we collected:** 50
+- **Free practical works:** 86,293. **Useful titles we collected:** 61
 - **Strong in:** Solar-Powered Water Purification Methods; Heat Transfer Mechanisms; Solar Thermal and Photovoltaic Systems; Biodiesel Production and Applications; Infection Control in Healthcare; Insect Pest Control Strategies
 - **Biggest colleges and institutes:** [King Saud University](https://ksu.edu.sa) (Riyadh); [King Abdulaziz University](https://www.kau.edu.sa/) (Jeddah); [King Khalid University](http://www.kku.edu.sa/) (Abhā); [Prince Sattam Bin Abdulaziz University](https://www.psau.edu.sa) (Al Kharj); [Taif University](https://www.tu.edu.sa) (Ta'if)
 - **Smaller and practical:** [National Center for Measurement and Calibration Center](https://www.saso.gov.sa/en/sectors/measurement/Pages/about.aspx) (Riyadh); [Saudi Standards, Metrology and Quality Organization](https://www.saso.gov.sa) (Riyadh); [University of Business and Technology](https://www.ubt.edu.sa) (Jeddah); [Fahd bin Sultan University](http://www.fbsu.edu.sa/) (Tabuk); [Yanbu Industrial College](https://www.rcjy.edu.sa/en/colleges-and-institutes-in-yanbu/yanbu-industrial-college/) (Yanbu Industrial City); [Saudi Electricity Company (Saudi Arabia)](https://www.se.com.sa) (Riyadh)
@@ -410,21 +410,21 @@
 
 ## Singapore
 
-- **Free practical works:** 29,911. **Useful titles we collected:** 3
+- **Free practical works:** 29,911. **Useful titles we collected:** 4
 - **Strong in:** Infection Control and Ventilation; Plant Names and Ethnobotany; Cardiac Arrest and Resuscitation; Solar-Powered Water Purification Methods; Thermoregulation and physiological responses; Facility Location and Emergency Management
 - **Biggest colleges and institutes:** [National University of Singapore](https://www.nus.edu.sg/) (Singapore); [Nanyang Technological University](https://www.ntu.edu.sg) (Singapore); [Duke-NUS Medical School](https://www.duke-nus.edu.sg/) (Singapore); [Agency for Science, Technology and Research](https://www.a-star.edu.sg) (Singapore); [Singapore General Hospital](https://www.sgh.com.sg/) (Singapore)
 - **Smaller and practical:** [Singapore-ETH Centre](https://sec.ethz.ch) (Singapore); [Health Sciences Authority](http://www.hsa.gov.sg/) (Singapore); [Building and Construction Authority](http://www.bca.gov.sg/) (Singapore); [Housing and Development Board](https://www.hdb.gov.sg/) (Singapore); [A*STAR National Metrology Centre](https://www.a-star.edu.sg/nmc) (Singapore); [Singapore Food Agency](https://www.sfa.gov.sg) (Singapore)
 
 ## South Korea
 
-- **Free practical works:** 225,446. **Useful titles we collected:** 356
+- **Free practical works:** 225,446. **Useful titles we collected:** 410
 - **Strong in:** Cardiac Arrest and Resuscitation; Welding Techniques and Residual Stresses; Insect Utilization and Effects; Construction Engineering and Safety; Geotechnical Engineering and Soil Stabilization; Animal Nutrition and Physiology
 - **Biggest colleges and institutes:** [Seoul National University](https://www.snu.ac.kr) (Seoul); [Korea University](https://www.korea.ac.kr) (Seoul); [Yonsei University](https://www.yonsei.ac.kr) (Seoul); [Chungnam National University](https://cnu.ac.kr) (Daejeon); [Kyungpook National University](https://knu.ac.kr) (Daegu)
 - **Smaller and practical:** [KICT Fire Safety Research Center](https://www.kict.re.kr/menu.es?mid=a10902020000) (Hwaseong-si); [Korea Institute for Animal Products Quality Evaluation](https://www.ekape.or.kr/english/index.do) (Sejong); [Gyeongsangnam-do Agricultural Research and Extension Services](https://www.gnares.go.kr/) (Jinju); [Korea Expressway Corporation Road and Traffic Research Institute](https://www.ex.co.kr/research/) (Hwaseong-si); [National Institute of Animal Science](https://www.nias.go.kr/) (Wanju); [Korea Fire Institute](https://www.kfi.or.kr) (Yongin-si)
 
 ## Sri Lanka
 
-- **Free practical works:** 20,923. **Useful titles we collected:** 143
+- **Free practical works:** 20,923. **Useful titles we collected:** 191
 - **Strong in:** Agricultural Research and Practices; Fluoride Effects and Removal; Agricultural Innovations and Practices; Rice Cultivation and Yield Improvement; Agricultural Systems and Practices; Climate change impacts on agriculture
 - **Biggest colleges and institutes:** [University of Peradeniya](http://www.pdn.ac.lk/) (Kandy); [International Water Management Institute (IWMI)](https://www.iwmi.org) (Colombo); [University of Colombo](http://www.cmb.ac.lk/) (Colombo); [University of Sri Jayewardenepura](https://www.sjp.ac.lk) (Colombo); [University of Moratuwa](https://uom.lk) (Moratuwa)
 - **Smaller and practical:** [Coconut Research Institute](https://www.cri.gov.lk/) (Lunuwila); [Veterinary Research Institute](http://www.vri.lk/home.php) (Kandy); [Rubber Research Institute of Sri Lanka](http://www.rrisl.lk/) (Kalutara); [National Aquatic Resources Research and Development Agency](http://www.nara.ac.lk/) (Colombo); [Industrial Technology Institute](https://www.iti.lk) (Colombo); [Ministry of Agriculture](https://www.agrimin.gov.lk) (Battaramulla)
@@ -438,21 +438,21 @@
 
 ## Syria
 
-- **Free practical works:** 4,010. **Useful titles we collected:** 22
+- **Free practical works:** 4,010. **Useful titles we collected:** 24
 - **Strong in:** Intramuscular injections and effects; Animal Nutrition and Health; Advanced Thermodynamic Systems and Engines; Irrigation Practices and Water Management; Recycled Aggregate Concrete Performance; Sunflower and Safflower Cultivation
 - **Biggest colleges and institutes:** [Damascus University](http://www.damascusuniversity.edu.sy) (Damascus); [Latakia University](https://tishreen.edu.sy) (Latakia); [University of Aleppo](https://www.alepuniv.edu.sy) (Aleppo); [Homs University](https://homs-univ.edu.sy) (Homs); [General Commission for Scientific Agricultural Research](https://gcsar.gov.sy) (Douma)
 - **Smaller and practical:** [Arab Center for the Studies of Arid Zones and Dry Lands](http://www.acsad.org/index.php/en/) (Damascus); [University of Tartus](https://tartous-univ.edu.sy) (Tartous); [Ministry of Agriculture and Agrarian Reform](http://moaar.gov.sy/main/) (Damascus); [Al Furat University](http://alfuratuniv.edu.sy/) (Dayr az Zawr); [Idlib University](https://idlib.edu.sy/) (Idlib); [National Commission for Biotechnology](https://ncbt.gov.sy/) (Damascus)
 
 ## Taiwan
 
-- **Free practical works:** 51,517. **Useful titles we collected:** 15
+- **Free practical works:** 51,517. **Useful titles we collected:** 19
 - **Strong in:** Cardiac Arrest and Resuscitation; Heat Transfer Mechanisms; Infection Control and Ventilation; Bamboo properties and applications; Pressure Ulcer Prevention and Management; Biodiesel Production and Applications
 - **Biggest colleges and institutes:** [National Taiwan University](https://www.ntu.edu.tw/) (Taipei); [National Cheng Kung University](https://web.ncku.edu.tw/) (Tainan); [China Medical University](http://english.cmu.edu.tw/) (Taichung); [National Chung Hsing University](http://www.nchu.edu.tw/en-index.php) (Taichung); [Taipei Medical University](https://www.tmu.edu.tw) (Taipei)
 - **Smaller and practical:** [World Vegetable Center](http://avrdc.org/) (Shanhua); [Taiwan Banana Research Institute](https://www.banana.org.tw) (Pingtung City); [Animal Health Research Institute](https://eng.nvri.gov.tw/rwd) (Taipei); [Fisheries Agency](http://www.fa.gov.tw/en/) (Kaohsiung); [Taiwan Livestock Research Institute](http://www.tlri.gov.tw/) (Tainan City); [Council of Agriculture](http://eng.coa.gov.tw/) (Taipei)
 
 ## Tajikistan
 
-- **Free practical works:** 1,192. **Useful titles we collected:** 5
+- **Free practical works:** 1,192. **Useful titles we collected:** 9
 - **Strong in:** Sunflower and Safflower Cultivation; Burn Injury Management and Outcomes; Livestock Farming and Management; Building energy efficiency and sustainability; Ethnobotanical and Medicinal Plants Studies; Agricultural Engineering and Mechanization
 - **Biggest colleges and institutes:** [Academy of Sciences of the Republic of Tajikistan](https://amit.tj) (Dushanbe); [Technological University of Tajikistan](http://tut.tj) (Dushanbe); [Tajik Technical University named after academic M.S.Osimi](https://web.ttu.tj) (Dushanbe); [Tajik State Medical University](http://nutaneducation.in/tsmu.html) (Dushanbe); [Tajik National University](https://www.tnu.tj) (Dushanbe)
 - **Smaller and practical:** [Tajik Agrarian University Shirinsho Shotemur](http://www.tajagroun.tj) (Dushanbe); [Mining and Metallurgical Institute of Tajikistan](http://www.gmit.tj) (Buston); [Institute of Chemistry named after V.I. Nikitin](http://ikai.tj/en/) (Dushanbe); [Khujand State University](http://hgu.tj/ru) (Khujand)
@@ -465,7 +465,7 @@
 
 ## Thailand
 
-- **Free practical works:** 121,953. **Useful titles we collected:** 931
+- **Free practical works:** 121,953. **Useful titles we collected:** 1,070
 - **Strong in:** Crafts, Textile, and Design; Heat Transfer Mechanisms; Dengue and Mosquito Control Research; Food Drying and Modeling; Indigenous Knowledge Systems and Agriculture; Biodiesel Production and Applications
 - **Biggest colleges and institutes:** [Mahidol University](http://www.mahidol.ac.th/en/) (Bangkok); [Chulalongkorn University](https://www.chula.ac.th/) (Bangkok); [Kasetsart University](https://www.ku.ac.th/) (Bangkok); [Chiang Mai University](https://www.cmu.ac.th/) (Chiang Mai); [Khon Kaen University](https://www.kku.ac.th/) (Khon Kaen)
 - **Smaller and practical:** [Mushroom Research Foundation](https://mushroomresearchfoundation.com) (Chiang Rai); [National Institute of Metrology (Thailand)](https://www.nimt.or.th) (Pathum Thani); Tropical Feed Resources Research and Development Center; [Mae Fah Luang University](https://en.mfu.ac.th/) (Chiang Rai); [Department of Livestock Development](http://www.dld.go.th/th/index.php/en/) (Bangkok); [UbonRatchathani Rice Research Center](http://ubn-rrc.ricethailand.go.th/) (Ubon Ratchathani)
@@ -476,20 +476,20 @@
 
 ## Timor-Leste
 
-- **Free practical works:** 826. **Useful titles we collected:** 0
+- **Free practical works:** 826. **Useful titles we collected:** 4
 - **Strong in:** Dengue and Mosquito Control Research; Livestock Farming and Management; Agroforestry and silvopastoral systems; Animal Disease Management and Epidemiology; Agricultural Innovations and Practices; Cardiac Arrest and Resuscitation
 - **Biggest colleges and institutes:** [National University of East Timor](http://www.untl.edu.tl) (Dili); [Universidade da Paz](https://www.unpaz.tl) (Dili); [Universidade Oriental Timor Lorosa'e](https://unital.edu.tl) (Dili); [Dili Institute of Technology](https://dit.edu.tl) (Dili); [Instituto Superior Cristal](https://web.iscjournal.com/) (Dili)
 
 ## Turkey
 
-- **Free practical works:** 299,292. **Useful titles we collected:** 1,907
+- **Free practical works:** 299,292. **Useful titles we collected:** 2,212
 - **Strong in:** Intramuscular injections and effects; Crafts, Textile, and Design; Sunflower and Safflower Cultivation; Heat Transfer Mechanisms; Masonry and Concrete Structural Analysis; Facility Location and Emergency Management
 - **Biggest colleges and institutes:** [Middle East Technical University](https://www.metu.edu.tr) (Ankara); [Ankara University](https://ankara.edu.tr) (Ankara); [Atatürk University](https://atauni.edu.tr) (Erzurum); [Istanbul Technical University](https://www.itu.edu.tr) (Istanbul); [Cukurova University](https://cu.edu.tr) (Adana)
 - **Smaller and practical:** [Black Sea Agricultural Research Institute](https://arastirma.tarimorman.gov.tr/ktae/) (Samsun); [Tarımsal Araştırmalar ve Politikalar Genel Müdürlüğü](https://www.tarimorman.gov.tr/TAGEM) (Ankara); [Aegean Agricultural Research Institute](https://arastirma.tarimorman.gov.tr/etae/Sayfalar/EN/Anasayfa.aspx) (Izmir); [Atatürk Bahçe Kültürleri Merkez Araştırma Enstitüsü](https://arastirma.tarimorman.gov.tr/yalovabahce) (Yalova); [Plant Protection Central Research Institute](https://arastirma.tarimorman.gov.tr/zmmae) (Ankara); [Doğu Akdeniz Geçit Kuşağı Tarımsal Araştırma Enstitüsü](https://arastirma.tarimorman.gov.tr/dagtem) (Kahramanmaraş)
 
 ## Turkmenistan
 
-- **Free practical works:** 275. **Useful titles we collected:** 5
+- **Free practical works:** 275. **Useful titles we collected:** 6
 - **Strong in:** Veterinary Equine Medical Research; Solar-Powered Water Purification Methods; Solar Thermal and Photovoltaic Systems; Irrigation Practices and Water Management; Agricultural Science and Fertilization
 - **Biggest colleges and institutes:** Turkmen State Institute of Architecture and Construction; [Turkmen Agricultural University Named after S.A. Niyazov](http://www.turkmenistan.gov.tm/) (Ashgabat); [Academy of Science of Turkmenistan](http://www.science.gov.tm/en/) (Ashgabat); [Turkmen State Medical University](https://www.tdlu.edu.tm) (Ashgabat); [Turkmen State Power Engineering Institute](http://science.gov.tm/organisations/energy_insitute/) (Mary)
 - **Local keepers:**
@@ -506,7 +506,7 @@
 
 ## Uzbekistan
 
-- **Free practical works:** 58,125. **Useful titles we collected:** 391
+- **Free practical works:** 58,125. **Useful titles we collected:** 430
 - **Strong in:** Tillage Implements and Earthmoving Machinery Design; Water and Land Management; Agriculture and Biological Studies; Engineering and Agricultural Innovations; Silkworms and Sericulture Research; Soil Science and Environmental Management
 - **Biggest colleges and institutes:** [Tashkent Institute of Irrigation and Agricultural Mechanization Engineers](https://www.tiiame.uz) (Tashkent); [Tashkent State Agrarian University](https://tdau.uz) (Tashkent); [Tashkent State Transport University](https://tstu.uz) (Tashkent); [Tashkent State Technical University named after Islam Karimov](https://tdtu.uz/) (Tashkent); [Academy of Sciences Republic of Uzbekistan](https://gov.uz/oz/academy) (Tashkent)
 - **Smaller and practical:** [Forestry Research Institute](http://www.urmon-institut.uz/) (Tashkent); [Institute of Soil Science and Agrochemical Research](https://soil.uz) (Tashkent); [Research Institute of Plant Genetic Resources](https://ugriti.uz) (Tashkent); [Institute of Agriculture and Agrotechnologies of Karakalpakstan](https://tdaunukus.uz) (Nukus); Research Institute of Environment and Nature Conservation Technologies; [Institute of Genetics and Plant Experimental Biology of the Academy Sciences of Uzbekistan](https://genetika.uz) (Qibray)
@@ -517,7 +517,7 @@
 
 ## Vietnam
 
-- **Free practical works:** 52,190. **Useful titles we collected:** 319
+- **Free practical works:** 52,190. **Useful titles we collected:** 384
 - **Strong in:** Agricultural Systems and Practices; Constructed Wetlands for Wastewater Treatment; Rice Cultivation and Yield Improvement; Geotechnical Engineering and Soil Stabilization; Food Drying and Modeling; Animal Disease Management and Epidemiology
 - **Biggest colleges and institutes:** [Vietnam Academy of Science and Technology](https://vast.gov.vn) (Hanoi); [Duy Tan University](https://duytan.edu.vn) (Da Nang); [Can Tho University](https://www.ctu.edu.vn/) (Can Tho); [Vietnam National University Ho Chi Minh City](https://vnuhcm.edu.vn) (Ho Chi Minh City); [Oxford University Clinical Research Unit](http://www.oucru.org/) (Ho Chi Minh City)
 - **Smaller and practical:** [International Center for Tropical Agriculture](https://alliancebioversityciat.org/) (Hanoi); [Field Crops Research Institute](http://fcri.com.vn/?lang=en-US) (Gia Lộc); [Viện Nghiên cứu Rau quả](https://favri.org.vn/index.php/vi/) (Hanoi); [National Institute of Animal Sciences](http://vcn.vnn.vn/) (Hanoi); [Viện Nghiên cứu Nuôi trồng Thủy sản III](http://www.ria3.vn) (Nha Trang); [Hue University of Agriculture and Forestry](http://en.huaf.edu.vn/) (Thuận Nam)
@@ -529,7 +529,7 @@
 
 ## Yemen
 
-- **Free practical works:** 4,831. **Useful titles we collected:** 23
+- **Free practical works:** 4,831. **Useful titles we collected:** 26
 - **Strong in:** Infection Control in Healthcare; Fluoride Effects and Removal; Solar Thermal and Photovoltaic Systems; Dengue and Mosquito Control Research; Insect Pest Control Strategies; Solar-Powered Water Purification Methods
 - **Biggest colleges and institutes:** [Sana'a University](https://su.edu.ye) (Sanaa); [University of Aden](http://www.aden-univ.net/) (Aden); [Thamar University](http://www.tu.edu.ye/) (Dhamār); [University of Science and Technology](https://ust.edu/) (Aden); [Ibb University](https://www.ibbuniv.edu.ye) (Ibb)
 - **Smaller and practical:** [Amran University](https://amu.edu.ye) (‘Amrān); [Lebanese International University](http://www.liuyemen.com/index/) (Sanaa); [Yemen University](https://www.yemenuniversity.com) (Sanaa); [University of Lahej](https://lahejuniversity.net) (Laḩij); [University of Abyan](https://www.abyan-univ.net) (Zinjibar)

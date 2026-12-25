@@ -6,11 +6,11 @@
 
 ## Short answer
 
-- Soak seed in lukewarm water for 1 to 3 hours and keep only the seeds that sink. Wrap them in a damp cloth for 3 days until sprouts appear [F34, F35]. Another fact gives warm water for 30 minutes [F2].
+- Soak seed in lukewarm water for 1 to 3 hours and keep only the seeds that sink. Wrap them in a damp cloth for 3 days until sprouts appear [F34, F35]. For red chilli var. Laris only, another fact gives warm water for 30 minutes [F2].
 - Sow sprouted seed 0.5 cm deep in a small polybag and cover it with a thin layer of compost, moving it before the roots form [F37].
 - Transplant when seedlings are at most 1 month old or have 4 to 5 leaves [F36]. Choose the most vigorous ones [F51].
-- Plant in organized rows, with about 50 cm between ridges and about 30 cm between plants [F54].
-- First harvest comes 70 to 75 days after planting under normal conditions [F47]. The best yield recorded was 150 g per plant [F49].
+- Plant in organized rows, with about 50 cm between ridges and about 30 cm between plants, as described for hand-transplanted criollo chilli in Tantoyuca, Veracruz [F54].
+- First harvest comes 70 to 75 days after planting under normal conditions [F47]. In a survey of seven sites in Ujung Pandang, Makassar, the highest yield recorded was 150 g per plant (Kelurahan Lajangiru) [F49].
 
 ## Dangers
 
@@ -38,12 +38,12 @@
 - Transplant when the rains arrive. In the Tantoyuca, Veracruz community, that was November through January [F50].
 - Seedbed mixes conflict. Use topsoil, compost and mature rice husk charcoal at 2:1:1/4 [F40]. Or use soil and rice husk charcoal at 1:1 in trays [F4]. Or use sand, husk and compost at 2:1:1 [F16].
 - Seed quantity per area is not given. As a seedling purchase reference, a market bundle of about 100 seedlings in a mud ball cost 30 to 50 pesos in Tantoyuca [F53].
-- Leave the planting mix (topsoil, compost, rice husk and NPK at 2:2:1/4, with one spoon of NPK) for 1 to 2 weeks before planting [F41].
+- Leave the planting mix (topsoil, compost, rice husk and NPK at 2:2:1/4, with one spoon of NPK) for at least 1 to 2 weeks before planting, longer if possible, in 30 x 40 cm polybags filled to 2/3 [F41].
 - In a greenhouse trial of red curly chilli var. Jacko, seedlings were moved at 3 weeks old into 20 cm diameter pots [F15].
 
 ## Spacing and depth
 
-- Plant rows 50 cm apart between ridges, with 30 cm between plants [F54].
+- Plant rows 50 cm apart between ridges, with 30 cm between plants, as described for hand-transplanted criollo chilli in Tantoyuca, Veracruz [F54].
 - Sow sprouted seed 0.5 cm deep under a thin compost cover, before roots form [F37]. Transplant depth is not given.
 - Push a bamboo stake 5 to 10 cm from the stem. Stakes are 80 to 100 cm long. Install them early so roots are not damaged [F38].
 - Remove water shoots from the leaf axils below the branch at 7, 14 and 21 days after transplanting [F39].
@@ -83,7 +83,7 @@
 ## Yields to expect with poor and good care, and which varieties did best
 
 - Highest recorded yield: 150 g per plant at Kelurahan Lajangiru, Makassar, rated fairly successful. It had the highest SOP-practice scores of the surveyed sites, though planting was rated only 50% [F49].
-- Jacko tolerated flooding for 1, 3 and 10 days in one greenhouse trial with one variety [F24].
+- Jacko was classed as tolerant of flooding for 1, 3 and 10 days in one greenhouse trial with one variety, but the same study found flooding slowed early growth and delayed flowering (see line 68) [F24].
 - Horizon (cabai besar) reached 100% disease incidence in almost all inoculated treatments, far above Dewata (cabai rawit). This is about disease, not yield [F33].
 
 ## Harvesting, drying and storing

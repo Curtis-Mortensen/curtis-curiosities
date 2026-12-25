@@ -32,3 +32,4 @@ Only add to this file. Never rewrite what is already here.
 
 - Approved by Curtis: 10% more of the weekly usage, on Haiku. The week stood at 81%, so helpers stop at 90%, which leaves the last point for the supervisor and helpers still running.
 - First the crop cards by climate, from field trials in many languages. What is left goes to unread titles and thin topics.
+- Outcome: 76 crop cards, 14 thin-topic cards, all titles judged and a second danger check, for about 7 of the 10 points.

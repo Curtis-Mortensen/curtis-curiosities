@@ -1,0 +1,221 @@
+{
+ "question": "How do we grow sweet potato by hand in tropical places with a dry season, and how much will we get?",
+ "parts": [
+  "When to sow or plant, and how much seed",
+  "Spacing and depth",
+  "Feeding the soil with manure, compost, ash and legumes",
+  "Water: when it matters most, and how much",
+  "Weeds, pests and disease: signs, losses, and control by hand",
+  "Yields to expect with poor and good care, and which varieties did best",
+  "Harvesting, drying and storing"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Climate change impacts on sweet potato in Uganda (Uganda, 2020, in English)",
+   "link": "https://centaur.reading.ac.uk/91014/",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "This work is licensed under the Creative Commons Attribution-NonCommercial-NonDerivative 4.0 International License. (http://creativecommons.org/licenses/by-nc/4.0/). © Walker Institute 2020.",
+   "facts_kept": 0
+  },
+  {
+   "id": "S2",
+   "title": "Orange-fleshed sweet potato drought-tolerance breeding and cropping systems (Sub-Saharan Africa, 2020, in English)",
+   "link": "https://doi.org/10.3389/fsufs.2020.00050",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 15
+  }
+ ],
+ "facts": [
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Root formation on freshly planted cuttings is best at a soil water content of 80% of field capacity.",
+   "quote": "Root formation on freshly planted cuttings is optimal at a soil water content of 80% of field capacity.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "freshly planted cuttings; establishment period",
+   "part": 4,
+   "id": "F1",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Plan for about 500 mm of water over a 4-month period under typical semi-arid growing conditions.",
+   "quote": "The crop requires 500 mm of water for a 4-month period under",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "typical semi-arid growing conditions (per the cited sources)",
+   "part": 4,
+   "id": "F2",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Sweetpotato root yields can be significantly reduced when irrigation drops below 30% of crop evapotranspiration (ETc).",
+   "quote": "significantly reduced when irrigation levels drop below 30% of the crop evapotranspiration (ETc)",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "irrigated sweetpotato in SSA and the USA studies cited",
+   "part": 4,
+   "id": "F3",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Under water-scarce conditions, deficit irrigation at 40% of the crop water requirement can be recommended.",
+   "quote": "thereby implying that deficit irrigation at 40%",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "water-scarce conditions; results from South Africa and Ethiopia, where yields at 60% and 100% ETc did not differ significantly",
+   "part": 4,
+   "id": "F4",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Use a crop coefficient of 1.1–1.2 at mid-season and 0.80 at the end of the season when estimating sweetpotato water needs.",
+   "quote": "1.1–1.2; at end of the season: 0.80, with peak rates of crop",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "dry area of Mozambique (Gomes and Carr, 2003); stated as consistent across wet and dry seasons",
+   "part": 4,
+   "id": "F5",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Applying moderate rates of NPK plus poultry manure nearly doubled sweetpotato yields, while high rates of either alone raised yields only about 50%.",
+   "quote": "by applying moderate rates of NPK and poultry manure, while yields increased by only 50%",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "as reported from Agbede (2010)",
+   "part": 3,
+   "id": "F6",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Intercropping sweetpotato with pigeon pea or yam bean can improve the nitrogen supply to the sweetpotato.",
+   "quote": "For instance, intercropping sweetpotato with legumes such as pigeon pea or the yam bean (Karuniawan, 2004) could improve",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "as a cropping-system option where fertilizer is not applied directly to sweetpotato",
+   "part": 3,
+   "id": "F7",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Sweet potato virus disease can cause 65 to 90% root yield losses in field trials.",
+   "quote": "In field trials in Uganda, SPVD resulted in 65 to 90% root yield losses",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "field trials in Uganda",
+   "part": 5,
+   "id": "F8",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Sweetpotato weevils (Cylas spp.) can cause yield losses up to 100% and are the most important sweetpotato pest in SSA.",
+   "quote": "are the most important pest of sweetpotato in SSA with yield losses up to 100%",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "sub-Saharan Africa",
+   "part": 5,
+   "id": "F9",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Harvest earlier, before soils dry and crack, to reduce weevil infestation.",
+   "quote": "farmers can reduce weevil infestation by earlier harvesting",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "weevil control; per van Vugt and Franke (2018)",
+   "part": 5,
+   "id": "F10",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Remove and destroy diseased plants (rogueing), rotate crops and separate plots to control virus and weevil problems.",
+   "quote": "diseased plants (rogueing), crop rotation and plot separation",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "field sanitation for virus and weevil control",
+   "part": 5,
+   "id": "F11",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Plant clean, disease-free planting material, since planting material is paramount for good yields.",
+   "quote": "planting material is, therefore, paramount for good yields.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "sweetpotato, a vegetatively propagated crop",
+   "part": 5,
+   "id": "F12",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Improved crop management can raise existing sweetpotato yields 2–4 times.",
+   "quote": "existing sweetpotato yields can be increased 2–4 times",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "improved crop management systems in SSA farming systems, per the review",
+   "part": 6,
+   "id": "F13",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Early maturing sweetpotato cultivars with a growing period under 4 months escape drought.",
+   "quote": "Early maturing cultivars (< 4 month growing period) that escape drought",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "early-maturing cultivars; also serve humid environments with small landholdings",
+   "part": 6,
+   "id": "F14",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "For early-maturing cultivars with discontinuous root formation, harvest most roots within a few weeks, then eat, store or sell them.",
+   "quote": "within a few weeks, and must be eaten, stored post-harvest",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "early-maturing cultivars with discontinuous root formation",
+   "part": 7,
+   "id": "F15",
+   "usefulness": 3
+  }
+ ],
+ "quotes_not_found": 0,
+ "rejected_by_checker": [
+  {
+   "id": "S2/7",
+   "why": "Adds 'on soils deficient in potassium'; the passage never states the soils' potassium status."
+  }
+ ]
+}

@@ -30,7 +30,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 |---|---|---|
 | The field's previous crop was rice or groundnut | Do not sow groundnut there (rice or groundnut as previous crop is not recommended); use winter cereal or potato ground instead. Groundnut should not return to the same land more often than once in three or four years | [F3, F4, F58] |
 | Seed is unshelled | For well-cleaned, good-grade unshelled seed (about 70% kernels), allow at least one-third more seed by weight; unshelled seed may be soaked overnight to hasten germination (never soak shelled seed) | [F51, F52] |
-| Thin, sandy or low-fertility soil | Complete fertilizer at 300–500 lb per acre may be used to advantage; it is usually applied just before planting, and applying it 3–4 days ahead mixes it better with the soil, keeping it off the seed | [F56, F57] |
+| Thin, sandy or low-fertility soil | Complete fertilizer at 300–500 lb per acre may be used to advantage; it is usually applied just before planting, and if applied 3–4 days ahead it mixes better with the soil; precautions should be taken to keep fertilizer from direct contact with the seed | [F56, F57] |
 | Two rainy seasons | Sow straight after harvest, using non-dormant, rosette-resistant varieties | [F22, F21] |
 | Light sandy loam, or a Spanish small-top / large-top sort | Light sandy loam (Pee Dee station trial, Spanish and Virginia Bunch): 3 in apart in rows, 30 in between rows. Spanish small-top: 30 in rows. Large-top kinds (e.g., Virginia Runner): 36 in rows | [F54, F53] |
 | Annual rainfall under 19 inches | Expect fair yields without irrigation | [F59] |
@@ -71,7 +71,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 - Start cultivating as soon as the rows can be followed, and continue until vines cover most of the ground. [F61]
 - Once the soil is reasonably dry after heavy rain, stir the surface; in dry weather, use a soil or dust mulch to conserve moisture. [F60]
-- Fusarium solani trial: soak seed in the oxide solution, then add it again after 15 and 30 days; this timing gave the best results. [F31]
+- Fusarium solani trial: soak seed in the oxide solution, then add oxides again after 15 and 30 days; this timing gave the highest pod count and plant height averages in that trial (concentration not stated). [F31]
 - Same trial: best pod count was 15.63 per plant (nano ZnO, third addition), against 20 in the uninfected control. [F33]
 - Same trial: average plant height across oxides was 93.61 cm with the third addition, higher than seed soak alone. [F32]
 - Rosette: plant KH-149-A, which is rosette-resistant. [F21]
@@ -88,7 +88,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Wettest zones: RMP hybrids with 135–140-day cycles. [F23]
 - Seed oil: Mumtoz 54.0% under control and 53.6% under drought; highest among the table rows shown (rows 1-6 not in the excerpt). [F35]
 - Seed oil stable or high under drought: Mumtoz, K-137, K-161, Salomat, K-80, K-186; these are judged on oil % only, so yield and total oil yield must also be checked before choosing them. [F37]
-- K-25 showed the largest oil loss under drought, 48.4% to 44.6%. [F36]
+- K-25 showed the largest oil loss among the varieties whose figures are shown in the excerpt (Krasnodar's values not shown), 48.4% to 44.6%. [F36]
 
 ## Harvesting, drying and storing
 

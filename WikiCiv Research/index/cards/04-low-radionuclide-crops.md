@@ -15,15 +15,15 @@
 ## Dangers
 
 - Lichens and mosses accumulate and retain relatively high levels of fallout radionuclides. Caesium accumulates in some fungi, including edible species, but not all. [F15]
-- Leafy vegetables and grassland herbs on peat and organic soils have a geometric mean soil-to-plant ratio of about 3.0. [F79] These are rough ranges, not fixed values. [F81]
+- Leafy vegetables and grassland herbs on organic soils and peat (aerobic to waterlogged) have a global geometric mean radiocaesium concentration ratio (plant-to-soil) of about 3.0, with a 5–95th-percentile range of about 0.1 to 100. [F79] These are descriptive summaries, not universal coefficients. [F81]
 - Maize caesium transfer increases significantly under hot, arid conditions. [F66]
 - In garden soil conditioned with wood ash, strontium-90 is the critical scenario for the most exposed population group under default dose-conversion parameters, because transfer from soil to vegetation is relatively high. [F47]
 - Do not start any remedial measure without guidance from the appropriate radiological protection or public health authority. [F27]
 
 ## What to do
 
-1. After a fallout episode, choose cereals first for caesium, since they had the lowest standard transfer factor on sandy and clay soil and were below tubers on loamy soil. [F7, F8, F9, F17]
-2. For strontium, on loamy and clay soil prefer cereals or tubers over green vegetables and grass; on sandy soil the standard values for these crops were similar (0.055–0.092). Other things being equal, legumes took up more strontium than fruit or cereal crops, depending on species and variety. [F9, F10, F11]
+1. After a fallout episode, and only with guidance from the appropriate radiological protection or public health authority, choose cereals first for caesium: under standard conditions they had the lowest transfer factor on sandy and clay soil and were below tubers on loamy soil. [F7, F8, F9, F17]
+2. For strontium, and only with guidance from the appropriate radiological protection or public health authority, under standard conditions cereals or tubers had lower standard transfer factors than green vegetables and grass on loamy and clay soil; on sandy soil the standard values for these crops were similar (0.055–0.092). Other things being equal, legumes took up more strontium than fruit or cereal crops, depending on species and variety. [F9, F10, F11]
 3. Use potassium fertilizer to lower caesium uptake. Potassium at 100–250 kg/ha usually cut soil-to-grass transfer by 20–50%. [F21, F59]
 4. Use liming or raise soil pH to reduce strontium uptake. Phosphates also reduce strontium availability. [F20, F42]
 5. Check soil exchangeable potassium. In Fukushima wheat, grain contamination was below detection when soil exchangeable K was above about 25 mg K2O per 100 g soil. [F83] Japanese guidance (MAFF, NARO and NIAES 2015) recommends exchangeable K above 208 mg/kg for suppressing caesium absorption. [F87]
@@ -39,12 +39,12 @@ Transfer factors (dimensionless), standard conditions:
 
 | Crop | Soil | Caesium-134/137 | Strontium-89/90 | Facts |
 |---|---|---|---|---|
-| Cereals | Sandy | 0.016 | — | [F7] |
+| Cereals | Sandy | 0.016 | 0.090 | [F7] |
 | Cereals | Loamy | 0.014 | 0.19 | [F9] |
-| Cereals | Clay | 0.011 | — | [F8] |
-| Tubers | Sandy | 0.028 | — | [F7] |
+| Cereals | Clay | 0.011 | 0.13 | [F8] |
+| Tubers | Sandy | 0.028 | 0.055 | [F7] |
 | Tubers | Loamy | 0.021 | 0.13 | [F9] |
-| Tubers | Clay | 0.014 | — | [F8] |
+| Tubers | Clay | 0.014 | 0.066 | [F8] |
 | Grass | Sandy | 0.041 | — | [F7] |
 | Grass | Clay | — | 1.2 | [F10] |
 | Green vegetables | Sandy | 0.098 | — | [F7] |
@@ -55,13 +55,13 @@ Syria field study, Cs-137 transfer factors (dimensionless):
 
 | Crop | Aridisol | Inceptisol | Facts |
 |---|---|---|---|
-| Cereal grain | 0.002 | 0.0012 | [F48] |
-| Broad bean | 0.0075 | 0.0047 | [F50] |
-| Mixed vegetables (cabbage, spinach) | 0.012 | 0.009 | [F51] |
-| Alfalfa | 0.022 | 0.013 | [F58] |
-| Potato tubers | 0.027 | 0.011 | [F49] |
+| Cereal grain (Cs-137; Syria, field; aridisol / inciptisol) | 0.002 | 0.0012 | [F48] |
+| Broad bean (Cs-137; Syria, field; aridisol / inciptisol) | 0.0075 | 0.0047 | [F50] |
+| Mixed vegetables (cabbage, spinach) (Cs-137; Syria, field; aridisol / inciptisol) | 0.012 | 0.009 | [F51] |
+| Alfalfa (Cs-137; Syria, field; aridisol / inciptisol) | 0.022 | 0.013 | [F58] |
+| Potato tubers (Cs-137; Syria, field; aridisol / inciptisol) | 0.027 | 0.011 | [F49] |
 
-Maize, Plavsk hotspot, Cs-137 transfer factors: grain 6.2 × 10⁻³ and stems and leaves 3.8 × 10⁻². [F64]
+Maize, Plavsk hotspot (one 2021 field study; Pioneer P7515 on clayey Luvic Chernozem), Cs-137 transfer factors estimated as: grain 6.2 × 10⁻³ and stems and leaves 3.8 × 10⁻². [F64]
 
 Central Europe post-Chernobyl estimate, Cs-137 (Bq/kg): cereals 1.6, potatoes and fruits 1, green vegetables 4. This is an estimate, not a measurement, based on assumed deposit and transfer factors, and is not directly comparable to the transfer-factor tables above. [F12, F13]
 
@@ -69,8 +69,8 @@ SPADE model, 30 MBq/m² spike, Cs-137 (fresh weight):
 
 | Crop | Harvested after (days) | Year 1 | Year 2 | Year 3 | Facts |
 |---|---|---|---|---|---|
-| Cereals (MBq/kg; harvested after 120 days; spike deposit 30 MBq/m²) | 4.8 | 0.4 | 0.2 | [F22] |
-| Leafy green vegetables (MBq/kg; harvested after 200 days; spike deposit 30 MBq/m²) | 2.6 | 0.006 | 0.008 | [F23] |
+| Cereals (MBq/kg fresh weight; SPADE model prediction, Cs-137 only; harvested after 120 days; spike deposit 30 MBq/m²) | 4.8 | 0.4 | 0.2 | [F22] |
+| Leafy green vegetables (MBq/kg fresh weight; SPADE model prediction, Cs-137 only; harvested after 200 days; spike deposit 30 MBq/m²) | 2.6 | 0.006 | 0.008 | [F23] |
 
 In this model, cereals were higher than leafy greens in year 1 (4.8 vs 2.6 MBq/kg fresh weight), though harvest timing differs (120 vs 200 days). [F22, F23]
 

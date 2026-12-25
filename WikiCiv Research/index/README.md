@@ -1,6 +1,6 @@
 # The index: start here
 
-72 answer cards for a community rebuilding after a global catastrophe: 21 finished cards, 26 test cards made to find out which sources work best, and 25 "life" cards on questions where a mistake can kill. For the wider map of 662 topics, see [the atlas](../atlas/README.md). Statements carry a fact number that leads to an exact quote and its source. The few lines without one are marked as a reviewer's note or as our own test.
+162 answer cards for a community rebuilding after a global catastrophe: 21 finished cards, 26 test cards made to find out which sources work best, 25 "life" cards on questions where a mistake can kill, 14 cards on thin topics, and [76 crop cards by climate](crop-cards.md). For the wider map of 662 topics, see [the atlas](../atlas/README.md). Statements carry a fact number that leads to an exact quote and its source. The few lines without one are marked as a reviewer's note or as our own test.
 
 **These cards are a starting point, not a manual.** AI wrote and checked them. No human expert has. Before staking a life on one, read the quoted source and ask someone who knows the subject.
 
@@ -49,7 +49,30 @@
 | [Lead-acid batteries](cards/69-lead-acid-batteries.md) | Fair. Leans on a 1922 book | Charging voltages |
 | [Burying the dead](cards/70-burying-the-dead.md) | Good on graves | Recording who died |
 
+### Fourteen cards for thin topics
+
+Topics that had no good source before. The larger model chose five or six books for each, read every card and added safety notes.
+
+| Card | How useful | Main gap |
+|---|---|---|
+| [Rope and string](cards/73-making-rope.md) | Fair | How to whip rope ends |
+| [Pack animals and harness](cards/74-pack-animals-and-harness.md) | Fair. Leans on army mule manuals | Treating a sore, feed on the march |
+| [Small wooden boats](cards/75-small-wooden-boats.md) | Fair | Sailing and weather |
+| [Ink and printing](cards/76-ink-and-printing.md) | Good on ink, weak on printing | Setting type and running a press |
+| [A bread oven](cards/77-bread-oven.md) | Good | Judging heat without a thermometer |
+| [Tar, pitch and turpentine](cards/78-tar-and-pitch.md) | Fair | How to burn a tar kiln, step by step |
+| [Shock and grief](cards/79-shock-and-grief.md) | Fair. Not a stand-in for a trained helper | What to do when no help can be reached |
+| [Fair rationing](cards/80-fair-rationing.md) | Fair. Based on wartime India | Amounts per person of each food |
+| [Spacing births](cards/81-spacing-births.md) | Fair. Read its safety notes first | How often counting methods fail |
+| [Tuberculosis at home](cards/82-tuberculosis-at-home.md) | Fair. Some sources are old, so read its safety notes first | Doses for children |
+| [Crutches and wheelchairs](cards/83-crutches-and-wheelchairs.md) | Good | Sizes in centimetres, walkers |
+| [A town fire watch](cards/84-town-fire-watch.md) | Fair. Some figures are from 1876 | Preventing fires, running bucket lines |
+| [Grease and oil](cards/85-grease-and-oil.md) | Fair | Testing thickness, rendering lard |
+| [Teaching adults to read](cards/86-teaching-adults-to-read.md) | Fair | Teaching letter sounds, scoring tests |
+
 ## Grow food
+
+**Growing one crop?** See [the 76 crop cards](crop-cards.md), sorted by crop and climate.
 
 | Card | How useful | Main gap |
 |---|---|---|
@@ -114,6 +137,7 @@ A free crop model (WOFOST) was compared with 19 real irrigated wheat harvests in
 
 | File | What it holds |
 |---|---|
+| [crop-cards.md](crop-cards.md) | The table of crop cards. Their facts are in `facts/crops/` |
 | `facts/` | Every checked fact, including many not used on a card, and the claims the checker rejected |
 | [audited-lines.csv](audited-lines.csv) | Card lines the last check corrected or removed, and why |
 | [nz-wheat-trials.csv](nz-wheat-trials.csv), [nz-model-test.csv](nz-model-test.csv) | Real harvests, and the model test |

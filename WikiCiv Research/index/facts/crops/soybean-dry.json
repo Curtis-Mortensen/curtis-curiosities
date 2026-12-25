@@ -1,0 +1,540 @@
+{
+ "question": "How do we grow soybean by hand in dry places, and how much will we get?",
+ "parts": [
+  "When to sow or plant, and how much seed",
+  "Spacing and depth",
+  "Feeding the soil with manure, compost, ash and legumes",
+  "Water: when it matters most, and how much",
+  "Weeds, pests and disease: signs, losses, and control by hand",
+  "Yields to expect with poor and good care, and which varieties did best",
+  "Harvesting, drying and storing"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Repeated cropping of soybean and mung bean grain yield (Uzbekistan, 2024, in Russian)",
+   "link": "https://talqinvatadqiqotlar.uz/index.php/tvt/article/view/2685/1443",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 4
+  },
+  {
+   "id": "S2",
+   "title": "Methods for growing soybean on moderately saline soils (2023, in Uzbek)",
+   "link": "https://zenodo.org/record/7999782",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 10
+  },
+  {
+   "id": "S3",
+   "title": "Sowing date trials for maize, sorghum, cowpea and soybean (Uzbekistan, 2026, in Uzbek)",
+   "link": "https://doi.org/10.66073/refocus-conf/1049",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 11
+  },
+  {
+   "id": "S4",
+   "title": "Soybeans: Culture and Varieties (USA, 1927)",
+   "link": "https://archive.org/details/CAT10310637",
+   "found_through": "hand-picked",
+   "arm": "handbooks",
+   "licence": "not stated",
+   "facts_kept": 8
+  },
+  {
+   "id": "S5",
+   "title": "Soya and other leguminous crops, Agrodok",
+   "link": "https://cgspace.cgiar.org/items/f6f198ba-12b2-4904-876e-124db69e2415",
+   "found_through": "hand-picked",
+   "arm": "handbooks",
+   "licence": "not stated",
+   "facts_kept": 5
+  }
+ ],
+ "facts": [
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Mung bean grown with no mineral fertilizer (N0P0K0 kg/ha) gave an average grain yield of 11,4 s/ga over 3 years.",
+   "quote": "Mosh ekinida ma’dan o‘g‘itlarni N0P0K0 kg/ga me’yorda qo‘llanilgan nazorat (1) variantida don hosili tadqiqot yillariga mutanosib ravishda 11,2; 11,7 va 11,4 s/ga ni, 3 yilda o‘rtacha 11,4 s/gani tashkil etganligi aniqlandi.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Mung bean as repeat crop after winter wheat, irrigated typical gray soils (bo‘z tuproq) of Tashkent region; control variant with N0P0K0 kg/ga; 3-year average",
+   "part": 6,
+   "id": "F1",
+   "usefulness": 0
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "For mung bean, apply N50P90K60 kg/ha together with a liquid NPK-plus-micronutrient suspension three times in the growing season, at sprouting, flowering and podding.",
+   "quote": "N50P90K60 kg/ga hamda tarkibida NPK va mikroelementlari bo‘lgan suyuq holdagi o‘g‘it suspenziya sifatida amal davrida (maysalash, gullash va dukkaklash) 3 marta qo‘llanilganda (6-var)",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Mung bean, irrigated typical gray soils of Tashkent region; the best-yielding variant (6-var) in this trial",
+   "part": 3,
+   "id": "F2",
+   "usefulness": 0
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "For mung bean, raising the nitrogen fertilizer rate did not give a positive yield effect.",
+   "quote": "Azotli o‘g‘itlar me’yori ortishi mosh ekini uchun ijobiy samara bermasligi kuzatildi.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Mung bean, irrigated typical gray soils of Tashkent region; tested in this trial with NPK rates from N25 to N75 kg/ha",
+   "part": 3,
+   "id": "F3",
+   "usefulness": 0
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Mung bean and soybean are sown as a repeat (double) crop after winter wheat.",
+   "quote": "mosh va soya takroriy ekin sifatida kuzgi bug‘doydan keyin ekilgan bo‘lib",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Irrigated typical gray soils (bo‘z tuproq) of Tashkent region",
+   "part": 1,
+   "id": "F4",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "In the Fergana trial on moderately saline soil, soybean was sown on 20 July 2020, with the Orzu, Nafis and Nena varieties.",
+   "quote": "2020 yil 20 iyulda Farg‘ona viloyatining o‘rtacha sho‘rlangan tuproqlariga uch xil – “Orzu”, “Nafis” va “Nena” navlari ekildi.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Fergana region trial on moderately saline soil; this is the sowing date reported for that trial only",
+   "part": 1,
+   "id": "F5",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "In Khorazm, soybean was sown in the March dekada (a ten-day period of March), and the crop ripened at the end of May.",
+   "quote": "mart oyining dekada-sida ekib, may oyining oxirida hosili pishib yetildi.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Khorazm region, moderately saline soil, Orzu and Nena varieties",
+   "part": 1,
+   "id": "F6",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "In the Khorazm trial, soybean seedlings emerged on 18 to 20 March.",
+   "quote": "soya maysalari 18-20 mart sanalarida unib chiqdi",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Khorazm trial sown in March on moderately saline soil",
+   "part": 1,
+   "id": "F7",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "In Khorazm, frequent unexpected frosts in March threaten young soybean seedlings.",
+   "quote": "Xorazm viloyatida mart oyida tez-tez kutilmagan sovuqlar kuzatilgani uchun yoshgina soya maysalarning",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Khorazm region, March sowing",
+   "part": 1,
+   "id": "F8",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Spread phosphorus fertilizer on the soil before sowing the soybean seed.",
+   "quote": "Soya urug‘larini ekishdan oldin tuproqqa fosforli o‘g‘it me’yorlari bo‘yicha sepildi.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Trial method on moderately saline soil; the document gives no kg/ha figure in this sentence",
+   "part": 3,
+   "id": "F9",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "The highest grain yield came from plots given 100 kg of pure phosphorus per hectare.",
+   "quote": "eng yuqori don hosili bir gektar maydonga 100 kg fosfor berilgan variantlar-dan olindi",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Pure phosphorus (sof holda), moderately saline soil, Orzu and Nena trial; the four tested rates were 50, 75, 100 and 150 kg",
+   "part": 3,
+   "id": "F10",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Raising phosphorus from 100 kg to 150 kg per hectare gave no large increase in grain yield, so 100 kg was judged the best rate.",
+   "quote": "Fos-for miqdori 150 kg. ga oshirilganda, bir gektardan olingan don hosilida katta farq sezilmadi",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Moderately saline soil trial with Orzu and Nena",
+   "part": 3,
+   "id": "F11",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "With 100 kg of phosphorus per hectare, the Orzu variety yielded 18 s/ga of grain and the Nena variety yielded 21 s/ga.",
+   "quote": "va “Orzu” navida 18 s/ga don olingan bo‘lsa, “Nena” navida 21 s/ga ni tashkil etdi",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Best phosphorus rate (100 kg/ha) in the moderately saline soil trial; the document's own unit s/ga is kept",
+   "part": 6,
+   "id": "F12",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "With no phosphorus fertilizer, Orzu yielded 13.7 s/ga and Nena yielded 14.6 centners (syentner) of grain per hectare.",
+   "quote": "bir gektardan 13,7 s/ga “Orzu” navi, “Nena” navi esa 14,6 syentner don hosili berdi",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Control plots with no phosphorus fertilizer, moderately saline soil trial",
+   "part": 6,
+   "id": "F13",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Phosphorus fertilizer increases the cold tolerance of young soybean plants.",
+   "quote": "fosforli o‘g‘itlar o‘simlikning sovuqqa chidamlili-gini oshiradi",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Stated for the trial sowing in March in Khorazm where unexpected frosts occur",
+   "part": 1,
+   "id": "F14",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "In the northern Karakalpakstan trial, soybean was sown on 10 April, 20 April and 30 April.",
+   "quote": "экиш муддатлари бўйича 10 апрел, 20 апрел ва 30 апрел саналарида экилди.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Northern Karakalpakstan research farm trial, 2024-2025; sowing dates 10, 20 and 30 April",
+   "part": 1,
+   "id": "F15",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "With sowing on 10 April, soybean seedlings emerged in 17 days.",
+   "quote": "10 апрел муддатида экилган вариантларда ниҳолларнинг униб чиқиши маккажўхори экинида уруғнинг экишдан униб чиқишигача бўлган давр 22 кунни, оқ жўхорида 20 кунни, ловияда 17 кунни ва сояда 17 кунни ташкил этди.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Sowing on 10 April in northern Karakalpakstan; days from sowing to emergence",
+   "part": 1,
+   "id": "F16",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "With sowing on 20 or 30 April, soybean seedlings emerged in 9-10 days.",
+   "quote": "ловияда 8-9 кунни ва сояда 9-10 кунни ташкил этди.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Sowing on 20 and 30 April in northern Karakalpakstan",
+   "part": 1,
+   "id": "F17",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Soybean seed needs a soil temperature of about 7-9 °C to germinate, and cold early-April soil delays emergence.",
+   "quote": "уруғнинг униб чиқиши учун зарур тупроқ температураси (7-90С) бўлмаганлигидан ҳисобланади.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Northern Karakalpakstan; early April, first and second ten-day periods",
+   "part": 1,
+   "id": "F18",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Soybean reaches the 3-4 leaf stage 17 to 26 days after sowing, depending on sowing date.",
+   "quote": "маккажўхорида 18 кундан 27 кунгача, оқ жўхорида 17 кундан 27 кунгача, ловияда 16 кундан 25 кунгача ва сояда 17 кундан 26 кунгача даврни ташкил этди.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Sowing dates 10, 20 and 30 April in northern Karakalpakstan",
+   "part": 1,
+   "id": "F19",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Soybean reaches the 6-8 leaf stage 32 to 36 days after sowing.",
+   "quote": "ловияда 30 кундан 36 кунгача ва сояда 32 кундан 36 кунгача даврни ташкил этди.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Sowing dates 10, 20 and 30 April in northern Karakalpakstan",
+   "part": 1,
+   "id": "F20",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Soybean pod-setting stage occurred in 54 to 57 days.",
+   "quote": "ловияда 51-54 кун ва сояда 54-57 кун оралигида",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Sowing dates 10, 20 and 30 April in northern Karakalpakstan",
+   "part": 1,
+   "id": "F21",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Soybean reached milk ripeness in 73 to 78 days.",
+   "quote": "маккажўхорида 86-89 кун, оқ жўхорида 78-84 кун, ловияда 74-76 кун, сояда 73-78 кун оралигида ўзгариши кузатилди.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Sowing dates 10, 20 and 30 April in northern Karakalpakstan",
+   "part": 1,
+   "id": "F22",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Soybean reached full ripeness in 116 to 120 days.",
+   "quote": "ловияда 119-125 кун, сояда 116-120 кун оралигида ўзгариши кузатилди.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Sowing dates 10, 20 and 30 April in northern Karakalpakstan",
+   "part": 1,
+   "id": "F23",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Sowing soybean on 10 April lengthened its whole growing period by up to 5 days compared with the 20 and 30 April sowings.",
+   "quote": "ловияда 3 кунгача ва сояда 5 кунгача ортиши кузатилди.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Northern Karakalpakstan; 10 April sowing compared with 20 and 30 April sowings",
+   "part": 1,
+   "id": "F24",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "The soybean trial stand was 60 thousand plants (туп).",
+   "quote": "4 Соя 60 минг туп  20.04  10  17  34  54  57  73  86  116",
+   "context_quote": "Экинларнинг ўсув ривожланиш даврлари бўйича қўрсаткичлар таҳлиллари — columns: № | Экин турлари | Униб чиқишдан тўлиқ пишишгача, кун | мум пишишгача, кун | сут пишишгача, кун | шохланишгача, кун | 6-8 барггача, кун | гуллашгача, кун | дуккаклашгача, кун | Сўта, рўвак ва 3-4 барг ва (headings partly garbled in source)",
+   "kind": "data",
+   "limits": "Soybean row of the phenology table; the document does not state the area unit for the plant count",
+   "part": 2,
+   "id": "F25",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "handbooks",
+   "claim": "Mosaic disease can reduce soybean seed yield by 30 to 75 per cent.",
+   "quote": "The yield of seed is reduced 30 to 75 per cent by mosaic.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Soybean plants infected with mosaic disease; range as reported in this 1927 bulletin",
+   "part": 5,
+   "id": "F26",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "handbooks",
+   "claim": "Save seed only from healthy plants, because seed selected from healthy plants produces mosaic-free seedlings.",
+   "quote": "while seed selected from healthy plants produce mosaic-free seedlings.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Mosaic control by seed selection; applies to the mosaic-transmitting varieties named in the document",
+   "part": 5,
+   "id": "F27",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "handbooks",
+   "claim": "Wilt shows as yellowing (chlorosis) and shedding of leaves or leaflets, followed by death of the plant.",
+   "quote": "The disease is characterized by a chlorosis and shedding of the leaves or leaflets, followed by the death of the plants.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Soybean Fusarium blight or wilt disease",
+   "part": 5,
+   "id": "F28",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "handbooks",
+   "claim": "Expect more wilt-diseased plants in coarse, sandy soils than in other soils.",
+   "quote": "the largest proportion of diseased plants occurring in coarse, sandy soils.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Fusarium wilt; soil type effect as observed in the document",
+   "part": 5,
+   "id": "F29",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "handbooks",
+   "claim": "Root rots and other root injuries are believed to increase the percentage of wilt-diseased plants in the field, so avoid damaging roots.",
+   "quote": "Hoot rots caused by Rhisortonia and Sderotium rolfsii and other root injuries are believed to increase materially the percentage of diseased plants in the field.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Fusarium wilt; belief stated in the document, not a measured value",
+   "part": 5,
+   "id": "F30",
+   "usefulness": 3
+  },
+  {
+   "source": "S4",
+   "arm": "handbooks",
+   "claim": "Black Eyebrow soybean variety showed resistance to Fusarium wilt in North Carolina trials.",
+   "quote": "the Black Eyebrow variety was found to show resistance.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "North Carolina Agricultural Experiment Station trials",
+   "part": 6,
+   "id": "F31",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "handbooks",
+   "claim": "The Laredo variety and two unnamed varieties appeared highly resistant to wilt at Monetta, S.C.",
+   "quote": "At Monetta, S. C, the Laredo and two unnamed varieties appeared highly resistant to wilt.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Monetta, S.C.; the two other varieties are unnamed in the document",
+   "part": 6,
+   "id": "F32",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "handbooks",
+   "claim": "The Soysota and Virginia varieties escaped mosaic infection in the reported observations.",
+   "quote": "The Soy- sota and Virginia varieties have escaped infection.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Mosaic disease observations reported in the document; locations not specified in this passage",
+   "part": 6,
+   "id": "F33",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "For soybean at 450,000 plants per hectare, about 65 kg of seed per hectare is needed when seed weight is 9000 seeds per kg.",
+   "quote": "With a seed weight of 9000 seeds/ kg, 65 kg seed/ ha is required with 286 g inoculant.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Soybean (Glycine max) at 450,000 plants per hectare, seed weight 9000 seeds/kg; the document gives this as a calculation example for a trial, not a general hand-planting rule.",
+   "part": 1,
+   "id": "F34",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "Soybean needs 286 g of rhizobium inoculant per 65 kg of seed at 450,000 plants per hectare.",
+   "quote": "65 kg seed/ ha is required with 286 g inoculant.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Soybean at 450,000 plants per hectare with 9000 seeds/kg; the quantity is for that stated calculation only.",
+   "part": 3,
+   "id": "F35",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "Soybean grows in a temperature range of 20–30 °C.",
+   "quote": "soybean, soya bean  Glycine max  700–1000 mm  20o–30 o C",
+   "context_quote": "English name  Scientific name  climate/ water requirements  temperature  soil",
+   "kind": "data",
+   "limits": "Soybean (Glycine max) only; the table gives no growing period for this row.",
+   "part": 1,
+   "id": "F36",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "Soybean needs a climate/water requirement of 700–1000 mm.",
+   "quote": "soybean, soya bean  Glycine max  700–1000 mm  20o–30 o C",
+   "context_quote": "English name  Scientific name  climate/ water requirements  temperature  soil",
+   "kind": "data",
+   "limits": "Soybean only; the document does not state the period over which this amount applies or when water matters most.",
+   "part": 4,
+   "id": "F37",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "If soybean plants do not form active root nodules on their own, treat or inoculate the crop with rhizobium.",
+   "quote": "If the soya plant does not form active root nodules on its own then the crops needs treating or inoculating with rhizobium.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Soya (soybean); applies when nodules are absent or inactive.",
+   "part": 3,
+   "id": "F38",
+   "usefulness": 3
+  }
+ ],
+ "quotes_not_found": 2,
+ "rejected_by_checker": [
+  {
+   "id": "S1/2",
+   "why": "Figures don't reconcile: 19.1 minus control 11.4 is 7.7, not 4.8; the 4.7–4.8 differences look like scanning errors."
+  },
+  {
+   "id": "S2/10",
+   "why": "Ripening dates (Orzu 26-27 May, Nena 2-4 June) belong to the March-sown Khorazm trial, not the July-sown Fergana trial."
+  },
+  {
+   "id": "S3/7",
+   "why": "Source gives 57-61 as days after sowing when flowering occurs, not its duration. 'Lasted for' misstates the measure."
+  },
+  {
+   "id": "S4/3",
+   "why": "Quote cuts off mid-sentence at 'petioles and'; the leaflet and vein symptoms are absent from this quote and passage, appearing only in another passage."
+  },
+  {
+   "id": "S5/6",
+   "why": "Two spacings are listed (60 x 5 and 50 x 2–3); the claim picks one. Scope of 'cultivated using machine' is unclear, so the column cannot be confirmed."
+  }
+ ]
+}

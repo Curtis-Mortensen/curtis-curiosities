@@ -13,7 +13,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Short answer
 
-- Sow about 40 to 60 kg/ha of seed in weed-free dry-seeded rice [F6].
+- Sow about 40 to 60 kg/ha of seed in weed-free dry-seeded rice; this comes from 2012–2013 Bangladesh trials (BRRI dhan49), and results depend on local conditions [F6].
 - In weed-free fields at 40 kg/ha seed, expect about 5.1 to 5.2 t/ha (BRRI dhan49, Bangladesh) [F8]. A Thai trial (RD41) averaged 6.2 to 6.6 t/ha across three water treatments [F4].
 - If transplanting, use 21-day-old seedlings. In one rainfed lowland trial in Ketapang, West Kalimantan, spacing was 25 cm × 25 cm with 3 seedlings per hole [F9, F29, F30].
 - For irrigated rice under most local conditions, tests suggest 40 kg/ha each of nitrogen, phosphorus and potassium, as nutrient, not fertilizer product; no single rate fits all situations [F52].
@@ -32,19 +32,18 @@ From a larger AI model's general knowledge, not from a quoted source.
 |---|---|---|
 | Field is partly weedy at sowing | Raise the seed rate. In partly weedy plots, going from 20 to 100 kg/ha cut weed biomass 41–60% at 35 days after sowing | F7 |
 | Dry season, water level needs managing | Alternate wetting and drying (T2): let water fall to 15 cm below the soil surface, then refill to 5 cm above. Continuous flooding at 10 cm used 57,399 m³/ha | F1, F3 |
-| Seed germination 60–80% in the rag test | Sow more seed than usual to compensate. If below 60%, the rice should probably not be used for seed | F48 |
-| First dry season, RD79, planting after mid-January | Plant by mid-January. Later planting reduces harvest age and yield | F37, F38 |
-| Wet season, choosing an RD79 planting date | Plant early July to early August for relatively high yields. Mid-September gives the shortest harvest (112 days) with moderate yield. May 1 gave the longest harvest (151 days) and lowest yield | F40, F41, F42 |
-| Salt in the jar test stays clumped, not dispersed | Rice is too wet to mill or store. The source gives no re-drying schedule; retest after further drying. Only a well-dispersed result is stated as safe, at 15% moisture or less | F54, F55, F56 |
+| Seed germination 60–80% in the rag test | Sow more seed than usual to compensate. If below 60%, the rice should probably not be used for seed (the source gives an exception, cut off in the excerpt) | F48 |
+| First dry season, RD79 in irrigated Nakhon Sawan, planting after mid-January | Plant by mid-January. Later planting reduces harvest age and yield | F37, F38 |
+| Wet season, choosing an RD79 planting date | Plant early July to early August for relatively high yields (Nakhon Sawan irrigated recommendation). In a pot trial, mid-September gave the shortest harvest (112 days) with moderate yield, and May 1 gave the longest harvest (151 days) and lowest yield | F40, F41, F42 |
+| Salt in the jar test stays clumped, not dispersed | Rice is too wet to mill or store. The source gives no re-drying schedule or retest method. Only a well-dispersed result is stated as safe, at 15% moisture or less | F54, F55, F56 |
 
 ## When to sow or plant, and how much seed
 
 1. Start 3 to 4 days before sowing by cleaning seed in water to remove empty and partly filled grains [F44].
 2. Remove the grains that float, then soak the rest in clean water for 24 hours [F45].
-3. Incubate in a warm, shady place for about three days, in a loosely filled sack (or a leaf-lined basket), moistening several times a day. Sow when radicles have reached the length the source gives (not visible in the supplied excerpt) [F46].
-- Dry-seeded, weed-free: 40 to 60 kg/ha [F6].
+3. Incubate in a warm, shady place for about three days, in a loosely filled sack (or a leaf-lined basket), moistening several times a day. Sow when radicles are about 4 inches long [F46].
+- Dry-seeded, weed-free: 40 to 60 kg/ha, from 2012–2013 Bangladesh trials (BRRI dhan49); results depend on local conditions [F6].
 - Transplanted swamp rice, rough bulk-order estimate: about 1 bushel per acre, a generous figure [F49].
-- Transplant 21-day-old seedlings about one week after the land is leveled [F9]. Dry-bed nursery seedlings are ready from 21 days; wet-bed seedlings grow faster [F50].
 - RD79, irrigated Nakhon Sawan, first dry season: plant early December to early January, for 120 to 123 days to harvest [F37].
 
 ## Spacing and depth
@@ -58,9 +57,9 @@ From a larger AI model's general knowledge, not from a quoted source.
 3. Compost for 60 days in 1 m² pits with fungal inoculum, turning by hand every fortnight [F16].
 4. In the New Delhi trial, add 1% rock phosphate (W/W, by weight) to the straw and poultry manure compost substrate mixture to supply P [F17].
 5. Mix compost or poultry manure into the soil 2 to 5 days before puddling [F20].
-- Compost at 3 Mg/ha plus half the recommended NPK raised soil organic carbon and yield in a two-cycle New Delhi trial. The full-dose compost alternative was 6 Mg/ha [F13].
+- Compost at 3 Mg/ha plus half the recommended NPK raised soil organic carbon versus chemical fertilization alone after two rice–wheat cycles in New Delhi; a yield effect is not confirmed in the excerpt. The full-dose compost alternative was 6 Mg/ha [F13].
 - Green manure: grow Sesbania rostrata for 55 days, then apply 2 Mg/ha (dry weight) 15 days before transplanting [F12].
-- Dolomite lime: 660 g per 2.5 m × 2.5 m plot before planting [F31].
+- Dolomite lime: 660 g per 2.5 m × 2.5 m plot, applied during plot preparation; timing relative to planting is not stated [F31].
 - Compost or straw at 20 t/ha equals 12.5 kg per 2.5 m × 2.5 m plot [F32].
 - NPK, New Delhi full dose: urea 120, superphosphate 80, muriate of potash 60 kg/ha [F18].
 - NPK, Ketapang: urea 200, SP36 and KCl 100 kg/ha; timing of each dose not stated [F33].
@@ -69,7 +68,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 - Nursery: keep dry-bed nursery beds from drying out; if they dry out even one day, seedling growth may be seriously impaired. Build dry-bed nurseries only if someone can water them regularly [F51].
 - To monitor groundwater, bury a perforated PVC pipe 25 cm long and 10 cm in diameter, and install a groundwater level logger (the trial used an electronic logger) [F5].
-- T2: let water fall to 15 cm below the surface, then refill to 5 cm above [F1]. T3: refill to 10 cm above [F2].
+- T2: let water fall to 15 cm below the surface, then refill to 5 cm above [F1]. T3: let water fall to 15 cm below the surface, then refill to 10 cm above [F2].
 - Dry season: continuous flooding at 10 cm used 57,399 m³/ha, the highest of the three treatments [F3].
 - Average grain yield over both seasons: 6.5 t/ha (continuous flooding), 6.6 t/ha (T2), 6.2 t/ha (T3), with no significant difference [F4].
 
@@ -90,9 +89,8 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Harvesting, drying and storing
 
-1. Harvest RD79 from the first dry season at 120 to 123 days [F37]. Most cultivated varieties take 90 to 270 days from germination to harvest [F57].
+1. For RD79 planted in the first dry season (early December to early January), harvest at 120 to 123 days [F37]. Most cultivated varieties take 90 to 270 days from germination to harvest [F57].
 2. Sun-dry threshed rice for 2 to 3 days of uninterrupted sunshine, turning it constantly for even drying [F54].
-3. Run the salt jar test (see Test it yourself): if the salt clumps together, the rice is too wet to mill or store; if it stays well dispersed, moisture is 15% or less and it can be milled or stored in bags [F55, F56].
 4. Measure yield: take ten 1 m² mini-samples, dry and winnow them well, then multiply the sample weight in kg by 1000 to get kg/ha [F53].
 
 ## Test it yourself
@@ -100,7 +98,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 **Rag doll germination test (sow or not):**
 1. Roll 100 grains per rag, using 3 to 5 rags [F47].
 2. Keep the rolled rags in a warm, moist place for five days, moistening the cloth several times each day; if they dry out, the seeds will die [F47].
-3. Read the germination rate. At least 80% is generally considered acceptable for sowing; at 60-80% more seed must be sown to compensate, and below 60% the rice should probably not be used for seed [F48].
+3. Read the germination rate. At least 80% is generally considered acceptable for sowing; at 60-80% more seed must be sown to compensate, and below 60% the rice should probably not be used for seed, unless there is an exception the source cuts off (exception unknown) [F48].
 
 **Salt jar test (dry enough to store):**
 1. Put a handful of grains and a spoonful of ordinary salt in a small screw-top glass jar [F55].

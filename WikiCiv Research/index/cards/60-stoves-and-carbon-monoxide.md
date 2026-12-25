@@ -17,7 +17,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 - Keep combustibles such as wood, clothing and furniture at least 36 in from the stove [F17].
 - Keep an uninsulated single-wall stovepipe at least 18 in from combustibles [F32].
-- Put the chimney top at least 3 ft above the roof exit and at least 2 ft above any roof, building or obstacle within 10 ft [F60, F61].
+- Put the chimney top at least 3 ft above the roof exit and at least 2 ft above any roof, building or obstacle within 10 ft; trees or nearby houses may need more [F60, F61].
 - Always provide a source of fresh air into the room where the stove is used [F42].
 - Install carbon monoxide detectors and smoke alarms as required by the National Fire Code of Canada, and keep a fire extinguisher nearby [F52].
 
@@ -27,7 +27,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Carbon monoxide is colorless, odorless and very poisonous [F15].
 - Never use gasoline, lighter fluid or any petroleum product to start a fire in a stove; an explosion or flashback may occur and the whole house may become part of the blaze [F30].
 - Wood can spontaneously ignite at 200-250 °F, especially after long exposure to drying heat [F47].
-- Burning treated wood or garbage releases toxic fumes [F46].
+- Burning treated wood or garbage releases toxic fumes into the outdoor air and possibly into the room when reloading or backpuffing occurs [F46].
 - Hot ashes can easily start fires [F66].
 - Never connect a wood-burning appliance to an air-cooled chimney [F64].
 
@@ -58,29 +58,29 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Stovepipe must never pass through floors, closets or concealed spaces [F3].
 - Non-combustible floor protector under a heater on a combustible floor: at least 3/8 in thick, or 1/4 in if covered with sheet metal [F34].
 - The sample label's protector extends 18 in to the front and 8 in to the sides and rear [F34].
-- Non-combustible hearth under a solid-fuel stove (masonry or equivalent, one-hour fire resistance): extend 12 in beyond the stove on all sides [F18].
+- Non-combustible hearth under a solid-fuel stove (masonry or equivalent, one-hour fire resistance): extend 12 in beyond the stove on all sides [F18]. Allow 18 in on the side where fuel goes in and ash comes out.
 - Same hearth, fuel and ash access side: extend 18 in [F19].
-- Non-combustible floor pad under a wood stove: at least 18 in in front of the loading door and 8 in beyond the other sides and back [F59].
+- Non-combustible floor pad under a wood stove: at least 18 in in front of the loading door and 8 in beyond the other sides and back; do not install on carpet unless structurally supported so it cannot move, crack or distort [F59].
 - Do not install a floor pad on carpet unless it is structurally supported so it cannot move, crack or distort [F59].
-- Uncertified stove: keep 48 in from combustibles if radiant, or 36 in if surrounded by a jacket with convection air flowing behind it [F55].
-- Wall shield: extend at least 20 in above the appliance top and 18 in beyond each edge [F58].
+- Uncertified stove: lowest CSA B365 clearances to combustibles are 48 in if radiant, or 36 in if surrounded by a jacket with convection air flowing behind it [F55]. Uncertified stoves may be a serious fire hazard and need an experienced professional to interpret or install them.
+- Wall shield: extend at least 20 in above the appliance top and 18 in beyond each edge, with air flowing between the shield and the combustible wall [F58].
 - Chimney through wood-framed roof: leave 2 in clearance between framing and masonry [F2].
-- Chimney through floor or ceiling joists: at least 2 in clearance from combustibles, with firestop 2 in deep [F20, F23].
+- Chimney through floor or ceiling joists: at least 2 in clearance from combustibles, with firestop 2 in deep [F20, F23]. The 2 in firestop depth is a Massachusetts code requirement.
 
 ## Chimney size, height and draught
 
 - The flue should match the appliance flue collar size. Only an experienced technician should decide on a smaller flue [F62].
 - Example: 1 sq ft grate, soft coal, sea level, flat-grate furnace under normal conditions: 8 in round or 8½ by 8½ in rectangular lining, chimney top 22 ft above grate [F5].
 - Burning anthracite instead of soft coal: flue cross-section may be reduced by about 25% [F6].
-- Flat roof: top 3 ft above the roof [F4].
-- Peak roof: top 2 ft above the ridge; a hood may be used if the chimney cannot be built high enough [F4].
+- Flat roof: top at least 3 ft above the roof [F4].
+- Peak roof: top at least 2 ft above the ridge; a hood may be used if the chimney cannot be built high enough [F4].
 - Chimney within 10 ft of the roof peak: extend at least 2 ft above the peak [F35].
 - Flue offsets or bends: no more than 30° from vertical [F7].
 - Stovepipe: no more than two 90-degree turns, and horizontal runs no longer than 6 ft [F36].
 - Lined brick chimney up to 30 ft high: walls 4 in thick [F8].
-- Secure the chimney at each floor level or at least every 10 ft [F22].
+- Under the Massachusetts code, secure the chimney at each floor level or at least every 10 ft [F22].
 - Insulated prefabricated chimney: look for UL 103-HT, rated to withstand 2100 °F [F37].
-- Stove installation needs a No. 12 steel (.11 in) damper [F24].
+- Under the Massachusetts code, stove installation needs a No. 12 steel (.11 in) damper [F24].
 - Do not connect a wood or coal stove to the same flue as a furnace, boiler or water heater [F31].
 - Draught: heat is lost about 1 °F per foot of chimney, so keep the flue hot enough [F26].
 
@@ -95,7 +95,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - The only safe method of creosote removal is chipping it from masonry with a blade or straightened hoe on a pipe or handle, taking care not to knock out mortar or break the liner [F12].
 - Chimney fire, step 1: call the fire department immediately [F27].
 - Chimney fire: close all stove air vents and dampers to cut off the air supply [F41].
-- Chimney fire, step 3: if still burning vigorously, close all openings and draft controls, then squirt a fire extinguisher or throw baking soda onto the fire in the stove; the baking soda travels up the chimney [F28].
+- Chimney fire, step 3: if the fire is still burning vigorously (after step 2, closing all openings and draft controls), squirt a fire extinguisher or throw baking soda onto the fire in the stove; the chemical travels up the chimney and often extinguishes the flame [F28].
 - Fireplace flue fire: cover openings into rooms first so soot does not spread [F11]. Quench the fire on the hearth, then hold a wet rug or blanket over the opening to shut off air [F10].
 - Water thrown on a hot fire may result in steam scalds and may crack the fireplace [F14].
 
@@ -104,9 +104,9 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Always provide a source of fresh air into the room [F42].
 - Never use a petroleum product such as gasoline or lighter fluid to start a fire in a stove [F30].
 - Starting: open the damper and air inlets fully, and light with newspaper and kindling [F29].
-- After about 30 minutes, close the stove air controls to the desired setting [F29].
+- When starting a fire with damper and air inlets fully open, after about 30 minutes close the stove air controls to the desired setting [F29].
 - After the fire catches, let it burn briskly for about 20 minutes to establish a hot bed of coals [F43].
-- When adding wood, open the air vents and let it burn briskly for about 20 minutes again [F43].
+- Once the fire is going, gradually add wood, starting with small sticks and moving to larger pieces, then let it burn briskly for about 20 minutes to establish a hot bed of coals [F43].
 - Overnight burn: be ready to refuel at least an hour before bed [F44].
 - Store removed ashes in a covered metal container in a safe area away from the side of the house [F66].
 
@@ -119,9 +119,9 @@ Tools: flashlight and mirror [F39].
 1. Every two weeks during the first months of use, look at the chimney and stovepipe with the flashlight and mirror [F39].
 2. Check the stovepipe joints for dripping. Very fluid creosote that condenses on a relatively cool surface may be seen dripping from the joints of the stovepipe [F50].
 3. If creosote is more than 1/4 in thick anywhere, clean the chimney [F38].
-4. After a few months, adjust the schedule to how fast creosote builds up [F39]. Also check in spring and fall [F65].
+4. After a few months, adjust the schedule to how fast creosote builds up [F39]. Until you know that rate, check regularly, especially in spring and fall [F65].
 
-Reading the result: creosote forms when surfaces drop below 250 °F [F25]. Dripping fluid creosote means buildup is present [F50].
+Reading the result: creosote forms when surfaces drop below 250 °F [F25]. Dripping fluid creosote shows creosote is condensing on a relatively cool surface [F50]. Creosote is flammable and can ignite as it warms into tar [F25].
 
 ## Write down
 

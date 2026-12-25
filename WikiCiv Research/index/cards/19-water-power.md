@@ -28,7 +28,7 @@
 | 1 in wide at 6¼ in depth | 6.298 cfm | [F17] |
 | 30 in wide at 6.25 in depth, per inch × width | about 189 cfm | [F18] |
 | 30 in wide at 6.25 in depth, 6.28 cfm per inch | 188.4 cfm | [F33] |
-| Rough: 1 sq in of opening | about 1 cfm | [F15] |
+| Rough, for the document's small rectangular weir only: 1 sq in of opening | about 1 cfm | [F15] |
 
 7. Keep a weir watertight on its sides and bottom if it stays in use [F34].
 8. If head is under 25 ft, measurements must be very precise. Consider hiring a surveyor [F35].
@@ -37,7 +37,7 @@
 ## Power formula and real efficiencies
 
 - Theoretical kW = usable cfm × net head (ft) ÷ 709 [F36].
-- Horsepower = cfm × head × 62.5 lb/cu ft ÷ 33,000 ft-lb per minute per hp [F20, F21].
+- Horsepower = cfm × head × 62.5 lb/cu ft ÷ 33,000 ft-lb per minute per hp [F20, F21]. The source's own shortcut is cubic feet per second × feet ÷ 529.
 - A 12.5 kW generator is about 17 hp [F3].
 
 | Type | Efficiency | Source |
@@ -78,14 +78,14 @@
 - If the chart reading for your site is below 100 W, hydro is often not viable [F55].
 - Pump-and-tank teaching unit: leak-test the whole system first [F46]. Place the turbine slightly above the lower tank so it drains back [F47]. Set the lower tank's outlet as low as possible [F48].
 - A 1.5 hp pump at 72 gpm lifting 45 ft fills a 6000-gallon upper tank in about 1.4 hours [F49].
-- Plan 2 hours at 50 gpm from the upper tank [F50]. Expect about 115 W at 84 VDC at 50 gpm. Calculator results may be conservative by up to 20% [F51].
+- Plan 2 hours at 50 gpm from the upper tank [F50]. The source estimates about 115 W at 84 VDC out of the generator at 50 gpm for its own design [F51].
 - Pipe: 1.5 in Schedule 40 for the pump main, 2 in Schedule 40 down to the turbine [F52].
 - Output per rpm: no more than 0.7 W/rpm for standard PowerSpout turbines, 1.0 W/rpm for high-power MPPT versions [F53]. Generator efficiency is above 70%, up to 80% only in ideal conditions [F54].
 
 ## Building an overshot wheel: size, speed and buckets
 
 - Feed water in at the top, just off center. The wheel runs mainly on the weight of water in its buckets [F11].
-- Deliver water by trough or pipe with a suitable spout and gate, at a point 2 ft above the crown of the wheel. This applies to steel overshoots [F27].
+- In practice it is usual to deliver water by trough or pipe with a suitable spout and gate, at a point 2 ft above the crown of the wheel. The source gives this for overshoot wheels made of thin metal, not specifically steel [F27].
 - Cover the wheel-box opening with a coarse screen to keep out leaves and debris while water still flows [F7].
 - Speed-up example: 20 in pulley on the wheel shaft and 4 in on the machine shaft gives five times wheel speed [F8].
 - Installation example: 76 in wheel pulley and 8 in generator pulley gives about nine turns of the generator per wheel turn [F10].

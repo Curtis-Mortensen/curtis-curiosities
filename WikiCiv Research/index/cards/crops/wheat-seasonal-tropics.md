@@ -14,7 +14,6 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Short answer
 - In Haryana, India, wheat is grown during the cold, dry winter season from November to April [F26]. One trial sowed HD 2687 in the last week of November after the October rice harvest [F17].
 - In one IARI New Delhi trial (2007–09), HD 2687 was sown at 80 kg/ha [F17].
-- In Haryana trials, flood-irrigate until 5 cm of water stands in the field at crown root initiation, tillering, jointing and dough stages [F30].
 - Expect 12–15 bushels per acre as a profitable crop in the Australian wheat belt [F51]. Examples: 16 bushels per acre from bare fallow where rainfall is under 14 in [F49], and 28 bushels and 56 lb per acre on fallowed land with 752 points of rain [F52].
 
 ## Dangers
@@ -31,7 +30,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Winter grain sown with a drill, soil not light and dry | Set the drill to 1.5 inches deep; this is better than 2 inches | [F56] |
 | Seed is broadcast by hand | Harrow the ground twice after sowing | [F59] |
 | Rainfall under 14 in (Hopetoun, Victoria, per document) | Bare fallow is called essential in such country, to store moisture from the previous year | [F49, F48] |
-| Soil low in phosphoric acid (Mallee-type land) | Apply superphosphate; in Victoria the usual rate is 56 to 84 lb/acre, with drier districts less and wetter more | [F46, F44] |
+| Soil low in phosphoric acid (Mallee-type land) | Apply superphosphate; in Victoria about 56 lb/acre is the usual amount, averaging 56 to 84 lb/acre, with drier districts using less and wetter districts more | [F46, F44] |
 | Bleached spikes, awns brown to whitish | Score blast with the Maciel scale (awns not counted); in pot trials, garlic extract sprayed at four growth stages performed best and might be used | [F12, F13, F16, F10] |
 
 ## When to sow or plant, and how much seed
@@ -55,20 +54,20 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Feeding the soil with manure, compost, ash and legumes
 - Pot total dose, per 10 kg pot: 1 g urea, 0.83 g triple superphosphate, 0.2 g muriate of potash, 0.54 g gypsum and 0.1 g boric acid [F6].
 - At pot preparation, apply one third of the urea plus all the TSP, MOP, gypsum and boric acid [F4].
-- Apply the remaining urea in two equal splits at 30 and 45 days after sowing [F5].
+- In a pot experiment at the BARC recommended dose, apply the remaining urea (after one third of the N went in at pot preparation) in two equal splits at 30 and 45 days after sowing [F5].
 - In Haryana field trials, mineral urea was 301 kg/ha under zero tillage and 322.67 kg/ha under conventional tillage [F33].
 - For wheat, the full-fertilizer basal dose was N120P60K30, with units not stated [F22].
 - Make compost with straw and poultry manure at 6.5:1 to bring the C:N ratio to about 50:1 [F21].
 - Keep compost pile moisture at 50–60% for 60 days and turn it by hand every two weeks [F20].
-- Add fungal inoculum at 300 g per tonne of compost substrate [F24].
+- Add a mixed fungal inoculum (Aspergillus awamori, A. nidulans, Trichoderma viride, Phanerochaete chrysosporium) at 300 g seed-based mycelium per tonne of compost substrate [F24].
 - Add 1% rock phosphate by weight to the compost substrate [F25].
 - Apply compost at 3 Mg/ha with half the recommended NPK dose [F19].
 - Sesbania rostrata green manure: grow for 55 days, then work in about 2 Mg/ha dry weight 15 days before transplanting rice (applied before rice, not wheat) [F18].
-- One pint of human urine, four quarts of cow urine, or one quart of urine from grain-fed horses supplies enough nitrogen for 60 lb of wheat [F63].
+- The author states that one pint of human urine, four quarts of cow urine, or one quart of urine from grain-fed horses contains nitrogen enough for 60 lb of wheat; the excerpt gives no trial data for this claim [F63].
 - On Australian wheat soils, which already have abundant nitrogen, do not use dried blood or sulphate of ammonia; they proved useless or harmful there [F45].
 
 ## Water: when it matters most, and how much
-- Flood at each stage until 5 cm of water stands: crown root initiation, tillering, jointing and dough, and do not let that water stand from day to day [F30].
+- Flood at each stage (crown root initiation, tillering, jointing and dough) until 5 cm of water stands in the field, under both conventional and zero tillage in Haryana trials [F30].
 - Under zero tillage, wheat received about 3.9 irrigations per season, against 4.12 under conventional tillage [F31].
 - In Australian dry districts, wheat can succeed at an average rainfall of 10 in if the rain is well spread through the season [F47].
 - Fallowed land stored moisture: 24 bushels per acre were obtained in 1911–12 with 668 points (under 7 in) of growing-season rain plus moisture stored from the previous year [F48].
@@ -78,7 +77,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Weeds, pests and disease: signs, losses, and control by hand
 - Weed all pots as needed [F7].
 - Herbicide: 275 g active ingredient/ha under zero tillage, against 290.81 g/ha under conventional tillage. The herbicide type is not given [F34].
-- Blast severity, Maciel scale: grade 2 is 0–3.5% infection, grade 4 is 7.5–21.5%, grade 10 is 100% [F13].
+- Blast severity on wheat spikes (awns not counted), Maciel scale: grade 2 is 0–3.5% infection, grade 4 is 7.5–21.5%, grade 10 is 100% [F13].
 
 ## Yields to expect with poor and good care, and which varieties did best
 

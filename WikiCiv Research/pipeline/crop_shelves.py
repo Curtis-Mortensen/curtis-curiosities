@@ -16,8 +16,8 @@ CLIMATES = ["wet tropics", "seasonal tropics", "dry", "mild", "cold", "highland"
 SKIP = "tobacco vanilla coffee cacao tea cotton oil_palm mulberry clover alfalfa bamboo grape jute sisal flax hemp turmeric ginger orange".split()
 
 def enough(crop):
-    """A shelf with too few readable works makes a poor card. A crop with its own growing manual can do with fewer."""
-    return 4 if crop in BOOKS else 6
+    """A shelf with too few readable works makes a poor card. A growing manual of its own counts as one work."""
+    return max(2, 5 - len(BOOKS[crop])) if crop in BOOKS else 6
 
 # Haiku guessed the climate from the title, and put about 1 title in 70 from these countries in the tropics.
 NOT_TROPICAL = re.compile(r"Turkey|Ukraine|Poland|Germany|Netherlands|Russia|Sweden|Norway|Hungary|Romania|Croatia|Serbia|Italy|Spain|France|Japan|Korea|Uzbekistan|Kazakhstan|Iran|Bulgaria|Austria|Switzerland|Portugal")
@@ -63,7 +63,7 @@ if __name__ == "__main__":
     with ThreadPoolExecutor(40) as pool:
         text_of = dict(zip([w["pdf"] for w in jobs], pool.map(readable, jobs)))
     kept = {name: [w | {"text": text_of[w["pdf"]]} for w in shelf if text_of[w["pdf"]]] for name, shelf in shelves.items()}
-    kept = {name: shelf for name, shelf in kept.items() if len(shelf) >= enough(name.split('-')[0])}
+    kept = {name: shelf for name, shelf in kept.items() if len(shelf) >= enough(next(c for c in CROPS if name.startswith(c.replace("_", "-") + "-")))}
     save(CACHE / "crops" / "shelves.json", kept)
     print(sum(map(bool, text_of.values())), "papers opened,", len(kept), "shelves are full enough")
     for name, shelf in kept.items():

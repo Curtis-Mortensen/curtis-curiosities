@@ -51,7 +51,7 @@ details.sub{border-top:2px solid var(--ink)}details.sub:last-of-type{border-bott
 .rd{position:relative;height:18px;margin-right:4.5em}.rd i{position:absolute;inset:0 auto 0 0;background:var(--bar);border-radius:0 4px 4px 0}.rd u{position:absolute;top:-5px;bottom:-5px;width:3px;background:var(--red);box-shadow:0 0 0 1.5px var(--sand)}.rd b{position:absolute;white-space:nowrap;top:-3px;padding-left:10px}
 table{border-collapse:collapse;width:100%;font-size:16px;margin:12px auto}th,td{text-align:left;vertical-align:top;padding:7px 14px 7px 0;border-bottom:1px solid var(--line)}.sand td,.sand th{border-color:color-mix(in srgb,var(--ink) 25%,transparent)}.n{text-align:right;font-variant-numeric:tabular-nums}.scroll{overflow-x:auto}
 .less{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px;margin-top:24px}@media(max-width:820px){.less{grid-template-columns:minmax(0,1fr)}}.less p{margin:6px 0}
-ol.next{padding-left:26px;max-width:75ch}.print{display:none}
+#cropgrid a{white-space:nowrap;overflow-wrap:normal}ol.next{padding-left:26px;max-width:75ch}.print{display:none}
 @media(max-width:600px){table{font-size:14px}th,td{padding-right:8px}}
 /* The PDF. Everything you click on is hidden and the plain tables appear. */
 @page{size:A4;margin:13mm 13mm 15mm}
@@ -60,62 +60,71 @@ ol.next{padding-left:26px;max-width:75ch}.print{display:none}
 .sea,.sand{padding:6mm;border-radius:2mm;margin-bottom:6mm}.new{break-before:page}h2,h3{break-after:avoid}tr,.less>div,.jobs div,.br{break-inside:avoid}
 .top{grid-template-columns:1.2fr 1fr;gap:4mm 8mm}.figs dd{font-size:19pt}.figs dt{font-size:9.5pt}.less,.halves{grid-template-columns:1fr 1fr;gap:4mm 8mm}
 table{font-size:9.6pt;margin:2mm 0}th,td{padding:1.15mm 3mm 1.15mm 0}.br,.hd{display:grid;grid-template-columns:42mm 12mm repeat(3,1fr);padding:1.3mm 0;min-height:0;font-size:9.5pt}.br>b:first-child{grid-column:auto}.lb{display:none}.br[aria-pressed=true]{background:none;box-shadow:none}
-.t i{height:3mm}.t b{font-size:9pt}.jobs{gap:1.6mm;margin:3mm 0}.jobs div{grid-template-columns:minmax(0,1.15fr) minmax(0,1.2fr);font-size:10.3pt}.sand h3{margin-top:5mm!important}#lessons .less{gap:8mm;margin-top:6mm}.key{font-size:9pt}#map .on{stroke:#14232b;stroke-width:.4}.cols{columns:2;column-gap:8mm;font-size:9.6pt;line-height:1.4}.cols h3{margin:3mm 0 1mm;font-size:11pt}.cols p{margin:.4mm 0;break-inside:avoid}}
+#crops{padding:4mm 6mm;margin-bottom:4mm}#cropgrid table{font-size:9pt;margin:0}#cropgrid th,#cropgrid td{padding:.35mm 3mm .35mm 0}#topics>.branches{margin-top:2mm}#topics .br{padding:.7mm 0}.t i{height:3mm}.t b{font-size:9pt}.jobs{gap:1.6mm;margin:3mm 0}.jobs div{grid-template-columns:minmax(0,1.15fr) minmax(0,1.2fr);font-size:10.3pt}.sand h3{margin-top:5mm!important}#lessons .less{gap:8mm;margin-top:6mm}.key{font-size:9pt}#map .on{stroke:#14232b;stroke-width:.4}.cols{columns:2;column-gap:8mm;font-size:9.6pt;line-height:1.4}.cols h3{margin:3mm 0 1mm;font-size:11pt}.cols p{margin:.4mm 0;break-inside:avoid}}
 </style></head><body>
 
 <header class="sea" id="map-by-country">
 <div class="top"><div><h1>We mapped where the knowledge to rebuild is kept</h1>
 <p>This project asked AI helpers to find, for 662 practical topics, which books, papers and places a community would need after a catastrophe. The map is broad, and most of what it points to has not been read. <b>No human expert has checked any of it.</b></p></div>
-<dl class="figs"><div><dt>topics mapped, in 8 branches</dt><dd>662</dd></div><div><dt>answer cards, with a quote behind each fact</dt><dd>72</dd></div><div><dt>useful titles in 40 languages, judged but not read</dt><dd>36,412</dd></div><div><dt>AI tokens used, December 24 and 25, 2026</dt><dd>82.1M</dd></div></dl></div>
+<dl class="figs"><div><dt>topics mapped, in 8 branches</dt><dd>662</dd></div><div><dt>answer cards, with a quote behind each fact</dt><dd>162</dd></div><div><dt>useful titles in 41 languages, most of them not yet read</dt><dd>43,389</dd></div><div><dt>AI tokens used, December 24 and 25, 2026</dt><dd>122.1M</dd></div></dl></div>
 <div class="bar screen"><label for="measure">Colour the map by<select id="measure"></select></label><label for="lang">Language of the works<select id="lang"></select></label><label for="country">Country<select id="country"></select></label></div>
 <div id="map"></div><div class="key" id="key"></div>
 <p class="print"><small>Darker means more useful titles collected by a college in that country or about that country. The web version shows each country's colleges, local collections and example works.</small></p>
 </header>
-<nav class="screen"><div><a href="#world">World map</a><a href="#topics">Topics</a><a href="#research">What was researched</a><a href="#tokens">Tokens</a><a href="#lessons">What we learned</a><a href="#trust">Trust</a><a href="#next">Next</a></div></nav>
+<nav class="screen"><div><a href="#world">World map</a><a href="#crops">Crops</a><a href="#topics">Topics</a><a href="#research">What was researched</a><a href="#tokens">Tokens</a><a href="#lessons">What we learned</a><a href="#trust">Trust</a><a href="#next">Next</a></div></nav>
 
 <section id="world" class="screen"><div class="two"><div><h2 style="font-size:26px">Useful titles by language</h2><p class="soft">Pick a language to see its best titles and where they come from.</p><div id="langs"></div><p><button class="btn" id="more"></button></p></div><div id="place" aria-live="polite"></div></div>
 <details id="alltable" style="margin-top:28px"><summary><b>All countries as a table</b></summary><div class="scroll"></div></details>
 <p class="soft"><small>A title counts for a country when a college there wrote it, or when it is about that country, so one title can count more than once. When a language is chosen, the map counts only titles in that language.</small></p></section>
 
-<section id="topics"><h2>Two topics in three have a mapped book. Fewer than a third have a card</h2>
-<p><span>Each topic starts from a question a community would have to answer. We looked for books that answer it, copied the best passages for 87 topics, and wrote cards that touch 189. For 133 topics we found no book, title, page or card at all.</span></p>
+<section id="crops" class="sand new"><h2>32 crops, each where it is really grown</h2>
+<p><span>Each link opens a card for one crop in one climate: when to sow, how far apart, manure, water, pests, harvest, and the yields that trials measured. They rest on field trials in many languages, and the main staples also have growing manuals. A dash means we found too few papers that open.</span></p>
+<div class="scroll" id="cropgrid"></div>
+<p class="soft"><small>Trials show what worked in one place and season. Try a small plot first. Some cards lean on a neighbouring country or an old American manual, and say so.</small></p></section>
+
+<section id="topics" class="new"><h2>Two topics in three have a mapped book. One in three has a card</h2>
+<p><span>Each topic starts from a question a community would have to answer. We looked for books that answer it, copied the best passages for 87 topics, and wrote cards that touch 223. For 110 topics we found no book, title, page or card at all.</span></p>
 <div class="branches" id="branches"></div>
 <div class="screen"><div class="find"><label for="q">Search all 662 topics<input type="search" id="q" placeholder="well, bread, soap, T505" autocomplete="off"></label><label for="only">Show<select id="only"><option value="">Every topic</option><option value="card">Topics with a card</option><option value="page">Topics with an extract page</option><option value="book">Topics with a mapped book</option><option value="none">Topics where we found nothing</option></select></label></div>
 <p id="count" aria-live="polite"></p><div id="list"></div>
 <p class="soft"><small>The larger AI model matched cards to topics by hand, by subject. A card may answer only part of a topic. Book cautions were written by a small AI model.</small></p></div>
-<div class="print new"><h3>Every subject, with its number of topics</h3><p>B is topics with a mapped book, P with an extract page, C with a card. Open the web version for the topics themselves and their links.</p><div class="cols" id="subjects"></div></div></section>
+<div class="print"><h3>Every subject, with its number of topics</h3><p>B is topics with a mapped book, P with an extract page, C with a card. Open the web version for the topics themselves and their links.</p><div class="cols" id="subjects"></div></div></section>
 
 <section id="langprint" class="print new"><h2>The world map by language</h2><p>Free works counts everything OpenAlex lists in our practical subjects. Useful titles are the ones we read and kept. "Opens" is how many of 40 tested works a script could download as readable text or scans.</p><div id="langtable"></div><h3 class="new">The 32 countries with the most useful titles</h3><div id="countrytable"></div></section>
 
-<section id="research" class="new"><h2>The research ran in five rounds</h2>
+<section id="research" class="new"><h2>The research ran in six rounds</h2>
 <div class="less">
 <div><h3>21 cards to test the method</h3><p>A small model, Haiku, read documents and pulled out facts with exact quotes. A script checked that each quote was really there. A second Haiku checked that the quote said what the fact claimed.</p></div>
 <div><h3>An atlas of 662 topics</h3><p>We described 408 libraries, judged 26,892 works, and mapped 1,963 books from their contents pages. 885 of those books were practical. 26 test cards showed which kinds of source work best.</p></div>
 <div><h3>87 pages of copied extracts</h3><p>A stronger model, Sonnet, chose passages by number and a script copied them, so the AI wrote only the headings. Text comes only from works that are free to copy.</p></div>
 <div><h3>25 life cards</h3><p>These answer questions where a mistake can kill, such as birth, burns and gas poisoning. The larger supervising model chose the books by hand and read each card for dangers.</p></div>
-<div><h3>A world map in 40 languages</h3><p>We judged 77,593 titles from OpenAlex, a free index of research, and kept 36,412. 28,914 of those are not in English. We also listed 26,684 colleges, 1,445 archives and 971 local farm-advice sites and collections.</p></div>
-<div><h3>A second look at older cards</h3><p>A stricter check compared cards 1 to 47 with their quotes. It changed 482 lines, mostly by putting back limits and conditions that had been dropped.</p></div></div>
+<div><h3>A world map in 41 languages</h3><p>We judged 107,249 titles from OpenAlex, a free index of research, and kept 43,389. 33,778 of those are not in English. We also listed 26,684 colleges, 1,445 archives and 971 local farm-advice sites and collections.</p></div>
+<div><h3>A second look at the cards</h3><p>A stricter check compares each line with the page around its quote. Running it twice changed nearly 4,000 lines in all but six cards, which the larger model read line by line, mostly by putting back limits and conditions that had been dropped.</p></div>
+<div><h3>76 crop cards by climate</h3><p>A script tried 1,600 foreign papers and kept the 850 or so it could read. Haiku read up to six for each crop and climate. The supervising model chose the manuals and added warnings that trials leave out, such as the poison in bitter cassava.</p></div>
+<div><h3>14 cards for topics that had nothing</h3><p>Rope, harness, small boats, ovens, tar, ink, grease, fire watch, rationing, grief, spacing births, tuberculosis, crutches and teaching adults to read. Each shelf was chosen by hand.</p></div></div>
 <h4>Read it all</h4><p id="files"></p></section>
 
-<section id="tokens" class="sand new"><h2>82 million tokens, and two rounds went slightly over</h2>
-<p><span>The bars show tokens used in each round. The red line is what was approved. The life cards ran 0.2M over and the world map 0.9M over, because too many helpers were still working when the budget ran out. The safety margin is now 1M instead of 0.15M.</span></p>
+<section id="tokens" class="sand new"><h2>122 million tokens, and two rounds went slightly over</h2>
+<p><span>The bars show tokens used in each round. The red line is what was approved. The life cards ran 0.2M over and the world map 0.9M over, because too many helpers were still working when the budget ran out. The last round was approved as a tenth of the weekly allowance, so it has no red line. It now stops by the real usage meter: it used about 7 of the 10 points.</span></p>
 <div class="jobs" id="rounds"></div>
 <h3 style="margin-top:32px">What the tokens did</h3><div class="jobs" id="jobs"></div>
 <h3 style="margin-top:32px">What one result cost</h3>
 <table><thead><tr><th>Result</th><th class="n">Tokens each</th><th class="n">How many</th></tr></thead><tbody>
-<tr><td>A foreign or regional title judged</td><td class="n">about 220</td><td class="n">77,593</td></tr>
-<tr><td>A checked fact with its quote</td><td class="n">about 2,800</td><td class="n">6,421</td></tr>
+<tr><td>A foreign or regional title judged</td><td class="n">about 220</td><td class="n">107,249</td></tr>
+<tr><td>A checked fact with its quote</td><td class="n">about 3,200</td><td class="n">11,418</td></tr>
 <tr><td>A book mapped from its contents page</td><td class="n">about 3,500</td><td class="n">1,963</td></tr>
 <tr><td>A local site found and described</td><td class="n">about 11,300</td><td class="n">971</td></tr>
 <tr><td>A page of copied extracts (Sonnet)</td><td class="n">about 57,000</td><td class="n">87</td></tr></tbody></table>
-<p><span>At list prices the logged calls add up to about $51. Sonnet did 6% of the tokens and made up 42% of that price. These figures leave out the larger supervising model, and cheap repeated reads from memory are in the price but not in the token count. About 1M tokens were wasted when a mistake by the supervising model crashed two programs that had not saved their drafts.</span></p></section>
+<p><span>At list prices the logged calls add up to about $63. Sonnet did 4% of the tokens and made up 35% of that price. These figures leave out the larger supervising model, and cheap repeated reads from memory are in the price but not in the token count. About 1M tokens were wasted when a mistake by the supervising model crashed two programs that had not saved their drafts.</span></p></section>
 
 <section id="lessons" class="new"><h2>What we learned</h2><div class="less">
 <div><h3>Choose the shelf by hand</h3><p>For building a wagon wheel, an automatic search read 12 documents, found 9 top-rated facts and picked two books about cars. Five books chosen on purpose gave 17.</p></div>
+<div><h3>Trials leave out the basics</h3><p>The first cassava card never said how long to cut a stake, and the first wheat card gave no sowing depth, because every scientist already knows. Adding one plain growing manual to each shelf fixed most of that.</p></div>
+<div><h3>Numbers can be true to the page and still wrong</h3><p>An old rope book gives the load at which a rope breaks. Haiku called it the safe load. A scanned rice manual lost a fraction and turned a quarter inch into 4 inches. Neither was caught by the checks. A larger model found both by reading.</p></div>
 <div><h3>No single kind of source wins</h3><p>Handbooks won for canning, earth walls and building checks. Papers won for crop trials, test methods, medicines and smelting iron. Hobby wikis won for generators and wagon parts.</p></div>
 <div><h3>Two checks still miss missing words</h3><p>The second AI caught 87 of 95 planted errors. It was weakest when a warning had been dropped: 15 of 18. One real error got through both checks: boiling-water canning times for green beans, which can cause deadly botulism. It has been corrected.</p></div>
 <div><h3>A true quote can still be bad advice</h3><p>Old books recommend aspirin for small children and a tight band around a snake bite. Those quotes were accurate, so no quote check could catch them. Someone has to ask whether a thing is still taught.</p></div>
-<div><h3>A safety check can remove safety</h3><p>The strict check deleted the bleach dose for drinking water because one condition was missing. We put it back with the condition, and the check now adds missing conditions instead of deleting lines.</p></div>
+<div><h3>A safety check can remove safety</h3><p>The strict check deleted the bleach dose for drinking water because one condition was missing. A second run took out boiling and two antibiotic doses for the same kind of reason. We put them back with their conditions, and a repeat check can no longer delete lines.</p></div>
 <div><h3>Finding is easier than opening</h3><p>A script could download 45% of 1,160 works in 29 languages. Hungarian opened 90% of the time, Thai 85% and Vietnamese 72%. Persian opened 0% and Norwegian 8%.</p></div>
 <div><h3>Local knowledge is disappearing online</h3><p>Of 971 local sites, 69 addresses are dead, 168 did not answer and 101 refuse scripts. 195 look practical and are worth copying soon.</p></div>
 <div><h3>Drawings matter</h3><p>239 of the 885 practical handbooks lean on their pictures. Copied text loses the shape of a joint, a knot or a harness.</p></div>
@@ -124,11 +133,11 @@ table{font-size:9.6pt;margin:2mm 0}th,td{padding:1.15mm 3mm 1.15mm 0}.br,.hd{dis
 </div></section>
 
 <section id="trust" class="sea new"><h2>How far to trust this</h2><div class="halves"><div><h4>Before anyone's life depends on it</h4><p>Read the quoted source, and ask someone who does the work. The cards are a starting point, not a manual. The medical cards need an expert first.</p>
-<h4>Titles are not proof</h4><p>10,552 titles look directly usable, but that was judged from a title and a line or two. In a sample of 24, 23 were labelled correctly and about 17 were truly of direct use.</p></div>
+<h4>Titles are not proof</h4><p>11,454 titles look directly usable, but that was judged from a title and a line or two. In a sample of 24, 23 were labelled correctly and about 17 were truly of direct use.</p></div>
 <div><h4>Blank spots</h4><p>There is almost nothing in Hindi, Bengali, Urdu, Swahili, Amharic or Hausa. We found no clearly practical local site for Pakistan, Iran, the Philippines, Tanzania and others. That says more about our search than about those places.</p>
-<h4>Left out</h4><p>About 31,000 collected titles were not judged. Haiku's safety filter refused another 2,280. The large Chinese paper databases are still closed to us.</p></div></div></section>
+<h4>Left out</h4><p>Haiku's safety filter refused to read about 3,700 titles, and a few groups of card lines on plant diseases. Lines that nobody could check were left off. The large Chinese paper databases are still closed to us.</p></div></div></section>
 
-<section id="next"><h2>What to do next</h2><ol class="next"><li><b>Get people to check the life cards.</b> One nurse, one builder and one farmer reading ten cards each would tell us more than another million tokens.</li><li><b>Read the best foreign crop trials</b> and turn them into the planned 50 crop cards by climate. This would take about 12M Haiku tokens and is not yet approved.</li><li><b>Copy the 195 practical local collections</b> before more of them vanish.</li><li><b>Choose shelves by hand for the thin trades,</b> such as blacksmithing, wheels, harness and boats.</li><li><b>Save the drawings</b> from the 239 handbooks that depend on them.</li></ol>
+<section id="next"><h2>What to do next</h2><ol class="next"><li><b>Get people to check the life cards.</b> One nurse, one builder and one farmer reading ten cards each would tell us more than another million tokens.</li><li><b>Have farmers check the crop cards</b> for their own climate, starting with rice, wheat, maize, potato and cassava.</li><li><b>Fill the empty climates.</b> Teff, quinoa, lentils and most highland crops still lack papers that open, and sweet potato has no card for the wet tropics.</li><li><b>Copy the 195 practical local collections</b> before more of them vanish.</li><li><b>Choose shelves by hand for the thin trades,</b> such as tanning, glass, scythes, sailing and settling disputes.</li><li><b>Save the drawings</b> from the 239 handbooks that depend on them.</li></ol>
 <p class="soft"><small>Country outlines: Natural Earth. Counts of works, colleges and archives: OpenAlex. Its subjects, languages and countries are sorted by computer and contain mistakes.</small></p></section>
 
 <script src="shapes.js"></script><script src="topics.js"></script><script src="world.js"></script><script src="numbers.js"></script>
@@ -210,6 +219,10 @@ const countryTable = list => `<table><thead><tr><th>Country</th><th class="n">Us
 const ranked = [...COUNTRIES].sort((x, y) => y.titles - x.titles)
 $('alltable').ontoggle = () => $('alltable').querySelector('div').innerHTML = countryTable(ranked)
 
+// ---- Crop cards ----
+const CLIMATES = {'wet-tropics': 'Wet tropics', 'seasonal-tropics': 'Tropics with a dry season', dry: 'Dry', mild: 'Mild winters', cold: 'Cold winters', highland: 'Tropical highland'}
+$('cropgrid').innerHTML = `<table><thead><tr><th>Crop</th>${Object.values(CLIMATES).map(c => `<th>${c}</th>`).join('')}</tr></thead><tbody>${Object.entries(CROPS).map(([crop, cells]) => `<tr><th>${h(crop[0].toUpperCase() + crop.slice(1).replace('-', ' '))}</th>${Object.keys(CLIMATES).map(c => `<td>${cells[c] ? `<a href="${REPO}index/cards/crops/${cells[c]}.md" aria-label="${h(crop.replace('-', ' '))}, ${CLIMATES[c].toLowerCase()}">Card</a>` : '–'}</td>`).join('')}</tr>`).join('')}</tbody></table>`
+
 // ---- Topics ----
 const BRANCHES = [...new Set(TOPICS.map(t => t.branch))]
 const HAS = {card: t => t.cards.length, page: t => t.page, book: t => t.books.length, none: t => !(t.cards.length || t.page || t.books.length || t.unread.length)}
@@ -220,7 +233,7 @@ function drawBranches() {
     BRANCHES.map(b => { const list = TOPICS.filter(t => t.branch === b); return `<button class="br" data-b="${b}" aria-pressed="${!state.q && b === state.branch}"><b>${b}</b><span class="n">${list.length}</span>${part(list, 'book', 'Book')}${part(list, 'page', 'Page')}${part(list, 'card', 'Card')}</button>` }).join('')
 }
 const topicBody = t => `<div class="in"><p>${h(t.ask)}</p>
-  ${t.cards.length ? `<h4>Answer cards</h4><ul>${t.cards.map(c => CARDS.find(x => x.n === c)).map(c => `<li><a href="${REPO}index/cards/${c.file}">${h(c.title)}</a> (card ${c.n})</li>`).join('')}</ul>` : ''}
+  ${t.cards.length ? `<h4>Answer cards</h4><ul>${t.cards.map(c => CARDS.find(x => x.n === c)).map(c => `<li><a href="${REPO}index/cards/${c.file}">${h(c.title)}</a> ${isNaN(c.n) ? '(crop card)' : `(card ${c.n})`}</li>`).join('')}</ul>` : ''}
   ${t.page ? `<h4>Extract page</h4><p><a href="${REPO}pages/${t.page}">${h(t.name)}: passages copied from free sources</a></p>` : ''}
   ${t.books.length ? `<h4>Best sources</h4><ul>${t.books.map(([title, url, year, draws, care]) => `<li>${a(title, url)}${year && !title.includes(year) ? `, ${year}` : ''}${draws ? '. Leans on its drawings' : ''}${care ? `<br><small class="care">Careful: ${h(care)}</small>` : ''}</li>`).join('')}</ul>` : ''}
   ${t.unread.length ? `<h4>Promising titles nobody has opened</h4><ul>${t.unread.map(([x, u]) => `<li>${a(x, u)}</li>`).join('')}</ul>` : ''}
@@ -242,15 +255,15 @@ $('q').oninput = e => { state.q = e.target.value; drawBranches(); drawTopics() }
 $('only').onchange = e => { state.only = e.target.value; drawTopics() }
 
 // ---- Tokens ----
-const most = 32e6
-$('rounds').innerHTML = ROUNDS.map(([name, ok, used]) => `<div><span>${h(name)}</span><span class="rd" title="${n(used)} used, ${ok}M approved"><i style="width:${used / most * 100}%"></i><u style="left:${ok * 1e6 / most * 100}%"></u><b style="left:${Math.max(used, ok * 1e6) / most * 100}%">${m(used)}</b></span></div>`).join('')
+const most = 42e6
+$('rounds').innerHTML = ROUNDS.map(([name, ok, used]) => `<div><span>${h(name)}</span><span class="rd" title="${n(used)} used${ok ? `, ${ok}M approved` : ''}"><i style="width:${used / most * 100}%"></i>${ok ? `<u style="left:${ok * 1e6 / most * 100}%"></u>` : ''}<b style="left:${Math.max(used, ok * 1e6) / most * 100}%">${m(used)}</b></span></div>`).join('')
 const biggest = Math.max(...JOBS.map(j => j[1]))
 $('jobs').innerHTML = [...JOBS.slice(0, -1).sort((x, y) => y[1] - x[1]), JOBS.at(-1)].map(([name, x]) => `<div title="${n(x)} tokens"><span>${h(name)}</span><span class="t"><i style="--w:${x / biggest}"></i><b>${m(x)}</b></span></div>`).join('')
-$('files').innerHTML = [['Answer cards', 'index/README.md'], ['Topic atlas', 'atlas/README.md'], ['World map', 'atlas/world/README.md'], ['Crop tables', 'atlas/crops/README.md'], ['Extract pages', 'pages/README.md'], ['Work log', 'dev-log.md']].map(([t, u]) => `<a href="${REPO}${u}">${t}</a>`).join(', ')
+$('files').innerHTML = [['Answer cards', 'index/README.md'], ['Topic atlas', 'atlas/README.md'], ['Crop cards', 'index/crop-cards.md'], ['World map', 'atlas/world/README.md'], ['Crop tables', 'atlas/crops/README.md'], ['Extract pages', 'pages/README.md'], ['Work log', 'dev-log.md']].map(([t, u]) => `<a href="${REPO}${u}">${t}</a>`).join(', ')
 
 // ---- Plain tables for the PDF ----
 $('subjects').innerHTML = BRANCHES.map(b => { const subs = [...new Set(TOPICS.filter(t => t.branch === b).map(t => t.subject))]; return `<h3>${b}</h3>` + subs.map(s => { const ts = TOPICS.filter(t => t.branch === b && t.subject === s), c = k => ts.filter(HAS[k]).length; return `<p>${h(s[0].toUpperCase() + s.slice(1))}: <b>${ts.length}</b> (B ${c('book')}, P ${c('page')}, C ${c('card')})</p>` }).join('') }).join('')
-$('langtable').innerHTML = `<table><thead><tr><th>Language</th><th class="n">Useful titles</th><th class="n">Directly usable</th><th class="n">Free works listed</th><th class="n">Theses and reports</th><th class="n">Opens</th></tr></thead><tbody>${LANGUAGES.slice(0, 29).map(l => `<tr><td>${h(l.name)}</td><td class="n">${n(l.titles)}</td><td class="n">${n(l.usable)}</td><td class="n">${n(l.free)}</td><td class="n">${n(l.theses)}</td><td class="n">${l.opens === null ? '' : l.opens + '%'}</td></tr>`).join('')}</tbody></table><p>Eleven more languages have fewer than 40 useful titles each: ${LANGUAGES.slice(29).map(l => h(l.name)).join(', ')}.</p>`
+$('langtable').innerHTML = `<table><thead><tr><th>Language</th><th class="n">Useful titles</th><th class="n">Directly usable</th><th class="n">Free works listed</th><th class="n">Theses and reports</th><th class="n">Opens</th></tr></thead><tbody>${LANGUAGES.slice(0, 29).map(l => `<tr><td>${h(l.name)}</td><td class="n">${n(l.titles)}</td><td class="n">${n(l.usable)}</td><td class="n">${n(l.free)}</td><td class="n">${n(l.theses)}</td><td class="n">${l.opens === null ? '' : l.opens + '%'}</td></tr>`).join('')}</tbody></table><p>Twelve more languages have fewer than 40 useful titles each: ${LANGUAGES.slice(29).map(l => h(l.name)).join(', ')}.</p>`
 $('countrytable').innerHTML = countryTable(ranked.slice(0, 32))
 
 // On paper the report reads better when it says what was done before it lists the topics.

@@ -15,12 +15,12 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Sow when the soil is warm enough. Count a temperature sum from sowing: each day's mean temperature minus 3, with negative days counted as zero. About half the seed should have emerged when the sum reaches 80 to 90 degrees [F1, F2]. Very early sowing makes little sense because of low temperatures, and night frost is a greater risk on humus-rich soils [F3].
 - Aim for about 85,000 plants per hectare [F8]. Trials used 50 cm rows with seed 16 cm apart in the row in 1979 to 1981 (12 cm in 1978) [F17, F31]. Recent Dutch practice sows at 18 to 19 cm apart [F5]. The ideal sowing depth is generally 2 to 4 cm, adjusted to seedbed, sowing date and soil type [F7].
 - Feed about 1,200 to 1,500 kg/ha of effective organic matter each year (the amount still in the soil after one year) to hold soil organic matter level [F9]. Each tonne of beet removed, with the leaves left on the field, takes about 1.5 kg N, 1.0 kg P₂O₅ and 2.3 kg K₂O [F10].
-- Trial results, Flevoland clay, variety Monohil (not a general expected yield): poor care (no nitrogen, 1978, harvest 25 October) gave 764 kg/are beets and 135 kg/are sugar, about 76.4 t/ha beets and 13.5 t/ha sugar [F21]. Good care (120 kg N/ha, 1981, harvest 16 November) gave 840 kg/are beets and 140 kg/are sugar, about 84.0 t/ha and 14.0 t/ha [F22]. One are is 100 m², so kg/are × 100 gives kg/ha.
+- Trial results, Flevoland clay, variety Monohil (not a general expected yield): 1978 plot with no nitrogen, harvest 25 October, gave 764 kg/are beets and 135 kg/are sugar, about 76.4 t/ha beets and 13.5 t/ha sugar [F21]. 1981 plot with 120 kg N/ha, harvest 16 November, gave 840 kg/are beets and 140 kg/are sugar, about 84.0 t/ha and 14.0 t/ha [F22]. These are different years, so the gap cannot be attributed to care or nitrogen alone. One are is 100 m², so kg/are × 100 gives kg/ha.
 - Harvest before the first frost and store frost-free, because beets dug after frost has set in often lose more than 1% sugar [F15].
 
 ## Dangers
 
-- Root rot: sowing 8 to 10 days late raises seedling infection by 37 to 40% [F38]. It can kill 23 to 28% of plants between germination and the 2 to 3 leaf-pair stage [F43]. Heavily infected stands thin by 10 to 30% or more [F44].
+- Root rot: in Ukrainian forest-steppe trials (Podilia, 2016-2019), sowing 8 to 10 days late raised seedling infection by 37 to 40% [F38]. It can kill 23 to 28% of plants between germination and the 2 to 3 leaf-pair stage [F43]. Heavily infected stands thin by 10 to 30% or more [F44].
 - Early root rot shows as brownish spots or stripes on the rootlets and hypocotyl, later constricted and black [F45].
 - Soil heated to 45 to 50 °C can scald plants, especially when air humidity is low [F41].
 - Leaves that hang limp for more than 1 to 2 days without a break are generally permanently damaged [F12].
@@ -37,7 +37,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Sowing date has slipped 8 to 10 days late | Sow on time; late sowing raises root-rot infection | F38 |
 | Leaves hang limp for more than 1 to 2 days without a break | Leaf assimilation is generally permanently damaged; the source gives no specific watering advice | F12 |
 | A crust is forming before or after emergence | Loosen the soil in good time, both before and after emergence | F42 |
-| Brown spots or stripes on rootlets or hypocotyl | Do not sow again on the same field. The page recommends returning beets only every 3 to 4 years (forest-steppe with sufficient moisture); a one-year break still gave 24.4% root-rot degree versus 27.2% with re-sowing | F46, F48 |
+| Brown spots or stripes on rootlets or hypocotyl | Avoid sowing beets again on the same field too soon. The page recommends returning beets every 3 to 4 years (forest-steppe with sufficient moisture). In its three-year average, a one-year break gave 24.4% root-rot degree versus 27.2% with re-sowing | F46, F48 |
 | Frost is coming and beets are still in the ground | Harvest in time and store frost-free | F15 |
 
 ## When to sow or plant, and how much seed
@@ -50,9 +50,9 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Spacing and depth
 
 - Row spacing: 50 cm in trials [F17, F31]. One 2017 German trial used 45 cm [F53].
-- In-row spacing: 16 cm in the 1979 to 1981 trials (12 cm in 1978) [F17, F31]. Recent Dutch practice sows 18 to 19 cm apart, without thinning [F5]. Keep the maximum at 18 to 20 cm [F6].
+- In-row spacing: 16 cm in the 1979 to 1981 trials (12 cm in 1978) [F17, F31]. Recent Dutch practice sows 18 to 19 cm apart without thinning, which saves labour but carries more risk: with poor emergence, stands quickly become irregular and too few plants result [F5]. Keep the maximum at 18 to 20 cm [F6].
 - Depth: ideal 2 to 4 cm, adjusted to seedbed, sowing date and soil type [F7].
-- Plant density changed little between 70,000 and 100,000 plants/ha [F8]. Aim for about 85,000 plants/ha; harvest losses rise quickly above 90,000 plants/ha [F8].
+- Plant density between 70,000 and 100,000 plants/ha had little effect on sugar or root yield [F8]. The Dutch recommendation is to aim for about 85,000 plants/ha, spread regularly; harvest losses rise fairly quickly above 90,000 plants/ha [F8].
 
 ## Feeding the soil with manure, compost, ash and legumes
 
@@ -74,7 +74,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Weeds: German practice usually uses three herbicide sprays, 7 to 10 days apart, at the weed cotyledon stage (NAK 1 to 3) [F57]. Buckwheat emerging late in the crop could become a problem and would have to be hoed [F59].
 - Root rot signs and losses: see Dangers and [F45].
 - Rotation: in the forest-steppe zone with sufficient moisture, return beets to the same field only after three to four years [F46].
-- Monoculture survival: under continuous beet, 63% of infected plants survived without fertilizer and 57% with manure. Two-field rotations gave 48 to 54% [F49]. These survival figures run opposite to the rotation advice in [F46].
+- Monoculture survival: under continuous beet, 63% of infected plants were recorded without fertilizer, 65% with mineral fertiliser and 57% with manure. Two-field rotations gave 48 to 54% [F49]. The source states survival was better in rotation, which conflicts with these figures, so the comparison is unresolved [F49]; for rotation advice see [F46].
 - Seed treated with protective and stimulating substances is recommended. No product or rate is given [F47].
 - Powdery mildew: damage stayed limited in the 1980 trial [F28].
 

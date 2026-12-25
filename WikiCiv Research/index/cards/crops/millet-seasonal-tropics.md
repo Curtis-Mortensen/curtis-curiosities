@@ -28,7 +28,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 | If you see or measure this | Do this | Facts |
 |---|---|---|
 | Soil moisture 17–20% | Germination was reduced at this level in pot trials (oxygen cause possible, not confirmed) | [F12] |
-| Soil moisture below 4% at 1.45 g/cm³, or below 5% at 1.55 g/cm³ | In Alfisol pot trials, germination did not start below 4% (1.45) or 5–7% (1.55); the page does not say to delay sowing | [F10, F11] |
+| Soil moisture below 4% at 1.45 g/cm³, or below 5% at 1.55 g/cm³ | In Alfisol pot trials, germination was required to start at 4% (1.45) or 5–7% (1.55), so it did not start below those levels; the page does not say to delay sowing | [F10, F11] |
 | You want the higher trial density | Add pockets: 6.4 plants/m² (extra pocket in each row) or 12.8 plants/m² (pockets in and between rows). In the 2017 Indian trial, high-density plots yielded more (3.92 vs 3.41 t/ha); the density response varied across years and locations | [F16, F17, F20] |
 | Tall Maiwa millet planted alone, with good management, in West Africa | Sow 40,000–80,000 plants/ha (4–8 per m²) | [F37] |
 | Gero millet interplanted with 2–3 other crops, in West Africa | Sow 7,500–8,500 plants/ha (0.75–0.85 per m²) | [F36] |
@@ -37,8 +37,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## When to sow or plant, and how much seed
 
 - Kolda annual rainfall varied from 798.9 to 1,353.4 mm over 2010–2013, so rain differs by year [F32].
-- Pearl millet seedlings emerged on day 4 in pot trials; sorghum on day 5 [F6, F7].
-- The facts give no field seed rate per hectare or per m². The only seed count is 50 seeds per 10 cm pot, which is not a field rate [F4].
+- Pearl millet seedlings emerged on day 4 in pot trials; sorghum on day 5 [F6, F7]. In the dry moisture range, emergence was delayed by one or two days (millet at 1.65 g/cm³; sorghum at 1.55–1.65 g/cm³).
 
 ## Spacing and depth
 
@@ -64,7 +63,7 @@ The facts give no rates or methods for manure, compost, ash or legumes, so no fe
 
 - Millet, sorghum and maize are fairly resistant to most nematodes; losses seldom exceed 10–15% [F42].
 - Seed treatment: for each 3.5 g of seed, apply 10 mL of treatment liquid [F27]. Keep the seed sealed in a bag for 12 hours, then air-dry it for six hours [F28]. (Laboratory study on 8 seed samples.)
-1. Grind 50 g of fresh neem kernels or citrus peels (washed in sterile distilled water) into a paste, as in the laboratory extract procedure [F29].
+1. Grind 50 g of fresh neem kernels or citrus peels (washed in sterile distilled water) into a paste, as in the seed-treatment extract procedure (slightly modified from Gyasi et al.) [F29].
   2. Soak it in 0.1 L of distilled water for one hour [F29].
   3. Filter through cheesecloth [F29].
 
@@ -85,16 +84,16 @@ No weed, pest or disease signs are given beyond the items above.
 
 Test: whether soil is moist enough to sow. Tools: a manual auger.
 
-1. Take a 90 cm deep core with a manual auger between two rows [F22].
+1. Take a 90 cm deep core with a manual auger between two rows; the trial did this at harvest to measure water content [F22].
 2. Split the core into 30 cm layers [F22].
-4. Compare layer moisture with the pot-trial thresholds on an Alfisol: at least 4% at 1.45 g/cm³, or at least 5–7% at 1.55 g/cm³, for germination to start. Moisture of 17–20% reduced germination, possibly from low oxygen [F10, F11, F12].
+4. Compare layer moisture with pot-trial thresholds on an Alfisol at a measured bulk density: at least 4% at 1.45 g/cm³, or 5% to 7% at 1.55 g/cm³, for germination to start. Moisture of 17–20% reduced germination, possibly from low oxygen [F10, F11, F12].
 
 Field germination check:
 
-1. Make a raised bed about 1 m wide and 13 m long [F25].
+1. The Ghana trial used raised beds about 1 m wide and 13 m long; the page does not recommend this size for growers [F25].
 2. Count emerged seedlings at 4, 7 and 14 days after sowing [F26].
 
-Read the result: pearl millet seedlings emerged on day 4 in pot trials [F6]. The facts do not say how often the moisture test is wrong.
+Read the result: pearl millet seedlings emerged on day 4 in pot trials at bulk densities 1.45–1.65 g/cm³; in the dry range at 1.65 g/cm³ emergence was delayed by one or two days [F6]. The facts do not say how often the moisture test is wrong.
 
 ## Write down
 

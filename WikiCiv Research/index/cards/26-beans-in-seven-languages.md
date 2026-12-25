@@ -13,15 +13,15 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Never eat seed that has been treated with chemicals.
 
 ## Short answer
-- Sow for the rains: Rwanda short rains run Sept–Dec and long rains Mar–Jun [F3]. Rwandan trials sowed 18–23 Oct 2013 [F2].
+- Sow for the rains: Rwanda short rains run Sept–Dec and long rains Mar–Jun [F3]. Rwandan trials sowed 18–23 Oct 2013 [F2], almost a month late because the 2013 rain season started late [F2].
 - Aim for 12–13 plants per metre of row [F64] (Brazil trial). In a good-rainfall year (2010, 379.5 mm) in Chihuahua, 12–16 plants/m at 80 cm rows gave about 150,000–200,000 plants/ha [F76].
-- Inoculate common bean with Rhizobium tropici CIAT 899 [F4]. For cowpea seed inoculated with Rhizobium, skip fungicide and insecticide seed treatment, since they harm Rhizobium; apply them to the leaves as needed [F54].
+- In Rwandan trials, common bean was inoculated with Rhizobium tropici CIAT 899 [F4]; other strains are not covered. For cowpea seed inoculated with Rhizobium, skip fungicide and insecticide seed treatment, since they harm Rhizobium; apply them to the leaves as needed [F54].
 - Harvest when pods are dry [F46]. In trials, sun-dry sampled pods for several days, thresh by hand, winnow and weigh [F11, F71]. Spread grain in the sun before storage [F47].
-- Typical Rwandan smallholder bean yield is 0.8–1.0 t/ha [F9].
+- Smallholder bean yield in Rwanda was reported as only 0.8–1.0 t/ha (FAOSTAT 2010) [F9].
 
 ## Dangers
-- Too much rain during flowering and pod set in season B can cut yield [F109]. Beans do not tolerate excess rain [F110].
-- Late sowing in warm rainfed fields may cut water availability by up to 30%, which could reduce bean production by up to 75% [F104]. In the Iguala trial, average yield fell from 1363 kg/ha (sown 30 June) to 406 kg/ha (sown 30 July) [F102].
+- More rain during flowering and pod set in season B than in season A can cut yield, per South Kivu trials [F109]. Beans do not tolerate excess rain [F110].
+- Late sowing in warm rainfed fields may cut water availability by up to 30%, which could reduce bean production by up to 75% [F104]. In the Iguala trial, average yield fell from 1363 (sown 30 June) to 406 (sown 30 July), in table units not shown as kg/ha [F102].
 - Severe weevil infestation can cause up to 60% grain loss in stored cowpea within months [F37].
 - Diatomaceous earth (DE) can leave residues, corrode equipment, be hard to spread evenly, and reduce seed moisture [F25]. Maximum doses are often not recommended, and high monoterpene doses may irritate people [F24].
 - 1,8-cineole is highly volatile and toxic at high doses [F26].
@@ -35,12 +35,12 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Grain is still damp before storage | Spread it in the sun to lower moisture. No storage limit is known; 12.5% is only the yield-reporting basis | F47, F12 |
 | Live weevils or exit holes in stored beans | Lab only: at the maximum doses of both DE (800 ppm) and 1,8-cineole (5 ppm), adults showed 100% mortality within 24 h. Maximum doses are often not recommended; trial before any field use | F15, F24, F27 |
 | You want to combine cineole and DE | In lab tests: spray 1 mL of 1,8-cineole solution (in ethanol) per 100 g beans, wait 1 min for ethanol to evaporate, then apply DE. Cineole is volatile and toxic at high doses | F16, F18, F26 |
-| Cowpea seed will be inoculated with rhizobia | No fungicide or insecticide on the seed; treat pests on the leaves instead | F54, F55 |
+| Cowpea seed will be inoculated with rhizobia | No fungicide or insecticide on the seed; treat pests on the leaves as needed | F54, F55 |
 | Rainfall is low and erratic | Choose early-maturing varieties | F8 |
-| Rainfed sowing after 30 June in a warm area such as Iguala | Sowing after 30 June reduced yield in Iguala. On 15 July, Michoacán 12-A-3 yielded more than Canario 107, and the page recommends Michoacán for that date | F101, F102 |
+| Rainfed sowing after 30 June in Iguala, Gro. (warm, rainfed) | Sowing after 30 June reduced yield in Iguala. On 15 July in Iguala, under these rainfed conditions, Michoacán 12-A-3 yielded more than Canario 107, and the page recommends Michoacán for that date | F101, F102 |
 
 ## Sowing time, spacing and depth
-- Plant common bean at 50 × 10 cm [F1]. Other trials used 30 × 30 cm [F125], 75 cm furrows at 13.3 plants/m² [F95], or 50 cm rows [F84].
+- In Rwandan trials, common bean was planted at 50 × 10 cm [F1]. Other trials used 30 × 30 cm [F125], 75 cm furrows at 13.3 plants/m² [F95], or 50 cm rows [F84].
 - Use 140,000–170,000 plants/ha for the best net benefit in Costa Rica trials [F82].
 - Pinto Saltillo was planted on 26 June, 6 July or 16 July in a 2010 Chihuahua trial [F74].
 - In a warm Iguala, Gro. trial, emergence occurred 5 days after sowing at all sowing dates [F97].
@@ -48,7 +48,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Stake climbing beans with a 2 m stake two weeks after sowing [F107]. Refill gaps after sowing [F108].
 
 ## Feeding the crop and helping it take nitrogen from the air
-- Inoculate soybean with *Bradyrhizobium japonicum* USDA 110 [F4]. Inoculate cowpea at planting [F54].
+- In Rwandan trials, soybean was inoculated with Bradyrhizobium japonicum USDA 110 [F4]. Inoculate cowpea at planting [F54].
 - Score nodules 0–5: 0 = none, 1 = fewer than 5, 2 = 5–10, 3 = 11–20, 4 = 21–50, 5 = more than 50 [F5].
 - In Rwandan trials measured by 15N natural abundance, common bean fixed 15–198 kg N/ha, varying strongly among treatments and zones [F6].
 - 5 t of farmers' manure in Bugesera supplied on average about 90 kg N, 10 kg P and 70 kg K [F7]; content varies by site.
@@ -64,8 +64,8 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Improved dwarf cultivars can give 200–500 kg/ha, or up to 3000 kg/ha; climbing beans can give 6000 kg/ha. These are potential yields cited from Baudouin et al. (2001), not measured in those trials [F116].
 - Best Pinto Saltillo result: 3428 kg/ha, sown 26 June at 26 plants/m with 30-50-00 fertiliser (rainfed, Chihuahua, 2010 trial) [F79].
 - In one 2010 rainfed Chihuahua trial, raising density from 4 to 12 plants/m gave a difference of 523 kg (33.56%) [F81].
-- Greenhouse pot trial (Dourados, MS, 2011; cultivar BRS Guariba): cowpea average across treatments was 614 kg/ha [F59].
-- Michoacán (cultivar code not given) sown 30 July yielded about 0.5 t/ha in rainfed Iguala, Gro.; the authors called this acceptable for late sowing [F100].
+- Cowpea trial (cultivar BRS Guariba): cowpea average across treatments was 614 kg/ha [F59]. The greenhouse pot setting, Dourados and 2011 are not confirmed in the visible page text.
+- Michoacán (cultivar code not given) sown 30 July yielded about 0.5 t/ha in rainfed Iguala, Gro.; the authors said this 'could be considered' acceptable for late sowing, but late sowing can reduce water availability by up to 30% and production by up to 75% in warm climates [F100].
 
 ## Drying and storing against weevils
 - In trials, sun-dry a sample of pods for several days, thresh by hand and winnow [F11].
@@ -82,7 +82,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Avoid planting in areas with dry spells (veranicos) or long droughts to prevent powdery mildew [F51].
 - Benomyl seed treatment: 100 g active ingredient per 100 kg seed before sowing [F72]. Do not use on inoculated seed [F54]. In Costa Rica trials, benomyl was sprayed at 20 and 40 days after sowing [F87].
 - Check pest incidence (percent of plants attacked) at 20, 35 and 52 days after sowing [F134].
-- Hemp leaf extract sprayed twice: before flowering at 21 days after sowing, and after flowering at 35 days after sowing [F131].
+- Hemp leaf extract sprayed twice: 21 days after sowing before flowering, and 35 days after sowing as the second application (stated as after flowering, but the same study also lists 35 days after sowing as the 'before flowering' monitoring point, so this timing is unclear) [F131].
 - A hemp leaf extract was tested: soak 100 g shade-dried, crushed leaves in 1 L ethanol for 5 days at 20–30 °C, away from light [F128]. Shake 2–3 times a day, filter, and apply 24 hours after extraction [F129]. The highest tested dose was 15 ml/m² [F132].
 
 ## Test it yourself
@@ -90,13 +90,13 @@ From a larger AI model's general knowledge, not from a quoted source.
 **Test 1: plant population.** Tools: 1 m string or tape, pencil, notebook.
 1. Two weeks after sowing, count the plants in each plot to fix the planned population [F94].
 2. Count the plants in each plot [F94].
-3. Compare the count at two weeks with the emergence target of 12–13 plants/m [F64]. In a good-rainfall Chihuahua year, 12–16 harvested plants/m at 80 cm rows was best [F76]. If the count is low, refill gaps [F108].
+3. Count plants at two weeks and compare with the 12–13 plants/m emergence target used in one Brazilian trial (IAC Carioca Eté) [F64]. In a good-rainfall Chihuahua year (2010), 12–16 harvested plants/m at 80 cm rows was best [F76]. In one trial, gaps were refilled after sowing; the page gives no count threshold for refilling [F108].
 
 This settles planting density. The facts do not give an error rate.
 
 **Test 2: seed damage in stored beans.** Tools: a seed sample, a magnifier if you have one, pencil, notebook.
 2. Count seeds with 3 or more exit holes [F35].
-99. Seed damage is expressed as a percentage; in a laboratory trial on 50 g cowpea seed batches, 8 g stem bark powder recorded the lowest damage (1.33%), but no significant difference was found between treatments [F36].
+99. Seed damage is expressed as a percentage; in a laboratory trial on cowpea seed batches, 8 g stem bark powder recorded the lowest damage (1.33%), but no significant difference was found between treatments [F36].
 
 This settles whether storage is failing. The facts do not give an error rate.
 

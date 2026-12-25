@@ -8,7 +8,7 @@
 - In El-Behaira trials on sandy soil (summers 2023–2024), sowing in the first week of May was followed by pod harvest 95 days after sowing (about 4–10 August by calculation; the source does not state these dates) [F1, F10].
 - In Uzbekistan, sow as a repeat crop after winter cereals, between 1–5 June and 10 July [F24, F25].
 - For May or June sowing, about 300,000 seeds per hectare gave high Navruz yields; later sowing (1 July) lowered yield. Compared with 200,000/ha, 400,000/ha reduced Navruz yield by 7.6% (3-year average) [F28, F29, F30].
-- Treat seed before sowing with Maxim XL 035 FS or Celest Top 312 FS at 1.0 l/t [F37].
+- Treat seed before sowing with Maxim XL 035 FS and Celest Top 312 FS at 1.0 l/t, as the document recommends (Tashkent region trials, 2022–2024) [F37].
 - Trial yields on irrigated gray soils, Tashkent region (not a forecast): 11.4 s/ga with no mineral fertilizer; 14.9 s/ga with N25 P90 K60 kg/ga plus liquid NPK applied 3 times in the growing period [F21, F22]. Separately, Durdona gave 28.4 s/ga in June at 300,000/ha; the site is not stated [F29].
 
 ## Dangers
@@ -23,7 +23,7 @@
 | Seedlings yellow, wilt and dry at emergence | Treat next seed before sowing with a chemical treatment, 1.0 l/t. It held prevalence to 8.6–10.4%, against 31.7% untreated | F37, F40, F41, F44 |
 | Pods have a pin-point reddish spot | The spot can mark where a larva entered. The page gives no removal method, and infested pods otherwise look healthy from outside | F46, F48 |
 | Sowing would be after 10 July | Sow earlier. Navruz sown 10 July at 200,000/ha yielded 14.2% less than earlier sowing | F28, F31 |
-| Water is limited but drip is possible | Use drip at 80–80–65% CHDNS: 2,345 m³/ha total against 3,680 for furrow, 36.3% less, with more pods per plant | F13, F15, F16, F18 |
+| Water is limited | In one Nukus trial (meadow-alluvial soils), drip at 80–80–65% CHDNS used 2,345 m³/ha total against 3,680 for furrow, 36.3% less, with more pods per plant | F13, F15, F16, F18 |
 | Planning a companion crop | Grass companions (Cenchrus) gave the worst recorded damage: 45.4% of pods and 72.7% of grains (Jodhpur, 1977). Pearl millet intercrop had negligible incidence compared with sole crop; incidence was also negligible in drought or low-rainfall years | F52, F53 |
 
 ## When to sow or plant, and how much seed
@@ -41,9 +41,9 @@
 Sowing depth is not given in the facts [F32].
 
 ## Feeding the soil with manure, compost, ash and legumes
-- Apply phosphorus at 150 kg per feddan as calcium superphosphate (15.5% P2O5) during soil preparation [F5].
-- Apply potassium at 100 kg per feddan as potassium sulfate (48% K2O) during soil preparation [F6].
-- Apply nitrogen at 15 kg per feddan as ammonium sulfate after sowing, before the second irrigation. The 206% N strength given for this product is unverified; do not use it in calculations [F7].
+- In the Egyptian sandy-soil trial, phosphorus was applied at 150 kg per feddan as calcium superphosphate (15.5% P2O5) during soil preparation [F5].
+- In the same Egyptian sandy-soil trial, potassium was applied at 100 kg per feddan as potassium sulfate (48% K2O) during soil preparation [F6].
+- In the same trial, nitrogen was applied at 15 kg N per feddan as ammonium sulfate after sowing, before the second irrigation. The 206% N strength given for this product is unverified; do not use it in calculations [F7].
 - Inoculate seed with a rhizobium strain immediately before sowing. The strain and amount are not given [F4].
 - Apply liquid NPK with micronutrients three times: at emergence, flowering and pod setting [F23].
 - Plough mung bean in as green manure at flowering [F35].
@@ -56,8 +56,8 @@ Water figures come from irrigated plots.
 - In the Nukus trial, give 6 irrigations: 2 in June and 4 in July–August [F12].
 - Furrow irrigation used 1,600 m³/ha in June, 2,080 in July–August and 3,680 in total [F13].
 - Drip at 70–80–65% CHDNS (field capacity) used 840 m³/ha in June, 1,560 in July–August and 2,400 in total. It saved 34.8% [F14, F16].
-- Drip at 80–80–65% CHDNS used 760 m³/ha in June, 1,585 in July–August and 2,345 in total. It saved 36.3% [F15, F16].
-- Drip saved 47.5–52.5% in June and 23.8–25.0% in July–August [F17].
+- Drip at 80–80–65% CHDNS used 760 m³/ha in June, 1,585 in July–August and 2,345 in total. Seasonal water use was 36.3% lower than the furrow control [F15, F16].
+- Compared with the furrow control, drip saved 47.5–52.5% of water in June and 23.8–25.0% in July–August, across the 70–80–65% and 80–80–65% CHDNS regimes [F17].
 - Drip was triggered by soil moisture checked before each irrigation [F14].
 - July–August had four of six irrigations and the largest water volume in the Nukus trial [F12, F13].
 - Pods per plant were 62.4 under furrow, 66.8 under drip at 70–80–65%, and 68.3 under drip at 80–80–65% [F18].
@@ -65,7 +65,7 @@ Water figures come from irrigated plots.
 ## Weeds, pests and disease: signs, losses, and control by hand
 No facts cover weed control.
 
-- Fusarium wilt: yellowing cotyledons, wilting, then drying at emergence [F44]. Untreated control seed: 31.7% prevalence and 21.1% severity in 2022–2024 Tashkent trials [F40]. Control: chemical seed treatment before sowing, Maxim XL 035 FS or Celest Top 312 FS at 1.0 l/t [F37].
+- Fusarium wilt: yellowing cotyledons, wilting, then drying at emergence [F44]. Untreated control seed: 31.7% prevalence and 21.1% severity in 2022–2024 Tashkent trials [F40]. Recommended treatment: chemical seed treatment before sowing, Maxim XL 035 FS or Celest Top 312 FS at 1.0 l/t [F37].
 - Pod borer (Cydia ptychora): check for a pin-point reddish spot on some pods, which indicates larval penetration; infested pods otherwise look like healthy ones [F46]. In lab, eggs hatched in 3 days; eggs could not be seen in the field [F49]. The larval stage lasts 9–13 days [F48]. Full-grown larvae are 9–10 mm [F47].
 - Adult moths hide in vegetation by day and fly in cool morning and evening hours [F54].
 - Pupation mostly happens in soil [F55].
@@ -74,11 +74,11 @@ No facts cover weed control.
 
 ## Yields to expect with poor and good care, and which varieties did best
 - No mineral fertilizer (Tashkent, 3-year average): 11.4 s/ga [F21].
-- N25 P90 K60 kg/ga plus liquid NPK (same area and period): 14.9 s/ga [F22].
+- N25 P90 K60 kg/ga plus liquid NPK suspension (with microelements), applied 3 times during the growing period (germination, flowering, podding; same area and period): 14.9 s/ga [F22].
 - Short rotation after winter wheat on Fergana meadow-marsh soils: 18.0–19.0 s/ga, from another author's study [F36].
 - Navruz at 300,000/ha (3-year average, meadow-bog): 25.4 s/ga in May and 26.3 s/ga in June [F28].
 - Durdona at 300,000/ha: 28.1, 28.4 and 27.3 s/ga for May, June and 1 July [F29]. June gave the highest of these three sowings; the page does not compare it with other studies.
-- Kawmy-1 showed good growth and yield at high density, but no yield figure is given [F9].
+- In Egyptian sandy-soil trials (2023–2024), Kawmy-1 showed good growth and yield at high density (300,000 plants per fed), but no yield figure is given [F9].
 
 ## Harvesting, drying and storing
 - In the Egyptian trials with Kawmy-1 and VC1973 A, pods were harvested 95 days after sowing [F10].
@@ -88,8 +88,8 @@ No facts cover weed control.
 ## Test it yourself
 Test the Fusarium risk at emergence. You need two marked rows, a pencil and paper.
 
-1. Treat mung bean seed with Maxim XL 035 FS or Celest Top 312 FS at 1.0 l/t before sowing, and leave a control seed lot untreated [F37].
-2. At emergence, note seedlings showing yellowing cotyledons, wilting or drying, which are the Fusarium wilt symptoms described for this stage [F44].
+1. For mung bean sown as a secondary crop in the Tashkent region, treat seed with Maxim XL 035 FS or Celest Top 312 FS at 1.0 l/t before sowing, and leave a control seed lot untreated [F37].
+2. At emergence, note seedlings showing yellowing cotyledons, wilting or drying, which the source lists as Fusarium wilt symptoms at this stage; Rhizoctonia and Macrophomina also damage seedlings, so these signs alone do not confirm Fusarium [F44].
 3. Seedlings with yellowing cotyledons, wilting or drying are Fusarium symptoms at emergence, but Rhizoctonia and Macrophomina also damage seedlings, so these signs alone do not confirm Fusarium [F44].
 5. Compare your figures with the reported Tashkent field trial values (2022–2024): about 31.7% disease prevalence in untreated control and 8.6–10.4% with chemical treatments Maxim XL 035 FS or Celest Top 312 FS [F40, F41].
 

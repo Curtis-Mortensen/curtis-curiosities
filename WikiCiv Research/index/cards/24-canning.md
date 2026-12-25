@@ -32,7 +32,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 |---|---|---|
 | Food pH 4.6 or lower (fruit, jam, pickles, sauerkraut) | Process in a boiling-water canner at 212°F, with jars covered by 1 to 2 inches of water | F1, F3, F4, F19 |
 | Food pH above 4.6 (vegetables, meat, poultry, seafood, soup, stock) | Use a pressure canner at 240 to 250°F | F2, F17, F18, F21 |
-| Tomato (modern variety) or fig pH above 4.6 | Acidify to pH 4.6 or lower with lemon juice or citric acid before the boiling-water canner. For modern tomatoes, add 1 tablespoon bottled lemon juice (or vinegar) per pint, and double it for quarts | F20, F33 |
+| Some modern tomato varieties or fig pH above 4.6 (many modern tomatoes need acid; test or acidify) | Acidify to pH 4.6 or lower with lemon juice or citric acid before the boiling-water canner. For tomatoes that need it, add 1 tablespoon bottled lemon juice (or vinegar) per pint, and double it for quarts | F20, F33 |
 | Plain zucchini, or tomato-based pasta sauce or other mixed low-acid product | Pressure can it. Do not use a boiling-water bath | F31, F44 |
 | Elevation above 1,000 ft | Add processing time (boiling-water) or pressure (pressure canner). See the high-places section | F9, F10, F11, F12 |
 | Lid flexes when the center is pressed, or lifts off with fingertips | Not sealed. Do not taste the food | F13, F14 |
@@ -62,7 +62,7 @@ Boiling-water canner:
 - Boiling-water method, 1,001 to 3,000 ft: increase processing time by 5 minutes. [F9]
 - Boiling-water method, 3,001 to 6,000 ft: increase processing time by 10 minutes. [F10]
 - Boiling water bath example at 5,000 ft: a 35-minute tomato time becomes 45 minutes. [F34]
-- Low-acid and tomato foods not canned per USDA-endorsed recommendations: boil 10 minutes below 1,000 ft; at and above 1,000 ft, add 1 minute per additional 1,000 ft. [F25]
+- Low-acid and tomato foods not canned according to this publication or other USDA-endorsed recommendations: boil 10 minutes below 1,000 ft; at and above 1,000 ft, add 1 minute per additional 1,000 ft. Boil even if no signs of spoilage are detected. [F25]
 - Older rule (water bath only, not pressure cooker): increase time 10% per additional 500 ft above 1,000 ft. [F115]
 
 Pressure canner:
@@ -74,7 +74,7 @@ Pressure canner:
 - Weighted gauge showing 5-10-15 above 1,000 ft: use the 15 PSIG level. [F36]
 - Older rule (1944 Kerr booklet, pressure cooker canning): above the first 2,000 ft, add 1 lb per additional 2,000 ft. [F116]
 - Failing to adjust canning for altitude is unsafe. [F141]
-- Check dial gauges for accuracy before use each year. Replace any that read more than 1 lb high at 5, 10 or 15 lb; low readings also mean unreliable accuracy. [F28]
+- Check dial gauges for accuracy before use each year. Replace any that read more than 1 lb high at 5, 10 or 15 lb; low readings cause over-processing and may indicate unpredictable accuracy. [F28]
 
 ## Checking seals, spotting spoiled jars, and making doubtful food safe
 1. Vent a pressure canner for 10 minutes before pressurizing it. [F27]
@@ -86,8 +86,8 @@ Pressure canner:
 7. Lids that flex when the center is pressed are not sealed. [F13]
 8. Seal failure was a reported challenge in water-bath canning in a small follow-up survey. [F147]
 9. Older 1944 Kerr test for KERR Glass Top Closures: remove the screw band 24 hours after canning, then lift the jar by the lid. [F118]
-- Doubtful home-canned vegetables (except tomatoes) and meats: boil in an open vessel for 10 to 15 minutes before tasting or using. [F117]
-- Preserved vegetables: cook for 15 minutes before eating. [F57]
+- Home-canned vegetables (except tomatoes) and meats: boil all of them in an open vessel for 10 to 15 minutes before tasting or using. [F117]
+- Preserved vegetables: always cook for 15 minutes before eating. Never eat spoiled food or food from jars that opened during storage. [F57]
 - Canned ground meat cakes or hamburger: the center must reach 170°F before closing. Reheat if it does not. [F66]
 
 ## Old methods that are now known to be dangerous
@@ -101,10 +101,10 @@ Pressure canner:
 ## Test it yourself
 Test: seal check on cooled jars. Tools: your hands and the cooled jars.
 1. After water bath canning, leave jars undisturbed for 12 to 24 hours after removing them from the canner. Do not retighten the bands. [F8]
-2. Wait until the jars are cool. Check that each lid is solid and concave, not flexible and convex. Do not press a lid while it is hot. [F42, F43]
-3. Press the center of each lid. If it flexes up and down, the jar is not sealed. [F13]
-4. Remove the bands. Try to lift each lid off with your fingertips. If the lid cannot be lifted off, the lid has a good seal. If the lid comes off, the jar is not sealed. [F13]
-5. Read the result: a jar is sealed only if the lid stays down and does not flex. Do not taste food from any jar that came unsealed or shows signs of spoilage. [F13, F14]
+2. Wait until the jars are completely cooled (this can take several hours). Check that each lid is solid and concave, not flexible and convex. Do not press a lid while the jar is still hot, because pressing can create a false seal. [F42, F43]
+3. After the jars have stood undisturbed for 12 to 24 hours, press the center of each lid. If it flexes up and down, the jar is not sealed. [F13]
+4. Remove the bands. Try to lift each lid off with your fingertips. If the lid cannot be lifted off, the lid has a good seal. [F13]
+5. Read the result: a jar is sealed when its lid is concave and does not flex. Do not use any jar that came unsealed, has a bulged lid, or shows signs of spoilage, and do not taste its food. [F13, F14]
 
 The facts give no error rate for this test. Seal failure is a reported problem in water-bath canning. [F147]
 

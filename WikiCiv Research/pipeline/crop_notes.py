@@ -6,6 +6,10 @@ import re
 from paths import INDEX
 
 CROP_NOTES = {
+    "taro": ["**Raw taro and cocoyam burn the mouth and throat** with tiny crystals. Cook corms and leaves until completely soft, and throw away the cooking water."],
+    "yam": ["**Some yams, above all wild and bitter ones, are poisonous** until they are sliced, soaked in running water for days and cooked. Grow known food varieties and always cook them."],
+    "sweet-potato": ["Do not eat or feed sweet potatoes that are mouldy or have black rot or weevil damage. They can hold a bitter poison that cooking does not destroy."],
+    "rye": ["**Rye is the grain most often struck by ergot,** hard dark purple grains that cause cramps, madness and lost limbs. Never eat or feed grain that contains it. Clean seed, rotation and deep ploughing help."],
     "cassava": ["**Bitter cassava can paralyse or kill.** Peel it, grate it, let it ferment for 3 days or more, squeeze it dry and roast it. Or soak peeled roots in water for 3 to 5 days until soft, then dry and cook them. Boiling whole bitter roots is not enough. If you do not know the variety, treat it as bitter. See [card 64](../64-wild-and-bitter-food.md)."],
     "groundnut": ["**Mouldy groundnuts can carry aflatoxin, a poison that damages the liver.** Cooking does not destroy it. Dry the pods quickly after lifting, keep them dry, and throw out mouldy, shrivelled or discoloured nuts. Do not press them for food oil or feed them to animals. See [card 63](../63-mouldy-grain.md)."],
     "maize": ["**Mouldy maize can carry poisons that cooking does not destroy.** Dry it well, sort out mouldy grains and see [card 63](../63-mouldy-grain.md).", "People who live mostly on maize can get pellagra. Cooking the grain with lime or clean wood ash, and eating beans, helps prevent it. See [card 65](../65-missing-vitamins.md)."],
@@ -59,6 +63,27 @@ def add_notes(name):
         text = text.replace("## Sources\n", "## Units on this card\n" + bullets(units) + "## Sources\n", 1)
     path.write_text(text)
 
+CLIMATES = {"wet-tropics": "Wet tropics", "seasonal-tropics": "Tropics with a dry season", "dry": "Dry", "mild": "Mild winters", "cold": "Cold winters", "highland": "Tropical highland"}
+
+def write_list(names):
+    """One table that shows which crop has a card in which climate."""
+    split = {n: next((n.removesuffix("-" + c), c) for c in CLIMATES if n.endswith("-" + c)) for n in names}
+    cell = lambda crop, c: f"[card](cards/crops/{crop}-{c}.md)" if f"{crop}-{c}" in names else "-"
+    rows = "\n".join(f"| {crop.replace('-', ' ').capitalize()} | " + " | ".join(cell(crop, c) for c in CLIMATES) + " |" for crop in sorted({crop for crop, _ in split.values()}))
+    (INDEX / "crop-cards.md").write_text(f"""# Crop cards by climate
+
+{len(names)} cards, each for one crop in one climate: when to sow, spacing, manure, water, weeds and pests, harvest, storage, and the yields that trials measured. A dash means we found too few papers that a script can open.
+
+**A trial shows what worked in one place and season.** Try a small plot before you trust a harvest to it. Each card names the place behind every number. Many trials used factory fertilizer or sprays, so expect less without them. A small AI model wrote the cards, two checks compared them with their sources, and no farmer or agronomist has read them.
+
+| Crop | {" | ".join(CLIMATES.values())} |
+|---|{"---|" * len(CLIMATES)}
+{rows}
+
+Made by `pipeline/crop_shelves.py`, `crop_cards.py` and `crop_notes.py`.
+""")
+
 if __name__ == "__main__":
     for path in sorted((INDEX / "cards" / "crops").glob("*.md")):
         add_notes(path.stem)
+    write_list([path.stem for path in sorted((INDEX / "cards" / "crops").glob("*.md"))])

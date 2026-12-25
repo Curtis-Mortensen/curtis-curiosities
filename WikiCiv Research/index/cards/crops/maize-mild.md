@@ -14,7 +14,6 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Short answer
 - Sow maize at 3 kg of seed per decare (kg/da), which is 30 kg per hectare, in the Antalya trials [F2].
-- Trial plots in Antalya used rows 70 cm apart [F5]. Under adequate moisture and fertility, optimum populations are about 40,000–60,000 plants per hectare [F44]; a Dutch trial thinned to 9.2 plants per m² (about 92,000/ha), above that range [F39].
 - Best grain result: maize variety TTM 8119 gave 786.3 kg/da in the Antalya second-crop trial, against 238.8 kg/da for sorghum and 184.4 kg/da for sudangrass [F8, F12].
 - In numerous U.S. trials, maize yield losses ranged from 41–86 percent when weeds were not controlled [F48], so weed thoroughly and on time.
 - Shelled corn kept past April 15 should contain no more than 17.5% moisture [F64].
@@ -29,7 +28,6 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Spacing and depth
 - Antalya trial rows were 70 cm apart, with 8 rows per plot [F5].
 - Most U.S. growers of mechanized row crops use 75–95 cm row widths with one seed every 10 cm [F45].
-- In a Dutch trial, plants were thinned to 9.2 per m² (about 92,000 per hectare) [F39]. Under adequate moisture and fertility, the optimum is 40,000–60,000 per hectare [F44], so that trial density was above it.
 - A Croatian trial planned 70,000 plants per hectare for set 1, but the set label is partly garbled [F1].
 
 ## Feeding the soil with manure, compost, ash and legumes
@@ -70,7 +68,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Harvesting, drying and storing
 1. Ears in the field dry down about 0.25–0.5 percent moisture per day. The range is 0.1–1.0 percent, depending on weather and whether ears point downward [F51].
-2. Husked ears in narrow cribs can be stored at up to 30–32% kernel moisture, so harvest can start at or soon after maturity [F52].
+2. Husked ears in narrow cribs can be stored at up to 30–32% kernel moisture, so harvest can start at or soon after maturity if desired; most small farmers prefer to dry further in the field first [F52].
 3. Do not crib ear corn over 30% moisture in an ordinary crib [F63].
 4. Do not bin shelled corn over 19% moisture [F65].
 5. Shelled corn stored past April 15 should be 17.5% or less, or it may heat in the first warm weather [F64].
@@ -95,8 +93,8 @@ From a larger AI model's general knowledge, not from a quoted source.
 |---|---|---|
 | Rainfall is not sufficient during the season | Irrigate during the season; in drier areas, mulch with 5.0–7.5 mm of crop residue | F6, F42 |
 | Weeds in the field, including perennial weeds | Weed thoroughly; hoe by hand without stirring the soil; keep perennial top growth down so underground parts starve, taking care cultivation does not spread root pieces | F48, F58, F59 |
-| Previous crop was Italian ryegrass, rye or triticale, with nematode risk | These crops raised Meloidogyne chitwoodi counts on sandy soil; maize left a lower count | F25, F26, F27 |
-| Seed corn germination test reads 60% | Plant five kernels per hill; at 100% germination, three per hill | F54 |
+| Previous crop was Italian ryegrass, rye or triticale, with nematode risk | Italian ryegrass, rye and triticale raised Meloidogyne chitwoodi counts on sandy soil; maize left a lower count than Italian ryegrass and rye | F25, F26, F27 |
+| Seed corn germination test reads 60% | If low-testing corn must be planted and the farmer knows it: plant five kernels per hill, where 100% corn needs three per hill for the same number of live kernels | F54 |
 | Ears above 30% moisture, or shelled corn above 19% | Do not crib ears in an ordinary crib or bin shelled corn; if stored past April 15, dry to 17.5% or less | F52, F63, F64, F65 |
 | Same field grown to continuous row maize | Return all residues and add around 30 t/ha or more manure per year to limit humus loss | F43, F57 |
 

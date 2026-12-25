@@ -17,7 +17,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Short answer
 - Shut the circuit off at the distribution panel, lock and tag it out, then test it to confirm it is de-energized. [F21]
 - Each worker uses their own lock, and no one else removes it. [F23]
-- Choose a fuse or breaker rated no less than the circuit's design current and no more than the wire's ampacity. For example, 12 AWG wire at 20 A gets a device of 20 A or less. [F9, F53, F54]
+- Choose a fuse or breaker rated no less than the circuit's design current and no more than the wire's ampacity. For example, where 12 AWG wire has a calculated ampacity of 20 A in a particular application, use a device of 20 A or less. [F9, F53, F54]
 - Press the GFCI test button. If the circuit does not turn off, replace the GFCI. [F29]
 - Earth: if the first ground rod measures above 25 ohms, drive a second rod at least 6 ft away. [F57]
 
@@ -31,7 +31,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Fuse or breaker rated above the wire's ampacity | Replace it with one rated no higher than the ampacity (12 AWG at 20 A: 20 A max) | F53, F54, F24 |
+| Fuse or breaker rated above the wire's ampacity | Replace it with one rated no higher than the ampacity (example: 12 AWG with a calculated ampacity of 20 A in a particular application: 20 A max) | F53, F54, F24 |
 | Device rated below the circuit's design current | Use one rated not less than the design current | F9 |
 | A fuse or single-pole switch to place | Put it on the phase conductor only, after checking polarity. Never in the neutral of a TN or TT system | F7, F8 |
 | GFCI does not turn off when test button is pressed | Replace the GFCI | F29 |
@@ -68,7 +68,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - A buried metal plate must be at least 30 inches deep and expose at least 2 sq ft to soil. [F59]
 - With a ground rod alone, the ground wire never needs to be larger than 6 AWG. [F60]
 - Doubling rod length cuts resistance by about 40%. Doubling diameter at the same depth cuts it only about 10%. [F40, F41]
-- Earth resistance limits differ. Metal-sheathed wiring must not exceed 1 ohm [F12]. Some specifications set 5 ohms, others 3 ohms [F45]. Check the specification for your system.
+- Limits differ. Metal sheathing plus earthing lead resistance, measured from the earth electrode connection to any point in the completed installation, must not exceed 1 ohm [F12]. Earth electrode limits also differ: some specifications set 5 ohms, others 3 ohms [F45]. Check the specification for your system.
 - Measure each electrode's resistance first, then connect all electrodes to the grid and measure the whole system. [F13]
 - For testing a single earth electrode, a rule of thumb is to place current probe C about 50 ft away and potential probe P about 31 ft away. If the result is not within required accuracy, move C farther away and repeat. [F42]
 - Equipment within 8 ft vertically and 5 ft horizontally of a floor or walking surface must be grounded. [F25]
@@ -77,7 +77,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Assume dampness in any work location, even if you see no water, because sweat can create it. [F31]
 - Dry skin may have 100,000 ohms or more of resistance. Wet skin may have only 1,000 ohms. [F27]
 - GFCIs trip at 4 to 6 mA in as little as 1/40 second. A GFCI does not replace grounding. [F50]
-- In dwellings, 15 A and 20 A receptacles need GFCI protection in bathrooms, at all kitchen counters, within 6 ft of sinks, and outdoors. [F62]
+- In dwellings, 15 A and 20 A receptacles need GFCI protection in bathrooms, at all kitchen counters, within 6 ft of sinks, outdoors, in garages, in unfinished basements and crawl spaces, in boathouses, and in grade-level nonhabitable rooms of detached accessory buildings [F62]. Other listed locations also apply.
 - Equipment on a cord and plug must be grounded unless it is double-insulated. [F26]
 - Stay at least 10 ft from high-voltage transmission lines. [F30]
 

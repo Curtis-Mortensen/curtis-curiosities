@@ -33,21 +33,21 @@ From a larger AI model's general knowledge, not from a quoted source.
 | If you see or measure this | Do this | Facts |
 |---|---|---|
 | Field never grew soybean, or not for 5+ years, or plants form no active root nodules | Inoculate with rhizobium; the Perlina trial used Rhizohumin at 200 mg per ha of seed rate | [F23, F3, F67] |
-| Considering nitrogen fertilizer | Facts disagree. F21 says N fertilization is not recommended because it generally does not increase grain yields, and applied N makes active nodules inactive or inefficient. F10, citing other studies, reports inoculation with 30 kg/ha N raised yield 0.1–0.22 t/ha, and with N60 raised it 0.25–0.41 t/ha | [F21, F10] |
+| Considering nitrogen fertilizer | F21 says N fertilization is not recommended because it generally does not increase grain yields; the page says total nodule number decreases as applied N rises. F10, citing other studies, reports that inoculation on a 30 kg/ha N background raised yield 0.1–0.22 t/ha, and on an N60 background 0.25–0.41 t/ha; it does not test N alone | [F21, F10] |
 | Beans reach 13% moisture | Harvest then. Delaying below 13% increases shatter and split beans | [F29, F30] |
 | Mosaic symptoms seen, or seed source unknown | Save seed only from healthy plants. Midwest, Haberlandt, Black Eyebrow, A.K. and Arlington transmit mosaic through seed. Soysota and Virginia escaped mosaic | [F58, F59, F60, F61] |
 | Fusarium wilt risk | Black Eyebrow resisted fusarium wilt in North Carolina tests, but it also transmits mosaic through seed. Avoid root injury | [F63, F59, F64] |
 | Short season, choosing between varieties | In 2016, Aldana matured earlier than Merlin (30 August vs 6 September); in 2017 both matured on 10 October (Kępa-Puławy trial) | [F55] |
 
 ## When to sow or plant, and how much seed
-- Sowing in Poland: second ten-day period of May in 2016, third ten-day period in 2017 [F45].
+- Kępa-Puławy trial (Poland): sowing in the second ten-day period of May in 2016, and early in the third ten-day period in 2017 [F45].
 - Manchester, NE Iowa: planted 9 May, harvested 5 October, 2007 [F34].
 - Seed rate: 700,000 germinating seeds/ha in the Perlina trial [F1]; worked example: 65 kg/ha at 450,000 plants/ha and 9,000 seeds/kg [F65].
-- A seed-drill trial in Poland used 80 seeds per m² [F46].
+- A Kępa-Puławy (Poland) trial sowed 80 seeds per m² at 24 cm row spacing, 3–4 cm deep [F46].
 
 ## Spacing and depth
 1. In the 2019–2021 Perlina trial at Steppe farm, rows were 15 cm apart [F2].
-2. Organic soybean trial at Bila Tserkva (2020–2022): 45 cm row width, 600,000 plants/ha [F14].
+2. Soybean trial at Bila Tserkva National Agrarian University (2020–2022), after winter wheat: 45 cm row width, 600,000 plants/ha [F14].
 3. Iowa trial: rows 30 inches apart, 10 seeds per foot of row [F32].
 4. In most cases, seed at 2.5–3.8 cm (1 to 1½ in), never deeper than 5.1 cm (2 in); some varieties are especially sensitive to deep planting [F17].
 5. Polish drill trial: rows 24 cm apart, seed at 3–4 cm [F47].
@@ -73,9 +73,9 @@ No fact covers manure, compost or ash.
 - In Ukraine, grass weeds such as barnyard grass and foxtail millet mostly appear by the third ten-day period of April [F15].
 - Hoe early, before and shortly after emergence, with a rotary hoe [F25].
 - Keep cultivation shallow between rows. Lateral roots are in the top 15 cm at V2 [F26].
-- In organic soybean trials, weeds were counted by weight twice: at the 3rd true-leaf stage and before harvest [F16].
+- In organic soybean trials, weeds were assessed by the weight method twice: at the 3rd true-leaf stage and before harvest [F16].
 - Mosaic: seed from healthy plants gave mosaic-free seedlings, but varieties differ in seed transmission; Midwest, Haberlandt, Black Eyebrow, A.K. and Arlington readily transmit mosaic [F58].
-- Soybean cyst nematode: take ten soil cores, 1 in diameter and 6–8 in deep, right after planting [F35].
+- Soybean cyst nematode trial plots: soil samples of ten 1-inch-diameter, 6–8-inch-deep cores were taken from the center 14 feet of the center two rows immediately after planting [F35].
 - Calculate RF as final population divided by initial population for each plot [F36]. In the Iowa 2007 trials, RF 0–0.7 meant SCN numbers reduced; these arbitrary thresholds are location specific [F37].
 - Control SCN with resistant varieties combined with nonhost crops and scouting for early detection, in an integrated program; resistance allows limited reproduction, so it minimizes rather than eliminates SCN [F40].
 
@@ -91,7 +91,7 @@ No fact covers manure, compost or ash.
 1. Harvest and store at 13% moisture [F29].
 2. Delaying harvest below 13% increases pre-harvest shatter, sickle-bar shatter and split beans [F30].
 3. After R8 (full maturity), expect 5–10 days of drying weather before beans fall below 15% [F31].
-4. Cut stubble at 9 cm and about 5% of the crop stays in the field. At 16.5 cm, about 12% stays [F28].
+4. Leave a short stubble: per the page, a 9 cm (3.5 inch) stubble contains about 5% of the crop and a 16.5 cm (6.5 inch) stubble about 12%, for mechanical harvest [F28]. Pods produced very close to the ground are difficult or sometimes impossible to harvest mechanically [F28].
 5. One Polish trial reported yields at 14% seed moisture [F56]. Store at 13% [F29].
 6. Kępa-Puławy, 2017: both varieties reached technical maturity on 10 October [F55].
 

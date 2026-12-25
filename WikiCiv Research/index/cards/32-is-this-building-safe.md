@@ -26,10 +26,10 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Buckled, bent or cracked-weld steel, which can indicate severe structural damage [F6].
 - Exposed reinforcing steel, spalling concrete or severe cracking [F10].
 - Spilled chemicals or hazardous materials. Do not handle them yourself [F12].
-- Possible contaminants inside. Monitor before entry [F18].
-- Unreinforced masonry in old heritage buildings, such as in George Town, is vulnerable to earthquake shaking [F73].
+- Possible contaminants inside. Monitor for contaminants before entry; consider direct-read monitors. If you suspect a high-risk hazard, do not enter [F18].
+- Old buildings in George Town, including the heritage area, were built with unreinforced masonry and are vulnerable to damage from seismic excitation [F73].
 - Ponded water on a flat roof adds load the structure was not designed to carry [F34].
-- Lead paint in U.S. homes built before 1978 [F60].
+- Lead paint: lead was banned in U.S. residential paint in 1978, so pre-1978 homes are the universe of concern [F60].
 - Schools with lead service entry pipes: run water through fixtures for a few minutes before drawing water for drinking or cooking [F52].
 
 ## The fork
@@ -41,7 +41,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Building coded red | Do not enter until bracing is added, or it is repaired or demolished | F15 |
 | Building coded yellow (minor but significant damage) | Restrict entry to controlled, limited situations | F16 |
 | Steel buckling, bending, bolt failure or cracked welds; or exposed rebar, spalling or severe concrete cracking | Treat as possible severe structural damage; if it is a major structural problem, get a structural engineer before repairs | F6, F10, F40 |
-| FEMA-154 rapid-screening score below 2.0, or (NZ method) % NBS below 33 | Get a further detailed evaluation before judging seismic vulnerability | F70, F71 |
+| FEMA-154 rapid-screening score below 2.0, or (NZ method) % NBS below 33 | Further detailed evaluation is needed; for the NZ method, % NBS below 33 means the building is considered vulnerable | F70, F71 |
 | Hairline cracks in concrete columns and beams, not widespread | Generally not dangerous; where walls join other elements, reseal and repaint hairlines | F11, F43 |
 
 ## Signs that mean stay out
@@ -85,7 +85,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - A spall no greater than 0.787 in. (20 mm) deep and 5.9 in. (150 mm) in any dimension is classed as small [F26].
 - Active spalling can keep spreading and signals a potentially dangerous problem. Passive spalling usually stays dormant once its cause is removed [F27].
 - Light surface scaling is about 0.2 to 0.39 in. (5 to 10 mm) deep. Medium scaling, with coarse aggregate exposed, is about 0.2 to 2 in. (5 to 50 mm) deep [F24, F25].
-- Minimum cover for footings cast against ground is 3 in. (7.5 cm) [F29]. For slabs and walls not exposed to ground or weather, it is 3/4 in. (1.9 cm) [F30].
+- Per ACI 318-89, minimum cover for footings cast against ground is 3 in. (7.5 cm) [F29]. Per ACI 318-89, for slabs and walls not exposed to ground or weather, it is 3/4 in. (1.9 cm) [F30].
 
 ## Hidden dangers: asbestos, lead, gas, wiring, mould
 
@@ -103,7 +103,7 @@ Asbestos, gas and mould: no facts available. See Still unknown.
 - Act on wood rot early. Once it sets in, the rotted section may need to be torn off and replaced at higher cost [F51].
 - Laboratory tests: adding a covering layer raised ultimate shear capacity by about 44% over the baseline wall [F95].
 - Laboratory tests: a central 200 mm × 180 mm opening in a clay brick panel cut ultimate shear capacity by 49%; this is not a direct measure of seismic capacity [F87].
-- Laboratory tests: orthogonal WSM strips around an opening raised ultimate load by 8% (distributed strips) and 14% (wide strips) [F96].
+- Laboratory tests: orthogonal WSM strips around an opening raised ultimate load by 8% (O-DOSM) and 14% (O-WOSM, wide strips) compared with wall O [F96].
 - Protect mesh edges with adequate cover, corrosion-resistant coatings or galvanized mesh [F92, F93].
 - Keep bed and head mortar joints at 10 mm in masonry walls, as in the test walls [F91].
 - Maintenance: clean gutters regularly [F45]. Examine roof flashing every year [F44].

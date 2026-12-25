@@ -7,25 +7,25 @@
 ## Short answer
 - Sow in early spring when soil reaches 8–12°C, as a second crop after winter wheat or barley [F50].
 - Seed rate is about 5–7 kg per hectare, adjusted for seed size, or 2–3 kg per acre, depending on hybrid, soil, water and sowing method. Halve the rate if you are new to sunflower [F26, F25, F27].
-- Dryland target is 60,000–75,000 plants per hectare. Use 35,000–55,000 on light soils or where rain is unreliable [F30, F31].
+- Dryland target is 60,000–75,000 plants per hectare. Use 35,000–55,000 on light soils, soils with low water retention, or where rain is unreliable, with change made for soil type and yield potential [F30, F31].
 - Early growth is the critical time. Dryland sunflowers with no early rain may not survive, even after they germinate [F6].
 - In one Tashkent trial, a second crop sown 20–25 June with 3–4 irrigations gave 18.6–22.4 c/ha [F49]. One cited study reached 1,920 kg/ha [F33]. In one 2008 Brazilian trial, harvest came at 105 days after sowing [F23].
 
 ## Dangers
 - Grasshoppers can destroy crops, especially young ones [F7].
 - Unprotected heads lost 25% to 70% of grain to birds in Mossoró, Brazil, in 2012, depending on the cultivar [F43].
-- Store heads and seeds in breathable bags before pressing, to prevent mold [F11].
-- In New Mexico, growers preferred short varieties (4–6 ft) over 8–12 ft varieties because of winds. The page reports no measured wind damage [F14].
+- Store heads and seeds in breathable bags before pressing, to mitigate mold formation [F11].
+- In New Mexico, growers preferred short varieties (4–6 ft) over 8–12 ft varieties because of winds and easier harvesting. The page reports no measured wind damage [F14].
 
 ## The fork
 
 | If you see or measure this | Do this | Facts |
 |---|---|---|
 | Dry soil, no rain expected in early growth | Non-irrigated seedlings did not survive in a 2014 New Mexico trial. In a 2008 Brazilian trial, seedlings got 8.4 mm per irrigation every two days up to day 28 | F6, F17 |
-| Light soil, low water retention, or unreliable rain | Plant 35,000–55,000 plants/ha, not 60,000–75,000 | F31, F30 |
+| Light soil, low water retention, or unreliable rain | Plant 35,000–55,000 plants/ha, with change made for soil type and yield potential, rather than 60,000–75,000 | F31, F30 |
 | You are new to sunflower | Halve the seed rate | F27 |
 | You can irrigate | Use more seed than on rain-fed land. Target 60,000 plants/ha. Irrigate 5–6 times during the growing season | F28, F56, F60 |
-| Wind risk, or tall varieties | Choose short varieties, 4–6 ft | F14 |
+| Wind risk, or tall varieties | Growers preferred short varieties, typically 4–6 ft tall (two organic non-GMO varieties tested in New Mexico), over 8–12 ft varieties | F14 |
 | Birds attacking heads | After physiological maturity, cover heads with non-woven fabric caps. In one 2015 Mossoró trial of eight cultivars, Aguará 06 was the most productive and most bird-tolerant | F43, F45, F46 |
 
 ## When to sow or plant, and how much seed
@@ -56,7 +56,7 @@
 - Per tonne of seed plus stalk and leaf, the crop needs 50–60 kg N, 20–25 kg P and 120–160 kg K [F58].
 
 ## Water: when it matters most, and how much
-- Early growth matters most. Dryland plants with no early rain may not survive, even at 3–4 inches tall [F6].
+- Dryland plot at Sunsmiths (2014): seedlings reached 3–4 inches, but the non-irrigated crop did not survive without early-stage rain [F6].
 - Establishment irrigation (Pentecoste, 2008): 8.4 mm each time, up to day 28 [F17].
 - Flowering needs a lot of water, at 600–800 m³/ha [F61].
 - Tashkent improved practice used 3–4 irrigations [F49].
@@ -82,7 +82,7 @@
 1. Wait until the heads face down, all petals have fallen, and the back of the head is yellow or brown [F8].
 2. Cut about a foot of stalk off the top of the plant [F9].
 3. In a 2008 irrigated trial in Pentecoste, Brazil, heads were harvested manually 105 days after sowing [F24].
-5. Physiological maturity was scored at 30% achene moisture, using visual signs. In that trial, 90% of plants showed yellow to chestnut bracts [F47].
+5. Physiological maturity was scored using visual signs. In that trial, 90% of plants showed yellow to chestnut bracts [F47].
 6. Store heads and seeds in breathable bags before pressing [F11].
 - Harvest when the baskets darken to 60–65%; in this Uzbek source, grain combines fitted with special attachments do the harvest [F63]. Check ripeness by yellow-brown baskets [F63, F64].
 
@@ -92,7 +92,7 @@ Tools: tape measure or string marked in cm, a stick, notebook, pencil.
 1. In a 2008 drip-irrigated trial in Pentecoste, Brazil, sow rows 0.9 m apart, averaging four seeds per hole spaced 0.25 m in the row [F15].
 2. A cited study found 22.5 cm plant spacing gave the highest achene yield (1920 kg/ha); location and soil not given [F33].
 3. Measure the distance between rows [F30, F32].
-5. If plants are crowded, thin by hand at ground level to one per hole [F16, F4].
+5. If plants are crowded, thin by hand after emergence, pulling plants at ground level so one plant remains per hole [F16, F4].
 
 
 ## Write down

@@ -17,7 +17,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Dry-sowing seed rate: about 86 kg per dunum at the Mishkhab station (Najaf/Qadisiyah study), or 120 kg/ha hand-sown in drilled rows in an irrigated Nicaragua trial. These use different units and trials, so do not mix them. [F34, F22]
 - Yield: averaged over cultivars, the 20 April sowing gave 821 kg/da. The best cultivar, Rocca, gave 850 kg/da. In the irrigated 2003 Nicaragua trial, the top line gave 11,314.5 kg/ha. [F9, F10, F31]
 - After dry sowing, give one heavy irrigation at planting, then light, closely spaced irrigations until seedlings appear. [F37]
-- Test seed first: count 100 grains onto each of 3–5 rags, keep the rags moist, and average the results. Germination of 80% or more is generally considered acceptable for sowing; at 60–80% sow more seed to compensate, and below 60% the seed should probably not be used. [F56, F57]
+- Test seed first: count 100 grains onto each of 3–5 rags, keep the rags moist, and average the results. Germination of 80% or more is generally considered acceptable for sowing; at 60–80% sow more seed to compensate, and below 60% the seed should probably not be used (the page adds an exception after 'unless there is n…', cut off in the scan). [F56, F57]
 
 ## Dangers
 - High temperatures during the reproductive stage can cause heat-related spikelet sterility, with losses of up to 50% in the Diyarbakir area. [F8]
@@ -31,9 +31,9 @@ From a larger AI model's general knowledge, not from a quoted source.
 |---|---|---|
 | Seed grains float when cleaned in a bucket of water | Discard the floating grains, then soak the rest in clean water for 24 hours | F51, F50 |
 | Rag germination test gives 80% or more | Sow the seed | F57 |
-| You could sow on 20 May or 5 June | Sow between 20 April and 5 May instead; yield falls as sowing is delayed past the best window | F1, F2, F11 |
-| Soil is dry at sowing | Sow dry seed by hand in drilled rows on a drained field with marked furrows, irrigate heavily at sowing, then lightly and closely until seedlings emerge | F22, F37 |
-| Soil is naturally moist | In a Karakalpakstan trial (early variety Gulistan), sow into moist soil and flood 30–35 days after emergence, then irrigate periodically to the end of the season; water use fell 25–30% with stable yield | F12, F14 |
+| You could sow on 20 May or 5 June | In the GAP region (Diyarbakir trial), sow between 20 April and 5 May instead; yield falls as sowing is delayed past the best window | F1, F2, F11 |
+| Dry seeding method is used on a drained field | Sow dry seed by hand in drilled rows on a drained field with marked furrows, irrigate heavily at sowing, then lightly and closely until seedlings emerge | F22, F37 |
+| Soil is naturally moist | In a Karakalpakstan trial (early variety Gulistan), sow into moist soil and flood 30–35 days after emergence, then irrigate periodically to the end of the season; compared with continuous flooding, water use fell about 25–31% with stable yield (the abstract says 25–30%, the conclusions about 31%) | F12, F14 |
 | Dry bed nursery has had no water for a day | Water it regularly at once; if the beds dried out, seedling growth may be seriously impaired (no adjusted transplant date is given); dry bed seedlings are generally ready from 21 days | F58, F59 |
 
 ## When to sow or plant, and how much seed
@@ -41,7 +41,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 2. Pre-germinate the seed, starting about 3–4 days before sowing. [F54]
    - Soak 2–3 days until the seed sprouts (Diyarbakir trial). [F3]
    - Or discard floaters, soak 24 hours in clean water, then incubate about 3 days in a warm, shady place, moistening the sack several times a day. [F51, F50, F52]
-4. Sow while the first roots are still short (the length is lost in the scan: the page prints 4 with an inch mark, most likely 1/4 inch), before they grow longer; newly emerged radicles are very sensitive and easily harmed by drought, so keep them moist. [F53]
+4. Sow when the radicles reach the length the scan garbles (the page reads '… length of approximately 4"', fraction unreadable), before they grow longer; newly emerged radicles are very sensitive and easily harmed by drought, so keep them moist. [F53]
 - Dry sowing: about 86 kg per dunum; wet method about 56 kg per dunum (Mishkhab station). [F34]
    - Dry sowing by hand in drilled rows, irrigated trial: 120 kg/ha. [F22]
    - Transplanted rice in swamp, rough planning figure: about 1 bushel per acre. [F55]
@@ -70,7 +70,6 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Moist-soil sowing: flood 30–35 days after emergence, then irrigate periodically until the end of the season. [F12]
 - Water per hectare, Karakalpakstan trial: traditional flooding 23,500 m³; moist-soil sowing 16,200 m³; drip 8,200 m³. [F13]
 - Moist-soil sowing saved about 31% of water compared with traditional flooding. [F14]
-- Drip saved up to 65% compared with traditional flooding, and it requires a drip system. [F15]
 - In the drip variant, start drip 30–35 days after sowing. Set a standing water layer from the naychalash phase onward (the document does not translate this phase name). [F16]
 - Stop irrigating 15 days before harvest. A 2007 Diyala survey of 120 farmers lists this among recommended farming practices; the document states no yield effect. [F49]
 - Before mechanical harvest, stop irrigating so the crop can be harvested easily. [F46]
@@ -88,24 +87,22 @@ From a larger AI model's general knowledge, not from a quoted source.
 - The facts give no matched poor-care and good-care yields. The Diyarbakir average is not a poor- or good-care comparison. [F9]
 - Diyarbakir trial, 1988–1991, standard management: 821 kg/da average at 20 April sowing; Rocca highest at 850 kg/da. [F9, F10]
 - Dagestan, medium-saline heavy-loam meadow soils, two-year average: Flagman best at 6.40 t/ha (winter wheat predecessor, N140 P80 K100) and 6.82 t/ha (alfalfa predecessor, N98 P56 K70) [F18, F21]; Regul and Kuboyar were somewhat lower than Flagman [F21].
-- Irrigated San Isidro, Matagalpa, first season 2003 (4 replicates): treatment T13 highest at 11,314.5 kg/ha; L-4 10,668.7; L-62 10,386.5; L-39 10,373.5 kg/ha. [F31]
 - Nicaragua national average, 2002–2003: 2.2 t/ha. This is a national baseline, not trial plots. [F33]
 - Gulistan is an early-ripening variety; super elite seed was used in the Karakalpakstan trial, and no yield is given for it. [F17]
 - Lines L-8, A-2759 and A-2756 had the shortest cycle, 118 days. [F32]
 - Mishkhab-1 is described as high-yielding; no yield figure is given. [F43]
-- To measure your own yield, weigh dry winnowed grain from 10 m² (ten 1 m² mini-samples) and multiply by 1000 to get kg/ha. [F61]
 
 ## Harvesting, drying and storing
 1. Start harvest when the grains harden and the plant has fully ripened. [F45]
 2. In Najaf and Qadisiyah, harvest between 16 October and 11 November. Timing depends on early rains; it is somewhat earlier in the central areas and a little later in the south. [F44]
-3. Maturity signs: grain matures 30 days after flowering [F28]. The whole plant is physiologically mature when 80% of grains have ripened and show a pale yellow colour, a general maturity sign [F29]. Harvest when the panicle is physiologically mature and field grain moisture is 20–27%. [F30]
+Maturity signs: in the Matagalpa (Nicaragua) 2003 irrigated trial, grain matured 30 days after flowering [F28]. The whole plant is physiologically mature when 80% of grains have ripened and show a pale yellow colour, a general maturity sign [F29]. In that trial, the optimum harvest was when the panicle is physiologically mature and field grain moisture is 20–27% [F30].
 - 4. For hand harvest, when no harvesters are available, lay cut bundles in a heap on a clean, weed-free field (cleared of weeds first) so they dry before threshing. [F48]
-5. Dry threshed rice in the sun for 2–3 days of uninterrupted sunshine, turning it constantly. [F62]
+5. Dry threshed rice in the sun, turning it constantly, for 2–3 days of uninterrupted sunshine; the source ties safe milling or storage to about 12–14% grain moisture (snippet is truncated, so the exact target is unclear). [F62]
 
 ## Test it yourself
-Test the seed by rag germination before sowing. Tools: 3–5 rags and a seed sample. [F56]
+Test the seed by rag germination before sowing. Tools: 3–5 handkerchief-sized rags, 3–5 small sticks, several short lengths of string, and several teaspoonsful of the seed to be tested. [F56]
 1. Count exactly 100 seed grains onto each rag. [F56]
-3. Read the result: 80% or more is generally considered acceptable for sowing. [F57]
+3. Read the result: average the germination rates of the 3–5 rags. 80% or more is generally considered acceptable for sowing. At 60–80%, more seed must be sown to compensate; below 60%, the rice should probably not be used for seed. [F57]
 
 How often it is wrong: no fact gives an error rate. The test is limited to a sample of unknown age or quality, so an old or unknown seed lot may not reflect the seed you sow. [F56]
 

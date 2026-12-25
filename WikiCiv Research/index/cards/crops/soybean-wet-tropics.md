@@ -14,7 +14,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - In the southern Cameroon field trials, 2 seeds were sown per hill at 75 cm between rows and 5 cm within the row, thinned to 1 plant about one week after emergence; the trial used no N fertilizer or inoculation [F1].
 - Hand-weed at 2, 4 and 6 WAP [F4].
 - A poor acid, low-fertility site gave 4.8 t/ha dry matter as whole-plant forage at R6 [F44].
-- Sow only where climate, excess or lack of water does not limit the crop. Harvesting at R6 offers the possibility of up to 7 plantings every 2 years, if those limits are absent [F37].
+- Harvesting at R6 offers the possibility of up to 7 plantings every 2 years, if climate, excess or lack of water do not limit the crop [F37].
 
 ## Dangers
 - Acid soil below pH 5.5 lets manganese and aluminium rise to toxic levels [F30]. One acid site measured pH 4.78 [F39].
@@ -28,12 +28,12 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Roots form no active nodules on their own | Inoculate with rhizobium immediately before sowing. The Sarapiquí trial used Probiol (Bradyrhizobium japonicum). For 450,000 plants/ha, use about 286 g/ha | F60, F38, F57 |
+| Roots form no active nodules on their own | Inoculate with rhizobium immediately before sowing. The Sarapiquí trial used Probiol (Bradyrhizobium japonicum). Worked calculation: at 450,000 plants/ha with 9000 seeds/kg (65 kg seed/ha), 286 g inoculant | F60, F38, F57 |
 | Soil pH below 5.5, or acid soil like the 4.78 site | Expect Mn and Al toxicity. In the Ultisol trial, the best mix was 36 g dolomite + 9 g SP-36 per polybag (per polybag, not per ha) | F30, F26, F39 |
 | Acid, low-fertility soil at sowing | In the Sarapiquí trial, 250 kg/ha of 10-30-10 was applied at sowing. The source gives no upper limit; too much fertilizer can poison or stunt plants | F39, F33 |
 | Puckered leaves, puffy vein areas, flattened pods | Do not save seed from these plants. Save seed only from healthy plants. Midwest was very susceptible to mosaic; Haberlandt and Black Eyebrow were also most affected | F50, F49, F51 |
-| Yellowing and dropping leaves, especially in sandy soil | In a polybag trial (no dose given), apply Trichoderma at sowing. Single isolate: at sowing. Mixed: endophytic at sowing, saprophytic 4 weeks later. Or choose Laredo (highly resistant at Monetta, S.C.) or Black Eyebrow (wilt resistant in North Carolina, but among varieties most affected by mosaic) | F52, F53, F20, F21, F55, F56 |
-| Excess or lack of water limits the crop | Do not plant there. Plant only where water is not limiting | F37 |
+| Yellowing and dropping leaves, especially in sandy soil | In a polybag trial (no dose given; the excerpt shows treatments but no disease results, so efficacy is unknown), apply Trichoderma at sowing. Single isolate: at sowing. Mixed: endophytic at sowing, saprophytic 4 weeks later. Or choose Laredo (highly resistant at Monetta, S.C.) or Black Eyebrow (wilt resistant in North Carolina, but among varieties most affected by mosaic) | F52, F53, F20, F21, F55, F56 |
+| Excess or lack of water limits the crop | Plant only where water is not limiting; the option of up to 7 plantings every 2 years applies only when these limits are absent | F37 |
 
 ## When to sow or plant, and how much seed
 - Southern Cameroon trial fields were set up on 24 Sept 2001 and 15 Sept 2002. Rain there was 1513 to 1643 mm/yr, bimodal [F2, F3].
@@ -52,7 +52,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - If the plant forms no active root nodules on its own, treat with rhizobium. No inoculation rate is given for that case [F60].
 - The Sarapiquí trial applied 250 kg/ha of 10-30-10 at sowing on acid, low-fertility soil (pH 4.78) [F39]. Too much fertilizer poisons or stunts plants [F33].
 - Best polybag result: 36 g dolomite + 9 g SP-36 per polybag. This gave the tallest plants (55.90 cm) and the highest seed weight per plant (17.14 g). The variety was Anjasmoro [F26, F27, F28, F35].
-- SP-36 contains 36% P2O5 [F32]. In that Ultisol trial, dolomite raised pH from about 6 to 7 across the dolomite rates used [F31].
+- SP-36 contains 36% P2O5 [F32]. In that Ultisol polybag trial, soil pH rose from about 6 to 7 after dolomite was added; the rise depended on the dolomite rate used, and per-rate values are not given in the excerpt [F31].
 - Pot mix: soil, sand and manure at 1:1:1 by volume, sterilised, 3 kg per pot. No field manure rate is given [F18].
 - Coffee grounds: mix with other media or compost before use [F13].
 

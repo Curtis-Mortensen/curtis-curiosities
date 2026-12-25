@@ -7,16 +7,16 @@
 ## Short answer
 
 - Grow legumes and leave their residue. Two tons of well-cured clover hay cut in June leave 45 to 50 pounds of nitrogen in the soil, out of about 80 pounds removed [F1]. Roots and stubble hold 35 to 40% of a clover crop's nitrogen [F2].
-- Inoculate a new legume field with soil from a field where that legume grew well: broadcast 200 pounds per acre, or 500 pounds if the soil is near and cheap [F3, F4].
+- Inoculate a legume new to your region with soil from a field where that legume grew well: broadcast 200 pounds per acre, or 500 pounds if the soil is near and cheap [F3, F4].
 - Save manure. Average farm manure holds about 16 pounds of nitrogen per ton [F19]. A covered shed loses about 10% of the manure under the best conditions [F8].
-- Rotate crops. Rothamsted's four-year rotation of turnips, barley, clover or beans, and wheat has been used since 1848 [F21]. Separately, Rothamsted wheat averaged 35.9 bushels per acre over 1852–1881 with all five elements supplied, versus 13.6 bushels on unfertilized land [F20].
+- Rotate crops. Rothamsted's four-year rotation of turnips, barley, clover (or beans), and wheat has been practiced since 1848 [F21].
 - For phosphorus, use finely ground raw rock phosphate. The author applies about one ton per acre every six years [F24, F26].
 
 ## Dangers
 
 - Drying harms inoculation soil. Spread it when the sun is not hot and harrow it in at once [F5].
 - Manure kept under a roof without water added from time to time turns to hot fermentation, which replaces the harmless kind. Add water from time to time [F9].
-- Large amounts of fertilizer nitrogen reduce nitrogen fixation by legumes [F48].
+- Large amounts of fertilizer nitrogen reduce nitrogen fixation by legumes, but low starter doses (under 30 kg N/ha) can stimulate early growth and increase fixation; the starter amount depends on available soil N [F48].
 - For larger systems, urine stored at 4 °C for at least one month may still contain viruses and protozoa, so use it only on food and fodder crops that will be processed [F87].
 - Most health risks from urine come from faecal cross-contamination. Keep faeces out [F91].
 - Wear personal protective equipment when applying urine to fields [F92].
@@ -46,15 +46,15 @@ Legumes harvested for leaves, such as clovers, sweet clover and lucerne, increas
 Inoculation steps:
 
 1. Remove the top 3 inches of soil from a field where the legume has grown well, and take the next layer [F3].
-2. Pulverize it and broadcast it at 200 lb per acre, or 500 lb if near and inexpensive [F4].
+2. Take soil from a field where the legume has grown successfully, from below the top three inches; pulverize it and broadcast at 200 lb per acre, or 500 lb if near and inexpensive [F4].
 3. Spread it when the sun is not hot and harrow it in at once [F5].
-4. Look for root nodules. They may appear before young plants are four weeks old [F6].
+4. Look for root nodules. In some instances they may appear on young plants grown in inoculated soil before the plants are four weeks old [F6].
 5. Cut a nodule open. Red or brown inside means it is fixing nitrogen. White, or green with degraded globin, means it is not [F49].
 
 Other checks:
-- If the relative effectiveness value (unfertilized dry weight × 100 / fertilized dry weight) is above 5, the legume does not need inoculation [F47].
+- In a trial where other limiting factors are controlled, if the relative effectiveness value (unfertilized dry weight × 100 / fertilized dry weight) is above 5, the legume does not need inoculation [F47].
 - On a young uninoculated legume in low-nitrogen soil, few or no nodules together with nitrogen-deficiency signs mean inoculation is probably needed [F50].
-- Starter nitrogen below 30 kg N/ha can help early growth, but the amount must be set relative to available soil N [F48].
+- Starter nitrogen below 30 kg N/ha can help early growth, but large quantities inhibit N2 fixation, and the amount must be set relative to available soil N [F48].
 - On acid soils, liming removes acidity and aluminium and manganese toxicity that impair nodulation [F54].
 - Peat-based seed inoculant is the most common way to introduce rhizobia [F55].
 
@@ -91,21 +91,21 @@ For storage planning, a diluted urine mixture is assumed to have a pH of at leas
 | Rothamsted four-year rotation (turnips, barley, clover or beans, wheat) | Tested system since 1848 | F21 |
 | Rothamsted wheat, 1852–1881 average | 35.9 bu/acre fertilized vs 13.6 bu/acre unfertilized | F20 |
 | Clover hay with 151 lb N removed in one year | Next year's grain 50% higher, in one reported experiment | F12 |
-| Corn Belt, Illinois | About 40 bu corn/acre typical; six-year average 90 bu with proper soil treatment | F22 |
-| Cereal after pulse vs cereal after cereal with no N | Pulse-following cereal yields 0.5–1.5 t/ha more | F81 |
+| Common Corn Belt land (Illinois not named in the quote or page) | About 40 bu corn/acre typical; six-year average 90 bu with proper soil treatment | F22 |
+| Cereal after pulse vs cereal after cereal with no N | Pulse-following cereal usually yields 0.5–1.5 t/ha more | F81 |
 | Cereal-after-cereal to match that yield | 40–100 kg fertilizer N/ha | F82 |
 | Fertilizer N credit after a pulse | Maize after chickpea 60; rice after chickpea 40; wheat after pigeonpea 40 kg N/ha | F83 |
 | Green gram before rice | 29–36 kg N/ha (mean 33) | F79 |
 | Cowpea before rice | 38–50 kg N/ha (mean 42) | F79 |
 | Mungbean residue in rice-wheat | Adds 100 kg N/ha | F85 |
-| Rice after clover | Maximum yield at 24 kg N/ha added; after non-legumes, response up to 96 kg/ha | F37 |
+| Rice after clover | Maximum yield at 24 kg N/ha added; after non-legumes (Egypt), yield kept rising up to 96 kg N/ha | F37 |
 | Crotalaria juncea before field beans, Sao Paulo | 800 kg/ha grain, highest of green manures tested | F34 |
 
 Azolla in flooded rice:
 
 1. Spread fresh azolla on standing water 5–10 cm deep at 1,000 kg fresh weight per hectare [F41].
 2. When it covers the field, in 10–20 days, incorporate it with a rotary hoe or similar implement. Then transplant rice seedlings [F42].
-3. Where water is insufficient to irrigate a large area, set aside 5–10% of the land for azolla. It can produce enough organic matter to fertilize the whole area in 2–3 months [F43].
+3. Where water is insufficient to irrigate a large area, use small fallow plots (about 5–10% of the land) for azolla, gathering it weekly and leaving some inoculum. This can produce enough organic matter to fertilize the whole area in 2–3 months [F43].
 
 Azolla at 40 kg N/ha gave about the same rice response as 50 kg N/ha as ammonium sulphate [F38]. Azolla is 0.2–0.3% nitrogen fresh weight [F39].
 
@@ -117,13 +117,13 @@ Other systems:
 
 ## Phosphorus and potassium from bones, ash and rock
 
-- Good-quality raw bone may contain about 4% nitrogen and 20–25% phosphoric acid [F99]. Steamed bone: as little as 1% nitrogen, up to 30% phosphoric acid [F101].
+- Good-quality raw bone may contain about 4% nitrogen and 20–25% phosphoric acid; bone from older animals is lower in nitrogen [F99]. Steamed bone: as little as 1% nitrogen, up to 30% phosphoric acid [F101].
 - Clean, dry, unleached hardwood ash: about 4% potash [F96]. With no lab analysis, estimate its lime value on no more than 30–40% carbonate of lime [F97].
 
 - Natural rock phosphate typically contains 12–15% phosphorus, or 27–34% phosphoric acid. Have its content guaranteed [F25].
-- Grind it so at least 90% passes a sieve with 10,000 openings to the square inch, which is 100 each way [F24].
+- Grind it so at least 90% passes a sieve with 10,000 meshes to the square inch [F24].
 - Ohio, sixteen-year comparison: 320 lb raw rock phosphate with manure on clover sod gave 8.4 bu more corn per acre than manure alone [F23].
-- Illinois, five years: $1 per acre per year of fine-ground rock phosphate gave 16 bu more corn, 23 bu more oats and 1 ton more clover than unphosphated land [F29].
+- Illinois, five years, one farm (Mr. Frank I. Mann near Gilman): $1 per acre per year of fine-ground rock phosphate gave 16 bu more corn, 23 bu more oats and 1 ton more clover than unphosphated land [F29].
 - Where manure is limited: apply one ton of phosphate and 600 lb kainit together. Turn them under with organic matter, add ground limestone if needed, then sow clover [F27].
 - Local rock phosphate is recommended as an inexpensive source, especially on acid soils [F57].
 - Organically bound phosphorus makes up 95–99% of total soil phosphate [F56].

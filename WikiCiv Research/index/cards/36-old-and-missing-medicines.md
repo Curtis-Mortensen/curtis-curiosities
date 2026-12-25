@@ -20,14 +20,14 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Dangers
 - Looking is not enough. Injectable epinephrine exposed to cyclic heat lost 31% of its concentration with no visible discoloration. [F49]
-- Heat in a parked vehicle can reduce doses. Auto-injectors held at 70 °C for 5–10 days delivered reduced doses. [F46]
+- Auto-injectors held at 70 °C for 5–10 days delivered reduced doses; the source calls this relevant to extreme conditions such as parked vehicles, but vehicles were not tested. [F46]
 - Do not refrigerate clarithromycin or clindamycin suspensions, because their viscosity can change. [F35]
 - Mixing medicines from different packs in one container can affect safety. [F59]
 - Medicines within children's reach are a safety risk, and improper storage raises the risk of poisoning children or pets. [F58, F37]
 - Pouring medicines down a drain can contaminate water, and throwing them in household trash can expose them to animals or soil. [F61, F62]
 - Antibiotics that reach water can affect bacteria and lead to resistance. [F40]
 - For adequately hydrated, immunocompetent adults with moderate-to-severe non-dysenteric travellers' diarrhoea, do not use loperamide alone with fever or bloody diarrhoea. [F89]
-- If the expiry date appears altered, the product may be substandard or falsified. [F18]
+- If the expiry date appears altered, the product may be substandard or falsified; supply-chain guidance says received products should be scrutinised for falsified expiry dates. [F18]
 
 ## The fork
 | If you see or measure this | Do this | Facts |
@@ -38,12 +38,12 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Reconstituted amoxicillin-clavulanate | At 8 °C about 1.4% of amoxicillin was lost in seven days; at 28 °C about 15.3% was lost. | [F54] |
 | Clarithromycin or clindamycin suspension | Do not refrigerate | [F35] |
 | Auto-injector or inhaler left in a parked car or in sun | Keep it out of parked vehicles. Salbutamol inhalers at up to 40.4 °C delivered about 12.3% less. | [F46, F47, F55] |
-| Expiry date looks altered | Treat as possibly substandard or falsified | [F18] |
+| Expiry date looks altered | Supply-chain guidance says to scrutinise such products for possible substandard or falsified products; the source gives no patient action | [F18] |
 
 ## Medicines that keep their strength past the date
 - Some unopened short- and intermediate-acting human insulins may stay within potency limits for up to six months at 25 °C, according to manufacturer data. This is product-specific. [F42]
 - Some human insulin preparations kept acceptable activity under oscillating 25–37 °C for up to three months. [F41]
-- Several insulin preparations cycled between 25 and 37 °C kept about 96–102% potency after 12 weeks. [F43]
+- In one study, several insulin preparations cycled between 25 and 37 °C kept about 96–102% potency after 12 weeks. Cycling was not shown to be protective, and results should not be generalised. [F43]
 - In one randomised crossover trial of one product, insulin glargine held at 37 °C for 21 days was clinically equivalent to refrigerated insulin on continuous glucose monitoring. [F44]
 - Nitroglycerin tablets in a purpose-built light-proof, airtight, inert container stayed stable from −20 °C to 60 °C for one week in one study. [F45]
 
@@ -76,9 +76,9 @@ From a larger AI model's general knowledge, not from a quoted source.
 - For bloody diarrhoea with recent international travel, empirical antibiotics may be started before results if the temperature is 38.5 °C or higher and/or there are signs of sepsis. [F87]
 - For adults with moderate-to-severe shigellosis, use ciprofloxacin 500 mg by mouth twice daily (or 750 mg once daily), or azithromycin 500 mg once daily, according to susceptibility. [F80]
 - For children with shigellosis, azithromycin 10–12 mg/kg/day by mouth (max 500 mg/day) for 3 days is one option; ciprofloxacin 15 mg/kg/dose every 12 h (max 500 mg/dose) is the alternative, chosen according to susceptibility and national recommendations. [F82]
-- Shigella treatment usually lasts 3 days, or 5–7 days for severe or invasive infection. [F81]
+- Shigella treatment usually lasts 3 days, or 5–7 days for severe or invasive infection, according to clinical response. [F81]
 - For initial non-fulminant C. difficile in adults with symptomatic CDI confirmed by stool toxin assay or compatible microbiological testing, fidaxomicin is 200 mg by mouth every 12 hours for 10 days. [F83]
-- For fulminant C. difficile (hypotension or shock, ileus, toxic megacolon, or critical illness), give vancomycin 500 mg four times daily by mouth or nasogastric tube plus IV metronidazole 500 mg every 8 hours. Add rectal vancomycin if ileus is present. [F84]
+- For fulminant C. difficile (hypotension or shock, ileus, toxic megacolon, or critical illness), give vancomycin 500 mg four times daily by mouth or nasogastric tube plus IV metronidazole 500 mg every 8 hours. Add rectal vancomycin if ileus is present. Duration is approximately 10 days, individualised to response and source-control needs; do not delay surgery. [F84]
 - For uncomplicated non-typhoidal Salmonella bacteraemia in a clinically stable patient with no endovascular or focal infection, with a rapid response and cleared blood cultures, some practice guidance supports 5–7 days of active therapy. Longer courses apply to immunocompromised patients, persistent bacteraemia, or deep foci. [F90]
 
 ## Test it yourself
@@ -87,15 +87,15 @@ Test: check an opened or heat-exposed insulin before using it. This settles whet
 Tools: carton, container, pen, paper, calendar.
 
 1. For products on receipt in the supply chain, check that the expiry date is not falsified. [F18]
-2. Write the date the container was first opened. [F22]
-3. Write down any time it was kept warm, outside a refrigerator, or in sunlight or high ambient temperature. [F27, F50]
+2. Once opened, an insulin vial or cartridge can be stored at ambient temperature and used for approximately four to six weeks, per manufacturers' specifications. [F22]
+3. Insulin is especially susceptible to high or low ambient temperature and sunlight, so note any such exposure. [F27, F50]
 4. Count the days since opening. For insulin vials and cartridges, the stated guidance is about four to six weeks at ambient temperature once opened, per manufacturers' specifications. [F22]
 
 Reading the result:
 - Date looks altered: treat as possibly substandard or falsified. [F18]
 - Opened for four to six weeks or more: past the stated room-temperature window. [F22]
 - Kept at a constant elevated temperature around 31 °C: insulin showed about 5–19% potency loss over four to eight weeks in one study; cycling 25–37 °C retained 96–102% after 12 weeks, and results are product-specific. [F50]
-- Looks normal: this is not proof of strength, because injectable epinephrine exposed to cyclic heat lost 31% with no visible change. [F49]
+- Looks normal: this is not proof of strength, because injectable epinephrine exposed to cyclic heat lost 31% without visible discoloration. [F49]
 
 ## Write down
 - Date and place:

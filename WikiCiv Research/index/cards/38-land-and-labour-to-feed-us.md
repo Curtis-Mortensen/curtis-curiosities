@@ -34,9 +34,9 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Plot area is a respondent's estimate | Use GPS area where available; respondents often round small plots up and large plots down | [F94, F90] |
 | Plot has pure stands plus mixed crops | Under area method 4: count fallow only if crop areas sum to less than the plot; scale crop areas down proportionally if they exceed the residual land | [F88, F89] |
 | Wheat with no rain in the dry season | Supply 300 to 500 mm of irrigation | [F34] |
-| Wheat planned on raised beds | Cut seed rate about 30% without losing yield; uses 28% less water in one Ethiopian study | [F33, F36] |
+| Wheat planned on raised beds | Cut seed rate about 30% without losing yield; in mid-altitude highland Ethiopian wheat, raised-bed furrow irrigation used 28% less water than flatbed with blanket flooding | [F33, F36] |
 | Wheat grain to be stored | Dry it, fill 50 or 100 kg HDPE bags; in the two-liner method, leave a 20 to 30 cm void in the first bag, tie securely, and keep rodents away; wheat keeps up to 2 years | [F37, F38, F41, F39] |
-| Food shortage from February to June | Plant early-maturing legumes and intercrop beans with maize or sorghum | [F105, F104, F111] |
+| Food shortage from February to June | In the southern Ethiopian study area, over 50% of farmers faced shortage in this period; plant early-maturing legumes, and intercrop beans with maize or sorghum (practice observed there) | [F105, F104, F111] |
 | Planting material coming from other farmers | Vines, roots and tubers can carry pathogens that accumulate and spread when shared; farmer-to-farmer exchange can spread disease in informal systems | [F45, F46] |
 
 ## Calories one person needs, and by how hard they work
@@ -54,16 +54,16 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Hours of work per hectare with hand tools, and with animals
 
-- Labour days per hectare, plot-level: maize 130.10, rice 178.62 [F91]. These are labour days, and the facts do not split them by hand or animal work.
-- Manual cassava chipper: about 3 min 30 s per 5 kg of fresh cassava [F115]. Each mechanical cassava machine needs no more than two operators [F118].
+- Labour days per hectare, plot-level: 130.10 in the maize-labelled column and 178.62 in the rice-labelled column [F91]. Labour is recorded per plot, not per crop; the facts do not split it by hand or animal work.
+- Manual cassava chipper: about 3 min 30 s per 5 kg of fresh cassava [F115]. The manual chipper and the engine-powered chippers and graters in the study each need no more than two operators [F118].
 - Machine rates, not hand rates: a large combine (4 m or wider) harvests 4 to 5.5 ha of wheat per hour [F32]. A mini combine (1.2 m cut) harvests 3 to 6 ha per day [F31].
 - Animals: feed is about two-thirds to three-quarters of the cost of farm horse power [F78]. Plan monthly how many men and horses the crops need [F76].
 
 ## Seed, losses and reserve to add on top
 
-- Maize seed: the Tanzania input-intensity table gives Seed 3 at 36.55 kg/ha [F92] and Seed 1 at 17.61 kg/ha [F93]; the page does not say these rows are maize-specific or depend on the area method.
+- Seed rates in the Tanzania input-intensity table: Seed 3 at 36.55 kg/ha [F92] and Seed 1 at 17.61 kg/ha [F93]; the page does not say these rows are maize-specific or depend on the area method.
 - Seed 3 row, third column: 64.30 kg/ha [F92]; the page does not say which crop or group this column covers.
-- Wheat on raised beds: seed rate cut about 30% [F33]. The base rate is not given.
+- Wheat on raised beds: seed rate cut about 30% without yield loss [F33]. The base rate is not given.
 - Grain in ordinary storage under hot, humid conditions: losses of more than 25% are common, because storage gives little protection against pests [F40].
 - Fruits and vegetables after harvest: about 30% lost with poor handling [F17].
 - Reserve: in surveyed households in southern Ethiopia, most output went to domestic use (up to 90%) and savings during tough times; the share ranged 10 to 90% between households [F107].
@@ -74,7 +74,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Small mountain farms, high plateau in northern West Virginia with better soil and rotation: corn 25 to 40 bu/acre, wheat 10 to 25, oats 12 to 30 [F61]. Other small mountain farms under older management with little rotation: corn 10 to 25, wheat 5 to 10, oats 10 to 15, rye 5 to 12 [F62].
 - Southern Minnesota with good management: corn yields of 75 to 100 bu/acre are not impossible [F75].
 - Terrace of about 100 m² can be enough for daily vegetables for a family of four [F16].
-- Kitchen garden of 350 to 450 m² in 8 to 15 raised beds about 1 m wide [F19].
+- Typical homestead kitchen garden model in Mandla, Madhya Pradesh: about 350 to 450 m² in 8 to 15 raised beds about 1 m wide [F19].
 - One full-grown drumstick plant can yield 15 to 20 kg of pods a year, sufficient for one family and its friends [F11].
 - Replanned mountain farm with no new tillage area and no change in market facilities: cash income of not less than $500 to $800, in 1918 dollars [F65].
 
@@ -83,11 +83,11 @@ From a larger AI model's general knowledge, not from a quoted source.
 Test the area choice first, because it changes the result most.
 
 1. Tools: the facts name no tools; the Tanzania survey used GPS area measures for nearly three-quarters of cultivated plots [F94].
-2. Use GPS area measures rather than respondent estimates, which overestimate small plots and underestimate large ones [F94, F90].
+2. Use GPS area measures rather than respondent estimates where available, which overestimate small plots and underestimate large ones [F94, F90]. GPS measures cover only nearly three-quarters of plots; the rest are imputed from respondent estimates, and no method is perfectly accurate [F94].
 3. Write each crop's area. If the total exceeds the land left after pure stands, scale each crop down in proportion [F89].
 4. Divide each crop's harvest in kg by its area in hectares to get kg/ha. The facts do not describe how the harvest was weighed [F87].
 5. Multiply kg/ha by calories per kg: maize 3570 cal/kg [F86]. Compare with the Tanzania maize mean under yield 3 of 7,111,497 cal/ha (yield 4: 6,658,121 cal/ha) [F85].
-6. How often wrong: the facts give no error rate. Under the Tanzania survey, the area method alone moved maize yield from 1,992.01 kg/ha to 1,066.95 kg/ha [F87].
+6. How often wrong: the facts give no error rate. Mean maize yield in the Tanzania survey differed by area method: yield 1 gave 1,066.95 kg/ha and yield 3 gave 1,992.01 kg/ha; this is a difference in means, not an error rate [F87].
 
 ## Write down
 

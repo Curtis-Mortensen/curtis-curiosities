@@ -12,9 +12,9 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Short answer
 
-- Dibble 3 seeds per hole, 5 cm deep. Thin to one plant per stand two weeks after sowing. [F1, F2]
-- Seed rate when dibbling: 5 to 6 kg/ha (Badnapur, India, variety LSFH-171). [F41]
-- Spacing options: 75 cm between rows with 30, 65 or 70 cm within the row [F3], or 60 cm between rows with plants 30 cm apart [F42].
+- In the Nigeria (BUK and Bagauda, Sudan Savanna) trials: dibble 3 seeds per hole, 5 cm deep. Thin to one plant per stand two weeks after sowing. [F1, F2]
+- Seed rate in the Badnapur trial (dibbled, variety LSFH-171): 5 to 6 kg/ha. The document gives no seed rate for other varieties or methods. [F41]
+- Spacing options: 75 cm between rows with 30, 65 or 70 cm within the row [F3], or 60 cm between rows with plants 30 cm apart (Badnapur trial, variety LSFH-171) [F42].
 - Trial grain yields (Lavras, Brazil, off-season 2004): 1,924.27 kg/ha rainfed; 2,863.12 kg/ha with drip irrigation at 130% of crop evapotranspiration. [F19, F20]
 - Weeds: Tithonia extract applied pre-emergence, then post-emergence at 6 weeks after sowing, gave 76.3% weed control efficiency at Bagauda and 82.88% at BUK. [F5, F8]
 
@@ -33,7 +33,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 |---|---|---|
 | You can irrigate (drip) | In the Lavras, MG trial, drip emitters at 1.6 L/h, 0.30 m apart, wet a continuous strip along the rows. The best depth tested was 130% of crop evapotranspiration (522.14 mm total in that trial). Irrigation was stopped at 108 days after sowing, when grains reached physiological maturity. | F16, F17, F20 |
 | You cannot irrigate | In the Lavras, MG trial (off-season 2004, two hybrids), rainfed plots averaged 1,924.27 kg grain/ha. This is a single-site, single-season average. | F19 |
-| Larvae or armyworm caterpillars on leaves, stems, roots or flowers, 3 to 6 weeks after sowing | Spray chlorpyrifos 48% E.C. at 0.5 kg a.i./ha with a knapsack sprayer. | F7, F27 |
+| Larvae on leaves, stems, roots or flowers, 3 to 6 weeks after sowing (armyworm was recorded on leaves; the page gives no damage threshold) | Spray chlorpyrifos 48% E.C. at 0.5 kg a.i./ha with a knapsack sprayer. | F7, F27 |
 | Weeds, and you have Tithonia leaves | Soak 1000 g dried leaf powder in 10 L distilled water for 24 h at room temperature (10% w/v). Apply before emergence, then after emergence at 6 weeks. | F5, F8 |
 | Weeds, and you have fluazifop-p-butyl (250 g/kg granule) | Apply 0.8 kg a.i./ha post-emergence at 6 weeks after sowing. | F6 |
 | Second-crop (safrinha) sowing in Planalto Norte, Santa Catarina | Plant by 10 February (the zoning window starts 1 January). A Paraná and northern Santa Catarina study says safrinha should be grown only where few rains fall and temperatures do not drop below 20 °C; early cultivars and healthy seed reduce white mould. | F28, F29 |
@@ -60,7 +60,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 No fact here gives rates for manure, compost, ash or legumes.
 
-- Badnapur: apply 60 kg N/ha as urea at sowing, to all plots. [F43]
+- Badnapur: apply 60 kg N/ha as urea at sowing, in the RDF treatments; the 75% RDF treatment (T6) got less, so this is not for all plots. [F43]
 - Nigeria: top-dress the remaining half of the nitrogen at 6 weeks after sowing, using urea (46% N). [F4]
 - Humic acid granules with RDF and seed inoculation of sulphur-oxidizing bacteria (Badnapur): 5, 10 or 15 kg/ha at sowing. The best-yielding treatment used 15 kg/ha, with inoculation. [F44]
 - Badnapur, with RDF, 15 kg/ha humic acid and seed inoculation: 2,119.5 kg seed/ha. RDF alone: 1,722.98 kg seed/ha. [F47, F48]
@@ -71,7 +71,7 @@ No fact here gives rates for manure, compost, ash or legumes.
 
 - Drip emitters at 1.6 L/h, 0.30 m apart, formed a continuous wetted strip along the planting rows (Lavras). [F16]
 - At 522.14 mm of water (130% of crop evapotranspiration), grain yield was 2,863.12 kg/ha. Without irrigation it was 1,924.27 kg/ha. The increase was about 48.79%. [F19, F20, F22]
-- Stop irrigation at 108 days after sowing, at the hard dough stage. [F17]
+- Lavras trial: stop irrigation at 108 days after sowing, when grains reached physiological maturity (hard grain mass). [F17]
 - Badnapur season: 731.8 mm of rainfall over the whole experiment. No irrigation schedule is given. [F46]
 - Planaltina-DF (Embrapa Cerrados), May 2012: 115.0 mm in total. 0 mm in days 1 to 10, 65 mm in days 11 to 20, 50 mm in days 21 to 31. [F40]
 
@@ -81,7 +81,7 @@ No fact here gives rates for manure, compost, ash or legumes.
 - Fluazifop: 0.8 kg a.i./ha as a post-emergence herbicide. The product is a water-dispersible granule containing 250 g/kg fluazifop-p-butyl. [F6]
 - Armyworm: check the leaves for *Spodoptera litura*. No damage threshold is given. [F27]
 - Larvae: spray chlorpyrifos at 0.5 kg a.i./ha, between 3 and 6 weeks after sowing. [F7]
-- Fruit flies: yellow traps caught *Bactrocera dorsalis* and *B. tau* (Garut, Indonesia, May to July 2019). [F26]
+- Fruit flies: yellow traps caught *Bactrocera dorsalis* and *B. tau*. [F26]
 - Losses in the February sowing: 42.42% broken and 17.68% lodged plants (Embrapa 122). [F34]
 - White mould (Sclerotinia sclerotiorum): flower-head infection requires free water on floral organs for more than 42 h; mild temperatures (19 to 20 °C) and high relative humidity favour it. [F35]
 
@@ -97,7 +97,7 @@ Compare only within the same trial. Units differ between trials.
 - Lowest population tested, 22,500,000 plants/ha (Bagauda and BUK, combined 2018 and 2019 seasons): 1,024.00 kg/ha at Bagauda; 1,027.00 kg/ha at BUK. [F11]
 - Hélio 358, sown 24 January (Papanduva): 2,290 kg/ha, numerically highest in that trial but in the same significance group ('a') as other cultivars. [F37]
 - Dow MG2, sown 6 February (Papanduva): 1,121 kg/ha, numerically highest in that sowing, but in the same significance group ('a') as Dow M734 (987 kg/ha). [F38]
-- Oil yield (Lavras): H250 gave 663.47 kg/ha and H251 gave 467.42 kg/ha, averaged over irrigation and boron levels. [F23]
+- Oil yield (Lavras): H250 gave 663.47 kg/ha and H251 gave 467.42 kg/ha in the page's table of means; the page does not say what these are averaged over, and boron is not mentioned. [F23]
 
 ## Harvesting, drying and storing
 

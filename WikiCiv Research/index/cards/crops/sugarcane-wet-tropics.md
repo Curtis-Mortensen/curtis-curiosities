@@ -5,7 +5,7 @@
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
 ## Short answer
-- Rain: sugarcane grows well with 1,000 to 1,300 mm a year and at least 3 dry months [F1]. Growth needs about 200 mm a month for 5 to 6 months [F2]. Ripening needs under 75 mm a month for 4 to 5 months [F3].
+- Rain: sugarcane grows well with 1,000 to 1,300 mm a year and at least 3 dry months [F1]. Vegetative growth needs about 200 mm a month for 5 to 6 months [F2]. Generative growth and ripening need under 75 mm a month for 4 to 5 months, after 2 months at 125 mm [F3].
 - Planting: use three-eye setts, 46 per row, in furrows 20 to 25 cm deep, 1.9 m apart (Kwale coast, Kenya) [F6, F7].
 - Fertilizer (Kwale trial, Kenya): at planting, DAP 200 kg/ha and muriate of potash 200 kg/ha. Urea (46% N) 300 kg/ha in two equal splits at 2 and 4 months [F8, F9].
 - Yield: in the Kwale plant crop, D 8484 gave 136 t/ha of fresh cane and KEN 83-737 gave 91.5 t/ha [F14]. Ratoons are expected to yield 10 to 30% less than the plant crop [F15].
@@ -22,13 +22,13 @@
 ## The fork
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Red rot appears suddenly in epidemic form | Use a chemical fungicide. For long-term control, rely on resistant varieties and cultural measures | F34, F35 |
+| Red rot appears suddenly in epidemic form | Use a chemical fungicide. For long-term control, rely on resistant varieties and cultural measures, but resistant varieties can become susceptible after 8 to 10 years, so resistance breeding must continue | F34, F35 |
 | Setts may carry red rot | Hot-water treat setts at 50°C for 150 to 180 minutes, or use an aerated stream at 52°C. Or dip setts in Carbendazim 50 WP at 0.5 g/L, often with urea added | F32, F33 |
 | Borer larvae are in the area and young cane is being protected | First collect larvae and rear them to see whether the parasitoid is already present. Only if it is absent, release Cotesia cocoons (Toro trial, Valle del Cauca, Colombia): 4 g/ha, three rounds, 15 days apart | F22, F21 |
-| Weeds in young cane | Weed by hand monthly for 4 months, then every 2 months (Kwale trial). Keep the cane clear until the 4th month; after that, climbing lianas still need targeted control (Réunion) | F10, F41, F42 |
-| Planning a ratoon crop | Expect 10 to 30% less than the plant crop. Prefer a cultivar that keeps yield: N14 lost 6.5% in the ratoon and D 8484 lost 39.5% | F15, F16, F17 |
+| Weeds in young cane | Weed by hand monthly for the first 4 months, then every 2 months, as the Kwale trial did. In Réunion the critical period runs to the 4th month after planting (3rd month after cutting for ratoons); after that, climbing lianas still need targeted control | F10, F41, F42 |
+| Planning a ratoon crop | Expect ratoon yields below plant-crop yields. The general figure is 10 to 30% less, but this varies by cultivar. In the Kwale trial, N14 lost 6.5% in the ratoon and D 8484 lost 39.5%. Prefer a cultivar with small ratoon losses | F15, F16, F17 |
 | Planning cane in the Kenyan coastal region, where CO 421 covers about 40% of the area | Reduce the area under CO 421, which is highly susceptible to smut and ratoons poorly. Increase KEN82-808, D8484 and CO945 | F18, F20 |
-| Rain continues into the ripening period | Keep the ripening period dry, with rainfall under 75 mm a month for 4 to 5 months, before harvest | F3, F5 |
+| Rain continues into the ripening period | Keep the generative and ripening period dry: under 75 mm a month for 4 to 5 months, after 2 months at 125 mm, before harvest. Continued rain during ripening lowers sugar yield | F3, F5 |
 
 ## When to sow or plant, and how much seed
 - Kwale coast (Kenya) receives about 1,200 mm a year, with long rains April to August and short rains October to December [F12].
@@ -50,7 +50,7 @@
 - Growth period: about 200 mm a month for 5 to 6 months [F2].
 - Ripening: under 75 mm a month for 4 to 5 months. Continuous rain during ripening lowers sugar content [F3, F5].
 - Annual rain of 1,000 to 1,300 mm with at least 3 dry months suits sugarcane [F1].
-- In Oldeman climate types D3, E3 and D4 with 4 dry months, sugarcane grows only if irrigation water is available [F4].
+- In Oldeman climate types D3, E3 and D4 with 4 dry months, sugarcane can be grown if irrigation water is available so it grows well; the source gives this for rainfed dry-land conditions [F4].
 
 ## Weeds, pests and disease: signs, losses, and control by hand
 - Weeds: in the Kwale trial, weeding was done by hand monthly for 4 months, then every 2 months [F10]. In Réunion, keep the cane clear until the 4th month after planting, or the 3rd month after cutting for ratoons [F41]. Each day of delayed weeding cost about 200 to 400 kg of cane per hectare in Réunion [F42].
@@ -76,9 +76,9 @@
 Tools: a knife to open stalks, a notebook, and a way to pick stalks at random.
 
 1. When the cane is about six months old, choose 20 stalks at random across the plot. Trial plots were one hectare (100 × 100 m) [F24].
-2. Open each stalk and count the bored internodes [F24].
+2. Count the bored internodes on each sampled stalk [F24].
 3. Express the bored internodes as a percentage of internodes on the sampled stalks [F31].
-4. Compare the result with the goal of below 2% [F30]. In a new Diatraea outbreak, before releasing any parasitoid, rear collected larvae to check whether it is already in the area; release only if it is absent [F22, F21].
+4. Compare the result with the goal of below 2% [F30]. In a new Diatraea outbreak where the parasitoid's history in the area is doubtful, first rear collected larvae to check whether it is already in the area, before releasing it [F21, F22].
 
 
 ## Write down

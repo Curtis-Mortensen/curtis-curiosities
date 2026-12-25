@@ -6,7 +6,7 @@
 
 ## Short answer
 - In Ban Wangwon village, Thailand, plant suckers that have small, sword-like leaves, 30 cm deep, in holes about 45–50 cm wide, long and deep [F28, F31, F32].
-- Under Meru spacing (2 m by 3 m), expect about 1666 plants per hectare [F12].
+- Under Meru spacing (2 m by 3 m), the trial reports a density of 1666 plants/ha, but it kept two plants (mother and daughter) per hole; the page does not give a plant count a grower should expect [F12].
 - Under full drip, the Meru trial gave 46.65 t/ha and rainfed 31.75 t/ha [F24]. In an Arabhavi trial on second-ratoon Grand Naine, the absolute control (T1) bunch weighed 7.83 kg [F6].
 - In Ban Wangwon practice, harvest about 90 days after the flower bud is cut [F39].
 
@@ -23,7 +23,6 @@
 | More than 2 suckers per plant about 5–6 months after planting | Ban Wangwon practice: cut off extra suckers, keeping about 2 | [F36] |
 | Plant with more than 6–8 leaves | In Ban Wangwon practice, trim to 6–8 leaves | [F37] |
 | Diseased plant | In Ban Wangwon practice, destroy it by burning | [F38] |
-| Plot with no fertiliser or manure | Apply a feeding schedule: Meru used monthly (rainy season) or two-monthly (dry season) mineral splits; Ban Wangwon used 3–5 kg manure per plant per application, starting 1 week after planting. The 7.83 kg control bunch is from a different trial [F6, F18, F20, F33] |
 | Land ploughed fewer than 7 days before planting | In Ban Wangwon practice, wait until 7–10 days have passed before planting | [F29] |
 | Fruit plump with angles filled, metallic sound when tapped, fruit ends drying, colour changing from deep to light green | Harvest. In Ban Wangwon, harvest came about 90 days after the flower bud was cut; maturity varies with climate, soil and genotype | [F27, F39] |
 
@@ -44,13 +43,13 @@
 - Meru: apply 20 L of farmyard manure per plant hole, twice yearly at the start of the rainy season [F21].
 - Mchare Huti Green trial in Meru, mineral fertiliser: urea 333 kg/ha/year, muriate of potash 416 kg/ha/year [F18]. Triple superphosphate (46% P2O5) 200 kg/ha/year, applied every five months [F19].
 - Meru split schedule: apply monthly in the rainy season and every two months in the dry season [F20].
-- Second-ratoon Grand Naine, Karnataka (if you have ratoon plants): per plant, 40 g N, 20 g P and 30 g K at 35 days after ratooning [F1]. Then 30 g N, 15 g P and 30 g K at 75 days [F2]. Then 30 g N, 15 g P and 40 g K at 120 days [F3].
+- Second-ratoon Grand Naine, Arabhavi trial (if you have ratoon plants; full recommended dose used in the trial): per plant, 40 g N, 20 g P and 30 g K at 35 days after ratooning [F1]. Then 30 g N, 15 g P and 30 g K at 75 days after ratooning [F2]. Then 30 g N, 15 g P and 40 g K at 120 days after ratooning [F3].
 
 ## Water: when it matters most, and how much
 - Rainfed plots: water when plants show visible stress, such as petiole collapse and leaf wilting [F16].
 - Banana needs about 25 mm of rain per week and about 900–1200 mm over its life cycle. This is a general literature figure, not a trial result [F17].
-- Drip: irrigate on five days a week when soil reaches 25% total available water at 0–30 cm or 30–60 cm [F14].
-- The 25% trigger corresponded to 37.5% to 41% volumetric water content in the Meru trial soil. The trial measured soil moisture with TDR probes [F15].
+- Drip (full-drip treatment in the Meru dry-season trial): irrigated on five days of the week when soil reached 25% total available water at 0–30 cm or 30–60 cm [F14]. This was one trial's schedule, not a general rule.
+- The 25% total available water trigger corresponded to 37.5% and 41% volumetric water content in the Meru trial soil [F15].
 
 ## Weeds, pests and disease: signs, losses, and control by hand
 - Remove dead leaves every month. Weed regularly by hand with a hand hoe [F22].
@@ -76,8 +75,7 @@
 
 ## Test it yourself
 Tool: your eyes and hands. This settles when to irrigate a rainfed plot in the dry season.
-1. Walk the rainfed plot and check plants across it for petiole collapse and leaf wilting [F16].
-2. If you see either sign, irrigate the plot; in the trial this was rainfed-plot practice during an extreme dry month (October) [F16].
+1. In the trial's rainfed plots, no water was applied until plants showed petiole collapse and leaf wilting [F16]. The page does not describe how plants were inspected.
 
 Reading: signs present means irrigate. No signs means wait. The facts do not say how often this check is wrong.
 

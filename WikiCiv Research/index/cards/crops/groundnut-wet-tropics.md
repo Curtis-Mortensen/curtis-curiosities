@@ -15,7 +15,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Harvest at 85–110 days, depending on variety, or when most leaves yellow and drop [F12].
 
 ## Dangers
-- Salty water at germination: under 7 g/L NaCl, 18 of 25 tested lines germinated at 10% or less [F25]. Dry pod yield fell 39.54% across lines [F29]. The authors cite 3.2 dS/m as the peanut threshold, which 7 g/L exceeded [F26].
+- Salty water at germination: at 7 g/L NaCl, 18 of 25 tested lines germinated at 10% or less [F25]. Dry pod yield fell 39.54% across lines [F29]. The authors cite 3.2 dS/m as the peanut threshold, which 7 g/L exceeded [F26].
 - Shelled seed planted before soil conditions are favorable may rot [F64].
 - Rats and mice: line storage with woven wire under one-half inch mesh [F73].
 
@@ -27,7 +27,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Soil is moderately dry at sowing | Cover seed more deeply | [F65] |
 | Seed is shelled and soil is not yet favorable | Do not plant yet | [F64] |
 | Seed is unshelled pods (well-cleaned, good grade, about 70% kernels) | Provide at least one-third more seed by weight than for shelled seed | [F63] |
-| Salt at germination (7 g/L NaCl test level) | Choose Bantul (30.16) or Kelinci (20.39), rated tolerant. Singa gave the highest germination, 41.50% | [F25, F30, F31] |
+| Salt at germination (7 g/L NaCl test level) | Choose Bantul (30.16) or Kelinci (20.39), rated tolerant on the salt tolerance index for dry pod yield (not germination). Singa 30.22 gave the highest germination, 41.50% | [F25, F30, F31] |
 | Most leaves yellow, or about 75% of pods hardened with clear veins when a plant is pulled | Harvest | [F22, F23] |
 | Soil acidity test shows lime is needed | Apply 500–600 lb per acre of lime | [F69] |
 
@@ -40,7 +40,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - In parts of West Africa, peanuts interplanted with sorghum, millet or maize were kept at about 3,000–6,000 hills per hectare for the cereal and about 30,000 hills per hectare for peanuts [F51].
 
 ## Spacing and depth
-- Jember trial, Tuban variety: 40 cm x 25 cm, six holes per plot, each hole drenched with PGPR at the set dose [F1]. Best concentration tested: 12.5 ml/L [F9].
+- Jember trial, Tuban variety: 40 cm x 25 cm spacing, 6 planting holes, each hole drenched with PGPR at the set dose [F1]. Best concentration tested (of 0, 7.5, 10, 12.5 ml/L): 12.5 ml/L, not necessarily best timing [F9].
 - Lembang variety (trial at Binuang, South Kalimantan): one seed per hole, dibbled 2–3 cm deep, 25–30 cm x 40 cm [F32].
 - Depth: shallower in wet soil, deeper in moderately dry soil [F65].
 - Jember trial: tilled twice with a tractor, then formed raised beds 100 cm x 100 cm and 30 cm high [F2].
@@ -84,7 +84,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 2. Lift the whole plant out and look at its pods: harvest when about 75% have hardened and the shell veins are clearly marked [F23].
 3. Pull up the plant and count how many of its pods have a hardened shell with clear veins on the skin [F23].
-5. Read the result: at about 100 days after planting, harvest when about 75% of pods are hardened with clear veins and/or most leaves have yellowed [F23, F22]. The page gives no instruction for plants that do not show these signs.
+5. Read the result: the trial groundnut was ready at about 100 days, with harvest signs of most leaves yellowed and/or 75% of pulled pods hardened with clear veins [F23, F22]. Harvest age differs by variety, so 100 days is not a rule for all. The page gives no instruction for plants that do not show these signs.
 
 The facts give no error rate for this test. The 75% figure is as written in the source [F23].
 

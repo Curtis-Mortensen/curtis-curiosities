@@ -22,9 +22,9 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Dangers
 
-- Keep tar at or above 212°F while yarn passes through it [F33].
+- Keep tar at or above 212°F while yarn passes through it, and do not repeatedly boil it, since repeated boiling makes tar pitchy and cordage stiff and liable to break [F33].
 - Pass yarn through tar at no more than 15 feet per minute [F34].
-- The strength rule gives the load at which a rope is about to break, and only roughly [F5].
+- The strength rule gives roughly the number of tons a rope will sustain, which the page describes as the load it can safely carry [F5].
 
 ## The fork
 
@@ -44,7 +44,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Twelve hands make one bundle, head, or layer of dressed hemp, after the flowers and leaves are dressed off [F24].
 - For common rope, expect 8 per cent of hemp to be waste; for fine rope, 14 per cent [F26].
 - Italian hemp for forty-thread yarn: 16 pounds of shorts from 112 pounds of hemp, about 14¼ per cent [F25].
-- Lechuguilla district, Mexico: each adult harvester has a weekly stint of 75 pounds of clean fiber [F11].
+- Lechuguilla district, Mexico, as observed in 1891: each adult harvester has a weekly stint of 75 pounds of clean fiber [F11].
 
 ## Spinning yarn, making strands and laying rope
 
@@ -54,7 +54,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 4. For four-strand rope, make the heart one-thirteenth of the yarn count [F27].
 5. In the primitive Mexican rope walks described, two-strand cords with strands about a fifth or a quarter of an inch in diameter, according to the projected rope's size, are commonly doubled into four-strand rope [F17, F21].
 6. In the district described, the primitive apparatus was hewn from mesquite and ironwood with no tools other than a machete, an ax, and an awl [F20].
-7. Make the rope walk a well-trodden path about 100 feet long, cleared of shrubbery [F13].
+7. In the district described, the typical rope walk is a well-trodden path, perhaps about 100 feet long, cleared of shrubbery [F13].
 8. Make the upper pulley about 12 inches by 2 inches, and the lower about 15 inches by 2½ inches (average dimensions; otherwise set by the maker's convenience); pulleys are rounded by eye, then squared and centered by driving wooden wedges into the rudely chopped eyes [F14, F19].
 9. Use a driving strap 6 or 8 feet long, over the upper pulley and under the lower. Pull about 30 inches per stroke (ordinarily), with the other end cast slack; this takes considerable experience to learn [F15, F16].
 10. Before starting, fasten a fiber wisp over each shaft end with the pins, resting against the fiber bundle [F18].
@@ -63,7 +63,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## How strong rope is, by size
 
-- Rough estimate of load, ropes generally: circumference in inches × itself ÷ 5 = tons the rope will sustain; fibre strength and length, twist, and bleaching change the result [F5].
+- Rough estimate of load, for Manila or hemp rope: circumference in inches × itself ÷ 5 = tons the rope will sustain; fibre strength and length, twist, and bleaching change the result [F5].
 - Breaking strength, three-strand hawser: size in inches squared ÷ 3 = tons [F30].
 - Breaking strength, three-strand cable: size in inches squared ÷ 5 = tons [F31].
 - Weight, ordinary right-hand Manila or hemp rope: circumference in inches × itself × length in fathoms ÷ 3.75 gives pounds (page example: 5-inch, 50 fathoms = 333⅓ lbs) [F6].
@@ -84,12 +84,12 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Test it yourself
 
-Test the safe-load estimate of a rope you have. You need a measure marked in inches, a pencil, and paper.
+Test the breaking-load estimate of a rope you have. You need a measure marked in inches, a pencil, and paper.
 
 1. Measure the rope's circumference in inches [F5].
 2. Multiply that number by itself [F5].
-3. Take one-fifth of the product. This is about the load that breaks the rope, in tons. Never load it with more than one sixth of that [F5].
-4. Read the result as a rough estimate only; the page gives the rule for ropes generally and warns that fibre quality, twist and bleaching change the strength [F5].
+3. Take one-fifth of the product. This is the rough number of tons the rope will sustain and can safely carry. [F5]
+4. Read the result as a rough estimate only. The rule is tagged to Manila or hemp rope, and the page warns that fibre quality, twist and bleaching change the strength [F5].
 
 ## Write down
 
@@ -97,12 +97,12 @@ Test the safe-load estimate of a rope you have. You need a measure marked in inc
 - Rope fibre (Manila, hemp, or other):
 - Circumference (inches):
 - Circumference squared:
-- Estimated safe load (tons):
+- Estimated breaking load (tons), and one sixth of it:
 - Rope type (ordinary, hawser, or cable):
 
 ## Still unknown
 
-- How often the safe-load estimate is wrong, and how far to trust it.
+- How often the breaking-load estimate is wrong, and how far to trust it.
 - How to measure circumference without a marked measure.
 - How to whip rope ends. No fact covers whipping.
 - How to check old rope for wear or damage. No fact covers this.

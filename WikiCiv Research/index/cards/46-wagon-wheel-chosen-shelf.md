@@ -12,7 +12,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - The tyre sizes come from books for shops around 1900. Try a scrap wheel first: too much shrink crushes the wheel.
 
 ## Short answer
-- Allow about 9/16 in of draw on a hind wheel and 7/16 in on a front wheel; the source says draw depends on the wheel's condition [F2]. A straight wagon wheel takes 1/2 in [F19].
+- Allow about 9/16 in of draw on a hind wheel and 7/16 in on a front wheel; the source says draw depends altogether on the wheel's condition [F2]. A straight wagon wheel takes 1/2 in, sometimes even 5/8 in if the wheel is heavy and strong [F19].
 - Set the tire while it is at red heat. A new heavy wheel takes 1/8 in of draw at red heat [F3].
 - A four-foot-diameter iron tire expands about 2 1/4 in at red heat [F15].
 - Clip the spokes about 1/16 in below the felloe tread, with the rim wedged tight on the spokes first [F4].
@@ -27,7 +27,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 |---|---|---|
 | Hind wheel | Allow about 9/16 in draw on the tire | [F2] |
 | Front wheel | Allow about 7/16 in draw on the tire | [F2] |
-| Straight wagon wheel | Give a 1/2 in draw | [F19] |
+| Straight wagon wheel | Give a 1/2 in draw; sometimes even 5/8 in if the wheel is heavy and strong | [F19] |
 | Poor, dished wagon wheel | Give no more than 1/4 in draw | [F20] |
 | Badly dished wheel, buggy tire | Give no draw; the tire should measure the same as the wheel | [F22] |
 | Buggy tire | Allow at most 1/8 in draw; most wheels take only 1/16 in | [F21] |
@@ -58,7 +58,7 @@ Nothing in the facts covers this yet. See Still unknown.
 - A heavy tire should be cut 3 in longer than the wheel before bending. A thin tire should be cut 2 in longer [F16].
 - A heavy wagon tire on a straight wheel is cut 1/4 in shorter than the wheel [F17].
 - A buggy tire is cut to exactly the size of the wheel [F18].
-- A light tire should measure the same as the wheel while hot from the weld. A heavy tire takes 1/8 in of solid draft on medium wheels and 1/2 in on cart wheels, measured after the wheel's joints are drawn together [F8].
+- A light tire should measure the same as the wheel while hot from the weld. A heavy tire should have from 1/8 in solid draft for medium wheels to 1/2 in for cart wheels, measured after the wheel's joints are drawn together [F8].
 - Heat one lightly drawn tire in the forge. Heat several tires in an outside fire made for the purpose, or in a tire heater [F23].
 - To weld an iron or soft steel tire, use sand as the compound. Use borax only if the first heat is lost [F29].
 - On a badly dished wheel, screw it down on the back side and keep the screw in place until the tire is cold [F6].
@@ -73,12 +73,12 @@ Nothing in the facts covers this yet. See Still unknown.
 1. Set the axles so the spoke faces will stand plumb [F13].
 2. Measure the width under the hub [F13].
 3. Measure the track on the floor, between where the two wheels touch [F13].
-4. Compare the two widths. If they are equal and the spoke faces are plumb, the setting is right, but the author sets the axles about 3/8 in narrower to allow for sag when the body is loaded. If the wheel stands under or out, the axle wears unevenly [F13].
+4. Compare the two widths. If they are equal and the spoke faces are plumb, the setting is right only if the wheel does not bind on the axle arm. The author sets the axles about 3/8 in narrower because the axle settles when the body is hung and one or two persons get in. If the wheel stands under or out, the axle wears unevenly [F13].
 
 **Test 2: true curve** (uses a strong straight edge and a rule)
 1. Place the straight edge under the wheels [F33].
 2. Measure up to the axle at equal distances along the edge [F33].
-3. Record the readings for comparison. The facts give no pass value [F33].
+3. Keep measuring until the curve is true. The facts give no pass value [F33].
 
 ## Write down
 - Date and place:

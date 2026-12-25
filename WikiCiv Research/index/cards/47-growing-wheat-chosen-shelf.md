@@ -14,7 +14,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Short answer
 - Wheat: sow by 1 October in Tennessee practice so roots set before winter [F1]. Use 1½ to 2 bushels per acre on average [F68], or about 2 bushels per acre with a grain drill [F54].
 - Rye: sow 1½ to 2 bushels per acre, the same as wheat [F71].
-- Expect about 13 bushels per acre as one Tennessee farmer's average, with his best at 18 [F12]; 25 to 35 are not uncommon on properly cultivated land [F11]. A normal yield of organically grown wheat under average conditions is at least 40 bushels per acre [F61].
+- Expect about 13 bushels per acre from one Tennessee farmer's poorer-care average, with his best at 18 [F12]; 25 to 35 are not uncommon on properly cultivated land, after good varieties were introduced [F11]. Organically grown wheat under average conditions would be at least 40 bushels per acre, though weather, fertility and variety can change this [F61].
 - One person with a hand-cranked broadcaster can sow about 4 acres in a day [F55].
 
 ## Dangers
@@ -34,12 +34,12 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Smutted heads appear in the field | It is too late for that crop year. Note it and prevent recurrence next year, best with a resistant variety. | F40, F29 |
 | Seed comes from a threshed crop | Do not sow it; it can carry weed seeds that sprout later. | F15 |
 | You sow by hand with no drill | Broadcast with more seed than a drill needs. Calibrate first. | F54, F57 |
-| A drill is available | Drill rather than broadcast. One farmer reported about a quarter more yield. Ohio trials gained 2 bushels per acre for fall drilling. | F3, F43 |
+| A drill is available | Drill rather than broadcast where possible. One farmer reported about a quarter more yield, and Ohio trials gained 2 bushels per acre for fall drilling; however, many farmers preferred broadcasting and it sometimes produced the best individual-year results. | F3, F43 |
 | Rye heads show black growths | Discard that rye. If the seed is infested, soak it in 20% salt solution, skim off floating ergot, and rinse before planting. | F66, F65 |
 
 ## When to sow, how deep and how much seed
 - Wheat: sow by 1 October so roots set and mat in the ground [F1].
-- Rye on poor soils: sow 1 to 3 weeks before the proper wheat date [F72].
+- Rye on poor soils: sow 1 to 3 weeks before the proper wheat date [F72]. If that early seed shows a tendency to shoot heads or grow main straw in fall, pasture it off with sheep or cattle, preferably sheep.
 - Rye on well-prepared seed beds: sow 4 to 6 weeks after winter wheat, or until it barely has time to sprout before freezing [F73].
 - Oats with field peas: delay oats about a week after the peas [F44]. In the North Atlantic and North Central States, sow oats and peas April 20 to May 10 for green fodder cut July 1 to 25 [F45].
 - Wheat depth: 1 to 3 inches gave the best results in most trials [F42].
@@ -49,7 +49,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Choosing a variety and checking it on a small trial plot
 - Start on a small garden plot. Each year, sow only the best heads and keep selecting from them [F5].
 - For oats, choose large, plump, well-developed kernels. Selecting them for eleven years raised yields [F46].
-- Record ripening time. In one spring wheat variety, plants ripened anywhere from 97 to 127 days [F47].
+- In one spring wheat variety, plants ripened anywhere from 97 to 127 days [F47].
 - A resistant variety is the best way to prevent smut. Check provincial guidelines for resistant varieties [F29].
 
 ## Feeding the soil without factory fertilizer
@@ -65,18 +65,18 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Yields to expect with poor and good care, and the labour needed
 - One farmer's record in this county: average 13 bushels per acre, best 18 [F12].
-- Properly cultivated land: 25 to 35 bushels per acre of wheat is not uncommon [F11].
+- Properly cultivated land: since good varieties such as Boughton, Tappahannock and Fultz were introduced, 25 to 35 bushels per acre of wheat is not uncommon [F11].
 - Dry-farm wheat at Indian Head, Saskatchewan, over 19 years: 32.4 bushels after fallow, 20.5 after stubble [F23].
 - Organic wheat: a normal yield under average conditions is at least 40 bushels per acre [F61]. At that yield, one bushel of harvested wheat comes from a plot about 10 feet wide by 109 feet long [F60].
 - Barley: winter barley yielded 48 bushels and spring barley 26, in Maryland Station trials [F48].
-- Rye: US average 14 bushels per acre. 20 to 25 is fair, 30 to 35 good [F75, F76].
+- Rye: US average was 14 bushels per acre over the past 20 or 30 years. 20 to 25 is fair, 30 to 35 good [F75, F76].
 - Bread: one bushel of wheat makes about fifty 1-pound loaves [F62].
 - Rough planning figure, at most: 1 peck of oats and 1 peck of triticale, rye or barley per year; actual needs vary by family [F63].
 - Labour: one farmer estimated harvest cost at 75 cents per bushel gathered [F13].
 
 ## Spotting and limiting smut, rust, ergot and weeds
 - Loose smut (wheat): black spore masses replace the spike at flowering [F51]. Soak the seed grain 4 hours in cold water, let it stand 4 more hours in wet sacks, then immerse 5 minutes in water at 133°F; dry and sow. This treatment injures germination, so about one-half more seed per acre is required [F41].
-- Common bunt (wheat): look for shorter tillers, greener heads with spread glumes, and green to dull brown balls in place of kernels, especially after rain or heavy dew [F34]. Crush a ball; a pungent, fishy odor may be detected [F35]. Cool soil at 5 to 15°C favors infection [F25]. Growing a resistant variety is best; if a susceptible variety must be grown, apply a registered seed-treatment fungicide [F30].
+- Common bunt (wheat): when walking the field after rain or heavy dew, look for shorter tillers, greener heads with spread glumes, and green to dull brown balls in place of kernels [F34]. Crush a ball; a pungent, fishy odor may be detected [F35]. Cool soil at 5 to 15°C favors infection [F25]. Growing a resistant variety is best; if a susceptible variety must be grown, apply a registered seed-treatment fungicide [F30].
 - Dwarf bunt (winter wheat only): affected plants often reach less than half the healthy height [F32, F26]. Confirm by laboratory check [F36].
 - Covered smut (barley): compact, hard smutted heads with chaff remains and deformed awns [F37].
 - Oat smut: smutted panicles are narrower and more erect, sometimes on shorter plants [F38]. Hot-water treatment at 127°F is recommended [F78].

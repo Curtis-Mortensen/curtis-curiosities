@@ -18,7 +18,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Use seed tubers of about 30–60 g, with sprouts facing up. [F55, F56]
 - In the Loukkos trial, whole tubers went at 0.30 m × 0.70 m, about 48,000 plants per hectare. [F20]
 - Water matters most in the critical phase (phase 2 in the Loukkos study), which the excerpt does not give a length for. [F29]
-- In the Loukkos trial, Spunta under the lysimeter treatment gave 52.5 t/ha, the trial's best yield. In the Lambach 2017 trial, the mid-early variety mean was 130 dt/ha, attributed to late harvest, Colletotrichum and poor conditions. The trials are not comparable. [F30, F7]
+- In the Loukkos trial, Spunta under the lysimeter treatment gave 52.5 t/ha, the trial's best yield. In the Lambach 2017 trial, the mid-early variety mean was 130 dt/ha, attributed to late harvest, Colletotrichum and poor conditions. The two trials differ in place, year, variety and yield units (t/ha vs dt/ha); neither source compares them. [F30, F7]
 
 ## Dangers
 - Night frost: in Dutch valley-soil trials (1990–1991), postponing cultivation just before a frost period seemed sensible; in very severe frost, timing made little difference. [F38]
@@ -34,9 +34,9 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Soil at 10 cm is below 7–8 °C | Planting is generally optimal once soil reaches 7–8 °C; the source gives no cutoff below this. | F10 |
 | Soil at 10 cm has reached 7–8 °C | Planting is generally optimal now; medium seed tubers (best if 30–60 g), sprouts up | F10, F55, F56 |
 | Dark silt or clay loam, light-coloured, or sandy soil | For Illinois soils (1930), try 3-18-9, 3-15-12 or 3-9-18 respectively; the need varies with each soil. Soil testing is advised first (Kenyan recommendation). | F72, F63 |
-| Dry spell from emergence to tuber bulking | Irrigate. Planting to emergence is not sensitive to deficit. | F28, F29 |
+| Dry spell in the critical water phase (phase 2 in the Loukkos study; its start, end and length are not given) | Irrigate. The Loukkos lysimeter figure (150 mm + 19.5 mm rain) is an assumption to check in later trials. Planting to emergence (30 days, Loukkos) was not sensitive to deficit. | F28, F29 |
 | Night frost expected | Postponing cultivation just before a frost period seemed sensible in Dutch trials; in very severe frost, timing made little difference. | F38 |
-| Wireworms found in bait traps | In organic potato growing, harvest as soon as the skin is firm, ideally in August, since attack speeds up after maturity in September. Cutting haulm can bring harvest forward. No action threshold is given in the excerpt. | F39, F45, F47 |
+| Wireworm risk (general advice; the source does not link it to bait-trap results) | In organic potato growing, harvest as soon as the skin is firm, ideally in August, since attack speeds up after maturity in September. Cutting haulm can bring harvest forward. Earlier harvest can reduce wireworm damage by 31–64%. A damage-threshold heading appears in the excerpt, but its value is cut off. | F39, F45, F47 |
 | Vines 6–8 inches tall | Make the first spray or dust (1930 Illinois schedule; arsenate of lead added only if flea beetles or Colorado potato beetles injure vines). Make the second 7–10 days after the first. | F76, F77 |
 
 ## When to plant, and how much seed
@@ -55,12 +55,12 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Feeding the soil with manure, compost, ash and legumes
 - Apply well-decomposed manure at 5 to 10 t/ha. [F62]
-- In organic production, add about 7.5 t of farmyard manure for every 10 t of expected tuber yield, to avoid potassium deficiency. [F11]
+- In organic production, add about 7.5 t of farmyard manure for every 10 t of expected tuber yield to avoid potassium deficiency; more manure raised tuber nitrate and lowered starch and dry matter, and variety choice was the main factor for quality. [F11]
 - Mix organic matter thoroughly into the soil before planting. [F51]
 - Use well-rotted manure to help prevent Rhizoctonia. If manure goes on right before potatoes, it should be well rotted; otherwise add it well in advance. [F52, F74]
 - Higher manure rates lowered tuber starch and dry matter and raised tuber nitrate. [F15]
 - Manure raised tuber yield in four of seven organic trials. [F16]
-- In the Loukkos trial on sandy soil (48 ppm available phosphorus, 115 ppm exchangeable potassium), basal fertiliser was 45 kg P2O5/ha as triple superphosphate and 80 kg K2O/ha as potassium sulphate. [F21]
+- In the Loukkos trial, basal fertiliser was 45 kg P2O5/ha as triple superphosphate and 80 kg K2O/ha as potassium sulphate. [F21]
 - Mix fertilizer thoroughly with the soil so it does not scorch the sprouts. [F64]
 - Sweet clover is one of the best legumes to include in a rotation with potatoes. [F73]
 - After peas and lupins in the rotation, wireworm damage averaged 3% and 5%. [F50]
@@ -86,7 +86,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Under a closed crop 60 cm tall, no significant weeds grew in the dry Lelystad 1990 trial. [F37]
 
 **Wireworms**
-- According to the literature, 20 traps per hectare of cropped area are needed. Check traps after 4 to 7 days. [F39]
+- According to the literature, 20 traps per hectare of cropped area are needed. Place traps on unplanted ground, since vegetation can divert wireworms from the bait. Check traps after 4 to 7 days. [F39]
 - Place monitoring traps on unplanted ground. [F40]
 - Make a bait trap: dig a hole 10 cm deep, put in the bait, and refill with soil. Germinating wheat is best; potato halves are an alternative. [F41]
 - Make a pot trap from a 650 ml pot of water-permeable material, with 30 ml wheat and 30 ml maize as bait. [F42]
@@ -108,19 +108,19 @@ From a larger AI model's general knowledge, not from a quoted source.
 **Good care**
 - Spunta, lysimeter-timed irrigation: 52.5 t/ha. [F30]
 - Spunta, Penman-Monteith or farmers' schedule: 49 t/ha. [F31, F32]
-- Trautenfels 2017 early varieties: Campina gave almost 470 dt/ha at one site, without mulch. [F5]
+- Trautenfels 2017 early varieties: Campina gave almost 470 dt/ha at one site. [F5]
 - Trautenfels 2017 mid-early trial: average just under 350 dt/ha. [F6]
 - Variety choice is the main factor for yield and tuber quality in organic farming. [F17]
 
 **Best varieties**
 - Trautenfels early trial: Campina. [F5]
-- Lambach mid-early trial: Belmonda just over 198 dt/ha, then Martina almost 197 dt/ha. [F7]
+- Lambach mid-early trial: Belmonda just over 198 dt/ha, then Martina almost 197 dt/ha; the trial mean was only 130 dt/ha, attributed to late harvest, Colletotrichum and poor conditions. [F7]
 - Urbana, Illinois, eight-year average: Pink Gem 91.97 bushels, Early Ohio 60.93 bushels. Pink Gem is not definitely classified. [F82]
-- Cobbler and Early Ohio are the most satisfactory early varieties. Carman No. 3 is an outstanding late variety. [F81]
+- In the 1930 Illinois bulletin, Cobbler and Early Ohio were recommended as the most satisfactory early varieties. Carman No. 3 was an outstanding late variety. [F81]
 - Northern-grown seed yielded 11.8% more than home-grown seed in Illinois trials. [F83]
 
 ## Harvesting, drying and storing
-- Cut the foliage at the stem base 10 to 14 days before harvest so the skin sets. [F68]
+- When the crop is mature, cut the foliage at the stem base 10 to 14 days before harvest so the skin sets. [F68]
 - In organic potato growing, harvest as soon as the skin is firm, ideally in August, because wireworm infestation speeds up after maturity in September. [F45]
 - Digging earlier may reduce wireworm damage by 31% to 64%; the source does not state the trial conditions. [F46]
 - In the 2017 Trautenfels early trial, harvest was at the end of August in good weather. [F8]
@@ -131,7 +131,7 @@ Tool: a soil thermometer that reads at 10 cm depth.
 
 1. Check soil temperature at 10 cm depth at the planting spot. [F10]
 3. Repeat the check until the soil at 10 cm reaches 7–8 °C; how often to check is not stated. [F10]
-4. Generally, plant when the soil at 10 cm reaches 7–8 °C, which the source gives as the usual optimal planting point. [F10]
+4. Generally, plant when the soil at 10 cm reaches 7–8 °C, which the source gives as the usual optimal planting point; local microclimate and variety also matter. [F10]
 
 How often it is wrong: not stated in the facts. The source calls calendar dates only a base for calculation; it does not say how often the soil-temperature rule fails. [F10]
 

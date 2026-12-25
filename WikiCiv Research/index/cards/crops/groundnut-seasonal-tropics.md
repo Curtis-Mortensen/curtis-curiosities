@@ -15,9 +15,9 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Short answer
 - Sow after 10 July, the date advised in one 2004 Senegal trial to harvest outside the rains and avoid regermination of non-dormant early varieties [F48]. An old 1931 US Southeast handbook gives April 10 to May 10 for its own climate, and in no case before the soil is reasonably warm [F72].
 - Use about 125 kg/ha of in-shell seed in the Senegal trial [F49]. Separately, plant 45,000–100,000 plants/ha for improved varieties grown alone in West Africa [F62]; these are different measures, not alternatives.
-- Sow 5 cm deep, 10 cm apart in the row, 30 cm between rows [F25]. A wider option is 50 × 15 cm [F51].
-- Irrigate 30 mm soon after sowing [F31]. Then irrigate 24–29 mm each time half the soil moisture is used [F32].
-- In a stressed trial season, pod yield averaged 4,889.8 kg/ha, and the best two lines reached 5,669.5–5,682.3 kg/ha [F5, F6]. Harvest at about 90 days in Senegal, 130–135 days for ICGS-11, or 141 days at Parapuã [F56, F34, F8].
+- In the ICRISAT Patancheru (India) trial of ICGS-11 and ICG (FDRS) 10, seeds were sown 5 cm deep, 10 cm apart in the row, 30 cm between rows [F25]. The 2004 Senegal trial recommended 50 × 15 cm spacing [F51].
+- In the Patancheru (India) irrigated trial, 30 mm was applied soon after sowing [F31]. Then 24–29 mm was applied with sprinklers each time 50% of soil moisture was depleted [F32].
+- In a stressed trial season, pod yield averaged 4,889.8 kg/ha, and the best two lines reached 5,669.5–5,682.3 kg/ha [F5, F6]. Harvest was about 90 days after sowing in the Senegal trial [F56]; the Parapuã trial harvested at 141 days after planting [F8]; ICGS-11 has a 130–135 day growth duration at Patancheru [F34].
 
 ## Dangers
 - White grubs attack mainly in the late seedling stage [F46]. Wilting or early-dried plants may have grubs at the root zone [F45].
@@ -25,7 +25,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - One trial was sown under drought, high temperatures and severe ringspot [F5]. Lines with low ringspot scores exist [F7].
 - Seed-borne diseases are a risk [F26].
 - Rats and mice can damage stored pods [F87].
-- Pods at harvest hold about 40% moisture and must be dried until below 8% moisture before storage [F58].
+- Pods at harvest hold about 40% moisture; in the 2004 Senegal trial, natural drying of pods was considered complete below 8% moisture [F58].
 
 ## The fork
 | If you see or measure this | Do this | Facts |
@@ -35,7 +35,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Seed is shelled kernels | Shell and sort, then treat with Granox at 200 g per 100 kg, or Dithane M-45 at 3 g/kg. Never soak. | F50, F26, F77 |
 | Seed is well-cleaned unshelled pods of good grade (about 70% kernels) | Sow at least one-third more by weight than shelled seed. Unshelled seed may be soaked overnight to hasten germination. | F74, F77 |
 | Plants wilting or drying early | Uproot and dig the root zone to 20 cm with a trowel to check for grubs. Survey sampling only; not shown to control them. Adult beetles were hand-picked at dusk, 7–11 PM, from neem, wild ber, acacia or drumstick trees in survey collections. | F45, F44 |
-| Half of soil moisture used up | Irrigate 24–29 mm each time. The trial used 10 irrigations in the season. | F32 |
+| Half of soil moisture used up | Irrigate 24–29 mm each time (sprinkler irrigation in the Patancheru trial). The trial used 10 irrigations in the season. | F32 |
 | Ringspot is showing or expected | In one severe-ringspot trial (Parapuã, 2021/22), 2055 OL, BRS 425 OL, BRS 423 OL, 2173 OL or 2010 OL had the lowest ringspot scores; check local performance. | F7 |
 
 ## When to sow or plant, and how much seed
@@ -46,19 +46,19 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Seeds per pound: about 1,000–500 for large Virginia types, and 1,500–1,000 for Spanish and small types [F73].
 
 ## Spacing and depth
-- Sow 5 cm deep, 10 cm apart in the row, 30 cm between rows [F25].
+- In the ICRISAT Patancheru (India) trial, seeds were sown 5 cm deep, 10 cm apart in the row, 30 cm between rows [F25].
 - Single-row sowing at 50 cm rows and 15 cm within the row [F51].
 - Semi-creeping GK7: 25 cm within the row, 55 cm between rows [F14].
 - Depth: 1½–2 inches on light sandy soils, 1–1½ inches on heavier soils, and less if the soil is moist [F75].
 - The trial stand averaged 18 plants per linear metre in rows 0.90 m apart [F1, F2].
-- Highest yields on light sandy loam used seed 3 inches apart in rows 30 inches apart [F76].
+- At the Pee Dee Experiment Station, on light sandy loam soils of that region, the highest yields came from seed dropped 3 inches apart in rows 30 inches apart [F76]. The page questions whether this holds on rich river-bottom lands [F76].
 - Fill gaps 10 days after sowing [F27].
 - Make narrow ridges of 30 cm by hand [F28].
 
 ## Feeding the soil with manure, compost, ash and legumes
-- Vermicompost: mix cattle manure with peanut and maize residue 1:1, and add California red worms (Eisenia foetida) [F16]. Make it February to June, in the dry season [F15]. Apply 150 g at each planting point [F17].
+- Vermicompost: mix cattle manure with peanut and maize residue 1:1, and add California red worms (Eisenia foetida) [F16]. Make it February to June, in the dry season [F15]. In the agroecological Jiquipilas treatments, 150 g was one of four rates (75–300 g) applied at each planting point [F17].
 - In one season, vermicompost showed a trend toward higher yield, but not a significant one [F24].
-- Where row crops are grown continuously, add about 30 metric tons of manure per ha per year, and return all crop residues [F67].
+- Where row crops are grown continuously, return all crop residues and add around 30 metric tons of manure per ha per year or more, to avoid losing soil humus [F67].
 - Use cowpeas, clovers or vetches for organic matter, or well-rotted manure [F81]. Where manure is used, apply it with another rotation crop, or mix it thoroughly into the soil when preparing land for peanuts [F81].
 - Rotate with at least two soil-improvement crops. Do not plant peanuts on the same land more than once in three or four years [F82].
 - In one 2023 simulated Ganges floodplain trial in Jammu, India, rice straw mulch raised pod yield by 14% across five cultivars [F9].
@@ -72,10 +72,10 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Weeds, pests and disease: signs, losses, and control by hand
 - Weeds: pull by hand, leave them between rows as dead mulch, and hill soil around the plants [F18]. Hand-weed twice after sowing [F33]. Cultivate shallowly and often until the vines cover most of the ground; the number depends on weather [F83].
 - Trial fields averaged 1.6 hand hoeings between plants in the row, and 3.7 animal-drawn hoeings between rows [F54].
-- White grubs: dig the root zone to find them, as above [F45]. Pre-sowing soil alternative: phorate 10 G at 25 kg/ha [F42]; seed or soil treatment is ineffective for advance-sown crops [F42].
+- White grubs: where plants in a row are wilting or dried prematurely, uproot them and dig the soil at the root zone to 20 cm with a scoop to collect grubs, in September–October [F45]. Pre-sowing soil alternative: phorate 10 G at 25 kg/ha [F42]; seed or soil treatment is ineffective for advance-sown crops [F42].
 - Seed treatment for kharif groundnut in northern Gujarat: quinalphos 25% EC or chlorpyriphos 20% EC at 20 ml per kg of seed [F40, F41].
 - Termites: check for pierced and scarified pods [F55].
-- Ringspot: in the severe 2021/22 Parapuã epidemic, lines 2055 OL, BRS 425 OL, BRS 423 OL, 2173 OL and 2010 OL had the lowest scores; other seasons may differ [F7].
+- Ringspot: in the severe 2021/22 Parapuã epidemic, genotypes 2055 OL, BRS 425 OL, BRS 423 OL, 2173 OL and 2010 OL had the lowest severity scores; other seasons may differ [F7].
 
 ## Yields to expect with poor and good care, and which varieties did best
 - Stressed season (drought, high temperatures, severe ringspot), Parapuã: average 4,889.8 kg/ha across eleven genotypes [F5].
@@ -84,26 +84,26 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Senegal varieties (Paoskoto 2004): 55-33, grown at only two sites (Ndémène and Dagga), averaged 1,410 kg/ha. Fleur 11 was lowest at 942 kg/ha [F61].
 - Jiquipilas municipality, Chiapas, under intensive management with chemical inputs: yield fell from 2.4 to 1.45 Mg/ha over four years [F22]. The Chiapas state average for 2015 was 1.85 Mg/ha, not a trial result [F23].
 - Jammu, India, 2023, one simulated Ganges floodplain trial with four replications, not tested in a tropical dry-season setting: GN-207 (Spanish bunch) gave 2.81 t/ha, the highest [F11].
-- Beds and ridges, from a different study: flat 2,531 kg/ha, four-row 2,708 kg/ha, narrow ridges 1,689 kg/ha [F35]. Broad beds and furrows gave a yield advantage of about 20 + 5% (printed as '+') over flat planting, but this is site specific [F36].
+- Beds and ridges, from Ali and Wallis (1986) as reported in a thesis: flat 2,531 kg/ha, four-row 2,708 kg/ha, narrow ridges 1,689 kg/ha [F35]. Venkateshwarlu (1986) reported broad beds and furrows gave about a 20 + 5% (printed as '+') yield advantage over flat on grade, but this is site specific [F36].
 
 ## Harvesting, drying and storing
 1. Harvest timing differs by trial: about 90 days after sowing in the 2004 Paoskoto trial, Senegal (all varieties except Fleur 11, at 95 days) [F56]; ICGS-11's stated growth duration is 130–135 days in the Patancheru trial [F34]; 141 days at Parapuã, SP, in one 2021–22 trial [F8].
 2. In the Paoskoto 2004 trial, maturity tests started 80 days after sowing and were repeated every 5 days, on a few randomly chosen plants [F57].
 3. Pull plants without wetting the soil, then hand-pick any pods left in the soil [F38].
-4. Sun-dry pods until they reach constant weight [F39]. In the Paoskoto 2004 trial, natural drying after green shelling was considered complete below 8% pod moisture [F59].
+- In the Patancheru trial, pods were sun-dried until they reached constant weight [F39]. In the Paoskoto 2004 trial, natural drying after green shelling was considered complete below 8% pod moisture [F59].
 5. Store so air circulates. Raise bags on poles or 2-by-4s, and line storage with wire mesh under ½ inch [F87].
-6. Keep seed unshelled, in a cool, moderately dry, well-ventilated place [F86]. The source also says the seed was fumigated twice each season with carbon disulphide to destroy insects; the page gives no handling precautions for it.
+6. Keep seed unshelled if it is carried over from season to season, in a cool, moderately dry, well-ventilated place [F86]. The source also says the seed was fumigated twice each season with carbon disulphide to destroy insects; the page gives no handling precautions for it.
 
 ## Test it yourself
 **Test 1: Harvest timing (settles when to harvest).** Tools: notebook, calendar, a bag.
 1. Write down the sowing date [F8].
-2. From day 80 after sowing, examine all pods on a few randomly chosen plants per plot [F57]. The source gives no plant count.
+2. In the 2004 Paoskoto trial, maturity tests began 80 days after sowing and examined all pods on a few randomly chosen plants per plot [F57]. The source gives no plant count.
 3. Repeat every 5 days [F57].
 4. Compare the days since sowing with reference figures from different trials: 130–135 days growth duration for ICGS-11 at Patancheru [F34], about 90 days harvest in the 2004 Paoskoto trial, Senegal [F56], or 141 days at Parapuã, SP [F8]. The figures disagree, so record which one you use. The facts give no error rate for this test.
 
 **Test 2: Drying to constant weight.** Tools: scale, flat tray, sun.
-1. Weigh a sample of freshly pulled pods [F38, F58].
-2. Spread the pods in the sun [F39].
+1. Pull plants without wetting the soil and hand-pick the pods left in the soil [F38]. Pod moisture at harvest was about 40% in the 2004 Paoskoto trial [F58]; the source gives no weighing method for fresh pods.
+2. Sun-dry the pods [F39].
 3. Weigh the sun-dried pods repeatedly until the weight no longer changes; the source gives no weighing interval [F39].
 
 ## Write down

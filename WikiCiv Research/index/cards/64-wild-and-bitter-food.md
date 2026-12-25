@@ -22,12 +22,12 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Dangers
 - Eating even a small amount of an Amanita mushroom is dangerous. [F8]
 - Amanita symptoms develop slowly, so the physician is often called too late. [F14]
-- Death Cup effects usually do not appear until 9 to 12 hours after eating. [F21]
+- Death Cup effects do not appear until 9 to 12 hours after eating. [F21]
 - Death Cup may not cause death for 2 to 4 days, and vomiting and diarrhoea continue until death. [F22]
 - Fly Agaric symptoms usually, though not always, begin within 2 hours. [F20]
 - About 0.003 to 0.005 gram of muscarin (Fly Agaric) is very dangerous for a man. [F19]
 - One seed of rosary pea may contain enough poison to kill an adult. [F33]
-- Poison hemlock resembles wild carrot and Queen Anne's lace. [F34]
+- Poison hemlock is easy to confuse with wild carrot and Queen Anne's lace, especially in its first stage of growth, and even a very small amount may cause death. Wild carrot has hairy leaves and stems and smells like carrot; poison hemlock does not. [F34]
 - Some plants are so toxic that a taste alone could harm you. [F41]
 - Species with extremely potent toxins should never be eaten in any amount. [F46]
 
@@ -41,7 +41,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Giant Puff-Ball with white interior | Edible while interior is white. If interior is yellow and watery, it is unfit. | F7 |
 | Shoot mistaken for milkweed that tastes incredibly bitter (dogbane) | Incredible bitterness can signal that you mistook dogbane for milkweed. | F47 |
 | Confirmed allergic or intolerant reaction to a plant you knew was edible | Treat the plant as toxic. Do not eat it again. | F45 |
-| Nettle shoots and leaves | Boil 10 to 15 minutes to destroy the stinging element before eating. | F37 |
+| Young nettle shoots and leaves | Boil 10 to 15 minutes to destroy the stinging element before eating. | F37 |
 
 ## Rules before eating an unknown plant, and their limits
 - Never eat a wild mushroom until you are sure of its identity. [F1]
@@ -90,11 +90,11 @@ From a larger AI model's general knowledge, not from a quoted source.
 Tools: the plant part prepared as you will eat it, a timer, clean water.
 
 1. Eat nothing for 8 hours before starting. [F26]
-2. Place a piece on the inside of your elbow or wrist. About 15 minutes is usually enough to show a reaction. [F27]
+2. During the 8 hours you abstain from eating, place a piece on the inside of your elbow or wrist. Usually 15 minutes is enough time to allow for a reaction. [F27]
 3. If there is no reaction, put a pinch on your lip. If there is no reaction after 3 minutes, hold it on your tongue for 15 minutes. [F28]
-4. If there is no tongue reaction, thoroughly chew a pinch, hold it in your mouth for 15 minutes, and do not swallow it. [F29]
-5. If there is still no reaction, swallow a test portion and wait 8 hours. If ill effects occur, stop and get help. [F30]
-6. If there are no ill effects, eat 0.25 cup of the same part prepared the same way, then wait another 8 hours. [F31]
+4. If there is no tongue reaction, thoroughly chew a pinch, hold it in your mouth for 15 minutes, and do not swallow it. Take nothing by mouth except purified water and the plant part being tested. [F29]
+5. If there is still no reaction, swallow a test portion and wait 8 hours. If any ill effects occur, induce vomiting and drink a lot of water. If none occur, eat 0.25 cup of the same plant part prepared the same way and wait another 8 hours; only if no ill effects occur is the plant part as prepared safe for eating. [F30]
+6. If no ill effects occur during the 8-hour wait, eat 0.25 cup of the same plant part prepared the same way, then wait another 8 hours. If any ill effects occur during this period, induce vomiting and drink a lot of water. Test all parts of the plant separately, since some plants have both edible and inedible parts. [F31]
 
 **Reading the result:** any reaction at any step means stop the test and do not swallow the part. If you confirm an allergy or intolerance to a plant you know to be edible, treat it as toxic. [F28, F29, F45]
 

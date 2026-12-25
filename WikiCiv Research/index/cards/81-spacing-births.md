@@ -32,11 +32,11 @@ From a larger AI model's general knowledge, not from a quoted source.
 | If you see or measure this | Do this | Facts |
 |---|---|---|
 | Cycles are irregular or outside 26 to 32 days | Do not use counting days. Use condoms when unsure whether you are fertile. | F9, F6, F16 |
-| Cycles are 26 to 32 days and regular | Counting days: avoid sex for 11 fertile days starting 8 days after the first day of bleeding. | F9, F23, F24 |
+| Cycles are 26 to 32 days and regular | Counting days: avoid sex for 11 fertile days starting 8 days after the first day of bleeding. This method is not very sure to prevent pregnancy. | F9, F23, F24 |
 | Mucus is wet or slippery and you want sex | Option A: do not have sex while mucus is slippery or stretchy [F25]. Option B: use a condom or a diaphragm without spermicide [F13]. | F25, F13 |
 | Clear, slippery mucus has just ended | Wait 2 days after the last clear, slippery day [F12]. Also, do not have sex until 2 days after mucus has become sticky again [F25]. | F12, F25 |
 | You have a vaginal infection, or you cannot read mucus reliably | Mucus readings may be wrong. Use condoms when unsure whether you are fertile. | F5, F16 |
-| Baby is away more than 6 hours and milk cannot be removed from your breasts | Switch to another family planning method, such as condoms covered below. | F8, F2 |
+| Baby is away more than 6 hours and milk cannot be removed from your breasts | Switch to another family planning method that is safe with breastfeeding. | F8, F2 |
 | You plan to rely on pulling out | Do not count on it. Fluid that leaks before ejaculation can cause pregnancy. | F26 |
 
 ## Why spacing matters
@@ -49,7 +49,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Breastfeeding as protection: the exact conditions
 
 - Switch methods if you are away from your baby for more than 6 hours and cannot remove milk from your breasts. Other switch conditions are also listed, such as the baby being over 6 months old [F8].
-- Other conditions are listed here, including the baby being more than 6 months old and feeding whenever hungry with no more than 6 hours between feedings [F8].
+- Other switch conditions are listed here, including the baby being more than 6 months old, monthly bleeding starting again, starting other milk or foods, or sleeping more than 6 hours at night [F8]. Feeding only breast milk whenever hungry, with no more than 6 hours between feedings, is a condition for using this method [F8].
 - Breastfeeding does not protect against STIs [F19].
 
 ## Fertile days: counting and mucus
@@ -75,23 +75,22 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 - Washing out the vagina or urinating after sex does not prevent pregnancy [F32].
 - Douching washes mucus away, so it interferes with the mucus method [F15].
-- Home methods to end a pregnancy can cause severe bleeding, infection, and death [F33].
+- Home abortions by untrained persons or in unclean conditions can be extremely dangerous. Methods such as inserting sticks or hard objects into the vagina, squeezing the womb, or using modern drugs or plant medicines can cause severe bleeding, infection, and death [F33].
 
 ## Test it yourself
 
 **Test 1: Is your cycle regular enough for counting days?**
 
 1. Each month, record the first day of bleeding. Count the days until the next period starts [F9].
-2. If cycles stay between 26 and 32 days, counting days can be used. If they fall outside that range, do not use it [F9, F6].
+2. If cycles stay between 26 and 32 days, counting days can be used. If they fall outside that range, do not use it. Women with irregular periods may be referred to a certified natural family planning teacher for specific instructions [F9, F6].
 3. Count 8 days from the first day of bleeding. The 11 days that follow are the days to avoid sex [F23].
 
-How to read it: counting days is more likely to work with very regular cycles, about every 28 days [F24]. The facts give no error rate for this method.
 
 **Test 2: Mucus check**
 
 1. Check your mucus every day, except during your period [F25].
 2. Each day, note whether it is dry, sticky, wet, slippery, or stretchy. Expect this to take 3 to 6 months to learn [F14, F13].
-3. Mark the last clear, slippery day [F12].
+3. Mark the last clear, slippery day, and do not have sex until 2 days after it [F12].
 
 
 ## Write down

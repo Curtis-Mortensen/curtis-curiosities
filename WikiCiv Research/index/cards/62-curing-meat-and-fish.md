@@ -42,7 +42,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Salt: how much per weight, and how many days
 - Sugar-cure (Method I) hams, bacon and tongues: 10 lb salt per 100 lb meat. Brine: 2 1/2 lb brown sugar (figure garbled in source, verify), 2 oz saltpetre, 4 gal boiling water per 100 lb [F1].
 - Method I time: bacon and tongues 4 to 6 weeks; light hams and shoulders 6 to 8 weeks; heavy ones to the end of week 8 [F2, F3].
-- Dry layering (Method II): pack meat in alternate salt layers in a cool, dry place for 8 to 10 days, then wash off the salt. About one-fourth of the pickle mixture is enough for 100 lb pork [F4, F5].
+- Dry layering (Method II): pack meat in alternate salt layers in a cool, dry place for 8 to 10 days, then wash off the salt. About one-fourth of the pickle mixture is enough for 100 lb pork [F4, F5]. Cure longer in very cold weather.
 - Dry-cured pork: 6 lb salt per 100 lb pork, mixed with sugar and saltpetre, rubbed in three portions three days apart. Keep 10 to 14 days in the barrel [F8, F9].
 - Brine salt pork: 10 lb salt and 2 oz saltpetre per 100 lb, in 4 gal boiling water. Cool fully before pouring over the meat, and keep it submerged [F10].
 - Corned beef: 7 to 9 lb per 100 lb. Pieces about 6 inches square take 30 days; larger pieces take longer [F11, F12].
@@ -54,18 +54,18 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Re-pickling brine: at least 360 g salt per litre of water, boiled several minutes, cooled until warm to the touch [F20].
 - Brine before drying or smoking (long strips about 1 cm thick): 150 g salt per litre (15%) [F21].
 - Turkey: inject brine equal to 10% of the bird's weight into a dressed, chilled bird [F48].
-- Fish: hot-smoke brine 2 to 4 hours, depending on size, thickness, fat and desired cure; weather changes the time, so determine it by experiment [F51]. Cold-smoked fish: 30-minute brine soak, then dry salt 1 to 12 hours, depending on weather, size, fatness, storage time and whether round or split [F54].
+- Fish: hot-smoke brine 2 to 4 hours, depending on size, thickness, fat and desired cure; weather changes the time, so determine it by experiment [F51]. Cold-smoked fish: brine at least 30 minutes, then dry salt 1 to 12 hours, depending on weather, size, fatness, storage time and whether round or split [F54].
 
 ## Keeping it cold and clean while the salt works
 - Check the chill with a meat curing thermometer in the centre of one ham [F31].
-- Carcass chilling takes about 24 hours. In warmer sections, kill in the afternoon so the cool night starts the chill [F32].
-- For an iced brine chill, cut the carcass into major pieces, fill a clean barrel about one-third with water, and stir in about 3 lb common salt [F33].
+- Hog carcass chilling takes about 24 hours; the centre of the hams should reach about 33 to 35°. In warmer sections, kill in the afternoon so the cool night starts the chill [F32].
+- When weather is not cool enough for a satisfactory chill, use an iced brine chill: cut the carcass into major pieces, fill a clean barrel about one-third full of water, and stir in about 3 lb common salt [F33].
 - Brine must cool fully before use, and a block must keep meat submerged [F10].
 
 ## Drying: thickness, weather and when it is done
 - Example flat strips: 0.5 cm thick by 3, 4 or 5 cm wide; the exact shape depends on the preservation method. Keep every strip in a batch equally thick so they dry evenly [F23].
 - Dry salting comes first: keep adding salt until no more moisture comes out, and only then start drying [F18].
-- Dry-salt hams and shoulders: about 2 days per pound; smaller pieces about 1½ days per pound [F44].
+- Dry-salt hams and shoulders: about 2 days per pound; smaller pieces about 1½ days per pound. Cure longer in very cold weather and shorter in milder weather; avoid holding the carcass and meat at high temperatures [F44].
 - Smoke drying takes about 12 to 18 hours, or even days [F25].
 - Cold-smoked fish: dry in shade until a pellicle forms, about 3 hours on average [F56].
 - Summer sausage: spread seasoned meat on wax paper in a cool, dry place for 3 or 4 days before stuffing [F37].
@@ -75,11 +75,11 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Pickled meat: take it out of brine at least a day before smoking, wash in warm water, and hang to dry until smoked [F14]. Method II pickle: wash in warm water and dry an hour or more [F7].
 - Cut meat into strips 5 cm wide and 1 cm thick. Fish can be smoked whole, split or filleted [F24].
 - Cured turkey: hardwood fire at 135 to 140°F for about 16 hours [F47]. Use applewood, hickory or maple, with a small fire smothered for maximum smoke [F40].
-- Smoke-cooked turkey: smoke at 170°F until completely dry and light pecan-brown (8 to 10 hours), then raise smokehouse to 185°F. Cook until thickest breast muscle reaches 160°F, checked with an inside thermometer [F50].
-- Bologna: hang in a smokehouse at 110 to 120° for 2 to 3 hours, until a rich brown colour [F35]. Cook in water at 160 to 175°F until it floats or squeaks when pressed [F36].
+- Smoke-cooked turkey (after pumping and keeping it in brine for 3 days, then rinsing, draining and hanging to dry): hold the smokehouse at 170°F until completely dry, then smoke to a light pecan-nut brown, usually 8 to 10 hours; raise to 185°F and cook until the thickest breast muscle reaches 160°F, checked with an inside meat thermometer [F50].
+- Bologna: after curing 48 hours and hanging overnight in a cool place, hang in a smokehouse at 110 to 120° for 2 to 3 hours, until a rich brown colour [F35]. Cook in water at 160 to 175°F until it floats or squeaks when pressed [F36].
 - Summer sausage (cervelat) in 24-inch lengths: smoke 5 to 7 days in a cool smokehouse [F13].
 - Smoke drying: start with a smouldering fire of damp wood at about 45 °C, raise slowly to about 85 °C, then cook 2 to 4 hours at about 85 °C; fat leaks out, so the product ends lower in fat [F26].
-- Hot-smoked fish: keep the fire low and smouldering, at no more than 90°F, for the first 8 hours [F52]. After 4 hours of heavy smoking, raise to 130 to 150°F and hold for 2 to 3 hours, or until the surface is glossy brown [F53].
+- Hot-smoked fish: keep the fire low and smouldering, at no more than 90°F, for the first 8 hours [F52]. After 4 hours of heavy smoking, raise to 130 to 150°F and hold for 2 to 3 hours, or until the surface is glossy brown [F53]. Hot smoking adds two days at most to how long fish keeps.
 
 ## Botulism, worms, saltpetre and storing
 Botulism and worms: no facts supplied; see Still unknown.

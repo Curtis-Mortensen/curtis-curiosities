@@ -17,9 +17,9 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Short answer
 
 - Plant seed tubers in the first ten days of May in Minsk region trials on sandy loam and loamy soils, with a СН-4К clonal planter into pre-cut ridges; the page gives no hand-planting equivalent [F1, F13]. A Polish trial planted in the third ten-day period of April and harvested in the second ten-day period of September [F31].
-- In the seed-plot technique example, the assumption is 2000 kg/ha of seed with 50 g average tubers, about 2 kg per 10 m² [F57].
+- In the seed-plot technique example, the assumption is 2000 kg/ha of seed with 50 g average tubers, about 0.2 kg of seed per 10 m² (2 kg per 100 m²) [F57].
 - In the Bezek trial (Poland, two-row planter), rows were 62.5 cm apart with 35 cm between plants [F42]. Minsk trials used 25–30 cm between tubers in the row [F14, F59]; F59 says spacing depends on tuber size.
-- Yearly averages in 2011–2014 were 23.3–43.1 t/ha ecologically and 35.0–56.6 t/ha traditionally on sandy loam, under favourable weather and proper agrotechnics [F7]. Since 1 t/ha equals 0.1 kg/m², a yield of 25 t/ha (within that range) is about 2.5 kg per m².
+- Yearly averages in 2011–2014 were 23.3–43.1 t/ha ecologically and 35.0–56.6 t/ha traditionally on sandy loam, under favourable weather and proper agrotechnics [F7]. Since 1 t/ha equals 0.1 kg/m², a yield of 25 t/ha (inside the ecological range only) is about 2.5 kg per m².
 
 ## Dangers
 
@@ -38,7 +38,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Vines are 6–8 inches tall | Make the first spray or dust; make the second 7–10 days later | F72, F73 |
 | Light or sandy soil | Make ridges 14–16 cm high before planting. On sandy loam in the Minsk trials, ecological yields were 23.3–43.1 t/ha in favourable weather with proper agrotechnics | F7, F15 |
 | Before rows close (from planting) | In the organic transition-period system (no herbicides), use a hiller-harrow every 7 days from planting until rows close | F38 |
-| Dry, hot weather at tuber formation | Give abundant moisture then. The driest, hottest year in the trial gave the smallest yield | F39, F82 |
+| Dry, hot weather at tuber formation | Give abundant moisture then. Separately, in the Zawady trial, 2007 had the lowest rainfall with the highest temperature and the lowest tuber yield (whole-season comparison; not tied to tuber-formation timing) | F39, F82 |
 | Crop is mature and harvest is near | Cut foliage at the stem base 10–14 days before harvest, so the skin sets | F69 |
 
 ## When to sow or plant, and how much seed
@@ -78,17 +78,17 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Before the rows closed (2000–2003 mean, Bezek trial), total weeds were 16.5 in the control, 18.5 with manure and 18.6 with mineral plus manure; the page gives no per-m² unit [F49].
 - Hill and harrow every 7 days until the potatoes emerge [F28].
 - Hill twice: about 4 weeks after emergence, then 6–8 weeks after. Avoid hilling when the canopy is closed [F61].
-- Raise ridges to about 30 cm at the first hilling and about 60 cm at the second [F62].
+- Raise ridges to about 30 cm at the first hilling and about 60 cm at the second, moving soil carefully to avoid damaging plant roots [F62].
 - Spray Bordeaux: first when vines are 6–8 inches tall [F72]. Second 7–10 days later [F73]. Fourth, Bordeaux alone, 7–10 days after the third [F74].
 - In the final mixing step, after the lime is added to a partly filled sprayer, add 4 gallons of copper sulfate stock solution per 50 gallons of spray with the agitator running [F77].
-- Colorado potato beetle control: bitoxibacillin at 3 kg/ha [F5].
+- Colorado potato beetle control in the ecologically based variant (Minsk region trials): bitoxibacillin at 3 kg/ha [F5].
 
 ## Yields to expect with poor and good care, and which varieties did best
 
 - Ecological sandy loam averaged 30.0–33.8 t/ha across three varieties, and loamy soil 25.3–32.7 t/ha [F10].
 - Ecological yields were 9.6 t/ha (24.6%) less on loamy soil and 13.4 t/ha (29.3%) less on sandy loam than traditional [F11].
 - Control plots with no undersown crop were lowest, at 24.8 t/ha organic and 30.2 t/ha integrated (Zawady, 2006–2008 means, cultivar Zeus) [F35].
-- White sweet clover left as mulch until spring gave the highest yields in the Zawady trial: 47.3 t/ha integrated and 35.4 t/ha organic (2006–2008 means, cultivar Zeus) [F36].
+- White sweet clover as mulch gave the highest yields in the Zawady trial: 47.3 t/ha integrated and 35.4 t/ha organic (2006–2008 means, cultivar Zeus) [F36].
 - Spraying on schedule averaged over 40 bushels per acre more in experimental work [F78].
 - Lilea (early) gave 33.1 t/ha total and 30.9 t/ha marketable, 93.2% marketable, ecologically [F8].
 - Lilea gave the highest ecological yield, 36.8 t/ha with 93.8% marketable, and 52.5 t/ha conventionally [F21, F24].
@@ -100,7 +100,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 1. Cut the foliage 10–14 days before harvest so the skin sets [F69].
 2. In the Zawady trial, count only healthy tubers over 40 mm as marketable [F37].
-3. In a Minsk region sandy loam trial (2011-2012), non-standard tubers under 40 mm made up 6.2-10.9% of ecological harvests, depending on variety [F26].
+3. In a Minsk region sandy loam trial (2011-2012), non-standard tubers made up 6.2-10.9% of ecological harvests, depending on variety [F26].
 4. For longer storage, keep harvested tubers at 2-5°C so they do not sprout too quickly; keep humidity moderate, as too dry causes shrinkage and too humid causes rot [F70].
 
 ## Test it yourself
@@ -109,8 +109,8 @@ Tools: a bucket or tray, a gap or ring of 40 mm, a scale, a notebook.
 
 1. Record total and marketable yield for each plot [F37].
 2. Pull up, collect and destroy plants showing viral disease symptoms [F68].
-3. Sort each remaining healthy tuber by diameter; tubers over 40 mm are marketable [F37].
-5. Compare the share of marketable tubers with 89.1-93.8% from the ecological method in Minsk region sandy loam trials (2011-2012), where only Ragneda differed from traditional [F25]. Those trials' non-standard share was 6.2-10.9%, varying by variety [F26].
+3. In the Zawady trial, healthy tubers over 40 mm in diameter were counted as marketable yield at harvest; this was that trial's criterion, not a general standard [F37].
+5. Compare the share of marketable tubers with 89.1-93.8% from the ecological method in Minsk region sandy loam trials (2011-2012), where marketability practically did not differ from traditional except for Ragneda [F25]. Under the ecological method, the non-standard share was 6.2-10.9%, varying by variety [F26].
 
 These figures come from specific trials and may not match your plot [F21, F25].
 

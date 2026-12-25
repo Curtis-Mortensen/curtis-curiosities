@@ -36,14 +36,14 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Homemade caster fork | Mount the caster axle at least 7 cm behind the bolt | [F7] |
 | Active child with pressure sores | Use a wheelchair with a lying board so the child can lie face down | [F12] |
 | Folding wheelchair with canvas seat and back | Measure seat and back carefully; their width sets the chair width | [F10] |
-| Drawings made for one specific child | Adjust the measurements to fit the child | [F5] |
+| Wheelchair drawings in this book | Review drawings; adjust measurements to fit the child | [F5] |
 
 ## Crutches and canes: length and fit
 
 1. Have the child stand on the crutches. Crutch top should sit 2 or 3 fingers' width below the armpit [F1].
-2. Keep the elbow bent a little so the child can lift herself up to swing her feet [F2].
+2. Keep the elbow bent a little so the child can lift herself up to swing her feet, and do not let her hang her weight on her armpits (pressure there can damage nerves and paralyze the hands) [F2].
 3. Walk in this order: right crutch forward with left leg, then left crutch forward with right leg [F3].
-4. If the shoulder pushes down strongly but the elbow-straightening muscles are weak, a crutch with an elbow support may be used [F4].
+4. If the child's legs are severely paralyzed but she has at least FAIR trunk strength, and the shoulder pushes down strongly while the elbow-straightening muscles are weak, she may be able to use a crutch with an elbow support [F4].
 
 ## Walkers and parallel bars
 

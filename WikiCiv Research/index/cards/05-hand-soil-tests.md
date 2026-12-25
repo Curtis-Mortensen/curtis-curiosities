@@ -8,7 +8,7 @@
 
 - **Soil pH, quick strip method:** Use 2–3 teaspoons of soil in about 500 mL of water. Shake for 3–5 minutes, let it settle, dip indicator paper into the liquid, and compare its colour with the chart. The result is approximate [F31, F7]. **Kit-stick alternative:** Mix 1 part soil with 2 parts water, stir for 30 minutes, settle for 2 hours, dip a stick for a few seconds, and read the pH scale [F23, F24, F25].
 - **Reading pH:** Below 7 is acidic and above 7 is alkaline [F1]. Most crops grow well at pH 5.5–6.5 [F18].
-- **Salt, with an EC meter:** Mix soil and water at a 1:1 mass-to-volume ratio, for example 50 g soil with 50 mL water. Let it settle for about 20 minutes, then read the EC of the clear liquid above the sediment [F52, F53, F54]. This needs an EC meter calibrated with a standard salt solution, and it cannot be carried out in the field [F60]. **Without a meter:** patchy crop growth, bare soil, salt crystals, or light grey or white soil surface may suggest salinity, but this is not very accurate and may be too late when visible [F37].
+- **Salt, with an EC meter:** In the laboratory, air-dry the soil and sieve it through 2 mm. Mix soil and water at a 1:1 mass-to-volume ratio, for example 50 g soil with 50 mL water. Let it settle for about 20 minutes, then read the EC of the clear liquid above the sediment [F52, F53, F54]. This reading is EC1:1 and must be converted to ECe using a texture factor (sandy 2.42, loamy 2.06, clay 1.96, unknown 2.11) before judging salinity [F53]. This needs an EC meter calibrated with a standard salt solution, and it cannot be carried out in the field [F60]. **Without a meter:** patchy crop growth, bare soil, salt crystals, or light grey or white soil surface may suggest salinity, but this is not very accurate and may be too late when visible [F37].
 - **Potassium:** No hand test was found in these sources. The laboratory way extracts it with neutral 1 M ammonium acetate and reads it on a flame photometer [F38, F97]. In cereals, brown dead edges on older leaves and a wilted plant point to a shortage [F116].
 - **Lime:** On acidic soils, about ten bags of lime per acre are needed to increase pH by one unit [F26]. Lime requirement varies with soil type and CEC [F99]. A buffer at pH 6.0 needs 11.42 t/ha of CaCO3 to reach pH 6.4 [F99].
 
@@ -24,7 +24,7 @@ No hand kit for potassium is described. Use this lab route:
 
 1. Mix 20–40 soil cores from one parcel into one sample [F152].
 2. Air-dry the sample at 25–35 degrees [F151].
-3. Crush aggregates in a mortar and pass the soil through a 2 mm sieve [F150].
+3. Crush aggregates in a mortar and pass the soil through a 2 mm sieve [F150]. For clay soils, crush before they reach complete air-dryness, otherwise crushing is difficult [F150].
 4. Extract with neutral 1 molar ammonium acetate, then read on a flame photometer at 768 nm. The range is 0–25 ppm in solution, which equals 0–500 ppm in soil [F97, F149].
 
 When comparing potassium with magnesium, convert both to milli-equivalents first. On an equivalent basis, 12 mg Mg is equivalent to 39 mg K [F153].
@@ -39,7 +39,7 @@ When comparing potassium with magnesium, convert both to milli-equivalents first
 
 - Dark brown necrosis means tissue is dead. A light green-yellow tinge means tissue is still alive [F128].
 - Compare symptoms with good colour photos of the same crop [F129]. Photos alone are not enough, so seek professional help and plant analysis before corrective action [F119].
-- For plant analysis, collect a composite of 200–500 g fresh weight from representative plant parts [F130]. The general rule is to sample upper recently mature leaves just before the reproductive stage; when a nutrient disorder is suspected, sampling may be done when symptoms are observed [F154].
+- For plant analysis, collect a composite of 200–500 g fresh weight from representative plant parts [F130]. The general rule is to sample upper recently mature leaves; for many plants, the recommended time is just before the reproductive stage. When a nutrient disorder is suspected, sampling may be done when symptoms are observed [F154]. The source does not give full sampling instructions; the laboratory should provide them [F154].
 
 ## How much lime to add for a given pH and soil type
 
@@ -61,7 +61,7 @@ Buffer-test results (rates are not converted between units):
 
 - Lime requirement also depends on soil type and CEC [F99].
 - Soils at pH 6.6–7.5 do not need lime or gypsum [F102].
-- For the top 20 cm, each 1 meq H/100 g of acidity needs 0.84 t/ha of CaO [F120].
+- For the top 20 cm of soil weighing about 3,000 t/ha, each 1 meq H/100 g of acidity needs 0.84 t/ha of CaO [F120].
 - For onions, apply lime one month before planting if pH is below the minimum [F138].
 
 ## Telling soil type and drainage by hand
@@ -97,7 +97,7 @@ Texture depends on the proportions of sand, silt and clay [F121]. Particle size 
 
 - The size of a "bag" in the ten-bags-per-acre lime rate [F26].
 - A hand method for potassium.
-- Lime rates for acid sandy loam, loam and clay loam soils at pH 5.0–6.2, for the top 15 cm [F134]; for soils below pH 5.0, lime rates after Woodruff's buffer test in tonnes/ha [F98].
+- Example lime amounts (kg/ha, top 15 cm; scale proportionally with treatment depth) for acid sandy loam, loam and clay loam soils at pH 5.0–6.2 [F134]; for soils below pH 5.0, add Woodruff's buffer, then read the lime rate in tonnes/ha at the post-buffer pH, which differs by liming material [F98].
 - The salinity threshold for your crop. The only threshold given is for root-zone ECe [F61].
 
 ## Sources

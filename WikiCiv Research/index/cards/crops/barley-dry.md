@@ -15,7 +15,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Sow barley in spring, as early as the ground can be worked well, but do not work it wet to get an early date. [F20]
 - On dry ground, do not broadcast. Place seed with a drill at some depth for even germination. [F24, F25]
 - Sow about 1 1/2 in deep in humid regions and about 2 in on the northern Plains. [F22, F23]
-- Water matters most from the end of stem elongation to the start of heading. Rainfed winter barley in Ukraine used 2668 and 2843 m3/ha in two seasons, and 4638 m3/ha in 2018–2019, which exceeded the earlier seasons. [F2, F4]
+- Water matters most from the end of stem elongation to the start of heading. In one rainfed Southern Steppe trial on southern chernozem (2016–2019), winter barley used 2668 and 2843 m3/ha in two seasons, and 4638 m3/ha in 2018–2019, which exceeded the earlier seasons. [F2, F4]
 - Winter barley can reach 7–8, and even 9–10, t/ha in general. In Ukraine the average is about half the EU average of 7.0 t/ha. This is not a measured figure from a local trial. [F5]
 
 ## Dangers
@@ -35,7 +35,6 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Heavy, cold soil | Sow a little later than on lighter soils | F21 |
 | Humid region, or northern Plains | Sow about 1 1/2 in deep (humid) or about 2 in deep (northern Plains) | F22, F23 |
 | Variety is a shattering type (hooded or awnless) | Harvest promptly, before grain is lost. Coast shatters much less. | F31 |
-| Kernel dents with thumbnail and the dent stays | Maturity point (for seed, brewing or feed grain; judge by latest spikes, not earliest). Harvest shattering types promptly. | F30 |
 | Shocks are wet inside after heavy rain | Open them and spread the bundles to dry | F33 |
 
 ## When to sow or plant, and how much seed
@@ -80,14 +79,14 @@ No facts cover pest or disease signs or their control.
 ## Yields to expect with poor and good care, and which varieties did best
 
 - Winter barley can reach 7–8, and even 9–10, t/ha in general. This is not a yield measured in the trial. [F5]
-- Barley produced more pounds per acre than oats or wheat, in a general comparison from 1925. [F35]
+- Barley produced more pounds per acre than oats or wheat, according to a general comparison in an archived USDA Farmers' Bulletin (No. 1464; the date is not shown in the excerpt). [F35]
 - Best-yielding varieties in the semiarid region: Coast, Hannehen, Club Mariout, White Smyrna, Clicvalier, and Trebi. [F34]
 
 No yield figures are given for poor care or good care.
 
 ## Harvesting, drying and storing
 
-1. For seed, brewing, or feed, harvest when the crop is mature, meaning material has stopped filling the kernel; one popular test is a thumbnail dent that stays for some time, judged on the latest spikes, not the earliest. [F30]
+1. For seed, brewing, or feed, harvest when the crop is mature, meaning material has stopped filling the kernel; one popular test is a thumbnail dent that stays for some time. If possible, judge maturity on the latest spikes, not the earliest; thin or uneven stands may make this impossible. [F30]
 2. Harvest shattering types promptly, before they lose grain. The Coast type shatters much less. [F31]
 3. After heavy rain, if shocks are wet inside, open them and spread the bundles out to dry. [F33]
 4. If straw is too green when cut in a humid climate, it will not dry properly and there may be mold damage. [F32]
@@ -98,8 +97,8 @@ No yield figures are given for poor care or good care.
 Tools: not listed on the page; the thermostatic-weight method for soil moisture in the 0–100 cm layer involves drying and weighing. [F3]
 
 1. Before sowing, take soil samples from the 0–100 cm layer. [F3]
-2. Weigh each sample, dry it by the thermostatic-weight method, and weigh it again. [F3]
-3. If the ground is dry at sowing, do not broadcast. Use a drill at some depth. [F24, F25]
+2. The trial measured 0–100 cm soil moisture by the thermostatic-weight method; the page does not give the procedure steps. [F3]
+3. If the ground is dry at sowing, avoid broadcasting where possible, since broadcasting on dry ground is particularly undesirable; use a drill at some depth. [F24, F25]
 
 How to read the result: the facts give no conversion from weight loss to a moisture value, and no moisture level that counts as dry.
 

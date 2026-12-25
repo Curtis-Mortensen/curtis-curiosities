@@ -29,10 +29,10 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Waste rock with high silica | Expect bad iron output, since silica binds FeO as fayalite in the slag | F31 |
 | Little waste rock in the ore | Charge sand and wood ash with the ore | F33, F34 |
 | Dense brown goethite, about 58% iron, from abandoned mines | Candidate from one trial only; 58% is above 55 but below 60% of the preferred range, so check slag and yield | F10, F45 |
-| Ore tests high in phosphorus | Expect the bloom to be brittle when cold | F32 |
+| Ore tests high in phosphorus | Bloom may be brittle when cold, as happened on some blooms | F32 |
 | Charcoal with many fines | Sift out the fines before charging | F15, F16 |
 | Slag level building up in the hearth | Tap no more than 4-5 kg at once, regularly | F20, F36 |
-| Scrap lying on the ground with steel parts | Pass a magnet over it to remove steel first | F69 |
+| Scrap lying on the ground with steel parts | Pass a magnet over it to remove some steel parts first; remove paints, coatings and plastic parts by hand | F69 |
 
 ## Finding and testing ore
 1. Roast the washed, broken bog ore in a pit 10-20 cm deep over a wood and charcoal fire. [F29]
@@ -57,8 +57,8 @@ Free-standing (Kolesovka type):
 ## Running it: charcoal, ore, air, hours
 1. Preheat for 1-1.5 hours with dry pine firewood. The throat should reach about 550-600 °C. [F61, F62]
 2. Break charcoal to 30-80 mm pieces and sift out most fines. [F15]
-5. Blow air with a single bellows at about 260 L/min, applied continuously. [F60]
-8. Tap no more than 4-5 kg of slag at a time. Cool it in water, break it up, and return it to the furnace with an equal amount of charcoal. [F20, F21]
+5. In the replica furnace experiments, blow air with a single bellows at about 260 L/min, applied continuously. [F60]
+8. Tap no more than 4-5 kg of slag at a time. Cool it in water, break it up, and return it to the furnace with an equal amount of charcoal, repeating only while the slag still shows enough iron content (stop when it shows lessening iron content, e.g. higher viscosity or slower freezing). [F20, F21]
 - A whole smelt lasted 5-7 hours in another furnace. [F35]
 - A very brilliant white glory hole view matched about 1450-1650 °C in instrumented trials. The glory hole is a sight glass through the tuyere. [F18]
 

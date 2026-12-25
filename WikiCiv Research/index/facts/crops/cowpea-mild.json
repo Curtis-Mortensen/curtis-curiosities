@@ -1,0 +1,616 @@
+{
+ "question": "How do we grow cowpea by hand in places with mild winters, and how much will we get?",
+ "parts": [
+  "When to sow or plant, and how much seed",
+  "Spacing and depth",
+  "Feeding the soil with manure, compost, ash and legumes",
+  "Water: when it matters most, and how much",
+  "Weeds, pests and disease: signs, losses, and control by hand",
+  "Yields to expect with poor and good care, and which varieties did best",
+  "Harvesting, drying and storing"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Cowpea sowing dates and plant density in autumn-winter, Botucatu (Brazil, 2014, in Portuguese)",
+   "link": "http://hdl.handle.net/11449/126314",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 0
+  },
+  {
+   "id": "S2",
+   "title": "Rhizobium inoculation on fresh cowpea yield and quality (Turkey, 2019, in Turkish)",
+   "link": "https://avesis.isparta.edu.tr/advisingTheses/details/1ae0b07d-6169-4eaa-91bc-c7fe69222ab2/oai",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "© 2019 [Ahmet Emre KANDİL]",
+   "facts_kept": 7
+  },
+  {
+   "id": "S3",
+   "title": "Nutritional value of three cowpea varieties, Tlemcen (Algeria, 2017, in French)",
+   "link": "https://dspace.univ-tlemcen.dz/handle/112/12224",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 14
+  },
+  {
+   "id": "S4",
+   "title": "Traditional Field Crops, Peace Corps manual for small farms in the tropics (1981)",
+   "link": "https://archive.org/details/ERIC_ED241773",
+   "found_through": "hand-picked",
+   "arm": "handbooks",
+   "licence": "not stated",
+   "facts_kept": 8
+  },
+  {
+   "id": "S5",
+   "title": "Guide to cowpea production in West Africa, IITA",
+   "link": "https://cgspace.cgiar.org/items/c21dd8c6-8753-47dc-9db8-f8aed64819b7",
+   "found_through": "hand-picked",
+   "arm": "handbooks",
+   "licence": "not stated",
+   "facts_kept": 14
+  }
+ ],
+ "facts": [
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Inoculate legume seed with effective Rhizobium before sowing so that nodules form early in root growth.",
+   "quote": "Baklagil tohumları etkili Rhizobium spp. ile aşılanarak ekildiği taktirde bitki köklerinde gelişmenin erken evrelerinde nodüller oluşur",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Legume seed in general, using effective Rhizobium spp.; general statement in the literature review, no dose given",
+   "part": 3,
+   "id": "F1",
+   "usefulness": 3
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "In Tokat-Kozova trials, fresh pod yield was highest when cowpea was sown on 20 May and 10 June, at 697.03 and 688.33 kg/da.",
+   "quote": "en yüksek taze bakla verimine 20 Mayıs ve 10 Haziran ekim zamanlarında 697.03 ve 688.33 kg/da olarak",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Tokat-Kozova conditions; 4 sowing dates and 8 cowpea cultivars, 3 replicates (study cited in the literature review, Akdağ et al., 1996)",
+   "part": 1,
+   "id": "F2",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Among eight cowpea cultivars in Tokat-Kozova trials, Akkız gave the highest fresh pod yield, 718.89 kg/da.",
+   "quote": "çeşitlerden ise Akkız çeşidinden 718.89 kg/da verim alındığı bildirilmiştir",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Tokat-Kozova conditions; cited study (Akdağ et al., 1996); the highest-yield sowing dates were 20 May and 10 June",
+   "part": 6,
+   "id": "F3",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "In Ordu trials, cowpea was planted with 50 cm between rows and 15 cm within rows.",
+   "quote": "12 börülce genotipi ile 50 cm sıra arası 15 cm sıra üzeri mesafede ekim yapılarak",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Ordu ecological conditions, summer crop, 12 cowpea genotypes (cited study, Öztürk, 2010)",
+   "part": 2,
+   "id": "F4",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "In Samsun trials, the highest dry grain yield, 273.1 kg/da, came from 25 cm row spacing.",
+   "quote": "en yüksek kuru tane verimi 273.1 kg/da ile 25 cm sıra aralığında",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Samsun ecological conditions; Akkız and Karagöz cultivars; row spacings 25, 50, 75 and 100 cm (cited study, Özturan, 2003)",
+   "part": 2,
+   "id": "F5",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "In Sudan trials, 50 cm between rows gave the highest grain yield, 159 kg/da.",
+   "quote": "en fazla tane verimi 50 cm sıra arası mesafeden 159 kg/da olarak",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Sudan ecological conditions; cultivars Dahab, Elgoaze, Ein Elghzal and Buff; spacings 50, 75, 100 and 125 cm (cited study, El Naim et al., 2010)",
+   "part": 2,
+   "id": "F6",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "In Hatay pea trials, the highest above-ground yield came from combined nitrogen and phosphorus at 10 kg N and 5 kg P2O5 per decare.",
+   "quote": "toprak üstü aksam veriminin N + P (10 kg N, 5 kg P2O5 /da) uygulamasından alındığı",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Pea (bezelye), Hatay ecological conditions, 2 years; not cowpea (cited study, Özdemir et al., 1999)",
+   "part": 3,
+   "id": "F7",
+   "usefulness": 0
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Sow by hand with 2 to 3 seeds per hole and do not thin the seedlings, in traditional pure-stand sowing.",
+   "quote": "Les semis sont effectués à la main à raison de 2 à 3 graines par poquet et sans démariage.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "hand sowing in pure stand, traditional practice described in the 'Conditions de semis' section",
+   "part": 1,
+   "id": "F8",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Sow cowpea just after the first useful rain, because this gives higher productivity.",
+   "quote": "Le niébé est plus productif quand il est semé juste après la première pluie utile.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "start of the rainy season, sowing after the first useful rain",
+   "part": 1,
+   "id": "F9",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Space the rows and the holes 1 m apart, so that each plant occupies 1 m².",
+   "quote": "ainsi que celui entre les poquets est de 1 m ; ce qui fait que chaque plante occupe 1m2.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "hand line sowing after a useful rain, as described in the trial",
+   "part": 2,
+   "id": "F10",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "For erect and semi-erect varieties, use 50 x 25 cm spacing (for example Bambey 21, CB5, Mouride, Diongama and Melakh).",
+   "quote": "de 50 x 25 cm pour les variétés érigées et semi-érigées : Bambey 21, CB5, Mouride,",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "erect and semi-erect varieties only; creeping varieties use 50 x 50 cm",
+   "part": 2,
+   "id": "F11",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Thin the seedlings to one plant per hole at 25 JAS (days after sowing, as abbreviated in the document).",
+   "quote": "Le démariage intervient 25 JAS de manière à laisser une plante par poquet.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Tlemcen-area sowing described in the document; JAS as abbreviated in the document",
+   "part": 2,
+   "id": "F12",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "On nitrogen-poor soils, apply about 15 kg of nitrogen at the start to get a good yield.",
+   "quote": "d'environ 15kg d'azote au démarrage pour un bon rendement.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "only on soils poor in nitrogen; cowpea otherwise fixes nitrogen through its nodules",
+   "part": 3,
+   "id": "F13",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Too much nitrogen fertiliser gives abundant leafy growth but few seeds, so do not over-apply it.",
+   "quote": "Trop d'engrais azoté entraînera une croissance végétative abondante mais une faible production de graines.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "nitrogen fertiliser applied to cowpea",
+   "part": 3,
+   "id": "F14",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Give cowpea adequate water from flowering through pod formation and pod development, since it resists drought less well at that stage.",
+   "quote": "mais nécessite un apport d'eau adéquat de la floraison à la formation et au développement des gousses.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "period from flowering to pod development; the plant tolerates drought better during its vegetative period",
+   "part": 4,
+   "id": "F15",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Cowpea is very sensitive to excess water, so avoid water collecting in the field.",
+   "quote": "Le niébé étant fortement sensible à l'excès d'eau, il faut éviter l'accumulation de l'eau dans les champs.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "fields where water can pond",
+   "part": 4,
+   "id": "F16",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Hoe the field twice by hand: once two weeks after sowing and again 4 to 5 weeks after sowing.",
+   "quote": "Désherber le champ de niébé à la houe deux fois : une première fois deux semaines après le semis, et une seconde fois 4–5 semaines après le semis",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "hand hoeing, the most common weeding method used by farmers in the document",
+   "part": 5,
+   "id": "F17",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Glyphosate is not selective: it kills crop plants as well as weeds, so shield the crop or brush it onto the weed leaves only.",
+   "quote": "Le glyphosate n'est pas sélectif : il élimine de façon indifférenciée les mauvaises herbes et les plantes",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "chemical weeding with glyphosate",
+   "part": 5,
+   "id": "F18",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Harvest the cowpea when the pods are fully ripe and dry.",
+   "quote": "Récoltez le niébé lorsque les gousses sont complètement mûres et sèches",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "harvest timing for all varieties",
+   "part": 7,
+   "id": "F19",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "For indeterminate and prostrate varieties, the dry seeds can be harvested two or three times.",
+   "quote": "Pour les variétés indéterminées et les variétés prostrées, les graines sèches peuvent être récoltées deux ou trois fois.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "indeterminate and prostrate varieties; early erect varieties need only one harvest",
+   "part": 7,
+   "id": "F20",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "After harvest, beat the pods, clean the seeds and winnow them to separate them from straw or haulm.",
+   "quote": "battez les gousses de niébé, nettoyez les graines et vannez pour les séparer des pailles ou des fanes",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "after harvest, before storage",
+   "part": 7,
+   "id": "F21",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "handbooks",
+   "claim": "Average cowpea dry-seed yields in developing countries run from 400 to 700 kg per hectare.",
+   "quote": "Average yields in the developing countries run from 400-700 kg/ha of dry seed",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Average yields in developing countries; cowpeas",
+   "part": 6,
+   "id": "F22",
+   "usefulness": 3
+  },
+  {
+   "source": "S4",
+   "arm": "handbooks",
+   "claim": "Field trial cowpea yields in Africa and Latin America are mostly 1500 to 2000 kg per hectare, with some over 3000 kg per hectare.",
+   "quote": "Field trial yields in Africa and Latin America are largely in the 1500-2000 kg/ha range with some over 3000 kg/ha,",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Field trials in Africa and Latin America; cowpeas",
+   "part": 6,
+   "id": "F23",
+   "usefulness": 3
+  },
+  {
+   "source": "S4",
+   "arm": "handbooks",
+   "claim": "Improved bush cowpea types that do not vine can give good yields in 80 to 90 days.",
+   "quote": "Improved bush (little or no vining) types are available and capable of producing good yields i",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Improved bush (little or no vining) types of cowpea",
+   "part": 6,
+   "id": "F24",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "handbooks",
+   "claim": "Under row-crop monoculture, return all crop residues to the soil and add manure in sizeable amounts, around 30 metric tons per hectare or more per year, to keep soil humus up.",
+   "quote": "supplemental additions of manure in sizeable amounts (around 30 metric tons/ha or more per year)",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Row crop monoculture; the document gives this figure for row crops generally, not cowpeas specifically",
+   "part": 3,
+   "id": "F25",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "handbooks",
+   "claim": "For hand harvesting of bush or semi-vine cowpeas, pull the mature plants in the early morning when the pods are moist, to prevent shattering.",
+   "quote": "Pulling is best done in the early morning when the pods are moist to prevent shattering.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "By hand; bush or semi-vine varieties with uniform maturity",
+   "part": 7,
+   "id": "F26",
+   "usefulness": 3
+  },
+  {
+   "source": "S4",
+   "arm": "handbooks",
+   "claim": "Cowpea pods are ready for harvest when they turn yellow and then become brown and rather brittle.",
+   "quote": "The pods begin to turn yellow during the final stages of growth and become brown and rather brittle once maturity is reached",
+   "context_quote": "",
+   "kind": "test method",
+   "limits": "Beans and cowpeas",
+   "part": 7,
+   "id": "F27",
+   "usefulness": 3
+  },
+  {
+   "source": "S4",
+   "arm": "handbooks",
+   "claim": "Do not thresh too roughly or when the seed is too dry, because injured seed produces weak, stunted plants.",
+   "quote": "bean seed can be easily injured if threshed too roughly or when too dry",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Stated for bean seed; applies to threshing",
+   "part": 7,
+   "id": "F28",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "handbooks",
+   "claim": "Dry cowpea seed does not store well and is very vulnerable to weevil attack, so store it with care.",
+   "quote": "but the dry seed does not store as well and is very susceptible to attacks by weevils (see Chapter 7).",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Dry cowpea seed in storage",
+   "part": 7,
+   "id": "F29",
+   "usefulness": 1
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "For erect cowpea varieties, plant 50 cm between rows and 20 cm between plants.",
+   "quote": "Erect varieties should be planted at a close spacing of 50 cm between rows and 20 cm between plants,",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Erect varieties, especially early maturing and extra-early varieties (55–75 days)",
+   "part": 2,
+   "id": "F30",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "For semi-erect cowpea varieties, plant 75 cm between rows and 25–30 cm between plants.",
+   "quote": "For semi-erect varieties, spacing should be 75 cm between rows and 25–30 cm between plants.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Semi-erect varieties",
+   "part": 2,
+   "id": "F31",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "For prostrate or creeping cowpea varieties, plant 75 cm between rows and 40 cm within rows.",
+   "quote": "For prostrate/creeping varieties, plant at a spacing of 75 cm between rows and 40 cm within rows.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Prostrate/creeping varieties",
+   "part": 2,
+   "id": "F32",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "Sow cowpea seed 2.5 to 5 cm deep; deeper planting delays emergence and can rot seed.",
+   "quote": "Sow seeds at a depth of 2.5 to 5 cm for most varieties; planting seeds more than 5 cm deep will delay emergence.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Most varieties",
+   "part": 2,
+   "id": "F33",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "Plan on about 15–30 kg of seed to plant 1 ha of cowpea.",
+   "quote": "About 15–30 kg of seeds, depending on the variety, seed size, and cropping system, are required to plant 1 ha of land.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Depends on variety, seed size, and cropping system; erect varieties need more seed than prostrate varieties",
+   "part": 1,
+   "id": "F34",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "Sow photoperiod-sensitive cowpea varieties from mid-July to mid-August, when daylength is getting shorter.",
+   "quote": "these varieties should, therefore, be planted from mid-July to mid-August when the daylength is becoming shorter",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Photoperiod-sensitive varieties; depends on amount and distribution of rainfall; planting at the onset of the rains (June or early July) delays flowering",
+   "part": 1,
+   "id": "F35",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "On nitrogen-poor soils, apply about 15 kg/ha of nitrogen as NPK 15:15:15 (2 bags per ha) as a starter dose at planting.",
+   "quote": "in areas where soils are poor in nitrogen, a small quantity of about 15 kg/ha of nitrogen in the form of NPK 15:15:15 (2 bags) is needed as a starter dose",
+   "context_quote": "Table 9. Recommended fertilizer rate for cowpea. Columns: Fertilizer nutrient/ha; Quantity equivalent in bags/ha; Time of application; Remarks. Row: 15 kg N, 2 bags of NPK, apply at planting by incorporating into the soil",
+   "kind": "instructions",
+   "limits": "Areas where soils are poor in nitrogen; applied at planting; too much nitrogen gives luxuriant growth and poor grain yield",
+   "part": 3,
+   "id": "F36",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "Pod-sucking bug Anoplocnemis curvipes can cause seed losses of 30 to 70%.",
+   "quote": "caused by A. curvipes vary from 30 to 70%. It sucks the sap from",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Pod-sucking bug Anoplocnemis curvipes; losses from green pods that shrivel and dry prematurely",
+   "part": 5,
+   "id": "F37",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "Improved variety IT99K-573-1-1 (SAMPEA14) yields about 2.6 t/ha in the recommendations for Nigeria.",
+   "quote": "IT99K-573-1-1  2.6  Rough seed coat, white",
+   "context_quote": "Table 3. Cowpea varieties recommended for Nigeria. Columns: Variety; Yield (t/ha); Seed coat texture; Growth habit; Maturity; Other qualities; Agroecological zones",
+   "kind": "data",
+   "limits": "Recommended for Nigeria, Northern Guinea savanna, Sahel; yield under the conditions of the variety trials (poor/good care not stated)",
+   "part": 6,
+   "id": "F38",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "For indeterminate and prostrate cowpea varieties, pick the dried pods two or three times as they mature unevenly.",
+   "quote": "be picked two or three times as they do not mature at the same time",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Indeterminate and prostrate varieties; early maturing and erect varieties may need only one picking",
+   "part": 7,
+   "id": "F39",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "After harvest, sun-dry the pods on a platform or tarpaulin before threshing, then thresh and winnow the seed.",
+   "quote": "After harvest, sun-dry the pods on a platform or tarpaulin for proper drying before threshing",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Pods harvested when fully mature and dry",
+   "part": 7,
+   "id": "F40",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "Store cowpea seed only when it is dry to a moisture content of 7–8%, which makes a cracking sound when crushed between the teeth.",
+   "quote": "content for storage is 7-8%; such seeds make a cracking sound",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Safe moisture content for storage; high moisture and humidity reduce seed viability",
+   "part": 7,
+   "id": "F41",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "Before loading a new crop, clean the store thoroughly and burn old residues.",
+   "quote": "Clean out the store thoroughly before a new crop is loaded. Old residues should be burned.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Storage of cowpea seed",
+   "part": 7,
+   "id": "F42",
+   "usefulness": 1
+  },
+  {
+   "source": "S5",
+   "arm": "handbooks",
+   "claim": "Pack cowpea or grain in PICS bags to control the cowpea weevil (Callosobruchus maculatus) in short- or long-term storage.",
+   "quote": "The damage can be controlled by packing cowpea or grain in PICS bags for either short or long-time storage.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Cowpea weevil Callosobruchus maculatus; PICS bags for short or long-term storage",
+   "part": 7,
+   "id": "F43",
+   "usefulness": 2
+  }
+ ],
+ "quotes_not_found": 0,
+ "rejected_by_checker": [
+  {
+   "id": "S2/7",
+   "why": "Source says only 'protein oranı' (protein ratio) with no 'pod'; claim adds a material not stated."
+  },
+  {
+   "id": "S2/9",
+   "why": "Isparta location is not stated in the quote or passage; only a thesis reference appears."
+  },
+  {
+   "id": "S2/10",
+   "why": "Isparta location is not stated in the quote or passage; yields match but the location is unsupported."
+  },
+  {
+   "id": "S3/5",
+   "why": "Source limits the 2.5-5 cm depth to 'most varieties' ('Pour la plupart des variétés'); the claim drops this scope condition."
+  },
+  {
+   "id": "S3/9",
+   "why": "T0 is not confirmed as the unfertilised control; the same passage gives the control as 619.47 kg/ha, which conflicts with 572.38."
+  },
+  {
+   "id": "S4/3",
+   "why": "Quote limits the 30,000-100,000/ha density to West African practice; the claim drops that location condition."
+  },
+  {
+   "id": "S4/6",
+   "why": "Claim omits the source's listed problems: effect is short-lived in tropics and the crop may use up soil moisture."
+  },
+  {
+   "id": "S4/9",
+   "why": "Quote says 'Beans' under a beans-specific heading; it does not name cowpeas, so the crop differs."
+  },
+  {
+   "id": "S5/7",
+   "why": "Omits the passage's explicit 'Only a shade tolerant variety should be used' condition for cereal intercropping, which changes when the timing advice applies."
+  }
+ ]
+}

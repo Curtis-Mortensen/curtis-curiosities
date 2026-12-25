@@ -35,7 +35,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 | A hen is clearly broody for two days (broody sound, raised neck and back feathers, shrivelled comb, refuses to leave the nest) | Treat her as ready for brooding. Give her a small number of chicks after she has sat on eggs for at least 2-3 days | F20, F14 |
 | An egg is older than 1 week | Do not set it for hatching | F24 |
 | Candled air cell is deeper than 1.25 cm (1/2 in.) | May indicate a problem with the egg; the source wording is garbled at this point, so the exact problem is unknown | F15 |
-| Chicks are in brooding week 1, 2, 3 or 4 | Set the hover to: week 1 98-100°F; week 2 94-96°F; week 3 90-92°F; week 4 about 85°F | F51 |
+| Chicks are in brooding week 1, 2, 3 or 4 | Set the hover to: week 1 98-100; week 2 94-96; week 3 90-92; week 4 about 85 (the source gives these values without a unit) | F51 |
 | Chicks crowd together or pant | Adjust the hover so chicks spread over the floor without crowding, and never so hot that they pant | F54 |
 | A bird shows disease symptoms | Separate it from the flock immediately | F80, F133 |
 | Some hens lay fewer than 40 eggs a year | Keep the best layers, dispose of poor ones, and mate the best hens to a cock from prolific stock | F48, F49 |
@@ -63,13 +63,13 @@ From a larger AI model's general knowledge, not from a quoted source.
 **Brooder**
 - Run the brooder at about 98°F for 24 hours before chicks go in [F52].
 - Move no more than about 50 to 100 chicks at a time, depending on tray or basket size [F53].
-- Hover temperature by week: 98-100°F in week 1, 94-96°F in week 2, 90-92°F in week 3, about 85°F in week 4 [F51].
+- Hover temperature by week: 98-100°F in week 1, 94-96°F in week 2, 90-92°F in week 3, about 85°F in week 4. Avoid prolonged excess heat and extreme or rapid temperature swings, which lower chick vitality and cause heavy mortality [F51].
 - Raise the brooder lamp 5 cm each week as chicks grow, since they need less heat [F27].
-- Feed and water chicks soon after hatching. Chicks can go 1-2 days without food [F25].
+- Feed and water chicks soon after hatching. Newly hatched chicks can survive 1-2 days without food, but they need nourishment quickly to reach their full potential [F25].
 - From day 3, feed mash in small amounts three to four times a day, leaving some food in the containers at the end of the day [F26].
 - From week 1, scatter grain on the litter so chicks learn to scavenge and peck the soil [F9].
 - Add perches to the brooder from 2 weeks of age [F28].
-- Keep chicks under controlled rearing for 4-6 weeks before giving them free-range access, as in Indian backyard systems described by Rajkumar et al. (2021). Provide balanced feed, suitable brooding temperatures, clean water and predator protection [F87, F88].
+- In Indian backyard systems described by Rajkumar et al. (2021), chicks receive controlled rearing for 4-6 weeks before free-range scavenging. During this period, balanced feed, suitable brooding temperatures, clean water and predator protection are priorities [F87, F88].
 
 ## Feeding from land, scraps and insects, and eggs to expect
 - Kitchen leftovers were the main supplementary feed for scavenging chickens through the year in Babati [F35]. Leftover onion leaves, cabbage leaves and onions can also be given [F118].
@@ -116,7 +116,7 @@ Tools: a darkened room, a homemade candler with a 3 cm (1-1/8 in.) viewing hole,
 1. Set only eggs no older than 1 week [F24]. Chicks hatch after 21 days of brooding [F7].
 2. In a darkened room, hold each egg to the candler's 3 cm viewing hole [F13].
 3. Measure the air cell. If it is deeper than 1.25 cm (1/2 in.), the egg may be bad [F15].
-4. Between day 14 and day 18, candle the eggs again [F30].
+- You may candle the eggs a second time, after 14 to 18 days of incubation [F30].
 5. Remove any dead embryos you find. Do not candle after day 18 [F30].
 
 **Reading the result:** A deep air cell flags a suspect egg. A dead embryo found at day 14-18 must be removed.

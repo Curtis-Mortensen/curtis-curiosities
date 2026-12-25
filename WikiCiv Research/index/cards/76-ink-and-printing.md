@@ -21,7 +21,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Dangers
 
-- Aqua fortis (nitric acid and water) is corrosive and slightly etches the stone. The acid dilution is not given [F10].
+- Aqua fortis (a solution of nitric acid and water) is used to wash the stone; the acid etches, or roughens, the stone slightly. The acid dilution is not given [F10].
 - Strong hydrochloric acid is used as the reagent in the ink test [F23].
 - The standard ink includes 2.5 g of hydrochloric acid per litre [F15].
 
@@ -81,14 +81,14 @@ No facts cover setting type or operating a hand press. The following are the onl
 **Test 1: Ink quality (rub and palette).** Tools: a Chinese ink stick or Indian ink, a flat palette or dish, water.
 
 1. Rub the stick on the palette and listen. A faint sound means good quality; a loud noise means inferior ink [F19].
-2. Rub a little ink with water on the palette. Good ink gives a uniform liquid free from coarse particles or flakes [F20].
-3. Read the result: a loud sound, or flakes or coarse particles, marks the ink as inferior [F19, F20].
+2. Rub a little ink with water. Good ink gives a uniform liquid free from coarse particles or flakes [F20].
+3. A loud sound marks the ink as inferior [F19]; flakes or coarse particles mean the rubbed liquid is not the uniform liquid good ink should give [F20].
 
 **Test 2: Water-wash test for Baudrimont ink.** Tools: paper, soluble glass ink, water, dilute acetic acid.
 
-3. Leave stroke B for twelve hours, then immerse it [F25].
+3. For Baudrimont soluble glass ink writing, leave it twelve hours before immersing it in water; much less pigment is then removed [F25].
 - Compare the water: much less pigment should wash out of stroke B than when it is immersed without the twelve-hour wait [F25].
-5. Afterwards, treat the dried paper with dilute acetic acid, then wash it with water [F14].
+5. For Baudrimont soluble glass ink, it is advantageous to treat the written paper with dilute acetic acid, then wash it thoroughly with water, to remove sodium carbonate [F14].
 
 ## Write down
 

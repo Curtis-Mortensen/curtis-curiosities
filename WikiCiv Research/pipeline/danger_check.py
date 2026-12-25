@@ -40,7 +40,7 @@ def tagged(lines):
     """Pick every line that has a fact number."""
     return {n: line for n, line in enumerate(lines) if re.search(r"F\d+", line)}
 
-def check(card, found, lines, choose):
+def check(card, found, lines, choose, again=False):
     """Returns the lines with wrong ones corrected or removed, and writes down what changed.
     In a test, one check missed the bean mistake one time in three, so the larger model must still read every card."""
     facts, pages, lines = {f["id"]: f for f in found["facts"]}, pages_of(found, card), list(lines)
@@ -74,12 +74,13 @@ FACTS BEHIND THEM:
             except RuntimeError:
                 # Haiku's safety filter sometimes refuses a group, for example about poisons. We do not work
                 # around it. Lines that nobody could check do not belong on a card, so they are left out.
-                answer = [{"id": str(n), "why": "the checker refused to read this group", "corrected_line": ""} for n in group]
+                # On a second look the lines were already checked once, so then they may stay.
+                answer = [] if again else [{"id": str(n), "why": "the checker refused to read this group", "corrected_line": ""} for n in group]
             save(path, answer)
         with open(INDEX / "audited-lines.csv", "a", newline="") as f:
             for p in answer:
                 n = int(re.sub(r"\D", "", p["id"]) or -1)
-                if n in group:
+                if n in group and not (again and not p["corrected_line"].strip()):  # a second look may mend lines but never delete them: it once took out boiling and antibiotic doses
                     tags, new = set(re.findall(r"F\d+", group[n])), re.sub(r"^\d+ LINE:\s*", "", p["corrected_line"].strip())
                     new = new if set(re.findall(r"F\d+", new)) and set(re.findall(r"F\d+", new)) <= tags else ""
                     csv.writer(f).writerow([card, group[n], new or "(removed)", "danger check: " + p["why"]])
@@ -91,10 +92,11 @@ def recheck(path):
     """For a finished card: change only the lines the check objects to, and leave the rest alone."""
     before = path.read_text()
     body, rest = before.split("\n## Sources\n", 1)
-    lines, changed = check(path.stem, load(INDEX / "facts" / f"{path.stem}.json"), body.split("\n"), risky)
+    card = str(path.relative_to(INDEX / "cards").with_suffix(""))  # crop cards sit in a folder of their own
+    lines, changed = check(card, load(INDEX / "facts" / f"{card}.json"), body.split("\n"), risky, again=True)
     path.write_text("\n".join(lines) + "\n## Sources\n" + rest)
     print(f"  {path.stem}: {changed} lines changed", flush=True)
 
 if __name__ == "__main__":
     with ThreadPoolExecutor(8) as pool:
-        list(pool.map(recheck, [p for p in sorted((INDEX / "cards").glob("*.md")) if p.name[:2] in sys.argv[1:]]))
+        list(pool.map(recheck, [p for p in sorted((INDEX / "cards").rglob("*.md")) if p.name[:2] in sys.argv[1:] or p.parent.name in sys.argv[1:]]))

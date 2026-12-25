@@ -22,16 +22,15 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Temperatures of 40°C or more can burn leaves and cause fruit drop, especially if irrigation is insufficient [F27].
 - Olive 'carie' produces dead wood (the source names carie here, not canker). At end of winter, cut out the dead wood with a gouge and keep healthy wood [F31].
 - Do not apply raw grape or olive pomace directly to the field; compost it first [F49].
-- Lactic acid bacteria tolerate salt only up to about 10%. At 10% salt their effect is largely weakened and some types are inhibited, so high brine salt can hinder fermentation [F22].
+- Lactic acid bacteria tolerate salt only up to about 10%. At 10% salt their effect is largely weakened and some types are inhibited. The page links the slowdown to salt combined with cold winter temperatures, and says brine salt must be at least 10% (about 15% is commonly used) [F22].
 
 ## The fork
 
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Winter lows below -10°C | Do not grow olive there | Olive trees cannot withstand temperatures below -10°C [F23] |
 | Young tree in its first year, July or August | Give 30 to 40 L of water, once or twice | Only in the first year after planting [F24] |
 | Air at 40°C or more, irrigation short | Improve irrigation; watch for leaf burn and fruit drop | Leaf burn can cause fruit drop at 40°C or more [F27] |
-| Dead wood from carie (not canker) | Cut to healthy wood with a gouge at end of winter; disinfect tools | Disinfect tools when cutting canker-infected branches; canker is hard to remove by pruning alone [F31, F32] |
+| Dead wood from carie (not canker) | Cut to healthy wood with a gouge at end of winter; no disinfection step is stated for carie | Disinfect tools when pruning canker-infected branches; canker is hard to remove by pruning alone [F31, F32] |
 | Acidic soil | Apply calcium lime in autumn, by hand or spreader | Granules dissolve gradually and raise pH [F42, F43] |
 
 ## When to sow or plant, and how much seed
@@ -81,8 +80,7 @@ Drying: not covered by the facts. For brined black table olives (Gemlik method, 
 5. In the second-year trial, press at 35 kg/m² in closed tanks and ferment at about 12°C [F15].
 6. In the first-year trial, for the first two months, check acidity and salt every three days [F18].
 7. In the first-year trial, empty tanks one week apart, starting with the lowest pressure [F20].
-8. Eating ripeness: about 5 months at 30 to 40 kg/m² with 11.7% brine (first year) [F13]. About 2.5 months for second-year products (5% and 7% brines, starter, 35 kg/m²) [F16].
-9. 7% brine gives finished olives with about 2.5% salt, which suits export markets [F17].
+In one second-year trial of Gemlik olives in 100 L tanks, products in 7% brine had about 2.5% salt and were described as high quality and easily exportable [F17].
 10. In the first-year trial, when replacing brine, add 0.5 L of liquid Lactobacillus plantarum culture to each 30 L of fresh brine [F19].
 
 ## Test it yourself

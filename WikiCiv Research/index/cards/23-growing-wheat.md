@@ -13,7 +13,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - This card had poor sources. Card 47 answers the same question better.
 
 ## Short answer
-- Fall oats: sow 2 to 3 bushels per acre, at least 3 inches deep, between 15 September and 15 November, depending on locality [F42, F45, F43].
+- Fall oats (US South, 1920 bulletin): sow 2 to 3 bushels per acre, at least 3 inches deep on well-prepared land, between 15 September and 15 November, depending on locality [F42, F45, F43].
 - Wheat (Faisalabad trial): sow 10 to 25 November at 125 kg/ha. The best yield was 4717 kg/ha, from 10 November sowing [F58, F67].
 - Barley (Arizona trial): seed 20, 40 or 80 lb per acre for one, two or seven irrigations [F82]. Ethiopian highland trials used 100 kg/ha [F107].
 - Barley, Ethiopian highland trials on acidic soils: the grand mean across all environments, limed and unlimed, was 2.79 t/ha; limed environments exceeded it [F114].
@@ -33,9 +33,9 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Fall oats, extreme US South | Sow as late as November | Farther north, September and October are best [F44] |
 | Sandy soil with no legume green manure before (or light preceding crop); clay soil in that case | Sandy: top-dress about 25 lb N/acre in spring. Clay: reduce to 18 to 20 lb N/acre | [F53, F54] |
 | Sowing delayed to 10 or 25 December (Faisalabad trial) | Seed rate of 150 to 175 kg/ha could be used for higher yield | The 25 December trial sowing at 100 kg/ha gave the lowest yield [F59, F68] |
-| Cool nights below 15°C, heavy dew, intermittent rain | Plant a rust-resistant variety | Resistance is generally effective for about five years [F19, F20] |
+| Cool nights below 15°C, heavy dew, intermittent rain | Plant a rust-resistant variety | Resistance is generally effective for about five years, after which new varieties are required [F19, F20] |
 | Acidic soil in the Ethiopian highland trials | Apply calculated lime about 1 month before planting | Unlimed soils gave much lower yields; 70% of the calculated rate was tested as a cheaper option [F104, F105, F114] |
-| Two or seven irrigations, Arizona 2003 trial | Compare candidates for lodging | Excessive lodging in these regimes is good for screening, not a recommended production practice [F81, F92] |
+| Two or seven irrigations, Arizona 2003 trial | Compare candidates for lodging | Excessive lodging in these regimes is good for screening purposes; the one-irrigation regime most accurately reflects the intended environment [F81] |
 
 ## When to sow, how deep and how much seed
 - Oats (US South, 1920 bulletin): sow 15 September to 15 November, depending on locality [F43]. Farther north, September and October are best [F44].
@@ -73,14 +73,14 @@ From a larger AI model's general knowledge, not from a quoted source.
 - National averages for context: Ethiopia's barley is about 1.9 to 2.2 t/ha [F115]. Sudan's wheat averages 2 t/ha, where temperatures often exceed 41°C, with crop failure in some cases [F11].
 - Best Faisalabad treatment (10 November sowing, 125 kg seed/ha): 4717 kg/ha, recorded in both seasons [F67]. The trial applied 60 kg/ha N, 85 kg/ha P and 60 kg/ha K at sowing, plus a second 60 kg/ha N dose with the first irrigation [F65].
 - Lowest Faisalabad yield: 1375 kg/ha, from 25 December sowing at 100 kg/ha [F68].
-- Barley on limed acidic soils: grand mean 2.79 t/ha across ten genotypes at two highland sites, 2021 and 2022. Unlimed soils gave much lower yields [F114].
+- Barley on acidic soils: grand mean 2.79 t/ha across ten genotypes at two highland sites in southern Ethiopia, 2021 and 2022, over limed and unlimed environments. Limed environments exceeded this mean; unlimed environments gave substantially lower yields [F114].
 - Spring wheat yield can be estimated from spike number per area, grains per spike and 1,000-grain weight [F103].
-- Labour: harvest each plot by hand, thresh by hand, and adjust grain to 12.5% moisture [F113]. Harvest only the four middle rows of each plot and leave the border rows [F109]. Count productive tillers in a 1 m² area of each plot [F111].
+- Labour (barley trial protocol, highland Ethiopia): harvest each plot by hand, thresh by hand, and adjust grain to 12.5% moisture [F113]. Harvest only the four middle rows of each plot and leave the border rows [F109]. Count productive tillers in a 1 m² area of each plot [F111].
 
 ## Spotting and limiting smut, rust, ergot and weeds
 - Smut (oats): treat seed before sowing with 1 lb commercial formaldehyde (37 to 40%) in 40 gallons of water. This strength comes from a 1920 bulletin [F55].
-- Rust: watch for cool nights below 15°C, heavy dew and intermittent rain [F20]. Choose a rust-resistant variety, which is generally effective for about five years [F19].
-- Weeds: irrigate the field before planting so weed seed germinates before sowing. The Arizona trial did this on 1 November [F80]. Weeds reduce yield and grain quality [F21].
+- Rust (wheat): watch for cool nights below 15°C, heavy dew and intermittent rain [F20]. Choose a rust-resistant wheat variety, generally effective for about five years, after which new varieties are needed [F19].
+- Weeds: in the Arizona trial (previous crop barley), irrigation on 1 November before planting germinated barley and weed seed; the page presents this as trial practice, not a general rule [F80]. In wheat, weeds reduce yields by competing for moisture, light and nutrients, and lower grain quality [F21].
 - Lodging: screen candidates under the seven-irrigation regime [F92].
 
 ## Test it yourself

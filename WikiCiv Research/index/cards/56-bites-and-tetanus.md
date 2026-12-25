@@ -18,7 +18,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - **Snake bite:** Get medical attention at once, poisonous or not, because all snakes may carry tetanus [F20]. Clean the bite with soap and water if possible, with no ointment [F18].
 - **Snake bite:** Keep the limb still with a splint or sling, because movement increases venom absorption [F40]. On an arm or leg, keep it below heart level [F17].
 - **Animal bite:** Wash right away with soap and water [F53, F22]. If rabies exposure is possible, then apply ethanol (700 ml/l), iodine, or povidone iodine [F53, F54]. Leave the wound open [F9].
-- **Rabies:** Start treatment as early as possible and do not withhold it because time has passed [F55]. If the animal may be rabid, tie or cage it (the book says a week; 10 days is the current rule) [F6].
+- **Rabies:** Start treatment as early as possible and do not withhold it because time has passed [F55]. If the animal may be rabid, tie or cage it for a week (this book's rule) [F6]. A 10-day observation period applies to healthy dogs and cats [F55].
 - **Tetanus:** Adults and children over 12 need a Td or TT injection every 10 years [F10]. Give an extra tetanus vaccine after a severe dirty wound when indicated [F34].
 
 ## Dangers
@@ -35,7 +35,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 | If you see or measure this | Do this | Facts |
 |---|---|---|
 | Viper bite | Do not use pressure immobilisation. | F41 |
-| Biting animal may have rabies | Tie or cage the animal for 10 days (the book says a week). | F6 |
+| Biting animal may have rabies | Tie or cage the animal for a week (the book's rule). | F6 |
 | Animal dies, escapes, or is killed before the week ends | Take the bitten person at once to a health center for a series of anti-rabies injections. | F7 |
 | Dog seemed healthy and has a firm vaccination history, but shows any sign of illness during observation | Give urgent full post-exposure therapy. | F56 |
 | Rodent, rabbit, or hare bite | Specific anti-rabies treatment is seldom, if ever, needed. | F65 |
@@ -43,14 +43,14 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Snake bite: first hour, and what does harm
 1. Get medical attention immediately [F20].
 2. Clean the bite with soap and water if possible. Do not use ointment [F18].
-3. Immobilise the limb with a splint or sling [F40].
+3. Immobilise the limb with a splint or sling [F40]. The splint must never bind: check that fingers or toes stay warm and pink.
 4. On an arm or leg, keep the limb below heart level. Never raise it to or above heart level [F17].
 - Do not drink alcohol. It makes the effects worse [F1].
 - Do not cut the skin or flesh around the bite [F2]. Do not cut the bite open or try to suck out venom [F13].
 - Do not put ice on or around the bite [F4].
 - Do not give food, alcohol, coffee, tea, drugs, or tobacco [F19].
 - Do not interfere with the bite wound [F43].
-- Conflict: one source says not to tie anything tight around a snakebite or the person's body [F3]. Another (FM 4-25.11) says to apply a constricting band 1-2 fingerbreadths from the bite, step 4 of its table [F14]. Do not tie anything: see the safety notes.
+- Conflict: one source says not to tie anything tight around a snakebite or the person's body [F3]. Another (FM 4-25.11) says to apply a constricting band 1-2 fingerbreadths from the bite, step 4 of its table, where a finger can be inserted under it, and it must not bind [F14]. The pages conflict and do not say which to follow.
 
 ## Signs of poisoning, and watching the patient
 - Coral, cobra, krait, or mamba bite: nervous system symptoms normally appear 1–7 hours after the bite. The bite may cause only minimal pain and swelling, so do not assume it is not serious [F21].
@@ -61,12 +61,12 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Dog and bat bites: washing and rabies
 1. Immediately wash and flush the wound vigorously with soap and water, detergent, or water alone [F53].
-2. Then apply ethanol (700 ml/l), tincture or aqueous iodine, or povidone iodine [F54].
+2. If rabies exposure is possible, then apply ethanol (700 ml/l), tincture or aqueous iodine, or povidone iodine [F54].
 3. Do not close the wound. Leave it open [F9, F29].
 4. If possible, capture or kill the animal without damaging its head, so it can be tested for disease [F23].
 5. Human rabies immune globulin: 20 IU per kg body weight, as a single dose given with the first vaccine dose [F57]. Equine: 40 IU per kg body weight [F58].
 6. Infiltrate the immune globulin around and into the wound, even if it has begun to heal; take care when injecting into tissue compartments such as a finger, and inject any remaining dose IM at a site distant from the vaccine [F60].
-7. Vaccine: one dose intramuscularly on days 0, 3, 7, 14, and 28, using cell culture or purified duck embryo vaccine with potency of at least 2.5 IU per dose [F61]. Never inject into the buttock [F62].
+Vaccine: one accepted intramuscular schedule is one dose on days 0, 3, 7, 14 and 28, using cell culture or purified duck embryo vaccine with potency of at least 2.5 IU per dose; an alternative 2-1-1 regimen may be used [F61]. Never inject into the buttock [F62].
 8. If immune globulin is unobtainable at the first dose, it may be given up to day 7 [F59].
 9. If the person had a complete earlier course of cell culture or purified duck embryo vaccine, or rabies neutralizing antibody above 0.5 IU/ml was shown at some time in the past, no immune globulin is needed; give a short vaccine course [F66].
 10. Early anaphylactic reaction to equine immune globulin: give adrenaline/epinephrine 0.5 ml of 0.1% solution to adults, or 0.01 ml/kg body weight to children, subcutaneously or intramuscularly [F64].
@@ -74,7 +74,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Tetanus: preventing, spotting and nursing
 **Preventing**
-- Seafarers need primary tetanus vaccinations and a booster every 10 years [F33].
+- Seafarers need primary tetanus vaccinations and a booster every 10 years; an additional vaccination may be indicated immediately after a severe dirty laceration or wound [F33].
 - After an animal bite, tetanus toxoid or prophylactic antibiotics may be needed, depending on vaccine history and bite extent [F32].
 
 **Spotting**

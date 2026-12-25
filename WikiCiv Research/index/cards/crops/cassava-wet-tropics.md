@@ -14,7 +14,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Plant one stem cutting per hole, 20–25 cm long and at least 2 cm thick, freshly harvested, ideally from the bottom of the stem, and only from plants free of disease signs [F1, F56].
 - Space plants 1 m × 1 m, which gives 10,000 plants per hectare. Upright varieties that do not branch can go at 1 m × 0.5 m or 1 m × 0.75 m [F57, F58].
 - In Baião, Pará, with no fertilizer at 1 m × 1 m and harvest at 16 months, Inha gave 22.89 t/ha of fresh roots and Milagrosa 22.68 t/ha. The Pará average is 15.71 t [F8, F9, F12].
-- For 16 t/ha of fresh roots, use 130 kg urea for 60 kg N, doubled to 260 kg/ha for 50% efficiency [F68].
+- For 16 t/ha of fresh roots, 60 kg N needs 130 kg urea; because only about 50% of applied inorganic fertilizer is used, apply double: 260 kg urea/ha (about 5 bags of 50 kg) [F68].
 - Remove regrowth sprouts from the stumps left from fallow and weed twice in the first 150 days [F5].
 
 ## Dangers
@@ -55,7 +55,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Feeding the soil with manure, compost, ash and legumes
 - The Baião trial received no fertilizer or manure at planting [F4].
 - For 16 t/ha of fresh roots, 130 kg urea supplies 60 kg N. Double it to 260 kg/ha for 50% efficiency [F68].
-- At 10,000 plants/ha, 260 kg/ha is about 26 g urea per plant (calculated) [F57, F68].
+- For a 16 t fresh roots/ha target (60 kg N, doubled for 50% fertilizer use efficiency), 260 kg/ha urea at 10,000 plants/ha is about 26 g per plant (calculated) [F57, F68].
 - In a worked example at 1 m × 1 m, the first split of N-P-K 15-15-15 is about 26.8 g per plant, applied 4–6 weeks after planting [F67].
 - In a cassava-maize intercrop, put 60–90 kg N/ha on the maize in three equal splits at 2, 4 and 6 weeks after planting [F66].
 - Do not apply fertilizer too late when conditions are dry. Uptake is then limited or can cause damage [F62].
@@ -64,7 +64,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Water: when it matters most, and how much
 - Best yield comes with 1,200–1,500 mm of rain, a mean temperature of 23–24 °C, and 2–3 months of dry season [F13].
-- A site with 2,500–3,000 mm of annual rain and 26–30 °C is wetter than that range [F13, F43].
+- Umucheum Etche (Rivers State, Nigeria) has 2,500–3,000 mm annual rain and 26–30 °C, above the 1,200–1,500 mm and 23–24 °C optimum; cassava tolerates heavy rain only where soil drains well [F13, F43].
 - Cassava tolerates heavy rain only if the soil is well drained [F21].
 - On waterlogged land, cassava can be grown on soil mounds or ridges high enough to keep the tuberous roots above the waterlogged soil [F61].
 
@@ -81,7 +81,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Yields to expect with poor and good care, and which varieties did best
 - Poor care: uneven spacing and no weed control lead to low root yields [F6]. The Pará average is 15.71 t [F12].
 - Good care, Baião, 1 m × 1 m, no fertilizer, 16 months: Inha 22.89 t/ha and Milagrosa 22.68 t/ha. Jurará Amarela gave 18.43 t/ha, not statistically different from these two [F9].
-- Starch: Inha 7.75 t/ha and Milagrosa 6.72 t/ha [F10].
+- Starch (abstract): Inha 7.75 t/ha and Milagrosa 6.72 t/ha; the results section gives 7.74 and 6.62 t/ha [F10].
 - Plant Inha and Milagrosa for flour and starch in Baião [F11].
 - Storage roots can reach 10 kg after one year under normal conditions [F19].
 - From cuttings, 3–10 fibrous roots become storage roots per plant, depending on variety [F20].
@@ -103,10 +103,10 @@ From a larger AI model's general knowledge, not from a quoted source.
 Reading: a piece passes only if both measures are met. The facts do not say how often this check is wrong.
 
 **Test 2: How many storage roots does a plant have? Tool: a hoe.**
-1. Choose one plant, since root rot cannot be seen from above ground [F18].
+1. Root rot is not visible above ground, and plants can look healthy while roots are severely rotted, so above-ground signs cannot rule it out [F18].
 3. Count the storage roots, the thick ones [F20].
 
-Reading: F20 gives 3–10 fibrous roots per cutting-grown plant that become storage roots, varying by variety [F20]. It does not state a normal range for storage-root counts, and a count outside that range is not explained by these facts.
+Reading: F20 gives 3–10 fibrous roots per cutting-grown plant that become storage roots, varying by variety [F20]. It gives no such range for seed-grown plants, and a count outside 3–10 is not explained by these facts.
 
 ## Write down
 - Date and place:

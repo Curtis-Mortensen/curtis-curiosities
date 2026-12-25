@@ -35,16 +35,16 @@ From a larger AI model's general knowledge, not from a quoted source.
 |---|---|---|
 | Loose soil such as damp sand, hand-dug | Line or support it before the sides cave. Do not leave it unlined past 5 m unless you have substantial experience with this soil. | [F31, F32] |
 | Trench 4 ft or deeper | Provide a ladder, stair or ramp within 25 ft of every worker. | [F41, F2, F3] |
-| Timber shoring, lowest cross brace more than 2.5 ft above trench bottom | Firmly embed the uprights or use a mudsill; embedded uprights allow at most 36 in from the lower brace to the trench bottom, and a mudsill at most 42 in. | [F47, F48] |
-| Cohesive soil, unconfined compressive strength 1.5 tsf or more, undisturbed | Classify as Type A, unless fissured, vibrated, disturbed or on a layered slope dipping into the cut at 4H:1V or steeper. | [F43, F46] |
+| Timber shoring, center of lowest cross brace more than 2.5 ft above trench bottom, with no sign of distress and no significant surcharge loads | Firmly embed the uprights or use a mudsill; with imbedded sheeting, at most 36 in from the lower brace to the trench bottom, and with a mudsill at most 42 in. | [F47, F48] |
+| Cohesive soil, unconfined compressive strength 1.5 tsf or more, undisturbed | Classify as Type A (by a competent person, based on at least one visual and one manual analysis), unless fissured, vibrated, disturbed or on a layered slope dipping into the cut at 4H:1V or steeper. | [F43, F46] |
 | Old well | Lower a lit lantern or candle. If it goes out, do not enter. If you enter, tie a rope on the entrant and have two strong workers on hand. | [F17, F18] |
-| Possible oxygen shortage, toxic fumes or flammable gas in the excavation | Test the air before employees enter excavations over 4 ft. Ventilate with blowers or fans, which may not be enough; use respirators where toxic gas or low oxygen requires. Keep flammable gas at or below 20% of its LFL. Retest as often as necessary. | [F6, F7, F39, F40] |
+| Possible oxygen shortage, toxic fumes or flammable gas in the excavation | Test the air before employees enter excavations over 4 ft. Ventilate with blowers or fans, which may not be enough; use respirators where toxic gas or low oxygen requires. Keep flammable gas at or below 20% of its LFL. Retest as often as necessary. Keep emergency rescue equipment present and attended, and allow no open-flame devices where flammable gas is found. | [F6, F7, F39, F40] |
 | Caving or groundwater seepage noted or suspected in an exploration shaft | Do not go below any part of the shaft where it occurs. | [F51] |
 
 ## Judging the soil and how deep is too deep without support
 - Have a competent person classify each soil deposit using at least one visual and one manual analysis. [F46]
 - Cohesive soil at 1.5 tsf or more is Type A, unless fissured, vibrated, previously disturbed, or on a layered slope dipping into the cut at 4H:1V or steeper. [F43]
-- Cohesive soil above 0.5 tsf and below 1.5 tsf is Type B. [F44]
+- Cohesive soil above 0.5 tsf and below 1.5 tsf is Type B. [F44] If it is under water, seeping or cracked, treat it as the weaker Type C.
 - Cohesive soil at 0.5 tsf or less is Type C. Type C also covers granular soils such as gravel, sand and loamy sand, submerged soil and soil with water freely seeping. [F45]
 - Unstable soil in an excavation under 5 ft deep must be supported. [F1]
 - Hand-dug holes: do not leave unlined more than 5 m unless you have substantial experience with this soil type. [F31]
@@ -55,21 +55,21 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Install shoring from the top down. [F9]
 - For timber shoring under the Construction Safety Order tables, with no sign of distress and no significant surcharge loads, if the center of the lowest cross brace is more than 2.5 ft above the trench bottom, firmly embed the uprights or use a mudsill. [F47]
 - With imbedded sheeting, keep the lower brace no more than 36 in from the trench bottom. With mudsills, the limit is 42 in. [F48]
-- Round shafts other than in hard compact soil: lag fully with 2 in material, supported by adjustable rings at no more than 4 ft intervals. [F50]
+- Round shafts other than in hard compact soil: lag fully with 2 in material, supported by adjustable metal or timber rings designed to resist the collapsing force, at no more than 4 ft intervals (or cased in an equivalently protective manner). [F50]
 - Do not rely on aluminum hydraulic shoring tables if vertical loads over 100 lb are placed on the centre of the cylinders (trenches under 20 ft deep). [F49]
-- Relining an open dug well: remove loose rock and chip away old mortar from the upper 3 m before pouring. [F22]
+- Relining an open dug well: before entering, lower a lantern or candle to check for lack of oxygen; enter only if it stays lit, and do not enter if it goes out. Tie a rope around the person entering. Then remove loose rock and chip away old mortar from the upper 3 m (10 ft) before pouring concrete. [F22]
 - Extend the new lining 70 cm (27½ in) above the original ground surface. [F23]
-- Overlap a concrete well cover 5 cm (2 in) over its opening and fit a lock. [F24]
+- Make the manhole cover overlap by 5 cm (2 in) and fit it with a lock. [F24]
 
 ## Bad air: testing, blowing and ropes
 - Test the air where oxygen deficiency or gases are possible. [F6]
 - Where toxic fumes or oxygen deficiency occur, blowers or station fans may sometimes solve the problem; respirators may also be necessary. [F7]
-- Keep flammable gas below 20% of its lower flammable limit, using ventilation if needed. [F39]
+- In trench excavations, keep flammable gas below 20% of its lower flammable limit, using ventilation if needed. [F39]
 - Keep retesting the air as often as needed while controls are in use. [F40]
 - For a well, run the lantern or candle test before entering. If the flame goes out, the well is dangerous to enter. [F17]
 - Tie a rope around anyone entering a well, and have two strong workers on hand to pull them out. [F18]
 - For lowering tools in hand-dug well construction, use 12 mm steel cable or 25 mm hemp rope. [F36]
-- New rope under favorable conditions: safe load is breaking strength divided by 4. [F33]
+- New rope under favorable conditions: safe load is breaking strength divided by 4. As rope ages or deteriorates, reduce safe loads to one-half of the values given. [F33]
 - Rope can lose up to half its strength as it ages. [F35]
 - For aged or deteriorated rope, halve the safe-load chart values. [F34]
 

@@ -21,7 +21,7 @@
 | If you see or measure | Do this | Facts |
 |---|---|---|
 | Soil below 8–10 °C | Wait before sowing; 8–10 °C is needed for good germination | [F15] |
-| Soil test: exchangeable potassium 150–200 mg/kg | Apply 30 kg/ha K2O | [F45] |
+| Soil test: mobile potassium 150–200 mg/kg (normative approach; applies only where mobile K is below 200 mg/kg) | Apply 30 kg/ha K2O | [F45] |
 | Soil test: potassium 100–150 mg/kg | Apply 45 kg/ha K2O | [F45] |
 | Soil test shows phosphorus is needed | Apply 7–8 kg/decare pure P (15–18 kg/decare triple superphosphate) | [F21] |
 | In irrigated sunflower, useful soil water falls to 50% | Irrigate back to field capacity (usually) | [F23] |

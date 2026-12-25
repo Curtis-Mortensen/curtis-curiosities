@@ -5,7 +5,6 @@
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
 ## Short answer
-- Pepper cuttings (Bengkayang variety, one Bulukumba study): take them from mother plants younger than about 3 to 4 years. Cut pieces with 2 to 3 nodes and slant both ends [F1, F2, F3].
 - Rain trigger: about 70 mm over 20 days in May to June sets shoots and flowers. Rain must keep falling until the fruit ripens [F16].
 - Critical window: a few days without rain between flowering and fruit maturity (16 weeks) gives low yield [F17].
 - Criollo chile (Tantoyuca, Veracruz): transplant when the rains arrive, November to January. Plant rows 50 cm between ridges and 30 cm between plants [F19, F23].
@@ -30,7 +29,6 @@
 Pepper cuttings (Indonesian study):
 1. Take shoots from mother plants younger than about 3 to 4 years [F1].
 2. Cut the shoot into pieces with a cutter, slanting the cut on both ends [F2].
-3. Use 2 to 3 nodes per cutting [F3].
 4. Prepare shallot extract by blending 300 g of shallots and straining the liquid [F5].
 5. Soak the cuttings in the extract for 12 hours before planting [F6].
 6. Test extract at 200, 400 or 600 mL per litre, plus a control without extract. The facts do not show which concentration grew best [F6, F7].
@@ -48,7 +46,7 @@ Criollo chile seedlings:
 No seed rate per area for pepper is given.
 
 ## Spacing and depth
-Tantoyuca criollo chile (planted with a traditional wooden stick tool called 'pistola'): rows with about 50 cm between ridges (camellones) and about 30 cm between plants [F23].
+Tantoyuca criollo chile (planted with a traditional stick tool called 'pistola'): rows with about 50 cm between ridges (camellones) and about 30 cm between plants [F23].
 
 Pepper spacing and planting depth are not in the facts.
 
@@ -60,7 +58,7 @@ No rates for manure, ash or legumes are in the facts.
 
 ## Water: when it matters most, and how much
 - Nursery: water once or twice a day, depending on how wet the medium is. No volume per cutting is given [F10].
-- Rain trigger: about 70 mm over 20 days in May to June [F16].
+- Rain trigger: about 70 mm over 20 days in May to June sets shoots and flowers. Rain must keep falling until the fruit ripens [F16].
 - Critical period: from flowering to fruit ripening, 16 weeks. Rain must keep falling until the fruit ripens [F16, F17].
 - General guide for pepper: 2000 mm a year spread evenly over the year [F15].
 - Bulukumba, Indonesia site: 800 to 1000 mm a year, 23 to 27 °C. This is background for that study only, not a rule for other sites [F13].
@@ -91,8 +89,7 @@ No drying time or storage method is given.
 
 ## Test it yourself
 Rainfall test, for the flowering and fruiting choice. Tools: a container with a millimetre scale and a notebook.
-1. Use the 70 mm over 20 days in May to June as the reference total [F16]. The facts describe no rain container or measuring method, and do not say to pick any 20-day span or to empty anything after rain.
-2. At the end of 20 days, read the total in mm [F16].
+2. The page gives no method for measuring rain totals or timing a reading; it only states the 70 mm over 20 days threshold [F16].
 4. If the total is less, the facts do not say what follows [F16].
 
 ## Write down

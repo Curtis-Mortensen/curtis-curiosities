@@ -11,7 +11,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Fruit picked up from ground where animals grazed can carry germs. Wash it, and heat the juice.
 
 ## Short answer
-- Plant while the trees are dormant. Buy 2-year trees in the Large grade, 6 to 7 feet tall with a trunk caliper of three-fourths inch or more. Buy spring-delivery trees from nurseries north of your site. [F36, F37]
+- Plant while the trees are dormant. Buy 2-year trees in the Large grade, 6 to 7 feet tall with a trunk caliper of three-fourths inch or more. For spring delivery, buy from nurseries north of your site (north and south are relative, not regional); trees long in transit may be injured unless carefully packed. [F36, F37]
 - In a Dutch polder trial, Cox's and Golden Delicious on M.9 were planted 2.5 m apart in the row, with 4 m between rows [F1]. For most conditions, space permanent trees 33 ft (2 rods) or 35-36 ft apart [F39].
 - On newly reclaimed clay polder with deep drainage, keep nitrogen at the lowest possible level, not exceeding about 50 kg N per ha [F2]. Where summer groundwater is high (to about 70 cm), N's yield benefit rises as leaf N falls below about 2.5% (Cox's Orange Pippin) or 2.3% (Golden Delicious) [F3].
 - Golden Delicious at 40-40 cm groundwater averaged 64.2 kg per tree per year with 2N and 46.7 kg with no N (1977-1980, Dutch polder trial) [F7].
@@ -20,18 +20,18 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Dangers
 - Apple scab on Jonica in the organic system (2000): 66.5% under strong pruning, 81.2% under weak pruning. [F14]
 - Powdery mildew on Elstar in the integrated system (2000): 18.7% under strong pruning, 19.8% under weak pruning. [F13]
-- Leaf miner (*Leucoptera malifoliella*) on Jonica, weak pruning, organic system: 7.4, no unit given. [F15]
+- Leafy-tree white moth (named 'lombosfa-fehérmoly' in the source) on Jonica, weak pruning, organic system: 7.4, no unit given. [F15]
 - Too much nitrogen causes excessive growth. [F2]
-- Branches crossing 5 to 6 inches apart near the trunk cause crowding and splitting. [F42]
+- On young apple trees, two branches crossing 5 or 6 inches apart near the body of the tree will in time cause crowding and splitting; remove one of them early. [F42]
 - Elstar in 2003 gave 1.6 kg per tree in blossom-thinning variant 14 and 3.2 kg in the unthinned control, in a low-yield year; the document suggests the lack of pollinator trees may be a cause [F33].
 
 ## The fork
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Leaf N below about 2.5% (Cox's Orange Pippin) or 2.3% (Golden Delicious), sampled from the 3rd to 5th leaf from the base of long shoots | Where summer groundwater is high (to about 70 cm), apply nitrogen fertiliser, keeping total at or under about 50 kg N per ha on new clay polder with deep drainage | Nitrogen raised yield more below these levels only under high summer groundwater; under deep drainage it gave little or no gain [F2, F3, F4] |
+| Leaf N below about 2.5% (Cox's Orange Pippin) or 2.3% (Golden Delicious), sampled from the 3rd to 5th leaf from the base of long shoots | Only where summer groundwater is high (to about 70 cm) did nitrogen give a clear yield gain; on new clay polder with deep drainage keep N at the lowest possible level, not exceeding about 50 kg N per ha | Under deep drainage N gave little or no gain, and at the highest rate sometimes a slight yield reduction; below these leaf N levels N raised yield more only under high summer groundwater [F2, F3, F4] |
 | Shallow, poorly drained ground, groundwater at 40-40 cm | In 1969-1976 Cox averaged 16.9 kg per tree per year with no N and 31.5 kg with 1N; yields were higher in 1977-1980 (32.1 kg with no N) | [F6] |
 | Two branches crossing 5 to 6 inches apart near the trunk on a young tree | Remove one of them early | Otherwise crowding and splitting occur [F42] |
-| Crop load at 100% | Reduce crop load; 70% and 40% were tested | Higher crop load lowers quality, mass, colour and ripening, more strongly in Kanzi [F24] |
+| Crop load at 100% | Crop loads of 70% and 40% were tested against 100%; no recommended level is given | Higher crop load lowers quality, mass, colour and ripening, more strongly in Kanzi [F24] |
 | Fruit ripeness unclear | Run the iodine starch test, rate on the Ctifl 1-10 scale, and check four times at 7-day intervals in the last month of fruit growth | [F17, F21, F22] |
 | Choosing fruiting wood | Favour buds on two-year-old wood | Highest fruit mass, earlier ripening and better colour than one-year lateral or terminal wood, in Kanzi and Cameo [F23] |
 
@@ -44,7 +44,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Trial trees: Cox's and Golden Delicious on M.9 rootstock, Dutch polder clay, were planted 2.5 m apart in the row, with 4 m between rows [F1].
 - The M 26 trial orchard used 4 x 1.5 m row and plant spacing. [F8]
 - For most conditions, space permanent trees 33 ft (2 rods) or 35 to 36 ft apart; some older northern growers prefer 40 ft. [F39]
-- Spacing of 25 to 28 ft apart each way is usually too close. [F38]
+- For permanent trees, spacing of 25 to 28 ft apart each way is, with few exceptions, too close. [F38]
 - A modified leader tree should carry six to ten scaffold branches along the central stem. [F43]
 - Train a modified leader to the leader type for the first four or five years, then treat it as an open head. [F44]
 - Light pruning brings young trees into bearing one to four years earlier than heavy pruning. [F45]
@@ -53,7 +53,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Feeding the soil with manure, compost, ash and legumes
 - Keep nitrogen at the lowest possible level, not above about 50 kg N per ha, on reclaimed clay polder with deep drainage. [F2]
 - The Pennsylvania station's apple-orchard fertilizer experiments generally used 8 or 10 pounds of acid phosphate per tree. [F40]
-- Apply 500 pounds of stable manure per tree per year to the manure group. [F41]
+- In the document's suggested demonstration arrangement (described as 'suggestive only'), Group 8 receives stable manure at 500 pounds per tree per year. [F41]
 
 ## Water: when it matters most, and how much
 - Cox's Orange Pippin at 40-70 cm groundwater (winter-summer range), with 1N (amount not given), gave 48.9 kg per tree per year (1977-1980 average; 1979-1980 averaged with and without chemical thinning). [F5]
@@ -69,11 +69,11 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Integrated copper hydroxide: 4 l/ha at green bud (10 April 2000). [F10]
 
 ## Yields to expect with poor and good care, and which varieties did best
-- Golden Delicious with 2N (amount not given) at 40-40 cm groundwater gave 64.2 kg per tree per year, against 46.7 kg with no N (1977-1980 average; 1979-1980 averaged with and without chemical thinning). [F7]
+- Golden Delicious with 2N (amount not given) at 40-40 cm groundwater gave 64.2 kg per tree per year, against 46.7 kg with no N (1977-1980 average; 1979-1980 averaged with and without chemical thinning; differences for this period not statistically tested). [F7]
 - Cox's Orange Pippin with 1N (amount not given) at 40-70 cm groundwater (winter-summer range) gave 48.9 kg per tree per year (1977-1980 average; 1979-1980 averaged with and without chemical thinning). [F5]
 - Cox's Orange Pippin at 40-40 cm groundwater, poorly drained and shallow, gave 16.9 kg per tree per year with no N, against 31.5 kg with 1N (1969-1976 average). [F6]
 - Cox's Orange Pippin at 40-40 cm groundwater with no N gave 32.1 kg per tree per year in 1977-1980 (1979-1980 averaged with and without chemical thinning). [F6]
-- Low-yield year: Elstar in 2003 gave 3.2 kg per tree unthinned, 1.6 kg under variant 14 (where yield fell as sulfur-lime concentration and frequency rose), and 1.0 kg with mechanical thinning (variant 1). [F33, F34]
+- Low-yield year: Elstar in 2003 (planting had no pollinator trees, which the document suggests as a cause) gave 3.2 kg per tree in the control, 1.6 kg under variant 14, and 1.0 kg with mechanical thinning (variant 1). The page interprets a general tendency of falling yield with rising sulfur-lime concentration and application frequency across variants. [F33, F34]
 - Within the Maribor trial, Kanzi and Cameo fruit from two-year-old wood did best. [F23]
 - Kanzi was more strongly reduced by high crop load than Cameo. [F24]
 - Scab-tolerant varieties planted were Topaz, Dalinbel and Santana, but yields were not ranked. [F35]
@@ -97,7 +97,7 @@ Reading: the scale runs 1 to 10, but the facts do not say which score means read
 1. Take leaf samples from the 3rd to 5th leaf counted from the base of long shoots. [F4]
 2. Compare leaf N with about 2.5% (Cox's Orange Pippin) or 2.3% (Golden Delicious), the thresholds found in the 1977–1980 Dutch trial on M.9 rootstock. [F3]
 
-Reading: in the Dutch trial, the yield gain from N fertiliser grew as leaf N fell further below the threshold (more for Cox's), but only where the summer water table was high (up to 70 cm); with deeper drainage, fertiliser gave no gain and sometimes a slight loss. [F3]
+Reading: in the Dutch trial, the yield gain from N fertiliser grew as leaf N fell further below the threshold (more for Cox's), but only where the summer water table was high (up to 70 cm); with deeper drainage, fertiliser gave no gain and sometimes a slight loss, mainly at the highest rate. [F3]
 
 ## Write down
 - Date and place:

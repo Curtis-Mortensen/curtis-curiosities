@@ -16,7 +16,7 @@
 - Close cracks or holes in the earth cover during the burn, because they let air in [F32].
 - Keep about 100 litres of water available before opening an earth kiln [F43].
 - Water may be needed to prevent ignition when unloading a miniature pit [F33].
-- Do not open a metal kiln until the contents are cold and the outside is cool to the touch. If the contents are still hot after 24 hours, the seal has failed and must be fixed [F65].
+- Do not open a metal kiln until the contents are cold and the outside is cool to the touch. If the contents are still hot after 24 hours, the kiln is not fully sealed and sealing must be achieved. If charcoal is still alight when opened, reseal it for a further cooling period, and remove charcoal immediately once the seal is broken [F65].
 
 ## Building and firing an earth mound, pit or drum kiln
 
@@ -31,9 +31,7 @@
 - Casamance kiln only: when the smoke starts to diminish and turns blue, remove the chimney and seal the mound [F51].
 
 **Large earth pit**
-1. Load logs of 2.4 m or less. Lay about five crosswise logs on the pit floor, then four full-length logs on top as a crib that lets hot gas pass under the charge [F26].
 2. Fill the gaps between logs with branches and small wood [F27].
-3. Carbonisation starts at about 280 °C and takes 20 to 30 days. The wood shrinks to 50 to 70% of its original volume [F29].
 4. Close the earth covering's cracks and keep people off it (see Dangers) [F31, F32].
 5. Judge the end of the burn when the earth covering has sunk from one end to the other. Then seal the openings [F35].
 
@@ -44,12 +42,11 @@
 1. Choose a well-drained, roughly levelled site about 3 m in diameter, close to the wood supply [F54].
 2. Cut wood to 450 to 600 mm long and up to 200 mm in diameter [F55].
 3. If the maximum yield of charcoal is wanted, fell, cut and stack the wood at least three weeks before kilning [F56].
-4. Fill one kiln with about 7 stacked cubic metres of wood. Two experienced men can load it in about two hours [F57, F58].
-5. Light it and let it burn freely for about 30 minutes, until the bottom section at each lighting point is too hot to stand close to [F59].
+4. Fill one TPI metal kiln with about 7 stacked cubic metres of wood. Two experienced men (2-3 man operation) can load it in about two hours [F57, F58].
+5. With all four steam release ports in the cover open, light the four lighting points (windward ones last) and let it burn freely for about 30 minutes, until the bottom section at each lighting point is too hot to stand close to [F59].
 6. Once the reverse draught is set, each chimney should show thick white smoke 15 to 30 minutes later [F60].
 7. Some time during carbonisation, usually 8 to 10 hours after lighting, move the smoke stacks to the adjacent air channels [F61].
-8. Before sealing, check that the wall is about 150 to 200 °C. A water spot should evaporate at once with a spitting noise [F63].
-9. Seal the kiln and let it cool, usually 16 to 24 hours. Open it only when it is cold to the touch: if it is still hot after 24 hours, seal it again and wait [F64].
+8. At the end of charring (smoke from all chimneys bluish and almost transparent, usually 16-24 hours after lighting), and before sealing, the whole kiln surface should be very hot (150-200 °C); a water spot should evaporate at once with a spitting noise [F63].
 
 ## How much charcoal a load of wood gives
 
@@ -61,7 +58,7 @@
 | Village mound, air-dry fuelwood, more common | 1 t per 6 t wood | [F45] |
 | Casamance mound, Senegal | 120 kg per stere of fuelwood | [F46] |
 | Metal kiln (TPI), average across seven countries, dry basis incl. fines | 26% | [F68] |
-| Oil drum kiln, 45 gallon, one operator | up to 30 kg per drum | [F69] |
+| Oil drum kiln, 45 gallon, one experienced operator cycling ten drums twice a day | up to 30 kg per drum per day | [F69] |
 | Brick kiln, best case, well-dried wood | 1 t per 4.5 t wood | [F70] |
 
 - One cubic metre of solid wood is about 750 kg of fuelwood at 40% moisture [F72].
@@ -82,9 +79,9 @@
 
 | Colour | Temperature | Tool | Facts |
 |---|---|---|---|
-| Light straw | about 430 °F | 130 point carbon lathe tools | [F1] |
-| Dark straw | about 470 °F | 120 point carbon taps and dies | [F2] |
-| Purple gray | about 530 °F | 75–95 point carbon chisels and blacksmiths' tools | [F3] |
+| Light straw (tempering colour of hardened steel) | about 430 °F | 130 point carbon lathe tools | [F1] |
+| Dark straw (tempering colour of hardened steel) | about 470 °F | 120 point carbon taps and dies | [F2] |
+| Purple gray (tempering colour of hardened steel) | about 530 °F | 75–95 point carbon chisels and blacksmiths' tools | [F3] |
 | Full blue, daylight | about 560 °F | Clean metal, judged by eye; lighting and oil films change what is seen | [F13] |
 | Blue, average of five sources | about 572 °F | Carbon steel | [F16] |
 | Very dark blue, daylight | about 600 °F | Clean metal, judged by eye; lighting and oil films change what is seen | [F13] |
@@ -99,10 +96,10 @@
 |---|---|---|
 | Cherry red, tool-steel hardening heat | 1300–1400 °F | [F4] |
 | Cherry red, high-speed steel before fast heating | about 1,400 °F | [F23] |
-| Red visible in the dark | about 752 °F | [F14] |
-| Yellow-white | about 2,372 °F | [F15] |
-| White welding heat | about 2,552 °F | [F15] |
-| Full white, high-speed steel cutting tools | 2,200–2,250 °F | [F23] |
+| Red visible in the dark | about 752 °F | Judged by eye; approximate, depends on light | [F14] |
+| Yellow-white | about 2,372 °F | Judged by eye; approximate, depends on light | [F15] |
+| White welding heat | about 2,552 °F | Judged by eye; approximate, depends on light | [F15] |
+| Full white, high-speed steel cutting tools | 2,200–2,250 °F, until the tool starts to sweat at the cutting face | [F23] |
 
 - Colour readings are approximate and depend on light [F14].
 
@@ -129,7 +126,7 @@
 - Keep a thick bed of coke under the piece being heated. Regulate the blast so the centre of the fire does not burn out at once [F12].
 - Make a fire poker from 3/8-inch round stock, 26 inches long, with a loose eye on one end for a handle [F11].
 - Make crucible steel by melting small pieces of Norway or Swedish iron with charcoal in a graphite or clay crucible, then pouring into moulds [F10].
-- Charge each crucible with about 40 lb of best puddled iron [F18].
+- Charge each crucible with about 40 lb of best puddled iron and about 40 lb of clean mill scrap, plus alloys and charcoal to match the desired analysis [F18].
 - Lower the covered crucible into a melting hole surrounded by burning coke. The metal becomes a quiet white-hot liquid in about four hours [F19].
 
 ## Still unknown

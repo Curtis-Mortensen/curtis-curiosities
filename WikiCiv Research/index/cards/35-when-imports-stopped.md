@@ -15,7 +15,7 @@
 ## Dangers
 
 - In Gaza, as the document describes, collapse of sanitation and water systems produced conditions where hunger overlapped with toxins, dehydration and infectious disease [F21].
-- Tuberculosis rates rose sharply where shelters were crowded and not disinfected [F14].
+- In besieged Leningrad, tuberculosis rose sharply where bomb shelters were crowded and not disinfected [F14].
 - In the Netherlands in 1945, injury and poisoning made up 18% of all deaths, up from 14.8% in 1944 [F41].
 - Among epilepsy patients in Iran surveyed in February 2019, 36% of those with significant hardship getting drugs reported worsening seizures, against 22% of those without hardship [F31].
 - Famine in pregnancy can alter metabolic pathways even when birth weight is normal [F23].
@@ -26,7 +26,7 @@
 |---|---|---|
 | Extra ration coupons you hold, but shops lack goods | Coupons may go unredeemed when goods are short; in besieged Leningrad, supplementary rations often could not be realised [F18] | F18 |
 | Water supply or sanitation failing | Keeping water and sanitation working matters: in Gaza, their collapse went with hunger overlapping dehydration, toxins and disease [F21] | F21 |
-| Crowded shelter with no disinfection | Reduce crowding and disinfect; tuberculosis rose sharply in this setting [F14] | F14 |
+| Crowded shelter with no disinfection | Crowding in shelters and lack of disinfection contributed to a sharp rise in tuberculosis in besieged Leningrad; the page does not show that reducing crowding or disinfecting prevents it [F14] | F14 |
 | Workers' bread ration falling | Leningrad set up 153 therapeutic canteens: 89 inside plant premises and 64 open-type; workers were 72.8% of diners [F16, F17] | F16, F17 |
 | Imported antiepileptic drug supply cut, domestic version available | Hardship was higher among patients on imported drugs (72% vs 30% on domestic drugs); this association does not show that switching would help [F32] | F32 |
 | Pregnant or breastfeeding women, shortage deepening | Do not assume extra rations will last; they became unsustainable at the famine peak [F45] | F45 |
@@ -83,7 +83,7 @@ Tools: every supplementary coupon you hold, a notebook, and a list of goods the 
 Tools: a kitchen scale that reads in grams.
 
 1. Note the daily bread ration for a worker in grams; in Leningrad it was 800 g in September 1941 [F9].
-2. Read the result: in Leningrad, a worker's ration fell from 800 g to 250 g in about two months [F9]. Compare your weights with those points.
+2. Read the result: in besieged Leningrad, a worker's daily bread ration fell from 800 g in September 1941 to 250 g by November 1941, which led to rapid loss of work capacity for many workers [F9]. This is one city's record for industrial workers, not a benchmark for body weight or for other places.
 
 ## Write down
 

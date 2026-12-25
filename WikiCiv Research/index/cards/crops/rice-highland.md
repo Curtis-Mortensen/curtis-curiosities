@@ -14,7 +14,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Short answer
 - Upland rice before terracing averaged 142 kg/rai at Doi Om Pai, Mae Chaem, Chiang Mai [F10]. Shifting-cultivation plots above 800 m in Mae Tuen, Omkoi, averaged 354.8 kg/rai per year [F5].
 - Terracing sloping highland fields in northern Thailand can double rice yield [F11].
-- Test seed first: count 100 seeds per rag and accept seed at 80% germination or more [F35, F36].
+- Test seed first: count 100 seeds per rag on 3–5 rags, average the rates; 80% or more is generally considered acceptable, and at 60–80% more seed must be nursed [F35, F36].
 - Start pre-germinating 3–4 days before sowing. Soak seed in clean water for 24 hours after floaters are removed, then incubate about 3 days [F32, F33, F34].
 - Apply 40 kg/ha each of N, P and K as nutrient (not fertilizer) under most local conditions; there is no single recommendation for all situations [F42].
 
@@ -28,7 +28,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## The fork
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Rag test germination of 80% or more | Accept the seed for sowing | F36 |
+| Rag test germination of 80% or more | Generally considered acceptable; average 3–5 rags; at 60–80%, nurse more seed to compensate | F36 |
 | Dry-bed nursery beds starting to dry | Water them; even one dry day can seriously impair growth | F41 |
 | Plot above 800 m in Mae Tuen | Yield was higher there in this survey (averaged 354.8 kg/rai, versus 234.91 kg/rai below 700 m); the gap may reflect farming practices and other factors, not elevation alone | F5, F8 |
 | Sloping field, slope 14–52% | Build terrace paddies 10–15 m long; width (trial plots were 2–4 m) depends on slope and topsoil depth; cut bunds from the higher bund, no deeper than half the B-horizon topsoil | F16, F17 |
@@ -56,9 +56,9 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Stand fertilizer bags on wooden pallets in a dry, well-ventilated room [F43].
 
 ## Water: when it matters most, and how much
-- Most critical: flowering after 15 September in Bac Kan, where drought risk is high [F1].
+- Sensitive period: flowering after 15 September in Bac Kan, where drought risk is high based on 1980–1995 rainfall analysis [F1].
 - Keep dry-bed nurseries from drying out, even for one day [F41].
-- On porous terrace soils, water stands only overnight. Runoff from a catchment 6–30 times the paddy area supplies it [F18].
+- On very porous highland soils dug into terraces, water stands only overnight; infiltration exceeds the runoff collected from the catchment [F18].
 - Terrace soil dries out about 5 days later than neighbouring upland plots [F19].
 
 ## Weeds, pests and disease: signs, losses, and control by hand
@@ -69,10 +69,10 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Select seed plants by stem, leaf colour, hill shape, tillering, panicle, grain count and grain fullness. Keep only the selected hills apart as seed [F24].
 
 ## Yields to expect with poor and good care, and which varieties did best
-- Poor or unterraced upland: 142 kg/rai at Doi Om Pai, before terracing [F10].
+- Unterraced upland (สภาพไร่) at Doi Om Pai averaged 142 kg/rai, before terracing [F10].
 - Upland fields in Bac Kan averaged 545 kg/ha in field 1 (3 years of cultivation after forest type 3) and 1,010 kg/ha in field 2 (4 years after forest type 4) [F2].
 - Shifting cultivation by elevation, Mae Tuen: above 800 m 354.8 kg/rai; 701–800 m 266.6 kg/rai; below 700 m 234.91 kg/rai, per year [F5, F7, F8].
-- Converting sloping upland to terraces: yield could be doubled; soil fertility improvement added a further 25%, and switching to recommended highland cultivars a further 50% [F11].
+- Converting sloping upland to terraces (upper northern Thailand): yield could be doubled; soil fertility improvement further increased it by 25%, and switching to recommended highland cultivars increased it by 50% [F11].
 - New terraces at Samoeng, about 800 m: Chainat 1 759, กข39 688, PTT1'02-SPT-G1 667, Sanpatong 1 656, Pathum Thani 1 642 kg/rai. These are lowland varieties, compared with local highland varieties [F12].
 - Pulu Mandoti, Desa Kendenan (whole-village averages, not split by care or variety): 3.9 t/ha in 2019, 3.2 t/ha in 2020, highest 4.8 t/ha in 2022 [F22, F23].
 
@@ -86,7 +86,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Test it yourself
 Rag Doll germination test (tools: 3–5 rags, seed, a counter).
 1. Count exactly 100 seeds for each rag. Use 3–5 rags [F35].
-3. Read the result: 80% or more is generally acceptable for sowing [F36]. At 60–80%, nurse more seed than usual; below 60%, the rice should probably not be used for seed [F36]. At 50%, the source's extreme example says nurse twice as much seed [F37].
+3. Read the result: 80% or more is generally acceptable for sowing [F36]. At 60–80%, nurse more seed than usual; below 60%, the rice should probably not be used for seed, unless the source's cut-off exception applies (text not shown in excerpt) [F36]. At 50%, the source's extreme example says nurse twice as much seed [F37].
 4. Accuracy and how often the test misleads are not given in the facts [F35].
 
 ## Write down

@@ -16,7 +16,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Short answer
 
-- Before splinting, check the pulse beyond the injury and capillary refill. Refill slower than 3 seconds indicates poor perfusion. [F26, F3]
+- Before and after splinting, check the pulse beyond the injury and capillary refill. Refill slower than 3 seconds indicates poor perfusion. [F26, F3]
 - Do not ask or encourage the person to move the injured part to find out if it is broken. [F2]
 - If the limb is visibly deformed and pulses beyond the fracture are weak or absent, straighten it first, then splint. [F36]
 - Make the splint long enough to cover the joints above and below the fracture. Use at least four ties, two above and two below, if possible. Tie square knots away from the body. [F4, F5]
@@ -27,7 +27,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Shock signs: a weak, rapid pulse over 100 per minute [F51], or cold sweat with pale, cold, damp skin [F52].
 - Heavy internal bleeding can cause shock even though it cannot be seen. [F54]
 - Do not use wire or narrow cord to hold a splint; it can damage tissue and act as a tourniquet. [F11]
-- Do not leave a tourniquet on for more than 2 hours without consulting an advanced provider. [F32]
+- Do not leave a tourniquet on for more than 2 hours without consulting an advanced provider; the stated plan is to release it for 10 minutes every 2 hours, re-applying only if bleeding resumes. [F32]
 - Do not soak plaster in warm water; the heat given off as it sets may burn the patient. [F47]
 - Never give anything by mouth to an unconscious person. [F60]
 
@@ -36,18 +36,18 @@ From a larger AI model's general knowledge, not from a quoted source.
 | If you see or measure this | Do this | Facts |
 |---|---|---|
 | Limb visibly deformed, pulse beyond the fracture weak or absent | Straighten (reduce) the fracture first, then splint | [F36] |
-| Limb cold, pale, with no pulse, or capillary refill slower than 3 seconds | Rapid re-alignment (reduction) of the limb to restore circulation; if still no perfusion, splint and plan rapid handover/transfer; if re-alignment is not possible, hand over to an advanced provider | [F37, F26] |
+| Limb cold, pale, with no pulse, or slow or no capillary refill | Rapid re-alignment (reduction) of the limb to restore circulation; if still no perfusion, splint and plan rapid handover/transfer; if re-alignment is not possible, hand over to an advanced provider | [F37, F26] |
 | Child with supracondylar humerus fracture; radial pulse weakens as elbow bends | Straighten the forearm until the pulse returns; posterior splint at 120 degrees, or the position that keeps the pulse intact; if circulation is still in question or reduction is unsatisfactory, treat in olecranon or Dunlap's traction | [F39, F43] |
 | Non-displaced olecranon fracture (elbow) | Splint with the elbow bent at 90 degrees | [F44] |
 | Fractured collarbone | Apply two belts, a sling, and a cravat | [F9] |
-| Bleeding that does not respond to direct pressure or packing | Pad the skin, tighten a tourniquet until distal pulses disappear, re-assess bleeding, and document the time applied; do not leave it on more than 2 hours without consulting an advanced provider | [F31, F32] |
+| Bleeding that does not respond to direct pressure or packing | Pad the skin, tighten a tourniquet until distal pulses disappear, re-assess bleeding, plan to release for 10 minutes every 2 hours, and document the time applied; do not leave it on more than 2 hours without consulting an advanced provider | [F31, F32] |
 | Suspected back or neck injury, with no immediate life-threatening danger such as fire or explosion | Do not move the casualty | [F12] |
 
 ## Checking for a break, blood flow and feeling
 
-1. Check for life-threatening problems, including severe bleeding, within 1 minute. [F17]
+1. In a graded exercise on a simulated non-critical patient, check and treat life-threatening conditions (responsiveness, breathing, circulation, severe bleeding) within 1 minute. [F17]
 2. Look for signs of fracture: deformity, tenderness, swelling, pain, inability to move the part, protruding bone, bleeding, or discoloured skin at the site. [F1]
-3. Do a head-to-toe check for deformities, contusions, abrasions, penetrations, burns, tenderness, lacerations, or swelling. [F25]
+3. In a graded exercise on a simulated non-critical patient, do a head-to-toe check for deformities, contusions, abrasions, penetrations, burns, tenderness, lacerations, or swelling. [F25]
 4. Check pulses beyond the injury, capillary refill, and sensation before and after any dressing or splint. [F27, F3]
 5. Capillary refill slower than 3 seconds indicates poor perfusion. [F26]
 6. For a humeral shaft fracture, check radial nerve function before and after reduction. [F41]
@@ -109,7 +109,7 @@ Test 1: Limb circulation (decides whether to straighten first or treat as no per
 1. Look at the limb: is it cold, pale, or discoloured? [F37, F1]
 2. Feel for the pulse beyond the fracture. [F3]
 3. Time capillary refill in seconds. [F26]
-4. Read the result. If the limb is visibly deformed and the pulse beyond the fracture is weak or absent, first straighten it, then splint. [F36] If there is no perfusion (limb cold, pale, no pulse, slow or no capillary refill), rapid re-alignment is required to restore circulation; if there is still no perfusion after re-alignment, splint and arrange rapid transfer to a specialist unit. [F37, F26]
+4. Read the result. If the limb is visibly deformed and the pulse beyond the fracture is weak or absent, first straighten it, then splint. [F36] If there is no perfusion (limb cold, pale, no pulse, slow or no capillary refill), rapid re-alignment is required to restore circulation; if there is still no perfusion after re-alignment, splint and arrange rapid transfer to a specialist unit. If you cannot re-align the limb, rapidly hand over or transfer to an advanced provider. [F37, F26]
 5. Repeat the pulse check after splinting. [F3]
 
 Test 2: Tie tightness. You need one fingertip.

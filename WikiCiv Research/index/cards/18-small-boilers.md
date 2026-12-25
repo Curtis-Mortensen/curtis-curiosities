@@ -7,12 +7,12 @@
 ## Short answer
 - **If the water is too low, do not add water and do not touch the safety valve.** Draw the fire. If it is too hot to draw, smother it with fresh coal, damp ashes, clinkers or soil. Open the furnace doors and close the ash-pit doors. Do not blow off steam suddenly. If the feed is already working, or the throttle is open, leave it as it is for a short time [F901].
 - Keep the water at or above the safe level, about 2.5 inches above the top row of flues, and blow out the water gauge every time you come in front of the boiler. [F93, F50]
-- Test a new boiler with water at 200 pounds per square inch (psi) before accepting it. During inspection, keep steam at no more than two-thirds of the test pressure, about 133 psi for a 200 psi test. [F21, F22]
+- Test a new boiler with water at 200 pounds per square inch (psi) before accepting it. When preparing for steam-boiler inspection, allow steam at no more than two-thirds of the hydrostatic pressure; the source gives no psi figure for that inspection. [F21, F22]
 - Examine boilers and fittings at least once every fourteen months under the Factory Act of 1895 [F81]. Another source says twice a year [F95].
 
 ## Dangers
 - Low water overheats plates and tubes, and furnace crowns can fail to bear working pressure. [F31, F37, F45]
-- When water is low in an overheated boiler, do not open the safety valve; it may relieve pressure on superheated water and cause it to burst into steam and explode. [F101]
+- When water is low in an overheated boiler, do not open the safety valve; it may relieve pressure on superheated water and cause it to burst into steam and explode. Instead, close all dampers, bank the fire, and let the boiler cool before adding fresh water; do not dash cold water on the fire. [F101]
 - Cold water on hot plates fractures them, and cold water into a hot boiler is the main cause of vacuum. [F97, F54]
 - Never remove a manhole cover while the boiler still has pressure. One case had 15 pounds still inside. [F62]
 - Do not enter a boiler that has been idle for weeks or months until you have removed the manhole and handhole plates and thrown water into it to ventilate it. [F32]
@@ -82,13 +82,13 @@
 
 | Plate thickness after corrosion | Status | Facts |
 |---|---|---|
-| 1/8 inch | Can blow out, but only where corrosion is local and surrounded by sound plates (one Sheffield 1865 case) | [F33] |
+| 1/8 inch | May blow out without displacing the boiler only where corrosion is local and surrounded by sound plates of sufficient strength (one Sheffield 1865 case); the page then warns 'even under such circumstances' the danger is not cleared (rest of sentence cut off) | [F33] |
 | 1/16 inch (in some places much less) | In one Nuneaton case, along the rupture line, the boiler was quite unfit for ordinary working pressure | [F34] |
 
 - Keep scale and mud off the heating surfaces. They stop water reaching the plate and cause seams to leak and the crown sheet to bulge. [F76]
 - Bolts used to repair seams instead of rivets leak, and the leakage corrodes the plate. [F35]
 - Blow sediment from the mud drum through the bottom blow-off at least once a day. [F4]
-- Blow off mud only when pressure is not over 15 or 20 pounds. [F98]
+- Mud or sediment can be blown off by opening the valve from the mud drum or the firebox at the bottom of the boiler when the pressure is not over 15 or 20 pounds. [F98]
 - When the pressure has run down, let the water blow out for less than a minute, until it drops out of sight in the gauges (about 2.5 inches). [F99]
 - While running, never blow off more than one gauge of water at a time, and never leave the blow-off valve. [F100]
 - After blowing out, shut the blow-off cock before refilling so water cannot siphon back out. [F58]

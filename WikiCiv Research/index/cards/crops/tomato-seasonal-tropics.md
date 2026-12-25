@@ -15,7 +15,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Short answer
 
 - In Zulia, Venezuela, avoid planting Río Grande in May to July, when constant high temperatures reduced vegetative growth and fruit did not set [F5].
-- Space plants 0.8 m x 0.5 m, about 25,000 plants per hectare [F9], or 1 m between rows and 0.6 m within rows [F40].
+- Space plants 0.8 m x 0.5 m, about 25,000 plants per hectare [F9] (Ibadan trial, well-drained soil), or 1 m between rows and 0.6 m within rows [F40] (Goiás organic trial).
 - Apply NPK 15-15-15 at 6 g per plant, in a ring 5 cm from the base, two weeks after transplanting [F10].
 - Handweeding or mulching raised fruit yield over unweeded plants by 152-237% in 1998 and 188-202% in 2004 (Ibadan), where unweeded plots yielded 2.7 t/ha in 1998 and 4.2 t/ha in 2004 [F16, F17].
 - Improved varieties averaged 2292.324 kg/ha in a Burundi farmer survey, against 1776.775 kg/ha for traditional varieties [F26, F27].
@@ -25,7 +25,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Excessive heat reduces flowering, pollination, fruit production and fruit quality [F24].
 - Prolonged drought causes water stress, slower growth, poor pollination and more disease [F23].
 - Excessive rain can encourage fungal diseases [F25].
-- Tuta absoluta larvae enter fruit under the calyx; infested fruit falls and rots quickly [F35].
+- Tuta absoluta larvae generally enter fruit under the calyx (they can also enter at the fruit's terminal end or through parts touching leaves); infested fruit usually falls and rots quickly [F35].
 - Tuta absoluta caused 76% yield loss in Sudanese greenhouses in 2010 [F33].
 - Corrosive sublimate is deadly if taken internally; handle it with extreme caution [F72]. For anthracnose, long rotations and hot-water seed treatment (122°F for 25 minutes) are very helpful [F45].
 - Keep a separate sprayer for weed killers such as 2-4D, and never use it for fungicides [F48].
@@ -34,12 +34,12 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Planting would fall in May to July in Zulia, Venezuela | Plant in another month. Shade under tree canopy increased plant height and leaf area but did not affect fruit set, so it does not solve this | F5, F6 |
+| Planting would fall in May to July in Zulia, Venezuela (for cultivar Río Grande) | Plant in another month. Under a Cují tree canopy, shade increased plant height and leaf area but did not affect fruit set, so it does not solve this | F5, F6 |
 | Soil is sandy, or a dry period follows establishment | Cover the ground around plants with pine needles, straw or old leaves | F69, F70 |
-| Organic trial practice: one manual weeding about 30 days after transplanting | Hand-weed once; hoe no closer than one foot from plants to avoid root pruning | F43, F55 |
+| Organic trial practice: one manual weeding about 30 days after transplanting | The trial did one weeding at about 30 days; the page does not say one is enough. Hoeing or cultivating should be done no closer than one foot from plants to avoid root pruning | F43, F55 |
 | Tender shoot tips or petiole-leaf angles are attacked by Tuta absoluta larvae | Treat only when a threshold is reached and treatment is necessary | F36, F37 |
-| Leaf spot first appears | Spray 4-4-50 Bordeaux as soon as it appears; repeat every two or three weeks, two to five times depending on the danger from the disease | F63, F62 |
-| Brown streak under the bark of the main stem, found by slicing near the soil line | Suspect Fusarium wilt (infection occurs only at soil temperatures of 75-85°F); plant a resistant variety such as Manalucie, Homestead, Indian River or Roma; plant only where no diseased plants grew for at least three years, since rotation alone is of little value | F51, F59, F68 |
+| Leaf spot first appears | Spray 4-4-50 Bordeaux as soon as it appears; repeat every two or three weeks, two to five times depending on disease danger. Use the mixture within a few hours of mixing. For late sprayings where fruit sediment is undesirable, ammoniacal copper carbonate solution may be used instead | F63, F62 |
+| Brown streak under the bark of the main stem, found by slicing near the soil line | Suspect Fusarium wilt (infection occurs only when soil temperatures reach 75-85°F); walnut wilt is often confused with it, so confirm the diagnosis; plant a resistant variety such as Manalucie, Homestead, Indian River or Roma; plant only where no diseased plants grew for at least three years, since rotation alone is of little value | F51, F59, F68 |
 | Fruit shows point rot or blossom-end rot | Water evenly; avoid excess nitrogen; use superphosphate-rich fertilizer such as 4-12-4 | F70, F71, F54 |
 
 ## When to sow or plant, and how much seed
@@ -55,7 +55,7 @@ Seed quantity is not covered by the facts.
 
 - Space plants 0.8 m x 0.5 m, about 25,000 plants per hectare, in Ibadan, where the soil was well-drained [F9].
 - Plant 1 m between rows and 0.6 m within each row [F40].
-- Surveyed Senegal fields ranged from 3 to 13 plants per square metre, averaging about 6.8 [F31, F30].
+- Some surveyed Senegal plots had only 3 plants per square metre and one had 13; the average was about 6.8 plants per square metre [F31, F30].
 
 Planting depth is not covered by the facts.
 
@@ -73,7 +73,7 @@ Manure, compost, ash and legumes are not covered by the facts.
 - Water potted plants in bags every morning; the volume is not given [F3].
 - Irrigate to keep soil moisture constant where irrigation is possible [F52].
 - Water evenly; a shortage during fruit growth promotes point rot, which is worst in sandy, drier soils and in hot, dry periods [F70].
-- For wood-chip or grass mulch in the Ibadan trial, apply to 2 cm thickness at two weeks after transplanting [F11].
+- For wood-chip mulch in the Ibadan trial, apply to 2 cm thickness at two weeks after transplanting, once [F11]; grass mulch was also applied to 2 cm at 2 WAT, but in 3 splits because of rapid decomposition [F11].
 - In the Ibadan trial, grass mulch was applied in three splits because it decomposed quickly; wood-chip mulch was applied once [F12].
 - In the Ibadan trial, grey-on-black plastic mulch was laid just before transplanting with the grey side up [F13].
 
@@ -102,7 +102,7 @@ Manure, compost, ash and legumes are not covered by the facts.
 - Spray on bright, dry days, with a thin, even coat [F66].
 - Begin fungicide when the first cluster's fruits become visible after blossom drop [F47].
 - Apply dusts on damp foliage in early morning or late evening, when there is little wind [F49].
-- Treat seed in hot water at 122°F for 25 minutes against anthracnose [F45].
+- As part of anthracnose control, used together with long rotations, treat seed in hot water at 122°F for 25 minutes [F45].
 - Fusarium wilt infects only when soil reaches about 75°F to 85°F [F50].
 - Rotate so susceptible plants do not grow in infected soil more often than once every four to six years, against bacterial wilt [F67].
 
@@ -110,9 +110,9 @@ Manure, compost, ash and legumes are not covered by the facts.
 
 - Nigerian national reports give 15-20 t/ha in the southern forest zone and up to 60 t/ha in the northern savanna zone; these are not trial results [F18].
 - Unweeded control in Ibadan trials gave the least total fruit yield: 2.7 t/ha in 1998 and 4.2 t/ha in 2004 [F16].
-- Good care, mulching or hand weeding, raised fruit yield compared with unweeded control by 152-237% in 1998 and 188-202% in 2004 [F17].
+- Mulch types and hand weeding raised fruit yield compared with unweeded control by 152-237% in 1998 and 188-202% in 2004 (range across all mulch and hand-weeding treatments) [F17].
 - Improved varieties averaged 2292.324 kg/ha and traditional varieties 1776.775 kg/ha in Mutumba commune, Burundi [F26, F27].
-- Conventionally grown Débora fruit averaged about 17.6% more mass than organic fruit in a 2009 study (location not given in the quoted text); this is fruit mass, not yield [F44].
+- Conventionally grown Débora fruit averaged about 17.6% more mass than organic fruit in a 2009 study in Goiânia; this is fruit mass, not yield [F44].
 - Resistant varieties against Fusarium wilt include Manalucie, Homestead, Indian River and Roma (pear type) [F59].
 
 ## Harvesting, drying and storing
@@ -132,7 +132,7 @@ Tools: bags or pots, stakes, tape measure, notebook, a tree with canopy.
 - Sow 5 seeds per polyethylene bag (25 kg capacity); complete germination occurred by day four [F1].
 2. When seedlings emerge, remove the tallest and smallest, leaving one uniform plant per bag [F2].
 4. Water every morning [F3].
-5. Apply an N, P, K fertilizer about 5 weeks after germination [F4].
+5. Apply an N, P, K fertilizer about 5 weeks after germination; the dose is not given [F4].
 
 Reading: if shaded plants are taller and have more leaf area than sun plants, shade favoured growth in this Zulia trial [F6]. The facts do not say how often this result would be wrong.
 

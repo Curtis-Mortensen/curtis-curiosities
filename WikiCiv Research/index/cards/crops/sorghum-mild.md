@@ -12,8 +12,8 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Short answer
 - In a 2000–2001 Antalya forage trial, sorghum was sown at 1.5 kg seed per decare (kg/da) [F1]. For hand-sown sweet sorghum, the Çanakkale irrigated trial set 17,500 plants per decare on 70 cm rows [F46, F47].
-- Sow 2–3 cm deep [F34]. When plants are about 15 cm tall, thin to 10 cm within the row [F19, F20].
-- In one Antalya second-crop trial (single location, two seasons), sorghum gave about 7,327 kg/da green and 1,654 kg/da dry forage [F6, F5]. Sorghum grain yielded 238.8 kg/da against 786.3 kg/da for maize in the same trial [F7].
+- Sow 2–3 cm deep [F34, F19]. In one Çukurova 2021 trial, plants about 15 cm tall were thinned to 10 cm within the row [F19, F20].
+- In one Antalya second-crop trial (multiple years; the page does not give the number of locations), sorghum gave about 7,327 kg/da green and 1,654 kg/da dry forage [F6, F5]. Sorghum grain yielded 238.8 kg/da against 786.3 kg/da for maize in the same trial [F7].
 - Sow 10 days to 2 weeks after the local average date for planting corn [F67]; do not sow too early, since seed germinates poorly and plants grow poorly in cold soils. In San Antonio, sow in early March [F69].
 - Harvest whole-crop forage at about 35% dry matter [F43].
 
@@ -42,15 +42,15 @@ From a larger AI model's general knowledge, not from a quoted source.
 - In San Antonio, sow in early March [F69].
 - Early May sowing with nitrogen at 3–5 leaves was suggested for sweet sorghum, but this is a literature recommendation, not a trial result [F21].
 - Seed rate in an Antalya forage trial: 1.5 kg/da for sorghum [F1]. A 1920 US grain-sorghum bulletin gives 2 to 3 pounds per acre [F66]; the sources do not compare these rates.
-- Sow about 20% more seed than the target density, then thin by hand after emergence [F35].
-- Treat seed against fungal pathogens with Maxim XL 035 FS at 100 ml per 100 kg of grain [F14].
+- In a Woudenberg trial, about 20% more seed than target density was sown, based on thousand-grain weight and germination test, then thinned by hand after emergence [F35].
+- In a Polish 2007–2009 trial, seed was treated prophylactically against fungal pathogens with Maxim XL 035 FS at 100 ml per 100 kg of grain [F14]; the source does not present this as a general recommendation.
 
 ## Spacing and depth
 - Turkish trials used 70 cm between rows [F3, F47].
 - Çukurova 2021 trial, Dale cultivar: 70 cm between rows and 10 cm within the row [F18].
 - On average, milo and feterita: 10 to 12 inches apart in the row, in rows about 3½ feet apart (OCR reads '3^'). Kafir: 14 to 16 inches [F70, F71].
 - The highest yields in the Felin trial came at 72 plants/m² with 25 cm rows [F12].
-- Sow at 2–3 cm depth [F19, F34]. With a hand seeder at Felin, the setting was 3 cm deep and 5.5 cm apart in the row [F11].
+- In the Çukurova 2021 and Woudenberg 2018 trials, sowing depth was 2–3 cm [F19, F34]. With a hand seeder at Felin, the setting was 3 cm deep and 5.5 cm apart in the row [F11].
 
 ## Feeding the soil with manure, compost, ash and legumes
 - Before sowing at Felin: 34.9 kg/ha P, 66.4 kg/ha K and 80 kg/ha N. The fertiliser form is not stated [F13].
@@ -58,17 +58,17 @@ From a larger AI model's general knowledge, not from a quoted source.
 - In the same 2013 irrigated Çanakkale trial: top dressing of 10 kg pure N per decare, split into two applications, first urea and then ammonium sulfate [F49].
 - Woudenberg 2018 trial (sandy soil), applied 30 April before the 24 May sowing: 35 m³/ha cattle slurry and 2 tonnes solid cattle manure (per-hectare basis not stated) [F38].
 - Cattle slurry averages 4.0 kg N and 1.5 kg P₂O₅ per tonne. Solid cattle manure averages 6.4 kg N and 3.2 kg P₂O₅ per tonne [F39].
-- Biosek (3-1-1) biogas organic fertiliser in a Çukurova trial: 10 kg/da N, applied alone at sowing [F22, F23]. If combined with mineral nitrogen, apply urea when plants are 40–50 cm tall [F24].
+- Biosek (3-1-1) biogas organic fertiliser in a Çukurova trial: rates of 5, 10, 15 and 20 kg/da N were tested, applied alone at sowing [F22, F23]. If combined with mineral nitrogen, the organic part goes at sowing and urea is applied when plants are 40–50 cm tall [F24].
 - Where residues are returned under row-crop monoculture, add about 30 t/ha or more of manure per year [F59].
 - In an Italian trial, mineral N was 120 kg/ha for maize and 60 kg/ha for sorghum [F40].
 - Legume intercrop: when interplanting peanuts with cereals in West Africa, keep the cereal at about 3,000–6,000 hills/ha. Peanuts stay near 30,000 hills/ha [F57].
 
 ## Water: when it matters most, and how much
-- Most critical: early August, when soil moisture fell below 10% by volume and crops suffered water shortage [F41].
+- In the 2018 Woudenberg sandy-soil trial, early August was difficult: soil moisture fell below 10% by volume, near wilting point, and crops suffered water shortage [F41].
 - Kırklareli trial: 402 mm for full irrigation, 267 mm at 66%, and 133 mm at 33% [F29].
-- Rainfed sugar sorghum gave 2,404.73 kg/da green forage [F31]. The highest green forage yield in the 2023 Kırklareli trial was sugar sorghum at 7,046.32 kg/da [F30]. These are different comparisons, so do not treat them as a direct irrigation effect.
+- The rainfed (S0) treatment gave the lowest sorghum green forage yield in the 2023 Kırklareli trial, 2,404.73 kg/da; the page does not name the sorghum type [F31]. The highest green forage yield was sugar sorghum at 7,046.32 kg/da [F30]. These are different comparisons, so do not treat them as a direct irrigation effect.
 - Sorghum tolerates drought better than maize [F10].
-- For comparison with maize, rainfed maize needs about 500 mm of rain for satisfactory yields [F61]. Deep loamy or clayey soils can store up to 250 mm of pre-season rain [F62].
+- For comparison with maize, rainfed maize needs a minimum of around 500 mm of rain for satisfactory yields, ideally mostly during the growing season [F61]. Deep loamy or clayey soils can store up to 250 mm of pre-season rain in the crop's root zone [F62].
 
 ## Weeds, pests and disease: signs, losses, and control by hand
 - Weeds: removed by hand in the 2018 Woudenberg trial [F42]. In the 2013 Çanakkale irrigated trial, weeding used a rotary hoe, a hoe and hand weeding together [F51]. No weeding frequency is given.
@@ -96,7 +96,7 @@ Test: dry matter of forage, to decide when to harvest.
 Tools: scale, 1000 g sample, oven that holds 105 °C.
 1. Take a 1000 g green forage sample from each plot [F27].
 2. Dry the sample at 105 °C for 24 hours [F27].
-4. Harvest the whole crop when the result reaches about 35% [F43]. The trial harvested on 19 September and 2 October 2018 [F43].
+4. The trial used two harvest moments to reach a desired whole-crop dry matter of about 35% DM [F43]. The trial harvested on 19 September and 2 October 2018 [F43].
 
 ## Write down
 - Date and place:

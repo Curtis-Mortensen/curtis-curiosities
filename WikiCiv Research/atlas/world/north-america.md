@@ -35,7 +35,7 @@
 
 ## Canada
 
-- **Free practical works:** 274,479. **Useful titles we collected:** 150
+- **Free practical works:** 274,479. **Useful titles we collected:** 203
 - **Strong in:** Seedling growth and survival studies; Thermoregulation and physiological responses; Urban Agriculture and Sustainability; Infection Control and Ventilation; Marine Bivalve and Aquaculture Studies; Facility Location and Emergency Management
 - **Biggest colleges and institutes:** [University of British Columbia](https://www.ubc.ca/) (Vancouver); [University of Toronto](https://www.utoronto.ca) (Toronto); [University of Alberta](https://www.ualberta.ca) (Edmonton); [University of Guelph](https://www.uoguelph.ca) (Guelph); [McGill University](https://www.mcgill.ca) (Montreal)
 - **Smaller and practical:** [Canadian Dairy Network](https://www.cdn.ca/home.php) (Toronto); [Canadian Bio-Systems (Canada)](http://canadianbio.com/) (Calgary); [Andritz (Canada)](http://www.andritz.com/) (Brantford); [Jefo Nutrition (Canada)](https://www.jefo.ca) (Saint-Hyacinthe); [Campbell Centre for the Study of Animal Welfare](https://ccsaw.uoguelph.ca/) (Guelph); [Sherbrooke Research and Development Centre](https://profils-profiles.science.gc.ca/en/research-centre/sherbrooke-research-and-development-centre) (Sherbrooke)
@@ -52,7 +52,7 @@
 
 ## Costa Rica
 
-- **Free practical works:** 15,948. **Useful titles we collected:** 72
+- **Free practical works:** 15,948. **Useful titles we collected:** 88
 - **Strong in:** Agroforestry and silvopastoral systems; Banana Cultivation and Research; Cocoa and Sweet Potato Agronomy; Seedling growth and survival studies; Nematode management and characterization studies; Social and Economic Solidarity
 - **Biggest colleges and institutes:** [Universidad de Costa Rica](https://www.ucr.ac.cr/) (San José); [Instituto Tecnológico de Costa Rica](https://www.tec.ac.cr) (Cartago); [Universidad Nacional](https://www.una.ac.cr/) (Heredia); [Centro Agronómico Tropical de Investigación y Enseñanza](https://www.catie.ac.cr/) (Turrialba); [Universidad Estatal a Distancia](https://www.uned.ac.cr/) (San Pedro)
 - **Smaller and practical:** [Laboratorio Costarricense de Metrología](https://lcm.go.cr) (San Pedro); [Instituto Interamericano de Cooperación para la Agricultura](http://www.iica.int/es/countries/costa-rica) (San José); [Ministerio de Agricultura y Ganadería de Costa Rica](http://www.mag.go.cr/) (San José); [Universidad EARTH](https://www.earth.ac.cr/) (Puerto Limón); [Instituto Costarricense de Electricidad](https://www.grupoice.com) (San José); [Centro Nacional de Alta Tecnología](https://www.cenat.ac.cr) (San José)
@@ -65,7 +65,7 @@
 
 ## Cuba
 
-- **Free practical works:** 27,688. **Useful titles we collected:** 60
+- **Free practical works:** 27,688. **Useful titles we collected:** 75
 - **Strong in:** Sugarcane Cultivation and Processing; Banana Cultivation and Research; Agriculture, Plant Science, Crop Management; Plant and soil sciences; Dengue and Mosquito Control Research; Agroforestry and silvopastoral systems
 - **Biggest colleges and institutes:** [Universidad de La Habana](https://www.uh.cu/inicio/) (Havana); [Universidad Central "Marta Abreu" de Las Villas](https://www.uclv.edu.cu) (Santa Clara); [Universidad de Oriente](https://www.uo.edu.cu/) (Santiago de Cuba); [Universidad Tecnológica de La Habana José Antonio Echeverría](https://cujae.edu.cu/) (Havana); [Instituto Nacional de Ciencias Agrícolas](http://www.inca.edu.cu/) (Havana)
 - **Smaller and practical:** [Instituto de Investigaciones Agro-Forestales](https://www.inaf.co.cu) (Havana); [Instituto de Investigaciones Fundamentales en Agricultura Tropical Alejandro de Humboldt](https://inifat.zoom.cu) (Havana); [Centro de Desarrollo de la Montaña](https://www.cdm.gtmo.inf.cu) (Limonar); [Instituto de Investigaciones en Fruticultura Tropical](http://www.fruticulturacubana.co.cu/inicio.html) (Havana); [Instituto Nacional de Recursos Hidráulicos](https://www.hidro.gob.cu) (Havana); [Universidad de Guantánamo](https://www.cug.co.cu) (Guantánamo)
@@ -89,7 +89,7 @@
 
 ## El Salvador
 
-- **Free practical works:** 3,671. **Useful titles we collected:** 13
+- **Free practical works:** 3,671. **Useful titles we collected:** 16
 - **Strong in:** Social and Economic Solidarity; Cocoa and Sweet Potato Agronomy; Dengue and Mosquito Control Research; Urban and Rural Development Challenges; Food Safety and Hygiene; Coagulation and Flocculation Studies
 - **Biggest colleges and institutes:** [University of El Salvador](https://www.ues.edu.sv/) (San Salvador); [Instituto Nacional de Salud](https://www.salud.gob.sv/direccion-del-instituto-nacional-de-salud) (San Salvador); [Universidad Centroamericana José Simeón Cañas](https://uca.edu.sv/) (San Salvador); [Universidad de Oriente](https://www.univo.edu.sv) (San Miguel); [Facultad Latinoamericana de Ciencias Sociales](http://www.flacso.org.sv/) (San Salvador)
 - **Smaller and practical:** [Universidad Católica de El Salvador](https://catolica.edu.sv) (San Salvador); [Ministerio de Medio Ambiente y Recursos Naturales](https://www.marn.gob.sv) (San Salvador)
@@ -113,7 +113,7 @@
 
 ## Guadeloupe
 
-- **Free practical works:** 2,292. **Useful titles we collected:** 28
+- **Free practical works:** 2,292. **Useful titles we collected:** 30
 - **Strong in:** Agriculture and Rural Development Research; Plant and soil sciences; Thermoregulation and physiological responses; Banana Cultivation and Research; Effects of Environmental Stressors on Livestock; Helminth infection and control
 - **Biggest colleges and institutes:** [Université des Antilles](https://www.univ-antilles.fr) (Pointe-à-Pitre); Université des Antilles et de la Guyane; Université des Antilles et de la Guyane; [Agrosystèmes tropicaux](https://astro.antilles.hub.inrae.fr) (Petit-Bourg); [Centre Hospitalier Universitaire Pointe-à-Pitre](https://www.chu-guadeloupe.fr/) (Pointe-à-Pitre)
 - **Smaller and practical:** [Plateforme tropicale Elevage pour l’agroécologie](https://ptea.antilles.hub.inrae.fr) (Petit-Bourg); Plateforme Expérimentale sur le végétal et les agrosYstèmes Innovants en milieu tropical; [Agroécologie, génétique et systèmes d’élevage tropicaux](https://asset.antilles.hub.inrae.fr) (Petit-Bourg); [Laboratoire de Recherche en Géosciences et Energies](http://calamar.univ-ag.fr/uag/physique/large/) (Pointe-à-Pitre); [Université des Antilles Pôle Guadeloupe](https://www.univ-antilles.fr/organisation-fonctionnement/pole-guadeloupe) (Pointe-à-Pitre)
@@ -123,7 +123,7 @@
 
 ## Guatemala
 
-- **Free practical works:** 6,214. **Useful titles we collected:** 30
+- **Free practical works:** 6,214. **Useful titles we collected:** 33
 - **Strong in:** Water and Wastewater Treatment; Sugarcane Cultivation and Processing; Food Safety and Hygiene; Agroforestry and silvopastoral systems; Livestock and Poultry Management; Constructed Wetlands for Wastewater Treatment
 - **Biggest colleges and institutes:** [Universidad de San Carlos de Guatemala](https://portal.usac.edu.gt/) (Guatemala City); [Universidad del Valle de Guatemala](https://www.uvg.edu.gt) (Guatemala City); [Institute of Nutrition of Central America and Panama](http://www.incap.org.gt/) (Guatemala City); [Instituto Interamericano de Cooperación para la Agricultura](http://www.iica.int/es/countries/guatemala) (Guatemala City); [Universidad Rafael Landívar](https://principal.url.edu.gt/) (Guatemala City)
 - **Smaller and practical:** [Consejo Nacional de Ciencia y Tecnología](http://senacyt.concyt.gob.gt/) (Guatemala City)
@@ -133,7 +133,7 @@
 
 ## Haiti
 
-- **Free practical works:** 844. **Useful titles we collected:** 8
+- **Free practical works:** 844. **Useful titles we collected:** 11
 - **Strong in:** Cocoa and Sweet Potato Agronomy; Urban and Rural Development Challenges; Disaster Response and Management; Composting and Vermicomposting Techniques; Agricultural Innovations and Practices; Mycotoxins in Agriculture and Food
 - **Biggest colleges and institutes:** [University of Haiti](http://www.ueh.edu.ht/) (Port-au-Prince); [Ministère de la Santé Publique et de la Population](http://mspp.gouv.ht/newsite/) (Port-au-Prince); [Quisqueya University](https://uniq.edu) (Port-au-Prince); [Ministry of Agriculture Natural Resources and Rural Development](http://agriculture.gouv.ht/) (Port-au-Prince); [Gheskio Centers](https://gheskio.org) (Port-au-Prince)
 - **Local keepers:**
@@ -152,7 +152,7 @@
 
 ## Jamaica
 
-- **Free practical works:** 1,393. **Useful titles we collected:** 3
+- **Free practical works:** 1,393. **Useful titles we collected:** 6
 - **Strong in:** Banana Cultivation and Research; Rabbits: Nutrition, Reproduction, Health; Plant Disease Management Techniques; Ethnobotanical and Medicinal Plants Studies; Disaster Management and Resilience; Thermoregulation and physiological responses
 - **Biggest colleges and institutes:** [University of the West Indies](http://www.mona.uwi.edu/) (Kingston); [University of Technology, Jamaica](http://www.utechjamaica.edu.jm/) (Kingston); [Ministry of Health](http://moh.gov.jm/) (Kingston); [University Hospital of the West Indies](http://uhwi.gov.jm/) (Mona Heights); [Northern Caribbean University](https://www.ncu.edu.jm/) (Mandeville)
 - **Smaller and practical:** [Bureau of Standards Jamaica](http://www.jbs.org.jm) (Kingston); [Coconut Industry Board](http://www.coconutindustryboardjm.org/) (Kingston)
@@ -164,7 +164,7 @@
 
 ## Martinique
 
-- **Free practical works:** 533. **Useful titles we collected:** 10
+- **Free practical works:** 533. **Useful titles we collected:** 11
 - **Strong in:** Ethnobotanical and Medicinal Plants Studies; Disaster Management and Resilience
 - **Biggest colleges and institutes:** [Centre Hospitalier Universitaire de Martinique](http://www.chu-martinique.fr/) (Fort-de-France); [Archéologie Industrielle, Histoire, Patrimoine/Géographie-Développement, Environnement de la Caraïbe](https://aihp-geode.univ-antilles.fr) (Schoelcher); [Université des Antilles Pôle Martinique](http://www.univ-ag.fr/organisation-fonctionnement/pole-martinique) (Schoelcher); [Laboratoire Caribéen de Sciences Sociales](https://lc2s.cnrs.fr/) (Schoelcher); [Laboratoire des Matériaux et Molécules en Milieu Agressif](https://ste.univ-antilles.fr/article/presentation-du-l3ma-laboratoire-des-materiaux-et-molecules-en-milieu-agressif) (Schoelcher)
 - **Smaller and practical:** [Collectivité Territoriale de Martinique](https://www.collectivitedemartinique.mq) (Fort-de-France)
@@ -174,7 +174,7 @@
 
 ## Mexico
 
-- **Free practical works:** 136,584. **Useful titles we collected:** 456
+- **Free practical works:** 136,584. **Useful titles we collected:** 515
 - **Strong in:** Indigenous Knowledge Systems and Agriculture; Social and Economic Solidarity; Archaeology and Natural History; Agricultural Productivity and Crop Improvement; Ethnobotanical and Medicinal Plants Studies; Agroforestry and silvopastoral systems
 - **Biggest colleges and institutes:** [Universidad Nacional Autónoma de México](http://www.unam.mx) (Mexico City); [Centro Internacional de Mejoramiento de Maíz Y Trigo](https://www.cimmyt.org) (Texcoco); [Instituto Politécnico Nacional](https://www.ipn.mx/) (Mexico City); [Colegio de Postgraduados](https://www.colpos.mx/) (Montecillo); [Universidad Autónoma Metropolitana](http://www.uam.mx/) (Mexico City)
 - **Smaller and practical:** [National Metrology Center](https://www.gob.mx/cenam) (El Marqués); [Instituto Nacional de Investigaciones Forestales Agrícolas y Pecuarias](https://www.gob.mx/inifap) (Coyoacán); [Universidad de Oriente](https://www.uo.edu.mx/) (Puebla City); [Universidad Autónoma Agraria Antonio Narro](https://www.uaaan.edu.mx/) (Saltillo); [Chapingo Autonomous University](https://chapingo.mx) (Texcoco); [Instituto Tecnológico de Conkal](https://conkal.tecnm.mx) (Conkal)
@@ -185,7 +185,7 @@
 
 ## Nicaragua
 
-- **Free practical works:** 5,579. **Useful titles we collected:** 45
+- **Free practical works:** 5,579. **Useful titles we collected:** 51
 - **Strong in:** Plant and soil sciences; Cocoa and Sweet Potato Agronomy; Agroforestry and silvopastoral systems; Banana Cultivation and Research; Forest Ecology and Conservation; Crop Yield and Soil Fertility
 - **Biggest colleges and institutes:** [National Autonomous University of Nicaragua](https://www.unan.edu.ni) (Managua); [National Agrarian University](https://www.una.edu.ni) (Managua); [National University of Engineering](https://www.uni.edu.ni/) (Managua); [Universidad Nacional Autónoma de Nicaragua-León](https://www.unanleon.edu.ni/) (León); [Ministerio de Salud](http://www.minsa.gob.ni/) (Managua)
 - **Smaller and practical:** [Universidad Nacional Francisco Luis Espinoza Pineda](https://unflep.edu.ni) (Estelí); [Bluefields Indian and Caribbean University](http://www.bicu.edu.ni) (Bluefields); [University of the Autonomous Regions of the Nicaraguan Caribbean Coast](https://www.uraccan.edu.ni) (Puerto Cabezas)
@@ -211,7 +211,7 @@
 
 ## Puerto Rico
 
-- **Free practical works:** 4,578. **Useful titles we collected:** 5
+- **Free practical works:** 4,578. **Useful titles we collected:** 8
 - **Strong in:** Banana Cultivation and Research; Sugarcane Cultivation and Processing; Disaster Response and Management; Agricultural Productivity and Crop Improvement; Pasture and Agricultural Systems; Social and Economic Solidarity
 - **Biggest colleges and institutes:** [University of Puerto Rico-Mayaguez](https://www.uprm.edu/) (Mayagüez); [University of Puerto Rico System](http://www.upr.edu/) (San Juan); [University of Puerto Rico at Río Piedras](http://www.uprrp.edu/) (San Juan); [University of Puerto Rico, Medical Sciences Campus](http://www.rcm.upr.edu/rcmweb/) (San Juan); [Universidad Metropolitana](http://www.suagm.edu/umet/index.asp) (San Juan)
 - **Smaller and practical:** [International Institute of Tropical Forestry](https://www.fs.usda.gov/iitf) (San Juan); [Department of Natural and Environmental Resources](http://drna.pr.gov/) (San Juan); [Pontifical Catholic University of Puerto Rico](https://www.pucpr.edu) (Ponce); [University of Puerto Rico at Humacao](http://www.uprh.edu/) (Humacao)
@@ -224,7 +224,7 @@
 
 ## Trinidad & Tobago
 
-- **Free practical works:** 2,364. **Useful titles we collected:** 11
+- **Free practical works:** 2,364. **Useful titles we collected:** 14
 - **Strong in:** Cocoa and Sweet Potato Agronomy; Agricultural pest management studies; Leaf Properties and Growth Measurement; Rabbits: Nutrition, Reproduction, Health; Sugarcane Cultivation and Processing; Banana Cultivation and Research
 - **Biggest colleges and institutes:** [University of the West Indies](http://sta.uwi.edu/) (Saint Augustine); [University of Trinidad and Tobago](https://utt.edu.tt/) (Arima); [Caribbean Public Health Agency](https://carpha.org) (Port of Spain); [Caribbean Agricultural Research and Development Institute](http://www.cardi.org/) (Tunapuna); [Ministry of Health](http://www.health.gov.tt/) (Port of Spain)
 - **Smaller and practical:** [Trinidad and Tobago Bureau of Standards](https://gottbs.com) (Tunapuna)
@@ -237,7 +237,7 @@
 
 ## United States
 
-- **Free practical works:** 1,432,327. **Useful titles we collected:** 493
+- **Free practical works:** 1,432,327. **Useful titles we collected:** 687
 - **Strong in:** Insect-Plant Interactions and Control; Flowering Plant Growth and Cultivation; Bioenergy crop production and management; Plant Physiology and Cultivation Studies; Disaster Response and Management; Infection Control and Ventilation
 - **Biggest colleges and institutes:** [Harvard University](https://www.harvard.edu) (Cambridge); [Agricultural Research Service](http://www.ars.usda.gov/main/main.htm) (Washington); [United States Department of Agriculture](http://www.usda.gov/) (Washington); [University of Florida](https://www.ufl.edu) (Gainesville); [Johns Hopkins University](https://www.jhu.edu/) (Baltimore)
 - **Smaller and practical:** [Berkeley Air Monitoring Group (United States)](http://berkeleyair.com/) (Berkeley); [Global Alliance for Rabies Control](https://rabiesalliance.org/) (Manhattan); [Virginia Museum of Natural History](http://www.vmnh.net/) (Martinsville); [Holstein Association USA](https://www.holsteinusa.com) (Brattleboro); [ForestGEO](https://forestgeo.si.edu/) (Washington); [World Organisation for Animal Health](https://www.oie.int/) (New York)

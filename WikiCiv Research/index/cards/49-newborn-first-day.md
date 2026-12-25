@@ -14,11 +14,11 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Never give a newborn honey, water, tea or plain animal milk. Milk from another healthy mother is the best substitute, though HIV can pass through it. Yellow palms or soles, or pus or redness around the cord, are also danger signs.
 
 ## Short answer
-- Not breathing, or only gasping: start bag-and-mask ventilation within 1 minute of birth, at about 40 breaths per minute (range 30 to 60). [F13, F1, F29]
+- Not breathing, or only gasping: start bag-and-mask ventilation within 1 minute of birth; once the mask seals and the chest rises, ventilate at about 40 breaths per minute (range 30 to 60); in a very small infant, make sure the chest does not move too much. [F13, F1, F29]
 - If heart rate is still below 60 per minute after 30 to 60 seconds of ventilation with good chest movement, start chest compressions. [F2]
 - Keep the baby skin to skin on the mother in a room at least 25 °C, free from draughts. In the first hours after birth, also put a cap on the head. [F5, F44, F46]
 - Breastfeed within one hour of birth. If the mother cannot, express milk at least 8 times in 24 hours. [F19, F22]
-- Watch for breathing of 60 or more per minute, temperature above 38 °C, lethargy, or refusal to suckle. [F10, F11, F49]
+- Watch for breathing of 60 or more per minute, temperature above 38 °C, not feeding well, drowsiness, or movement only when stimulated; a baby that is lethargic and refuses to suckle should go to hospital. [F10, F11, F49]
 
 ## Dangers
 - Not breathing, or only gasping, at birth. [F27]
@@ -33,13 +33,13 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Not crying, and not breathing or only gasping | Start bag-and-mask ventilation now, within 1 minute of birth, at about 40 breaths per minute | F27, F13, F29 |
+| Not crying, and not breathing or only gasping | Start bag-and-mask ventilation now, within 1 minute of birth; once the mask seals and the chest rises, ventilate at about 40 breaths per minute | F27, F13, F29 |
 | Heart rate below 60/min after 30 to 60 s of ventilation with adequate chest movement | Start chest compressions | F2 |
-| Heart rate above 100/min during resuscitation | Keep ventilating until the baby cries or breathes on its own | F18 |
-| No breathing after 20 min of effective resuscitation with heart rate below 60/min; or no gasping after 20 min of ventilation, or gasping without breathing after 30 min | Stop active resuscitation | F3, F31 |
-| Baby cries and breathes normally after resuscitation | Put the baby skin to skin on the mother's chest, and do not separate them | F4, F34 |
+| Heart rate above 100/min during resuscitation | Keep ventilating until the baby starts crying | F18 |
+| No breathing after 20 min of effective resuscitation with heart rate below 60/min; or no gasping or breathing at all after 20 min of ventilation, or gasping without breathing after 30 min | Stop active resuscitation | F3, F31 |
+| Baby cries and breathes normally (30-60/min, no chest indrawing or grunting for one minute) after resuscitation | Put the baby skin to skin on the mother's chest, and do not separate them; if breathing is below 30/min or indrawing is severe, keep ventilating and arrange referral | F4, F34 |
 | Temperature below 36 °C or cold skin | Rewarm skin to skin, cover with an extra cloth or blanket, and check temperature every hour until normal | F35, F36 |
-| Lethargic, refuses to suckle, has difficulty feeding, or has convulsions | Take the baby to hospital | F49, F40 |
+| Lethargic and refuses to suckle, has difficulty feeding, or has convulsions | Take the baby to hospital | F49, F40 |
 
 ## A baby that does not breathe: what to do minute by minute
 1. Note the time of birth on a large clock showing minutes and seconds, and check it often. [F42]
@@ -64,7 +64,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - If the temperature is still not 36.5 °C or more after 2 hours of rewarming, reassess the baby. [F25]
 - A low-birth-weight baby under 2000 g who is clinically stable needs Kangaroo mother care, day and night, from soon after birth. [F6]
 - Keep a small baby skin to skin for as long as possible, day and night. [F26]
-- Aim for a core temperature of 36 to 37 °C, with feet warm and pink. [F7]
+- For low-birth-weight infants in Kangaroo mother care or incubator care, aim for a core body temperature of 36–37 °C, with feet warm and pink. [F7]
 - Continue Kangaroo mother care at home until the baby reaches about 2000 g. [F52]
 
 ## Feeding when the mother can or cannot nurse
@@ -75,7 +75,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - For a small or ill baby: divide the total daily feed into 8 feeds, given every 2 to 3 hours. [F21]
 - Cup feeding on day 1: 80 ml/kg per day, increasing the total by 10 to 20 ml/kg per day, until the baby takes 150 ml/kg per day. [F20]
 - For a baby under 1.5 kg at birth: start on day 1 with 10 ml/kg per day of feeds, preferably expressed breast milk, with the remaining fluid requirement of 50 ml/kg per day met by IV fluids. [F9]
-- Expected weight gain: at least 160 g in the following weeks (the source is unclear; a gain of about 160 g **a week** is usual), or at least 300 g in the first month. [F23]
+- Expected weight gain: at least 160 g in the following weeks, or at least 300 g in the first month. [F23]
 - A drowsy, unconscious, or convulsing baby with blood glucose below 2.2 mmol/l needs 10% glucose at 2 ml/kg IV. This needs IV access. [F12]
 
 ## Danger signs in the first week
@@ -90,10 +90,10 @@ Tool: a large clock showing minutes and seconds. [F42]
 
 1. Note the time of birth on the clock. [F42]
 2. Look and listen: is the baby crying? [F27]
-3. Watch the chest rise: if it is rising symmetrically at more than 30 per minute, no immediate action is needed. [F27]
+3. Watch the chest rise: if the newborn has no cry and the chest is rising symmetrically at more than 30 per minute, no immediate action is needed. If the newborn is not breathing or gasping, immediately start resuscitation; occasional gasps are not considered breathing. [F27]
    - Not crying, and not breathing or only gasping: start resuscitation now. [F27, F13]
    - Breathing 60 or more per minute: a danger sign. [F10]
-- Breathing below 30 per minute, or severe indrawing, while being resuscitated after crying starts: keep ventilating and ask for referral to be arranged if possible. [F39]
+- Breathing below 30 per minute, or severe indrawing, observed when the newborn stops crying: continue ventilating and ask for referral to be arranged if possible. If crying starts, stop ventilating but do not leave the newborn. A newborn benefits from transfer only if it is properly ventilated and kept warm during transport, and two people are needed to transport one that requires ventilation. [F39]
    - Crying and breathing normally after resuscitation: keep skin to skin with the mother. [F34]
 
 ## Write down

@@ -2,7 +2,7 @@
 
 Early research on indexing the data and testing methods needed to rebuild after a global catastrophe. Three ways in:
 
-- **[Answer cards](index/README.md)**: short answers with a quote behind each fact, from safe water to small boilers.
+- **[Answer cards](index/README.md)**: short answers with a quote behind each fact, from safe water to small boilers, plus [76 cards on growing one crop in one climate](index/crop-cards.md).
 - **[The atlas](atlas/README.md)**: a map of 662 topics, showing where the best knowledge is and what it would cost to collect.
 - **[Extract pages](pages/README.md)**: passages copied word for word from free sources, grouped by topic.
 

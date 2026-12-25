@@ -203,7 +203,7 @@ NOTES = {
 "82": ["**Some advice here is out of date.** Today a cough of 2 weeks is enough to suspect tuberculosis, and one positive sputum test is enough to start treatment. A child can have it without coughing: look for weight loss, long fever, tiredness, or contact with a sick person.",
        "**Never treat tuberculosis with one drug, or start a course you cannot finish.** The usual course is four drugs for 2 months, then two for 4 months, at doses set by weight. Isoniazid alone is only for people who were exposed and are surely not ill.",
        "Do not give aspirin to children or teenagers with a fever. Moist, still air does not help: fresh moving air and daylight are what stop the spread.",
-       "Without drugs about half of people with infectious lung tuberculosis die within some years, and others recover. Good food, rest and a room of their own with open windows help them and protect the family. Never drink raw milk."],
+       "Without drugs, about 7 in 10 people with infectious lung tuberculosis die within ten years. Some do recover. Good food, rest and a room of their own with open windows help them and protect the family. Never drink raw milk."],
 "83": ["Weight goes on the hands, never on the armpits: pressing there can damage the nerves of the arm. Put rubber on crutch tips, and check them for wear.",
        "**Anyone who cannot feel their skin needs a soft cushion, must lift or shift every 15 to 30 minutes, and needs a skin check every day.** Pressure sores can kill."],
 "84": ["**Get people out first, then fight the fire only if it is small and you have a way out behind you.** Smoke kills more people than flames. Stay low, and never go back in.",
@@ -211,7 +211,7 @@ NOTES = {
        "A burning building can fall without warning. Keep away by more than its height. Protect the next buildings by wetting roofs and clearing what can burn."],
 "85": ["**Hot fat catches fire, and water thrown on it explodes.** Keep a lid ready, fill the pot no more than half, and heat it outdoors.",
        "Lye burns eyes and skin: add lye to water, never water to lye. Do not copy the steam digesters: a home-made pressure vessel is a bomb.",
-       "Raw castor beans are deadly. The oil is safe when made without heat damage, but the leftover cake is poisonous to people and animals."],
+       "Raw castor beans are deadly. The poison stays in the leftover cake, so never feed that to animals. Keep home-pressed castor oil for machines, not for medicine."],
 }
 NOTES["45"] = NOTES["24"]
 

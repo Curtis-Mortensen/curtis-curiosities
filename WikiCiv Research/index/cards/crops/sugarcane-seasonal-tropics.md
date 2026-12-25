@@ -15,7 +15,7 @@
 ## Dangers
 
 - Weeds left uncontrolled cut plant-cane yield to 4.70 t/rai [F15].
-- Black whip disease (แส้ดำ) was one disease the organic trial controlled by removing diseased cane and destroying it outside the plot [F18]. The page does not describe its symptoms.
+- Black whip disease (แส้ดำ) was addressed in the organic trial by removing diseased cane and destroying it outside the plot [F18]. The page reports no result for this practice and does not describe its symptoms.
 - Borers can outbreak in the plot [F19].
 - Water shortage closes sugarcane stomata and lowers photosynthesis [F38].
 - Delaying planting up to the end of April or early May cut yield 30–50% in the cited study (Yadav and Singh 1997), not measured in this trial [F23].
@@ -27,8 +27,8 @@
 | Weeds growing in the plot in the first 3–4 months | Keep the plot weed-free for at least 3–4 months; the page does not name the method of the 13.1 t/rai treatment, and machinery alone cannot clear weeds at the cane base, so hoeing may be added | F15, F16, F17 |
 | Black whip disease (แส้ดำ) on a cane | Pull the cane out and destroy it outside the plot | F18 |
 | Borers found in the plot | Release the natural-enemy insect แมลงหางหนีบขาวงแหวน at 100–200 insects per rai, after 15:00 (trial limit: experiments 1–4) | F19 |
-| Planting is delayed to the end of April or early May (north-west India reference) | Plant near April 26 if you can; delayed planting up to the end of April or early May cut yield 30–50% in the cited study, not measured in this trial | F22, F23 |
-| You have a soil analysis | Apply aerated compost at the rate set from that analysis (trial rate: 828 kg per rai) | F11 |
+| Planting is delayed to the end of April or early May (north-west India reference) | The Pantnagar trial planted on April 26, but the page does not say April 26 is optimal; delayed planting up to the end of April or early May cut yield 30–50% in the cited study, not measured in this trial | F22, F23 |
+| You have a soil analysis | Apply aerated compost at the rate set from that analysis (trial rate: 828 kg per rai), combined with liquid organic fertilizer at 1 litre per 100 litres of water sprayed on leaves at 1, 2 and 3 months old (the trial's optimal combination) | F11 |
 | You have no soil analysis | The page gives no rate for this case; the trial's 828 kg per rai was set from soil analysis | F11 |
 | Soil is dry in the dry season | The Pantnagar trial gave 4 irrigations of 6 cm depth after establishment, until monsoon onset; the page gives no dryness trigger and no water amount for shortage | F33, F34, F38 |
 
@@ -44,17 +44,17 @@
 
 - For transplanted single-bud seedlings on Alfisol dry land, plant 60 cm apart in the row, with 100 cm between rows; 60 cm was the most optimal spacing tested [F1, F2].
 - A different study, citing Chattha (2007), reported the highest yield (132.72–134.10 t/ha) at 120 cm between rows [F8].
-- For conventional flat or trench planting, open furrows 15 cm deep at 60 cm spacing [F26].
+- For conventional flat or trench planting in the trial, open furrows 15 cm deep at 60 cm spacing with a tractor-mounted furrow opener [F26]; the page gives no hand-tool method for this step.
 - For trench planting, dig to about 20–25 cm deep with a small spade [F27].
 - For pit planting, space pits 90 cm centre to centre, each about 60 cm across [F28].
 - For dual-row trench planting, use 40/80 cm row spacing [F29].
-- Without tillage after wheat, cut the stubble by hand 15 cm above the soil, then open furrows directly in the untilled field [F30].
+- Without tillage after wheat, harvest the wheat crop by hand 15 cm above the soil, then open furrows directly in the untilled field with a tractor-mounted furrow opener (Pantnagar trial) [F30].
 
 ## Feeding the soil with manure, compost, ash and legumes
 
 1. Apply aerated compost at the rate set by a soil analysis; the Suphan Buri trial's soil-analysis rate was 828 kg per rai [F11].
 2. Spray liquid organic fertilizer on the leaves at 1 L per 100 L of water when the cane is 1, 2 and 3 months old. Use it with the compost [F12].
-3. Chemical dose per hectare (Pantnagar trial): 150 kg N, 60 kg P2O5 and 40 kg K2O [F31].
+3. Fertilizer dose per hectare (Pantnagar trial): 150 kg N, 60 kg P2O5 and 40 kg K2O [F31].
 4. At planting, apply one third of the N and all of the P and K. Top-dress the remaining N in two equal splits, in late May and June [F32].
 5. Intercrop green beans at 2 kg per rai between cane rows, after weeding [F20].
 
@@ -96,11 +96,11 @@
 
 **Tools:** hoe, two plots of equal size, a scale for weighing cane, notebook.
 
-1. Mark two plots of equal size. In the Suphan Buri fertilizer trial, harvest area was 24 m² per sub-plot; the weeding trial's plot size is not stated [F21].
+1. Mark equal-size plots for each weeding treatment, with replicates: the Suphan Buri weeding trial used an RCB design with 5 replicates of 4 treatments [F21]. In the fertilizer trial, harvest area was 24 m² per sub-plot; the weeding trial's plot size is not stated [F21].
 2. In an Alfisol dry-land trial in Gunung Kidul, Indonesia, transplanted single-bud seedlings grew best at 60 cm in-row spacing, with 100 cm between rows [F1, F2]. The weeding trial's spacing is not stated.
 3. Hoe-weed one plot at 1 and 3 months after planting. Leave the other unweeded [F15, F16].
 4. The Suphan Buri fertilizer trial harvested at 10 months old; the page gives no harvest age for the weeding trial [F21].
-5. Weigh the cane from each plot. If the hoed plot is much heavier, weeding helped, as the Suphan Buri weeding trial showed (plant cane 13.1 vs 4.70 t/rai, 2022-2024, CV 28.8%) [F15, F16].
+5. Weigh the cane from each plot and compare replicate means. In the Suphan Buri weeding trial (2022-2024), hoe weeding at 1 and 3 months gave plant cane 13.1 vs 4.70 t/rai for the weedy check, a significant difference at the 1% level, but with CV 28.8% (high variability) [F15, F16]. A single pair of plots cannot confirm that weeding helped.
 
 Do not compare your plot weights with the t/rai figures unless you know your plot's area in rai. No fact gives that conversion. No fact says how often this test is wrong.
 

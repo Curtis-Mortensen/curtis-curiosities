@@ -24,7 +24,7 @@
 
 ## Austria
 
-- **Free practical works:** 54,621. **Useful titles we collected:** 60
+- **Free practical works:** 54,621. **Useful titles we collected:** 72
 - **Strong in:** Mycotoxins in Agriculture and Food; Metallurgy and Cultural Artifacts; Cardiac Arrest and Resuscitation; Phosphorus and nutrient management; Veterinary Equine Medical Research; Building energy efficiency and sustainability
 - **Biggest colleges and institutes:** [BOKU University](https://boku.ac.at) (Vienna); [University of Vienna](https://www.univie.ac.at) (Vienna); [TU Wien](https://www.tuwien.at) (Vienna); [Medical University of Vienna](https://www.meduniwien.ac.at) (Vienna); [International Institute for Applied Systems Analysis](https://iiasa.ac.at) (Laxenburg)
 - **Smaller and practical:** [Institute of Building Research & Innovation (Austria)](https://www.ibri.at) (Vienna); [Proman Consulting (Austria)](https://www.proman.pro) (Auersthal); [Austrian Research Centre for Forests](http://bfw.ac.at/rz/bfwcms.web?dok=4745) (Vienna); [Bartenbach GmbH (Austria)](https://www.bartenbach.com) (Wattens); [Wienerberger (Austria)](https://www.wienerberger.at/) (Vienna); [OVE Service GmbH (Austria)](https://ove-service.at) (Vienna)
@@ -39,7 +39,7 @@
 
 ## Belarus
 
-- **Free practical works:** 12,758. **Useful titles we collected:** 48
+- **Free practical works:** 12,758. **Useful titles we collected:** 59
 - **Strong in:** Tillage Implements and Earthmoving Machinery Design; Technical Engine Diagnostics and Monitoring; Safety and Risk Management; Water and Wastewater Treatment; Agricultural Engineering and Mechanization; Building energy efficiency and sustainability
 - **Biggest colleges and institutes:** [Belarusian National Technical University](https://bntu.by) (Minsk); [National Academy of Sciences of Belarus](http://nasb.gov.by/eng/) (Minsk); [Belarusian State University](https://bsu.by) (Minsk); [Belarusian State Technological University](https://www.belstu.by/) (Minsk); [Brest State Technical University](https://www.bstu.by/) (Brest)
 - **Smaller and practical:** [Scientific and Practical Center of the National Academy of Sciences of Belarus on Animal Husbandry](http://belniig.by/en) (Zhodzina); [Institute Belniis](http://belniis.by/en) (Minsk); [Central Botanical Garden](http://cbg.org.by/) (Minsk); [Vitebsk State Academy of Veterinary Medicine](https://www.vsavm.by) (Vitebsk); [University of Civil Protection](https://ucp.by/) (Minsk); [Belarusian State Agricultural Academy](http://www.baa.by) (Horki)
@@ -50,7 +50,7 @@
 
 ## Belgium
 
-- **Free practical works:** 100,160. **Useful titles we collected:** 127
+- **Free practical works:** 100,160. **Useful titles we collected:** 149
 - **Strong in:** Insect Utilization and Effects; Soil Science and Environmental Management; Banana Cultivation and Research; African Botany and Ecology Studies; Veterinary Equine Medical Research; Hygrothermal properties of building materials
 - **Biggest colleges and institutes:** [Ghent University](https://www.ugent.be) (Ghent); [KU Leuven](https://www.kuleuven.be) (Leuven); [University of Liège](https://www.uliege.be) (Liège); [University of Antwerp](https://www.uantwerpen.be/en/) (Antwerp); [European Commission](https://commission.europa.eu) (Brussels)
 - **Smaller and practical:** [Inagro (Belgium)](https://inagro.be) (Roeselare); [WindEurope](http://www.ewea.org/) (Brussels); [Avia-GIS (Belgium)](https://www.avia-gis.com/) (Zoersel); [Research Institute of Organic Agriculture](http://www.fibl.org/en) (Brussels); [BlueGreen Labs (bv) (Belgium)](https://bluegreenlabs.org) (Melsele); [Instituut voor Landbouw en Visserijonderzoek](http://www.ilvo.vlaanderen.be/) (Merelbeke)
@@ -73,14 +73,14 @@
 
 ## Bulgaria
 
-- **Free practical works:** 21,901. **Useful titles we collected:** 2
+- **Free practical works:** 21,901. **Useful titles we collected:** 3
 - **Strong in:** Sunflower and Safflower Cultivation; Horticultural and Viticultural Research; Plant and soil sciences; Agricultural Productivity and Crop Improvement; Plant Names and Ethnobotany; Organic Food and Agriculture
 - **Biggest colleges and institutes:** [Bulgarian Academy of Sciences](https://www.bas.bg) (Sofia); [Sofia University "St. Kliment Ohridski"](https://www.uni-sofia.bg/) (Sofia); [Medical University of Varna](https://www.mu-varna.bg) (Varna); [Agricultural Academy](https://agriacad.bg) (Sofia); [Trakia University](https://trakia-uni.bg) (Stara Zagora)
 - **Smaller and practical:** [Bulgarian Institute of Metrology](http://www.bim.government.bg) (Sofia); [Forest Research Institute](https://fri.bas.bg/?lang=en) (Sofia); [Institute of Forage Crops](http://www.ifc-pleven.org/) (Pleven); [Bulgarian Food Safety Agency](http://www.babh.government.bg/en/) (Plovdiv); [Institute of Animal Sciences](http://www.ias.bg/english) (Kostinbrod); [Dobrudzha Agricultural Institute - General Toshevo](https://dai-gt.org) (General Toshevo)
 
 ## Croatia
 
-- **Free practical works:** 34,167. **Useful titles we collected:** 219
+- **Free practical works:** 34,167. **Useful titles we collected:** 255
 - **Strong in:** Masonry and Concrete Structural Analysis; Fermentation and Sensory Analysis; Technical Engine Diagnostics and Monitoring; Horticultural and Viticultural Research; Animal Nutrition and Health; Mycotoxins in Agriculture and Food
 - **Biggest colleges and institutes:** [University of Zagreb](http://www.unizg.hr/) (Zagreb); [University of Osijek](https://www.unios.hr/) (Osijek); [University of Rijeka](https://uniri.hr) (Rijeka); [University of Split](https://www.unist.hr) (Split); [University North](https://www.unin.hr) (Koprivnica)
 - **Smaller and practical:** [Croatian Forest Research Institute](https://www.sumins.hr/) (Jastrebarsko); [Institute of Agriculture and Tourism](http://www.iptpo.hr/) (Poreč); [Agricultural Institute Osijek](https://www.poljinos.hr/) (Osijek); [Polytechnic Marko Marulic](https://www.veleknin.hr) (Knin); [College of Agriculture at Križevci](https://www.vguk.hr/) (Križevci); [Bc Institut za oplemenjivanje i proizvodnju bilja d.d.](https://www.bc-institut.hr) (Zagreb)
@@ -91,7 +91,7 @@
 
 ## Czechia
 
-- **Free practical works:** 77,789. **Useful titles we collected:** 40
+- **Free practical works:** 77,789. **Useful titles we collected:** 43
 - **Strong in:** Safety and Risk Management; Building energy efficiency and sustainability; Hygrothermal properties of building materials; Animal Nutrition and Health; Technical Engine Diagnostics and Monitoring; Metallurgy and Cultural Artifacts
 - **Biggest colleges and institutes:** [VSB - Technical University of Ostrava](https://www.vsb.cz) (Ostrava); [Czech University of Life Sciences Prague](https://www.czu.cz) (Prague); [Charles University](https://www.cuni.cz) (Prague); [Czech Technical University in Prague](https://www.cvut.cz) (Prague); [Mendel University in Brno](https://mendelu.cz) (Brno)
 - **Smaller and practical:** [Bioinstitut](http://bioinstitut.cz/en) (Olomouc); [Research Institute of Agricultural Engineering](https://www.vuzt.cz) (Prague); [Agrovyzkum Rapotin (Czechia)](https://www.vuchs.cz) (Rapotín); [Agricultural Research, Ltd. (Czechia)](https://www.vupt.cz/cz/zemedelsky-vyzkum-spol-s-r-o) (Troubsko); [Research Institute for Cattle Breeding (Czechia)](https://www.vuchs.cz/agrovyzkum-rapotin/index.php) (Vikýřovice); [Czech Academy of Sciences, Global Change Research Institute](https://www.czechglobe.cz) (Brno)
@@ -104,7 +104,7 @@
 
 ## Denmark
 
-- **Free practical works:** 85,468. **Useful titles we collected:** 117
+- **Free practical works:** 85,468. **Useful titles we collected:** 170
 - **Strong in:** Cardiac Arrest and Resuscitation; Anaerobic Digestion and Biogas Production; Organic Food and Agriculture; Animal Disease Management and Epidemiology; Insect Utilization and Effects; Bioenergy crop production and management
 - **Biggest colleges and institutes:** [University of Copenhagen](https://www.ku.dk) (Copenhagen); [Aarhus University](https://www.au.dk) (Aarhus); [Technical University of Denmark](https://dtu.dk) (Kongens Lyngby); [Aalborg University](https://www.aau.dk) (Aalborg); [University of Southern Denmark](https://www.sdu.dk) (Odense)
 - **Smaller and practical:** [PlanEnergi (Denmark)](http://planenergi.dk/) (Skørping); [Nordic Seed A/S (Denmark)](https://nordicseed.com) (Odder); [Danish Institute of Fire and Security Technology](http://en.dbi-net.dk/) (Hvidovre); [Cenergia (Denmark)](http://www.cenergia.dk/da/) (Herlev); [Knowledge Centre for Agriculture](http://www.seges.dk/English) (Aarhus); [Danish Agriculture and Food Council](http://www.agricultureandfood.dk/) (Copenhagen)
@@ -113,7 +113,7 @@
 
 ## Estonia
 
-- **Free practical works:** 11,978. **Useful titles we collected:** 8
+- **Free practical works:** 11,978. **Useful titles we collected:** 9
 - **Strong in:** Leaf Properties and Growth Measurement; Building energy efficiency and sustainability; Hygrothermal properties of building materials; Urban and spatial planning; Seedling growth and survival studies; Animal Disease Management and Epidemiology
 - **Biggest colleges and institutes:** [University of Tartu](https://ut.ee) (Tartu); [Estonian University of Life Sciences](https://www.emu.ee) (Tartu); [Tallinn University of Technology](https://taltech.ee) (Tallinn); [National Institute for Health Development](https://tai.ee/et) (Tallinn); [Tallinn University](https://www.tlu.ee) (Tallinn)
 - **Smaller and practical:** [Centre of Estonian Rural Research and Knowledge](http://www.metk.ee) (Jõgeva); [Bio-Competence Centre of Healthy Dairy Products (Estonia)](http://tptak.ee/en/) (Tartu); [Veterinary and Food Board](http://www.vet.agri.ee/?op=body&id=315) (Tallinn); [University of Tartu Natural History Museum and Botanical Garden](https://www.botaanikaaed.ut.ee/en) (Tartu); [Estonian Entrepreneurship University of Applied Sciences](https://www.euas.eu) (Tallinn); [Keskkonnaagentuur](https://keskkonnaagentuur.ee) (Tallinn)
@@ -133,7 +133,7 @@
 
 ## Finland
 
-- **Free practical works:** 76,186. **Useful titles we collected:** 179
+- **Free practical works:** 76,186. **Useful titles we collected:** 187
 - **Strong in:** Phosphorus and nutrient management; Building energy efficiency and sustainability; Crafts, Textile, and Design; Seedling growth and survival studies; Hygrothermal properties of building materials; Construction Engineering and Safety
 - **Biggest colleges and institutes:** [University of Helsinki](https://www.helsinki.fi/) (Helsinki); [Aalto University](https://www.aalto.fi) (Espoo); [Natural Resources Institute Finland](https://www.luke.fi/) (Helsinki); [University of Eastern Finland](https://www.uef.fi) (Joensuu); [University of Turku](https://www.utu.fi) (Turku)
 - **Smaller and practical:** [European Forest Institute](http://www.efi.int/portal/) (Joensuu); [Granlund (Finland)](https://www.granlund.fi/) (Helsinki); [National metrology institute VTT MIKES](https://www.vttresearch.com/en/industries/metrology-vtt-mikes) (Espoo); [Agrifood Research Finland](https://portal.mtt.fi/portal/page/portal/mtt_en/mtt/about) (Jokioinen); [Finnish Food Authority](https://www.ruokavirasto.fi/) (Seinäjoki); [Alimetrics (Finland)](http://www.alimetrics.com/en/) (Espoo)
@@ -142,7 +142,7 @@
 
 ## France
 
-- **Free practical works:** 363,001. **Useful titles we collected:** 1,040
+- **Free practical works:** 363,001. **Useful titles we collected:** 1,255
 - **Strong in:** Agriculture and Rural Development Research; Metallurgy and Cultural Artifacts; Agricultural Research and Practices; Hygrothermal properties of building materials; Agriculture, Land Use, Rural Development; Plant and soil sciences
 - **Biggest colleges and institutes:** [Centre National de la Recherche Scientifique](https://www.cnrs.fr) (Paris); [Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement](https://www.inrae.fr/) (Paris); [Institut de Recherche pour le Développement](https://en.ird.fr/) (Marseille); [Inserm](https://www.inserm.fr) (Paris); [Centre de Coopération Internationale en Recherche Agronomique pour le Développement](https://www.cirad.fr) (Paris)
 - **Smaller and practical:** [CGIAR](http://www.cgiar.org/) (Montpellier); [Organisation Mondiale de la Santé Animale](http://www.oie.int/) (Paris); [Météorage](https://www.meteorage.com/) (Pau); [Forests and Societies](https://ur-forets-societes.cirad.fr/en) (Montpellier); [European Agroforestry Federation](https://euraf.net) (Montpellier); [Agro-écologie et intensification durable des cultures annuelles](https://ur-aida.cirad.fr) (Paris)
@@ -153,7 +153,7 @@
 
 ## Germany
 
-- **Free practical works:** 296,321. **Useful titles we collected:** 751
+- **Free practical works:** 296,321. **Useful titles we collected:** 913
 - **Strong in:** Veterinary Equine Medical Research; Bioenergy crop production and management; Metallurgy and Cultural Artifacts; Welding Techniques and Residual Stresses; Insect Pheromone Research and Control; Phosphorus and nutrient management
 - **Biggest colleges and institutes:** [Technical University of Munich](https://www.tum.de) (Munich); [University of Göttingen](http://www.uni-goettingen.de/en/1.html) (Göttingen); [Karlsruhe Institute of Technology](https://www.kit.edu) (Karlsruhe); [Ludwig-Maximilians-Universität München](https://www.lmu.de) (Munich); [Charité – Universitätsmedizin Berlin](https://www.charite.de) (Berlin)
 - **Smaller and practical:** [Deutscher Fachverband für Agroforstwirtschaft](https://agroforst-info.de) (Cottbus); [Concentrating Solar Power Services (Germany)](http://www.cspservices.de) (Cologne); [Global Crop Diversity Trust](https://www.croptrust.org) (Bonn); [AB Vista (Germany)](https://www.abvista.com/) (Niederzissen); [European Forest Institute](http://www.efi.int/portal/) (Bonn); [Landesbetrieb Landwirtschaft Hessen](https://llh.hessen.de/) (Kassel)
@@ -164,7 +164,7 @@
 
 ## Greece
 
-- **Free practical works:** 55,823. **Useful titles we collected:** 127
+- **Free practical works:** 55,823. **Useful titles we collected:** 129
 - **Strong in:** Masonry and Concrete Structural Analysis; Innovations in Aquaponics and Hydroponics Systems; Insect Utilization and Effects; Fermentation and Sensory Analysis; Horticultural and Viticultural Research; Agroforestry and silvopastoral systems
 - **Biggest colleges and institutes:** [Aristotle University of Thessaloniki](https://www.auth.gr) (Thessaloniki); [National and Kapodistrian University of Athens](https://www.uoa.gr) (Athens); [National Technical University of Athens](https://www.ntua.gr) (Athens); [University of Thessaly](https://www.uth.gr) (Volos); [University of Patras](https://www.upatras.gr) (Pátrai)
 - **Smaller and practical:** [Hellenic Institute of Metrology](http://www.eim.gr) (Thessaloniki); [Hellenic Agricultural Organization - DIMITRA](https://www.elgo.gr) (Athens); [Dimitra](http://www.dimitra.gr/default.en.asp) (Larissa); [Center for Renewable Energy Sources and Saving](http://www.cres.gr/kape/index_eng.htm) (Pikermi); [Agricultural University of Athens](https://www2.aua.gr) (Athens); [Benaki Phytopathological Institute](http://en.bpi.gr/) (Athens)
@@ -174,7 +174,7 @@
 
 ## Hungary
 
-- **Free practical works:** 44,751. **Useful titles we collected:** 58
+- **Free practical works:** 44,751. **Useful titles we collected:** 60
 - **Strong in:** Rabbits: Nutrition, Reproduction, Health; Crop Yield and Soil Fertility; Soil Science and Environmental Management; Organic Food and Agriculture; Insect Pheromone Research and Control; Mycotoxins in Agriculture and Food
 - **Biggest colleges and institutes:** [Magyar Agrár- és Élettudományi Egyetem](https://www.uni-mate.hu) (Gödöllő); [University of Debrecen](https://unideb.hu) (Debrecen); [Budapest University of Technology and Economics](https://www.bme.hu) (Budapest); [University of Pécs](https://pte.hu) (Pécs); [Hungarian Academy of Sciences](http://mta.hu/english/) (Budapest)
 - **Smaller and practical:** [Forest Research Institute](http://www.erti.hu/en/) (Budapest); [Ökológiai Mezőgazdasági Kutatóintézet](https://biokutatas.hu) (Budapest); [Government Office of the Capital City Budapest](https://www.kormanyhivatal.hu/hu/budapest) (Budapest); [Geonardo (Hungary)](http://www.geonardo.com/) (Budapest); [HUN-REN Centre for Ecological Research](https://ecolres.hun-ren.hu) (Budapest); [Institute for Soil Sciences](https://atk.hu/en/taki_angol/) (Budapest)
@@ -192,7 +192,7 @@
 
 ## Iceland
 
-- **Free practical works:** 4,096. **Useful titles we collected:** 2
+- **Free practical works:** 4,096. **Useful titles we collected:** 3
 - **Strong in:** Veterinary Equine Medical Research; Disaster Management and Resilience; Rangeland Management and Livestock Ecology; Marine Bivalve and Aquaculture Studies; Seedling growth and survival studies; Fisheries and Aquaculture Studies
 - **Biggest colleges and institutes:** [University of Iceland](https://www.hi.is) (Reykjavik); [National University Hospital of Iceland](https://landspitali.is) (Reykjavik); [Reykjavík University](https://www.ru.is) (Reykjavik); [Marine and Freshwater Research Institute](https://www.hafogvatn.is/) (Hafnarfjordur); [Agricultural University of Iceland](https://lbhi.is) (Borgarnes)
 - **Smaller and practical:** [Land and Forest Iceland](https://island.is/s/land-og-skogur) (Gunnarsholt); [Matís (Iceland)](https://matis.is) (Reykjavik); [Hólar University College](https://www.holar.is) (Holar); [Innovation Center Iceland](http://www.nmi.is/english) (Reykjavik); [Icelandic Meteorological Office](http://en.vedur.is/) (Reykjavik); [Náttúrufræðistofnun](https://www.natt.is) (Garðabaer)
@@ -201,7 +201,7 @@
 
 ## Ireland
 
-- **Free practical works:** 41,075. **Useful titles we collected:** 33
+- **Free practical works:** 41,075. **Useful titles we collected:** 45
 - **Strong in:** Pasture and Agricultural Systems; Agroforestry and silvopastoral systems; Pressure Ulcer Prevention and Management; Constructed Wetlands for Wastewater Treatment; Anaerobic Digestion and Biogas Production; Milk Quality and Mastitis in Dairy Cows
 - **Biggest colleges and institutes:** [University College Dublin](https://www.ucd.ie) (Dublin); [Trinity College Dublin](https://www.tcd.ie/) (Dublin); [University College Cork](https://www.ucc.ie) (Cork); [Ollscoil na Gaillimhe – University of Galway](https://www.universityofgalway.ie) (Galway); [Teagasc - The Irish Agriculture and Food Development Authority](https://www.teagasc.ie) (Carlow)
 - **Smaller and practical:** [National Standards Authority of Ireland](https://www.nsai.ie) (Dublin); [Animal Health Ireland](http://animalhealthireland.ie/) (Carrick on Shannon); [Gavin and Doherty Geosolutions (Ireland)](http://www.gdgeo.com/) (Dublin); [Marine Institute](https://www.marine.ie) (Oranmore); [Roughan & O'Donovan Innovative Solutions](http://www.rodis.ie/) (Sandyford); [ÉireComposites (Ireland)](http://eirecomposites.com/) (Galway)
@@ -213,7 +213,7 @@
 
 ## Italy
 
-- **Free practical works:** 260,927. **Useful titles we collected:** 359
+- **Free practical works:** 260,927. **Useful titles we collected:** 380
 - **Strong in:** Masonry and Concrete Structural Analysis; Horticultural and Viticultural Research; Insect Utilization and Effects; Fermentation and Sensory Analysis; Rabbits: Nutrition, Reproduction, Health; Soil Science and Environmental Management
 - **Biggest colleges and institutes:** [University of Bologna](https://www.unibo.it) (Bologna); [National Research Council](https://www.cnr.it) (Rome); [University of Padua](https://www.unipd.it) (Padua); [Politecnico di Milano](https://polimi.it) (Milan); [University of Naples Federico II](https://www.unina.it) (Naples)
 - **Smaller and practical:** [Alliance Bioversity International - CIAT](https://alliancebioversityciat.org) (Rome); [Food and Agriculture Organization of the United Nations](https://www.fao.org/) (Rome); [Honey bee and Silkworm Research Unit](http://api.entecra.it/) (Bologna); [Centro Agricoltura Ambiente (Italy)](https://www.caa.it/it/) (Crevalcore); [COISPA Tecnologia & Ricerca](https://www.coispa.it) (Bari); [Consiglio per la ricerca in agricoltura e l’analisi dell’economia agraria](https://www.crea.gov.it) (Rome)
@@ -234,7 +234,7 @@
 
 ## Latvia
 
-- **Free practical works:** 10,586. **Useful titles we collected:** 1
+- **Free practical works:** 10,586. **Useful titles we collected:** 2
 - **Strong in:** Hygrothermal properties of building materials; Bioenergy crop production and management; Water and Land Management; Building energy efficiency and sustainability; Anaerobic Digestion and Biogas Production; Technical Engine Diagnostics and Monitoring
 - **Biggest colleges and institutes:** [Riga Technical University](https://www.rtu.lv) (Riga); [Latvia University of Life Sciences and Technologies](https://www.lbtu.lv) (Jelgava); [University of Latvia](https://www.lu.lv) (Riga); [Riga Stradiņš University](https://www.rsu.lv) (Riga); [Latvian State Forest Research Institute "Silava"](http://www.silava.lv/silava.aspx) (Salaspils)
 - **Smaller and practical:** [Baltijas Vides Forums](http://bef.lv/index.php?id=1&L=1) (Riga); [Institute of Food Safety, Animal Health and Environment “BIOR”](https://www.bior.lv/en) (Riga); [Baltic Studies Centre](http://www.bscresearch.lv/) (Riga); [Agroresursu un ekonomikas institūts](https://www.arei.lv) (Riga); [Institute of Horticulture (LatHort)](https://www.darzkopibasinstituts.lv) (Dobele); [Latvian Maritime Academy](http://www.latja.lv/en/) (Riga)
@@ -252,7 +252,7 @@
 
 ## Lithuania
 
-- **Free practical works:** 22,772. **Useful titles we collected:** 20
+- **Free practical works:** 22,772. **Useful titles we collected:** 57
 - **Strong in:** Building energy efficiency and sustainability; Technical Engine Diagnostics and Monitoring; Bioenergy crop production and management; Hygrothermal properties of building materials; Biodiesel Production and Applications; Veterinary Medicine and Surgery
 - **Biggest colleges and institutes:** [Vilnius Gediminas Technical University](https://vilniustech.lt) (Vilnius); [Lithuanian University of Health Sciences](https://lsmu.lt) (Kaunas); [Kaunas University of Technology](https://en.ktu.edu) (Kaunas); [Vilnius University](https://vu.lt) (Vilnius); [Vytautas Magnus University](https://www.vdu.lt) (Kaunas)
 - **Smaller and practical:** [Lithuanian Research Centre for Agriculture and Forestry](http://lsdi.lt/en/) (Kaunas); [Lithuanian Scientific Society](http://lms.lt/en/) (Vilnius); [Aleksandras Stulginskis University](http://www.asu.lt/pradzia/en/) (Kaunas); [Ministry of Agriculture of the Republic of Lithuania](http://zum.lrv.lt/en) (Vilnius); Botanikos institutas; [State Scientific Research Institute Nature Research Centre](https://gamtostyrimai.lt/) (Vilnius)
@@ -264,14 +264,14 @@
 
 ## Luxembourg
 
-- **Free practical works:** 5,495. **Useful titles we collected:** 3
+- **Free practical works:** 5,495. **Useful titles we collected:** 5
 - **Strong in:** Cardiac Arrest and Resuscitation; Social and Economic Solidarity; Horticultural and Viticultural Research; Constructed Wetlands for Wastewater Treatment; Anaerobic Digestion and Biogas Production; Welding Techniques and Residual Stresses
 - **Biggest colleges and institutes:** [University of Luxembourg](https://www.uni.lu) (Luxembourg); [Luxembourg Institute of Science and Technology](https://www.list.lu) (Belvaux); [Centre Hospitalier de Luxembourg](https://www.chl.lu/) (Luxembourg); [Luxembourg Institute of Health](https://www.lih.lu) (Strassen); [Médecins Sans Frontières](http://www.msf.lu/) (Luxembourg)
 - **Smaller and practical:** [ArcelorMittal (Luxembourg)](http://luxembourg.arcelormittal.com/) (Luxembourg); [Centre de recherche public Gabriel-Lippmann](https://www.crpgl.lu) (Belvaux); [Musée national d'histoire naturelle Luxembourg](https://mnhn.public.lu) (Luxembourg); [Interdisciplinary Centre for Security, Reliability and Trust](https://www.uni.lu/snt-en/) (Belval)
 
 ## Malta
 
-- **Free practical works:** 2,157. **Useful titles we collected:** 0
+- **Free practical works:** 2,157. **Useful titles we collected:** 1
 - **Strong in:** Infection Control in Healthcare; Innovations in Aquaponics and Hydroponics Systems; Cardiac Arrest and Resuscitation; Solar Thermal and Photovoltaic Systems; Recycled Aggregate Concrete Performance; Building energy efficiency and sustainability
 - **Biggest colleges and institutes:** [University of Malta](https://www.um.edu.mt) (Msida); [Mater Dei Hospital](http://health.gov.mt/en/MDH/Pages/Home.aspx) (Msida); [Primary HealthCare](https://deputyprimeminister.gov.mt/en/phc/Pages/Home.aspx) (Floriana); [Malta College of Arts, Science and Technology](https://mcast.edu.mt) (Paola); [Ministry for Health](https://deputyprimeminister.gov.mt/en/Pages/health.aspx) (Valletta)
 - **Smaller and practical:** [Foundation for Innovation and Research - Malta](https://fir.mt) (Birkirkara); [AquaBioTech Group (Malta)](https://www.aquabt.com/) (Mosta)
@@ -310,7 +310,7 @@
 
 ## Netherlands
 
-- **Free practical works:** 180,999. **Useful titles we collected:** 757
+- **Free practical works:** 180,999. **Useful titles we collected:** 883
 - **Strong in:** Marine Bivalve and Aquaculture Studies; Insect Utilization and Effects; Agriculture, Land Use, Rural Development; Urban Agriculture and Sustainability; Agricultural Innovations and Practices; Veterinary Equine Medical Research
 - **Biggest colleges and institutes:** [Wageningen University & Research](https://www.wur.nl/) (Wageningen); [Delft University of Technology](https://www.tudelft.nl) (Delft); [Utrecht University](https://www.uu.nl) (Utrecht); [Vrije Universiteit Amsterdam](https://vu.nl/) (Amsterdam); [University of Groningen](https://www.rug.nl) (Groningen)
 - **Smaller and practical:** [Tropenbos International](https://www.tropenbos.org/) (Ede); [Protix (Netherlands)](https://protix.eu/) (Dongen); [Institute for European Energy and Climate Policy](https://ieecp.org) (Amsterdam); [Royal GD (Netherlands)](https://gdanimalhealth.com) (Deventer); [Wetlands International](http://www.wetlands.org/) (Wageningen); [Topigs Norsvin (Netherlands)](https://topigsnorsvin.com/) (Helvoirt)
@@ -338,7 +338,7 @@
 
 ## Norway
 
-- **Free practical works:** 91,995. **Useful titles we collected:** 123
+- **Free practical works:** 91,995. **Useful titles we collected:** 193
 - **Strong in:** Cardiac Arrest and Resuscitation; Rangeland Management and Livestock Ecology; Fisheries and Aquaculture Studies; Marine Bivalve and Aquaculture Studies; Building energy efficiency and sustainability; Disaster Management and Resilience
 - **Biggest colleges and institutes:** [Norwegian University of Science and Technology](https://www.ntnu.edu) (Trondheim); [University of Oslo](https://www.uio.no/) (Oslo); [University of Bergen](https://www4.uib.no/) (Bergen); [Norwegian University of Life Sciences](https://www.nmbu.no) (Ås); [UiT The Arctic University of Norway](https://uit.no) (Tromsø)
 - **Smaller and practical:** [Norwegian Beekeepers Association](http://www.norges-birokterlag.no/engelsk.cfm) (Kløfta); [EAT](https://eatforum.org) (Oslo); [HyBond (Norway)](http://www.hybond.no/) (Trondheim); [Hystorsys (Norway)](http://www.hystorsys.no/) (Lillestrøm); [Norwegian Institute of Bioeconomy Research](https://www.nibio.no) (Oslo); [Seaweed Energy Solutions (Norway)](http://seaweedenergysolutions.com/) (Trondheim)
@@ -348,7 +348,7 @@
 
 ## Poland
 
-- **Free practical works:** 181,991. **Useful titles we collected:** 349
+- **Free practical works:** 181,991. **Useful titles we collected:** 386
 - **Strong in:** Technical Engine Diagnostics and Monitoring; Bioenergy crop production and management; Safety and Risk Management; Building energy efficiency and sustainability; Organic Food and Agriculture; Welding Techniques and Residual Stresses
 - **Biggest colleges and institutes:** [Warsaw University of Life Sciences](https://www.sggw.edu.pl/) (Warsaw); [Jagiellonian University](https://www.uj.edu.pl) (Krakow); [Polish Academy of Sciences](https://pan.pl/) (Warsaw); [Silesian University of Technology](https://www.polsl.pl) (Gliwice); [University of Agriculture in Krakow](https://urk.edu.pl/) (Krakow)
 - **Smaller and practical:** [Central Office of Measures](https://www.gum.gov.pl/en/) (Warsaw); [Instytut Techniki Budowlanej](https://www.itb.pl) (Warsaw); [Polish National Energy Conservation Agency](http://kape.gov.pl/index.php/en/) (Warsaw); [Danko Hodowla Roślin (Poland)](http://danko.pl/?lang=en) (Kościan); [Institute of Rural and Agricultural Development](http://www.irwirpan.waw.pl/) (Warsaw); [Instytut Ogrodnictwa – Państwowy Instytut Badawczy](https://www.inhort.pl) (Skierniewice)
@@ -364,7 +364,7 @@
 
 ## Portugal
 
-- **Free practical works:** 116,675. **Useful titles we collected:** 156
+- **Free practical works:** 116,675. **Useful titles we collected:** 194
 - **Strong in:** Masonry and Concrete Structural Analysis; Hygrothermal properties of building materials; Fermentation and Sensory Analysis; Horticultural and Viticultural Research; Building energy efficiency and sustainability; Agroforestry and silvopastoral systems
 - **Biggest colleges and institutes:** [Universidade do Porto](https://www.up.pt) (Porto); [University of Lisbon](https://www.ulisboa.pt) (Lisbon); [University of Coimbra](https://www.uc.pt) (Coimbra); [University of Minho](https://www.uminho.pt) (Braga); [Universidade Nova de Lisboa](https://www.unl.pt) (Lisbon)
 - **Smaller and practical:** [Moinhos de Vento Agroecology Research Centre](https://www.mvarc.eu) (Moinhos de Vento de Baixo); [Instituto Português Da Qualidade](https://www.ipq.pt/) (Caparica); [Sparos (Portugal)](http://www.sparos.pt/index.php/en/) (Olhão); [GreenCoLab](https://www.greencolab.com) (Faro); [BUILT CoLAB](https://builtcolab.pt) (Porto); [Secretaria Regional do Ambiente e Recursos Naturais](http://www.madeira.gov.pt/sra) (Funchal)
@@ -386,7 +386,7 @@
 
 ## Russia
 
-- **Free practical works:** 269,137. **Useful titles we collected:** 740
+- **Free practical works:** 269,137. **Useful titles we collected:** 893
 - **Strong in:** Tillage Implements and Earthmoving Machinery Design; Technical Engine Diagnostics and Monitoring; Animal Nutrition and Health; Water and Land Management; Agricultural Engineering and Mechanization; Safety and Risk Management
 - **Biggest colleges and institutes:** [Russian Academy of Sciences](http://www.ras.ru/) (Moscow); [South Ural State University](https://www.susu.ru) (Chelyabinsk); [Lomonosov Moscow State University](https://msu.ru/en/) (Moscow); [Moscow State University of Civil Engineering](http://www.mgsu.ru/) (Moscow); [Peoples' Friendship University of Russia](https://www.rudn.ru) (Moscow)
 - **Smaller and practical:** [Agrarian Science Center "Donskoy"](http://skniimesh.ru/) (Zernograd); [Povolzhsky Research Institute of Production and Processing of Meat and Dairy Products](http://volniti.ucoz.ru/) (Volgograd); [Russian Research Institute of Problems of Land Reclamation](http://www.rosniipm.ru/) (Novocherkassk); [North Caucasian Research Institute of Mountain and Foothill Agriculture](http://skniigpsh.ru/) (Mikhaylovskoye); [All-Russian Scientific Research Institute of Fundamental and Applied Parasitology of Animals and Plants named after K.I. Skryabin](https://vniigis.ru) (Moscow); [Federal Scientific Center for Vegetable Growing](https://vniissok.ru) (Moscow)
@@ -405,7 +405,7 @@
 
 ## Serbia
 
-- **Free practical works:** 43,970. **Useful titles we collected:** 27
+- **Free practical works:** 43,970. **Useful titles we collected:** 31
 - **Strong in:** Sunflower and Safflower Cultivation; Organic Food and Agriculture; Mycotoxins in Agriculture and Food; Crop Yield and Soil Fertility; Animal Nutrition and Health; Safety and Risk Management
 - **Biggest colleges and institutes:** [University of Belgrade](http://www.bg.ac.rs/en/) (Belgrade); [University of Novi Sad](https://www.uns.ac.rs) (Novi Sad); [University of Nis](https://www.ni.ac.rs/) (Niš); [University of Kragujevac](https://en.kg.ac.rs/) (Kragujevac); [Institute of Field and Vegetable Crops](https://nsseme.com) (Novi Sad)
 - **Smaller and practical:** [Directorate of Measures and Precious Metals of the Republic of Serbia](https://www.dmdm.rs) (Belgrade); [Institute for Animal Husbandry](https://istocar.bg.ac.rs/en/278-2/) (Belgrade); [Institut za povrtarstvo Smederevska Palanka](https://institut-palanka.rs) (Smederevska Palanka); [Institute for Science Application in Agriculture](https://www.ipn.bg.ac.rs) (Belgrade); [Scientific Institute for Veterinary Medicine of Serbia](https://nivs.rs) (Belgrade); [Institute of Lowland Forestry and Environment](https://ilfe.org) (Novi Sad)
@@ -429,7 +429,7 @@
 
 ## Slovenia
 
-- **Free practical works:** 35,501. **Useful titles we collected:** 36
+- **Free practical works:** 35,501. **Useful titles we collected:** 40
 - **Strong in:** Building energy efficiency and sustainability; Horticultural and Viticultural Research; Masonry and Concrete Structural Analysis; Cardiac Arrest and Resuscitation; Plant Physiology and Cultivation Studies; Fermentation and Sensory Analysis
 - **Biggest colleges and institutes:** [University of Ljubljana](https://www.uni-lj.si/) (Ljubljana); [University of Maribor](https://www.um.si) (Maribor); [University of Primorska](https://www.upr.si) (Koper); [Ljubljana University Medical Centre](https://www.kclj.si/) (Ljubljana); [Jožef Stefan Institute](https://ijs.si/ijsw) (Ljubljana)
 - **Smaller and practical:** [Litostroj Power (Slovenia)](http://www.litostrojpower.eu/) (Ljubljana); [Slovenian Forestry Institute](https://www.gozdis.si) (Ljubljana); [Slovenian National Building and Civil Engineering Institute](https://www.zag.si) (Ljubljana); [Agricultural institute of Slovenia](https://www.kis.si) (Ljubljana); [Acroni (Slovenia)](http://www.acroni.si/en/) (Jesenice); [Chamber of Agriculture and Forestry of Slovenia](http://www.kgzs.si/gv/eu-in-svet/english.aspx) (Murska Sobota)
@@ -440,7 +440,7 @@
 
 ## Spain
 
-- **Free practical works:** 322,926. **Useful titles we collected:** 528
+- **Free practical works:** 322,926. **Useful titles we collected:** 644
 - **Strong in:** Fermentation and Sensory Analysis; Horticultural and Viticultural Research; Rabbits: Nutrition, Reproduction, Health; Metallurgy and Cultural Artifacts; Solar Thermal and Photovoltaic Systems; Building energy efficiency and sustainability
 - **Biggest colleges and institutes:** [Consejo Superior de Investigaciones Científicas](https://www.csic.es/) (Madrid); [Universitat Politècnica de Catalunya](https://www.upc.edu) (Barcelona); [Universidad Politécnica de Madrid](https://www.upm.es) (Madrid); [Universitat de Barcelona](https://web.ub.edu) (Barcelona); [Universitat Autònoma de Barcelona](https://www.uab.cat) (Cerdanyola del Vallès)
 - **Smaller and practical:** [Ecopath International Initiative](https://ecopathinternational.org/) (Barcelona); [Centro Español de Metrología](http://www.cem.es/) (Tres Cantos); [European Forest Institute](https://efi.int/) (Barcelona); [Instituto Regional de Investigación y Desarrollo Agroalimentario y Forestal de Castilla-La Mancha](https://iriaf.castillalamancha.es) (Tomelloso); [National Renewable Energy Centre](https://www.cener.com) (Pamplona); [Global Ecology Unit CREAF-CSIC-UAB](https://globalecology.creaf.cat) (Cerdanyola del Vallès)
@@ -456,7 +456,7 @@
 
 ## Sweden
 
-- **Free practical works:** 169,476. **Useful titles we collected:** 347
+- **Free practical works:** 169,476. **Useful titles we collected:** 391
 - **Strong in:** Building energy efficiency and sustainability; Veterinary Equine Medical Research; Insect Pheromone Research and Control; Cardiac Arrest and Resuscitation; Pressure Ulcer Prevention and Management; Crafts, Textile, and Design
 - **Biggest colleges and institutes:** [Swedish University of Agricultural Sciences](http://www.slu.se/en/) (Uppsala); [Lund University](https://www.lu.se) (Lund); [Karolinska Institutet](https://ki.se) (Stockholm); [Uppsala University](https://www.uu.se/en/) (Uppsala); [KTH Royal Institute of Technology](https://www.kth.se) (Stockholm)
 - **Smaller and practical:** [DeLaval (Sweden)](http://www.delaval.com/en/CountrySelector/) (Tumba); [Swedish Board of Agriculture](http://www.jordbruksverket.se/) (Jönköping); [NordGen](http://www.nordgen.org/) (Lomma); [Forestry Research Institute of Sweden](https://www.skogforsk.se) (Uppsala); [BioGaia (Sweden)](http://www.biogaia.com/) (Stockholm); [Probi](http://probi.se/) (Lund)
@@ -467,7 +467,7 @@
 
 ## Switzerland
 
-- **Free practical works:** 118,309. **Useful titles we collected:** 208
+- **Free practical works:** 118,309. **Useful titles we collected:** 276
 - **Strong in:** Veterinary Equine Medical Research; Intramuscular injections and effects; Cardiac Arrest and Resuscitation; Infection Control in Healthcare; Disaster Response and Management; Agriculture and Rural Development Research
 - **Biggest colleges and institutes:** [ETH Zurich](https://ethz.ch) (Zurich); [World Health Organization](http://www.who.int/) (Geneva); [University of Bern](https://www.unibe.ch) (Bern); [University of Zurich](https://uzh.ch/de.html) (Zurich); [University of Basel](https://www.unibas.ch) (Basel)
 - **Smaller and practical:** [Forschungsinstitut für Biologischen Landbau](http://www.fibl.org/en/homepage.html) (Frick); [Agroscope](https://www.agroscope.admin.ch/agroscope/en/home.html) (Bern); [CABI Switzerland](https://www.cabi.org/what-we-do/cabi-centre/switzerland/) (Delémont); [Andritz (Switzerland)](https://www.andritz.com/group-en) (Kriens); [Institute for Building Materials](http://www.ifb.ethz.ch) (Zurich); [Institute of Agricultural Sciences](http://www.ias.ethz.ch) (Zurich)
@@ -482,14 +482,14 @@
 
 ## Ukraine
 
-- **Free practical works:** 181,544. **Useful titles we collected:** 906
+- **Free practical works:** 181,544. **Useful titles we collected:** 1,032
 - **Strong in:** Tillage Implements and Earthmoving Machinery Design; Technical Engine Diagnostics and Monitoring; Safety and Risk Management; Animal Nutrition and Health; Sunflower and Safflower Cultivation; Building energy efficiency and sustainability
 - **Biggest colleges and institutes:** [National Technical University of Ukraine “Igor Sikorsky Kyiv Polytechnic Institute”](https://www.kpi.ua) (Kyiv); [National University of Life and Environmental Sciences of Ukraine](http://nubip.edu.ua/) (Kyiv); [National Academy of Sciences of Ukraine](http://www.nas.gov.ua/en/) (Kyiv); [Lviv Polytechnic National University](http://www.lp.edu.ua/en) (Lviv); [Kyiv National University of Construction and Architecture](https://www.knuba.edu.ua/) (Kyiv)
 - **Smaller and practical:** [Institute of Agricultural Microbiology and Agro-industrial Manufacture of National Academy of Agrarian Sciences of Ukraine](https://ismav.com.ua) (Chernihiv); [National Scientific Center Institute of Agriculture of the National Academy of Agrarian Sciences of Ukraine](https://zemlerobstvo.com) (Chabany); [Nosivska Breeding And Research Station](http://nosivkasds.at.ua/) (Doslidne); [Institute of Feed and Agriculture of Podillya of the National Academy of Agrarian Sciences](http://fri.vin.ua/) (Vinnytsia); [Ladyzhyn Professional College of Vinnytsia National Agrarian University](https://lad.vnau.com.ua) (Ladyzhyn); [Institute of Mechanics and Automatics of Agroindustrial Production of the National Academy of Agrarian Sciences of Ukraine](https://imaap.org.ua) (Hlevakha)
 
 ## United Kingdom
 
-- **Free practical works:** 493,445. **Useful titles we collected:** 139
+- **Free practical works:** 493,445. **Useful titles we collected:** 197
 - **Strong in:** Metallurgy and Cultural Artifacts; Animal Disease Management and Epidemiology; Veterinary Equine Medical Research; Thermoregulation and physiological responses; Plant Names and Ethnobotany; Veterinary Medicine and Surgery
 - **Biggest colleges and institutes:** [University of Oxford](https://www.ox.ac.uk) (Oxford); [London School of Hygiene & Tropical Medicine](http://www.lshtm.ac.uk/) (London); [University College London](http://www.ucl.ac.uk/) (London); [Imperial College London](https://www.imperial.ac.uk) (London); [University of Edinburgh](https://www.ed.ac.uk) (Edinburgh)
 - **Smaller and practical:** [Project Seagrass](https://www.projectseagrass.org/) (Bridgend); [Worldwide Veterinary Service](https://wvs.org.uk/) (Wimborne Minster); [Centre for Sustainable Energy Use in Food](http://www.foodenergy.org.uk) (London); [AB Vista (United Kingdom)](https://www.abvista.com/) (Marlborough); [Forest Research](https://www.forestresearch.gov.uk/) (Farnham); [Organic Research Centre](http://www.organicresearchcentre.com/) (Newbury)

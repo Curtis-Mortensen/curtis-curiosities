@@ -21,7 +21,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Dangers
 - A crupper too short for the saddle skirts can leave a 4 to 12 inch gap that causes friction soreness on a Moore pack saddle [F18].
-- If the saddle rides too far forward, cinch galls usually form quickly under the front cinch [F48].
+- On a packer's saddle (full-rigged), if the saddle rides too far forward, cinch galls usually form rapidly under the front cinch [F48].
 - Ruffled hair may cause galls [F47].
 - Over-tightening the rear cinch exhausts a pack animal faster [F46].
 - The hame clip need not be inserted into the tug; leave it stripped over the tug, because the hame (when in place) holds the metal away from the horse and prevents chafing [F35].
@@ -33,7 +33,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 | If you see or measure this | Do this | Facts |
 |---|---|---|
 | Saddle sits well forward of 2 to 3 inches behind the shoulder blades | Move the saddle back to that position, then recheck the front cinch | [F42, F48] |
-| Front cinch gap is not about one finger | Adjust the front cinch until about one finger passes easily | [F43] |
+| Front cinch gap is not about one finger | With the load on the saddle, adjust the front cinch until about one finger passes easily | [F43] |
 | Rear cinch is tight enough to leave no room for a whole hand, or is over-tightened | Loosen it so a whole hand fits, and do not over-tighten | [F44, F46] |
 | Crupper on a Moore pack saddle is too short, leaving a 4 to 12 inch gap | Do not leave the gap; it causes friction soreness | [F18] |
 | Croup piece of the breeching is not flat, or has less than one hand's breadth clearance | Readjust the hold-up straps so the croup piece lies flat a few inches above the tail base, with about one hand's breadth clearance | [F45] |
@@ -49,17 +49,17 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Fitting the saddle and pad
 1. Set the forward edge of the saddle about 2 or 3 inches behind the shoulder blades [F42].
 2. Make the corona (saddle pad) of three thicknesses of good blanket with a center facing of similar material, placed over the withers [F17].
-3. Set the front cinch so about one finger passes easily between cinch and chest [F43].
+3. After the load is placed on the saddle, set the front cinch so about one finger passes easily between cinch and chest [F43].
 4. Keep room for a whole hand under the rear cinch [F44].
 5. Set the hold-up straps so the croup piece lies flat a few inches above the tail base, with about one hand's breadth clearance [F45].
-6. For an aparejo cincha, use No. 4 cotton duck doubled to 10 inches wide, sewn with two seams 1 inch apart, with a latigo 6 to 7 feet long [F14, F15].
+6. For a Daly-construction aparejo cincha, use No. 4 cotton duck doubled to 10 inches wide, sewn with two seams 1 inch apart, with a latigo 6 to 7 feet long [F14, F15].
 
 ## Balancing and tying the load
 1. Uncoil the lash rope so 10 to 15 feet lies extended on the ground before placing the packs on it [F19].
 2. When placing the sling rope on the aparejo, hold it about 5 feet from one end with the left hand [F20].
 3. For the crosstree hitch, use a lash rope with cincha about 35 feet long, standing on the near side of the animal facing the load [F21].
-4. On a Moore pack saddle, use a sling rope of one-half inch manila whale line 20 to 30 feet long, and a lash rope of five-eighths inch, 42 feet long [F22, F23].
-5. Before moving a blinded mule, lift the blind first so the mule does not stir [F25].
+4. On a Moore pack saddle that is not full-rigged (no sling straps and cargo cinch), use a sling rope of one-half inch manila whale line 20 to 30 feet long, and a lash rope of five-eighths inch, 42 feet long [F22, F23].
+5. If it is necessary to change a blinded mule's position, lift the blind first before causing it to stir; mules should be taught not to move while the blind is on [F25].
 
 ## Sores: causes, prevention and care
 - Causes: on a Moore pack saddle with a too-short crupper, a gap of 4 to 12 inches (depending on the animal's conformation) causes friction [F18]. Cinch galls usually form rapidly under a front cinch when the saddle rides too far forward [F48]. On a plough harness, constant pressure in one place causes soreness [F2].
@@ -94,7 +94,7 @@ Test: cinch and saddle check. Tools: your finger, your hand, and a rule marked i
 4. Insert your hand from rear to front under the rear cinch [F47].
 5. Read: the rear cinch must leave room for a whole hand [F44].
 6. Check the breeching. The croup piece should lie flat a few inches above the tail base, with about one hand's breadth clearance [F45].
-7. Read: if the hair is ruffled or the saddle sits too far forward, correct it; ruffled hair may cause galls, and a saddle too far forward causes cinch galls under the front cinch [F47, F48].
+7. Read: if the hair is ruffled or the saddle sits too far forward, correct it; ruffled hair may cause galls, and a saddle too far forward usually causes cinch galls under the front cinch [F47, F48].
 
 ## Write down
 - Date and place:

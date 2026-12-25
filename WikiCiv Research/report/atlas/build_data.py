@@ -32,7 +32,17 @@ CARD_TOPICS = {
     57: "625", 58: "188 338 482", 59: "189 416 485 486 564", 60: "033 034 055 567", 61: "212", 62: "121 131 210 211",
     63: "159 208 568", 64: "219 599", 65: "497 498 499 501", 66: "236", 67: "088 089 090", 68: "386 387 388 609",
     69: "072 377 378 379", 70: "624 632", 71: "073 361 610", 72: "573 625 052",
+    73: "086", 74: "062 063 064", 75: "079 080 653", 76: "307 309", 77: "216", 78: "328", 79: "623 540 428",
+    80: "620 618", 81: "627 679", 82: "631", 83: "607 545", 84: "471", 85: "330 331 334", 86: "442",
 }
+# The crop cards have names instead of numbers. Fruit without a topic of its own goes under planting orchards.
+CROP_TOPICS = {
+    "rice": "635", "wheat": "633", "barley": "633", "maize": "634", "sorghum": "636", "millet": "636", "potato": "637", "cassava": "599",
+    "bean": "167 169", "pea": "167 169", "cowpea": "167 169", "mung-bean": "167 169", "soybean": "167 171", "groundnut": "167 171",
+    "yam": "599", "taro": "599", "rye": "633", "sesame": "171", "sunflower": "171", "olive": "171 178", "coconut": "171 178", "tomato": "176", "chilli": "176", "pepper": "176", "lettuce": "176",
+    "apple": "178 180", "mango": "178", "banana": "178", "date-palm": "178",
+}
+CLIMATES = ["wet-tropics", "seasonal-tropics", "dry", "mild", "cold", "highland"]
 
 
 def rows(path):
@@ -54,6 +64,14 @@ def write(name, about, parts):
 cards = [{"n": int(p.name[:2]), "file": p.name, "title": p.read_text(encoding="utf-8").split("\n")[0][2:]}
          for p in sorted((HOME / "index" / "cards").glob("*.md"))]
 cards_for = defaultdict(list)
+crops = defaultdict(dict)  # crop, then climate, then the name of the card
+for p in sorted((HOME / "index" / "cards" / "crops").glob("*.md")):
+    climate = next(c for c in CLIMATES if p.stem.endswith("-" + c))
+    crop = p.stem.removesuffix("-" + climate)
+    crops[crop][climate] = p.stem
+    cards.append({"n": p.stem, "file": f"crops/{p.name}", "title": p.read_text(encoding="utf-8").split("\n")[0][2:]})
+    for topic in CROP_TOPICS.get(crop, "").split():
+        cards_for["T" + topic].append(p.stem)
 for card, topics in CARD_TOPICS.items():
     for topic in topics.split():
         cards_for["T" + topic].append(card)
@@ -84,7 +102,7 @@ for r in rows(ATLAS / "cost-map.csv"):
                    "first": r["needs_first"], "cover": r["handbook_cover"], "mapped": int(r["handbooks_mapped"]), "found": int(r["works_found"]),
                    "low": int(r["useful_low"]), "high": int(r["useful_high"]), "cards": cards_for[r["topic"]], "page": page_for.get(r["topic"], ""),
                    "books": books, "unread": unread, "wiki": articles[r["topic"]][:4]})
-write("topics.js", "The 662 topics with their cards, extract pages and best sources.", {"CARDS": cards, "TOPICS": topics})
+write("topics.js", "The 662 topics with their cards, extract pages and best sources.", {"CARDS": cards, "CROPS": crops, "TOPICS": topics})
 
 # ---- The world map: counts come from the tables, the lists of places from the region pages ----
 works = [r | {"branch": p.stem} for p in sorted((ATLAS / "world" / "works").glob("*.csv")) for r in rows(p)]
@@ -158,7 +176,7 @@ JOBS = [  # what the tokens bought, and which ledger stages belong to it
     ("Judging titles from around the world", "world titles|world subjects"),
     ("Reading documents and double-checking facts", "extract facts|check facts|nz trials"),
     ("Searching the local web, country by country", "world hunts|world hunts: profile"),
-    ("Writing cards and checking them for danger", "write cards|audit cards|danger check"),
+    ("Writing cards and checking them for danger", "write cards|audit cards|danger check|crop cards: pick"),
     ("Mapping handbooks by their contents pages", "handbook contents"),
     ("Building pages of copied extracts", "pages: choose|pages: review"),
     ("Judging papers and reports for the 662 topics", "judge records|screen"),
@@ -169,18 +187,20 @@ JOBS = [  # what the tokens bought, and which ledger stages belong to it
 named = {s for _, stages in JOBS for s in stages.split("|")}
 jobs = [[name, tokens(lambda r: r["stage"] in stages.split("|") if stages else r["stage"] not in named)] for name, stages in JOBS]
 sonnet = lambda r: r["stage"].startswith("pages:")
-world = lambda r: r["time_utc"] >= "2026-12-25T02"
+world = lambda r: "2026-12-25T02" <= r["time_utc"] < "2026-12-25T03:15"
+last = lambda r: r["time_utc"] >= "2026-12-25T03:15"
 life = lambda r: "2026-12-25T01:20" <= r["time_utc"] < "2026-12-25T02"
 first = lambda r: r["time_utc"] < "2026-12-24T21"
 rounds = [  # name, millions approved, tokens used
     ["First 21 cards", 10, tokens(first)],
-    ["Topic atlas and 26 test cards", 30, tokens(lambda r: not (sonnet(r) or world(r) or life(r) or first(r)))],
+    ["Topic atlas and 26 test cards", 30, tokens(lambda r: not (sonnet(r) or world(r) or life(r) or first(r) or last(r)))],
     ["Extract pages (Sonnet)", 5, tokens(sonnet)],
     ["25 life cards", 6.5, tokens(life)],
     ["World map and danger check", 30, tokens(world)],
+    ["Crop cards, thin topics, more titles", None, tokens(last)],  # approved as a share of the week, not in tokens
 ]
 facts = sources = 0
-for p in (HOME / "index" / "facts").glob("*.json"):
+for p in (HOME / "index" / "facts").rglob("*.json"):
     d = json.load(open(p, encoding="utf-8"))
     facts += len(d["facts"])
     sources += len(d["sources"])

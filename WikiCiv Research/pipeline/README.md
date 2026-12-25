@@ -83,7 +83,7 @@ python3 nz_model_test.py
 
 - Finished steps are skipped, so you can stop and start freely. To redo a question, delete its files in `cache/`, `../index/facts/` and `../index/cards/`.
 - You need Claude Code signed in, plus the free tools `pdftotext`, `pdftoppm` and `tesseract` (for scanned books). Helpers use your Claude plan.
-- `haiku.py` stops new calls at 39.8M Haiku tokens in all, and at 5M for the Sonnet pages. Raise `BUDGET` or `PAGES_BUDGET` there to go on.
+- `haiku.py` reads your real plan usage from every reply. It stops at 90% of the week and waits at 88% of the 5-hour limit. It also stops at 137M Haiku tokens in all. Change `WEEK_STOP`, `FIVE_HOUR_PAUSE` or `BUDGET` there.
 - The model test needs one extra package: `pip install "setuptools<70" wheel`, then `pip install --no-build-isolation pcse`.
 - In a cloud session, the environment must allow the web addresses used in `harvesters/`, `find_pages.py` and `nz_trials.py`.
 
@@ -107,3 +107,20 @@ world_topics.py -> world_counts.py -> world_titles.py -> world_slips.py -> world
 | `crop_tables.py` | Joins free tables on harvests, plant limits and planting dates | no |
 
 `danger_check.py` has now been run on all the older cards too.
+
+It has been run a second time as well. A second look may mend lines but never delete them.
+
+## Round 6: crop cards and thin topics
+
+```
+crop_shelves.py -> crop_cards.py -> danger_check.py -> crop_notes.py
+(free)             (Haiku)          (Haiku)            (free)
+```
+
+| File | What it does | Uses tokens? |
+|---|---|---|
+| `crop_shelves.py` | Finds the foreign field trials that open, sorted by crop and climate | no |
+| `crop_books.py` | The growing manuals, chosen by hand | no |
+| `crop_cards.py` | Picks, reads, checks and writes. Give it card names such as `rice-dry` | yes |
+| `crop_notes.py` | Adds safety notes and a list of units, and writes `index/crop-cards.md` | no |
+| `thin_plans.py` | Questions and books for cards 73 to 86. Run them like the life cards | no |

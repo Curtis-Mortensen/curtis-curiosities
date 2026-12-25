@@ -34,7 +34,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Horse is very hot and exhausted after hunting or long work | Walk it until cool and pulse back to usual; give no cold water | [F85, F88] |
 | Horse kicks when put in harness | Put a strait-jacket on loosely or use a kicking strap; before harnessing, drive it on long reins for 30 minutes to one hour | [F108, F104] |
 | Horse jibs in harness | Check for sore shoulders and cure them first; if it still resists, put it down with its head turned and repeat up to three or four times | [F110, F105] |
-| Collar galls the horse, and stuffing or altering the traces does not remove the unequal pressure | Rest the horse and bathe the galled parts with cold salt and water | [F82] |
+| Collar galls the horse, and stuffing or altering the traces does not remove the unequal pressure | Rest the horse and bathe the galled parts with cold salt and water (or an astringent lotion); attend to it at once, as neglect may create a permanent blemish within a few hours | [F82] |
 | Horse is lame, graded 3 or higher on the AAEP 0–5 scale (Injibara study method) | Class it as lame; rest and treat it | [F133, F138] |
 | Corn on a hoof, or a shoe worn too long | Have the shoe removed; shoeing should be done only under an experienced person's supervision, and shoes should be reset as often as every five or six weeks, not left on so long that the hoof contracts | [F67, F92] |
 
@@ -93,7 +93,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Signs of colic, lameness and exhaustion, and first aid
 - Colic is a spasmodic contraction of the intestines [F65]. The pulse is little affected at first, then soon becomes frequent and contracted, and later scarcely felt [F97].
 - Colic first aid: walk the horse about or trot it moderately [F96].
-- Early pneumonia: pulse rising to 70 to 80 beats a minute, temperature climbing to about 103 or 104 degrees. It can come from sudden temperature change or chilling [F66].
+- Early pneumonia: pulse rising to 70 to 80 beats a minute, temperature rising to 103 or 104 degrees and above. It can come from sudden temperature change or chilling [F66].
 - Lameness: watch the horse at rest and in motion. The favored foot shows which member has the trouble [F71, F134].
 - Lameness: no visible wounds does not mean the horse is free of lameness or pain [F132].
 - Lameness: sudden lameness with heat and tenderness round the coronet suggests a sprain of the coffin joint [F98].

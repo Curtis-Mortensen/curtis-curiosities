@@ -12,7 +12,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Some trials used factory pesticides. This card is not a guide to using them safely, and most communities will have none. Look first for the weeding, rotation and clean-seed steps.
 
 ## Short answer
-- In the 2009 Jyndevad organic trial, sowing depth was 4 cm and the target was 70 plants per m² [F4, F2].
+- In the 2009 Jyndevad sowing-date trial, sowing depth was 4 cm [F4]; the 2009 Danish variety trial aimed for 70 plants per m² [F2].
 - The 2009 Danish trial used expected emergence of 90–95% for Austrian varieties and 80% for others [F2, F3]. The page gives no seed-rate formula for other densities; its only example is 65 kg/ha for 450,000 plants/ha at 9,000 seeds/kg [F37].
 - In a 2014 full-tillage trial (mean of 3 replicates, grain at 15% moisture), unweeded plots yielded about 1,250 kg/ha (124.8 g/m²) and weed-control treatment D・BQ・G about 2,300 kg/ha (229.7 g/m²) [F24, F23].
 - In the 2009 Danish trial, the field was harrowed three times after emergence (19 and 27 May, 2 June). The 27 May pass had little or no effect because the weather was humid [F11].
@@ -21,9 +21,9 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Dangers
 - Mosaic can cut seed yield by 30 to 75% [F28]. Affected pods are stunted and flattened [F29].
 - Fusarium wilt makes leaves yellow and shed, then the plant dies [F32]. It is more common in coarse, sandy soils [F33].
-- Root injuries increase diseased plants, so avoid damaging roots [F34].
+- Root injuries are believed to increase the share of diseased plants, so avoid damaging roots [F34].
 - Phomopsis and Diaporthe can make beans mouldy inside the pod in late, moist conditions during ripening [F12].
-- Lack of phosphorus or potassium halves yield [F7].
+- In the Askov B2vest trial, lack of phosphorus or potassium was reported to halve yield (Table 5) [F7].
 - Long-term nitrate fertilization reduces nodulation and nitrogen fixation [F17].
 
 ## The fork
@@ -31,21 +31,21 @@ From a larger AI model's general knowledge, not from a quoted source.
 | If you see or measure | Do this | Facts |
 |---|---|---|
 | Very few or no root nodules in July | Inoculate with rhizobium | F9, F40 |
-| Darker plants, seen when walking the field | Suspect phosphorus shortage. Check P and K, and consider manure (one Askov dose gave 11.4 hkg/ha) | F6, F7, F8 |
-| Soil reaction number at or below 6 (sandy soil) | Lime toward a reaction number above 6 (the page says 'probably >6'). Trial doses were 0 to 12 t/ha; 12 t/ha gave the lowest Pt and a negative yield effect could not be excluded | F5 |
+| Darker plants, seen when walking the field | Suspect phosphorus shortage. Check P and K. (Askov, separate trial: one manure dose gave 11.4 hkg/ha vs 8.7 unfertilized; the page does not link manure to this symptom) | F6, F7, F8 |
+| Soil reaction number at or below 6 (sandy soil) | Lime toward a reaction number above 6 (the page says 'probably >6'). Trial doses were 0 to 12 t/ha; 12 t/ha gave the lowest Pt and a negative yield effect could not be excluded. The lime effect was estimated only from annual-P plots; the lowest yields were in no-P or one-time-P plots | F5 |
 | Pods stunted and flattened, mosaic suspected | Save seed only from healthy plants, which gave mosaic-free seedlings. In the reported US trials, Soysota (name possibly an OCR error) and Virginia escaped infection | F29, F30, F31 |
 | Leaves yellowing and shedding, plant dying, sandy soil | Avoid root damage. Laredo and two unnamed varieties appeared highly resistant to wilt at one site (Monetta, S.C.). Black Eyebrow showed resistance in North Carolina trials. Black Eyebrow readily transmits mosaic through seed; the page gives no handling advice for this | F30, F32, F33, F34, F35, F36 |
-| Weeds after emergence, no herbicide | In a 2009 Danish trial, harrowing on 19 and 27 May and 2 June (after 14 May emergence) had little or no effect in humid weather. In a separate 2014 full-tillage trial, unweeded plots yielded 124.8 g/m² against 229.7 g/m² under weed-control treatment D・BQ・G (not harrowing) | F11, F23, F24 |
+| Weeds after emergence, no herbicide | In a 2009 Danish trial, harrowing on 19 and 27 May and 2 June (after 14 May emergence): only the 27 May pass had little or no effect, in humid weather. In a separate 2014 full-tillage trial, unweeded plots yielded 124.8 g/m² against 229.7 g/m² under weed-control treatment D・BQ・G (codes not defined in the extract; the page does not say it was non-herbicide) | F11, F23, F24 |
 
 ## When to sow or plant, and how much seed
 - Trial sowing dates in Denmark, 2009: mid-April, late April and mid-May [F1].
 - Soybean has a listed temperature range of 20–30 °C [F39]; the page does not state the best growth temperature.
 - Target 70 plants per m² [F2].
-- Expect 90–95% emergence for Austrian varieties and 80% for others [F3].
+- In the 2009 Danish trial, 90–95% emergence was assumed for Austrian varieties and 80% for others when calculating seed quantity [F3].
 - Worked example: 450,000 plants/ha at 9,000 seeds/kg requires 65 kg seed/ha, with 286 g inoculant. Use your own seed count [F37].
 
 ## Spacing and depth
-- Sow 4 cm deep. In that trial the seedbed was harrowed to 7 cm beforehand [F4].
+- In the 2009 Jyndevad trial, sowing depth was 4 cm with good emergence, after the seedbed was harrowed to 7 cm [F4].
 - Machine spacings of 60 × 5 or 50 × 2–3 are given, but units are not stated [F38].
 - Strip-till row spacing is 45 cm [F18].
 
@@ -71,8 +71,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Mouldy beans can follow late, moist ripening conditions [F12].
 
 ## Yields to expect with poor and good care, and which varieties did best
-- Poor care (unweeded): 124.8 g/m², about 1,250 kg/ha at 15% moisture [F24].
-- Good care (D·BQ·G weed-control program, full-tillage sowing, 2014 trial): 229.7 g/m², about 2,300 kg/ha at 15% moisture [F23].
+- Poor care (unweeded): 124.8 g/m², about 1,250 kg/ha at 15% moisture, from one 2014 trial; yield falls as waterlogging increases, so this is not a field expectation [F24].
 - Askov manure dose: 1,140 kg/ha at 100% dry matter. This uses a different moisture basis, so do not compare it directly with the figures above [F6].
 - Cordoba, Lissabon, Malaga and NS-L-200329 gave satisfactory yields and good quality, with few split seeds, in Denmark 2009. This was not an official variety test [F13].
 - Black Eyebrow showed wilt resistance in North Carolina trials [F35] but readily transmits mosaic through seed [F30].
@@ -82,7 +81,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Air-dry, then thresh [F26].
 - Pass seed through a 7.3 mm sieve [F26].
 - The trial dried beans in a cold-air plant dryer to about 85% dry matter [F14].
-- Report yield at 15% moisture [F27].
+- In this trial, yield was converted to 15% moisture for reporting [F27].
 
 ## Test it yourself
 **Test 1: Yield strip (checks whether your weeding matched the trials)**

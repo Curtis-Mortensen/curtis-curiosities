@@ -31,7 +31,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 | If you see or measure this | Do this | Facts |
 |---|---|---|
 | A handpump is available | Use the handpump. Do not throw water from buckets. | F10 |
-| Hose run is more than 500 ft, or runs uphill | Expect a manual engine to pump poorly. A steam engine of average capacity (300 to 400 gallons per minute) can pump with effect through up to 3,000 ft of hose. | F11, F16 |
+| Hose run is more than 500 ft (carrying it uphill makes this worse) | Expect a manual engine to pump poorly. A steam engine of average capacity (300 to 400 gallons per minute) can pump with effect through up to 3,000 ft of hose. | F11, F16 |
 | Very large fire or conflagration | Call for steam fire engines. They are always required, and a steamer can attack from much farther away than a manual engine. | F21, F22 |
 | Window with flame bursting out, and entry otherwise blocked | Point the branch into that window, nearly perpendicularly, so the water striking the ceiling spreads and makes an entry possible. Use this only for a time; dispense with the larger apparatus as soon as the fire is well under. | F19 |
 | Smoky place | Open the top so smoke can leave, and the bottom so fresh air can replace it. | F20 |
@@ -41,7 +41,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 - Place station watch crews on duty at 7 a.m. and again at 7 p.m. (London Metropolitan stations, 1876 manual) [F1].
 - Enter every message received on watch in the occurrence book, with the exact time it was received and passed on (London brigade stations) [F2].
-- The nearest call station should be no more than a quarter of a mile, or three minutes away, from the subscriber (1876 London call system) [F3].
+- The 1876 London telegraphic call company advertised that its nearest call station would in no case be more than a quarter of a mile, or three minutes away, from the subscriber [F3].
 - Hold a fire drill once a week, signalled by a bell or whistle blown for fifteen seconds (Clarnico Fire Brigade rules) [F8].
 - Give foremen half an hour's notice before an emergency drill, without telling the men a drill is expected (Clarnico Fire Brigade rules) [F9].
 
@@ -83,7 +83,7 @@ Not covered by the facts available. See Still unknown.
 2. Note whether the hose is carried uphill [F11].
 3. If the run is over 500 ft, expect poor pumping and do not plan on full output; a manual engine pumps worse still if the hose is carried uphill [F11].
 4. Plan on an average output of about three-fourths of the 115 to 120 gallons per minute full-speed figure, or less, for a 26-man manual engine crew [F12, F13].
-5. If you have a gauge at the nozzle, compare the reading with these limits. A manual nozzle gives not more than 50 psi through 500 ft of hose. A steam jet gives not less than 100 psi [F14, F15].
+5. The handbook gives pressure figures: a manual nozzle gives not more than 50 psi when working through 500 ft of hose, and a steam jet gives not less than 100 psi. It does not describe checking a gauge against them [F14, F15].
 
 ## Write down
 

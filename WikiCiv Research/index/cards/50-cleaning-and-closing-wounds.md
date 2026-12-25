@@ -24,7 +24,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Never put animal or human feces or mud on a wound. [F43]
 - Never put alcohol, tincture of iodine or Merthiolate directly into a wound. [F44] In surgical wound toilet, do not use antiseptics within the wound. [F56]
 - Never place a tourniquet directly over a wound, a fracture or a joint. [F25]
-- Once applied, do not loosen a tourniquet; release could precipitate bleeding and potentially shock. [F27] A tourniquet left on by mistake can cause ischaemic damage. [F53] Expose and mark the time of application. [F5] Conversion to a dressing is separate and only when the casualty is not in shock, bleeding can be monitored closely, and the tourniquet is not controlling bleeding from an amputated extremity. [F5]
+- Once applied, do not loosen a tourniquet; release could precipitate bleeding and potentially shock. [F27] A tourniquet left on by mistake can cause ischaemic damage. [F53] Expose and mark the time of application. [F5] Convert to a dressing, as soon as possible, only if all three hold: the casualty is not in shock, bleeding can be monitored closely, and the tourniquet is not controlling bleeding from an amputated extremity. Do not remove a tourniquet in place more than 6 hours unless close monitoring and lab capability are available. [F5]
 - Untreated animal bites can lead to tetanus, rabies and fevers. [F36]
 - Lidocaine 2 percent for wound closure: use about 1 ml per 2 cm of skin; do not use more than 20 ml altogether. [F50]
 
@@ -33,11 +33,11 @@ From a larger AI model's general knowledge, not from a quoted source.
 | If you see or measure this | Do this | Facts |
 |---|---|---|
 | Wound bleeds and direct pressure has not yet stopped it | Press directly with a clean thick cloth, or your hand. Keep pressing until it stops. | F37 |
-| Still bleeding after direct pressure, especially a large wound or a cut-off arm or leg | Use pressure points or bandaged pressure. Keep pressing 20 minutes before checking. If blood is spurting or pouring from an arm or leg, use a wide tourniquet at once (see the safety notes). Never use thin rope or wire. | F38 |
+| Still bleeding after direct pressure, especially a large wound or a cut-off arm or leg | Use pressure points or bandaged pressure. Keep pressing 20 minutes before checking. Do not use a tourniquet, rope, or wire to stop the bleeding; this usually results in total loss of the arm or leg. | F38 |
 | Limb bleeding continues after dressings, pressure, elevation and pressure dressing have failed | Apply a tourniquet, not directly over the wound. Use the upper arm for an arm; if a leg tourniquet fails, move it to the thigh. Mark the time. Sources disagree: another source says to apply a tourniquet early for external bleeding from extremity wounds in tactical field care. | F26, F25, F2, F3, F5, F1 |
 | Bleeding from a high groin, pelvis or armpit wound (junctional) | Start with direct pressure and pack the wound with hemostatic agent. Hold direct pressure for 3 minutes after applying the agent. | F4 |
 | Bite or puncture wound | Clean with soap and water or saline. Suturing is rarely appropriate, since it can increase infection risk. If the wound is dirty or a puncture and the person was never immunized against tetanus, get a tetanus immunization within 2 days. For an animal bite, consult medical facilities promptly about rabies risk. | F15, F16, F45 |
-| Wound is contaminated or infected | Do not close it. After debridement and irrigation, pack with damp saline gauze and change the packing daily, or more often if the outer dressing becomes damp with blood or body fluids. | F58, F61 |
+| Wound is contaminated or infected | Do not close an infected wound. Leave a contaminated wound open at first; a clean contaminated wound may be closed with sutures at 2 days (see clean contaminated row). After debridement and irrigation, pack with damp saline gauze and change the packing daily, or more often if the outer dressing becomes damp with blood or body fluids. | F58, F61 |
 | Facial laceration within 24 hours of injury | Irrigate and debride, then close in layers: 4-0 or 5-0 absorbable for subcutaneous/dermal layers, and 5-0 or 6-0 nonabsorbable for facial skin. Applies even when grossly contaminated after copious irrigation and debridement. | F10, F11 |
 
 ## Stopping bleeding: pressure, packing and tourniquets
@@ -62,7 +62,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Clean contaminated wounds: irrigate, pack open with damp saline gauze, and close the sutures at 2 days. [F59]
 - Battlefield wounds: after cleaning, leave the skin open and apply a lightly moistened sterile gauze dressing. [F8]
 - Ballistic wounds should never be closed in a theater of war. [F9]
-- Leave thread stitches in for 5 days on the face, 10 days on the body, or 14 days on the hand or foot. [F46] In surgical hospital care, skin sutures are left 5 days, longer if healing will be slow. [F60]
+- Only close wounds that are very clean and less than 12 hours old; old, dirty, or infected wounds must be left open. [F46] Leave thread stitches in for 5 days on the face, 10 days on the body, or 14 days on the hand or foot. [F46] In surgical hospital care, skin sutures are left 5 days, longer if healing will be slow. [F60]
 
 ## Dressings and signs of infection, gas gangrene and tetanus
 - Change a bandage every day. If it gets wet or dirt gets under it, remove it, wash the cut again, and put on a clean bandage. [F48]
@@ -80,7 +80,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Test it yourself
 **Test 1: Does direct pressure stop the bleeding?** Tools: clean thick cloth or your hand, and a watch.
 1. Raise the injured part. With a clean thick cloth (or your hand if there is no cloth) press directly on the wound. [F37]
-2. If it is still bleeding, use pressure points or bandaged pressure and keep pressing 20 minutes before checking again. Never use rope or wire, or dirt, kerosene, lime or coffee to stop bleeding. [F38]
+2. If it is still bleeding, use pressure points or bandaged pressure and keep pressing 20 minutes before checking again. Never use a tourniquet, rope or wire, or dirt, kerosene, lime or coffee to stop bleeding; a tourniquet usually results in total loss of the arm or leg. [F38]
 
 
 **Test 2: Is the wound infected, and can it be closed?** Tools: clean hands and good light.

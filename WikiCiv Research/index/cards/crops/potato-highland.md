@@ -33,12 +33,12 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Choose medium tubers of 30 to 60 g [F33]. Burundi farmers prefer small tubers, while agronomists recommend medium ones [F3, F33].
 - Burundi farmers use 0.5 to 2.3 t/ha of seed, with estimates that vary widely [F1]. Zaire rates reach about 3.0 t/ha [F2].
 - Keep seed tubers in diffuse light. They sprout slowly, with coloured, sturdy sprouts instead of pale, long ones [F36].
-- Plant 4000 tubers on 360 m² to produce seed for 1 ha, at a multiplication rate of 10 [F35].
+- Plant 4000 tubers on 360 m² to produce seed for 1 ha, at a multiplication rate of 10, assuming 30 cm by 30 cm spacing (0.09 m² per tuber) [F35].
 - Northern-grown seed yielded about 11.8% more than home-grown seed in Illinois trials, averaged over 50 trials [F49].
 
 ## Spacing and depth
 - Ware potatoes: rows 75 cm apart [F37]. Seed crops: 60 cm [F37].
-- Bangladesh double-row system: potato at 60 cm by 15 cm, before sugarcane [F16].
+- Bangladesh potato–sugarcane system (Table 6-3 footnote): potato planted at 60 cm x 15 cm, then sugarcane transplanted in spring [F16].
 - Planting seed tubers at 15 cm deep had little effect on yield in a Bangladesh trial. No recommended depth is given [F15].
 - Plough to 30 cm before planting. A hoe, tractor or animal plough can be used [F38].
 
@@ -70,10 +70,10 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Rwanda national averages rose from 3.4 t/ha to 7.5 t/ha during the 1960s. They fell in the 1970s and stabilised above 7.0 t/ha [F9].
 - Zaire's national average is about 6 t/ha. Improved seed and cultural practices could push yields well above that [F10].
 - Main obstacles across Burundi, Rwanda and Zaire are late blight, vascular bacteriosis, poor seed quality and declining soil fertility, though their importance differs by country [F11].
-- Illinois bordeaux with arsenate of lead increased yields by about one-third on average [F57]. Under the recommended schedule, the average increase was over 40 bu/acre [F59]. When insects and diseases are very abundant, spraying may raise yields by 50 to 100% [F58].
-- Pink Gem averaged 91.97 bu/acre over eight years, against 60.93 for Early Ohio [F60].
+- Illinois bordeaux with arsenate of lead increased yields by about one-third on average [F57]. In experimental plots, following this spray schedule gave an average increase of over 40 bu/acre [F59]. When insects and diseases are very abundant, spraying may raise yields by 50 to 100% [F58].
+- Pink Gem averaged 91.97 bushels over eight years, against 60.93 for Early Ohio [F60].
 - Cobbler or Early Ohio are the most satisfactory early varieties in Illinois [F61].
-- Carman No. 3 is an outstanding late variety, rated 154.35% of Early Ohio's yield [F62].
+- Carman No. 3 is an outstanding late variety, with a percentage rating of 154.35 in Urbana trials [F62].
 - In Western Hubei, China, clone 802-522 yielded 24% more than Mira at 460 m when intercropped with maize. It gave 19% at 1180 m and 10% at 1700 m [F22].
 - Clone LT-7 gave the highest yield among clones tested with nitrogen in warm tropical climates [F23].
 
@@ -91,12 +91,12 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Canopy still open, about 4 weeks after emergence | Hill; hill again 6 to 8 weeks after emergence only if the canopy is still open (avoid hilling when the canopy is closed) | F41 |
 | Canopy closed | Do not hill | F41 |
 | Tubers exposed to light, with pronounced greening or signs of damage | Do not eat them; solanine is not destroyed by cooking, not even by frying in hot oil | F43 |
-| Root galls, cracked tubers or stunting, with symptoms that look like nutrient deficiency | Take soil samples from the symptom areas for identification | F26, F31, F32 |
+| Root galls, cracked tubers or stunting, with symptoms that look like nutrient deficiency | Possible parasitic nematode damage; take soil samples from the symptom areas for identification (needs a laboratory with a light microscope) | F26, F31, F32 |
 | Long gap before next planting | Store at 2 to 5 °C; for short gaps, high temperatures are used | F48 |
 
 ## Test it yourself
 Tool: a clean knife and one seed tuber.
-1. Cut a seed tuber in half across its middle [F44].
+1. Cut a tuber in half [F44].
 2. Look at the cut face for black or brown rings [F44].
 3. Read the result: rings point to bacterial wilt [F44].
 

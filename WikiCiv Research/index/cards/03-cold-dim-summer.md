@@ -8,15 +8,15 @@
 - Potato is particularly suited to cool climates. Tuber soil optimum is 15–18 °C, with suggested day air of 25–32 °C and night air of 12–18 °C [F1, F3]
 - Quinoa is frost tolerant, but tolerance varies by cultivar and appears to diminish at late phenological stages. Leaves froze only between −5 and −6 °C in one study; mild water stress delayed freezing [F5, F6]
 - Sunflower has a base temperature of 4 °C, but seedlings stay frost-sensitive up to the sixth-leaf stage [F10, F11]
-- Barley is generally better adapted than wheat to stressful conditions. Spring barley season length is 90–130 days [F8, F9]
+- Barley is generally believed to be better adapted than wheat to stressful conditions. Spring barley season length is 90–130 days [F8, F9]
 - Cooling in mid-season (summer) can have serious consequences, while dormant-season cooling may have little effect [F64]
 
 ## Dangers
 - Potato is considered to suffer frost or cold stress at 1 °C and below; cultivars vary in tolerance, and damage depends on stress intensity and duration [F2]
-- Tomato and tobacco are damaged at 0 to −1 °C during germination, flowering and fruiting. Tomato has very little or no capacity to harden against freezing [F15, F20]
+- Tomato and tobacco are damaged at 0 to −1 °C (Ventskevich table; stage labels not shown in the excerpt). Tomato has very little or no capacity to harden against freezing [F15, F20]
 - Tropical-origin fruit, vegetable and ornamental crops suffer chilling damage below about +12.5 °C [F12]
 - US winter wheat loses about 7% yield on average to winter injury, and up to 70% or more on some occasions [F86]
-- Urban soil in developed countries may be contaminated, partly by leaded gasoline used until about 1980. Compost can help mitigate microbe and toxin contamination, and peeling vegetables is also suggested [F121, F122]
+- Urban soil in developed countries may be contaminated, partly by leaded gasoline used until about 1980. Compost can help mitigate potential contamination (e.g., from microbes and toxins in commercial waste), along with peeling vegetables; the actual health risk may not be as high as thought [F121, F122]
 
 ## Lowest temperature for growth and seed set
 | Crop | Value | Facts |
@@ -31,10 +31,10 @@
 ## Frost damage temperatures by growth stage
 | Crop | Stage | Temperature | Facts |
 |---|---|---|---|
-| Spring wheat | Germination | −9 to −10 °C | [F19] |
-| Spring wheat | Flowering | −1 to −2 °C | [F19] |
-| Spring wheat | Fruiting | −2 to −4 °C | [F19] |
-| Tomato, tobacco | Germination, flowering, fruiting | 0 to −1 °C | [F20] |
+| Spring wheat | Germination | −9 to −10 °C (approximate; shelter-type studies) | [F19] |
+| Spring wheat | Flowering | −1 to −2 °C (approximate; shelter-type studies) | [F19] |
+| Spring wheat | Fruiting | −2 to −4 °C (approximate; shelter-type studies) | [F19] |
+| Tomato, tobacco | Stage labels not shown in source excerpt | 0 to −1 °C | [F20] |
 | Quinoa | Leaves | Freeze at −5 to −6 °C; mild water stress delays freezing; tolerance falls at late stages | [F5, F6] |
 | Sunflower | Up to sixth leaf | Frost-sensitive | [F10] |
 | Potato | Not specified | Frost/cold stress considered at 1 °C and below; cultivars vary, damage depends on intensity and duration | [F2] |
@@ -52,14 +52,14 @@ Freeze resistance, highest first: rye, bread wheat, triticale, barley, then oats
 |---|---|---|---|
 | Single-truss greenhouse tomato (Japan) | 40% of days shaded (30% shade cloth) | −18.5% fruit yield | [F47] |
 | Single-truss greenhouse tomato (Japan) | 60% of days shaded (30% shade cloth) | −23.3% fruit yield | [F47] |
-| Tomato | DLI (mol m⁻² d⁻¹): control 8.4; 6.2 at 40%, 5.0 at 60% shading | Minimum DLI 4 for single-truss tomato | [F49, F50, F51] |
+| Single-truss tomato (Japanese study greenhouse) | DLI (mol m⁻² d⁻¹): control 8.4 (no shading, no inter-lighting); 6.2 with shading on 40% of days; 5.0 with shading on 60% of days | Minimum DLI 4 for single-truss tomato production, as cited by the authors | [F49, F50, F51] |
 | Single-truss greenhouse tomato (Japan) | 1% DLI reduction | −0.6 to −0.7% yield in this study; general greenhouse 'rule of thumb' −1% (not tomato-specific) | [F53, F54] |
 | Field pea | 40% shading | Seed 1.09 vs 1.10 t/ha full sun (averaged) | [F73] |
 | Field pea | 90% shading | Seed −9 to −35% | [F72] |
 | Araka field pea | 75% shading | Seed +19 to +24% | [F74] |
 | Winter wheat | Simulated nuclear conflict (cooling, less sunlight) | −13.3% (5-year average) | [F39, F40] |
 | Spring wheat | Same | −6.9% (5-year average) | [F39] |
-| Rice | Same | −3.4% (±4.6%) in year 5; six-model spread −9% to +4% | [F35, F36] |
+| Rice | Same | −3.4% (±4.6%) in year 5, a loss that barely exceeds historical variability; six-model spread −9% to +4% | [F35, F36] |
 | Maize | Same | −12.6% (5-year average) | [F38] |
 | Potato | Simulated | Cited as tolerant of lower temperature and radiation | [F45] |
 
@@ -70,8 +70,8 @@ In the simulation, colder temperatures caused larger losses than changes in sunl
 
 | Modelled New Zealand, current frost-resistant crops | Share of population's dietary energy | Facts |
 |---|---|---|
-| No nuclear winter | 74% | [F24] |
-| Severe nuclear winter | 29% (71% shortfall) | [F25] |
+| No nuclear winter | 74% of dietary energy from frost-resistant crops (NZ base case; 26% shortfall) | [F24] |
+| Severe nuclear winter | 29% of dietary energy from frost-resistant crops (NZ base case; 71% shortfall) | [F25] |
 
 - Assuming a complete end to trade, frost-resistant crops at current production levels could not feed all citizens after a nuclear war [F22]
 
@@ -81,7 +81,7 @@ In the simulation, colder temperatures caused larger losses than changes in sunl
 - In severe summers, vegetables can be harvested before full size; grains must reach full maturity [F34, F88]
 - Faster-maturing varieties, or potatoes and beets instead of cereal grain, could ease production shocks in later seasons [F45]
 - In the simulated scenario, rainfed crops lose 14% on average (global 5-year average) vs 6% for irrigated crops, all except rice. Where water is available, supplemental irrigation could stabilize yields in regions with precipitation declines [F41, F46]
-- A 3 °C decline delays Canterbury wheat maturity by about 40 days [F83]. A 3 °C decline might prevent grain maturation in Southland [F89]
+- A 3 °C decline would delay Canterbury wheat maturity by about 40 days, which the source says would probably not be a major problem [F83, F89]. A 3 °C decline might prevent grain maturation in Southland [F89]
 
 | Near-urban or urban target (per person) | Crops | Area | Facts |
 |---|---|---|---|
@@ -93,8 +93,8 @@ How many people city plots could feed in Palmerston North, New Zealand (about 91
 
 | Scenario | Crops and land | People fed | Facts |
 |---|---|---|---|
-| 5 Tg nuclear winter | Sugar beet + spinach on 75% of potential UA land | 14,617 (15.9%) | [F115] |
-| 150 Tg nuclear winter | Turnips + chicory on 75% of potential UA land | 2,921 (3.2%) | [F114] |
+| 5 Tg nuclear winter | Sugar beet + spinach on 75% of potential UA land | 14,617 people fed (15.9% of Palmerston North population, about 91,800) | [F115] |
+| 150 Tg nuclear winter | Turnips + chicory on 75% of potential UA land | 2,921 people fed (3.2% of Palmerston North population, about 91,800) | [F114] |
 
 ## Still unknown
 - Minimum temperatures for growth and seed set of barley, wheat and field pea

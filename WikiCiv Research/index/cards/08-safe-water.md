@@ -9,7 +9,7 @@
 - **Bleach dose for clear water:** 2 drops of household bleach (6% or 8.25%) per litre. Use only fresh, regular, unscented bleach labelled for disinfection. Double the dose if the water is cloudy, coloured or very cold. Stir and wait 30 minutes; it should smell slightly of chlorine. If not, repeat the dose and wait 15 more minutes [F901, F145, F146, F147, F155, F159].
 - For effective disinfection, use pH below 8 with a residual of at least 0.5 mg/L and a minimum 30-minute contact time [F16].
 - Clear the water first: turbidity below 1 NTU, preferably much lower [F13]. In small supplies or lower-resource settings where that is not possible, aim for below 5 NTU [F14].
-- Boil at a rolling boil for at least 1 minute, or 3 minutes at high altitude [F150]. The source says "5,000 feet (1,000 meters)", which do not match. Reviewer's advice: to be safe, use 3 minutes above 1,000 m.
+- Boil at a rolling boil for at least 1 minute, or 3 minutes at altitudes above 5,000 feet (1,000 meters) [F150]. The source's two altitude figures do not match (5,000 ft is about 1,524 m), so check local guidance if unsure.
 - Keep a residual of at least 0.2 mg/L up to delivery to the consumer [F17].
 
 ## Dangers
@@ -39,14 +39,14 @@ To make a 1% chlorine stock solution:
 4. Cloudy water: let it settle, then filter it through a clean cloth, paper towel or coffee filter. Suspended matter reduces chlorine's effect [F4, F149].
 5. Double the bleach if the water is cloudy, coloured or very cold [F145].
 6. Stir and wait 30 minutes. Water should smell slightly of chlorine. If not, repeat the dose and wait 15 more minutes [F148].
-7. Tablets: the number depends on container size and % active chlorine, so check the manufacturer's instructions before dosing [F39]. A figure gives 1 tablet for clear water and 2 for dirty water, with a 30-minute wait [F143]. For solid chlorine, make a paste with a little water first [F144].
+7. Tablets: the number depends on container size and % active chlorine, so follow the manufacturer's instructions before dosing [F39]. Figure 5.5 shows 1 tablet for clear water and 2 for dirty water (filter dirty water through cloth first), with a 30-minute wait; the figure does not state container size or tablet strength [F143]. For solid chlorine, make a paste with a little water first [F144].
 
 ## Boiling and sunlight (SODIS)
-1. Bring to a rolling boil for at least 1 minute, or 3 minutes at high altitude (reviewer's advice: above 1,000 m) [F150]. Boiling is less reliable at high altitudes [F98, F103].
-2. Boiling kills bacteria, viruses and protozoa [F153]. Let it cool naturally and store it in a clean, covered container [F151].
+1. Bring to a rolling boil for at least 1 minute, or 3 minutes at altitudes above 5,000 feet (1,000 meters) [F150]. The source's altitude figures do not match. Boiling is less reliable at high altitudes [F98, F103].
+2. Boiling kills bacteria, viruses and protozoa [F153]. Let it cool naturally and store it in a clean, covered container [F151]. Boiling does not remove salts, metals or most other chemicals.
 3. Pour treated water from the container rather than scooping it, and use it as soon as possible, preferably the same day [F81].
 4. SODIS: use only relatively clear water in clear plastic bottles [F99, F100].
-5. Clean the bottle, fill it three-quarters full, shake it 20 times, then fill it completely [F99].
+5. Clean the bottle, fill it three-quarters full, shake it 20 times, then fill it completely, and expose it to sunlight for 6 hours (or 2 days if the sun is obscured by clouds) [F99].
 6. SODIS time: for clear water in 1-2 litre transparent containers near the equator, 24 hours is likely enough on a sunny day, or 48 hours on a cloudy day. Time varies with sun, container and water [F904].
 
 ## Slow sand (biosand) filter
@@ -96,7 +96,7 @@ Measure chlorine residual with a basic test kit [F23].
 |---|---|---|
 | Minimum, at all times | 0.2 mg/L | [F17] |
 | At consumer delivery | 0.2–0.5 mg/L | [F18] |
-| Maximum at consumer | Below 5 mg/L | [F19] |
+| Maximum at consumer | Below 5 mg/L (WHO guideline value); a minimum residual of 0.2 mg/L must always be maintained to the point of consumer delivery | [F19] |
 
 A residual shows the method is being used [F73].
 
@@ -112,7 +112,7 @@ Turbidity alone does not show that a filter removes pathogens [F142].
 2. In the 20 ml presence-absence test, a sample that is not black is suitable, and a black sample is unsuitable [F125].
 3. Kaspar et al. found the test useful for qualitative screening of piped or treated water systems, and not suitable for surface water or dug wells [F127, F128].
 4. Confirm positive results with standard bacteriological tests before relying on them [F126].
-5. Temperature changes results. In Lima, 9 of 20 samples were flagged at 35 °C but only 6 of 20 at 22 °C [F124].
+5. In one Lima study of 20 potable water samples, the H2S test flagged 9 of 20 at 35 °C but only 6 of 20 at 22 °C, so incubation temperature changed results in that study [F124].
 
 ## Still unknown
 - How long SODIS takes far from the equator or in winter.

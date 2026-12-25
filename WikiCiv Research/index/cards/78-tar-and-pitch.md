@@ -28,7 +28,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 | If you see or measure this | Do this | Facts |
 |---|---|---|
 | Tree under 10 in in diameter | Do not tap it | [F13] |
-| Tree of 10 in or 16 in diameter | Use one face on a 10 in tree; two faces on a 16 in tree | [F13] |
+| Tree of at least 10 in or at least 16 in diameter | Use one face on a tree of at least 10 in; two faces on a tree of at least 16 in; never more than two faces | [F13] |
 | Apex of the first streak more than 10 in above ground | Hang the cup so the apex is no more than 10 in up | [F12] |
 | Gutter streak cutting more than ½ in into the wood | Cut shallower; measure from the wood/bark dividing line | [F14] |
 | Crude resin at 90 to 100°C in an open pan | Do not let it exceed 90 to 100°C; open pans carry fire danger and lose 2 to 3% of turpentine; covered pans were designed to reduce these problems | [F10, F11] |
@@ -43,8 +43,8 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Tapping resin without killing the tree
 
-1. Choose a pine at least 10 in in diameter. Use one face on a 10 in tree and two on a 16 in tree. [F13]
-2. Cut a box 12 to 14 in wide and 7 in deep. Vary the size with the tree. [F2]
+1. Choose a tree at least 10 in in diameter. Use one face on a tree at least 10 in and two on a tree at least 16 in; no tree carries more than two faces. [F13]
+2. Usually cut a box 12 to 14 in wide and 7 in deep. Vary the size with the tree. [F2]
 3. Two or three weeks before chipping season, use an ordinary ax to remove a triangular chip about 1 inch thick above the box corners. [F3]
 4. Hang the cup so the apex of the first streak is no more than 10 in above ground. [F12]
 5. Each streak removes two strips of wood and bark, each ½ to ¾ in wide. Use a No. 1 size hack. [F5]
@@ -69,11 +69,11 @@ No kiln-burning facts are available. The steps below are for distilling crude ta
 
 ## Uses, yields and fire danger
 
-- Chipping every 3 days yields over twice as much gum as every 7 days. This came from a 1912 California test with three sets of 50 faces. [F15]
+- In one 1912 California test with three sets of 50 faces, chipping at 3-day intervals yielded over twice as much gum as at 7-day intervals; this single test does not establish a general rule. [F15]
 - The crude wood tar sampled in this thesis, taken from the tar separators, had specific gravity 1.045. [F27]
-- Heavy oils from maple tar have a heating value of about 9350 BTU per pound. [F28]
+- A single determination on the heavy oils from the maple tar fractions gave a heating value of 9350 BTU per pound. [F28]
 - The first distillate from maple distillation contains about 10% tar. The tar settles on standing and can be separated. [F23]
-- The distilled liquor contains about 8.17% acid, calculated as acetic acid. Neutralize it by adding milk of lime until the mixture turns orange. [F24, F25]
+- In the thesis sample, the distilled liquor contained 8.17% acid, calculated as acetic acid. Add the calculated amount of milk of lime first, then more until the mixture turns orange. [F24, F25]
 - To recover alcohol and acetone, collect everything below 96°C, then redistil through a Glinsky column until the temperature reaches 68°. The distillate is mainly alcohol with very little acetone, not separated. [F26]
 - In tar distillation, the last fraction (cut no. 6) starts near 250°C and solidifies in the condenser; shut off cooling water and draw air through the jacket. Collect it up to 263°C. Its filtered paraffin-like solid melts at 62°C. [F21, F22]
 
@@ -87,7 +87,7 @@ Tools: a copper still of about 10 lb capacity, a glass Liebig condenser cooled w
 2. Heat the still gradually. [F18]
 3. Note the temperature when a clear liquid smelling of wood alcohol first comes over. Expect about 85°C. [F18]
 4. Keep heating. At 118°C, change the receiver to separate cut no. 1. [F19]
-5. If distillate solidifies in the condenser, shut off the cooling water and draw air through the jacket. [F20]
+5. To keep distillate from solidifying in the condenser (done for cut no. 6 near 250°C in the thesis), shut off the cooling water and draw air through the jacket. [F20]
 
 Reading the result: if the clear, wood-alcohol-smelling liquid appears near 85°C and you change the receiver at 118°C, your run matches the sequence in these facts. No fact gives how often this sequence is wrong, so no error rate can be stated.
 

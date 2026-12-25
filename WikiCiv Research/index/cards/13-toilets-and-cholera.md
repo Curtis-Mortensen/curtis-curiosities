@@ -8,7 +8,7 @@
 
 - Dig a simple pit, which may be 2 m or more in depth; line the sides if they are liable to collapse. Raise the slab above the surrounding ground so surface water cannot enter the pit [F1, F2].
 - In rural and low-density urban areas, start a second pit when the one in use is filled to within 0.5 m of the slab. Use each twin pit for two years, rest it for two years, then empty it and reuse it [F7, F10].
-- Dose water with chlorine so 0.4–0.5 mg/litre free residual chlorine remains after 30 minutes. Give oral rehydration salts in safe water to people with diarrhoea [F13, F14].
+- Dose water with chlorine using a 1% chlorine stock solution made fresh daily, so 0.4–0.5 mg/litre free residual chlorine remains after 30 minutes; avoid skin contact with the stock solution and inhaling chlorine fumes. Give oral rehydration salts in safe (boiled or chlorinated) water to people with diarrhoea [F13, F14].
 - In health facilities, rub soapy hands and forearms for at least 10 seconds [F32]. Disinfect gloved hands, skin, floors and bedding with a 0.05% chlorine solution: 100 ml of household bleach (5% active chlorine) in 9.9 litres of water [F64].
 - Store treated excreta (suggested by Strauss & Blumenthal, 1990): one year at 28–30 °C or 18 months at 17–20 °C. For fertilizer use (not wastewater irrigation), wait at least one month before harvest [F21, F22].
 
@@ -52,7 +52,7 @@ Borehole options:
 ## What to do in a cholera outbreak: water, isolation, disinfecting, rehydration
 
 Water:
-1. Chlorinate household or emergency water so 0.4–0.5 mg/litre free residual chlorine remains after 30 minutes [F14].
+1. Chlorinate household or emergency water using a 1% chlorine stock solution made fresh daily and protected from heat and light, so 0.4–0.5 mg/litre free residual chlorine remains after 30 minutes; avoid skin contact with the stock solution and inhaling chlorine fumes [F14].
 2. Provide at least 10 litres of water per person per day in a cholera treatment unit, ideally 50 litres per patient per day [F17].
 
 Rehydration:
@@ -74,8 +74,8 @@ Disinfecting:
 ## How to handle the bodies of people who died in an outbreak
 
 1. Wear gloves, an apron and a mask when washing and preparing the body [F19].
-2. For corpses of people who died of cholera, disinfect the corpse with 0.5% chlorine solution, cleaning the body with it [F18, F19].
-3. Fill the mouth and anus with cotton wool soaked in chlorine solution [F19].
+2. For corpses of people who died of cholera, disinfect the corpse with 0.5% chlorine solution, cleaning the body with it, while the person washing it wears gloves, apron and mask [F18, F19].
+3. Fill the mouth and anus with cotton wool soaked in chlorine solution, with the person doing this wearing gloves, apron and mask [F19].
 4. For transporting corpses of cholera patients, corpse-carriers wear gloves, and the corpse is carefully wrapped before transport [F20].
 
 ## When human waste is safe to use on fields
@@ -84,8 +84,8 @@ Storage of treated excreta:
 
 | Condition | Storage | Facts |
 |---|---|---|
-| Tropical, 28–30 °C | one year | [F22] |
-| Average temperature, 17–20 °C | 18 months | [F22] |
+| Tropical, 28–30 °C | one year (suggested by Strauss & Blumenthal, 1990; performance target is 6–24 months depending on conditions, plus a withholding time of at least one month before application) | [F22] |
+| Average temperature, 17–20 °C | 18 months (suggested by Strauss & Blumenthal, 1990; performance target is 6–24 months depending on conditions, plus a withholding time of at least one month before application) | [F22] |
 | Dry excreta, ambient above 20–35 °C | more than one year gives substantial to total inactivation of viruses, bacteria and protozoa | [F24] |
 
 - Withholding: for treated excreta used as fertilizer or soil conditioner (not wastewater irrigation), at least one month before harvest [F21].

@@ -17,7 +17,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Target 30 to 35 bearing spots per square inch on a cast iron surface plate [F27].
 - Check tailstock spindle alignment to bed, spindle fully extended: 0 to 0.0005 inch for tool room lathes of 12-18 in and engine lathes of 20-36 in [F34].
 - Scrap steel is one of the things you'll have to find yourself, with land, sun and water, in the village build example; no quantity is given [F95]. Load aluminium scrap heaviest pieces first [F103].
-- In the 1922 text no lathe comes with a chuck, so plan to buy one separately [F39]; do not buy a bench lathe with an unmachined bed [F37].
+- No lathe comes with a chuck in the source text, so plan to buy one separately [F39]; do not buy a bench lathe with an unmachined bed [F37].
 
 ## Dangers
 - Every utensil that touches molten aluminium must be carefully coated to avoid explosion [F104].
@@ -41,7 +41,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 2. Prefer an old, well-worn burr file over one with sharp teeth; it removes burrs without scratching [F23]. If you must use a new one, dull its teeth on a bench stone first [F24].
 3. Make a burr file from a flat, double-cut, smooth file 8 to 10 inches long, with no handle [F21]. Grind a bevel of about 30° on one edge and leave the other edge flat [F22].
 4. Make small tools from old files: grind the file smooth first, because nicks and grooves can crack in hardening [F77].
-5. Draw every chisel and punch down square before forging [F79]. Never make a cold chisel's end as wide as the bar it is made from [F80].
+- Draw every chisel and punch down square before forging [F79]. Never make a flat cold chisel's end as wide as the bar it is made from [F80].
 6. Heat tool steel by putting it in the fire, covering it, rolling it over repeatedly, and heating slowly to the proper heat [F81].
 7. Before dipping cold chisels, punches, small dies and small taps to harden, heat them to chart colour No. 3. Judge colour in a dark room away from sunlight [F86].
 8. To temper a chisel, dip the end about half an inch into water and hold it still; then dip another half an inch, quickly withdraw it and lower it down to a blue [F42].
@@ -62,7 +62,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## A small furnace and castings
 1. Example Yaoundé-type furnace: diameter 500 (unit not stated), depth 700 mm, cheese height 180 mm, for a 60 kg melting pot [F97].
-2. Leave a gap between the melting pot and the furnace wall of at least twice the size of the largest charcoal pieces and at least 10 mm, so the charcoal can descend [F98].
+2. Leave a gap between the melting pot and the furnace wall of at least twice the size of the largest charcoal pieces, so the charcoal can descend during combustion, and at least 10 mm to allow for the melting pot's expansion [F98].
 3. Dry a clay-coated melting pot very carefully for 2 to 3 days before first use [F100].
 4. Keep the charcoal levelled and coming over the top of the crucible, so heating is uniform and the pot does not crack horizontally [F102].
 5. Load aluminium scrap often, heaviest pieces first, then profiles, and finally electric cables [F103].

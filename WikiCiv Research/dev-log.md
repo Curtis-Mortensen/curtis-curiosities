@@ -196,7 +196,7 @@ Curtis asked for an HTML report with a matching PDF of about 10 pages: what was 
 - Opened in a browser at three widths and in dark mode. Search, filters, map and language choices worked.
 - Country counts match the region pages, and every linked card, page and branch file exists. Links to outside sources were not all tested again.
 
-## 2026-12-25: crop cards by climate (in progress)
+## 2026-12-25: crop cards, thin topics and more titles (complete)
 
 - **Meter.** `pipeline/haiku.py` now reads the real weekly and 5-hour usage from every reply. It stops for good at 90% of the week and waits at 88% of the 5-hour limit.
 - **Shelves (free).** `crop_shelves.py` tried 1,663 papers from the world map. 868 opened as readable text, enough for 59 shelves (one crop in one climate).
@@ -205,3 +205,24 @@ Curtis asked for an HTML report with a matching PDF of about 10 pages: what was 
 - **Wrong climates.** About 1 title in 70 from countries outside the tropics was filed under the tropics. `climate_fits` now leaves them out. The wheat card for the seasonal tropics rested on three Turkish trials and is made again.
 - **Units.** Cards mixed decares, rai, dunums and acres, and one even told the reader not to convert. The script now adds a short list of the units used.
 - **Mistake of mine.** When I redid the 3 trial cards I first forgot their saved drafts, which would have paired old text with new fact numbers. They were deleted before the run started.
+
+**Results**
+- 76 crop cards for 32 crops (`index/crop-cards.md`), 14 thin-topic cards (73 to 86), and all remaining titles judged: 43,389 kept, 11,454 of them directly usable.
+- The danger check was run a second time. Six cards the larger model had read line by line were left out of it.
+- 40.0M tokens in this round, 122.1M in all. The weekly meter went from 81% to 88%. That includes the supervisor. About 3 of the approved points were not used.
+- Report, PDF (10 pages) and private page updated.
+
+**Decisions**
+- Sweet potato, yam, taro and rye had too few papers alone. A growing manual now counts towards a full shelf, so they got cards, some from only two to five trials.
+- Safety notes come from the larger model's general knowledge and say so.
+- The second danger check may no longer delete lines, only mend them.
+
+**Bugs and problems met**
+- The second check removed 35 lines from the older cards, among them boiling water and the antibiotic doses on card 48. 19 were put back by hand with the missing condition added. The other 16 were wrong, unsupported or not important to safety.
+- A bean shelf had picked up mung beans and yardlong beans. Two cards were made again and two dropped.
+- The rope card called the breaking load a safe load. Corrected.
+- Haiku's safety filter refused 12 more batches of titles and a few groups of card lines on plant diseases. We did not work around it. Lines nobody could check were left off.
+
+**Not done**
+- No card yet for teff, quinoa, lentils or chickpeas, and few for tropical highlands.
+- No farmer, nurse or engineer has read any card.

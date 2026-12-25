@@ -30,7 +30,7 @@
 6. Oven-dry samples for 48 hours at 65°C. [F7]
 7. Add biomass lost to wind or removed by animals when determining B. [F9]
 8. Compute reference ET with FAO-56 Penman–Monteith from full climate records. [F42]
-9. If only sunshine hours were observed, calculate solar radiation from them before entering it into APSIM. [F41]
+- 9. If only sunshine hours were observed, calculate solar radiation from them before entering it into APSIM; the formula used was checked against local station observations and considered applicable in northern China, so verify it locally before relying on it elsewhere. [F41]
 10. Compare simulated daily ETo with New_LocClim mean monthly values for the location. [F10]
 11. Avoid 10-daily or monthly rainfall, because rainfall is highly variable over time. [F12]
 12. Ensure minimum weather inputs: daily minimum and maximum temperature, solar radiation, rainfall, and station longitude and latitude. [F60]

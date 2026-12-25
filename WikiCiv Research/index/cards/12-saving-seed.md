@@ -7,7 +7,7 @@
 ## Short answer
 - For long-term storage, dry high-value seed to 7–8% moisture, then seal it in tins with a desiccant or freeze it. Don't dry below about 4%. [F84, F2]
 - Each 5 °C drop in storage temperature roughly doubles seed life. High humidity raises seed moisture and speeds deterioration. [F41, F43]
-- Thick glass or metal-foil laminate containers, well sealed, can keep seed at the desired moisture for up to 40 years, depending on local humidity and seal quality. In clear containers (perforated transparent sachets), self-indicating silica gel changes colour to signal moisture ingress after seal failure. [F17, F18]
+- Thick glass or metal-foil laminate containers, well sealed, can keep seed at the desired moisture for up to 40 years, depending on local humidity and seal quality; seeds may need occasional re-drying and containers or gaskets replaced within 20–40 years. In clear containers (perforated transparent sachets), self-indicating silica gel changes colour to signal moisture ingress after seal failure. [F17, F18]
 - Isolate maize by 400–500 m as an example only; the isolation width depends on species and seed class. Self-pollinated crops need about 2–3 m at field edges, which is sufficient. [F87]
 - Test germination with 400 seeds in four replicates of 100. [F48, F53]
 
@@ -25,7 +25,7 @@
 | Seed | Conditions | How long and checks | Facts |
 |---|---|---|---|
 | Long-term, high-value (pre-basic, research, hybrids) | Dry to 7–8% moisture; tin with desiccant, sealed watertight; or freezer | Dry to the critical moisture level before refrigerated or freezer storage; drying further adds no longevity, and very low moisture (<4%) can cause extreme desiccation damage | [F84, F15] |
-| Base collection | –18 ± 3 °C, 15 ± 3% RH (–18 to –20 °C also given) | Gene bank collections tested every 5–10 years; first test after 10 years only under preferred conditions with over 90% initial germination; poorer-longevity species and lower-viability lots need more frequent tests | [F12, F27, F6, F30] |
+| Base collection | –18 ± 3 °C, 15 ± 3% RH (–18 to –20 °C also given) | Gene bank collections tested for viability every 5–10 years; first test recommended after 10 years for seed under preferred conditions (–18 °C) with over 90% initial germination; poorer-longevity species and lower-viability lots need more frequent tests | [F12, F27, F6, F30] |
 | Active collection | 5–10 °C, 15 ± 3% RH | At least 65% viability for 10–20 years | [F13, F28] |
 | Short-term | Ambient, as cool and stable as possible and not more than 25 °C, only for some longer-lived species with RH controlled (Standard 4.2.2) | At least 8 years of high quality | [F14] |
 | Recalcitrant (mango, cacao; mostly trees and shrubs) | Fungicide-treated, moist, thin polythene bags | Usually a few weeks to months | [F7, F8] |
@@ -63,7 +63,7 @@
 - Potato seed tubers of 40–70 g give optimum returns overall, though the best size depends on seed cost, plant density and market price; seeds over 80 g increase seed costs. [F77]
 
 ## Germination test by hand
-1. Draw 400 seeds at random from well-mixed seed. Do not pick them by hand. [F91]
+1. Draw 400 seeds at random from well-mixed pure seed. Do not select seeds, as selection gives biased results. [F91]
 2. Sow four replicates of 100, spaced so seedlings do not crowd. Split replicates into 50 seeds, or 25 where seed-borne pathogens or saprophytes are present. [F92, F93]
 3. Sample size differs by source: the genebank general guideline is 200 seeds for initial tests (100 or fewer, with replicates, if seed is scarce), while germination test procedures call for at least 400 seeds in replications of 100. [F20, F48]
 4. Use sand only if at least 90% of particles pass a 2.0 mm sieve. On sand or organic medium, sow on a level moist layer and cover with 10–20 mm of uncompressed medium, depending on seed size. [F96, F94]

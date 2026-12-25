@@ -14,7 +14,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Short answer
 
 - Register and classify everyone by fitness for work first. About 7,000 of the stronger males had already been taken for labour, so the count must be careful [F2].
-- Age rule: a person aged 12 or over is an adult. A person under 12 but not under 2 is a child [F12].
+- Bombay ration scheme: a person aged 12 or over is an adult; a person under 12 but not under 2 is a child; no ration is allowed to a child below 2 [F12].
 - Bombay scheme: each adult gets two ration units and each child one unit per week. A heavy manual labourer gets one supplementary unit more [F11, F16].
 - Outside Bombay, most provinces can maintain at least 1 lb of foodgrains per adult per day [F13].
 - Keep a daily balance sheet of supply and distribution, and inspect shops and stores daily [F21, F24].
@@ -30,18 +30,18 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Holder is 12 or over | Count as an adult | F12 |
-| Holder is under 12 but not under 2 | Count as a child | F12 |
-| Worker is a domestic servant, shop boy or office peon | Do not give the supplementary ration | F17 |
+| Holder is 12 or over (Bombay ration scheme) | Count as an adult | F12 |
+| Holder is under 12 but not under 2 (Bombay ration scheme; no ration is allowed to a child below 2) | Count as a child | F12 |
+| Worker is a domestic servant, shop boy or office peon (Bombay ration scheme) | Do not give the supplementary ration | F17 |
 | Holder reports a lost card | Do not issue a fresh card until enquiry is made | F20 |
-| Balance sheet shows falling stock, or reserves are not being turned over | Adjust the balance sheet daily and turn over reserve stocks | F21, F22 |
+| Rationing distribution is in progress | Adjust the balance sheet day by day, and turn over reserve stocks to prevent deterioration | F21, F22 |
 | Bag yields more than 32 small measures (4 large measures per bag) | Set the slight excess aside and account for it; have inspectors check the shop and store daily | F23, F24 |
 
 ## Counting people and issuing cards
 
 - Plan for a population of about 45,000, the scale at Baqubah camp [F1].
 - Register and classify everyone by fitness for work [F2].
-- Apply the age rule: 12 and over is an adult; under 12 but not under 2 is a child [F12].
+- Bombay ration scheme: apply the age rule: 12 and over is an adult; under 12 but not under 2 is a child; no ration is allowed to a child below 2 [F12].
 - Check each card with two clerks. One reads the enumeration slip aloud while the other scrutinises the ration card [F18].
 - On handover, get the holder's signature or thumb impression. For a minor, the head of the family signs [F19].
 - Tell holders to keep their cards very carefully, because fresh cards cannot be given without enquiry [F20].

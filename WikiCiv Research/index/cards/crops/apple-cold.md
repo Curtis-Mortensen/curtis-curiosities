@@ -18,7 +18,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Yields in a Ukrainian trial using biological preparations were 11.7–12.2 t/ha, with no untreated control, so yield under poor care is unknown [F66].
 
 ## Dangers
-- Dwarf rootstock roots are injured at +18 to +22 °F [F2].
+- Presently used dwarfing rootstocks (tested in Minnesota) are injured if root temperatures drop to +18 to +22 °F [F2].
 - Frost damage can occur while trees look inactive and shows only in the next growing season [F35].
 - A strong frost in 2001 almost eliminated the fruit crop of wild trees in Croatian forest areas [F21].
 - Protect small dwarf trees from rabbits and mice, especially when mulched [F4].
@@ -29,18 +29,18 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Dwarf rootstock with root temperature at +18 to +22 °F or colder, or bare ground under trees in a winter with little snow | Mulch 6 to 8 inches deep over the drip line, at least for winter. Hardy seedling rootstocks tolerated +14 °F without injury. | F1, F2, F3 |
+| Dwarf rootstock presently used in Minnesota with root temperature dropping to +18 to +22 °F, or bare ground under trees in a winter with little snow | Mulch 6 to 8 inches deep over the drip line, at least for winter. Hardy seedling rootstocks tolerated +14 °F without injury. | F1, F2, F3 |
 | Rabbits or mice near a small dwarf tree | Wrap a ¾-inch mesh cylinder, at least 6 to 8 inches across, from about 1 inch below soil level up to the first branch | F4, F5 |
-| Trees pruned in winter (traditional winter pruning was most frost-vulnerable in a 2017–2018 Ukrainian M.9 study), to limit future frost damage | Prune in contour style at the pink-cone stage or just after harvest | F32, F34, F37 |
+| Trees pruned in winter (traditional winter pruning was most frost-vulnerable in a 2017–2018 Ukrainian M.9 irrigated-orchard study), to limit future frost damage | In that single study, contour pruning at the pink-cone stage or just after harvest showed the least frost damage | F32, F34, F37 |
 | Solid rock 2 to 3 ft below the surface | Avoid planting on this site | F70 |
 | Green apple aphid: curled, dying leaves and stalled, bent shoots | Spray Bitoxybacillin BT at 5.0 l/ha when fruits are walnut-sized. Expect less control after rain washes the product off or in low temperature. | F56, F58, F62 |
-| Soil nitrogen very low (the trial soil measured 92 mg/kg) | In a suggestive demonstration plan (not a soil-test rate), use groups of at least four trees with untreated checks and apply 5 lb nitrate of soda and 5 lb acid phosphate per tree each year | F55, F73 |
+| Soil nitrogen very low (the trial soil measured 92 mg/kg) | Suggestive demonstration arrangement only, not a tested remedy or soil-test rate: groups of at least four trees surrounded by untreated trees; Group 1 uses 5 lb nitrate of soda and 5 lb acid phosphate per tree each year | F55, F73 |
 | Soil washing that is hard to prevent | Build terraces before planting | F71 |
 
 ## When to sow or plant, and how much seed
 1. Order trees for spring delivery from nurseries north of the planting site, so they stay dormant until planting; trees on long transit can be injured unless carefully packed [F68].
-2. For wild forest seed (not garden cultivars), freeze moist seed for 2 to 6 months between layers of moist sand and peat in a 50:50 ratio. This gave the best germinability in that study [F17].
-3. Or, for apple seed, soak it 24 hours, drain it, and store it in closed polyethylene bags at 2 to 5 °C; in the 2003 trial, a 50:50 sand and peat mix gave the best result [F19].
+2. For wild forest seed (not garden cultivars), freeze moist seed for 2 to 6 months between layers of moist sand and peat in a 50:50 ratio, then sow after final processing in summer or autumn. This gave the best germinability in that study [F17].
+3. Or, for apple seed, soak it 24 hours, drain it, and store it in closed polyethylene bags at 2 to 5 °C; this was one of four 2003 treatments, and the 50:50 sand and peat mix, not this method, was reported to give the best result [F19].
 4. Sow about 1,000 seeds per square metre in a seed bed of forest soil and peat. The study sowed on 16 April in Croatia, which may not suit your climate [F15, F16].
 
 ## Spacing and depth
@@ -66,7 +66,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Metarizin BT at 4.0 l/ha gave the lowest control, 30.4–38.6% [F59].
 - A mixture of Boverin BT at 10.0 l/ha and Metarizin BT at 3.0 l/ha gave 5–34% higher control than either alone [F60].
 - The chemical Kalipso 480 SC (thiacloprid) at 0.3 l/ha gave 84.0–91.0% control at 7 days. It is a comparison only, not a biological method [F61].
-- In a 2003 seed bed, no plant diseases or insects were found, and no treatment is described [F22].
+- In a 2003 seed bed in Croatia (cherry, apple and pear sowing), an inspection found no plant diseases or insects; seeds had been pre-treated before sowing (moist-sand holding, water or 0.3% Merpan soak), no pest or disease control method is described, and poor germination left few plants [F22].
 
 ## Yields to expect with poor and good care, and which varieties did best
 - Trial trees were cultivar Айдаред on M-106 rootstock, planted 2014 at 3 x 3 m [F54].
@@ -94,7 +94,6 @@ Tools: a cool store held near 0 °C at 95% humidity, and hands for sorting and c
 2. At 2 months (December in the study), sort the fruit and count healthy and diseased fruit one by one [F30].
 3. At 4 months (February in the study), repeat the count the same way [F30].
 
-Reading: if all fruit is still healthy at 4 months, your apples match the study's result of 100% healthy, which was for three varieties in one 2018/19 season [F28]. Firmness loss of 13.5–19.3% in the study needs a firmness measure these tools do not provide [F25].
 
 ## Write down
 - Date and place:

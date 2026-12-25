@@ -16,7 +16,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Estimate daily energy before buying anything: number of units × rated watts × hours per day [F35]. A 1000 W pump run 0.5 h/day needs 500 Wh/day [F33, F35]. A 150 W refrigerator run 24 h/day needs 3,600 Wh/day [F34, F35].
 - Cut the load first. Do an energy audit [F65]. Fluorescent lighting and power switches can greatly reduce a plant's load [F66].
 - In the Syahgel PVsyst design, battery autonomy is 1 day and battery DoD is 80% [F53].
-- Budget micro-hydro at $1,200 to $6,000 per installed kW. About 75% of costs are site-specific [F98].
+- Budget micro-hydro at $1,200 to $6,000 per installed kW (typical range cited in the document). According to RetScreen Canada, about 75% of costs are site specific [F98].
 
 ## Dangers
 - Solar arrays may produce high open-circuit voltage. Disconnect breakers or fuses before wiring [F3].
@@ -24,14 +24,14 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Connect the battery first, then the load, and the solar panel last [F4].
 - LiFePO4 and lithium batteries without a protection board risk fire or explosion [F6].
 - Enter custom battery parameters exactly as the battery manual states. Wrong values can damage the battery [F5].
-- Use at least 7 AWG (10 mm²) copper cable when the controller carries 40 A, and follow national and local electrical rules [F1].
+- Use at least 7 AWG (10 mm²) copper cable for the 40 A charging current of the LTM4840, and follow national and local electrical rules [F1].
 - The controller is not waterproof. Install it indoors [F11].
 
 ## The fork
 
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Properly sized diesels run at low load much of the time | Add batteries. This is likely cost-effective, depending on wind/solar resource and fuel price. Projected savings of 1 to 5 cents/kWh are not measured. | F69, F71 |
+| Properly sized diesels run at low load much of the time | Add batteries; this is likely cost-effective. In the Lonthoir case, projected savings of 1 to 5 cents/kWh were not measured. Cost-effectiveness of adding wind/solar depends on resource and fuel price. | F69, F71 |
 | Load peaks exceed a diesel's rating although the average evening load is below it (Lonthoir: 140 kW diesel) | Add a 20 kW converter with a battery bank to cover fluctuations, so a second 100 kW diesel is unnecessary | F67, F68 |
 | Diesels are oversized | Right-size generators. Better sizing alone can give significant improvement. | F70 |
 | Diesel operating hours are high | Cut run hours. Maintenance cost is a direct function of hours run. | F72 |
@@ -42,7 +42,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Pumping: 1000 W × 0.5 h/day = 500 Wh/day, for the example pump [F33, F35].
 - Cooling: a 150 W refrigerator running 24 h/day = 3,600 Wh/day [F34, F35].
 - Electric heating: an example 30 × 50 ft house in Johnson City, Tennessee, has a December heating load of 3,173 kWh (3.75 kWh per degree-day × 846 degree-days); after subtracting a 186 kWh offset, auxiliary electricity is 2,987 kWh [F22].
-- Lighting: in a pooled review of 12 low- and middle-income studies, off-grid electricity did not significantly change household lighting hours per day (SMD 0.16, p = 0.187; I² = 95.54%) [F30].
+- Lighting: in a pooled review of 12 low- and middle-income studies, off-grid electricity did not significantly change household lighting hours per day (SMD 0.16, p = 0.187; I² = 95.54%, substantial heterogeneity; all but two effect sizes rated high risk of bias) [F30].
 - Agro-processing: an agro-processing plant is one of the loads served in Camata, Bolivia, whose micro-hydro system supplies 27 kW in total to homes, a police station, a school and the plant [F101].
 
 ## What a small set really gives per day
@@ -53,7 +53,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Koopgarh's solar array (168 kW) generates between 80 and 200 kWh from 06:00 to 18:00 [F41, F42]. PV supplies 92.7% of its energy and wind 7.29% [F40].
 - Wind: average speeds are 4.90 m/s at Koopgarh [F38] and 4.86 m/s at Kurkheta [F39].
 - Engine: one community's base load was about 60 kW, running only 13 hours a day (5 p.m. to 6 a.m.). This is not a general rule [F64].
-- Solar home systems: entry-level costs start from USD 95 (unit not stated) [F60].
+- Solar home systems: entry-level costs start from USD 95 [F60].
 
 ## Work, parts and skills to keep it running
 - The community should do its own maintenance. Hiring an outside vendor is not financially feasible [F46].
@@ -79,7 +79,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Load fluctuations can exceed a 140 kW diesel's rating even when the average evening load stays below it [F68].
 - Check whether the transmission line can carry a larger load before reconnecting. Upgrades may be required [F106].
 - Subsidies and interest-free loans can improve household affordability by up to 75% in the Syahgel case [F61].
-- Prepayment metering raised on-time bill payment to 97% in a Kenyan microgrid [F27].
+- Prepayment metering in a Kenyan microgrid led to 97% of bills being paid on time [F27].
 - Give donor funds to operators as short-term loans rather than direct subsidies [F32].
 - Limit each domestic connection's current so the supply cuts out when exceeded. This keeps grid costs low for low-income households [F90].
 
@@ -94,12 +94,12 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 **Test 2: Head for micro-hydro.** Tools: carpenter's level, five-foot calibrated pole (or a walking stride), notebook.
 1. Mark the river and the planned powerhouse site [F96].
-2. Pole method: set the level on top of the five-foot pole. Walk up the hill from the powerhouse toward the river, counting each five-foot rise [F96].
+2. Pole method: set the level on top of the five-foot pole. Starting at the powerhouse site, walk toward the river, counting each stop made after the walker has risen five feet [F96].
 3. Stride method: count strides from powerhouse to river, then multiply by stride length [F97].
 4. Record river flow over at least one full year where possible [F87].
 - Read: head is the vertical distance from the upstream water surface to the turbine [F103]. The stride method is a rough field estimate [F97].
 - Read: a site with a small annual range of river flows is more feasible [F104].
-- Read: for output, the rough 0.50 efficiency rule applies only to small systems of a few kW rating [F85]. The 14.7 kW figure is a worked example at 10 m head and 0.3 m³/s flow [F86].
+- Read: for output, the rough 0.50 efficiency rule is given for small systems of a few kW rating [F85]. The 14.7 kW figure is a worked example at 10 m head and 0.3 m³/s flow [F86].
 
 ## Write down
 - Date and place:

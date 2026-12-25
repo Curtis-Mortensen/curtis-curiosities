@@ -17,13 +17,13 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Short answer
 - Labour longer than 12 hours, or pushing longer than 1 hour: get her to a health centre or hospital [F1].
 - After the placenta comes out, rub the top of the womb with one hand until it stays very hard [F8].
-- Bleeding from the womb after the placenta is out: inject oxytocin 10 units into the thigh muscle [F9].
+- Bleeding from the womb after the placenta is out: first rub the top of her womb firmly until it is hard, and keep rubbing until bleeding stops. If the womb does not harden after a few minutes, or bleeding continues, inject oxytocin 10 units into the side of the thigh muscle; this dose can be repeated in 20 minutes if bleeding does not stop [F9].
 - More than 2 or 3 pads soaked in 20-30 minutes after delivery: send her to hospital or health centre immediately [F43].
 - Wear clean gloves, or washed plastic bags if you have none. Put nothing into the vagina during labour and birth [F5, F6].
 
 ## Dangers
 - If labour has not started 12 hours after the waters broke, the woman and baby could get a serious infection [F2].
-- A baby lying sideways cannot be born without an operation [F3].
+- Once labour has started, a baby lying sideways cannot be born without an operation [F3].
 - Shock from heavy bleeding: heart rate above 110 beats a minute [F11].
 - Forceful cord traction and fundal pressure may invert the uterus [F21].
 - Oxytocin used to start labour can make the womb contract so strongly that it tears open [F32].
@@ -48,7 +48,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Delivering the placenta safely
 1. Check the top and bottom of the placenta and the membranes from the bag of waters, to make sure everything has come out [F7].
 2. Do not use forceful cord traction or fundal pressure [F21].
-3. If the placenta is not out and oxytocin has not been given: give 10 units by intramuscular injection [F19].
+3. If the placenta is not out and oxytocin has not been given: give oxytocin 10 units by intramuscular injection [F19].
 4. If the placenta is still not out 30 minutes after oxytocin, the womb is contracted, and she is not bleeding: wait for a strong contraction (2-3 minutes), then use controlled cord traction [F20, F44].
 5. If the placenta does not descend within 30-40 seconds of controlled cord traction, release both cord traction and counter traction [F45].
 
@@ -60,12 +60,12 @@ From a larger AI model's general knowledge, not from a quoted source.
 5. If heavy bleeding continues: apply pressure above the umbilicus until the femoral pulse is not felt [F42].
 6. If IV oxytocin is not available, or bleeding does not respond to oxytocin: give misoprostol 4 tablets (800 µg) under the tongue. One tablet is 200 µg [F40].
 7. Do not pack the uterus, because packing is ineffective and wastes time [F25].
-8. If she is conscious and shocked, lay her with her feet higher than her head [F11].
+8. If she is conscious and shocked, lay her with her feet higher than her head, and transport her immediately [F11].
 
 ## Fever and infection after birth
-- Fever with chills and feeling very hot: give ampicillin 500 mg by mouth every 6 hours until she can reach a hospital. Alternative: inject procaine penicillin 1.2 million Units into buttock or thigh every 12 hours until she can reach a hospital [F12].
-- Infection after birth: first dose ampicillin 2 g by mouth or into muscle, then 1 g four times a day until fever has gone for 48 hours [F33].
-- Infection during labour: ampicillin 2 g by mouth four times a day for 7-10 days, plus metronidazole [F34].
+- Fever with chills and feeling very hot: give ampicillin 500 mg by mouth every 6 hours until she can reach a hospital. Alternative: inject procaine penicillin 1.2 million Units into buttock or thigh every 12 hours until she can reach a hospital [F12]. Do not give either drug to anyone allergic to penicillin.
+- Infection after birth: first dose ampicillin 2 g by mouth or into muscle, then 1 g four times a day until fever has gone for 48 hours [F33]. Do not give to someone allergic to drugs in the penicillin family; give other antibiotics too [F33].
+- Infection during labour: ampicillin 2 g by mouth four times a day for 7-10 days, plus metronidazole [F34]. Do not give to someone allergic to drugs in the penicillin family [F34].
 - Do not give ampicillin to someone allergic to penicillin-family drugs. Give other antibiotics too [F33, F34].
 - Fever or foul-smelling discharge after retained placenta: give antibiotics as for metritis [F27].
 - The two ampicillin regimens differ (500 mg every 6 hours for fever with chills, versus 2 g then 1 g four times a day for infection after birth) [F12, F33].
@@ -76,15 +76,15 @@ From a larger AI model's general knowledge, not from a quoted source.
 |---|---|---|
 | More than 2 or 3 pads soaked in 20-30 minutes after delivery | Send her to hospital or health centre immediately, without waiting | [F43] |
 | Labour longer than 12 hours, or pushing longer than 1 hour (page also says 2 hours) without signs baby will be born soon | Take her to a health centre or hospital | [F1] |
-| Placenta not out 30 minutes after oxytocin, womb contracted, not bleeding | Wait for a strong contraction (2-3 minutes), then controlled cord traction. If no descent within 30-40 seconds, release cord traction and counter traction | [F20, F44, F45] |
+| Placenta not out 30 minutes after oxytocin, womb contracted, not bleeding | Wait for a strong contraction (2-3 minutes), then controlled cord traction. If no descent within 30-40 seconds, release cord traction and counter traction. Avoid forceful cord traction and fundal pressure, as they may cause uterine inversion | [F20, F44, F45] |
 | Bleeding continues after massage and oxytocin | Bimanual compression until bleeding stops and womb contracts. Check for no bleeding on release | [F24, F41] |
-| Fever with chills, feeling very hot | Ampicillin 500 mg by mouth every 6 hours until she reaches hospital | [F12] |
+| Fever with chills, feeling very hot | Ampicillin 500 mg by mouth every 6 hours until she reaches hospital Not for anyone allergic to penicillin. | [F12] |
 | Convulsion in labour, magnesium sulfate available | Magnesium sulfate 50%, 5 g deep into each buttock muscle once; repeat after 4 hours if needed | [F13, F14] |
 
 ## Test it yourself
 **Pad count: decides whether to send her now.**
 Tools: a clock or watch, and clean pads or cloths.
-1. Note the time of delivery [F43].
+1. Start the 20-30 minute check from the moment of delivery [F43].
 2. For 20-30 minutes after delivery, count the pads that soak through [F43].
 3. If more than 2 or 3 pads are soaked in 20-30 minutes after delivery, send her to hospital or health centre immediately, without waiting [F43].
 How often this test is wrong: not stated in the facts.

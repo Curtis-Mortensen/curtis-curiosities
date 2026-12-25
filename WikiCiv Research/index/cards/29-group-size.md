@@ -5,7 +5,7 @@
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
 ## Short answer
-- For hygiene education projects, hold review meetings every 1-2 weeks against goals agreed at each meeting, or every 3-6 months with longer discussions. The community decides the frequency. [F1, F9]
+- For hygiene education projects, review meetings could be held every 1-2 weeks against goals agreed at each meeting, or every 3-6 months with longer discussions. The community decides the frequency, but when outside donors have funded the project, their own monitoring requirements may apply. [F1, F9]
 - Keep minutes of every committee meeting and make decisions available to members. If the committee handles money, keep accounts and make them available too. [F3, F4]
 - Elect committee members from the community for limited terms. In formal hearings at BIA-operated or funded schools, rotate staff positions for each hearing so more staff learn due process. [F2, F31]
 - Have the whole community write the constitution, including the common's boundaries and a list of graduated sanctions, before conflicts arise. [F63, F62, F72]
@@ -29,10 +29,10 @@
 | A maintainer or leader must be replaced (large kernel project) | Select by community selection, favouring people with working experience in that subsystem. Route changes through a chain of trust. | F57, F58 |
 
 ## Group sizes where cooperation, meetings or leadership change
-- For hygiene education projects, review cadence is set by the community: every 1-2 weeks against agreed goals, or every 3-6 months with longer discussions. [F1]
+- For hygiene education projects, review cadence is set by the community: every 1-2 weeks against agreed goals, or every 3-6 months with longer discussions, though outside donors may impose their own monitoring requirements. [F1]
 - At the start of a group discussion, agree on one goal that the whole group accepts. [F8]
 - In fixed groups of five over ten rounds in Honduran villages, early high contributions by socially central people steer the group onto a high-cooperation path. [F43, F45]
-- If an early majority (about 60%) of a group's early contributors are above the norm (the group's lagged peer mean), the group is very likely to end on the high path. This applies to fixed groups of five. [F46]
+- In the Honduran public goods experiment (fixed, anonymous groups of five across 134 villages), if an early majority (about 60%) of a group's early contributors are above the norm (the group's lagged peer mean), the group was very likely to end on the high path. [F46]
 - In the same Honduran study, about 48.4% of players were conditional cooperators and 8.5% were free riders. [F48]
 
 No fact here gives a group size at which meetings, cooperation or leadership change between 50 and 10,000 people.

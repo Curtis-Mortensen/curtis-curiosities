@@ -24,7 +24,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 - Shock signs, for example: pale, clammy skin, weak or rapid pulse, dizziness, irregular breathing, dull or glassy eyes, unresponsive to communication, lack of bladder or bowel control, or restless, agitated, or confused. [F17]
 - Someone may hurt themselves or others. [F18]
-- Younger children without special care are at high risk of disease, malnutrition, and emotional disturbance. [F8]
+- Younger unaccompanied children in refugee camps and centres, without special care, are at high risk of disease, malnutrition, and emotional disturbance. [F8]
 - Children whose parents, caregivers, family members, or friends have died are at special risk after a disaster. [F24]
 - A child who seems to have adjusted may still be under stress. [F4]
 - A child may leave a child-friendly area with an unauthorized person unless who comes and goes is monitored. [F21]
@@ -38,7 +38,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Urgent medical concern or immediate need for medication | Contact the unit leader or medical professional immediately. Stay with the person, or find someone to stay with them until help arrives | F19 |
 | Child with sleep disturbance, anger outbursts, mutism, refusing food or drink, inappropriate attachment to one adult, or withdrawal from all activities | Treat as distressed and needing help. Encourage talk gently and give more physical contact. In refugee centres for unaccompanied children, where trained professionals are not available, use small group play rather than one-to-one exploration of anxieties until they are available | F2, F3, F1 |
 | Child who seems to have adjusted | Keep watching. The child may still be under stress, and problems may keep developing | F4 |
-| Family member missing or fate unknown | Expect the child's anxiety to last. Give only accurate information, learn the facts before answering, and make no promises | F5, F15, F25 |
+| Family member missing or fate unknown | Expect the child's anxiety to last, since uncertainty about the fate of family members prolongs anxiety. Give only accurate information, learn the facts before answering, and do not make promises you may not be able to keep | F5, F15, F25 |
 | Child whose parent or caregiver is absent, in a centre for unaccompanied children | Place the child in a small group under encadreurs, each with close links to a named adult | F6, F7 |
 
 ### The first talk: what to say and what not to say
@@ -58,7 +58,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ### Helping children by age
 
 - Younger children need special care to avoid high risk of disease, malnutrition, and emotional disturbance. [F8]
-- At Ndosho centre, Goma (1994), children under five could not reach latrine pits unaided, so help them get there. [F9]
+- At Ndosho centre, Goma (1994), children under five could not reach latrine pits unaided. Pits must be child-friendly and used, and young children must be trained to use them. [F9]
 - Young children must be trained to use latrines, matching the normal child-toileting patterns of their culture. [F10]
 - Give younger children supervised drink times during the day; each child should ideally have their own cup (Ndosho centre proposal). [F11]
 - With younger children, encourage ritualised behaviour through play and song. Keep learning fun, not demanding for a fragile child. [F12]
@@ -84,10 +84,10 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 **Shock check on a person after a disaster.** Use your eyes, hands, and a watch with a second hand.
 
-1. Look at the person's skin. Is it pale? [F17]
-2. Touch the skin. Is it clammy? [F17]
-3. Check the pulse. Is it weak or rapid? [F17]
-4. Ask whether the person feels dizzy. Watch their breathing. Is it irregular? [F17]
+1. Pale skin is one example of a shock sign. If an individual shows signs of shock, seek immediate medical support. [F17]
+2. Clammy skin is one example of a shock sign. The listed signs are examples, not a complete list. If an individual shows signs of shock, seek immediate medical support. [F17]
+3. Weak or rapid pulse is one example of a shock sign. If an individual shows signs of shock, seek immediate medical support. [F17]
+4. Dizziness and irregular breathing are examples of shock signs. If an individual shows signs of shock, seek immediate medical support. [F17]
 
 **How to read it:** If the person shows any listed shock sign (pale or clammy skin; weak or rapid pulse; dizzy; irregular breathing; dull or glassy eyes; unresponsive; loss of bladder or bowel control; restless, agitated, or confused), seek immediate medical support. [F17] If the person shows signs they may hurt themselves or others, such as intense anger or extreme agitation, seek immediate support from medical, EMT, or security. [F18] No fact gives how often this check is wrong.
 

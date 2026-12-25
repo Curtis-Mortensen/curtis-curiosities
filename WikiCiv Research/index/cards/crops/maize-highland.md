@@ -24,7 +24,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Overly high plant populations reduce yield when moisture is low [F47].
 - A foliar zinc spray may burn leaves under some conditions [F50].
 - Shelled maize above 14% moisture in the tropics will spoil within a week to a few months [F57].
-- Mechanical shelling damage becomes serious above 28–30% or below 15–18% moisture. Rough shelling or shelling at too high a moisture content causes kernel damage [F59].
+- Mechanical shelling damage may become serious above 28–30% or below 15–18% moisture. Rough shelling or shelling at too high a moisture content can cause kernel damage [F59].
 - Do not store ear corn above 30% moisture in an ordinary crib [F68].
 
 ## The fork
@@ -32,11 +32,11 @@ From a larger AI model's general knowledge, not from a quoted source.
 | If you see or measure | Do this | Facts |
 |---|---|---|
 | Dry area, low rain, or likely moisture stress | Mulch the soil with a 5.0–7.5 mm layer of crop residue. Under furrow irrigation, pre-irrigate to full depth of maximum expected root development before planting. Avoid overly high plant populations. | F51, F52, F47 |
-| Weeds present before planting | Apply glyphosate at 1.5 l/ha before planting, then hand-hoe during growth. | F19 |
+| Weeds present before planting | In Embu County trials, an initial pre-plant glyphosate application at 1.5 l/ha was followed by hand-hoe weeding during growth. | F19 |
 | Perennial weeds such as Canada thistle or quack grass | Keep all top growth kept down so the underground parts starve. Take care in cultivation not to spread underground pieces, which form new patches. Annual weeds are controlled by cultivation instead. | F66 |
-| Seed germination test shows 60% | Plant about five kernels per hill instead of three, the rate given for 60% seed (three is the rate for 100% seed). Central American hybrid trials found yield fell 12–15% with more than one seed per hill; that is a different case. | F60, F5 |
+| Seed germination test shows 60% | Plant five kernels per hill instead of three (three is the rate for 100% seed). Central American hybrid trials found yield fell 12–15% with more than one seed per hill; that is a different case. | F60, F5 |
 | Suspected zinc shortage | Spray about 20 plants with a solution of one tablespoon (15 cc) zinc sulfate in about four liters of water, plus about 5 cc liquid dishwashing detergent as wetting agent. If zinc is the only deficiency, new leaves come out normal green. Foliar spray may burn leaves under some conditions. | F50 |
-| Ear moisture above 30% at harvest | Do not put it in an ordinary crib. Husked ears can be stored in narrow cribs up to 30–32% kernel moisture. | F68, F56 |
+| Ear moisture above 30% at harvest | Do not put it in an ordinary crib. Husked ears can be stored in narrow cribs up to 30–32% kernel moisture, a different measure from ear moisture; the source gives no ear-moisture limit for narrow cribs. | F68, F56 |
 | Shelled maize above 14% moisture in the tropics | Dry it to 14% or below before storage [F57]. The 19% bin limit [F69] comes from a US Corn Belt text that does not address tropical storage, so use the 14% tropical figure. | F57, F69 |
 
 ## When to sow or plant, and how much seed
@@ -54,7 +54,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Central America hybrid best trial: rows 0.76 m apart, plants 0.16 m apart, one seed per hill, yield 11.3 t/ha [F6].
 - Solan, India: about 60,000 plants/ha was the optimum; 60,000 gave 8–10% more grain than 40,000 [F22, F25].
 - General guide under adequate moisture and fertility: 40,000–60,000 plants/ha [F47].
-- Shallow, stony, low-fertility limestone soils in Navil, Mexico: plants 1.50–2.00 m apart within the milpa [F30].
+- Shallow, stony, low-fertility limestone soils in the Navil community: plants 1.50–2.00 m apart within the milpa [F30].
 - Hand-sown open-pollinated maize in the Ecuadorian highlands: sow every seed at the same depth; uneven depth lowers yield through competition [F4].
 - Alternating blocks of two rows of maize and two rows of sweet potato gave high maize-equivalent yield and high net return in Embu [F15].
 
@@ -88,7 +88,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Yields to expect with poor and good care, and which varieties did best
 - Low yield, traditional management: Ecuador's national average grain yield is about 1 t/ha, among the lowest in South America, with several causes including unsuitable genetic material and traditional planting [F10]. One Kenya trial gave 370 kg/ha with no weed control [F54].
-- Rainfed highland milpa, 2012 survey of about 92 interviews: 950–1,200 kg/ha in one system and 750–950 kg/ha in another; the excerpt does not say which uses agroecological or chemical inputs [F32].
+- Rainfed highland milpa, 2012 survey of about 92 interviews: 950–1,200 kg/ha in one system and 750–950 kg/ha in another [F32]. The excerpt's cost table shows fertilizer sourcing differs between systems (own-made vs. bought or government-supplied), but the garbled layout does not clearly tie this to each yield figure.
 - Good care: weeded plots in one Kenya trial gave 3,000 kg/ha [F54]. Best spacing and population in a rainfed Solan mid-hill trial gave 68.72 q/ha [F24]. Best treatment in a Central American hand-sown hybrid trial, one seed per hole at 0.16 m spacing, gave 11.3 t/ha; more than one seed per hole cut yield 12–15% [F6].
 - Measure yield by weighing all grain from a plot and converting to kg/ha [F21].
 - Named trial varieties: DK8031 in Embu [F12], and Sona, sown 2 June in the 1969 Solan trial [F23]. The facts do not say which did best.
@@ -98,13 +98,13 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Ears dry about 0.25–0.5% a day, with a range of 0.1–1.0% depending on weather. Point ears downward to keep water out [F58].
 - Ordinary corn lost about 17% of its weight in the first year in a crib [F74].
 - Take seed ears down when below 18% moisture [F67].
-- Keep a well-ventilated seed-corn room above 26 °F; a poorly ventilated basement with high humidity risks mould [F71].
+- Keep a well-ventilated seed-corn room at or above 26 °F (the source sets 26 °F as the lowest temperature, not to fall below); a poorly ventilated basement with high humidity risks mould [F71].
 - Store seed ears so no two touch and none lie flat, so air moves on all sides [F72].
 
 ## Test it yourself
 **Weed-control strip test.** Shows how much weed control is worth on your own field.
 
-2. Mark two plots of equal length next to each other. Hand-hoe plot A during the crop's growth; the Embu trial also applied pre-plant glyphosate at 1.5 l/ha [F19]. Leave plot B unweeded [F54].
+2. Mark two plots next to each other (the sources give no plot size or layout). Hand-hoe plot A during the crop's growth; the Embu trial also applied pre-plant glyphosate at 1.5 l/ha [F19]. Leave plot B unweeded [F54].
 3. Weed density matters: one pigweed per metre along the row reduced maize yield by 440 kg/ha in a University of Illinois trial; the source gives no counting method [F55].
 4. At harvest, weigh all grain from each plot and convert each to kg/ha [F21].
 5. Compare A and B: the source reports one Kenya trial, 370 vs 3,000 kg/ha [F54]. US trials showed 41–86% losses when weeds were not controlled [F53]. The facts do not show that weeding pays economically.

@@ -10,12 +10,12 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 - **Hot fat catches fire, and water thrown on it explodes.** Keep a lid ready, fill the pot no more than half, and heat it outdoors.
 - Lye burns eyes and skin: add lye to water, never water to lye. Do not copy the steam digesters: a home-made pressure vessel is a bomb.
-- Raw castor beans are deadly. The oil is safe when made without heat damage, but the leftover cake is poisonous to people and animals.
+- Raw castor beans are deadly. The poison stays in the leftover cake, so never feed that to animals. Keep home-pressed castor oil for machines, not for medicine.
 
 ## Short answer
 - Decolour cotton-seed oil by agitating it at about 140° F (60° C) with a sodium carbonate solution [F2].
 - After alkali treatment, wash with slightly alkaline water, then repeat washing with clear water until the liquid at the bottom of the settlers is only slightly milky [F3].
-- Make tallow oil by melting tallow and holding it at 80° to 90° F for some hours so the stearin crystallizes [F14].
+- Make tallow oil by melting tallow, holding it at 80° to 90° F for some hours so the stearin crystallizes, then pressing it in canvas or hair-cloth bags to separate the liquid olein [F14].
 - Make cold-process axle grease from slaked lime powder and rosin oil, where saponification is most readily effected at 64° to 68° F, using lime of 96 to 98 per cent calcium hydrate; magnesia at 5 to 8 per cent is a drawback [F22].
 - Run the alkali test first: shake 2 volumes of caustic solution (specific gravity 1.340) with 4 volumes of oil [F28].
 
@@ -32,15 +32,15 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Cotton-seed oil needs colour removed, and you use a mild alkali | Agitate at about 140° F (60° C) with sodium carbonate solution | F2 |
 | You plan to use caustic alkali instead | Use caustic soda at about 20° Tw. (13° B.); find the amount with a small preliminary test, since it depends on the crude oil | F1, F2 |
 | Alkali-washed oil: settler bottom liquid still clearly milky | Repeat clear-water washing and settling | F3 |
-| Oil is suspected to contain mineral (hydrocarbon) oil | Run the alkali test; turbidity in the boiled solution indicates mineral oil | F28, F29 |
+| Oil is suspected to contain mineral (hydrocarbon) oil | Run the small-quantity test: boil a few drops with a pea-size piece of caustic potash in 5 c.c. alcohol, add 3 to 4 c.c. distilled water; turbidity indicates mineral oil (as little as 2%), though a small proportion is harder to detect when fatty oil dominates | F28, F29 |
 | Tallow must yield liquid olein | Melt, hold at 80° to 90° F for some hours, then press | F14 |
 | Bone grease still contains lime | Boil with weak sulphuric acid in lead-lined wooden tanks; let lime sulphate settle | F4 |
-| Machine runs at or near 32° F | Check operating temperature: lard oil goes opaque at or below 32° F; neatsfoot oil solidifies at about 32° to 33° F | F16, F18 |
+| Machine runs at or near 32° F | Lard oil becomes opaque at or below 32° F (page does not say this causes failure); neatsfoot oil solidifies at about 32° to 33° F | F16, F18 |
 
 ## Rendering tallow and lard
 1. Tallow melts between 113° F and 122° F and congeals between 98° F and 104° F (from sheep and oxen) [F15].
 2. For tallow oil, melt the tallow, keep it at about 80° to 90° F for some hours, then press in canvas or hair-cloth bags [F14].
-3. For bone fat from the shank bones of cows, bullocks and horses, steam the bones at 50 to 60 pounds pressure in digesters for half an hour to an hour, then draw off the fat [F17].
+3. For bone fat from the shank bones of cows, bullocks and horses, either steam the bones at 50 to 60 pounds pressure in digesters for half an hour to an hour, or boil them in water and skim off the rising oil; then draw off the fat [F17].
 4. For bone grease, remove lime by boiling with weak sulphuric acid in lead-lined wooden tanks, then let the lime sulphate settle out [F4].
 5. Lard oil, as obtained from lard, becomes opaque at or below 32° F [F16].
 
@@ -60,7 +60,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Which oil for which machine
 - In the oil-versus-grease comparison on machinery, oil took about 25 per cent less power than grease and ran at about 30 to 35 per cent lower temperature [F25].
-- Before choosing lard oil or neatsfoot oil, check the operating temperature: lard oil becomes opaque at or below 32° F, and neatsfoot oil solidifies at about 32° to 33° F, so stay above those points [F16, F18].
+- Cold behaviour of lard oil and neatsfoot oil: lard oil becomes opaque at or below 32° F, and neatsfoot oil solidifies at about 32° to 33° F; the source gives these as cold-weather properties, not as operating limits for machinery [F16, F18].
 
 ## Tests: thickness, acid, gumming, flash
 - Acid, weighing: heat fatty acids to at least 120° C (248° F) to remove water before weighing [F7].

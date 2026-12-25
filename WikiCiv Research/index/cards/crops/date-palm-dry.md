@@ -19,13 +19,13 @@
 ## The fork
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Palms are Khalas | When thinning, cut the strand length by a quarter | F21, F23, F25 |
-| Palms are Barhi | When thinning, remove a quarter of the strands from the bunch | F22, F24, F26 |
+| Palms are Khalas | In one 2016 UAE trial on 4 palms, cutting strand length by a quarter raised fruit weight; total yield showed no big difference | F21, F23, F25 |
+| Palms are Barhi | In one 2016 UAE trial on 4 palms, removing a quarter of the strands from the bunch raised fruit weight; total yield showed no big difference | F22, F24, F26 |
 | Palms are another cultivar | No fact gives a thinning rate for this cultivar; the 25%-per-bunch removal was tested only on Khalas and Barhi | F20 |
 | Fruit has set and is growing, before colour | Increase how often and how much you irrigate | F44 |
 | Fruit has reached colour | Reduce irrigation to speed ripening | F45 |
 | Palms are at pollination | Reduce irrigation, since excess water makes fruit drop | F43 |
-| Bayoud is present in a heavily infested area | Consider planting Nadja, which resists Bayoud | F14 |
+| Bayoud is present in a heavily infested area | In Moroccan oases, the recently developed Nadja variety, which resists Bayoud, could be considered for some heavily infested areas | F14 |
 
 ## When to sow or plant, and how much seed
 - The facts give no sowing or planting date and no seed amount. Planting density is covered under spacing [F50].
@@ -66,7 +66,7 @@
 2. Under the study's assumptions, one worker collects about 700 kg of grove waste per day [F42]. Expect about 20 kg of waste per tree on a dry-weight basis [F38].
 3. Cover bunches with paper or plastic bags, or nets, against rain, humidity and sometimes birds [F12].
 4. Plant pomegranate between palm rows; it seems to help against pests and diseases, but this is not proven [F13].
-5. In heavily Bayoud-infested areas, Nadja resists Bayoud and could be planted [F14].
+5. In some heavily Bayoud-infested areas, Nadja resists Bayoud and could be planted [F14].
 
 ## Yields to expect with poor and good care, and which varieties did best
 - Traditionally managed palms in Oman: about 40 to 80 kg per tree [F49].

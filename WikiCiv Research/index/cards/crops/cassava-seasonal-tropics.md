@@ -22,7 +22,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Dangers
 
 - Bacterial blight is common in, and frequently limited to, young plant tissue; in West Nile it was seen on all varieties, with 73.8–100% incidence [F10, F11].
-- Cassava green mite does more damage in the dry season than in the wet season [F9].
+- In West Nile trial sites, Uganda, cassava green mite effects were greatest in the dry period than the wet period [F9].
 - Mosaic disease spreads by whiteflies and by infected cuttings [F12].
 - Bitter cassava (Kikiri, in one Brazilian community) has been reported to cause livestock losses after animals ate leaves and other plant parts [F44].
 - Fertilizer applied late in dry conditions can cause damage [F55].
@@ -33,7 +33,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 |---|---|---|
 | Annual rainfall below 1000 mm | Choose drought-tolerant varieties | F51 |
 | Soil to be chosen for cassava | Prefer well-drained soil, not extremely stony or shallow (at least 30 cm deep) | F50 |
-| CBSD is a risk in your field | Choose NASE 14 (tolerant) over TME 204 (very susceptible) | F19 |
+| CBSD is a risk in your field | In West Nile, Uganda trials, NASE 14 was reported tolerant and TME 204 very susceptible to CBSD; check local performance | F19 |
 | Plants show viral or bacterial disease | Uproot and burn them | F59 |
 | Yield stays below 16 t/ha in a good rainfall year, after N, P and K advice has been followed | Suspect a micronutrient deficiency | F57 |
 | Dry conditions late in the season | Do not apply fertilizer late | F55 |
@@ -53,7 +53,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Feeding the soil with manure, compost, ash and legumes
 
-- Sixteen tonnes of fresh roots per hectare removes about 60 kg N, 5.4 kg P and 41.4 kg K from the soil [F56].
+- Sixteen tonnes of fresh roots per hectare removes about 60 kg N, 5.4 kg P and 41.4 kg K from the soil, counting roots only; stem and leaf biomass removes more [F56].
 - About 130 kg of urea per hectare supplies 60 kg N, before the amount is doubled for 50% use efficiency [F52].
 - In the handbook's worked example at 10,000 plants/ha, the first split of N-P-K 15-15-15 was 268 kg/ha, applied 4–6 weeks after planting [F54].
 - In a cassava-maize intercrop, apply 60–90 kg N/ha to the maize in three equal splits at 2, 4 and 6 weeks after planting [F53].
@@ -71,7 +71,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Weeds, pests and disease: signs, losses, and control by hand
 
 - Weed by hand with a hoe [F8]. Prompt weeding is good practice [F37].
-- Check plants at 4, 8 and 12 months after planting for CBSD, CMD, CBB and CGM [F14].
+- In the West Nile trial, plants were evaluated at 4, 8 and 12 months after planting for CBSD, CMD, CBB and CGM [F14].
 - Bacterial blight: look for it on young tissue. In West Nile it reached 73.8–100% incidence, with severity 2.0–3.4 [F10, F11].
 - Green mite: expect more damage in the dry season [F9].
 - Mosaic: watch for whiteflies. It also spreads through infected cuttings [F12].

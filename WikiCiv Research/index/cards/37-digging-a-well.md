@@ -14,12 +14,12 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Do not work below about 1.2 m (4 ft) without a lining or props unless someone competent has judged the soil. Walls that look firm can fall at once.
 
 ## Short answer
-- Set a curb every 10 m, with one at or near the bottom of the middle lining, just above the water table. [F4, F6]
+- Set a curb every 10 m (this source's recommendation; no commonly accepted standard exists, and other sources recommend 5 to 10 m), with one at or near the bottom of the middle lining, just above the water table. [F4, F6]
 - Build the headwall 80 to 100 cm above ground or apron, and seal the top 3 m completely. [F1, F71]
 - For a wide, shallow well, a rope and bucket is the simplest and cheapest lift. [F89]
 
 ## Dangers
-- Air with less than 19.5% oxygen is unsafe to work in. [F66]
+- Air with less than 19.5% oxygen is unsafe to work in. [F66] (OSHA's definition of air short of oxygen.)
 - Tools near the well can be kicked in, so keep them about five yards away. [F70]
 
 ## The fork
@@ -45,7 +45,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 3. Level the first caisson thoroughly before stacking another on it. [F63]
 4. Dig below the bottom caisson slowly and evenly, starting at the center and working outward. [F64]
 5. In sink-and-line lining, leave a gap equal to the desired wall thickness between shutters and borehole wall for the concrete; 7 to 10 cm is an appropriate wall thickness. [F65]
-- Set a curb every 10 m. Cut each curb 40 cm into the wall, with its top 40 cm higher than its bottom, and fill it with concrete. [F4, F5]
+- Set a curb every 10 m (this source's recommendation; no commonly accepted standard exists). Cut each curb 40 cm into the wall, with its top 40 cm higher than its bottom, and fill it with concrete. [F4, F5]
 
 ## Sealing the top and disinfecting
 - Build a reinforced concrete apron 1 to 2 m wide, sloped away from the well. If building an apron is not feasible, raise dirt so spilled water runs away from the well. [F2, F3]
@@ -62,13 +62,13 @@ From a larger AI model's general knowledge, not from a quoted source.
 - With bleaching powder (about 33 to 34% available chlorine), mix 30 to 40 g per liter for a 1% stock solution. Trained personnel should prepare it and use it as soon as possible. [F30]
 
 ## Lifting water: rope, bucket, rope pump, hand pump
-- Open wells can work with rope and bucket to 100 m, though they rarely exceed 45 m. A bucket-and-pulley needs a removable wellhead that seals and closes securely. [F88, F73]
+- Open wells can work with rope and bucket to 100 m in wide, shallow wells, though they rarely exceed 45 m; they may not be possible if the water table is too deep or the foundations are very hard or very soft. A bucket-and-pulley needs a removable wellhead that seals and closes securely. [F88, F73]
 - A suction pump with its cylinder near the surface lifts water from a maximum depth of about 7 m. If the water table falls below 7 m, the pump will not work. [F91]
 - If groundwater is reachable only through a bore, use a groundwater pump instead of an open well. [F90]
 - Hose-and-PVC hand pump: use only in wells shallower than 100 ft; for deeper wells use a standard lever hand pump. It is limited to regions with wells that have deep water levels, to allow for the pumping action. [F76, F77]
-1. Glue the 2-inch PVC schedule 40 pipe cap onto the end of the pipe and let dry. Use pipe tape or compound to provide a tight seal. [F79, F80]
+1. Glue the 2-inch PVC schedule 40 pipe cap onto the end of the pipe and let dry. [F79] Pipe tape or compound is listed among the required tools to provide a tight seal. [F80]
   2. Drill twelve 1/2-inch holes spaced 1 inch apart at the arrow marks. [F81]
-  3. Bolt the pipe to the casing with 1/2-inch carriage bolts. Feed the garden hose down with the 3/4-inch foot valve first. [F82, F83]
+3. Bolt the pipe to the side of the well casing with 1/2-inch carriage bolts and nuts. [F82]
 4. Hang the hose from the open eye-hook on nylon rope, and adjust the hose length so the foot valve sits just above the well cap. [F84, F85]
   5. Pump with short, quick up-and-down movements. [F86]
 - Rope pumps are about five times cheaper than piston lift pumps for wells down to 35 m. [F43]

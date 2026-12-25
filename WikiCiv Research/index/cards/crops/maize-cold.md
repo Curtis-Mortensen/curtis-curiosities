@@ -13,13 +13,13 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Short answer
 - Sow later than spring grains, because maize is a heat-loving crop [F15]. Trial sowing dates: 2 May 2013 and 24 April 2014 at 1,200 m in Yozgat [F1]. North Caucasus trials sowed in the third decade of April; South Urals trials in the second decade of May [F26].
-- Plant 70 cm between rows and 17 cm between plants in the row [F2]. Handbook optimum under adequate moisture and fertility: 40,000–60,000 plants per hectare [F67].
-- No seed amount per decare is given [F2]. If seed germinates at only 60%, plant five kernels per hill instead of three [F80].
+- Plant 70 cm between rows and 17 cm between plants in the row [F2]. Handbook optimum under adequate moisture and fertility: 40,000–60,000 plants per hectare [F67]; overly high populations hurt yields when moisture is low [F67].
+- No seed amount per decare is given [F2]. If corn with a general test of 60% must be planted and the farmer knows it is low-testing, plant five kernels per hill instead of three (the rate for 100% corn) [F80].
 - Expected yield: modern hybrids in Cherkasy have a potential of about 10.5 t/ha, not a measured average [F43]. In a 2013 model experiment on 1 m² micro-plots near Kharkiv, a sieved, modelled seedbed gave 170 c/ha versus 85 c/ha under production conditions [F18].
 
 ## Dangers
 - Low night temperatures at high altitude can cause yield loss in some years [F11].
-- Shelled corn above 19% moisture must not be binned [F90]. Shelled corn stored beyond April 15 must be at 17.5% or less, or it may heat in the first warm spell [F91].
+- Shelled corn above 19% moisture is not safe to bin [F90]. If shelled corn is stored beyond April 15, it should be at 17.5% moisture or less; otherwise it is likely to heat seriously in the first spell of warm weather [F91].
 - Damaged kernels spoil two to five times faster in storage [F79].
 - Corn earworm eats kernels, and mould then cuts yield [F40]. Swedish fly larvae damage the growing point, and the plant dries out [F41].
 - Wild boar can cause serious crop damage [F60].
@@ -31,7 +31,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 |---|---|---|
 | Plough-layer moisture below 10 mm during emergence | Expect delayed emergence; seedling condition worsens sharply when two leaves form | F16 |
 | Clods above 10 mm in the top 0–5 cm, or any clods in the seed layer | Sieve the top 0–5 cm, remove clods from the seed layer, and tamp the sub-seed layer to 1.0–1.15 g/cm³ (micro-plot model, wooden tamper) | F21, F22, F24, F25 |
-| Germination test at 60% | Plant five kernels per hill instead of three | F80 |
+| Corn with a general test of 60% that must be planted, and the farmer knows it is low-testing | Plant five kernels per hill instead of three (the rate for 100% corn) | F80 |
 | Wireworm or scarab larvae at 3–5 or more per m² in seedlings | Act: this is the economic harm threshold | F36 |
 | European corn borer at 15% of plants infested, or aphids at 20% | Act once counts reach the threshold | F38, F39 |
 | Dark layer at the base of each kernel | Grain has reached physiological maturity; if it will be heat-dried for long storage, harvest at 25–30% moisture or lower | F29, F31 |
@@ -41,14 +41,14 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Sow later than spring grains, because maize is a heat-loving crop [F15]; emergence needs at least 10 mm of moisture in the plough layer [F16].
 - From emergence to silking took 54–58 days in 2016–2017 in both zones; in 2018 the South Urals period was about 10 days longer [F27].
 - Seed amount per decare: not given [F2].
-- Plant population: one plant every 15–20 cm is adequate in US row-crop context, with overplanting to cover losses [F69].
+- Plant population: for US growers using 75–95 cm row widths, one plant every 15–20 cm is felt to be adequate, with overplanting to cover losses [F69].
 - US example: 3,500 hills with 17,500 kernels of 60% corn per acre [F81].
 - Save seed from healthy, regular ears borne in the middle of the stalk, taking kernels from the centre of each ear [F58].
-- Keep old maize at least 300 m from hybrid maize [F57].
+- In Italian old-ecotype maize farming, keep old maize from hybrid maize by a distance that varies with the growing environment but is not less than 300 m; hill and mountain sites have less of this problem [F57].
 
 ## Spacing and depth
 - Plant 70 cm between rows and 17 cm within the row [F2].
-- Other spacings used on farms: 65×20 to 70×25 cm, 75×16 cm, and up to 100×25 cm [F53].
+- Other spacings used on Piedmont farms growing old maize ecotypes (2003 survey): 65×20 to 70×25 cm, 75×16 cm, and up to 100×25 cm [F53].
 - In a trial, the actual plant density under manual stand formation was 70,000 plants per hectare [F28].
 - Conventional seedbed: cultivate 6–8 cm deep after autumn ploughing to 22–25 cm [F20].
 - Keep clods out of the seed layer, and aim for aggregates mostly 1–10 mm above the seed [F23, F24].
@@ -65,7 +65,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Water matters most at emergence and in the early season: emergence is delayed below 10 mm of plough-layer moisture [F16], and early-season maize shows no shortage up to the 3-leaf stage if 30 mm of rain falls per month [F17].
 - Yozgat trial: irrigated 5 times in the season; volume per irrigation not stated [F5].
 - Furrow-irrigated crops: pre-irrigate to full root depth before planting [F73].
-- On Piedmont farms surveyed in 2003, old varieties were irrigated at very small volumes, which the source attributes to their lower water needs than hybrids [F61].
+- On Piedmont farms surveyed in 2003, irrigation (used on about 60% of farms, the rest dryland) was limited to extremely small volumes, which the source attributes to old varieties' lower water needs than hybrids [F61].
 - Overly high plant populations hurt yield when moisture is low [F67].
 - In drier areas, mulch with a 5.0–7.5 mm layer of crop residue [F72].
 
@@ -74,11 +74,11 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Hand control: earth up and hoe, or weed by hand on small plots [F59]. Hoeing without stirring the soil can yield as much as thorough cultivation [F84].
 - Yozgat trial: one hand hoeing during the season; timing not stated [F6].
 - Seedling pests: wireworm and scarab larvae threshold 3–5 per m² [F36]; striped flea beetle threshold 10–15 per m² at seedling stage [F37].
-- Ear and leaf pests: corn borer threshold 15% of plants; aphid threshold 20% [F38, F39].
+- Stem and leaf pests: corn borer (Ostrinia nubilalis, stalk borer) threshold 15% of plants; aphid threshold 20% for Rhopalosiphum padi and Schizaphis graminum in Cherkasy, early July [F38, F39].
 - Average grain loss to pests in Ukraine: about 1.33 t/ha, or 14.3% [F42].
 
 ## Yields to expect with poor and good care, and which varieties did best
-- Good care, modern hybrids, Cherkasy: potential about 10.5 t/ha, not a measured average [F43].
+- Cherkasy region: technological possibilities, modern hybrids and natural conditions could allow about 10.5 t/ha; a potential, not a measured average [F43].
 - Kharkiv 2013, variety Elegia: production field 85 c/ha; 170 c/ha from a model seedbed on 1 m² micro-plots, not field-scale [F18, F19].
 - Kenya, weeding: 370 kg/ha unweeded versus 3,000 kg/ha weeded [F76].
 - Piedmont, old variety Ottofile piemontese, 1930 and 1931: 42.10 and 46.80 q/ha; poor and good care not separated [F66].
@@ -91,10 +91,10 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Ears can dry on racks, tied in small bunches [F63], or on trailers with air blown from below at 40 °C if available [F62].
 - Where harvest is by hand, shell with manual shellers, then finish by sieving; the document gives no moisture level for shelling [F65].
 - Store husked ears in narrow cribs up to 30–32% kernel moisture [F77]. Do not crib ear corn above 30% in an ordinary crib [F89].
-- Ears hung individually are safe to take down below 18% moisture [F87]. Corn below 16% is not readily injured by cold, but most fall seed corn exceeds 16%, and hanging in cribs or open buildings gives no freezing protection [F86].
-- If heat is needed for rapid drying or large quantities, apply it gradually and avoid temperatures above 70 degrees (scale not stated); small quantities can be air-dried [F88].
+- Seed corn ears hung individually are safe to take down below 18% moisture [F87]. Corn below 16% is not readily injured by cold, but most fall seed corn exceeds 16%, and hanging in cribs or open buildings gives no freezing protection [F86].
+- For seed corn, if artificial heat is needed for rapid drying or large quantities, apply it gradually and avoid temperatures above 70 degrees (scale not stated), since too-rapid drying injures seed vitality; small quantities can be air-dried [F88].
 - Shelled maize above 14% in the tropics will spoil within a week to a few months [F78].
-- Ordinary corn shrinks about 17% in weight in its first year in storage [F93].
+- Ordinary corn typically shrinks about 17% in weight in its first year in storage; the source gives 8–20% depending on conditions [F93].
 
 ## Test it yourself
 Test: clod check on the seedbed before sowing. It decides whether you must sieve the seedbed first.
@@ -103,7 +103,7 @@ Tools: a sieve, a ruler, a container, and a scale if you have one.
 
 1. In the 1 m² model micro-plot, the whole 0–5 cm layer was removed and sieved [F21].
 2. Clods larger than 10 mm were reported as a percentage of the 0–5 cm layer; the page does not state how this share was measured [F25].
-3. In a 2013 trial at season start, the 0–5 cm layer had 29% clods in a production field and 2% in a model plot separated before sowing [F25]. The agrotechnical requirement is no clods at all in the seed layer [F24].
+3. At season start, the 0–5 cm (supra-seed) layer had 29% clods in a production field and 2% in a model plot where soil was separated before sowing [F25]. The agrotechnical requirement is no clods at all in the seed layer [F24].
 
 ## Write down
 - Date and place:

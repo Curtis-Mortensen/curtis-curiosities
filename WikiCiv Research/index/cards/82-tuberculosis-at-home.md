@@ -11,7 +11,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - **Some advice here is out of date.** Today a cough of 2 weeks is enough to suspect tuberculosis, and one positive sputum test is enough to start treatment. A child can have it without coughing: look for weight loss, long fever, tiredness, or contact with a sick person.
 - **Never treat tuberculosis with one drug, or start a course you cannot finish.** The usual course is four drugs for 2 months, then two for 4 months, at doses set by weight. Isoniazid alone is only for people who were exposed and are surely not ill.
 - Do not give aspirin to children or teenagers with a fever. Moist, still air does not help: fresh moving air and daylight are what stop the spread.
-- Without drugs about half of people with infectious lung tuberculosis die within some years, and others recover. Good food, rest and a room of their own with open windows help them and protect the family. Never drink raw milk.
+- Without drugs, about 7 in 10 people with infectious lung tuberculosis die within ten years. Some do recover. Good food, rest and a room of their own with open windows help them and protect the family. Never drink raw milk.
 
 ## Short answer
 - Suspect TB when a cough lasts 3 weeks or more, especially with blood in the sputum [F25, F51]. Get tested if a cough lasts 2 weeks or more, or if you live with someone sick with TB [F27].
@@ -76,7 +76,6 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Tell the patient that to get well, the medicines must be taken regularly [F21].
 - Take TB medicine for as many months as recommended [F34].
 - Directly observed treatment matters most during the first 2 months [F35].
-- Adult rifampicin: 600 mg once a day, as two 300 mg tablets or four 150 mg tablets [F46]. Child doses are given separately [F46].
 - Take rifampicin once a day, either 1 hour before or 2 hours after eating [F47]. It reduces the effectiveness of oral contraceptives, so women on birth control pills should get medical advice or use another method [F47].
 - Adult isoniazid: 300 mg once a day (3 tablets). Give it with rifampicin and at least one other anti-TB medicine when possible [F45]. Stop isoniazid and see a health worker if signs of hepatitis appear (yellow skin or eyes, itching, loss of appetite, belly pain) [F45].
 - Rifampicin turns urine, tears, feces, saliva, sputum and sweat red-orange [F42].
@@ -93,14 +92,14 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Test it yourself
 
 **Test 1: Cough-timing check** (tools: a calendar or dated notes)
-1. A cough lasting more than 3 weeks is the most common sign of TB [F25].
-3. Cough of 2 weeks or more: encourage testing [F27]. Cough of 3 weeks or more: suspect TB [F51]. Cough under 3 weeks with no fever: advise rest and keeping warm; if no improvement after 3–5 days, send to the health centre or hospital [F20].
+1. In adults, a cough lasting more than 3 weeks is the most common sign of TB [F25].
+3. Cough of 2 weeks or more: encourage testing [F27]. In health care facilities, cough of 3 weeks or more: suspect TB [F51]. Cough under 3 weeks with no fever: advise rest and keeping warm; if no improvement after 3–5 days, send to the health centre or hospital [F20].
 
 **Test 2: Sputum check** (tools: paper; a way to reach a lab, which the facts do not describe)
 1. Collect 3 separate sputum samples [F28].
 2. Make each sample from a hard cough from deep in the lungs, not saliva [F29].
-3. Collect outdoors, away from other people [F64]. If that is impossible, use only a well-ventilated area where others have low exposure [F65].
-4. Spit into paper, then throw it into a latrine or toilet, or burn it [F30].
+3. In health facilities, collect sputum outdoors, away from other people, never in small rooms such as toilets or other enclosed areas [F64]. If outdoor collection is not possible, use only a well-ventilated area where the risk of exposing staff and other patients is low [F65].
+4. For a person on TB treatment, spit sputum into paper, then throw it into a latrine or toilet, or burn it [F30].
 5. Read the result. If at least 2 of 3 are positive, begin treatment. If only one is positive, retest; if the retest is positive, begin treatment. If the third test is negative, get a chest x-ray if possible [F28].
 
 ## Write down

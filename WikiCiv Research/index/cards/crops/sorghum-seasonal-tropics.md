@@ -21,22 +21,22 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Dangers
 
-- Very wet soil at 17% to 20% moisture reduced germination, possibly from lack of oxygen [F35].
+- Very wet soil at 17% to 20% moisture reduced germination in pot trials with pearl millet, sorghum and groundnut, possibly from lack of oxygen [F35].
 - Too much water saturates the medium and harms roots [F26].
 - Seedlings that cannot break through a soil crust show curved shoots or damaged first-leaf whorls [F36].
 - A grain attacked by a midge larva is a total loss, since the larva feeds for 10 to 12 days [F43].
 - Late July sowing is prone to midge damage in South India [F38].
-- Tall local varieties lodge most in strong wind and rain [F12].
+- In the Kaniko storm of 26 October 2003, tall local sorghum varieties were the most sensitive to lodging in strong wind and rain [F12].
 - Panicles left in wet soil and not harvested germinate within 2 to 3 days [F13].
-- Stored grain should be dry, since grain with high moisture heats in warm weather [F81]. If heating starts, it should be stirred so air can cool it; on farms without elevators, more labor is needed and ventilators are a safer way [F81].
+- Grain stored in large bulk should be dry, since grain with high moisture heats in warm weather [F81]. If heating starts, it should be stirred so air can cool it; on farms without elevators, more labor is needed and ventilators are a safer way [F81].
 - Cypermethrin is a chemical insecticide [F42]. Formaldehyde is a smut seed treatment [F73].
 
 ## The fork
 
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Emergence is poor about two weeks after sowing | Resow the field | F4 |
-| Emergence is normal | Thin to three plants per hill | F6 |
+| Emergence is poor about two weeks after sowing | Re-sow; Kaniko farmers re-sowed after poor emergence, but the page does not say whether the whole field was resown | F4 |
+| Emergence is normal | Ideal is three plants per hill; the page does not state this rule specifically for normal emergence | F6 |
 | Emergence is very poor | Thin to a single plant per hill | F6 |
 | Seed floats when soaked 24 hours | Discard it in a polybag germination test; only sinking seed was used | F21 |
 | Soil is very wet (17% to 20% moisture) | Germination dropped in pot trials, possibly from lack of oxygen; the page gives no avoid-sowing rule | F35 |
@@ -57,7 +57,6 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 - Mali trials (Kaniko, 2003): ridges (billons) 0.75 m apart, 0.5 m between hills [F5]. Three plants per hill was the ideal; single-plant thinning was used only for certain varieties with very poor emergence [F6].
 - Indian trials: thin to one seedling per hill, 10 cm between hills, 10 days after emergence, aiming for about 1,80,000 plants per hectare [F40].
-- US bulletin: milo and feterita 10 to 12 inches apart, kafir 14 to 16 inches apart, rows about 3.5 feet apart [F70]. These are averages only [F70].
 - Depth: sow at 2.5 cm or 5 cm in pot trials on Alfisol [F32]. In polybag trials, 5 cm gave the best germination (90.74%) with 300 ml water [F25]. The best dry weight (17.67, unit not stated) came at 1 cm with 600 ml [F30]. These measure different outcomes (germination vs plant dry weight, not grain yield) [F30].
 - Sow at a uniform depth so all seeds touch moist soil [F71].
 
@@ -68,7 +67,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - In Kaniko multilocation trials (2003), fertilizer applied more than 30 days after sowing gave an effect of roughly 710 kg/ha [F15].
 - Mali-Sud soils are generally acid (pH 5 to 5.5); the acidity can be corrected with calcium amendment or manure [F9].
 - In row-crop monoculture, humus falls unless all crop residues are returned along with manure in sizeable amounts (around 30 metric tons/ha or more per year) [F60].
-- Peanuts interplanted with cereals: cereal at about 3,000 to 6,000 hills per hectare, peanuts at about 30,000 hills per hectare [F58].
+- Peanuts interplanted with cereals in parts of West Africa: the tendency is to keep cereals at about 3,000 to 6,000 hills per hectare and peanuts at about 30,000 hills per hectare [F58].
 
 ## Water: when it matters most, and how much
 
@@ -94,7 +93,6 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Poor farmer, no fertilizer: about 100 kg/ha. With fertilizer: about 400 kg/ha [F14].
 - Fertilizer effect in Kaniko multilocation trials, 2003: about 710 kg/ha, with fertilizer applied more than 30 days after sowing [F15]. Farmer 3's fertilized vs unfertilized yields differed by about 300 kg/ha [F14]; the page does not reconcile the two figures.
 - Historic, archived US bulletin (acreage data 1903-1919; not current practice): about 12 bushels per acre in poor seasons, more than twice that in favorable seasons [F75]. The record was 88 bushels per acre on sandy soil at Big Springs, not a typical farm yield [F76].
-- Early kafirs Dawn and Sunrise are named as the best varieties to grow, in the US kafir areas described (about 25 inches rain per year, up to about 2,500 feet elevation); larger Blackhull needs a longer season and more moisture [F77]. The page does not say these suit tropical areas.
 - Midge-resistant varieties ICSV 745, ICSV 89058 and IS 10712 were used in trials. Yields were not given [F48].
 - CSH-9 takes 106 to 110 days and reaches about 1.8 m [F31].
 
@@ -105,7 +103,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 3. Cure bundles in shocks of 12 to 18 bundles, depending on crop condition and weather; this applies to crops harvested with a row binder, and well-matured crops can take larger shocks [F79].
 4. Thresh with half the concave teeth removed and the cylinder at about two-thirds of wheat speed. Otherwise much seed cracks [F80].
 5. For research grain samples, oven-dry at 80°C for 24 hours until weight is constant to record dry weight [F49]. The page does not describe this as a moisture check or give field drying methods.
-6. If grain stored in bins heats, stir it so air passes through [F81]. On farms without elevators this takes more labor; ventilated bins are the safer option. Grain should be dry when stored, since high moisture causes heating [F81].
+6. If grain stored in bins heats, stir it so air passes through [F81]. On farms without elevators this takes more labor; ventilated bins are the safer option. Grain stored in large bulk should be dry, since in warm weather high moisture makes it heat and spoil [F81].
 
 ## Test it yourself
 
@@ -113,7 +111,7 @@ Germination test, which settles whether seed is good enough to sow.
 
 Tools: polybags (35 × 35 cm), red soil, manure, rice husk, water, a dark shade cover (60% shade).
 
-1. Soak seed in water for 24 hours. Keep the seeds that sink [F21].
+1. Soak physiologically mature, brownish seed in water for 24 hours. Keep the seeds that sink [F21].
 2. Fill each polybag with red soil, manure and rice husk mixed at a 2:1:1 ratio, the order of parts not stated [F27].
 3. Sow 18 seeds in each polybag [F20]. In one trial, 5 cm depth and 300 ml water was the best of nine combinations tested (90.74% germination) [F25].
 4. Place the polybags under black paranet with 60% shade [F20].

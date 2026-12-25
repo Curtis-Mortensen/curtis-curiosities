@@ -18,7 +18,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Heatstroke is a medical emergency that can kill if care is delayed. Start cooling at once and keep cooling until the casualty reaches medical care. [F1, F2]
 - Hypothermia means whole-body temperature below 95°F. For a conscious casualty, rewarm evenly and without delay. [F6, F8]
 - Move the person out of the cold first. Frostbite forms when tissue freezes below 32°F. [F15, F67]
-- Healthy, adequately rested workers drinking adequate water, at WBGT 92°F on light work, may stay in the heat up to 5 h 8 min. Then allow 2 h of recovery per 1 h of exposure, up to 4 h. [F43, F44]
+- Healthy, adequately rested workers drinking adequate water, wearing clothing of at least 35% cotton fiber that is starch-free and readily permeable to water, at WBGT 92°F on light work, may stay in the heat up to 5 h 8 min. Then allow 2 h of recovery per 1 h of exposure, up to 4 h. [F43, F44]
 - Drink at regular intervals during exercise, even when not thirsty. In shipboard heat stress conditions, salt added to meals is normally sufficient; salt tablets are not necessary unless recommended by the MDR. [F35, F33]
 
 ## Dangers
@@ -39,11 +39,11 @@ From a larger AI model's general knowledge, not from a quoted source.
 |---|---|---|
 | Hot, red, dry skin; confusion, incoordination, or less sweating | Start cooling now and keep going until the casualty is in medical care | F1, F2, F3, F41 |
 | Heat cramps | Give cool water if available. Do not use salt solutions. | F4, F5 |
-| Conscious, reading below 95°F, possibly stopped shivering | Rewarm evenly and without delay. Add heat to neck, groin, and sides of chest. Replace wet clothes with dry ones and use a sleeping bag if you have one. No open fire, no massage. | F6, F8, F63, F64, F65, F9, F66 |
-| Unresponsive hypothermic near-drowning victim | Keep rewarming while CPR continues. Do not declare dead until rewarmed and CPR fails. | F39 |
+| Conscious, reading below 95°F, possibly stopped shivering | Rewarm evenly and without delay. Add heat to neck, groin, and sides of chest. If using a hot water bottle or canteen of warm water, wrap it in cloth first. Replace wet clothes with dry ones and use a sleeping bag if you have one. No open fire, no massage. | F6, F8, F63, F64, F65, F9, F66 |
+| Unresponsive hypothermic cold-water near-drowning victim | Keep rewarming while CPR continues. Do not declare dead until rewarmed and CPR or other resuscitative efforts fail. | F39 |
 | Face, ears, or nose pale gray or waxy white | Cover with bare hands, or hold a warm hand on the area, without rubbing, until color and feeling return | F12, F50, F69 |
-| Frostbitten feet, casualty must walk to medical care | Do not thaw and then walk on the feet. Do not remove boots or socks if the casualty must walk. Frostbite of the feet requires litter evacuation. | F13, F26 |
-| Healthy, adequately rested, drinking water, at WBGT 92°F on light work | Limit heat exposure to 5 h 8 min. Allow 2 h recovery per 1 h exposure, up to 4 h. | F43, F44 |
+| Frostbitten feet, casualty must walk to medical care | Do not thaw the feet and then walk on them, as this causes added pain and injury. Do not remove boots or socks if the casualty must walk. Frostbite of the feet requires litter evacuation; the page gives no separate procedure for a casualty who must walk. | F13, F26 |
+| Healthy, adequately rested, drinking water, wearing clothing of at least 35% cotton fiber that is starch-free and readily permeable to water, at WBGT 92°F on light work | Limit heat exposure to 5 h 8 min. Allow 2 h recovery per 1 h exposure, up to 4 h. | F43, F44 |
 
 ## Heat: signs, cooling and when it is deadly
 - Heatstroke skin is red (flushed), hot, and dry. [F3]
@@ -113,9 +113,9 @@ Hypothermia: general cooling of the entire body to below 95°F, caused by contin
 
 Tools: one oral (mouth) thermometer and a timer.
 
-1. Wait 5 minutes after hot food or water, or 30 minutes after cold food or water, before taking the oral reading. [F42]
+1. Wait 5 minutes after hot food or water, or 30 minutes after cold food or water, before taking an oral reading (the page states this for checking body temperature in heat strain; core temperature may be taken rectally or esophageally). [F42]
 2. Take the oral temperature and record it in °F. [F42]
-3. Read the result. Below 95°F indicates hypothermia caused by continued cold exposure. For a conscious casualty, rewarm the body evenly and without delay. In the most severe cases (coma or unconsciousness with a weak pulse), protect the casualty from further heat loss instead. [F6, F8]
+3. Read the result. Below 95°F indicates hypothermia, which the page says is caused by continued exposure to low or rapidly dropping temperatures, cold moisture, snow, or ice; fatigue, dehydration, alcohol or drug use, trauma, and immersion can also cause it. For a conscious casualty, rewarm the body evenly and without delay. CAUTION: do not expose the casualty to an open fire, as he may be burned. In the most severe cases (coma or unconsciousness with a weak pulse), protect the casualty from further heat loss instead. [F6, F8]
 
 How often this test is wrong is not given in the facts. See Still unknown.
 

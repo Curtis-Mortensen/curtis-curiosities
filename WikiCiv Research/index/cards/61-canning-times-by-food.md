@@ -17,7 +17,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Pressure canning is the only recommended method for meat, poultry, seafood and most vegetables [F41].
 - Vegetable times differ by crop. On a dial gauge at 12 lb as each source states (no altitude given), pint carrots take 25 min [F36], pint whole-kernel corn 55 min [F37], and hot-packed pint white potatoes 35 min [F38].
 - Tomatoes need added acid. Pints need 1 tbsp bottled lemon juice or 1/4 tsp citric acid [F52]. In a boiling-water canner, whole pints take 40 min at 0-1,000 ft [F55].
-- Above sea level, a dial-gauge canner needs 1 lb more pressure per 2,000 ft; do not add time [F8]. A weighted gauge used at altitude must be corrected by its manufacturer [F8].
+- Above sea level, a pressure canner needs 1 lb more pressure per 2,000 ft to reach 240°F; do not add time [F8]. A weighted gage used at altitude must be corrected by its manufacturer [F8].
 
 ## Dangers
 - A boiling-water bath, oven, unpressured steamer or open kettle is not safe for meat or poultry [F14].
@@ -41,7 +41,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Beans, peas, corn, carrots, beets, greens and potatoes in a pressure canner
 - Dried beans or peas: soak 12 to 18 hours in a cool place, drain, cover with fresh water and boil 30 min before canning [F33].
-- Snap beans, dial gauge: 20 min for pints or 25 min for quarts at 12 lb [F31]. For hot-packed snap and Italian beans at 0–2,000 ft, pints take 20 min at 11 lb [F20]. Sources disagree on pressure (11 lb vs 12 lb); both give 20 min for pints.
+- Snap beans, dial gauge, hot or raw pack: 20 min for pints or 25 min for quarts at 12 lb, altitude not stated [F31]. For hot-packed snap and Italian beans at 0–2,000 ft, pints take 20 min at 11 lb [F20]. The 11 lb figure is F20's 0–2,000 ft setting; F31 gives no altitude.
 - Beets: boil until skins slip off, about 15 to 25 min depending on size, then cool and remove skins [F35].
 - Beets, dial gauge, hot pack: 30 min for pints or 35 min for quarts at 12 lb [F34]. F18's dial table gives 11 lb for pints at 0–2,000 ft and 12 lb at 2,001–4,000 ft [F18].
 - Beets, weighted gauge: 30 min for pints at 10 lb up to 1,000 ft, and 15 lb above 1,000 ft [F19].
@@ -50,7 +50,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Cream-style corn, pints, dial gauge: 85 min at 11 lb from 0 to 2,000 ft [F45].
 - White potatoes: for whole potatoes, boil 10 min and drain before filling jars. Cubed potatoes are cooked 2 min instead [F39]. Then can at 12 lb, dial gauge: 35 min for pints or 40 min for quarts, hot pack [F38].
 - Spinach and other greens, dial gauge: 70 min for pints or 90 min for quarts at 12 lb, hot pack. Use only freshly harvested greens [F40].
-- Mixed vegetables, dial gauge: 75 min for pints at 11 lb from 0 to 2,000 ft [F21].
+- Mixed vegetables, hot pack, dial gauge: 75 min for pints at 11 lb from 0 to 2,000 ft [F21].
 
 ## Meat, poultry and fish in a pressure canner
 - Raw-packed meat in glass jars: cook jars at a slow boil to 170° F., or until medium done (about 75 min), to exhaust air before processing [F15].
@@ -78,22 +78,22 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Changes for altitude
 - Pressure canner with a dial gauge: for each 2,000 ft above sea level, add 1 lb of pressure. Weighted gauges must be corrected for altitude by the canner's manufacturer. Do not increase time [F8].
-- Weighted gauge: for beets, carrots, chicken or rabbit, and pint jars of meat in these tables, use 10 lb up to 1,000 ft and 15 lb above 1,000 ft [F19, F44, F46, F47].
+- Weighted gauge: for beets, carrots, and pint jars of chicken or rabbit (with or without bones), use 10 lb up to 1,000 ft and 15 lb above 1,000 ft [F19, F44, F46, F47]. No weighted-gauge pressure is given here for beef, pork or other meats.
 - Boiling-water canner above 1,000 ft: add process time for lower boiling temperatures [F28].
 
 ## Venting, gauges, and handling bad jars
 - Before placing the weight or closing the petcock, let steam exhaust continuously for 10 min. The canner then pressurizes in the next 3 to 5 min [F29].
 - After processing, let pressure fall to zero (about 30 min), then open the petcock slowly [F16].
 - Before tasting or using home-canned meat, boil it covered for 20 min, unless you are absolutely sure of your gauge and method [F12].
-- Low-acid foods: boil after opening even if no spoilage is seen [F42]. Kentucky's guide gives 13 min for this toxin [F43]. For home-canned meat, boil covered 20 min before tasting or using [F12].
+- Low-acid foods: boil after opening even if no spoilage is seen [F42]. Kentucky's guide gives 13 min for this toxin [F43]. For home-canned meat, unless you are absolutely sure of your gage and canning methods, boil covered 20 min before tasting or using [F12].
 - Low-acid and tomato foods not canned by the recommended method: boil even if no spoilage is seen. Below 1,000 ft, boil 10 min; add 1 min for each additional 1,000 ft [F56].
 
 ## Test it yourself
 Test a jar of home-canned meat before you taste it.
-1. Check the jar before opening. If the lid bulges, has gas bubbles or leaks, do not use it [F13].
-2. Open the jar and put the contents in a covered pan [F12].
-3. Boil covered for 20 min [F12].
-4. Smell while boiling. If it has an off-odor, destroy it without tasting [F13].
+1. For home-canned meat, check the jar before opening. If the lid bulges, has gas bubbles or leaks, do not use it [F13].
+2. For home-canned meat, open the jar and put the contents in a covered pan [F12].
+3. For home-canned meat, unless you are absolutely sure of your gage and canning methods, boil covered for 20 min [F12].
+4. For home-canned meat, smell while boiling. If it develops the characteristic odor of spoiled meat, destroy it without tasting [F13].
 5. Do not taste the food to decide. A taste of food with toxin can be fatal [F43].
 
 ## Write down

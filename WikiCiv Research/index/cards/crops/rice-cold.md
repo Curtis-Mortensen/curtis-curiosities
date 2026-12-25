@@ -15,13 +15,13 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Pre-germinate seed 3-4 days before sowing, then remove floaters, soak 24 hours, and incubate about 3 days in a warm, shady place. [F10, F11, F12]
 - Test a trial amount of 5-15 lbs of seed first, measure the area it plants, and set seed needs from that. [F16]
 - Under most local conditions, apply about 40 kg/ha each of nitrogen, phosphorus and potassium, counted as nutrient, not fertilizer product. [F20, F21]
-- Keep stored rough rice's average temperature below 5°C (farm-scale silos, several years). The 17.8% moisture figure is background on freezing at -80°C, not a storage requirement. [F4, F5]
+- Keep stored rough rice's average temperature below 5°C (farm-scale silos, several years). The 17.8% moisture figure is stated only as established background on freezing at -80°C; the page does not link it to storage. [F4, F5]
 
 ## Dangers
-- Never eat rejected seed rice unless you are certain it was not treated with pesticide. [F18]
+- Do not encourage eating rejected seed rice unless you and the farmer are both certain it was not treated with pesticide. [F18]
 - Rough rice kept at a constant 25°C lost germination: below 90% by 6 months, 0% at 12 months. [F7]
 - If a handful of grain and a spoonful of salt in a sealed jar clump after 24 hours, the rice is too wet to mill or store. [F23]
-- Plan for rodents to take about 15% of stored rice; actual loss may be much higher. [F22]
+- Plan for rodents to take about 15% of the annual crop stored in mud, adobe or wood stores (a rough estimate); actual loss may be much higher. [F22]
 - Do not let dry-bed nursery beds dry out, even for one day. [F19]
 
 ## The fork
@@ -30,11 +30,11 @@ From a larger AI model's general knowledge, not from a quoted source.
 |---|---|---|
 | Salt test clumps | Rice is too wet to mill or store. After threshing, spread in sun and turn constantly for 2-3 days of uninterrupted sunshine. | F23, F24 |
 | Rag doll test: 80% or more sprouted | Generally acceptable. To work out seed needs, a trial sowing of 5-15 lb per farmer can be used. | F15, F16 |
-| Rag doll test: under 80% sprouted | Below the generally acceptable level. Do not eat it unless certain it is untreated. | F15, F18 |
+| Rag doll test: under 80% sprouted | Below the generally acceptable level. At 60-80%, nurse more seed to compensate; below 60%, probably do not use as seed unless no other seed is available. Do not encourage eating it unless you and the farmer are certain it is untreated. | F15, F18 |
 | Storage average above 5°C | Move to cooler storage. Keep the average below 5°C. | F4, F7 |
 | Dry-bed nursery surface drying | Water it now; dry-bed seedlings depend on rain and hand watering. Do not let it dry, even for one day. | F19 |
 | Grains floating after cleaning | Remove them, then soak the rest in clean water for 24 hours. | F11 |
-| Stored in mud, adobe or wood | Expect about 15% rodent loss; actual loss may be much higher. | F22 |
+| Stored in mud, adobe or wood | Rough estimate: about 15% annual rodent loss seems reasonable; actual loss may be much higher. | F22 |
 
 ## When to sow or plant, and how much seed
 Sow on seedbeds or directly into tilled soil. [F10]
@@ -91,7 +91,7 @@ Harvest timing: no facts.
 1. Count exactly 100 grains for each rag, using 3-5 rags. [F13]
 2. Keep the rags moist in a warm place. Dried seeds die. [F14]
 3. After five days, count the sprouted seeds on each rag. [F14]
-4. Read the result: 80% or more sprouted is generally acceptable. [F15]
+- Read the result: 80% or more sprouted is generally acceptable; at 60-80%, sow more seed to compensate; below 60%, the rice probably should not be used for seed. [F15]
 
 How often it is wrong: no fact says.
 

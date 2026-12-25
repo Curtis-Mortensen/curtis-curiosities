@@ -18,7 +18,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - For seed, brewing or feed, cut when a kernel dented by thumbnail keeps the dent; this is one of several maturity tests, and judge by the latest spikes, not the earliest [F47].
 
 ## Dangers
-- Broadcasting seed on dry ground leaves part of it lying for days before rain starts growth [F41].
+- Broadcasting seed on dry ground may leave part of it lying for days before rain starts growth, giving a very uneven stand [F41].
 - Too much nitrogen in a humid-spring region makes barley straw lodge easily [F45].
 - Cutting straw while it is too green in a humid climate stops it drying properly and it may mold [F52].
 - Shattering types lose grain once ripe, so harvest them promptly [F49].
@@ -33,15 +33,15 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Ground must be worked wet, or the spring is cold and backward | Wait until the ground can be worked well | [F40] |
 | Ground is dry at sowing | Do not broadcast on dry ground; drill the seed at depth; broadcasting on moist soil is less objectionable | [F41] |
 | Region is humid, or you are on the northern Plains | Sow about 1½ in deep in humid regions; 2 in on the northern Plains | [F42] |
-| Soil is phosphorus-poor (about 0.84 kg/da) in trial plots | In the Erzurum trial, 6 kg P2O5 per decare and 4 kg N per decare were applied at sowing | [F18] |
-| Weeds are present | Control them by hand; consider summer fallow for one season after harvest | [F32, F46] |
+| Soil is phosphorus-poor (about 0.84 kg/da) in trial plots | In an irrigated Erzurum vetch-barley mixture trial, 6 kg P2O5 per decare and 4 kg N per decare were applied at sowing; no general rate is given | [F18] |
+| Weeds are present | Consider summer fallow for one season after harvest, which markedly reduces the weed population; hand weeding was used only in a forage-crop trial | [F32, F46] |
 | Plant colour darkens | Irrigate when plants need water; amount per irrigation is not known | [F19] |
-| Kernel dents with thumbnail and keeps the dent (one of several maturity tests; for seed, brewing or feed) | Harvest, judging by the latest spikes | [F47] |
+| Kernel dents with thumbnail and keeps the dent (one of several maturity tests; for seed, brewing or feed) | Harvest, judging by the latest spikes; if the stand is thin or uneven this may not be possible, as earlier spikes shatter | [F47] |
 
 ## When to sow or plant, and how much seed
 - Sow in spring as early as the ground can be worked well; on heavy, cold soil sow a little later than on light soils [F40].
 - Seed rates from trials: 5.0 million viable seeds per hectare for Avgur, grain use, Poltava [F1, F5].
-- Seed rate from a Lower Volga trial: 3.8 million seeds per hectare for Medicum 139 [F6]; the sowing method is not stated.
+- Seed rate from a Lower Volga trial: 3.8 million seeds per hectare for Medicum 139 [F6]; that trial used mechanized sowing, and no hand-sowing rate is given.
 - Do not broadcast on dry ground [F41].
 
 ## Spacing and depth
@@ -52,13 +52,13 @@ From a larger AI model's general knowledge, not from a quoted source.
 - In one 2022–2023 Left-Bank Forest Steppe experiment, tillage at 14–16 cm versus 22–25 cm did not significantly change spring barley yield. This applies to tillage depth, not sowing depth [F2].
 
 ## Feeding the soil with manure, compost, ash and legumes
-- At sowing, apply 4 kg N per decare and 6 kg P2O5 per decare on phosphorus-poor soil [F18].
+- In an irrigated Erzurum vetch-barley mixture trial on phosphorus-poor plots, 4 kg N and 6 kg P2O5 per decare were applied at sowing [F18].
 - In an irrigated Ankara trial on forage crops (not barley), ammonium nitrate supplying 10 kg N per decare was applied after sowing [F30].
 - Grow clover, alfalfa, cowpeas or vetch in the rotation to get nitrogen from the air [F44].
 - In a humid-spring region, manure is best applied to the crop preceding barley (preferably corn), and too much nitrogen should be avoided because barley quality suffers and straw lodges easily [F45].
 
 ## Water: when it matters most, and how much
-- Moisture reserves accumulate most in spring in the zone from 5H to 15H from a protective belt [F8].
+- In the Volgograd agroforest landscape near forest belts, moisture reserves accumulate most in spring in the zone from 5H to 15H from a protective belt (H = belt height, about 5 m) [F8].
 - Snow near the belt reached up to 1.0 m, against 16–25 cm on bare fallow [F9].
 - Irrigate when plants need water, judged by darkening of plant colour [F19].
 - In the Erzurum 1997 trial, May–August rain was 108.2 mm against a long-term average of 174.2 mm. This was the active period for vetch [F20].
@@ -76,7 +76,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Rainfed, Lower Volga, Medicum 139, 2016–2020: 1.4 t/ha near the belt at 10H; 1.2–1.3 t/ha at 5H and 30H [F11].
 - Chisel tillage gave the highest grain yield of the methods tested, at 5.15 t/ha, against flat-cut tillage and plowing [F3].
 - The Poltava trial tested only one variety, Avgur [F5], and the Lower Volga trial used Medicum 139 [F11]. No varieties were compared, so the best variety is not known [F5, F11].
-- Vetch seed yield fell as barley share rose: 184.01 kg/da sole vetch, 158.45 kg/da with 10% barley, and 47.37 kg/da with 50% barley [F21, F22, F23].
+- In the 1997 Erzurum irrigated trial (one season), vetch seed yield fell as barley share rose: 184.01 kg/da sole vetch, 158.45 kg/da with 10% barley, and 47.37 kg/da with 50% barley [F21, F22, F23].
 - In the 1997 Erzurum irrigated trial, 100% vetch with 10% barley was recommended for grain feed because it gave more crude protein [F24].
 
 ## Harvesting, drying and storing
@@ -87,7 +87,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Test it yourself
 Test ripeness before cutting, which sets harvest timing. You need only your thumbnail.
-1. Take kernels from the latest spikes of the crop, not the earliest, when the crop is for seed, brewing, or feed [F47, F48].
+1. Where possible, take kernels from the latest spikes, not the earliest, when the crop is for seed, brewing, or feed; if the stand is thin or uneven this may not be possible, as earlier spikes of many varieties shatter [F47].
 2. Press a kernel with your thumbnail [F47].
 3. If it dents and retains the dent for some time, that is one test indicating maturity; mature means material has stopped being added to the kernel, not that grain is bone dry [F47].
 4. Check whether the hull is wrinkling on the ripest grain [F48].

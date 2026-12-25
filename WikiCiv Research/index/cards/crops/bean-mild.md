@@ -13,8 +13,8 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Short answer
 
-- Sow when soil at 5 cm is at least 12 °C, in late April or early May, if conditions are favourable [F29]. In the Netherlands beans are often sown in late May, sometimes early June, which is considered late [F2].
-- Expect about 4,200 kg/ha of cleaned seed from good brown beans in a 2012 trial, within a range of 2,800 to 4,300 kg/ha [F11, F12].
+- In Zeeuws-Vlaanderen, brown beans are sown from late April or early May when conditions are favourable and soil at 5 cm is at least 12 °C [F29]. In the Netherlands beans are often sown in late May, sometimes early June, which is considered late [F2].
+- In a 2012 Waterlandkerkje trial, brown beans yielded about 4,200 kg/ha cleaned at 15% moisture [F11]; across Phaseolus types in 2012, yields ranged from 2,800 to 4,300 kg/ha [F12].
 - Water: beans need about 300 to 600 mm of rain on average. Make sure water is available about 15 days before flowering [F44, F45].
 - In Zeeuws-Vlaanderen, harvest starts when pods turn yellow [F31]; plants dry in the field for 2 to 3 weeks, then are threshed when seeds rattle when shaken [F32]. A Brazilian trial threshed at about 13 to 15% grain moisture [F47].
 
@@ -22,7 +22,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 - Temperatures above 32 °C or water shortage during flowering cause pod abortion and lower yield [F41]. In a Bursa trial, temperature rose above 40 °C during flowering in 2000 [F59].
 - The crop's stated low-temperature limit is 3 °C [F42].
-- Drought makes emergence very irregular, so expect uneven stands after dry spring sowing [F19].
+- In the Beitem 2014 spring sowing under drought, emergence was very irregular [F19].
 - Pigeons and jackdaws also found the sown field in the 2014 Beitem trial [F21].
 - Climbing types often ripen later and unevenly, which is unwanted for dry beans [F6].
 - Lodged crops are a warning sign and can lose yield and quality, including to fungi [F7]. Thunderstorms caused almost all pea plots to lodge [F22].
@@ -33,21 +33,21 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Soil at 5 cm reads 12 °C or more, in late April or early May, and conditions are favourable | Sow now | [F29] |
-| Soil at 5 cm is below 12 °C | Do not sow yet; wait until it reaches 12 °C | [F29] |
+| In Zeeuws-Vlaanderen, soil at 5 cm reads 12 °C or more, in late April or early May, and conditions are favourable | Sow brown beans now | [F29] |
+| In Zeeuws-Vlaanderen, brown beans with soil at 5 cm below 12 °C | Do not sow yet; wait until it reaches 12 °C | [F29] |
 | Sowing is late, in late May or early June | Expect later ripening and harvest; yield may not drop much | [F2, F3] |
 | Climbing bean types | Expect late, uneven ripening, which is often the case; non-climbing types are preferred for dry beans | [F6] |
-| Flowering coincides with heat above 32 °C or a dry spell | Expect pod abortion; keep soil moist for the 15 days before flowering | [F41, F45] |
+| Flowering coincides with heat above 32 °C or a dry spell | Expect pod abortion; avoid flowering during such conditions; water shortage about 15 days before flowering affects plant size | [F41, F45] |
 | Sandy loam soil, after 1,000 kg/ha of 8-28-16 for potato | Apply 150 kg/ha of 8-28-16 at bean sowing for best economic return (São Manuel, Brazil) | [F69] |
 
 ## When to sow or plant, and how much seed
 
-- Sow when soil at 5 cm is at least 12 °C, late April or early May, under favourable conditions [F29].
+- In Zeeuws-Vlaanderen, brown beans are sown late April or early May under favourable conditions, once soil at 5 cm is at least 12 °C [F29].
 - In Zeeuws-Vlaanderen, under favourable conditions, plants emerge 10 to 12 days after sowing [F30].
 - Pérola trial rate: 12 seeds per metre of row, rows 0.50 m apart [F64].
 - Seed weight in kg/ha depends on the variety's thousand-kernel weight, so recalculate for each variety [F18]. Small-seeded beans may need a higher density [F5].
 - Sowing dates in other trials: 4 June 1999 and 29 May 2000 at Bursa [F50]; 7 January 2003 at Itapetininga, Brazil [F65].
-- Sowing by hand is direct seeding [F39]. Two seeds per planting hole help secure the plant count; the plants were thinned later, at 10 to 15 cm height or after 3 true leaves [F36, F39].
+- In the Curitibanos-SC trial, sowing was done by hand under a direct-seeding system [F39]. Two seeds per planting hole help secure the plant count; the plants were thinned later, at 10 to 15 cm height or after 3 true leaves [F36, F39].
 
 ## Spacing and depth
 
@@ -64,7 +64,7 @@ Sowing depth is not covered by the facts.
 - Apply a base NPK fertilizer when opening the rows, with the amount set by a soil analysis [F43].
 - In the Bursa trial, triple superphosphate was mixed into the field before sowing at 6 kg of pure P2O5 per decare [F53].
 - Moisten seed with sugar water and mix in 1% inoculant before sowing [F52]. Over two years in Bursa, inoculation did not change yield [F56].
-- Give nitrogen with sowing. Bursa tested 0, 3, 6, 9 and 12 kg/da of 26% ammonium nitrate [F54, F55].
+- In the Bursa trial, nitrogen doses (0, 3, 6, 9 and 12 kg/da of 26% ammonium nitrate) were applied together with sowing [F54, F55].
 - In Bursa (two-year combined averages across cultivars), plots without nitrogen averaged 95.4 kg/da. With 9 kg/da of 26% ammonium nitrate, they averaged 132.3 kg/da [F62].
 - In the Itapetininga 2003 trial with cultivar Pérola, top dressing at 20 days after emergence supplied 30 kg/ha of N and 13.4 kg/ha of K2O using 27-00-12 [F67].
 - On sandy loam at São Manuel, the best return came from 150 kg/ha of 8-28-16 at bean sowing, plus the residual of 1,000 kg/ha applied to the previous potato crop [F69].
@@ -74,7 +74,7 @@ Rates for manure, compost, ash and legume rotation are not covered by the facts.
 ## Water: when it matters most, and how much
 
 - Beans need about 300 to 600 mm of rain on average. No growth period is stated [F44].
-- The critical period is about 15 days before flowering [F45].
+- The critical period for water shortage is about 15 days before flowering [F45].
 - Before planting furrow-irrigated soil, wet it to the full depth of maximum expected root growth [F82].
 - Avoid frequent, shallow irrigation. It increases evaporation and limits root depth, though frequent watering may be needed early until roots establish [F81].
 - In drier areas, mulch with a 5.0 to 7.5 mm layer of crop residues [F80].
@@ -92,7 +92,7 @@ Rates for manure, compost, ash and legume rotation are not covered by the facts.
 
 ## Yields to expect with poor and good care, and which varieties did best
 
-- Brown beans (Berna, Narda and kogelboon) gave about 4,200 kg/ha of cleaned seed at 15% moisture in 2012 [F11].
+- Brown beans gave about 4,200 kg/ha of cleaned seed at 15% moisture in 2012; the table lists Berna at 4,152 kg/ha [F11].
 - Phaseolus yields ranged from 2,800 to 4,300 kg/ha in 2012 [F12].
 - Brown beans gave about 4 t/ha in 2013 with late sowing, the highest of the types there [F13].
 - Curitibanos-SC: the highest grain yield was about 1,859.66 kg/ha in 2022/2023. Genotypes did not differ significantly, and poor and good management were not compared [F48].
@@ -102,12 +102,12 @@ Rates for manure, compost, ash and legume rotation are not covered by the facts.
 
 ## Harvesting, drying and storing
 
-1. Start harvesting when pods turn yellow [F31].
-2. Harvest by hand at physiological maturity, according to each variety's cycle [F46].
+1. In Zeeuws-Vlaanderen, start harvesting dry beans when pods turn yellow; in other Dutch regions yellowing starts later [F31].
+2. In the Curitibanos-SC trial, beans were harvested by hand at physiological maturity, according to each cultivar's cycle [F46].
 3. Pull the whole plant up by hand and place it in harvest bags [F9].
 4. Air the bags on a drying floor for some time, then thresh in a barn [F10].
 5. Shake the plant. Thresh when the seeds rattle in the pods [F32].
-6. Measure grain moisture with a portable meter. Thresh at about 13 to 15% [F47].
+6. Measure grain moisture with a portable meter. In one Brazilian trial, threshing followed at about 13 to 15% after plants dried in a greenhouse [F47].
 7. Dry beans that are too wet before storing them [F28].
 
 ## Test it yourself
@@ -116,7 +116,7 @@ Settle the sowing date with a soil temperature check.
 
 Tool: a thermometer that reaches 5 cm into soil [F29].
 
-1. Push the thermometer to 5 cm depth in the bed where beans will go [F29].
+1. Insert the thermometer to 5 cm depth in the soil where beans will be sown [F29].
 2. Read the soil temperature at 5 cm depth [F29].
 3. In Zeeuws-Vlaanderen, brown beans are sown end April or early May when conditions are favourable and soil at 5 cm is at least 12 °C; below 12 °C, do not sow yet [F29].
 

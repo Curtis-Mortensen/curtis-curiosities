@@ -5,12 +5,12 @@
 > No human expert has checked it. The source itself may be wrong or out of date. Have an expert check anything dangerous.
 
 ## Short answer
-- **Highest edible energy per hectare per day among these seven crops:** sweet potato (about 70 thousand kcal), potato (54) and paddy rice (49) exceed wheat (40) and cassava (27). Groundnut in shell (1.7 kg), wheat (1.6), lentil (1.6) and potato (1.5) give the most edible protein, kg per hectare per day [F72, F901, F71, F902, F73, F74, F903].
+- **Highest edible energy per hectare per day among these seven crops (developing-country averages; potato, wheat and lentil yields are 1981–83):** sweet potato (about 70 thousand kcal), potato (54) and paddy rice (49) exceed wheat (40) and cassava (27). Groundnut in shell (1.7 kg), wheat (1.6), lentil (1.6) and potato (1.5) give the most edible protein, kg per hectare per day [F72, F901, F71, F902, F73, F74, F903].
 
 - In emergency ration planning, ideally about 20% of energy (minimum 15%, maximum 30%) should come from fats and oils [F1].
 - Protein: in the example 2100 kcal full rations, about 45–72 g per person per day, which is 9–14% of energy [F2].
-- Iodized salt: about 5 g per person per day in the example full rations [F3].
-- Vitamin C: recommended intake is 28 mg per person per day for a typical population needing emergency food aid (preventing scurvy). Adult women need about 30 mg; a suggested figure for adult men is about 40 mg (Olson and Hodges, 1987) [F4, F28].
+- Iodized salt: about 5 g per person per day in the example full rations [F3]. The iodization level needed in a particular case may be advised by WHO's Programme of Nutrition.
+- Vitamin C: recommended intake is 28 mg per person per day for a typical population needing emergency food aid (preventing scurvy). Healthy adult women need about 30 mg; pregnant women need extra 5 mg and 10 mg in the second and third trimesters; a suggested figure for adult men is about 40 mg (Olson and Hodges, 1987) [F4, F28].
 - Thiamine: recommended intake is 0.9 mg per person per day for a typical population needing emergency food aid (preventing beriberi) [F5].
 - Niacin: an average intake of 15–20 mg per person per day prevents pellagra [F32].
 - Pulses contain about 0.40–0.80 mg thiamine per 100 g, against 0.10 mg per 100 g fresh weight for fresh potatoes (about 80% water; about 0.35–0.40 mg per 100 g air-dried matter) [F45, F46].
@@ -21,7 +21,7 @@
 |---|---|---|
 | Fats and oils (emergency rations) | Ideally about 20% of energy (15–30%) | F1 |
 | Protein (example 2100 kcal ration) | 45–72 g, 9–14% of energy | F2 |
-| Iodized salt | About 5 g | F3 |
+| Iodized salt | About 5 g (example rations; iodization level per case may be advised by WHO) | F3 |
 | Example full ration | 2100 kcal | F2 |
 | Adult man, 3200 kcal/day | Thiamine 1.3 mg | F43 |
 | Adult woman, 2300 kcal/day | Thiamine 0.9 mg | F43 |
@@ -60,10 +60,10 @@ Nutrient content per food, for choosing crops:
 - A large 120 g serving of potatoes also covers 30 mg, depending on storage and cooking [F16].
 - A single cooked potato serving can contribute 5–40 mg of vitamin C per day in northern European diets [F17].
 - Potatoes lose vitamin C in storage, from about 30 mg per 100 g to virtually nil after 10–11 months [F18].
-- Green vegetables kept at room temperature lose nearly all their vitamin C within days. Store them at 0 °C where possible [F19].
+- Green vegetables stored at room temperature lose practically all their vitamin C after only a few days; losses are lower when stored at 0 °C [F19].
 - Tablets at least weekly are one way to prevent scurvy in an emergency [F22].
 - Experimental studies reported that 10 mg daily prevented scurvy for as long as 424 days and cured it; this is not a tested field protocol [F14].
-- Vitamin C is most stable in water at pH 3–5.5 [F20].
+- Vitamin C dissolved in water is most stable at pH 3–5.5, but it oxidises rapidly in air and on contact with iron or copper, and stability is low if the water has high iron content [F20].
 - Where infant-specific data are absent, 25 mg per day is recommended for infants, based on breast milk vitamin C [F25]. Breastfeeding women need an extra 25 mg per day for the first 6 months [F26]. Pregnant women need an extra 5 mg per day in the second trimester and 10 mg in the third [F27].
 
 **Goitre**
@@ -77,7 +77,7 @@ Nutrient content per food, for choosing crops:
 - Give a vitamin B complex or yeast product alongside niacin, because patients often lack other B vitamins [F34].
 - Niacin must be eaten daily, since the body does not store it [F35].
 - Tryptophan converts at about 60 mg to 1 mg of niacin [F31].
-- Pregnant women: an absolute increase of 2 niacin equivalents daily is recommended on the basis of 300 kcal/day extra energy (US National Research Council, 1989); WHO found no evidence of increased need in pregnancy [F41, F42]. Lactating women may need 5.0 extra per day, per the US National Research Council [F42].
+- Pregnant women: an absolute increase of 2 niacin equivalents daily is recommended on the basis of 300 kcal/day extra energy (US National Research Council, 1989). WHO found no evidence that requirements rise above 6.6 niacin equivalents per 1000 kcal in pregnancy [F41, F42]. Lactating women: the US National Research Council recommends an additional 5.0 niacin equivalents daily [F42].
 - Fortified blended foods such as corn-soy blend in the general ration can eradicate pellagra [F38].
 
 **Beriberi**
@@ -96,8 +96,8 @@ Nutrient content per food, for choosing crops:
 **Babies**
 
 - Breast milk should be the sole food for the first 4–6 months [F9].
-- For malnourished infants under 6 months, the mother rather than the infant should be included in the selective feeding programme; the infant should be exclusively breastfed [F10].
-- A well-nourished mother's milk supplies 8 niacin equivalents per 1000 kcal for infants up to 6 months [F39].
+- For malnourished infants under 6 months, the mother rather than the infant should be included in the selective feeding programme; the infant should be exclusively breastfed. Infant nutrition depends on the mother's status only to some extent, except for children at special risk such as orphans or twins [F10].
+- For infants up to 6 months, breastfeeding by a well-nourished mother is accepted to supply adequate niacin equivalents for the age group's need of 8 niacin equivalents per 1000 kcal [F39].
 
 **Treating severe malnutrition**
 
@@ -114,8 +114,8 @@ F-75 volumes to reach 100 kcal per kg per day:
 
 | Child's weight | Every 2 hours | Every 3 hours | Every 4 hours | Facts |
 |---|---|---|---|---|
-| 5.0 kg | 55 ml per feed | 80 ml per feed | 110 ml per feed | F13 |
-| 7.0 kg | 75 ml per feed | 115 ml per feed | 155 ml per feed | F61 |
+| 5.0 kg | 55 ml per feed every 2 hours | 80 ml per feed every 3 hours | 110 ml per feed every 4 hours | F13 |
+| 7.0 kg | 75 ml per feed every 2 hours | 115 ml per feed every 3 hours | 155 ml per feed every 4 hours | F61 |
 
 10. Rehabilitation, once appetite has returned: F-100 gradually replaces F-75 at first at the same amounts; after 2 days, for children under 24 months, increase by 10 ml per feed only when the previous feed was finished, otherwise repeat the amount, until the child refuses to finish [F12, F64].
 11. Remove the nasogastric tube when the child takes three-quarters of the day's diet by mouth, or two consecutive feeds fully [F63]. If over the next 24 hours the child fails to take 80 kcal or 336 kJ/kg, reinsert the tube [F63].
@@ -125,7 +125,7 @@ F-75 volumes to reach 100 kcal per kg per day:
 ## Dangers
 
 - A population depending entirely on a limited food range for more than 2 months risks scurvy and other deficiencies, including pellagra [F7, F21].
-- Early scurvy signs: lassitude, fatigue, anorexia, muscular weakness and more infections. Severe scurvy appears about 2–3 months after a diet with no vitamin C [F23, F24].
+- In adults, mild vitamin C deficiency signs are lassitude, fatigue, anorexia, muscular weakness and increased susceptibility to infection [F23]. In adults, severe vitamin C deficiency causes scurvy about 2–3 months after a diet with no vitamin C [F24].
 - In a controlled adult study, thiamine deficiency occurred within 8 weeks in the majority of people kept on 0.20 mg thiamine per 1000 kcal or less [F50].
 - Infant cardiac beriberi is easily confused with typhoid, malaria, pneumonia and septicaemia [F51]. Infantile acute cardiac beriberi with oedema, cyanosis, breathlessness and signs of heart failure can lead to death [F52].
 - Nicotinic acid at 1000 mg or more per day may cause indigestion, nausea, vomiting and diarrhoea; more severe reactions may produce jaundice, fatigue, or rarely fulminant liver failure [F36].

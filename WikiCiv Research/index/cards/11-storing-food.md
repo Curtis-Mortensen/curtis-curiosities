@@ -6,7 +6,7 @@
 
 ## Short answer
 
-- Dry maize, wheat, sorghum, millet and rice to 13% moisture, paddy to 14%, beans and cowpeas to 15%, and groundnuts to 7% [F60, F61, F62, F63]. For paddy stored over six months, go below 12% [F33].
+- Dry maize, wheat, sorghum, millet and rice to 13% moisture, paddy to 14%, beans and cowpeas to 15%, and groundnuts to 7% [F60, F61, F62, F63]. Paddy at 14% can be stored up to six months, depending on container and surrounding conditions; for paddy stored over six months, go below 12% [F33].
 - Test dryness by shaking a grain sample with dry salt in a clean, dry glass jar for several minutes. A clear jar means the grain is dry enough; salt sticking to the sides means it is too moist. [F26, F27]
 - Keep store air below 65 percent relative humidity. Above that, mould and storage insects can develop. [F28]
 - Close all holes in the store and use containers with no large or small openings. [F24, F40]
@@ -107,7 +107,7 @@ Fish:
 
 Pickling:
 
-- Use cider or white distilled vinegar of 4 to 6% acidity for pickles. [F16]
+- Use cider or white distilled vinegar of 4 to 6% acidity for pickles. Do not use vinegar of unknown acidity, and do not dilute it unless the recipe specifies. [F16]
 
 Fermenting:
 

@@ -30,7 +30,7 @@
 | Pedigrees are shallower than three generations or incomplete | Do not treat pedigree-based estimates as complete. Record pedigrees of stillborn and early-death animals | F13, F38, F92 |
 | The same sires keep siring | In the N'Dama program, to increase effective population size, replace each sire with its best-performing son. Do not let any dam have more than one son used as a sire | F5 |
 | Offspring show smaller size, weaker vigor or poorer fertility | Treat as possible inbreeding depression. Functional traits fell 3% to 5% per 10% rise in inbreeding coefficient across cited studies | F47, F88 |
-| A new bull is coming from outside (NGEC or semen station) | Quarantine for at least 60 days, preferably 5 km from resident bulls, then test for listed diseases; for exotic or crossbred bulls, check karyotype | F24, F25, F41, F42 |
+| A new bull is coming from outside (NGEC or semen station) | Quarantine for at least 60 days, preferably 5 km from resident bulls; during quarantine, test at an accredited laboratory for TB, campylobacteriosis, leptospirosis, brucellosis, trichomoniasis, IBDV and BVDV; all recruited bulls need a normal karyotype certificate; exotic and crossbred bulls also need the listed genetic-disease tests | F24, F25, F41, F42 |
 
 ## Smallest useful numbers of males and females
 
@@ -83,8 +83,8 @@ Tools: paper, pencil, and your herd records.
 
 1. Count the males (M) in the population [F44].
 2. Count the breeding females (F) in the same group [F44].
-3. Calculate Ne = 4 × M × F ÷ (M + F). Example: 2 males and 20 females give 4×2×20 ÷ 22 ≈ 7.3 [F44].
-4. Compare the result with the 6, 10 and 20 animal schemes. Those schemes reached steady-state average coancestry of .192, .116 and .058 in simulation, for a Smith (1977)-style semen-bank scheme where generation-zero sires were used on all later dams [F65, F66].
+3. Calculate Ne = 4 × M × F ÷ (M + F), for populations that do not mate randomly and have many more breeding females than males. Example: 2 males and 20 females give 4×2×20 ÷ 22 ≈ 7.3 [F44].
+4. Compare the result with schemes of 6, 10 and 20 animals born per generation. Those schemes reached steady-state average coancestry of .192, .116 and .058 in simulation, for a Smith (1977)-style semen-bank scheme where generation-zero sires were used on all later dams [F65, F66]. These are coancestry values, not Ne; the source does not convert between them.
 - How often wrong: no error rate is given. The formula is stated for populations that do not mate randomly and have many more females than males, and the random-mating rate does not directly apply to non-random herds [F44, F46].
 
 **Test 2: Pedigree depth check**
@@ -105,7 +105,7 @@ Tools: paper, pencil, and your herd records.
 ## Still unknown
 
 - The minimum herd size to start safely [F1].
-- An acceptable inbreeding threshold for your herd. The 6.25% individual-level benchmark is commonly used in pedigree beef cattle breeding [F86]; no acceptable homozygosity threshold was established for Guilan sheep [F83].
+- An acceptable inbreeding threshold for your herd. The 6.25% individual-level benchmark is commonly used in pedigree beef cattle breeding [F86], but it applies to individuals, not herds. For Guilan sheep, the highest-response simulated scenarios did not consistently have the lowest homozygosity [F83]; the excerpt gives no homozygosity threshold.
 - How accurate the Ne estimate is in your herd. No accuracy figure is given [F44].
 - Whether controlled mating or optimum-contribution approaches work in small herds. They were not tested [F77].
 

@@ -13,9 +13,8 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Do not try to revive a dead lead-acid battery by heating it. Batteries give off explosive hydrogen and hold strong acid. Charge them in open air, away from sparks, with eye protection.
 
 ## Short answer
-- A car alternator is rated 12 V DC [F24, F25]. A wiper motor with a bridge rectifier should crank to about 10–20 V unloaded; if it reads radically different, choose another motor [F81, F83].
-- Raise speed when output is weak. Alternators are inefficient at low RPM, so drive them faster, for example with a 600 mm bicycle-wheel transmission [F41, F40].
-- Set the regulator's max-voltage to 13.8 V for a 12 V battery [F90, F91].
+- Set the regulator's max-voltage to 13.8 V for a 12 V battery [F90, F91]. This is for lead-acid batteries only, never lithium.
+- The car alternator in this study is described as DC 12 V [F24, F25]. A wiper motor with a bridge rectifier should crank to about 10–20 V unloaded; if it reads radically different, choose another motor [F81, F83].
 - Keep a battery or load connected at all times. Voltage can reach about 50 V if it is disconnected while running fast [F62, F89].
 
 ## Dangers
@@ -31,7 +30,6 @@ From a larger AI model's general knowledge, not from a quoted source.
 |---|---|---|
 | Wiper motor should crank to about 10–20 V unloaded when hand-cranked with a bridge rectifier; if far off, pick another motor | Wire a full bridge rectifier into the generator circuit, connect a light load to calibrate, set the max-current screw to maximum, and set the max-voltage screw to 13.8 V | F81, F83, F90 |
 | Most AC appliance motors give only about 1 V at pedal speed | Expect only about 1 V; compare with the 10–20 V wiper-motor expectation before choosing it | F82 |
-| Alternator output is weak at low RPM | Raise alternator speed with a drive such as a 600 mm bicycle-wheel transmission | F41, F40 |
 | Battery voltage is above 14 V | Reduce charging current and set the regulator max-voltage to 13.8 V | F61, F90 |
 | Split-phase induction motor is connected to AC power, and you plan to connect its fields to a low DC voltage | Disconnect it from AC power first | F10 |
 | Generator is running fast with no battery or load connected | Reconnect a battery or load; do not run it at high speed without one | F62, F89 |
@@ -39,7 +37,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Which motors can make power and how to test them
 1. Check the windings for grounds with a growler or an ohmmeter [F1].
 2. Take resistance readings on the field windings and armature coils, and record them [F2].
-3. For a split-phase induction motor, measure terminal voltage and current, and compare them with the nameplate [F4, F5].
+3. For a split-phase induction motor plugged into 115 V AC, measure terminal voltage and current, and compare them with the nameplate [F4, F5].
 4. For a series universal motor on AC, first apply 10 VAC; if it needs more voltage, raise the supply to 25 VAC [F6, F7].
 - An alternator's rectifier converts its AC to DC internally [F11].
 - A permanent-magnet DC motor used as a generator in one build is rated 12 V at 1000 rpm and 24 V at 2000 rpm [F97]. The same build's motor is also listed as 12–120 V and 600 W [F98].
@@ -58,7 +56,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - The 2.2 kW self-excited generator is rated 1440 RPM at 50 Hz [F31].
 - A permanent-magnet generator at 420 rpm produces about 180 W, or 15 A at 12 V [F53].
 - Its star-connected stator begins producing power at about 170 rpm [F52].
-- The pump motor is listed at 2850 RPM [F33], but the appendix gives 2780 RPM for a self-priming pump, so the entries conflict [F33].
+- The pump motor is listed at 2850 RPM [F33]. A different self-priming pump, listed at 2780 RPM and 0.37 kW, appears in the appendix [F33].
 - For the author's pedal generator (wiper motor and bicycle gearing), the ideal pedal speed was 0.6–1 Hz [F86]. Set the derailleur to the highest ratio or the middle gear to reach it [F87].
 
 ## Keeping voltage and load steady
@@ -70,11 +68,11 @@ From a larger AI model's general knowledge, not from a quoted source.
 - A charge controller prevents overcharging and stabilizes voltage [F47].
 - Calibrate the motor and regulator with a light load connected [F93].
 - Under steady wind, expect 5–15 A charging current and 3–6 hours to charge from 50% depth of discharge [F46].
-- Match the generator's output to a 12 V or 24 V battery [F19].
+- The study aimed to tailor the turbine's electrical output to automotive batteries, e.g., 12 V or 24 V [F19].
 - When the consumer load drops, route surplus power to a dump load such as a pump [F36].
 
 ## Shock and fire dangers
-1. Disconnect from AC power before connecting motor fields to low DC voltage [F10].
+1. When checking a split-phase induction motor's polarity, disconnect from AC power before connecting its fields to low DC voltage [F10].
 2. Put a fuse or breaker on every wire attached to the battery positive terminal: one for the generator, one for the loads [F63].
 3. For a 12 V cable run of 20 metres, use at least 6 mm² (10 AWG); longer runs need proportionally heavier cable [F64].
 - After long runs at high load, check whether the regulator and rectifier need better cooling [F95].
@@ -85,11 +83,10 @@ Tools: a voltmeter or multimeter, a full bridge rectifier (an IC package or four
 
 1. Connect the motor's two leads to the AC inputs of the bridge rectifier, and connect a light load while measuring and calibrating [F83, F81].
 2. Touch the red probe to the positive output and the black probe to the negative output, on the metal fixtures at the cable ends [F17].
-3. Hand-crank the motor at a steady speed. If you have a non-contact tachometer, aim it at a sticker on the pulley from 50–250 mm away [F15, F16].
-4. Read the voltage. About 10–20 V without load matches the wiper-motor result [F81]. About 1 V at pedal speed matches an AC appliance motor [F82].
+4. Read the voltage. The wiper motor should reach about 10–20 V without load [F81]. If readings differ radically, the transmission ratio may not reach 16–20 V, so look for another wiper motor [F81]. About 1 V at pedal speed matches an AC appliance motor [F82].
 
 Second test, with no meter:
-1. Short the rectifier's positive and negative wires together [F57].
+1. Short the positive and negative wires from all four rectifiers together [F57].
 2. Turn the generator. It should feel stiff but smooth. Any trembling means a fault [F57].
 
 ## Write down

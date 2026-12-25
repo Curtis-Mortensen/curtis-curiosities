@@ -16,11 +16,11 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Plant at 2 m x 2 m spacing, the spacing used in the trial [F2].
 - Apply 50 g of 14-14-14 per plant at planting [F1]. Then feed every 3 months with 37 g N, 14 g P2O5 and 44 g K2O per plant [F2]. These are rates from one trial on clay loam at Mainit, Philippines, at 2 m x 2 m spacing; the source gives no rates for other sites.
 - Irrigate right after planting and whenever needed [F4]. Dig drainage canals every two rows to prevent waterlogging [F3].
-- Yield: the only figure found in the sources reviewed is from a bare-fallow trial on peat soil in Côte d'Ivoire. Excluding the preliminary phase, fallowed plots averaged 71.5 t/ha per year, against 59.0 t/ha per year on reference plots; including it, 57.7 and 57.6 t/ha per year [F21]. No figure is available for your site.
+- Yield: the only figure found in the sources reviewed is from a bare-fallow trial on peat soil in Côte d'Ivoire. Excluding the preliminary phase, fallowed plots averaged 71.5 t/ha per year, against 59.0 t/ha per year on reference plots; including it, 57.7 t/ha per year on fallow plots and 57.6 t/ha per year on reference plots [F21]. No figure is available for your site.
 
 ## Dangers
 
-- Waterlogging in rows can damage plants. Dig drainage canals every two rows [F3].
+- Drainage canals every two rows were prepared to prevent waterlogging in the Mainit demonstration plot [F3].
 - Cow-dung biol at 30 days can contain about 16,000 CFU of fecal coliforms per mL in several treatments, a potential health risk [F17]. Another analysis in the same study found coliforms not detectable or below 1 CFU/mL [F18]. Salmonella was not detected in the biols in that study [F18].
 - Cachaco is susceptible to Race 2 of fusarium wilt [F9].
 - Red to brown-black spots or elongated lesions on roots were seen in pot tests with Cylindrocladium. This is not a field diagnosis guide [F22].
@@ -31,12 +31,12 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Water standing in the rows after rain | Dig drainage canals every two rows | [F3] |
+| Waterlogging in the rows is a risk | Drainage canals every two rows were prepared to prevent waterlogging in the Mainit trial | [F3] |
 | Race 2 fusarium wilt is a risk, or Cachaco is planted | Cachaco is susceptible to Race 2 of fusarium wilt; the source gives no control measure | [F9] |
-| Black leaf streak is a risk | Use CRBP 39, which is highly resistant | [F10] |
+| Black leaf streak is a risk | CRBP 39 is described as highly resistant to black leaf streak in the Philippine demonstration plot catalogue | [F10] |
 | Cow-dung biol at 30 days old | Potential health risk; several treatments had about 16,000 CFU fecal coliforms per mL, but another analysis in the same study found coliforms undetectable or below 1 CFU/mL | [F17, F18] |
-| Organic nitrogen to apply six times | 18 g N per plant gave 11.4 hands per bunch; 9 g N gave 11.2 | [F23, F24] |
-| Degraded sun-dried banana to be made into syrup, stored more than 21 days at 4 °C | Use within 21 days; storage for 30 days at 4 °C cut syrup yield by about 1-2% | [F25, F26] |
+| Organic nitrogen to apply six times | In one Martinique trial, hands per bunch measured at flowering: 18 g N per plant gave 11.4; 9 g N gave 11.2 | [F23, F24] |
+| Degraded sun-dried banana to be made into syrup, stored more than 21 days at 4 °C | Use within 21 days; storage for 30 days at 4 °C reduced syrup yield by 1-2% or more | [F25, F26] |
 | Dried banana dark in colour or off-flavour | Sun-drying was too long; shorten it | [F33] |
 
 ## When to sow or plant, and how much seed
@@ -51,13 +51,13 @@ Planting season and quantity are not given.
 
 - Trial spacing was 2 m x 2 m [F2].
 - Drainage canals every two rows [F3].
-- Per-hectare totals in the same source do not match the per-plant rates at 2 m x 2 m. Four applications of 37 g N per plant a year at about 2,500 plants per hectare (calculated from 2 m x 2 m) is about 370 kg N, not 296 kg. The page does not state plant density; check plant numbers in your own plot [F2].
+- Per-hectare totals in the same source (296 kg N per year) do not match a flat 2 m x 2 m grid, which would give about 2,500 plants per hectare and about 370 kg N with four applications of 37 g N. The page does not state plant density or how its double-row layout with 3 m gaps was counted; check plant numbers in your own plot [F2].
 
 ## Feeding the soil with manure, compost, ash and legumes
 
 - Basal at planting: 50 g of 14-14-14 per plant [F1].
 - Every 3 months: 37 g N, 14 g P2O5 and 44 g K2O per plant [F2].
-- Cow-dung biol was enriched with whey and 1% molasses in that study [F11].
+- Cow-dung biol was enriched with whey and molasses at 1% in that study [F11].
 - Nitrogen in cow-manure biols was about 0.7-1.13 g/L. Fermented-grass biols had about 1.9-2.3 g/L [F12, F13].
 - Nearly 50-70% of the minerals in the crude biols were found in the supernatant [F14].
 - Over 30 days, cow-manure biol pH rose from 5.4 to 5.7. Fermented-grass biol pH rose from 4.2 to 4.6 [F15, F16].
@@ -67,7 +67,7 @@ Planting season and quantity are not given.
 
 1. Irrigate right after planting [F4].
 2. Irrigate whenever necessary during growth. No amount or dry-spell threshold is given [F4].
-3. Dig drainage canals every two rows to prevent waterlogging [F3].
+3. In the Mainit, Bay, Laguna demonstration plot, drainage canals were prepared every two rows to prevent waterlogging [F3]. The page does not say this spacing suits other sites.
 
 ## Weeds, pests and disease: signs, losses, and control by hand
 
@@ -78,13 +78,13 @@ Planting season and quantity are not given.
 
 ## Yields to expect with poor and good care, and which varieties did best
 
-- Bare-fallow trial, peat soil in Côte d'Ivoire: fallowed plots 71.5 t/ha per year, against 59.0 t/ha per year on reference plots, averaged excluding the preliminary phase [F21]. This is not a poor-versus-good care comparison.
+- Bare-fallow trial, peat soil in Côte d'Ivoire: fallowed plots 71.5 t/ha per year, against 59.0 t/ha per year on reference plots, averaged excluding the preliminary phase [F21].
 - Martinique trial, organic nitrogen six times: 11.2 hands per bunch at 9 g N per plant, and 11.4 at 18 g N per plant, the highest of four programs [F23, F24]. These are hands per bunch, not t/ha.
 - Varieties: no yield ranking is given. CRBP 39 is highly resistant to black leaf streak [F10]. Cachaco is susceptible to Race 2 fusarium wilt [F9].
 
 ## Harvesting, drying and storing
 
-1. Store degraded sun-dried bananas for no more than 21 days at 4 °C before making syrup [F25].
+1. Store degraded sun-dried bananas for no more than 21 days before making syrup [F25]. The study held the raw material at 4 °C; the page does not recommend that temperature.
 - The study used about 2,000 g of degraded sun-dried banana per syrup batch [F27].
 3. Concentrate the extract in a rotary evaporator until it reaches 75 °Brix [F29].
 4. Expect syrup yield of about 30.5-32.7% (volume per weight) [F28].

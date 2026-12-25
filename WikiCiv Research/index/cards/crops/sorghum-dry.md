@@ -15,7 +15,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - In the Bukhara oasis conditions described, sow in spring when temperature reaches 13–15 °C, in rows, aiming for 70,000–100,000 plants per hectare; the source does not say whether this is soil or air temperature [F42].
 - Seed needs soil at about 7–9 °C to germinate (northern Karakalpakstan) [F10]. Sown 10 April, white sorghum takes about 20 days to emerge [F8].
 - The Şanlıurfa sweet sorghum trial (2016–2017) used plots with rows 70 cm apart and plants 20 cm apart in the row [F15].
-- Şanlıurfa averages 400–450 mm of rain a year, so irrigation is needed [F19].
+- Şanlıurfa averages 400–450 mm of rain a year; the source stresses that irrigation is of great importance in this climate [F19].
 - Per a 1960 article, rainfed land may yield up to 20 centners grain and 250 centners green mass per hectare; figures are not separated by variety and the trial location is not given [F34]. An irrigated farm (Sanoat kolkhoz, Quva district) gave 600–800 centners green mass per hectare of white sorghum, per the same article [F36].
 
 ## Dangers
@@ -34,12 +34,12 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Spring temperature reaches 13–15 °C (Bukhara oasis conditions described; soil or air not specified) | Sow in rows, targeting 70,000–100,000 plants per hectare | [F42] |
 | Sowing on 10 April in northern Karakalpakstan | Expect about 20 days to emergence and a season up to 4 days longer than later sowings. Sowing on 20–30 April emerges in 9–10 days | [F8, F9, F14] |
 | Cold reaches 1 °C after emergence | Expect seedling losses | [F44] |
-| Rainfall averages 400–450 mm a year | Irrigate | [F19] |
+| Rainfall averages 400–450 mm a year | Source stresses irrigation is of great importance in this climate; no irrigation amounts or timing given | [F19] |
 | Plants reach 35–40 cm tall | Side-dress the remaining nitrogen as AS 21% and hoe between rows | [F18] |
 | Planting by hand in hills | Sow several seeds per hole and space holes far apart. This may lower yields somewhat | [F49] |
 
 ## When to sow or plant, and how much seed
-1. Sow in rows in spring (April to May) when temperature is 13–15 °C. The source does not say whether this is soil or air temperature [F42].
+1. In the Bukhara oasis conditions described, sow in rows in spring (April to May) when temperature is 13–15 °C. The source does not say whether this is soil or air temperature [F42].
 2. In northern Karakalpakstan, sowings of 10, 20 and 30 April were tested. For sorghum, sowing on 10 April lengthened the whole vegetation period by up to 4 days (maize up to 6, cowpea up to 3, soybean up to 5) [F7, F14].
 3. Bukhara field trial (2022), not a general rule: sown 7 May, harvested 12 September. The source gives the vegetation period as 110–120 days, though these dates span about 128 days [F45].
 - Panhandle of Texas: sow 15 May to 10 June [F62]. Sow about 10 days to 2 weeks after the average corn planting date in your locality [F61].
@@ -56,7 +56,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Total in that trial: 15 kg per decare of pure nitrogen and 8 kg per decare of phosphorus, adjusted to soil analysis. This is not a general rate [F17].
 - In the Pentecoste, Ceará trial, apply one third of the urea at planting with all other fertilizers in lateral furrows beside the planting line; the remaining two-thirds were side-dressed [F2].
 - At 35–40 cm height, side-dress the remaining nitrogen as AS 21% [F18].
-- A tropical row crop grown in monoculture needs about 30 metric tons per hectare or more of manure per year, with all crop residues returned to the soil [F50].
+- Row crop monoculture in the tropics will seriously lower soil humus unless all crop residues are returned along with supplemental manure in sizeable amounts (around 30 metric tons/ha or more per year) [F50].
 
 ## Water: when it matters most, and how much
 - Şanlıurfa averages 400–450 mm of rain a year, so irrigation is needed for crops suited to this climate [F19].
@@ -67,7 +67,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Sow early March in San Antonio, Texas to avoid the midge [F63].
 - In wetter areas, choose open-headed varieties, which are less susceptible to head mold on exposed kernels [F54].
 - Theis and M 81E are described as resistant to diseases and pests [F23].
-- Kernel smut seed treatment: mix 1 pound of commercial formaldehyde with 30 gallons of water [F67].
+- Kernel smut seed treatment (product name is an OCR-garbled word, read as 'commercial formaldehyde'): mix 1 pound of it with 30 gallons of water [F67].
 - Soak the seed sacks in that solution for 1 hour, stirring occasionally [F66].
 
 ## Yields to expect with poor and good care, and which varieties did best

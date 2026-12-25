@@ -24,7 +24,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Storage fungi such as Aspergillus and Penicillium grow at 13% to 18% grain moisture [F28]. Humidity, grain moisture and temperature drive fungal growth [F29].
 - Fusarium invades grain in the field during ripening when temperature and humidity are high [F30]. It rarely grows in storage, except in grain stored at high moisture or re-wetted [F31].
 - Maize weevil females can lay up to 3 to 8 eggs per hour at about 30 °C and 75% relative humidity [F39].
-- Mechanical shelling damage becomes serious above 28–30% or below 15–18% kernel moisture [F51].
+- Mechanical shelling damage may become serious above 28–30% or below 15–18% kernel moisture [F51].
 
 ## The fork
 
@@ -32,7 +32,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 |---|---|---|
 | Monthly rain of 179–458 mm (Kota Bengkulu, Indonesia), with rice as an option | Rice is rated good for this area; maize is rated 'less good' in this local assessment | F16 |
 | Acidic Ultisol soil, low in N, P and K | Apply organic matter and organic fertiliser; avoid excess chemical fertiliser | F21, F22 |
-| Low moisture at planting | Avoid overly high plant populations, which reduce yields when moisture is low; no specific number is given for low moisture (40,000–60,000/ha applies under adequate moisture and fertility) | F41, F42 |
+| Low moisture | Avoid overly high plant populations, which reduce yields when moisture is low; no specific number is given for low moisture (40,000–60,000/ha applies under adequate moisture and fertility) | F41, F42 |
 | Stored grain at 13% to 18% moisture | Dry it below 13% before storing | F27, F28 |
 | Any mould on a seed ear | Throw the ear out | F53 |
 | Weeds | Hand-hoe without stirring the soil; at a Kansas station on heavy silt loam, this yielded as much as thorough cultivation | F48, F55 |
@@ -54,8 +54,8 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Water: when it matters most, and how much
 - The trial site received about 1200 mm of rain a year at an average of 28 °C [F4].
-- At Merangin, wet months receive 179–279 mm per month and dry months 68–106 mm [F19].
-- Where planting density is set, under adequate moisture and fertility, optimum populations are about 40,000 to 60,000 plants/ha [F41]; when moisture is low, overly high populations reduce maize yields [F42].
+- At Desa Guguk, Kecamatan Renah Pembarap, Merangin (Ultisol soil), average monthly rainfall is 179–279 mm in wet months and 68–106 mm in dry months, per a 2015 village monograph [F19].
+- Where planting density is set, under adequate moisture and fertility, optimum populations are about 40,000 to 60,000 plants/ha [F41], but plant size, management, fertility and the variety's tolerance to density and moisture must be considered; when moisture is low, overly high populations reduce maize yields [F42].
 
 ## Weeds, pests and disease: signs, losses, and control by hand
 - Uncontrolled weeds caused 41% to 86% yield losses in US trials [F48]. In one University of Illinois trial, one pigweed every metre of row reduced maize yield by 440 kg/ha [F49].
@@ -81,8 +81,8 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Test it yourself
 Test: estimate yield per square metre. Tools: string and stakes to mark 1 m², a scale that weighs kilograms, and a notebook.
 
-1. Mark a 1 m² square inside the middle rows of a plot, away from the edges [F9, F8].
-3. Calculate yield: kg of grain per m² × 10,000 × 0.90 = kg/ha [F8].
+1. Take grain from the middle rows of a plot, away from the edges, to avoid edge effects; the cited trial estimated yield from five ears taken from central rows [F9, F8].
+3. In the cited trial, yield was calculated as kg of grain per m² × 10,000 × 0.90 = kg/ha; the source does not explain the 0.90 factor and made no moisture correction [F8].
 4. Compare with cited results only as context: about 980 kg/ha on low-nutrient soils (Quintanilla et al., 2013) and 6.40 t/ha with bocashi on medium-fertility soil in one Colombian season [F7, F6]; these do not diagnose your plot.
 5. Reliability: in the cited trial, grain moisture was not measured and no moisture correction was applied, so its yields are not moisture-corrected [F8]. If you do not measure grain moisture, your result is not moisture-corrected either.
 

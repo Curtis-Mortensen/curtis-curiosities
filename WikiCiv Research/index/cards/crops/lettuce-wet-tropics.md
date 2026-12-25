@@ -11,7 +11,7 @@
 - Compost the growing medium for 60 days at 70-80 percent moisture before planting [F27].
 
 ## Dangers
-- Lettuce does not tolerate rain [F43].
+- Lettuce is generally not rain-tolerant, so it is usually planted at the end of the rainy season [F43].
 - Overly hot sun makes lettuce wilt easily [F45].
 - In lowlands, heads stay small and plants bolt quickly [F46].
 - In the dry season, lettuce needs regular and sufficient watering [F44].
@@ -55,10 +55,10 @@
 
 ## Yields to expect with poor and good care, and which varieties did best
 - Poor: loam-only control gave 20.95 g per plant at 45 days after sowing [F37].
-- Commercial potting soil control: 48.98 g per plant (planting 1) and 48.94 g (planting 2), measured at 35 days after transplanting [F21].
+- Commercial potting soil control: 48.98 g shoot fresh weight per plant (planting 1) and 48.94 g (planting 2), measured at 35 days after transplanting [F21].
 - Good: treatment 2 gave 125.55 g per plant at 45 days after sowing (Chiang Mai trial) [F36].
 - Best in its polybag trial (Makassar, 2021): 164.67 g fresh weight per plant with 60 g of worm castings per plant [F48].
-- Pellet medium: 18.8 g shoot weight and 5.2 g root weight per plant at 45 days, in bags [F54].
+- Pellet medium: 18.8 g shoot weight and 5.2 g root weight at 45 days, in bags; means of 4 replicates of 5-plant units, not stated per plant, not a field yield per area [F54].
 - Green oak, 45 days in pellet medium formula 2: about 15.1 leaves [F55].
 - Green oak: treatment 2 was highest of seven media in the Chiang Mai trial, 125.55 g per plant at 45 days after sowing [F36].
 - Red oak gave 24.83 leaves per plant with formula 5 [F30]. No red oak weight is given. Trials differ, so these results are not ranked against each other.
@@ -76,7 +76,7 @@
 | Dry season | Water regularly and sufficiently | [F44] |
 | Site is lowland | Expect small heads and quick bolting | [F46] |
 | Soil or medium pH reading | Literature gives lettuce optimal pH 5-6.5 for fertile land; in this trial's local-material pot media pH ranged 6.4-8.0, described as suitable. Compare with both | [F42, F10] |
-| Fresh manure or uncomposted medium | Ferment manure separately with the พด.1 accelerator, watering every 3-5 days; 30 days applies to the sprinkler-watered treatment; compost medium 60 days at 70-80 percent moisture | [F18, F27] |
+| Fresh manure or uncomposted medium | Ferment manure separately with the พด.1 accelerator; during fermentation, sprinkler-water every 3-5 days; 30 days applies to the sprinkler-watered treatment; compost medium 60 days at 70-80 percent moisture | [F18, F27] |
 | Weeds appear | Hand-pull them | [F17] |
 
 ## Test it yourself
@@ -90,7 +90,7 @@ Test: your compost medium against loam only, measured by fresh shoot weight.
 6. Hand-pull weeds as they appear [F17].
 7. At 35 days after transplanting, weigh the fresh shoots and leaves [F22].
 
-Reading: the medium with the higher fresh shoot weight did better. For reference, commercial potting soil gave 48.98 g per plant (planting date 1) and 48.94 g (planting date 2) at 35 days [F21]. No fact says how often this test is wrong.
+Reading: the medium with the higher fresh shoot weight had more shoot mass at 35 days; the page marks differences as significant only by LSD letters at p < 0.05 and does not name a best medium. For reference, commercial potting soil gave 48.98 g per plant (planting date 1) and 48.94 g (planting date 2) at 35 days [F21]. No fact says how often this test is wrong.
 
 ## Write down
 - Date and place:

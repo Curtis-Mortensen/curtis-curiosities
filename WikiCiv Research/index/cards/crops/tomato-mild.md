@@ -14,7 +14,6 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Short answer
 - Sow directly in the field between 25 and 30 April in southern Ukraine. Sowing late cuts yield by 20–25% [F1, F2].
 - At a soil temperature of 15 °C, emergence takes 14–22 days [F3, F4]. Odesa oblast observations for 2005–2019 averaged 16 days, but the period varied between years [F3, F4].
-- In southern Ukraine with traditional (non-drip) irrigation, give 8–10 waterings of about 400–500 m³/ha, 8–10 days apart [F8].
 - At a 50% probability, Odesa oblast yields about 200 c/ha. High yields occur in only 5–10% of years [F10, F11].
 
 ## Dangers
@@ -22,14 +21,14 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Do not set plants out unusually early in cold soil, because the first fruits are likely to develop a rot [F69].
 - Corrosive sublimate is a deadly poison if taken internally. Handle it with extreme caution [F76].
 - Never spray tomatoes with a sprayer used for 2-4D weed killer. Keep a separate sprayer for weed killers [F64].
-- Excess nitrogen can cause fruit-formation failure, stem-end cracking or blossom-end point rot [F85].
+- Avoid any excess of nitrogen in fertilizing; the excerpt does not specify which disorders it causes [F85].
 
 ## The fork
 | If you see or measure this | Do this | Facts |
 |---|---|---|
 | Soil at 15 °C at sowing | Expect emergence in 14–22 days | F3 |
 | Sowing date after 25–30 April in southern Ukraine | Sow inside the window, since late sowing cuts yield | F1, F2 |
-| Stem slit near soil line shows a brown streak under the bark | Pull out and destroy the plant, and plant resistant varieties where fusarium occurs; crop rotation is of little value | F70, F22, F72, F83 |
+| Stem slit near soil line shows a brown streak under the bark | Pull out and destroy the plant, roots and all; plant resistant varieties where fusarium occurs. The fungus lives many years in soil, so rotation alone is of little value, yet the source also advises a three- or four-year rotation | F70, F22, F72, F83 |
 | Stem slit shows tan streaks just inside the bark | Indicates Verticillium wilt; the excerpt gives no control steps for it | F71 |
 | First signs of late blight, or leaf spot | Spray 4-4-50 Bordeaux mixture and use it within a few hours of mixing | F77, F78, F79 |
 | Dry year, traditional (non-drip) irrigation | Irrigate 10–12 times or more. In more northern districts, 4–6 times | F9 |
@@ -48,7 +47,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Spacing and depth
 - In the same Samsun trial, seedlings were planted on raised beds with 50 cm between rows and 50 cm within rows [F14].
 - Before planting, lay drip lines with an emitter every 25 cm across the double-row planting places [F15].
-- The greenhouse spacing was recorded as 120 × 80 × 50 cm at 2 plants per m² [F35].
+- The greenhouse planting was 2 plants per m², with dimensions 120 × 80 × 50 cm given without a stated meaning [F35].
 
 ## Feeding the soil with manure, compost, ash and legumes
 - Prepare the land early and deep, and add plenty of decayed vegetable humus before planting [F84].
@@ -57,12 +56,12 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Mix the green-manure beans into the soil at full flowering. In the Samsun trial, this was 18 April [F13].
 - Use liberal amounts of superphosphate-rich fertilizer, such as 4-12-4 or 5-20-5, to help prevent blossom-end rot [F68].
 - Avoid excess nitrogen [F85].
-- Apply Symbion-P at transplanting and again 15 days later, through the irrigation lines [F38].
+- In an Antalya greenhouse study (drip irrigation, study doses 150–600 ml/da), Symbion-P was applied at transplanting and 15 days later through irrigation lines [F38].
 
 ## Water: when it matters most, and how much
 - Where irrigation is possible, keep soil moisture constant; this is an important control for blossom-end rot. The land must drain well [F66].
 - Mulch with straw or other mulch to hold soil moisture [F67].
-- Traditional irrigation in southern Ukraine: 8–10 waterings of about 400–500 m³/ha, 8–10 days apart [F8].
+- Traditional irrigation in southern Ukraine: 8–10 waterings of about 400–500 m³/ha, 8–10 days apart; in dry years 10–12 or more waterings [F8].
 - Drip irrigation: irrigate through the whole growing period according to soil moisture. No volume is given [F16].
 - Greenhouse drip: give a first irrigation after transplanting. No volume or interval is given [F40].
 - Avoid excessive irrigation and dense planting to reduce root and crown rot [F23].
@@ -76,14 +75,13 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Root and crown rot: pull out and destroy diseased plants. Ensure good drainage and use clean seed and seedlings [F22, F24].
 - Anthracnose: watch for it when August temperatures are high and heavy rain or dew occurs [F74].
 - Spray Bordeaux on bright, dry days as a thin, even, misty coat on both leaf sides, avoiding excessive dripping; this needs a good nozzle and strong pressure [F81].
-- Protective coatings weather away in 1–3 weeks, so renew them [F82].
+- Protective coatings weather away in 1–3 weeks, so renew them often enough to cover the whole danger period, which varies by fungus, crop growth and weather [F82].
 - Late blight: spray 4-4-50 Bordeaux at the first sign of disease; repeat at 1–3 week intervals, 3–6 times, as severity warrants [F77].
 - Leaf spot: repeat sprays every 2–3 weeks, 2–5 times depending on the danger from the disease [F78].
 - Use 5–20 gallons of spray per one-tenth acre, varying with plant size and equipment [F80].
 
 ## Yields to expect with poor and good care, and which varieties did best
 - Odesa oblast at 50% probability: about 200 c/ha [F10]. High yields occur in only 5–10% of years [F11].
-- Late sowing: yield falls 20–25% in southern Ukraine, per the cited source [F2]. In a Korean study (summer tomatoes, semi-closed greenhouse; not Odesa data), April planting gave 12.57 kg/m², May 10.8 kg/m² and June 9.43 kg/m² [F6]. In that same study, depending on sowing date, 2–4 kg/m² can be lost [F7].
 - Best result in the Samsun trial: 2 kg per plant from non-grafted Depar F1 seedlings [F17].
 - Greenhouse cv. Naram F1, Antalya 2014, with 600 ml/da Symbion-P: 11.76 kg/m² total and 10.88 kg/m² marketable. Total yield was 9.3% above the control [F44, F45].
 - Fusarium-prone sites: resistant varieties Manalucie, Homestead, Indian River or Roma (pear type) [F72].
@@ -92,13 +90,13 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Greenhouse end point: plants with 6 trusses, the crop was ended on 30 June 2014 [F41].
 - Sort fruit: class I above 4.5 cm diameter, class II at or below 4.5 cm [F42].
 - Exclude diseased fruit, fruit with physiological disorders, and fruit under 3.5 cm from marketable yield [F43].
-- Keep fungicide sprays going through the picking season, every 7–10 days [F61].
+- Keep maneb, zineb or Dyrene sprays going every 7–10 days through the picking season (Dyrene every 10 days in the document's table); these chemicals are harmless at recommended rates [F61].
 
 ## Test it yourself
 Test: stem slit for wilt. Tools: a clean knife.
 2. Slit the stem near the soil line [F70, F71].
 3. Read the result. A brown streak under the bark is a fairly positive diagnostic symptom of fusarium wilt [F70]. Tan streaks just inside the bark indicate verticillium wilt [F71].
-4. For a brown streak, pull out and destroy the plant, roots and all [F83]. Rotation is of little value against fusarium because the fungus lives many years in soil; plant a resistant variety where fusarium occurs (Manalucie, Homestead, Indian River or Roma) [F72].
+4. For a brown streak, pull out and destroy the plant, roots and all [F83]. Rotation is of little value against fusarium because the fungus lives many years in soil, but a three- or four-year rotation is still advised [F72, F83]; plant a resistant variety where fusarium occurs (Manalucie, Homestead, Indian River or Roma) [F72].
 
 ## Write down
 - Date and place:

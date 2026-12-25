@@ -23,7 +23,7 @@
 - The radiation symbol alone does not show danger [F43].
 - Large DU pieces can deliver significant skin doses [F28].
 - Gasoline fumes: fire or explosion risk [F51].
-- Lead and mercury switches are hazardous materials to remove before the vehicle hulk is crushed or shredded [F55, F56].
+- Lead (battery connectors and wheel weights) and mercury switches are hazardous materials to remove before the vehicle hulk is crushed or shredded [F55, F56].
 
 | Radionuclide | Share of melting incidents | Basis |
 |---|---|---|
@@ -57,7 +57,7 @@
 - Do not send a shield to recycling while the source is still inside it [F8].
 
 **Pyrophoric chips and turnings:**
-- The US DOE inventory is about 2,000 containers weighing over 192,000 kg, mostly DU and thorium metal [F14, F15].
+- The US DOE inventory is approximately 2,000 containers of potentially pyrophoric radioactive metal chips and turnings, weighing over 192,000 kg, mostly DU and thorium metal [F14, F15].
 - Treat without igniting the metal [F15].
 - Remove oil, PCBs and volatile organics without causing ignition [F17].
 - Render treated waste inert before storage, transport and disposal [F16].

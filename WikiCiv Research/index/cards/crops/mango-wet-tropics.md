@@ -6,9 +6,8 @@
 
 ## Short answer
 
-- The crop needs 1,090 to 3,000 mm of rain a year, falling April to October [F10]. The suitable temperature is 28 °C [F11].
 - A sufficient crop needs a dry monsoon at flowering and picking [F26].
-- Under normal conditions, Ataúlfo is expected to set 4 to 5 fruits per panicle, based on an observed ratio of about 3,000 flowers to one set fruit [F15]. In the last observed flowering it was under 0.01 fruitlets per panicle, and a high share of those were parthenocarpic or 'niño' [F15].
+- Under normal conditions, Ataúlfo is expected to set 4 to 5 fruits per panicle, based on an observed ratio of about 3,000 flowers to one set fruit [F15]. In the author's personal observation at the last flowering, it was under 0.01 fruitlets per panicle, and a high share of those were parthenocarpic or 'niño' [F15].
 - Soconusco yields fell from 15 t/ha in 1980 to 4 to 6 t/ha in 2005 [F14].
 
 ## Dangers
@@ -17,18 +16,17 @@
 - Anthracnose affects flowers and fruit and seriously lowers yields [F21].
 - When making crosses on a mango panicle, you may remove flowers from the lower side axes, but do not cut the axes themselves; cutting them can make the whole panicle fail [F31].
 - Night temperatures below 10 °C cut Kensington pollen viability below 50% [F17]. The source reports this for Kensington only and does not test Ataúlfo [F17].
-- Fruit temperature swings greater than 5 °C should be avoided during fruit development [F12].
+- In the warm humid or subhumid, monsoonal climate where mango fruit develops, climate temperature oscillations greater than 5 °C should be avoided [F12].
 - As ripe fruit gets sweeter, it attracts bacteria, rodents and insects [F36].
 
 ## The fork
 
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Rain at flowering or picking, with no dry monsoon | Expect an insufficient crop | F26 |
+| Rain at flowering or picking, with no dry monsoon, within the mango's temperature boundaries (savannah-type climates) | Expect an insufficient crop | F26 |
 | Flowers opening at dawn | Stigma is receptive as soon as the flower opens. Pollen is released from 8 a.m. to midday; a delay in pollen release can cause inadequate stigma fertilization. | F18 |
 | Share of perfect flowers at 4% or more | The number of perfect flowers does not reduce mango production, as long as it stays at or above 4%. Below 4%, the source gives no assurance either way. | F16 |
 | Small fruitlets dropping at marble size, with no seed or exospermo | Marble-size drop is associated with embryo abortion, and some fruitlet drop is normal in mango [F24]. Parthenocarpic fruit has no seed or exospermo and aborts at the marble stage [F23]. | F23, F24 |
-| Underdeveloped fruit with a groove along its back and a pronounced beak | Classify as mango niño, not normal fruit | F22 |
 
 ## When to sow or plant, and how much seed
 
@@ -44,7 +42,6 @@ No fact covers manure, compost, ash or legumes. See Still unknown.
 
 ## Water: when it matters most, and how much
 
-- Annual rain needed is 1,090 to 3,000 mm, falling April to October [F10].
 - Flowering and picking need a dry monsoon [F26].
 - In Java, the main flowering season begins 5 to 6 weeks after the rainy season ends [F27].
 
@@ -61,7 +58,7 @@ The facts do not describe care inputs, so the figures below are by condition.
 - Last observed flowering, Ataúlfo (author's personal observation): under 0.01 fruitlets set per panicle, with a high share of those parthenocarpic or 'niño' [F15].
 - Soconusco average: 15 t/ha in 1980, 4 to 6 t/ha in 2005 [F14].
 - Some Soconusco orchards that once produced over 15 t/ha now harvest under 4 t/ha [F13].
-- Varieties: the 1932 Pasoeroean table gives Tjengkir 104 the highest yield figure, shown as 20 (unit not stated), with 1,805 panicles and 353 fruits (column mapping inferred) [F29]. Alphonso 115 bears at most 3 fruits per panicle in Java [F30]. Yield and fruits per panicle are different measures [F30].
+- Varieties: the 1932 Pasoeroean table gives Tjengkir 104 the highest yield figure, 20 (unit not stated) [F29]. Its panicle and fruit counts cannot be reliably assigned because the column headings are garbled. Alphonso 115 bears at most 3 fruits per panicle in Java [F30]. Yield and fruits per panicle are different measures [F30].
 
 ## Harvesting, drying and storing
 
@@ -79,8 +76,8 @@ Test whether the site meets the rain, soil and altitude conditions.
 Tools: a notebook or calendar, a way to note altitude, and a way to judge soil depth.
 
 1. Identify the four driest months of the year at your site [F25].
-3. At the end of the four months, add the rainy days. Fewer than 15 meets the rain condition. 15 or more fails it [F25].
-4. Check that the soil is deep and that the site is not higher than 750 feet above sea level [F25].
+3. At the end of the four months, add the rainy days. Fewer than 15 meets the author's rain criterion, set for Netherlands Indies districts; the page does not show it applies elsewhere. 15 or more fails it [F25].
+4. Check that the soil is deep and that the site is not higher than 750 feet above sea level, as a condition the author set for Netherlands Indies districts [F25].
 - Site mango there only if all three conditions are met, as the author's 'provided' conditions for Netherlands Indies districts. The author says crops need a dry monsoon at flowering and fruit picking; the page does not test wet-tropics sites [F25].
 
 Reading: a count of 15 or more means the rain condition fails. No fact gives an error rate for this test.

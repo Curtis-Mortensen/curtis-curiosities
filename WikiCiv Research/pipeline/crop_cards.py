@@ -30,7 +30,7 @@ PARTS = [
     ("Yields to expect with poor and good care, and which varieties did best", ["yield", "t/ha", "kg/ha", "variety", "rendimiento", "produtividade", "rendement", "ertrag", "opbrengst", "hasil", "varietas", "verim", "çeşit", "урожа", "врожа", "сорт"]),
     ("Harvesting, drying and storing", ["harvest", "drying", "storage", "moisture", "cosecha", "colheita", "récolte", "ernte", "oogst", "panen", "hasat", "depolama", "убор", "збиран", "хранен"]),
 ]
-TOPICS = {"rice": "T635", "wheat": "T633", "barley": "T633", "maize": "T634", "sorghum": "T636", "millet": "T636", "potato": "T637 T162 T163 T164 T165", "cassava": "T599", "bean": "T167 T168 T169",
+TOPICS = {"rice": "T635", "wheat": "T633", "barley": "T633", "maize": "T634", "sorghum": "T636", "millet": "T636", "potato": "T637 T162 T163 T164 T165", "cassava": "T599", "yam": "T599", "taro": "T599", "rye": "T633", "bean": "T167 T168 T169",
           "pea": "T167 T168", "cowpea": "T167 T168", "soybean": "T167 T171", "groundnut": "T171 T167", "sesame": "T171", "sunflower": "T171", "apple": "T177 T178 T179 T180", "tomato": "T172 T174 T176"}
 LANGUAGE = {"en": "English", "es": "Spanish", "pt": "Portuguese", "fr": "French", "de": "German", "nl": "Dutch", "id": "Indonesian", "ms": "Malay", "tr": "Turkish", "ru": "Russian", "uk": "Ukrainian", "uz": "Uzbek", "kk": "Kazakh",
             "pl": "Polish", "ja": "Japanese", "ko": "Korean", "zh": "Chinese", "th": "Thai", "vi": "Vietnamese", "ar": "Arabic", "fa": "Persian", "it": "Italian", "hr": "Croatian", "da": "Danish", "sv": "Swedish", "hu": "Hungarian", "ro": "Romanian", "el": "Greek"}
@@ -70,7 +70,7 @@ def fill_shelf(card, shelf):
     if not (folder / "handbooks.json").exists():
         # A handbook gives the ordinary steps that a trial takes for granted.
         # The staples have manuals chosen by hand. For the other crops the script looks in our own lists.
-        books = [{"title": t, "fulltext": u, "source": "hand-picked"} for u, t in BOOKS.get(card["crop"], [])]
+        books = [{"title": t, "fulltext": u, "source": "hand-picked"} for u, t in BOOKS.get(card["crop"].replace("-", "_"), [])]
         books = books or [b for b in probe.books(card, lambda year: True) if is_about(card["crop"].replace("-", "_"), b["title"])] if card["topics"] else []
         kept = [(b, fetch(b)) for b in choose(card, "handbooks", list({b["fulltext"]: b for b in books}.values()), 2)]
         save(folder / "handbooks.json", [{"title": b["title"], "link": page_of(b["fulltext"]), "source": b["source"], "arm": "handbooks", "text": cut(crop_pages(card["crop"], t))} for b, t in kept if len(t) > 3000])

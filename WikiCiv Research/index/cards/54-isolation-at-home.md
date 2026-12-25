@@ -22,7 +22,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Dangers
 - An explosive sneeze or laugh can throw droplets 6 or 8 feet, and at 12 inches the spray cannot be escaped [F38].
-- TB droplet nuclei are 1-5 microns, made when a person coughs, sneezes, shouts or sings [F1], and may stay in indoor air for hours [F2].
+- TB droplet nuclei are 1-5 microns, made when a person coughs, sneezes, shouts or sings [F1], and may remain suspended in the air for hours [F2].
 - Mouth discharges from a pneumonic plague patient are infectious [F22].
 - Blood and open sores from a person with AIDS or another virus carry risk [F58].
 - In a person who is in bed a long time or very weak, fever, cough and fast, shallow breaths probably mean pneumonia [F62].
@@ -35,7 +35,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Fever, cough and fast, shallow breaths in a person who is in bed a long time or very weak | Suspect pneumonia; record temperature, pulse, breathing and fluid intake 4 times a day | F61, F62 |
 | Blood or open sores in a person with AIDS or another virus | Wear latex or plastic gloves or plastic bags; wash hands often | F58 |
 | Pneumonic plague patient | Attendants wear mask, cap, gown and gloves; catch mouth discharges in tissue and dispose of them as infectious waste | F20, F22 |
-| Whooping cough patient started on erythromycin | Isolate at least 5 days after starting, or until 4 weeks after onset of cough; give household and close contacts erythromycin for 14 days | F17, F18 |
+| Whooping cough patient started on erythromycin | Isolate at least 5 days after starting, or until 4 weeks after onset of cough; give household and close contacts erythromycin, clarithromycin or azithromycin for 14 days | F17, F18 |
 | Early signs: headache, fever, sore throat, running eyes or nose, sneezing, aching | Keep away from others; go to bed if possible; use a room alone if possible; call the doctor if symptoms persist | F40, F41 |
 
 ## Which illnesses spread through air, touch, water or lice
@@ -46,7 +46,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - **Touch, yaws:** spreads through contact with the sores or clothes of infected people, or through insects contaminated by skin discharges [F25].
 - **Touch, bubonic plague:** wash and disinfect hands after each care session, and wear gowns and gloves [F21].
 - **Touch, blood and open sores:** a person with AIDS or another virus can pass risk through these [F58].
-- **Lice, head lice:** apply pyrethrins with piperonyl butoxide to completely wet dry hair, leave on 10 minutes, wash, and repeat in 1 week. Do not use on eyebrows or eyelashes [F52].
+- **Lice, head lice:** without adding any water, apply pyrethrins with piperonyl butoxide to completely wet dry hair; wait 10 minutes, no longer; wash with warm water and soap or shampoo; repeat in 1 week. Do not use on eyebrows or eyelashes [F52].
 
 ## Setting up a sick room: distance, air, masks
 - Keep the sick person out of spray range. Explosive sneeze spray can carry 6 or 8 feet [F38].
@@ -69,17 +69,17 @@ From a larger AI model's general knowledge, not from a quoted source.
 - In ship laundry areas, do not handle unwashed clothes close to clean clothes [F23].
 - Wash dishes in hot soapsuds and rinse with scalding water [F43]. Clean a sick person's plates and utensils very well before others use them [F53].
 - Clean the bedpan or urinal waste pail with hot soapy water at least once a day when no bathroom is available [F46].
-- Sun mattresses, pillows, cushions or heavy rugs in open air for about 6 hours after illness [F47]. Sun books that cannot be washed for several hours, then set them aside for 2 to 4 weeks [F48].
+- Sun mattresses, pillows, cushions or heavy rugs in open air for about 6 hours, after isolation is over and the patient has recovered [F47]. Sun books that cannot be washed for several hours with pages toward the sun, then set them aside for 2 to 4 weeks [F48].
 - Clean sickroom equipment thoroughly and sun it after the illness [F50].
 
 ## How long to keep someone apart
-- Smallpox contacts: the watch and precautions run for 17 days after exposure [F11, F12].
+- Smallpox contacts: the watch and precautions run for a minimum of 17 days after exposure [F11, F12].
 - Smallpox patients: isolate and treat as infectious until all scabs have separated [F13].
 - Mumps: isolate for 9 days from onset of swelling of the salivary glands [F16].
 - Whooping cough, erythromycin only: isolate at least 5 days after starting, or until 4 weeks after cough onset [F17].
 - Yaws: avoid intimate contact and contamination of the environment before treatment and until 48 to 72 hours after penicillin [F19].
 - Measles: in people already exposed and incubating the virus, a vaccine given within 3 days of infection may protect or lessen severity [F27].
-- TB: in settings where MDR-TB is uncommon, isolation can end after at least 2 weeks of directly observed treatment and clinical improvement [F10].
+- TB: in settings where MDR-TB is uncommon, isolation of sputum-positive pulmonary TB patients can end after at least 2 weeks of directly observed treatment and clinical improvement [F10].
 - TB treatment usually begins with 4 medicines for 2 months, followed by a sputum test. This may differ between countries [F59]. A full cure can take 6 months to more than a year. Do not stop medicines even if feeling better [F60].
 
 ## Nursing: drink, food, turning, bed sores
@@ -95,8 +95,8 @@ Tools: none specified; the contact checks their temperature daily [F14].
 
 1. The 17-day monitoring period runs from the date of exposure to a confirmed smallpox case [F11].
 2. If strict quarantine is not possible, check the contact's temperature every day for the 17 days after exposure [F11, F14].
-3. Read the result. A temperature above 38° C (101° F) during the 17 days suggests development of smallpox; isolate the contact immediately until smallpox is confirmed or ruled out [F11].
-4. Keep droplet and airborne precautions for a minimum of 17 days after exposure, whatever the readings [F12].
+4. Keep droplet and airborne precautions for a minimum of 17 days after exposure [F12]. A contact who gets a fever must stay isolated until tested.
+3. Read the result. Any fever above 38° C (101° F) during the 17 days suggests development of smallpox; isolate the contact immediately until smallpox is either confirmed or ruled out, and remain in isolation until all scabs separate [F11].
 
 ## Write down
 - Date and place of exposure:

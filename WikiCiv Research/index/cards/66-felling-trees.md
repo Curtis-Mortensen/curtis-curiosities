@@ -19,7 +19,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Before cutting, check for rot, a forked top, dead limbs, the lean, and widow-makers overhead [F44, F47].
 - Plan a primary and an alternate escape route, clear of obstacles and at an angle to the fall direction (one source says right angle [F45], another about 45° [F64]) [F46, F45, F64].
 - Cut the top cut of the notch first, then the bottom cut. With an ax alone, make the front notch 1/3 to 1/2 of the diameter deep [F4, F5, F59].
-- Leave a hinge and never cut through it. The ax manual leaves about 2 inches of wood [F63]. A study says the hinge should reach across at least 80% of the stem's diameter [F17]. Make the back notch at least 2 inches higher than the front notch, and stop about 2 inches short of the V tip [F61, F62].
+- Leave a hinge and never cut through it. The ax manual leaves about 2 inches of hinge wood [F63]. A study citing Câmpu says hinge length should be at least 80% of stem diameter in the cross-cutting area [F17]; the facts do not reconcile these two figures. Make the back notch at least 2 inches higher than the front notch, and stop about 2 inches short of the V tip [F61, F62].
 - Never work under or climb a hung-up tree [F20].
 
 ## Dangers
@@ -41,7 +41,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 | If you see or measure this | Do this | Facts |
 |---|---|---|
 | Lean, rot, a forked top, or a dead limb | Judge whether the lean is slight or great. If you are inexperienced, fell to the natural lay and protect residual trees | F44, F6 |
-| Widow-makers overhead, or a support tree under 5.78 m away with a lean of 76° to 83° (cases in one spruce study) | Identify widow-makers and hang-up potential before felling. In that study, every such tree hung up | F47, F48, F25 |
+| Widow-makers overhead, or a support tree under 5.78 m away combined with a 76° to 83° lean of the hung-up tree (cases in one spruce study) | Identify widow-makers and hang-up potential before felling. In all analysed cases of that study, trees meeting both conditions hung up | F47, F48, F25
 | Felling with an ax alone | Cut the front notch 1/3 to 1/2 of the diameter deep | F59 |
 | Felling with an ax plus a crosscut saw | Keep the front notch no more than 1/3 of the diameter | F60 |
 | Hung-up tree with DBH above 38 cm | Use a hand winch with the pivot in healthy wood. Cut wedge-shaped anchor notches with the chainsaw | F16, F19, F18 |
@@ -54,14 +54,14 @@ From a larger AI model's general knowledge, not from a quoted source.
 3. Look up at the canopy for widow-makers and hang-up potential [F47, F48].
 4. Plan a primary and an alternate escape route [F46].
 5. Clear each route of vines, branches and rocks [F64].
-6. Set each route at a right angle to the direction of fall [F45]. One source gives 45° away from the fall direction instead [F64], so the angle is not settled by the facts (see Still unknown).
+6. Set each route at an angle to the direction of fall. Sources differ: right angle [F45] versus about 45° to the planned fall direction [F64]; the facts do not settle which to use.
 
 ## The face cut, hinge and back cut, with sizes
 
 1. Make the top cut of the felling notch first to set the direction of fall [F4].
 2. Make the bottom cut. The chip falls out when the cut is complete, which reduces the chance of cutting away the holding wood [F5].
 3. Cut the undercut. With an ax alone, make it 1/3 to 1/2 of the tree's diameter deep [F59]. With an ax and a crosscut saw, make it no more than 1/3 [F60]. An undercut helps prevent a barber-chair [F51].
-4. Leave the hinge: the strip of uncut wood between the back cut and the undercut. It should reach across at least 80% of the stem's diameter [F17, F49].
+4. Leave the hinge: the strip of uncut wood between the back cut and the undercut. Câmpu, cited in a hung-up-tree study, gives at least 80% of the stem diameter as the hinge length in the cross-cutting area [F17, F49].
 5. Never cut through the hinge, because without it you have no control over the direction of fall [F63].
 6. Make the back cut at least 2 inches higher on the stump than the front notch [F61].
 7. Stop the back cut about 2 inches short of the tip of the V, leaving the hinge [F62].
@@ -74,7 +74,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 4. Tie basket hitch slings with parallel legs or at an angle below 45° so the working load limit is not reduced [F21].
 5. Keep the pivot in healthy wood [F19].
 6. If the traction line must be repositioned a second time, keep the team at least two tree heights away [F22].
-7. Hand-felling productivity of 3.477 trees per hour is acceptable only for trees needing no traction-line repositioning, or when felling takes no more than 17 min per tree [F26]. In one case, a hung-up tree took 42.8 min by hand [F27]. The 17 min allowance excludes about 11.6 min of work before the tree hangs up [F28].
+7. Manual felling of hung-up trees: productivity of 3.477 trees per hour is acceptable only for trees needing no traction-line repositioning, or when felling takes no more than 17 min per tree [F26]. In one case, a hung-up tree took 42.8 min by hand [F27]. The 17 min allowance excludes about 11.6 min of work before the tree hangs up [F28].
 
 ## Limbing and cutting logs under tension
 
@@ -111,9 +111,9 @@ Test the tree's lean and hang-up risk before felling. Tools: an ax and a tape or
 1. Stand clear. Hold the ax overhead at arm's length with the head down, and sight around the tree [F65].
 2. Walk around the tree and check for rot, a forked top, or a dead limb. Judge whether the lean is slight or great [F44].
 3. Look up at the canopy for widow-makers and hang-up potential [F47, F48].
-4. Measure the distance from the tree to the nearest support tree [F25].
+4. Note the nearest support trees that could catch the falling tree; in one spruce study, hang-ups occurred with support trees within 5.78 m [F25].
 
-Read the result: in the Eastern Carpathian spruce study, every analysed hang-up had a support tree below 5.78 m and an inclination of 76° to 83°, so treat such a tree as a hang-up risk [F25]. Working under or climbing any hung-up tree is totally forbidden [F20].
+Read the result: in the Eastern Carpathian spruce study, all analysed hang-ups had a support tree below 5.78 m and a 76°–83° inclination; these values apply only to those analysed cases, so treat similar trees with caution [F25]. Working under or climbing a hung-up tree as a way to fell it is totally forbidden [F20].
 
 ## Write down
 

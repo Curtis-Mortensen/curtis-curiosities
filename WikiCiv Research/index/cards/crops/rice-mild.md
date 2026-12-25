@@ -16,14 +16,14 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Bafra trial plots (21 m²) were hand-broadcast at 500 seeds per m² [F1]. For transplanting, the seed rate is calculated at about 4 kg per decare [F2].
 - In Rio Grande do Sul (dry seed in dry soil), start sowing when average bare-soil temperature at 5 cm is 20°C or higher, in that ten-day period [F31].
 - Machine transplanting in the trial used seedlings with 2.5 to 4 leaves, about 10 to 15 cm tall, around 20 days old [F4].
-- Keep 5 to 10 cm of water from tillering on, and stop irrigation 15 days before harvest [F11].
-- Trial yields: Osmancık 97 gave 805.1 kg per decare, Beşer 788.5, Neğiş 614.8 [F16, F17, F18]. Halilbey gave 1122.6 kg per decare transplanted at Bafra [F15]. No figures separate poor care from good care [F15, F54].
+- In the Bafra trial, water was kept at 5-10 cm through the growing period and cut 15 days before harvest; the first 10 days in seedbeds were 3-4 cm [F11].
+- Osmancık trial yields (Çorum, 2009-2010; sowing method not given): Osmancık 97 gave 805.1 kg per decare, Beşer 788.5, Neğiş 614.8 [F16, F17, F18]. Halilbey gave 1122.6 kg per decare transplanted at Bafra [F15]. No figures separate poor care from good care [F15, F54].
 
 ## Dangers
 - Low temperatures at pre-flowering and flowering can cut grain yield by more than 25%, and by up to 50% in some fields [F38]. The 20-day period covering both stages is the most sensitive [F39].
 - Salt above 0.25% NaCl (about 2000 µS/cm) can cause losses above 50% [F49]. Salt damage shows as leaf tip chlorosis, leaf curling and necrosis of old leaves [F50].
-- Poultry manure used directly can burn the crop [F24].
-- Dry-bed seedbeds must not dry out, even for one day [F67].
+- Poultry manure used directly can burn the crop; the source advises applying only small amounts to soil or mixing it with stalk, straw, peat or moss first [F24].
+- Dry-bed nurseries depend on rain and hand watering; if the beds dry out even for one day, seedling growth may be seriously impaired, so build them only if they can be watered regularly [F67].
 - Plan for about 15% of stored rice lost to rodents in mud, adobe or wood stores; this is only a rough estimate, and losses may be a good deal higher [F70].
 
 ## The fork
@@ -32,22 +32,22 @@ From a larger AI model's general knowledge, not from a quoted source.
 |---|---|---|
 | Bare-soil temperature at 5 cm averages 20°C or higher over ten days | Start sowing in that ten-day period (dry seed in dry soil, Rio Grande do Sul) | F31 |
 | Medium-cycle cultivar in a cooler Rio Grande do Sul region | Sow 21 October to 20 November; 20 November is the last date in all regions | F33, F35 |
-| Early-cycle cultivar | Delay sowing about 10 to 15 days so the cold-sensitive stage does not fall in December | F34 |
+| Early-cycle cultivar (Rio Grande do Sul) | Delay the start date about 10 to 15 days so the cold-sensitive stage does not fall in December | F34 |
 | Average minimum temperature during microsporogenesis and flowering below 17.6°C (Santa Catarina criterion) | Shift sowing so flowering falls outside the cold period | F41, F39 |
-| Irrigation water at 1900 µS/cm or higher | Do not irrigate with it; 1900 is enough to affect growth, while 2000 is the reported tolerance threshold | F53, F48, F57 |
+| Irrigation water at 1900 µS/cm or higher | Likely to affect growth, especially in early stages (protected-environment trials); measure salinity directly and avoid saline water; 2000 is the reported tolerance threshold | F53, F48, F57 |
 | Water is scarce | Transplant: it can save up to 35% of water, but averaged yield was 721.6 kg per decare against 791.2 for direct sowing | F12, F14 |
 | Barnyard grass at 11, 54 or 269 plants per m² | Expect 25%, 49% or 79% yield loss (US study); in the Bafra trial, herbicide was applied 28 days after direct sowing or 10 days after transplanting | F28, F13 |
-| Seed germination of 60 to 80% in a rag test | Nurse more seed; 80% or higher is generally acceptable; below 60% the rice should probably not be used for seed | F63 |
+| Seed germination of 60 to 80% in a rag test | Nurse more seed; 80% or higher is generally acceptable; below 60% the rice should probably not be used for seed (the source adds an exception, cut off in the excerpt) | F63 |
 
 ## When to sow or plant, and how much seed
 1. Discard floating grains, then soak the rest in clean water for 24 hours [F59].
 2. Incubate the soaked seed in a warm, shady place for about three days in a loosely filled burlap sack or leaf-lined basket, moistening it several times a day [F60].
 3. Sow direct at 500 seeds per m² (the Bafra trial's hand-broadcast rate), weighing seed by thousand-grain weight, purity and germination [F1].
-4. Sow when bare-soil temperature at 5 cm reaches 20°C or higher; this criterion comes from Rio Grande do Sul's dry-seed, dry-soil system [F31].
+4. If sowing dry seed into dry soil (Rio Grande do Sul system), start when bare-soil temperature at 5 cm reaches 20°C or higher; the page does not give this for pre-germinated seed [F31].
 - A lab-only pre-germination of 24°C for 5 days is not given for field sowing [F45].
 - In Rio Grande do Sul, sowing ranges from 21 September to 10 December, depending on cycle and municipality [F43].
 - In the Kızılırmak Delta, farmers report sowing delayed 1-1.5 months when soil and tray preparation is late [F19].
-- Transplanting seed: 4 kg per decare [F2]. The trial used about 6 kg for 1400 m² [F2].
+- Transplanting seed: calculated at 4 kg per decare [F2]. The source says about 6 kg was used for 1400 m², which does not match that rate (about 56 kg for 1400 m²); the figure is unclear [F2].
 - In the trial, about 5 m² of tray per decare (28 × 58 cm trays, 30 trays) was sufficient [F6].
 - Machine transplanting in the trial: transplant at 2.5 to 4 leaves (10 to 15 cm tall, about 20 days old) [F4]. Dry-bed nursery seedlings are ready from about 21 days onward, but only if the beds are watered regularly; wet-bed seedlings grow faster [F66].
 - Tray mix used in the trial (from Akay et al. 2013): 65–70% garden soil, 5–10% rice husk ash, 15–20% farm manure, plus biofarm, sieved to 2 mm [F10].
@@ -64,7 +64,7 @@ Field spacing and depth for hand planting are not given in these facts.
 - Poultry manure: apply in small amounts, or mix with straw, peat or moss [F24].
 - Legumes ploughed in as green manure can meet 30 to 50% of the nitrogen need of high-yielding rice, depending on legume species, cultivar, timing and soil [F23].
 - Bafra trial plan: 21 kg pure N per decare in 3 applications, with soil analysis considered [F7].
-- Bafra trial program, per decare: 40 kg ammonium sulfate worked into the soil, 40 kg ammonium sulfate at tillering, and 11 kg ammonium nitrate at panicle initiation [F8].
+- Bafra trial program, per decare: 40 kg ammonium sulfate worked into the soil, 40 kg ammonium sulfate at tillering, and 11 kg ammonium nitrate at the salkım gösterme (bulk) stage [F8].
 - Under most local conditions: 40 kg/ha each of N, P and K, counted as kg of nutrient, not fertilizer product [F68].
 - Bafra trial: 18 kg potassium sulfate per decare, applied only where the soil analysis showed potassium was short [F9].
 - Phosphorus uptake: about 15 kg P per tonne of yield [F69].
@@ -77,9 +77,9 @@ Compost and field ash rates are not covered by these facts.
 - Bafra trial: irrigation stopped 15 days before harvest [F11].
 - Machine transplanting can save up to 35% of irrigation water compared with broadcast sowing; the document cites this as a general advantage, not a trial result [F12].
 - Measure salinity directly in your water [F57].
-- Sample at 1 m depth and at least 1 m from the riverbank, 1 to 2 days after high tide [F55, F56].
+- In the Mampituba River study, water was sampled at 1 m depth and at least 1 m from the riverbank, 1 to 2 days after high tide [F55, F56].
 - Highest salinity in the Mampituba River study fell from the second half of November to the first half of January [F52].
-- In greenhouse assays, only about 20% of plants survived irrigation at 3000 µS/cm [F51].
+- In greenhouse assays, only about 20% of plants survived irrigation at 3000 µS/cm, and the survivors showed reduced growth [F51].
 
 ## Weeds, pests and disease: signs, losses, and control by hand
 - Barnyard grass at 11, 54 or 269 plants per m² cut yield by 25%, 49% and 79% [F28].
@@ -98,18 +98,18 @@ No pest or disease signs, losses or controls are covered by these facts.
 - Five-year Philippine trial, high-yielding variety: organic fertilisers 300–400 kg per decare, chemical 500–600 [F27].
 - Irrigated rice, Mampituba River Basin: about 7,715 kg/ha; cultivar potential above 10,000 kg/ha [F54].
 - Irrigated rice, 1999/2000: Rio Grande do Sul 5.6 t/ha, Santa Catarina 5.8 t/ha [F42].
-- IRGA 417 and EPAGRI 106 were tested for salinity tolerance; which yielded best is not stated [F58].
+- IRGA 417 and EPAGRI 106 were tested in seedling salinity experiments (not yield trials); the page does not say which performed best [F58].
 
 ## Harvesting, drying and storing
 - Dry harvested rice within 12 hours, and never let more than 24 hours pass [F20].
 - Combine-harvested crop was at 22–23% moisture [F20].
 - Sun-dry threshed rice for 2 to 3 days of uninterrupted sunshine, turning it constantly [F71].
 - Dry grain below 14% moisture before storing [F21].
-- Yield in kg/ha: multiply the dry grain sample weight by 1000, with the sample taken from 10 m² (ten 1 m² mini-samples), well dried, unfilled grains winnowed out [F73].
+- Yield in kg/ha: weigh the dry grain sample in kg and multiply by 1000 (0.55 kg gives 550 kg/ha); sample is ten 1 m² mini-samples from 10 m², well dried, unfilled grains winnowed out [F73].
 
 ## Test it yourself
 Most important choice: sowing date. Tools: a thermometer that reads bare-soil temperature at 5 cm, and a notebook.
-1. Use the ten-day mean bare-soil temperature at 5 cm depth, based on at least ten years of weather-station decadal means [F31].
+1. Use the ten-day mean bare-soil temperature at 5 cm depth, based on at least ten years of weather-station decadal means; the source's 20°C rule was derived for Rio Grande do Sul dry-seed sowing in dry soil [F31].
 2. Average the ten readings. In the Rio Grande do Sul study (dry seed sown in dry soil), sowing was considered to start in a period with a mean of 20°C or higher, the lower limit of optimal germination temperature [F31].
 3. If the average is below 20°C, wait and repeat the ten-day check [F31].
 
@@ -119,7 +119,7 @@ Second test: seed germination. Tools: 100 seeds per rag, a cloth, and a warm, mo
 1. Discard floating grains and soak the rest in clean water for 24 hours [F59].
 2. Count exactly 100 grains for each rag [F62].
 3. Keep the rags warm and moist for five days, moistening several times a day. They must not dry out [F61].
-4. Count the germinated grains. 80% or higher is generally acceptable; 60 to 80% means more seed must be nursed; below 60%, the seed should probably not be used for sowing [F63].
+4. Count the germinated grains on each rag and average the rates across 3-5 rags. 80% or higher is generally acceptable; 60 to 80% means more seed must be nursed; below 60%, the seed should probably not be used for sowing, but the source adds an exception whose wording is cut off in the excerpt [F63].
 
 ## Write down
 - Date and place:

@@ -32,7 +32,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Soil water during germination is below 50% or above 85% of maximum available water | Keep it between 50% and 85%. On sandstone (arenito) soils, good ground cover can save up to 10% of available soil water by reducing evaporation, compared with bare soil | [F4, F6] |
+| Soil water during germination is below 50% or above 85% of maximum available water | Keep it between 50% and 85%. On sandstone (arenito) soils, good ground cover can save up to 10% of available soil water by reducing evaporation, compared with bare soil; the source does not link this to germination | [F4, F6] |
 | Plants do not form active root nodules on their own | Inoculate with rhizobium | [F68] |
 | Clay below 40%, or K2O above 50 kg/ha | Apply one third of potassium at sowing and two thirds 30 to 40 days after sowing (30 days for earlier cultivars, 40 for later ones) | [F7] |
 | Weeds compete while the canopy is still open, before it starts closing at about 35 days after planting (timing varies with spacing and variety) | Weed once a week in the trial: hoe around the beds, and by hand around planting holes | [F37, F47] |
@@ -43,7 +43,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 - Set the date from a ten-day land water balance that shows the wet and dry months [F18].
 - Intercrop maize and soybean in alternating blocks of 3 maize rows and 3 soybean rows [F20].
-- In Ilha Solteira, Brazil, sowing in the first and third 5-day intervals of December has good conditions, but the study's simulations showed low water-supply probability and concluded irrigation is needed; the cultivar needs a long juvenile period and must not suffer photoperiod effects [F14].
+- In Ilha Solteira, Brazil, sowing in the first and third 5-day intervals of December has good conditions. The study's simulations overall showed low water-supply probability and concluded irrigation is needed. For December sowings, the cultivar must have a long juvenile period and must not be affected by photoperiod [F14].
 - Seed rate: 65 kg/ha for 450,000 plants/ha, with 9000 seeds per kg [F67].
 
 ## Spacing and depth
@@ -59,7 +59,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Mycorrhizal inoculum: 20 g per planting hole, 10 cm deep, under the seed [F19]. The same document also states 1 t/ha for all plots [F19].
 - NPK 15:15:15: 150 kg/ha about 1 week before planting, which is 22.5 g per 1.5 m x 1 m plot [F34].
 - NPK in a furrow 5 cm beside the crop row, at 5 to 7 cm depth, then covered [F25].
-- SP-36: 200 kg/ha (30 g per plot), applied twice, at 10 and 24 days after planting, scattered around plants. The page does not say whether 200 kg/ha is split between the two applications or applied in full each time [F35, F36].
+- SP-36: 200 kg/ha (30 g per plot), applied twice, at 10 and 24 days after planting, scattered around plants. The page's 'masing-masing' (each) wording suggests 200 kg/ha at each application, but it is not explicit [F35, F36].
 - Soybean urea and Phonska: totals of 60 kg/ha urea and 120 kg/ha Phonska. Apply one third at 7 days after planting and two thirds at 28 days [F24].
 - Soybean (soya) only: if the plant does not form active root nodules on its own, treat or inoculate with rhizobium [F68].
 
@@ -107,8 +107,8 @@ Tools: 1 m tape or string, a stick, a notebook, and a pencil.
 
 1. In the study, counting began at 20 days after planting (HST) and was repeated every 15 days until the crop was 80 days old [F49].
 2. Place ten 1 m x 1 m sample plots at 10 different points across the field, using systematic random sampling along diagonal guide lines; because sampling is destructive, choose new intact points at each visit [F48].
-3. Count the soybean plants in each 1 m. Add the counts and divide by ten to get the average per metre [F48].
-4. Compare the average with 8 plants per metre at 50 cm rows, which gives 160,000 plants/ha [F2].
+- Count the soybean plants in each 1 m x 1 m sample plot. Add the counts and divide by ten to get the average per square metre (an area count, not per linear metre) [F48].
+- 8 plants per linear metre at 50 cm rows gives 160,000 plants/ha [F2]. Compare only counts taken per linear metre of row with this figure; per-square-metre plot counts do not match it.
 5. Compare it with the 450,000 plants/ha used in the seed calculation [F67].
 
 Reading: Use the closer target to judge your density. The facts do not say how often this test is wrong.

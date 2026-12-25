@@ -1,0 +1,279 @@
+{
+ "question": "How do we grow taro by hand in the wet tropics (hot, with rain most of the year), and how much will we get?",
+ "parts": [
+  "When to sow or plant, and how much seed",
+  "Spacing and depth",
+  "Feeding the soil with manure, compost, ash and legumes",
+  "Water: when it matters most, and how much",
+  "Weeds, pests and disease: signs, losses, and control by hand",
+  "Yields to expect with poor and good care, and which varieties did best",
+  "Harvesting, drying and storing"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Taro yield under three tree stand types in farm forests (Indonesia, 2016, in Indonesian)",
+   "link": "http://dx.doi.org/10.22146/jik.10166",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 3
+  },
+  {
+   "id": "S2",
+   "title": "Sinigang soup mix with bilimbi (kamias) and taro (gabi) (Philippines, 2026, in English)",
+   "link": "https://doi.org/10.5281/zenodo.20149604",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "All rights reserved. No part of this publication may be reproduced or transmitted in any form or by any means without prior permission from Cagayan State University. Any reproduction, distribution, or citation of this work must acknowledge the author and the CSU Policy Brief.",
+   "facts_kept": 0
+  },
+  {
+   "id": "S3",
+   "title": "Morphological characterization of seven taro (Colocasia esculenta) cultivars (Ivory Coast, 2017, in French)",
+   "link": "https://doi.org/10.71655/uvcibv.09cjw-ztj73",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 14
+  },
+  {
+   "id": "S4",
+   "title": "Cocoyam farming systems in Nigeria, IITA",
+   "link": "https://cgspace.cgiar.org/items/6ec09d2c-3c78-47f8-a8ba-05f30c932616",
+   "found_through": "hand-picked",
+   "arm": "handbooks",
+   "licence": "not stated",
+   "facts_kept": 1
+  }
+ ],
+ "facts": [
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Under jabon trees, taro yielded 2,333.0 g wet tuber and 884.3 g dry tuber per plant, the best result in the study.",
+   "quote": "The highest production of wet and dry weight of taro tuber were 2,333.0 g/plant and 884.3 g/plant,",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Taro under jabon trees in agroforestry, Ciamis, West Java; farm-scale plots of 10 sampled plants per planting pattern",
+   "part": 6,
+   "id": "F1",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Under sengon trees, taro yielded 1,597.0 g wet tuber and 535.7 g dry tuber per plant.",
+   "quote": "under sengon stands (1,597.0 g/plant and 535.7 g/plant),",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Taro under sengon trees in agroforestry, Ciamis, West Java",
+   "part": 6,
+   "id": "F2",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Taro grown alone without trees yielded 739.4 g wet tuber and 256.3 g dry tuber per plant.",
+   "quote": "under manglid stands (607.6 g/plant and 213.6 g/plant) and monoculture (739.4 g/plant and 256.3 g/plant),",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Monoculture taro (control, no trees), Ciamis, West Java; manglid stand gave 607.6 g wet and 213.6 g dry per plant",
+   "part": 6,
+   "id": "F3",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Plant each tuber piece about 10 to 15 cm deep in the soil.",
+   "quote": "Chaque morceau de tubercule a été semé à une profondeur de 10 à 15 cm du sol.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Field trial described in the document (sub-blocks of seven cultivars, Soudanian region of Côte d'Ivoire); the document also gives 10 to 30 cm for planting holes in general.",
+   "part": 2,
+   "id": "F4",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Space planting points 70 cm apart.",
+   "quote": "Les points de semis sont distants de 70 cm.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Experimental plot layout in the document; one tuber piece per planting point.",
+   "part": 2,
+   "id": "F5",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Tuber formation begins about 3 months after transplanting.",
+   "quote": "la formation du tubercule débute environ 3 mois après repiquage.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Plants transplanted from nursery or planted pieces, per Onwueme (1999) as cited.",
+   "part": 1,
+   "id": "F6",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Soil pH between 5.5 and 6.5 gives the best growth, with high calcium and potassium.",
+   "quote": "dont le pH compris entre 5,5 et 6,5 avec une forte concentration en calcium et potassium",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Ideal soil conditions for taro as stated in the document.",
+   "part": 3,
+   "id": "F7",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "At planting, apply 200 to 500 kg/ha of triple superphosphate.",
+   "quote": "200-500 kg/ha de superphosphate triple et 300-500",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Dose range given in the document; the document says the fertilizer amount depends on the variety and the fractionated application is recommended.",
+   "part": 3,
+   "id": "F8",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Six weeks after planting, apply 225 to 300 kg/ha of ammonium sulfate.",
+   "quote": "six semaines après plantation : 225-300 kg/ha de sulfate d'ammoniaque",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Dose range given in the document; the document says the fertilizer amount depends on the variety.",
+   "part": 3,
+   "id": "F9",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Fourteen weeks after planting, apply 300 to 400 kg/ha of ammonium sulfate.",
+   "quote": "Quatorze semaines après plantation : 300-400 kg/ha de sulfate d'ammoniaque.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Dose range given in the document; the document says the fertilizer amount depends on the variety.",
+   "part": 3,
+   "id": "F10",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "On soils of medium fertility, expect yields of about 15 to 20 tonnes per hectare.",
+   "quote": "sur les sols à fertilité moyenne, les rendements escomptés sont de l'ordre de 15 à 20 tonnes par hectare.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Medium-fertility soils, citing Agricultural Research Extension Unit (2007); no figure given for poor or good care separately.",
+   "part": 6,
+   "id": "F11",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "In the flooded system, drain the field now and then to apply fertilizer, then re-flood it 2 to 3 days later.",
+   "quote": "Le champ est vidé de temps en temps pour l'application d'engrais, ensuite de nouveau inonder 2-3 jours après.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Flooded (inondé) system only.",
+   "part": 4,
+   "id": "F12",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "In the rainfed system, the crop may need six to nine months to allow good tuber maturation.",
+   "quote": "Elle peut durer six à neuf mois pour permettre une bonne maturation des tubercules",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Rainfed (pluvial) system on upland soil; rain is needed during planting.",
+   "part": 4,
+   "id": "F13",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "In the rainfed system, control weeds during the first two months and the last two months of the cycle.",
+   "quote": "le contrôle des adventistes est nécessaire dans les deux: premiers mois et dans les deux: derniers mois du cycle.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Rainfed (pluvial) or upland system; the document says weed influence is small in the flooded system.",
+   "part": 5,
+   "id": "F14",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Hand-weed at 2 months and again at 4 months after planting.",
+   "quote": "des séries de désherbages manuels ont été effectués à 2 mois et 4 mois après plantation des tubercules.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Experimental trial described in the document.",
+   "part": 5,
+   "id": "F15",
+   "usefulness": 3
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Late blight (Phytophthora colocasiae) can cause yield losses of 30 to 50%.",
+   "quote": "La maladie peut provoquer des pertes de rendement de 30-50%.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Taro leaf blight caused by Phytophthora colocasiae, per Onwueme (1999) as cited.",
+   "part": 5,
+   "id": "F16",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Harvest taro when all the leaves have dried.",
+   "quote": "La récolte a lieu au moment où toutes les feuilles ont séché (Caburet et al, 2007).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Maturity sign for taro cultivars; the document says the maturation time varies with cultivar.",
+   "part": 7,
+   "id": "F17",
+   "usefulness": 3
+  },
+  {
+   "source": "S4",
+   "arm": "handbooks",
+   "claim": "On their own plots, Nigerian cocoyam farmers spent about 28% of their labour on weeding and 46% on harvesting.",
+   "quote": "28% for weeding, and 46% for harvesting",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Average over the surveyed households in eastern and western Nigeria; share of days recorded by farmers, not a recommended schedule.",
+   "part": 5,
+   "id": "F18",
+   "usefulness": 1
+  }
+ ],
+ "quotes_not_found": 16,
+ "rejected_by_checker": [
+  {
+   "id": "S3/3",
+   "why": "Source calls 30-50 g tuber pieces one of the constraining methods for farmers; the claim recommends them without that caveat."
+  },
+  {
+   "id": "S3/4",
+   "why": "Source gives 50-90 cm ridge spacing as general soil preparation; it does not restrict it to rainfed taro."
+  }
+ ]
+}

@@ -17,15 +17,15 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Rinse off gross soil first, then scrub with soapy water and a brush, and rinse in clean water [F57, F16].
 - Pressure cooker: 15 or 20 pounds of pressure for 20 minutes after the water comes to a boil [F4].
 - Steam or boil for at least 20 minutes, counted from full boiling. Add nothing once counting has started [F5, F20].
-- Wrapped metal tools: bake at 170°C (340°F) for 1 hour, in 4 layers of clean cloth or heavy paper [F7, F8].
+- Wrapped metal tools: bake at 170°C (340°F) for 1 hour, in 4 layers of clean cloth or heavy paper; if the oven cannot get this hot, bake longer [F7, F8].
 - Let tools dry without touching them, and never store them wet [F13, F12].
 
 ## Dangers
-- Never mix chlorine-containing disinfectant with acid. It can release poisonous chlorine gas [F52].
+- Take great care with chlorine-containing disinfectants: some release poisonous chlorine gas when mixed with acid, such as bleach and acid [F52].
 - Mixed bleach solution loses strength. Mix only one day's supply and do not use it the next day [F3, F18].
 - Do not bake rubber or plastic. They melt [F9].
 - Boiling is an unreliable sterilizer and should not be routine in hospital practice [F47].
-- Do not use chemicals on tools that will go inside the womb [F11].
+- Do not use chemicals to sterilize tools that will go inside the womb [F11].
 - Formaldehyde exposure should not exceed 0.75 ppm over 8 hours or 2 ppm over 15 minutes [F65].
 - Sharp edges and points can cut you while scrubbing [F16].
 
@@ -42,13 +42,13 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Sharp or delicate instruments, after careful cleaning | Seal them in a closed container with formaldehyde vapour from paraformaldehyde tablets for 48 hours. Formaldehyde is toxic, irritating, allergenic and a suspected carcinogen; keep exposure to no more than 0.75 ppm over 8 hours or 2 ppm over 15 minutes. | F48, F65 |
 
 ## Cleaning before anything else
-1. Remove gross soil by rinsing with detergent and water, before any soaking or disinfection [F57].
+1. In enzymatic cleaning, remove gross soil by rinsing with detergent and water first; if blood or exudates have dried or hardened, soak in a warm enzymatic cleaner solution [F57].
 2. Wash all tools with soapy water and a brush until each looks very clean. Rinse with clean water [F16].
 3. Clean away debris before sterilizing, because sterilization kills organisms but does not clean [F42].
 4. After using a reusable needle and syringe, squirt bleach or soapy water through it 3 times right away [F25].
 5. For a 3-minute hand wash, scrub hands and arms with soap and clean water for a full 3 minutes, then rinse in clean running water. Use this when normal washing does not remove enough germs [F1].
 - Sources disagree on soaking before cleaning. One says disinfect equipment before cleaning [F42]. Another says do not soak instruments in 0.5% chlorine before cleaning [F60].
-- Other texts say to soak tools 10 minutes in 0.5% bleach as the first step [F14], or at least 20 minutes for used tools [F2].
+- Other texts say to soak tools 10 minutes as the first step, using 0.5% bleach if possible (otherwise plain water) [F14], or at least 20 minutes in bleach solution for used tools [F2].
 
 ## Pressure cooker or steam: time and pressure
 - Pressure cooker: 15 or 20 pounds of pressure for 20 minutes after the water boils [F4].
@@ -61,7 +61,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Dry heat, boiling and flame: what each can and cannot kill
 - Dry oven: wrapped metal tools at 170°C (340°F) for 1 hour. If the oven cannot reach this, bake longer [F7].
 - Dry heat sterilization cycles take 30 to 180 minutes, depending on temperature [F64].
-- Boiling for 20 minutes is the listed method for metal tools, rubber, plastic, and cloth [F6].
+- Boiling for 20 minutes, counted from when the water starts boiling, is one listed method for metal tools, rubber, plastic, and cloth [F6].
 - Boiling is unreliable and should not be routine hospital practice [F47].
 - Autoclaving at 121–132°C for 20 minutes inactivates all viruses, including HIV, for unwrapped instruments [F43].
 
@@ -72,7 +72,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Potassium permanganate: 1 teaspoon per 4–5 liters of water. This is for soaking infected wounds, not tools [F24].
 - When sterilization has failed and no spare sterile set is available: immerse instruments, needles, and natural sutures in strong antiseptic for 1 hour, then rinse in weak antiseptic just before use. The strength is not specified [F50].
 - When sterilization has failed and no spare sterile set is available: rinse gauze packs and swabs in 1:1000 chlorhexidine before use in a wound [F49].
-- Thermometers: after washing in soap and cool water, soak in alcohol for 20 minutes. Do not reuse the alcohol [F10].
+- Thermometers: after washing in soap and cool water, soak in alcohol for 20 minutes. Do not reuse the alcohol. Rinse in clean water before using again; do not use hot water [F10].
 - Glutaral: follow the manufacturer's instructions. Concentration and time are not given [F53].
 - Do not use saline as a soaking solution, as it damages some medical devices [F59].
 

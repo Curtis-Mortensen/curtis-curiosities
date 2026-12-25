@@ -6,7 +6,7 @@
 
 ## Argentina
 
-- **Free practical works:** 85,677. **Useful titles we collected:** 239
+- **Free practical works:** 85,677. **Useful titles we collected:** 274
 - **Strong in:** Social and Economic Solidarity; Amazonian Archaeology and Ethnohistory; Agriculture, Land Use, Rural Development; Pasture and Agricultural Systems; Sunflower and Safflower Cultivation; Crop Yield and Soil Fertility
 - **Biggest colleges and institutes:** [Consejo Nacional de Investigaciones Científicas y Técnicas](https://www.conicet.gov.ar) (Buenos Aires); [Universidad de Buenos Aires](https://www.uba.ar) (Buenos Aires); [Universidad Nacional de La Plata](https://unlp.edu.ar) (La Plata); [National Agricultural Technology Institute](http://inta.gob.ar/) (Buenos Aires); [Universidad Nacional de Córdoba](https://www.unc.edu.ar) (Córdoba)
 - **Smaller and practical:** [Instituto de Ambiente, Hábitat y Energía](https://www.mendoza.conicet.gov.ar/inahe/) (Mendoza); [Fundación para el Estudio de Especies Invasivas](https://fuedei.org) (Hurlingham); [Instituto de Investigaciones en Recursos Naturales, Agroecología y Desarrollo Rural](https://irnad.com) (Bariloche); [Centro Experimental de la Vivienda Económica](https://ceve.org.ar) (Córdoba); [Agricultural Plant Physiology and Ecology Research Institute](http://www.ifeva.edu.ar/engver.html) (Buenos Aires); [Centro de Investigaciones en Fitopatologías](https://www.agro.unlp.edu.ar/investigacion/unidades-de-investigacion/centros/centro-de-investigaciones-en-fitopatologias-cidefi/) (La Plata)
@@ -23,7 +23,7 @@
 
 ## Bolivia
 
-- **Free practical works:** 6,868. **Useful titles we collected:** 29
+- **Free practical works:** 6,868. **Useful titles we collected:** 38
 - **Strong in:** Amazonian Archaeology and Ethnohistory; Social and Economic Solidarity; Indigenous Knowledge Systems and Agriculture; Cocoa and Sweet Potato Agronomy; Water and Wastewater Treatment; Plant and soil sciences
 - **Biggest colleges and institutes:** [Universidad La Salle](https://ulasalle.edu.bo) (La Paz); [Universidad Mayor de San Andrés](https://www.umsa.bo) (La Paz); [Universidad Mayor de San Simón](https://www.umss.edu.bo) (Cochabamba); [Universidad de Los Andes](https://udelosandes.edu.bo/) (La Paz); [Universidad Autónoma Gabriel René Moreno](https://www.uagrm.edu.bo) (Santa Cruz)
 - **Smaller and practical:** [Instituto Boliviano de Metrologia](http://www.ibmetro.gob.bo) (La Paz); [Universidad Autónoma del Beni José Ballivián](https://www.uabjb.edu.bo) (Trinidad); [Instituto Nacional de Innovación Agropecuaria y Forestal](https://www.iniaf.gob.bo) (La Paz); [Museo de Historia Natural Noel Kempff Mercado](http://museonoelkempff.org/museo/) (Santa Cruz); [Bolivian Forest Research Institute](http://ibifbolivia.org.bo/) (Santa Cruz); [Fundación PROINPA](https://www.proinpa.org) (Cochabamba)
@@ -33,7 +33,7 @@
 
 ## Brazil
 
-- **Free practical works:** 948,519. **Useful titles we collected:** 2,879
+- **Free practical works:** 948,519. **Useful titles we collected:** 3,490
 - **Strong in:** Growth and nutrition in plants; Phytochemistry Medicinal Plant Applications; Amazonian Archaeology and Ethnohistory; Social and Economic Solidarity; Sugarcane Cultivation and Processing; Agriculture, Land Use, Rural Development
 - **Biggest colleges and institutes:** [Universidade de São Paulo](https://www5.usp.br) (São Paulo); [Universidade Estadual Paulista (Unesp)](https://www2.unesp.br) (São Paulo); [Universidade Estadual de Campinas (UNICAMP)](https://www.unicamp.br) (Campinas); [Universidade Federal de Minas Gerais](https://www.ufmg.br/) (Belo Horizonte); [Universidade Federal do Rio Grande do Sul](https://www.ufrgs.br/) (Porto Alegre)
 - **Smaller and practical:** [Instituto Nacional de Ciência e Tecnologia de Ciência Animal](http://inct.cnpq.br/web/inct-ca) (Viçosa); [Centro Panamericano de Fiebre Aftosa](https://www.paho.org/panaftosa/index.php?option=com_content&view=article&id=24:acerca-de-panaftosa-ops-oms&Itemid=122) (Duque de Caxias); [Empresa de Pesquisa Agropecuária e Extensão Rural de Santa Catarina](https://www.epagri.sc.gov.br/) (Florianópolis); [Empresa de Pesquisa Agropecuária de Minas Gerais](https://www.epamig.br) (Belo Horizonte); [Agronomical Institute of Campinas](https://www.iac.sp.gov.br/) (Campinas); [Instituto de Desenvolvimento Rural do Paraná](https://www.idrparana.pr.gov.br) (Curitiba)
@@ -50,7 +50,7 @@
 
 ## Chile
 
-- **Free practical works:** 60,259. **Useful titles we collected:** 124
+- **Free practical works:** 60,259. **Useful titles we collected:** 162
 - **Strong in:** Horticultural and Viticultural Research; Archaeology and Natural History; Marine Bivalve and Aquaculture Studies; Seedling growth and survival studies; Social and Economic Solidarity; Pasture and Agricultural Systems
 - **Biggest colleges and institutes:** [Universidad de Chile](https://uchile.cl/) (Santiago); [Pontificia Universidad Católica de Chile](https://www.uc.cl/) (Santiago); [Universidad de Concepción](https://www.udec.cl/) (Concepción); [Universidad Austral de Chile](https://www.uach.cl/) (Valdivia); [Universidad Andrés Bello](https://www.unab.cl) (Santiago)
 - **Smaller and practical:** [Instituto Forestal](https://www.infor.cl) (Santiago); [Ministerio de Agricultura](http://www.minagri.gob.cl) (Santiago); [Instituto de Investigaciones Agropecuarias](https://www.inia.cl) (Santiago); [Instituto de Fomento Pesquero](https://www.ifop.cl) (Valparaíso); [Fraunhofer Chile Research Foundation](http://www.fraunhofer.cl/en.html) (Santiago); [Servicio Agrícola y Ganadero](https://www.sag.gob.cl) (Santiago)
@@ -66,7 +66,7 @@
 
 ## Colombia
 
-- **Free practical works:** 166,233. **Useful titles we collected:** 640
+- **Free practical works:** 166,233. **Useful titles we collected:** 778
 - **Strong in:** Social and Economic Solidarity; Banana Cultivation and Research; Cocoa and Sweet Potato Agronomy; Water and Wastewater Treatment; Amazonian Archaeology and Ethnohistory; Cassava research and cyanide
 - **Biggest colleges and institutes:** [Universidad Nacional de Colombia](https://unal.edu.co) (Bogotá); [Universidad Industrial de Santander](https://uis.edu.co) (Bucaramanga); [Universidad de Antioquia](https://www.udea.edu.co) (Medellín); [Pontificia Universidad Javeriana](https://www.javeriana.edu.co/) (Bogotá); [Universidad de Los Andes](https://www.uniandes.edu.co/) (Bogotá)
 - **Smaller and practical:** [Fundación Con Vida](https://fconvida.org/) (Medellín); [Bioversity International](http://www.bioversityinternational.org/) (Santiago de Cali); [International Center for Tropical Agriculture](https://alliancebioversityciat.org/) (Santiago de Cali); [Instituto Nacional de Metrología de Colombia](https://inm.gov.co) (Bogotá); [Fundación Jardín Botánico “Joaquín Antonio Uribe” de Medellín](https://www.botanicomedellin.org) (Medellín); [Corporación Colombiana de Investigación Agropecuaria – AGROSAVIA](https://www.agrosavia.co) (Mosquera)
@@ -77,7 +77,7 @@
 
 ## Ecuador
 
-- **Free practical works:** 77,501. **Useful titles we collected:** 269
+- **Free practical works:** 77,501. **Useful titles we collected:** 330
 - **Strong in:** Social and Economic Solidarity; Cocoa and Sweet Potato Agronomy; Banana Cultivation and Research; Water and Wastewater Treatment; Technical Engine Diagnostics and Monitoring; Rabbits: Nutrition, Reproduction, Health
 - **Biggest colleges and institutes:** [University of Cuenca](https://www.ucuenca.edu.ec/) (Cuenca); [Central University of Ecuador](https://www.uce.edu.ec/) (Quito); [Politecnica Salesiana University](https://www.ups.edu.ec/) (Cuenca); [Universidad de las Fuerzas Armadas ESPE](https://www.espe.edu.ec/) (Sangolquí); [Universidad San Francisco de Quito](https://www.usfq.edu.ec) (Quito)
 - **Smaller and practical:** [Instituto Ecuatoriano de Normalización](https://www.normalizacion.gob.ec) (Quito); [Ministerio de Agricultura, Ganadería y Pesca](https://www.agricultura.gob.ec) (Quito); [Instituto Nacional de Investigaciones Agropecuarias](http://www.iniap.gob.ec/web/) (Quito); [Escuela Superior Politécnica Agropecuaria de Manabí Manuel Félix López](https://www.espam.edu.ec) (Calceta); [Universidad Estatal Amazónica](https://www.uea.edu.ec) (Puyo); [Universidad Técnica Estatal de Quevedo](https://www.uteq.edu.ec) (Quevedo)
@@ -90,7 +90,7 @@
 
 ## French Guiana
 
-- **Free practical works:** 1,550. **Useful titles we collected:** 7
+- **Free practical works:** 1,550. **Useful titles we collected:** 13
 - **Strong in:** Amazonian Archaeology and Ethnohistory; Ethnobotanical and Medicinal Plants Studies; Hygrothermal properties of building materials; Dermatological diseases and infestations; Climate change impacts on agriculture; Agriculture, Land Use, Rural Development
 - **Biggest colleges and institutes:** [University of French Guiana](https://www.univ-guyane.fr/) (Cayenne); [Ecologie des Forêts de Guyane](https://umr-ecofog.cirad.fr/) (Kourou); [Institut Pasteur de la Guyane](https://www.pasteur-cayenne.fr/) (Cayenne); [Centre Hospitalier Andrée Rosemon](http://www.ch-cayenne.net/) (Cayenne); [Centre d'Investigation Clinique Antilles Guyane](http://cicec-antilles-guyane.org) (Cayenne)
 
@@ -107,7 +107,7 @@
 
 ## Paraguay
 
-- **Free practical works:** 5,186. **Useful titles we collected:** 4
+- **Free practical works:** 5,186. **Useful titles we collected:** 5
 - **Strong in:** Phytochemistry Medicinal Plant Applications; Dengue and Mosquito Control Research; Social and Economic Solidarity; Crop Yield and Soil Fertility; Plant Growth and Agriculture Techniques; Burn Injury Management and Outcomes
 - **Biggest colleges and institutes:** [Universidad Nacional de Asunción](http://www.una.py/) (San Lorenzo); [Ministerio de Salud Pública y Bienestar Social](https://www.mspbs.gov.py/index.php) (Asunción); [Universidad del Pacífico](https://www.upacifico.edu.py) (Asunción); [Universidad Nacional de Itapúa](http://uni.edu.py/) (Encarnación); [Universidad Nacional de Pilar](http://unp.edu.py/) (Pilar)
 - **Smaller and practical:** [Universidad La Paz](https://www.universidadlapaz.edu.py) (Ciudad del Este); [Universidad Nacional de Concepción](https://www.unc.edu.py/) (Concepción); [Universidad Nacional de Canindeyú](https://unican.edu.py) (Salto del Guairá); [Universidad Nacional del Este](http://www.une.edu.py) (Ciudad del Este); [Universidad Gran Asunción](https://www.unigran.edu.py) (Capiatá); [Universidad del Cono Sur de las Américas](https://www.ucsa.edu.py/) (Asunción)
@@ -122,7 +122,7 @@
 
 ## Peru
 
-- **Free practical works:** 89,101. **Useful titles we collected:** 354
+- **Free practical works:** 89,101. **Useful titles we collected:** 465
 - **Strong in:** Cocoa and Sweet Potato Agronomy; Rabbits: Nutrition, Reproduction, Health; Dengue and Mosquito Control Research; Agriculture, Plant Science, Crop Management; Coagulation and Flocculation Studies; Hygrothermal properties of building materials
 - **Biggest colleges and institutes:** [Universidad Nacional Mayor de San Marcos](https://www.unmsm.edu.pe/) (Lima); [Universidad César Vallejo](https://www.ucv.edu.pe) (Lima); [Universidad Peruana Cayetano Heredia](https://cayetano.edu.pe/) (Lima); [Universidad Peruana de Ciencias Aplicadas](https://www.upc.edu.pe/) (Lima); [Pontificia Universidad Católica del Perú](http://www.pucp.edu.pe/) (Lima)
 - **Smaller and practical:** [National Institute of Quality](http://www.inacal.gob.pe) (Lima); [International Potato Center](https://cipotato.org) (Lima); [Instituto de Investigaciones de la Amazonía Peruana](https://www.gob.pe/iiap) (Iquitos); [Instituto Nacional de Innovación Agraria](http://www.inia.gob.pe/) (Lima); [Ministerio de Desarrollo Agrario y Riego](https://www.gob.pe/midagri) (Lima); [Estacion Experimental Agraria Pucallpa - INIA](https://www.gob.pe/10866-instituto-nacional-de-innovacion-agraria-eea-pucallpa) (Pucallpa)
@@ -148,7 +148,7 @@
 
 ## Uruguay
 
-- **Free practical works:** 9,749. **Useful titles we collected:** 16
+- **Free practical works:** 9,749. **Useful titles we collected:** 22
 - **Strong in:** Pasture and Agricultural Systems; Agriculture and Rural Development Research; Helminth infection and control; Social and Economic Solidarity; Amazonian Archaeology and Ethnohistory; Effects of Environmental Stressors on Livestock
 - **Biggest colleges and institutes:** [Universidad de la República de Uruguay](https://udelar.edu.uy) (Montevideo); [Instituto Nacional de Investigación Agropecuaria](https://www.inia.uy/) (Tacuarembó); [Instituto de Investigaciones Biológicas Clemente Estable](http://www.iibce.edu.uy/) (Montevideo); [Ministerio de Educación y Cultura](http://www.mec.gub.uy/) (Montevideo); [Laboratorio Tecnológico del Uruguay](https://www.latu.org.uy) (Montevideo)
 - **Smaller and practical:** [Ministerio de Ganadería Agricultura y Pesca](http://www.mgap.gub.uy/portal/page.aspx) (Montevideo); [Universidad Tecnológica de Uruguay](https://utec.edu.uy) (Montevideo); [Dirección Nacional de Recursos Acuáticos](https://www.gub.uy/ministerio-ganaderia-agricultura-pesca/dinara) (Montevideo); [Universidad de Montevideo](https://www.um.edu.uy/) (Montevideo); [Universidad de la Empresa](https://ude.edu.uy) (Montevideo)
@@ -163,7 +163,7 @@
 
 ## Venezuela
 
-- **Free practical works:** 18,647. **Useful titles we collected:** 48
+- **Free practical works:** 18,647. **Useful titles we collected:** 58
 - **Strong in:** Banana Cultivation and Research; Amazonian Archaeology and Ethnohistory; Cocoa and Sweet Potato Agronomy; Marine Bivalve and Aquaculture Studies; Social and Economic Solidarity; Pasture and Agricultural Systems
 - **Biggest colleges and institutes:** [Universidad de Los Andes](http://www.ula.ve/) (Merida); [Universidad Central de Venezuela](http://www.ucv.ve/) (Caracas); Universidad del Zulia; [Universidad de Oriente](https://udo.education/) (Cumaná); [Universidad Simón Bolívar](http://www.usb.ve/) (Caracas)
 - **Smaller and practical:** [Instituto Nacional de Investigaciones Agricolas](http://www.inia.gov.ve/) (Maracay); [Universidad Nacional Experimental Sur del Lago Jesús María Semprum](https://unesur.edu.ve) (Santa Bárbara); [Universidad Tecnológica del Centro](https://portal.unitec.edu.ve/) (Guacara); [Universidad Nacional Experimental de los Llanos Centrales Rómulo Gallegos](https://unerg.edu.ve) (San Juan de los Morros); [Instituto Oceanográfico de Venezuela](https://iov-udo.com) (Cumaná); Universidad Nacional Experimental de los Llanos Occidentales Ezequiel Zamora

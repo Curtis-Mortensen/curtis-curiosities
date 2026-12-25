@@ -31,9 +31,9 @@ From a larger AI model's general knowledge, not from a quoted source.
 | H2S vial turns black at 24 h | Treat the water with caution and do not rely on one test; repeat the test | F13, F73 |
 | H2S vial stays clear at 24 h | Do not call it safe; read again at 48 h | F63, F65 |
 | H2S vial turns black only at 48 h | Note that specificity fell to 49% at 48 h, so such a positive flags more clean water as contaminated | F64, F66 |
-| Stored water is read more than 8 h after collection | Read within 8 h of collection, as the study did; the source does not say what a later reading means | F60 |
+| Stored water is analyzed more than 8 h after collection | Analyze within 8 h of collection, as the study did; the source does not say what a later analysis means | F60 |
 | Grain feels warm or gives off heat | Dry it immediately | F23, F24 |
-| Bitten grain crushes instead of cracking | Dry further before storage; soybean seed harvested above 14% moisture must be dried below 13% for bulk storage | F22, F42 |
+| Bitten grain crushes instead of cracking | Dry further before storage; the bite check gives no moisture number. For soybean seed harvested above 14% moisture, dry below 13% for bulk storage | F22, F42 |
 | Germination is below 70% | Possible causes include weathering, untimely harvest or improper handling [F50]; seed dressing with fungicides improves germination or emergence when seed vigor is low or medium, or germination is below 80% [F51] | F50, F51 |
 
 ## Is this seed or grain dry enough: salt jar, bite, humidity card
@@ -55,7 +55,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Is this water safe: hydrogen sulfide and other simple tests
 
 - Standards differ: some accept absence in 95% of successive 100-ml samples; others require zero positive samples. [F2]
-- Presence-absence tests use 100 ml [F1], but the Bangladesh study's H2S vials used 20 ml [F61].
+- Presence-absence tests for fecal indicator bacteria in drinking water use 100 ml [F1], but the Bangladesh study's H2S vials used 20 ml [F61].
 - In 686 Indian samples, 4.9% were H2S-negative but coliform-positive. [F8]
 - E. coli per 100 ml: below 1 is no risk; 1–10 is low; 11–100 is moderate; above 100 is high. [F68]
 

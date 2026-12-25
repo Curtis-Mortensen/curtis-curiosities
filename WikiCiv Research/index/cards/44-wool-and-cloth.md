@@ -12,15 +12,15 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Short answer
 
-- Wool: wash the fleece in lukewarm water once or twice, dry it in sun on a raised screen, card it into rolags, and spin from wool 4 to 6 inches long [F70, F71, F60, F95].
-- Fine knitting time: one silk reconstruction of the Turku stocking took 215 to 260 hours on 1 mm needles. The same stocking in fine wool took about 135 hours [F38, F40].
+- Wool: wash the fleece in lukewarm water once or twice depending on how dirty it is, without washing out all the lanolin, dry it in sun on a raised screen, card it into rolags, and spin from wool 4 to 6 inches long [F70, F71, F60, F95].
+- Fine knitting time, by volunteer non-professional knitters: each of four silk reconstructions of the Turku stocking on 1 mm needles took 215 to 260 hours. The same stocking in fine wool took about 135 hours [F38, F40].
 - Hand-spinning rate: no yarn-per-hour figure is given. One rolag yields only about 3 to 4 yards of yarn [F81].
 - Plant fibre: flax retted in water for about 10 days (1910 Irish practice) [F22]. Hemp takes 30 to 45 days by traditional retting [F50], 2 to 10 weeks in the field [F54], or about 3 days in the prototype bioreactor [F48].
 
 ## Dangers
 
 - Card wire teeth are very sharp and can cut arms and hands, so do not pull hard [F77].
-- Very thin needle tips cut many knitters' fingers. Protect fingertips with thimbles or tape [F43].
+- Very sharp needle tips cut many knitters' fingers. Protect fingertips with thimbles or tape [F43].
 - Over-retting degrades the fibre. Under-retting makes extraction harder and lowers yield and quality [F56, F57].
 - Wool that does not dry fully may smell sour or mildewy [F72].
 - An old wheel from an attic or shed is usually unsatisfactory for spinning because of improper balance from misuse [F65].
@@ -47,7 +47,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Transfer and comb the wool at least three times. Then lift the rolag off the card and stretch it to about twice its length [F78, F80].
 - Flax: ret in water for about ten days, then dry it to separate the fibre from the woody skin [F22].
 - Flax: comb the strips over sharp-pointed pins (hackling) until they separate into fine fibres [F23].
-- Hemp straws: air-dry briefly and decorticate them to remove the woody core. This cuts volume by about 75% [F45].
+- Hemp straws, in the prototype bioreactor process: air-dry briefly and decorticate them to remove the woody core. This cuts biomass volume by about 75% [F45].
 - Hemp, traditional retting: 30 to 45 days [F50].
 - Hemp, field retting: lay stems on soil for about 2 to 10 weeks [F54].
 - Hemp, prototype bioreactor: layer 4 kg of decorticated bast in 200 l of spring water, keep it above 20 °C with mild warming, and expect about 70 hours 7 minutes on average (±1 hour 43 minutes) [F46, F47, F48, F49].
@@ -75,7 +75,7 @@ No yarn-per-hour figure is given for hand-carded rolag spinning. One rolag spins
 
 - Fine linen: boil the yarn to make it soft and flexible before weaving [F25].
 - Weft: wind it from the hank onto a pirn and put the pirn in the shuttle [F26].
-- Power-loom weaving in 1910 Irish factories: one weaver tends two looms, but wide goods need one weaver per loom [F27].
+- Power-loom weaving in 1910 Irish factories: generally one weaver tends two looms, but for wide goods there is one weaver per loom [F27].
 - To find the grainline, pull a filler thread across the cross-grain from selvage to selvage [F2].
 - Warp is the most stable grain direction, and crosswise grain yields to tension [F5, F6].
 - True bias runs at 45° to both grains. Test-fit bias-cut garments, since stretch adds excess, and hang them overnight before adjusting [F7, F8, F9].
@@ -111,13 +111,13 @@ Tools: two hand cards, a lap cloth, wool 4 to 6 inches long.
 2. Card the wool, transferring and combing it at least three times [F78]. The card teeth are very sharp, so do not pull hard, and keep hands and arms clear.
 3. Lift the rolag off the card and stretch it to about twice its length [F80].
 4. Hold it up. Check that it is even, has no impurities or hard places, and is translucent enough to see your fingers through [F79].
-5. Read: if all three are true, it is ready to spin. If not, go back to step 2 until no impurities or tangles remain [F78, F79].
+5. Read: if all three are true, it is ready to spin. If not, go back to step 2 and repeat combing until there are no impurities or tangles in the wool [F78, F79].
 
 **Test 2: Are the stems retted?**
 Tools: a handful of stems from the retting batch, and your hands.
 
-1. After your retting time (flax about 10 days or so in water [F22]; hemp 30 to 45 days [F50] or 2 to 10 weeks in the field [F54]).
-3. Read: check whether bundles separate. Under-retting causes poor separation of fiber bundles, making extraction harder and affecting yield and quality [F57]. No fact gives a check for over-retting [F56].
+1. After your retting time (flax about 10 days or so in water, per one 1910 Irish linen practice [F22]; hemp 30 to 45 days [F50] or 2 to 10 weeks in the field [F54]).
+3. Under-retting causes poor separation of fiber bundles, making extraction harder and affecting yield and quality [F57]. No fact gives a check for retting completeness or for over-retting [F56].
 
 ## Write down
 

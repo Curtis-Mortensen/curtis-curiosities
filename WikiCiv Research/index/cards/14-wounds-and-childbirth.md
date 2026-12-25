@@ -8,7 +8,7 @@
 
 - Health facility staff: place soap in one palm, wash the opposite hand and forearm, rub vigorously for at least 10 seconds, move soap to the other hand and repeat; rinse with clean water and dry [F49].
 - Deliver cleanly: clean hands (sterile gloves in health facilities), clean perineum, clean delivery surface, and nothing unclean introduced into the vagina [F34].
-- Autoclave instruments at 121°C–132°C for 20 minutes, or 30 minutes for wrapped packs, after cleaning them first [F19]. With no autoclave or steam sterilizer, boil heat-resistant items for 20 minutes to kill viruses such as Ebola [F45]. Boiling is not reliable sterilization [F20].
+- Autoclave instruments at 121°C–132°C for 20 minutes, or 30 minutes for wrapped packs, after cleaning them first [F19]. With no autoclave or steam sterilizer, boil heat-resilient items for 20 minutes to kill VHF viruses [F45]. Boiling instruments is unreliable as routine hospital sterilization [F20].
 - Give a uterotonic within one minute after birth. When no second baby is present, give oxytocin 10 units IM immediately after birth [F11, F12].
 - Evaluate any temperature of 38°C or more after surgery [F14]. Watch for sepsis for up to ten days after delivery [F27].
 
@@ -31,10 +31,10 @@
 
 **Later care:**
 
-1. If a dressing comes loose, reinforce it with more tape instead of removing it [F1].
+1. If a dressing comes loose, reinforce it with more tape instead of removing it; if the dressing is soaked, remove it and inspect the wound [F1].
 2. Do not touch an open wound directly with bare, unsterilized hands [F51].
 3. Once a repaired wound has been sealed for 24 hours, change dressings without sterile gloves using a no-touch technique [F50].
-4. If a wound has pus or fluid, open and drain it [F3]. For a drained abscess, place a damp dressing and change it every 24 hours [F4].
+4. If a perineal or abdominal wound has pus or fluid, open and drain it [F3]. For a drained perineal or abdominal wound abscess, place a damp dressing and have the woman return to change it every 24 hours [F4].
 5. For an abdominal wound, use one or two layers of gauze. In hot, humid climates, do not dress it tightly or seal it with tape [F52].
 6. After a perineal repair, clean the genital area and suture line with clean water twice daily and after defecation [F6].
 
@@ -63,9 +63,9 @@ When not to close:
 
 ## Stopping bleeding after birth without a hospital
 
-1. Give oxytocin 10 units IM immediately after birth when no second baby is present [F11]. Give the uterotonic within one minute of birth, as this is the most important step [F12].
+1. Give oxytocin 10 units IM immediately after birth when no second baby is present [F11]. Give the uterotonic within one minute of birth, as this is the most important intervention to reduce postpartum haemorrhage [F12].
 2. Do not give ergometrine to women with pre-eclampsia, eclampsia or high blood pressure [F13].
-3. If uterine bleeding persists despite uterine massage and oxytocic drugs, perform bimanual compression and keep it up until bleeding is controlled and the uterus contracts [F24].
+3. If uterine bleeding persists despite uterine massage and oxytocic drugs (atonic uterus), check the placenta for retained fragments and assess clotting, then perform bimanual compression and keep it up until bleeding is controlled and the uterus contracts [F24].
 4. A clot that fails to form after 7 minutes, or a soft clot that breaks down easily, suggests coagulopathy [F26].
 5. After caesarean section with bleeding from the placental site, infuse oxytocin 20 units in 1 L IV fluids. Bleeding sites are under-run with sutures first [F25].
 
@@ -76,7 +76,7 @@ When not to close:
 | Autoclave, district hospital | 121°C–132°C for 20 min; 30 min for wrapped packs; clean instruments first | [F19] |
 | Autoclave, district hospital (alternate specification) | Steam at 100.0 kPa above atmospheric, 120°C for 15 min; 30 min for packs; use indicators every time | [F57] |
 | Pack check after autoclaving | No wet spots on the outside; retained moisture must not raise weight by more than 3% | [F58] |
-| Boiling, no autoclave or steam sterilizer (to kill viral haemorrhagic fever viruses, such as Ebola) | 20 min for heat-resistant items | [F45] |
+| Boiling, no autoclave or steam sterilizer (to kill viral haemorrhagic fever viruses, such as Ebola) | 20 min for heat-resistant items Use boiling only when nothing better exists: it does not kill every germ. | [F45] |
 | Boiling, routine hospital practice | Unreliable; do not use as routine | [F20, F59] |
 | Chlorhexidine soak, sterilization failed and no spare sterile drapes or equipment | Towels and drapes 1 h in aqueous chlorhexidine, wrung out, laid moist on skin | [F21, F55] |
 | Gauze packs and swabs, normal sterilization failed | Rinse in 1:1000 diluted chlorhexidine | [F56] |
@@ -89,17 +89,17 @@ Other points:
 
 - Resuscitation bag: it must come apart easily for cleaning and boiling [F36].
 - Scrub body fluids off reusable items with soap and water before bleach, because this makes bleach more effective [F44].
-- Bedpans and urinals: 1:10 bleach solution [F46].
-- Thermometer and stethoscope: 1:100 bleach solution or alcohol between patients [F47].
-- Gloved hands: 1:100 bleach solution in a bucket or pan, with one-use towels [F48].
+- Bedpans and urinals in a VHF isolation ward patient area: 1:10 bleach solution [F46].
+- Thermometer and stethoscope in a VHF isolation ward patient area: 1:100 bleach solution or alcohol with one-use towels, between patients [F47].
+- Gloved hands in a VHF isolation ward patient area: 1:100 bleach solution in a bucket or pan, with one-use towels, between patients [F48].
 
 ## Warning signs of sepsis and tetanus
 
 - Obstetric sepsis: fever, or sepsis symptoms, up to ten days after septic abortion, ectopic pregnancy, or normal or operative delivery [F27]. Any temperature of 38°C or more after surgery needs evaluation [F14].
 - Urinary sepsis with urethral obstruction: fever, dehydration and tachycardia [F28].
-- Dangerous newborn signs: temperature instability, poor feeding, hypotonia or irritability, weight loss, vomiting or diarrhoea, apnoeic spells, fast breathing over 60/min, and nasal flaring or chest indrawing [F39].
+- Dangerous newborn signs in a newborn with suspected infection: temperature instability, poor feeding, hypotonia or irritability, weight loss, vomiting or diarrhoea, apnoeic spells, fast breathing over 60/min, and nasal flaring or chest indrawing. These signs are common to many newborn disorders and indicate only a problem needing further evaluation [F39].
 - Newborn with suspected sepsis: start antibiotics immediately, without waiting for culture results [F40].
-- Tetanus first signs: stiffness and pain often begin in the jaw muscles (lockjaw) [F78]. Early in the disease course, touch, loud noise and bright light can set off spasms [F79]. Incubation is usually 3 to 21 days after the wound, median 7 days [F76]. Even trivial wounds have caused it [F90].
+- Tetanus first signs: in generalized tetanus (the most common form), stiffness and pain often begin in the jaw muscles (lockjaw) [F78]. Early in the disease course, touch, loud noise and bright light can set off spasms [F79]. Incubation is usually 3 to 21 days after the wound, median 7 days [F76]. Even trivial wounds have caused it [F90].
 - Tetanus care: Clean the wound [F81]. If available, give tetanus immunoglobulin 500 units and tetanus vaccine at a separate site [F82, F83], and metronidazole 500 mg every six hours for adults [F84].
 - Always give tetanus toxoid for facial wounds [F62].
 

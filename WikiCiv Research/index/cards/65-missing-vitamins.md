@@ -17,9 +17,9 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Short answer
 
 - **Scurvy:** 6.5–10 mg vitamin C a day prevents it. With no vitamin C at all, body stores last about 2–3 months. [F37, F36]
-- **Pellagra:** 15–20 mg niacin per person per day prevents it. Treat with nicotinamide 300 mg a day in divided doses for 3–4 weeks. [F48, F49]
+- **Pellagra:** 15–20 mg niacin per person per day prevents it. Treat with nicotinamide 300 mg a day in divided doses for 3–4 weeks; the document gives no age or weight adjustment for this dose. [F48, F49]
 - **Beriberi:** Each ration needs at least 0.9 mg thiamine, before cooking losses. In a rice-based daily ration, about 100 g of CSB a day is needed to cover the thiamine RDA, including losses. [F2, F5]
-- **Goitre:** Iodized oil 1 ml (480 mg iodine) for ages 1 and up, or 0.5 ml under 1 year. One intramuscular injection protects for 3–5 years. [F15, F16]
+- **Goitre:** Iodized oil 1 ml (480 mg iodine) for ages 1 and up, or 0.5 ml under 1 year. One intramuscular injection protects for 3–5 years. Use mainly where correction is urgent and iodized salt is not available, since each person must be reached directly. [F15, F16]
 - **Night blindness:** It usually responds to vitamin A within 24–48 hours. Active xerophthalmia in a child: 110 mg retinol palmitate by mouth at diagnosis, halved for children under 12 months. [F28, F22]
 
 ## Dangers
@@ -36,12 +36,12 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Sunlit dermatitis on two symmetrical sites, a Casals necklace, or mouth sores | Give nicotinamide 300 mg a day in divided doses for 3–4 weeks (the document gives no age adjustment). Check the mouth as well as the skin. | F49, F52, F53 |
+| Dermatitis on two different symmetrical sites exposed to sunlight, or a typical Casals necklace (Kuito 1999 case definition). Stomatitis often accompanies pellagra, so check the mouth as well as the skin. | Give nicotinamide 300 mg a day in divided doses for 3–4 weeks. The general dose has no age adjustment; the Kuito protocol gave children 150 mg a day for 15 days. | F49, F52, F53 |
 | Infant not breast-fed at about 5–6 months, with bleeding around teeth, costochondral beading or skin haemorrhages | The facts give no treatment dose for established scurvy. Act quickly, because untreated scurvy can lead to death. 6.5–10 mg vitamin C a day is the dose that prevents scurvy. | F37, F39, F40, F41, F42, F43 |
-| Tingling, burning, numbness, weak limbs, breathlessness or oedema in people eating polished rice | To prevent deficiency, add about 100 g of CSB a day (rice-based ration) or pulses. Use chlorine-free water and do not discard cooking water. Severe cases were treated with vitamin B complex; the facts give no dose. | F5, F6, F8, F9, F11 |
+| Tingling, burning, numbness, weak limbs, breathlessness or oedema in people eating polished rice | To prevent deficiency, add about 100 g of CSB a day to a rice-based ration, or pulses (the document gives no quantity; they contain 0.40–0.80 mg thiamine/100 g). Use chlorine-free water and do not discard cooking water. Severe cases were treated with vitamin B complex; the facts give no dose. | F5, F6, F8, F9, F11 |
 | Infant with oedema, cyanosis and breathlessness | Act at once. The facts give no treatment dose. | F10 |
-| Active xerophthalmia in a child | Give 110 mg by mouth at diagnosis, halved under 12 months. Repeat the next day and again 1–2 weeks later. Children with severe protein-energy deficiency need an additional dose every 2 weeks until protein status improves. If the child cannot swallow or has repeated vomiting or profuse diarrhoea, give 55 mg water-miscible retinol palmitate by injection instead of the first oral dose. | F22, F23, F24, F25 |
-| Goitre or low iodine in a community | Iodized oil (1 ml for ages 1 and up, 0.5 ml under 1 year) is mainly for urgent cases where iodized salt is not available. Otherwise, salt at 25–50 mg iodine per kg, or drinking water at ≥150 µg iodine a day. | F15, F16, F19, F20 |
+| Active xerophthalmia in a child | Give 110 mg by mouth at diagnosis, halved under 12 months. Repeat the next day and again 1–2 weeks later. Children with severe protein-energy deficiency need an additional dose every 2 weeks until protein status improves. If the child cannot swallow or has repeated vomiting or profuse diarrhoea, give 55 mg water-miscible retinol palmitate by injection instead of the first oral dose, also halved under 12 months. | F22, F23, F24, F25 |
+| Goitre or low iodine in a community | Iodized oil (1 ml for ages 1 and up, 0.5 ml under 1 year) is mainly for urgent cases where iodized salt is not available. Otherwise, salt at about 25–50 mg iodine per kg (a general rule, varied for heat, exercise, customs, economy and losses), or drinking water at ≥150 µg iodine a day. | F15, F16, F19, F20 |
 | Pregnant or lactating woman in a high-risk community | Give 2.75 mg retinol palmitate once a day. | F31 |
 
 ## Scurvy: signs, how soon, and foods that cure it
@@ -62,7 +62,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Dementia and dermatitis usually improve significantly within the first week of niacin treatment. Chronic cases need a longer recovery period. [F50]
 - Kuito, Angola (1999): adults took nicotinamide 50 mg tablets, 3 x 2 per day for 15 days. Children took 3 x 1 per day for 15 days. [F51]
 - Niacin is not stored in the body, so give it daily. [F48]
-- Pregnant women need an absolute increase of 2 niacin equivalents per day. [F54]
+- Pregnant women are recommended an absolute increase of 2 niacin equivalents per day, based on an increased energy requirement of 300 kcal/day. [F54]
 - In Mozambican refugees in Malawi (1989), outbreaks occurred when the mean ration was 7.9 mg niacin equivalents per person per day (under 4.0 mg per 1000 kcal), versus the FAO/WHO recommendation of 12 mg. [F58]
 - Soak maize in lime-water before making tortillas to release bound niacin. [F55]
 - Mild alkali treatment substantially improves availability of bound niacin. No concentration or time is given. [F56]
@@ -78,7 +78,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Thiamine deficiency usually develops within 12 weeks of a deficient intake, but in Nepal's refugee camps, where fresh vegetables and lentils were provided, symptoms appeared later than expected. [F1]
 - WHO (1967) recommends 0.4 mg thiamine per 1000 kcal, so an adult man eating 3200 kcal a day would need 1.3 mg; the National Research Council recommends 0.5 mg per 1000 kcal. [F3]
 - One kilo of raw polished rice contains about 1.1 mg thiamine; cooked, it keeps about 0.6 mg, or 0.38 mg if cooked in chlorinated water. [F7]
-- Chlorinated water increases thiamine losses from rice by 20%. Use chlorine-free water where possible. [F8]
+- Using chlorinated water (0.2 ppm) to cook rice raised thiamine losses from about 45% to 65%, a 20-percentage-point increase. Use chlorine-free water where possible. [F8]
 - Thiamine is lost when rice is washed and when cooking water is thrown away. Keep the cooking water. [F9]
 - In the Nepal camps, polished rice was one factor likely to cause micronutrient deficiencies. [F61]
 - CSB contains 0.6–0.8 mg thiamine per 100 g. [F4]
@@ -87,7 +87,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Iodine and goitre
 
 - Iodized oil injection: 1 ml (480 mg iodine) for ages 1 and up; 0.5 ml for infants 0–1 year. [F15]
-- Where prompt correction of iodine deficiency is urgent and iodized salt is not available, a single intramuscular injection of 0.5–1.0 ml protects for three to five years. [F16]
+- Where prompt correction of iodine deficiency is urgent and iodized salt is not available, a single intramuscular injection of 0.5–1.0 ml protects for three to five years. Injection needs sterile syringes and needles and greater technical skill than oral dosing. [F16]
 - A single oral dose of 1 ml (480 mg iodine) gives adequate iodine for 1–2 years. The best oral dose and duration are not well established. [F17]
 - Lipiodol is 38% iodine by weight, so 1 ml contains 480 mg. [F18]
 - One drop of Lugol's solution contains 6 mg iodine. [F13]
@@ -98,11 +98,11 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Vitamin A and blindness
 
 - Night blindness usually responds to vitamin A within 24–48 hours. [F28]
-- Active xerophthalmia (children): 110 mg retinol palmitate by mouth at diagnosis, or 66 mg retinol acetate (200000 IU). [F22]
-- Repeat the 110 mg dose the next day, then give one more dose 1–2 weeks later. [F23]
+- Active xerophthalmia (children; medical emergency): 110 mg retinol palmitate by mouth at diagnosis, or 66 mg retinol acetate (200000 IU). Halve the dose for children under 12 months. [F22]
+- Repeat the 110 mg dose the next day, then give one more dose 1–2 weeks later to boost liver reserves. Children with severe protein-energy deficiency instead get an additional dose every 2 weeks until protein status improves. [F23]
 - Under 12 months, halve the treatment doses. [F22, F24]
-- Children with severe protein-energy deficiency should get an extra dose every 2 weeks until protein status improves. They handle massive doses poorly. [F27]
-- Prevention for children 12 months and older: 110 mg by mouth every 4–6 months. This is not for active xerophthalmia, which needs different handling. [F29]
+- During treatment of active xerophthalmia, children with severe protein-energy deficiency should get an extra dose every 2 weeks until protein status improves. They handle massive doses poorly. [F27]
+- Prevention for children 12 months and older: 110 mg by mouth every 4–6 months. This is not for active xerophthalmia or for children with severe protein-energy deficiency, which need different handling. [F29]
 - A newborn gets 27.5 mg retinol palmitate (50000 IU) at birth, where births are commonly attended by health personnel or community health workers. [F30]
 - Toddlers and preschool children: about 40 g green or red amaranth, 35 g drumstick leaves, or 100 g mango a day meets their vitamin A requirement. This is a rough estimate. [F33]
 - Where vitamin A preparations are not yet available, add a small amount of edible oil to beta-carotene-rich foods to improve absorption. [F32]
@@ -115,7 +115,7 @@ Test for pellagra: skin and mouth check.
 1. Look at skin exposed to sunlight. Note dermatitis on two different, symmetrical sites. [F52]
 2. Look for a typical Casals necklace. [F52]
 
-How to read it: Two symmetrical sunlit sites or a typical Casals necklace match the case definition used at Kuito. [F52] In Malawi in 1989/1990, about 60% of cases also had stomatitis; the page does not say a mouth check adds to diagnosis. [F53]
+How to read it: Two symmetrical sunlit sites or a typical Casals necklace match the case definition used at Kuito. [F52] The classic signs are usually seen only in adults and are generally not well developed in infants and children, so they may be absent in young children. [F53] In Malawi in 1989/1990, about 60% of cases also had stomatitis; the page does not say a mouth check adds to diagnosis. [F53]
 
 ## Write down
 

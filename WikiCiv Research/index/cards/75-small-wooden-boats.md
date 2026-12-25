@@ -13,14 +13,14 @@ From a larger AI model's general knowledge, not from a quoted source.
 - This card is thin on how to sail and on reading the weather. Learn those with someone who knows the water.
 
 ## Short answer
-- Keep wood humidity at or below 20 percent, because rot is mainly fungal above that level [F25].
+- Keep wood humidity at or below 20 percent, because fungal decay is mainly due to humidity above that level [F25].
 - For a Kossou I canoe, make bottom planks 70 to 75 mm wide and cut the inner keel 3 cm short of the stems [F26, F27].
 - Seal single-skinned carvel seams with a wooden edge strip or spun oakum or cotton. For double-skinned carvel, spread one thickness of calico over the inner skin and paint it [F3, F4].
 - In protected water, carry no more than three fishermen in a Kossou I at a time. Sit on the bottom boards while under way [F5, F36].
 - Haul canoes ashore every night and turn them over so the inside can dry [F37].
 
 ## Dangers
-- A moored ship riding at a large angle to the anchor line risks anchor drag, because the cables form a taut span under heavy stress [F14].
+- A ship moored with two anchors that rides at a large angle to the line of the anchors risks anchor drag, because the cables form a taut span under heavy stress [F14].
 - On light-draft boats, steering results may be reversed, especially when the propeller is poorly or incompletely submerged [F18].
 Rot from fungus is mainly due to wood humidity above 20 percent [F25].
 - A Kossou I carrying more than three fishermen in a protected area exceeds its limit [F36].
@@ -38,7 +38,7 @@ Rot from fungus is mainly due to wood humidity above 20 percent [F25].
 | Wood humidity above 20 percent | Keep the wood dry to prevent fungal rot. | [F25] |
 
 ## Wood and building steps
-1. Keep the wood dry. Rot is mainly fungal when humidity exceeds 20 percent [F25].
+1. Keep the wood dry. Fungal rot is mainly due to humidity above 20 percent [F25].
 2. For a Kossou I, make the bottom planks 70 to 75 mm wide to shorten the initial swelling time [F26].
 3. Plane the stem timbers to 6 x 9 x 80 cm before applying the stem pattern to their ends [F28].
 4. Fasten a 2.5 x 5 x 20 cm block to the base of the stem triangle pattern [F29].
@@ -74,7 +74,7 @@ Rot from fungus is mainly due to wood humidity above 20 percent [F25].
 - With two anchors, let them go in the line of the prevailing wind, current or tidal stream, whichever is usually stronger [F12].
 - With a single anchor on good holding ground, with enough cable veered, the ship rides easily in bad weather [F13].
 - After a collision or accident, give the person in charge of the other boat the name of your craft and the port she belongs to [F19].
-- Carry 200 feet of one-inch line in the boat. No load or sea condition is given for this amount [F23].
+- For a motor boat, the equipment list includes 200 feet of one-inch line. No load or sea condition is given for this amount [F23].
 - On the charts described in this document, soundings are in fathoms, except on tinted areas where they are in feet, all showing depth at mean low water; read each chart's own legend [F20].
 - When entering, leave a red buoy to starboard and a black buoy to port [F21, F22].
 - Check that the chart is of recent issue, or bears corrections of recent date, before relying on it for a landing or passage [F24].
@@ -82,7 +82,7 @@ Rot from fungus is mainly due to wood humidity above 20 percent [F25].
 ## Test it yourself
 Test: whether the seam crack is narrower than 1/32 inch, which decides between Masticon and oakum.
 1. Judge whether the crack is narrower than 1/32 inch; the page gives this threshold but no gauging method [F33].
-3. If the crack is 1/32 inch or wider, do not use Masticon [F33]. Caulk with oakum only where leakage is caused by a poor joint [F35].
+3. If the crack is 1/32 inch or wider, do not use Masticon [F33]. Caulk with oakum where leakage is caused by a poor joint [F35]; the page notes this is otherwise unnecessary but can avoid problems when the canoe is delivered far from the boatyard [F35].
 4. If the crack is narrower than 1/32 inch, Masticon putty may be used, but it has limited elasticity [F33].
 
 ## Write down

@@ -17,7 +17,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Boiling water reaches 212°F and suits foods at pH 4.6 or lower. A pressure canner reaches 240°F for low-acid foods at 1,000 ft or lower. [F16, F43, F15]
 - Low-acid foods need 20 to 100 minutes at 240 to 250°F, depending on food, packing, and jar size. [F4]
 - Vent a pressure canner for 10 minutes before pressurizing. Allow it to cool at room temperature until fully depressurized; do not cool it with water. [F6, F7]
-- Use a tested recipe and follow it exactly. At and above 1,000 ft, boiling-water times increase and pressure canners need higher pressure. [F136, F8, F9]
+- Use a tested recipe and follow it exactly. Above 1,000 ft, boiling-water times increase, and pressure canners need higher pressure (weighted and dial gauges are adjusted differently). [F136, F8, F9]
 
 ## Dangers
 - Botulism toxin can be fatal if swallowed or absorbed through the skin. Avoid contact with suspect food. [F25]
@@ -35,8 +35,8 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Meat, poultry, seafood, or any vegetable, including zucchini | Pressure can it, even if mixed with tomato sauce | F1, F13, F47 |
-| Measured pH 4.6 or lower (not meat, poultry, seafood, or vegetables) | Boiling-water bath is allowed at sea level; above 1,000 ft, processing time must be increased (see altitude row) | F43, F16 |
+| Meat, poultry, seafood, or low-acid vegetables, including zucchini | Pressure can it, even if mixed with tomato sauce | F1, F13, F47 |
+| Measured pH 4.6 or lower (not meat, poultry, seafood, or low-acid vegetables) | Boiling-water bath is allowed at sea level; above 1,000 ft, processing time must be increased (see altitude row) | F43, F16 |
 | Many modern tomato varieties need added acid: add bottled lemon juice or vinegar, 1 tablespoon per pint, double for quarts. Lemon juice or citric acid also works | F45, F46, F3 |
 | Jam in sterile jars, or in unsterile jars | Sterile: process 5 minutes. Unsterile: process 10 minutes | F31, F32 |
 | Altitude above 1,000 ft | Boiling water: add time. Pressure: raise pressure. Exact rules are in the altitude section | F20, F49, F9 |
@@ -45,7 +45,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 ## Which foods need pressure and which are safe in boiling water
 1. Low-acid foods have pH above 4.6. They include red meats, seafood, poultry, milk, and all fresh vegetables except most tomatoes. [F28]
 2. Soups, stews, and meat sauces must be pressure canned. [F14]
-3. Boiling-water processing is for acid products (pH 4.6 or lower), such as fruit, tomatoes, sauerkraut, and jams. [F57, F31]
+3. Boiling-water processing is for acid products (pH 4.6 or lower), such as fruit, sauerkraut, and jams; tomatoes qualify only if their pH is 4.6 or lower, otherwise acidify them (see item 4). [F57, F31]
 4. Acidify tomatoes whose pH may be slightly above 4.6, and figs, to pH 4.6 or lower with lemon juice or citric acid before boiling-water processing. [F3, F29]
 5. Tomato juice with considerable pulp goes in a boiling-water bath. [F59]
 6. Fill sliced apples with hot slices and hot syrup or water, leaving 1/2-inch headspace. [F5]
@@ -61,21 +61,21 @@ From a larger AI model's general knowledge, not from a quoted source.
 7. Green beans with garlic, lemon juice and zest, packed in hot chicken or vegetable broth: pressure canner only, 25 minutes for quarts, 20 minutes for pints. Never a boiling-water bath: beans are low-acid. (Corrected by the reviewer.) [F18]
 8. Pineapple, hot pack, pints, boiling-water bath, 0 to 1,000 ft: 15 minutes. [F35]
 9. Applesauce, hot water bath, Kerr jars: 15 minutes. [F75]
-10. Jam in a boiling-water bath: 5 minutes in sterile jars, 10 minutes in unsterile jars. [F31, F32]
+10. Jam in a boiling-water bath at 0 to 1,000 ft: 5 minutes in sterile jars, 10 minutes in unsterile jars; add 1 minute per 1,000 ft above sea level. [F31, F32]
 11. Cover jars with 1 to 2 inches of water. Count time only after the water boils over all jars, and maintain a rolling boil throughout processing. [F19, F44, F107]
 
 ## Changes for high places
 - Weighted gauge above 1,000 ft: use 10 lb instead of 5, or 15 lb instead of 10. [F9]
 - Weighted gauge marked 5-10-15 above 1,000 ft: use 15 lb, even though recipes normally call for 10. [F50]
 - Weighted gauge, 1,001 to 2,000 ft: 15 lb. [F21]
-- Dial gauge, 1,001 to 2,000 ft: 11 lb [F21]. Another fact says to raise the dial 2 PSIG at 1,001 to 3,000 ft [F49]. Sea-level meat is also 11 lb [F54]. These facts disagree on the starting value. Follow the tested recipe [F136].
+- Dial gauge, 1,001 to 2,000 ft: 11 lb [F21]. Another fact says to raise the dial 2 PSIG at 1,001 to 3,000 ft [F49], an increase over the recipe's pressure (its example starts at 10 PSIG). Sea-level meat is also 11 lb [F54]. The altitude values in these pages do not match, so follow the tested recipe [F136].
 - Mexican tomato sauce, dial gauge: 11 lb at 0 to 2,000 ft, 12 lb at 2,001 to 4,000 ft, 13 lb at 4,001 to 6,000 ft, 14 lb at 6,001 to 8,000 ft. [F34]
 - New pressure canning equipment: do not exceed 15 PSI. [F42]
 - Boiling-water processing at 1,001 to 3,000 ft: add 5 minutes. [F20]
-- Boiling suspect food: boil 10 minutes below 1,000 ft; at 1,000 ft and above, add 1 additional minute per 1,000 ft of elevation. [F8]
+- Boiling suspect food: boil 10 minutes below 1,000 ft; at 1,000 ft and above, add 1 additional minute per 1,000 ft of elevation. Applies to low-acid and tomato foods not canned per USDA-endorsed recommendations, even without signs of spoilage. Even a taste of food containing this toxin can be fatal. [F8]
 - Jam in a boiling-water bath: add 1 minute per 1,000 ft above sea level. [F33]
 - Tomatoes in a boiling-water bath at 5,000 ft: 35 minutes becomes 45 minutes. [F48]
-- Older rules that conflict with the rules above: add 10% time per additional 500 ft above 1,000 ft for water bath canning, not pressure cooker [F79], or for pressure cooker canning above 2,000 ft add 1 lb per additional 2,000 ft [F80].
+- Other rules that conflict with the rules above: add 10% time per additional 500 ft above 1,000 ft for water bath canning, not pressure cooker [F79], or for pressure cooker canning above 2,000 ft add 1 lb per additional 2,000 ft [F80].
 
 ## Checking seals, spotting spoiled jars, and making doubtful food safe
 1. Let hot jars cool upright on several thicknesses of cloth, away from drafts. [F82]
@@ -86,13 +86,13 @@ From a larger AI model's general knowledge, not from a quoted source.
 6. Discard any jar that is unsealed, has a bulged lid, or needs a can opener to open. [F23]
 7. When opening a jar, check for off-odor, mold, or foam. Destroy the food if there are any signs of spoilage. [F37]
 8. Place sealed home-canned jars showing spoilage in a garbage bag, secure it, and put it in regular trash or a landfill so no human or animal contacts the food. Handle suspect low-acid or tomato jars as botulinum toxin risks; detoxify unsealed, open, or leaking jars before disposal. [F24]
-9. Store in a cool, dark place with bands removed, and use within one year. [F38, F26]
-10. Boil low-acid and tomato foods not canned by USDA-endorsed methods, even with no spoilage signs. [F11, F39]
+9. Store in a cool, dark place with bands removed; for best eating quality and nutritive value, use within one year. [F38, F26]
+10. Boil low-acid and tomato foods not canned by USDA-endorsed methods, even with no spoilage signs: at altitudes below 1,000 ft, boil 10 minutes, adding 1 minute per additional 1,000 ft. [F11, F39]
 
 ## Old methods that are now known to be dangerous
 - Open-kettle canning is not recommended. Never use it for vegetables. [F12, F138, F98]
 - Boiling-water processing of meat, poultry, seafood, or vegetables risks botulism. [F13]
-- Water-bath beets for 1 hour [F104] and Brussels sprouts for 1.5 hours [F105] conflict with the pressure rule for vegetables. [F1]
+- Water-bath beets in quart jars (with 1 tsp salt per jar) for 1 hour [F104] and Brussels sprouts for 1.5 hours, following the spinach rule (not in excerpt) [F105], conflict with the pressure rule for vegetables. [F1]
 - Ovens, microwave ovens, and dishwashers are not for processing freshly filled jars. [F40]
 - Do not use paraffin or wax seals on jellies or other sweet spreads. [F41]
 

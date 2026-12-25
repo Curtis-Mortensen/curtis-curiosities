@@ -9,12 +9,13 @@
 From a larger AI model's general knowledge, not from a quoted source.
 
 - Do not eat grain with hard, dark purple grains in it. That is ergot, and it is poisonous.
+- Some trials used factory pesticides. This card is not a guide to using them safely, and most communities will have none. Look first for the weeding, rotation and clean-seed steps.
 
 ## Short answer
 - In southern Odesa oblast, winter wheat under strong drought (HTK 0.51) yielded 1.4 t/ha, 44% below the long-term average [F51]. Under very strong drought (HTK 0.39–0.25) it yielded 0.7–0.8 t/ha [F52]. On irrigated wheat farms in semi-arid and warm-temperate regions, conventional farms average about 3 t/ha and leading farms up to 12 t/ha; these are field observations, not guaranteed yields [F6].
-- On irrigated wheat, use the dual-stage protocol: broadcast 100 kg/ha with base fertilizer, disk it in, then drill 150–180 kg/ha [F1].
+- On irrigated wheat, use the dual-stage protocol: broadcast 100 kg/ha with base fertilizer, disk it in, then drill 150 kg/ha; the Persian table allows up to 180 kg/ha only for late Azar sowings [F1].
 - Sow 3–5 cm deep on irrigated wheat, to insulate the crown against winter freeze [F2]. For drilled seed on light, dry soil, an old drilling text advises at least 2 inches (about 5 cm) [F69].
-- Irrigate at four stages: pre-emergence soaking, tillering, heading/flowering and grain filling [F4]. For winter wheat, keep soil moisture at about 70–80% of field water capacity [F48]; excess moisture, especially on heavy soils, can impair root aeration and favor fungal disease [F48].
+- On irrigated wheat, irrigate at four stages: pre-emergence soaking, tillering, heading/flowering and grain filling; the source gives no water amount per irrigation [F4]. For winter wheat, keep soil moisture at about 70–80% of field water capacity [F48]; excess moisture, especially on heavy soils, can impair root aeration and favor fungal disease [F48].
 
 ## Dangers
 - In irrigated semi-arid wheat, dry soil during establishment or tillering can cut stand and yield by up to 30% [F3].
@@ -31,9 +32,9 @@ From a larger AI model's general knowledge, not from a quoted source.
 | If you see or measure this | Do this | Facts |
 |---|---|---|
 | Soil is light and dry at sowing, drilled seed | Sow at least 2 inches (about 5 cm) deep | [F69] |
-| Winter grain, drilled, soil not light and dry | Sow at 1.5 inches (about 3.8 cm), which is better than 2 inches | [F70] |
-| Stand not yet up, or at tillering, and soil is dry | Irrigate and keep moisture adequate | [F3, F4] |
-| Heading has begun | Avoid water stress from heading onward; irrigate at heading/flowering | [F4, F5] |
+| Winter grain, drilled, soil not light and dry | Sow at 1.5 inches (about 3.8 cm), which is better than 2 inches if the soil is uniform; on mixed soil some drills sow too deep and the advantage is lost | [F70] |
+| Stand not yet up, or at tillering, and soil is dry | On irrigated wheat, irrigate and keep moisture adequate; no water amount is given | [F3, F4] |
+| Heading has begun | On irrigated wheat, avoid water stress from heading onward; irrigate at heading/flowering | [F4, F5] |
 | Grain filling and temperatures above 30 °C | Expect lower yield and quality [F50]; grain filling is an irrigation milestone, but the page does not say irrigation offsets the heat loss [F4] | [F4, F50] |
 | Water stands on the field after rain | Drain it; standing water drowns the soil | [F80, F82] |
 | Frame counts show many weeds | Possible measures listed by the authors, not tested here: certified seed, tolerant varieties, deep plowing before sowing, dense or late sowing | [F29, F35] |
@@ -42,7 +43,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Winter wheat begins to germinate at 1–2 °C, but uniform seedlings appear best at 12–20 °C [F45].
 - Under favorable conditions, wheat comes up in 6–8 days [F72].
 - Bunyip wheat can be sown safely a month later than any variety previously sown [F66].
-- Irrigated, method A: broadcast 100 kg/ha with the base fertilizer, work it in with a disc, then drill 150–180 kg/ha [F1].
+- Irrigated, method A: broadcast 100 kg/ha with the base fertilizer, work it in with a disc, then drill 150 kg/ha (up to 180 kg/ha only for late Azar sowings, per the Persian table) [F1].
 - Single-pass drilling at 160–200 kg/ha is the high-density method the page recommends replacing, because it causes intra-row root competition [F1]. The Persian table gives 150 kg/ha drilled, up to 180 kg/ha in late Azar sowings [F1].
 - By hand, broadcast between middle furrows and ridges about 22 feet apart, where ploughing was done correctly, casting seed about 11 feet at a time [F71].
 - Throw broadcast seed away from the field margin so it reaches the edge evenly [F74].
@@ -50,13 +51,13 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Spacing and depth
 - Irrigated wheat: sow 3–5 cm deep to protect the crown from winter freeze [F2].
-- Winter grain: 1.5 inches is better than 2 inches where soil is not light and dry [F70].
+- Winter grain: 1.5 inches is better than 2 inches where soil is not light and dry, if the soil is uniform; on mixed soil some drills bury seed too deep [F70].
 - Most winter wheat roots lie in the top 20–30 cm, though some reach 1–1.5 m [F46].
 
 ## Feeding the soil with manure, compost, ash and legumes
 - Grow winter wheat on fertile, structured soil with pH 6.0–7.5 [F47].
 - Superphosphate: the usual New South Wales dressing is 56 lb per acre [F54]. Doses of 84–112 lb per acre there gave no bigger yields [F55].
-- Victoria averages 56–84 lb per acre, with drier districts needing less [F57]. Small 30 lb dressings gave remarkable results in Victoria, though the per-acre basis is not stated [F56].
+- Victoria probably averages 56–84 lb per acre, with drier districts needing less [F57]. Small 30 lb dressings gave remarkable results in Victoria, though the per-acre basis is not stated [F56].
 - Urine as nitrogen: one pint of human urine, four quarts of cow urine, or one quart of horse urine (horse fed on grain) supplies nitrogen for 60 lb of wheat [F76].
 - Pulverized charcoal saturated with urine is the cheapest useful fertilizer for poor soil [F77].
 - Winter wheat after winter rye yielded 3079 kg/ha, versus 2511 kg/ha after alfalfa cut for hay, in one low-rainfall season [F11].
@@ -74,8 +75,8 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Count weeds with a 1 m² frame thrown 4 times in fields up to 5 decares, 6 times in 5–10 decares, 8 times in 10–20 decares, 12 times in 20–50 decares, and 16 times in larger fields [F35].
 - Start at least 10 m inside the field edge [F36].
 - Rotate crops to reduce weed populations [F30].
-- If you have a sprayer, spray at tillering when weeds have 2–6 leaves [F27]. Calibrate it and avoid spraying too early or too late [F28].
-- Sunn pest adults fly into wheat fields from the second half of March [F40]. A female lays 180–300 eggs [F38]. Nymphs hatch in 7–10 days [F39] and reach adulthood in 30–40 days [F42].
+- If you use a herbicide, spray at tillering when weeds have 2–6 leaves, under suitable climate and soil conditions, with a well-calibrated sprayer [F27]. Avoid spraying too early or too late [F28]. The page gives no herbicide dose and warns of herbicide resistance, so rotate crops and herbicides [F27].
+- Sunn pest adults fly into wheat fields in the Fergana Valley from the second half of March [F40]. A female lays 180–300 eggs [F38]. Nymphs hatch in 7–10 days [F39] and reach adulthood in 30–40 days [F42].
 - Check kernels for smut's black, greasy material [F79].
 
 ## Yields to expect with poor and good care, and which varieties did best
@@ -98,8 +99,8 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Test it yourself
 Test 1: sowing depth (dibble test). Tools: a way to make 14 holes 1 inch deep, 14 wheat kernels, mellow soil.
-1. Pick mellow, moderately fertile ground [F75].
-2. Make 14 holes, each one inch deep [F75].
+1. In an 1867 test, the plot ground had only moderate fertility and was mellow [F75].
+2. In an 1867 depth test, one row of 14 kernels was dibbled 1 inch deep; deeper rows were compared [F75].
 3. Drop one kernel into each hole [F75].
 4. Fill each hole with mellow soil [F75].
 - Under favorable circumstances, wheat comes up in six or eight days; in warm, moderately moist soil, about one week [F72].
@@ -107,7 +108,7 @@ Test 1: sowing depth (dibble test). Tools: a way to make 14 holes 1 inch deep, 1
 Reading: The fact gives no pass mark and no error rate. It tests only 1-inch depth, so testing other depths would need separate holes.
 
 Test 2: weed count. Tools: a 1 m² frame.
-1. Throw the frame 4 times in fields up to 5 decares, 6 times in 5–10 decares, 8 times in 10–20 decares, 12 times in 20–50 decares, 16 times in larger fields [F35].
+1. Throw a 1 m² frame 4 times in fields up to 5 decares, 6 times in 5–10 decares, 8 times in 10–20 decares, 12 times in 20–50 decares, 16 times in larger fields [F35].
 2. Start at least 10 m inside the field edge [F36].
 3. Count broad-leaved weeds as whole plants and narrow-leaved weeds by their stems [F37].
 

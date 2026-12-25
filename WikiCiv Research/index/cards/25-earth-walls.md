@@ -35,7 +35,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Blocks erode in the spray test | Add a small amount of lime, cement or asphalt, then retest strength and absorption | F10 |
 | Stabilized block: wet compressive strength under half its dry strength | Treat the stabilization as inefficient | F26 |
 | Wall height ÷ thickness at or above 18 | Thicken the base to at least height ÷ 18 | F43, F44 |
-| Wall surface hit by runoff from roofs | Install gutters with down spouts | F76 |
+| Wall surface hit by concentrated, continuous streams of roof runoff | Install gutters with down spouts (recommended) | F76 |
 
 ## Field tests for choosing soil
 - Wet shaking test: moisten an egg-sized ball of soil made of medium sand and finer. If water reaches the surface in 5 to 10 taps, the reaction is rapid. [F1]
@@ -60,8 +60,8 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Lay a wooden bond beam over a thin layer of mortar on the last course. [F9]
 - Example only: a ring beam at the 23rd course of a classroom design. [F32]
 - Bamboo-strip mesh in mud brick raised compressive strength 30%, shear 96%, and energy absorption 195%. Jute thread raised them 40%, 102% and 314%. These were not verified for other soils or builds. [F99, F100]
-- Peru's E.080 standard for adobe spaces horizontal reinforcement 40 cm transversely, 18 cm longitudinally, and 35 cm vertically. This is cited, not tested. [F114]
-- Welded mesh: mark a 30 cm grid, drill 5/16 in holes at each intersection, pass tie wire through both faces, and lap mesh 60 cm where fixed. [F162, F163, F161]
+- Peru's E.080 standard for adobe specifies horizontal reinforcement of Arundo donax (diameter 25 mm) every 40 cm transversely, 18 cm longitudinally, and 35 cm vertically. This is cited, not tested. [F114]
+- Welded mesh (as used on adobe house V1, following NTC 2004): after a first 1:3 cement-sand mortar coat at least 1 cm thick, mark a 30 cm grid, drill 5/16 in holes at each intersection, pass tie wire through both faces, and lap mesh 60 cm where fixed. [F162, F163, F161]
 - Connect bamboo poles to the timber ring beam with wire loops. [F94]
 - In an analytical model, mesh-reinforced render cut lateral displacement by up to 8 mm (about 45%). [F166]
 
@@ -71,13 +71,11 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Lime wash: 1 volume slaked lime in 1 to 3 volumes water, in at least two layers. Renew it annually. [F36]
 - Cement and lime slurry: equal parts cement and lime, mixed to a thick liquid. Moisten the wall, then brush on two coats 24 hours apart. Use only on walls suited to slurry; earth walls that shrink and swell are a problem (source text cut off). [F14, F12]
 - Three-layer render: apply the second coat at least 2 days after the primer, 8 to 20 mm thick. Spray water morning and/or evening for the first few days. Do not render in very cold or very hot weather, driving rain, direct sun, violent wind, or very dry conditions. [F33, F34]
-- Cement or hydraulic lime render: only at low dosages, about 1 binder to 5–10 sand, not stiff; stiff renders should not be used outside. [F37]
 - Lime-earth render on lime- or cement-stabilized walls: 1 lime to 5–10 earth. [F46]
 - Earth render: use soil with 50% less clay than the wall soil. [F47]
 - Mud coating protects adobe from heavy rain and erosion. [F150]
 
 ## Testing blocks and walls by hand
-- For the wet compressive strength test, dry blocks at 40 °C in a ventilated oven until their mass is constant, and use blocks at least 3 weeks old. [F58, F60]
 - Compare wet and dry compressive strength. Wet below half of dry means the stabilization is inefficient. [F26]
 - Break at least 5 blocks to find characteristic strength. Report the average of at least 3 tests on the same lot. [F25, F64]
 - Bending test: load the plate at 250 kg per minute until the block fails. Multiply the bending strength by 5 to estimate minimum compressive strength. [F28, F29]

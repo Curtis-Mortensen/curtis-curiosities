@@ -16,7 +16,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Mark a circular shape on the block, then work the wood to that shape with a hand axe [F3].
 - Orient the grain: longitudinal direction parallel to the axis, radial direction normal to the growth rings, tangential direction parallel to the rings [F6].
 - Reference wheel size: radius 0.17 m (diameter 0.34 m) in a spruce model [F7].
-- Oil-soaked bearings: heat until only single streams of pin-size bubbles rise, which may take 30 min to 2 h, then cool overnight [F35, F36].
+- Oil-soaked bearings: heat until only single streams of pin-size bubbles rise, which may take 30 min to 2 h depending on the wood's moisture content, then stop heating and cool overnight if possible. If the oil gets too hot after the bubbles stop, the wood chars and the bearings are ruined [F35, F36].
 
 ## Dangers
 - Handle a container of hot oil with great care [F38].
@@ -29,10 +29,10 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Timber has cracks | Reject it; choose timber free from cracks | F30 |
 | Bearing timber will be oil-soaked | Use dry wood, taken from the main trunk just below the first branch, where it is hardest | F28, F29 |
 | Bearing is split-block | Cut square timber lengthwise into two halves and clamp firmly before drilling the axle hole | F33 |
-| Bearing is bush-type | Drill radial lubrication holes and fill them with animal fat, soap or tallow (grease is an excellent alternative). For block-type bearings, do not drill radial holes | F41, F42 |
+| Bearing is bush-type | Drill radial lubrication holes (Pearson recommends them for bush type only) and fill them with animal fat, soap or tallow (grease is an excellent alternative). For block-type bearings, do not drill radial holes | F41, F42 |
 | Single streams of pin-size bubbles rise to the oil surface | Stop heating; let the blocks cool in the oil overnight | F35, F36 |
 | Bubbles have ceased but the oil is still getting too hot | Wood turns to charcoal and the bearings will be ruined; the page gives no remedy | F37 |
-| Choosing between a separate wheel-and-axle and a one-piece wheelset | In the paper's spruce FE model the separate assembly peaked at 0.43 vs 0.56 for one-piece; model result only, not a physical test. Bearing hole slightly larger than axle (physics model) | F9, F10, F11 |
+| Choosing between a separate wheel-and-axle and a one-piece wheelset | In the paper's spruce FE model the peak Tsai–Hill index on the axle was 0.43 for the separate assembly vs 0.56 for one-piece; model result only, not a physical test. Bearing hole slightly larger than axle (physics model) | F9, F10, F11 |
 
 ## Choosing and seasoning wood for hub, spokes and rim
 - Use oak; hand-carve from an entire cross-section [F1].
@@ -78,8 +78,7 @@ Tools: a 20-litre drum with used engine oil [F34], or a metal container with com
 
 1. If the timber is not self-lubricating, choose a dry block with no cracks from the main trunk just below the first branch, where the hardest wood is found [F28, F29, F30].
 2. Saw it into an oblong block somewhat larger than the finished outside diameter, and bore a centre hole the size of the journal [F31].
-3. Fill the drum three-quarters full with oil and bring it to the boil over the open fire [F34].
-4. Place the blocks in the oil. Keep heating until only single streams of pin-size bubbles rise to the surface. The 30 min to 2 h range, depending on wood moisture, is given only for groundnut oil [F35]; the source gives no time for used engine oil.
+3. Fill the drum three-quarters full with used engine oil and bring it to the boil over the open fire [F34].
 5. Stop heating at that point, and let the blocks cool in the oil overnight [F36].
 6. Handle the hot oil container with great care throughout [F38].
 

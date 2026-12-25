@@ -48,7 +48,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Spacing and depth
 1. Drilling: set the drill teeth to sow no deeper than 2 inches [F50]. Where soil is mellow in some places and hard in others, drills can sow too deep; 1.5 inches is better for winter grain [F50].
-2. Light, dry soil: sow no shallower than 2 inches [F51]. Drill teeth are set to no more than 2 inches [F50]; the page does not give one depth that satisfies both.
+2. Light, dry soil: sow no shallower than 2 inches [F51]. Drill teeth are set to no more than 2 inches [F50], so a depth of exactly 2 inches satisfies both.
 3. Heavy, close soil: cover the seed with less soil than in a light or sandy soil [F52].
 4. Conventional drilling in the trial: plough to 20 cm and sow with 12 cm row spacing [F8].
 5. Hand broadcast between ridges 22 feet apart, if the ploughing was done correctly: cast about 11 feet at a time; the author walks about midway from each edge of the strip, though he says where a sower walks matters little if the grain is spread evenly [F54].
@@ -78,7 +78,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Septoria can survive on surface straw for up to 18 months. Ploughing residues under reduces survival [F11].
 - Days with −2°C in winter reduce Septoria infection risk, according to observations in Britain [F12].
 - Mildew shows as a white coating of minute fungi in spots on the straw [F58].
-- Smut: pickle seed in formalin at 1 lb to 45 gallons of water before sowing [F38].
+- Smut: pickle seed in formalin at 1 lb to 45 gallons of water before sowing; the source is OCR text reading 'i lb.', so verify this dose against the original before use [F38].
 - Wheat after wheat has a poorer phytosanitary state (weeds, diseases) and worse agrophysical soil properties, which the Poltava source names as the main causes of yield loss [F28].
 
 ## Yields to expect with poor and good care, and which varieties did best
@@ -98,7 +98,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 Tool: a 1 m length marker and a count sheet.
 1. Choose one row of the sown crop and mark a 1 m length along it [F5].
 2. Count the emerged plants along that 1 m [F5].
-3. Convert to plants per m². The source says the count was converted to plants/m² but does not give the method. Multiplying by 1 ÷ 0.12 (about 8.3) is an outside calculation assuming 12 cm row spacing, the spacing listed for the KS (conventional) treatment [F5, F8].
+3. Convert to plants per m². The source says the count (plants counted along a 1 m row) was converted to plants/m² but does not give the conversion method or the row spacing used. Table 3 lists row spacing per treatment (KS: 12 cm), so one spacing cannot be assumed for all treatments [F5, F8].
 4. Compare the result with the trial's 309 viable kernels/m² at 190 kg/ha seed, which assumed 59 g thousand-kernel weight and 95% germination [F4]. The trial did its count on 31 October 2012 [F5].
 
 ## Write down

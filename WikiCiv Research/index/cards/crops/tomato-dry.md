@@ -17,15 +17,14 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Protected ground (transitional turnover, weak light) near Makhachkala: sow in the first half of August, then transplant in the first and second ten-day periods of September [F36, F37]. In a Senegal industrial itinerary, transplanting ran 1 October to 30 November [F30].
 - In the Senegal industrial itinerary, plant 0.25 m apart in a single row, with 1.2 m between rows, about 33,000 plants per hectare [F30].
 - Yield without irrigation or fertiliser was 26.9 t/ha for Ingulets [F3]. Organic fertiliser gave 29.1 t/ha, unirrigated [F3]. Mineral fertiliser with 80% irrigation added 44.7 t/ha over unfertilised, unirrigated plots (28.7 t/ha); variety not specified for this figure [F5].
-- At 70% pre-irrigation without fertiliser, the irrigation norm was 919.3 m³/ha and total water use was 3017.6 m³/ha [F1]. Where irrigation is possible, use it to keep soil moisture constant; mulching, which helps keep moisture even, is an effective preventative [F47, F48].
-- For leaf spot or late blight, spray 4-4-50 Bordeaux mixture as soon as disease appears, repeating at the intervals and counts given for each disease [F52, F53]. For late sprayings where fruit sediment is undesirable, use ammoniacal copper carbonate solution [F52].
+- At 70% pre-irrigation without fertiliser, the irrigation norm was 919.3 m³/ha and total water use was 3017.6 m³/ha [F1]. Where irrigation is possible, use it to keep soil moisture constant. For blossom-end rot control in the home garden, mulching, which helps keep moisture even, is an effective preventative [F47, F48].
+- For leaf spot, spray 4-4-50 Bordeaux mixture as soon as the disease first appears, repeating every 2–3 weeks, 2–5 times depending on danger [F52]. For late blight, spray at first careful observation of the disease, or before the earliest expected date if unfamiliar with it, repeating every 1–3 weeks, 3–6 times [F53]. For late sprayings of leaf spot where fruit sediment is undesirable, use ammoniacal copper carbonate solution [F52].
 
 ## Dangers
 - Corrosive sublimate is a deadly poison if taken internally. Handle it with extreme caution [F55].
 - Never use a sprayer that was previously used for 2,4-D weed killer on tomato fungicide [F43].
 - In wet weather, late blight can collapse a whole plant within two or three days [F61].
 - Avoid planting tomatoes unusually early in cold soils, since first fruits may develop blossom-end rot [F50].
-- Excess nitrogen can cause point rot and cracking [F64].
 
 ## The fork
 
@@ -34,7 +33,6 @@ From a larger AI model's general knowledge, not from a quoted source.
 | Irrigation water is available | Irrigate to keep soil moisture constant; uneven moisture is closely related to blossom-end rot. Mulching helps keep moisture even and is an effective preventative. | F47, F48 |
 | Leaf stalks bend down and hang, and leaves turn pale and thin like paper, or cool humid weather | Start 4-4-50 Bordeaux at first careful observation or before the earliest expected date. Repeat every 1–3 weeks, 3–6 times. | F25, F23, F53 |
 | Numerous pin-head brown spots on the lower leaves | Spray 4-4-50 Bordeaux as soon as spots appear. Repeat every 2–3 weeks, 2–5 times depending on danger. | F62, F52 |
-| Brown streak under the bark of the main stem when sliced near the soil line | Treat as Fusarium wilt. Rotation is of little value because the fungus lives many years in soil; use resistant varieties (Manalucie, Homestead, Indian River, Roma). For field setting generally, avoid ground with diseased plants for at least three years. | F45, F57 |
 | Dirty milky liquid oozes from a cut stem under pressure | This is bacterial wilt, not Fusarium. Do not treat it as Fusarium. | F65 |
 | Leaves deformed and thread-like, fruit small, in hot dry districts | Remove weed hosts for at least 150 feet around the garden or greenhouse. | F26, F27, F51 |
 | Tomato leaf miner moths present | In the trial, traps were installed 30 days after transplanting: place 40 delta sticky traps with TLM lure per hectare and replace lures every 15 days. | F16, F15 |
@@ -62,8 +60,8 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Earth up soil around the plant base after transplanting [F9].
 
 ## Water: when it matters most, and how much
-- At 70% НВ drip irrigation without fertiliser: irrigation norm 919.3 m³/ha, total water use 3017.6 m³/ha [F1].
-- At 80% НВ drip irrigation with organic fertiliser: 39 m³ per tonne of fruit, the lowest of all treatments [F2].
+- At 70% НВ irrigation without fertiliser: irrigation norm 919.3 m³/ha, total water use 3017.6 m³/ha [F1].
+- At 80% НВ irrigation with organic fertiliser: 39 m³ per tonne of fruit, the lowest of all treatments [F2].
 - For blossom-end rot control, where irrigation is possible, irrigate to keep soil moisture constant [F47].
 - Mulch to keep soil moisture level. It is an effective preventive against blossom-end rot [F48].
 
@@ -74,7 +72,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Johnsongrass: 58% of fields, 4.06 plants/m² [F13].
 - Redroot amaranth: 56% of fields, 4.63 plants/m² [F10].
 - Dodder: 61% of fields, 1.61 plants/m² [F14].
-- Average weed density across fields was 1.15 plants/m² [F8].
+- Average weed density across fields was 1.15 (counted as 'adet'; the per-m² basis is not stated here) [F8].
 - Hoe or cultivate no closer than one foot from plants to avoid pruning roots [F46].
 
 **Pests:**
@@ -83,10 +81,10 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Season-average foliage damage was 38.18% in delta sticky trap plots and 71.82% in control [F18].
 
 **Diseases:**
-- Rhizoctonia black leg reached 25–30% of plants at seedling stage with soil crusting and 60–70% humidity [F22].
-- Late blight starts during flowering [F24]. In greenhouses in cool, humid weather it affected up to 30–40% of plants [F23].
+- Rhizoctonia black leg reached an overall 25–30% at seedling stage with soil crusting and 60–70% humidity [F22].
+- Late blight mainly starts during flowering [F24]. In greenhouses in cool, humid weather it affected up to 30–40% of plants [F23].
 - Mosaic: leaves deformed and thread-like, fruit small. Most common in hot, dry Termiz and Angor [F26, F27].
-- Fusarium infection occurs only when soil reaches 75–85°F [F44].
+- Fusarium infection occurs only when soil temperatures reach 75–85°F; the fungus can live in soil for many years, and resistant varieties should be planted where it occurs [F44].
 - Cladosporium leaf mould is more likely in poorly ventilated greenhouses with incorrect practice [F29].
 
 ## Yields to expect with poor and good care, and which varieties did best

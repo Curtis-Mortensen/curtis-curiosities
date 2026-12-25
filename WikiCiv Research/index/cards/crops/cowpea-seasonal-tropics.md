@@ -12,7 +12,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Short answer
 - Plant so the crop matures in dry weather, which gives high yield and good seed [F71]. Early-maturing types can escape rain that stops from March in dry-season crops in the Cerrado [F50].
-- Sow about 10 seeds per linear metre of furrow, 3 cm deep [F1]. Across a hectare, 15–30 kg of seed is needed, depending on variety [F70].
+- In one Nicaragua trial, 10 seeds per linear metre of furrow were sown 3 cm deep [F1]. Across a hectare, 15–30 kg of seed is needed, depending on variety [F70].
 - For cv BR 17 Gurguéia under the MAPA (2006) recommendation, use 0.5 m between rows and 0.25 m between holes, thinned to about two plants per hole [F20, F14].
 - Give 3–5 irrigations totalling 4,000–5,000 m³/ha, with most water at sowing, flowering and pod filling [F5, F6]. Amounts depend on air temperature, soil water-holding capacity and irrigation system; excess water harms the crop [F5].
 - Expect 300–400 kg/ha with low inputs in the Brazilian Northeast, and largely 1,500–2,000 kg/ha in field trials in Africa and Latin America, with some over 3,000 kg/ha [F26, F58].
@@ -32,18 +32,18 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 | If you see or measure this | Do this | Facts |
 |---|---|---|
-| Soil dry at sowing, flowering or pod filling | Irrigate most at these stages. Keep soil at 65–70% of field capacity. | F6, F45 |
+| Soil dry at sowing, flowering or pod filling | Irrigate most at these stages. In a Catalão, GO trial, supplementary irrigation kept soil at 65–70% of field capacity. | F6, F45 |
 | Bush plants with uniform maturity, most pods dry | Harvest all at once. Pull plants by hand early in the morning while pods are moist. | F64, F65 |
-| Vining or indeterminate plants, uneven maturity, 50% of plants with dry pods | Pick in 2–3 passes. In one trial, harvest began when 50% of plants had dry pods and was done in 3 picks every 8 days. | F76, F10 |
+| Vining or indeterminate plants, uneven maturity | Pick dried pods by hand in 2–3 passes, as soon as pods are fully mature and dry to limit field infestation. In one trial, harvest began when 50% of plants had dry pods and was done in 3 picks every 8 days. | F76, F10 |
 | Pod-sucking bugs on green pods | Plant tolerant cultivars and spray recommended insecticides. | F74 |
-| Hairy caterpillar about 25 days after sowing | Spray Monarca at 1 litre per hectare. | F8 |
-| Nitrogen-poor soil | Give a starter dose of about 15 kg N/ha as NPK 15:15:15 (2 bags) at sowing; too much nitrogen gives lush growth and poor grain yield. One trial used 10-30-10 at 129.39 kg/ha in the furrow bottom at sowing as its general fertilizer. | F72, F4 |
+| Hairy caterpillar about 25 days after sowing | Apply Monarca at 1 litre per hectare (used at 25 days after sowing in a Finca El Plantel trial). | F8 |
+| Nitrogen-poor soil | Give a starter dose of about 15 kg N/ha as NPK 15:15:15 (2 bags); too much nitrogen gives lush growth and poor grain yield. One trial used 10-30-10 at 129.39 kg/ha in the furrow bottom at sowing as its general fertilizer. | F72, F4 |
 | Weeds at 30 days after planting | Hand-weed once with a hoe at 30 days after planting. One trial also applied glyphosate at 2.0 kg/ha active ingredient twice before planting. | F24 |
 
 ## When to sow or plant, and how much seed
 - Prepare the soil with one plowing and two light harrowings, the second just before sowing [F17].
 - An irrigated trial was sown in September 2006 at Embrapa Meio-Norte, Teresina, Piauí [F19].
-- Sow about 10 seeds per linear metre of furrow [F1], or about 15 seeds per metre [F41], which was thinned to 10 plants per metre 15 days after sowing.
+- Sow about 10 seeds per linear metre of furrow [F1], or about 15 seeds per metre [F41], which was thinned to 10 plants per metre 15 days after emergence [F41].
 - In holes opened with a hoe, sow four seeds per hole, then thin to two plants per hole 15 days after sowing [F16].
 - Alternatively, place three seeds per planting point, then leave one plant per final site [F31].
 - Before sowing, mix 500 g of rhizobia inoculant with each 50 kg of moistened seed, and sow right away [F18].
@@ -58,9 +58,9 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Furrows tested at 0.40–1.20 m apart [F2]. In one trial, 1.20 m gave the most pods per plot (pod count only) [F3].
 
 ## Feeding the soil with manure, compost, ash and legumes
-- Inoculant: 500 g per 50 kg of seed [F18]. In an irrigated Teresina trial, strain BR 3262 averaged 1,823.92 kg/ha and BR 3267 averaged 1,637.08 kg/ha [F28]. They raised yield 38.86% and 24.63% over a control with no nitrogen and no inoculation [F29].
-- Mineral nitrogen reference: 40 kg/ha at planting plus 40 kg/ha top-dressed 30 days after planting [F21].
-- Alternative: side-dress about 20 kg/ha of N as urea at 25 days after emergence [F43].
+- Inoculant: 500 g per 50 kg of moistened seed, mixed in the laboratory before sowing [F18]. In an irrigated Teresina trial, strain BR 3262 averaged 1,823.92 kg/ha and BR 3267 averaged 1,637.08 kg/ha [F28]. They raised yield 38.86% and 24.63% over a control with no nitrogen and no inoculation [F29].
+- Mineral nitrogen reference: in a Teresina trial, non-inoculated control (N80), 40 kg/ha at planting plus 40 kg/ha top-dressed 30 days after planting [F21].
+- In a Catalão, GO, 2008 trial: side-dress about 20 kg/ha of N as urea at 25 days after emergence [F43].
 - Manure, for row crops in monoculture: return all residues and add about 30 metric tons/ha or more per year. This is not specific to cowpea [F59].
 - Green manure: plow cowpea under around flowering. No harvest is taken. The effect is short-lived in tropical conditions, and the crop may use soil moisture the next crop needs [F60].
 
@@ -73,7 +73,7 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Weeds, pests and disease: signs, losses, and control by hand
 - Weeds: in a Teresina trial, two pre-plant glyphosate applications (2.0 kg/ha active ingredient), then one hand weeding with a hoe at 30 days after planting [F24].
-- Hairy caterpillar (*Estigmenea acrea*): spray Monarca at 1 litre per hectare about 25 days after sowing [F8].
+- Hairy caterpillar (*Estigmenea acrea*): apply Monarca at 1 litre per hectare about 25 days after sowing, in a Finca El Plantel trial [F8].
 - Pod-sucking bug Anoplocnemis curvipes: green pods shrivel and dry early; losses vary from 30 to 70% [F73]. Plant tolerant cultivars and spray with recommended insecticides [F74].
 - Powdery mildew (Erysiphe polygoni), scored 1 (no symptoms), 3 (slight), 5 (moderate), 7 (severe) or 9 (very severe) [F46]. In one Cerrado trial with complementary irrigation, symptoms appeared from about 45 days after emergence [F47].
 - Stored seed: store only well-dried, cleaned seed (safe moisture 7–8%). Pack cowpea in PICS bags to reduce cowpea weevil damage [F75, F79]. Clean the store before loading and burn old residues [F79].

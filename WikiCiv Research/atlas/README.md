@@ -49,9 +49,9 @@ In the bean test, Portuguese and Spanish papers were as rich as English ones. Ad
 ## What to do next, in order
 
 1. **Have experts check the 25 life cards** (48 to 72), most of all the medical ones. They are written, but reading them turned up unsafe advice that came straight from the books, and only a person who does the work can find the rest. A new card costs about 240,000 Haiku tokens in all.
-2. **Read the best foreign works.** The [world map](world/README.md) lists 10,552 titles that look directly usable. Start with crop trials in the climates we lack, from the languages that open well: Thai, Vietnamese, Turkish, Ukrainian and Indonesian.
+2. **Read the best foreign works.** The [world map](world/README.md) lists 11,454 titles that look directly usable. The crop trials now feed [76 crop cards](../index/crop-cards.md). Next come animals, building and health.
 3. **Save the local archives before they vanish.** Start with the 195 practical ones in [keepers.csv](world/keepers.csv).
-4. **Fill the trades by title.** Blacksmith, wheelwright, harness, foundry and boat books exist, but the automatic search missed them. 226 thin topics still have no promising title at all.
+4. **Fill the trades by title.** Blacksmith, wheelwright, harness, foundry and boat books exist, but the automatic search missed them. Fourteen such topics now have a [card from a hand-chosen shelf](../index/README.md), and these numbers were counted before that. 226 thin topics still have no promising title at all.
 5. **Keep the pictures.** Save the page images for the 239 books that depend on drawings.
 6. **Change the approach for Organization.** Handbooks are nearly absent (71 of 98 topics are thin). Papers gave the better results, together with case histories.
 7. **Have people check.** One nurse, one builder and one farmer reading ten cards each would tell us more than another million tokens.
@@ -66,7 +66,7 @@ In the bean test, Portuguese and Spanish papers were as rich as English ones. Ad
 
 | File | What it holds |
 |---|---|
-| `world/` | Who knows what, by language and country, with colleges, archives and 36,412 useful titles |
+| `world/` | Who knows what, by language and country, with colleges, archives and 43,389 useful titles |
 | `crops/` | What grows where, planting dates and plant limits, from free public tables |
 | `branches/` | One readable page per branch: every topic, its best books, and what it needs first |
 | `cost-map.csv` | Every topic with its counts, estimates and costs |

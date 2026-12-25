@@ -14,12 +14,12 @@ From a larger AI model's general knowledge, not from a quoted source.
 
 ## Short answer
 - Papua trial at Kampung Desay (variety Cigeulis; 4 m² plots): jajar legowo 4:1 gave about 5.63 t/ha dry milled grain, and conventional planting about 4.98 t/ha [F14, F16].
-- Pre-germinate seed 3 to 4 days before sowing, and sow while the first roots are still short (the length is lost in the scan: the page prints 4 with an inch mark, most likely 1/4 inch), before they grow longer; newly emerged radicles are very sensitive to drought stress [F57, F56].
+- Pre-germinate seed 3 to 4 days before sowing, and sow when the radicles reach the length printed as "4"" (a fraction before it is unreadable in the scan, so 1/4 inch is unconfirmed), before they grow longer; newly emerged radicles are very sensitive to drought stress [F57, F56].
 - Apply urea by field productivity: 200 kg/ha below 5 t/ha, 250 to 300 kg/ha at 5 to 6 t/ha, or 300 to 400 kg/ha above 6 t/ha [F25, F26].
 - On one Ganadera los Sukias farm (direct-seeded flooded rice), hold a 5 to 15 cm water layer from 18 to 22 days after germination until 15 days before harvest [F37, F38].
 
 ## Dangers
-- Nine days of flooding caused stem rot, so plants fell over and died, in a polybag trial [F4].
+- Nine days of flooding caused stem rot, so plants fell over and died, in a polybag trial; the page reports that plant age at flooding interacts with flood length, and the age-specific outcome is not confirmed in the excerpt [F4].
 - Susceptible varieties are damaged after being submerged for one week [F8].
 - Urea applied to flooded paddies is lost readily to air and water flow [F32].
 - Urea absorbs water vapour at about 73% relative humidity; keep it away from damp air [F28].
@@ -45,12 +45,12 @@ From a larger AI model's general knowledge, not from a quoted source.
 2. Soak the remaining seed in clean water for 24 hours [F54].
 3. Incubate it in a warm, shady place for about three days. Moisten the sack several times a day, and turn it daily [F55].
 4. Begin this process 3 to 4 days before sowing [F57].
-5. Sow while the first roots are still short (the length is lost in the scan: the page prints 4 with an inch mark, most likely 1/4 inch), before they grow longer; newly emerged radicles are very sensitive to drought stress, so protect them from drying out [F56].
+5. Sow when the radicles reach the length printed as "4"" (a fraction before it is unreadable in the scan, so 1/4 inch is unconfirmed), before they grow longer; newly emerged radicles are very sensitive to drought stress, so protect them from drying out [F56].
 - Dry-bed nursery seedlings are ready for transplanting from 21 days onward [F61].
-- In the Papua trial, planting ran from 1 December 2020 to 30 April 2021, for one season [F11].
+- In the Papua trial, the study ran for 5 months, from 1 December 2020 to 30 April 2021, as one season [F11].
 
 ## Spacing and depth
-- Transplanted rice: 2 to 3 seedlings per hill at wide spacing stretch seed further than 8 to 10 seedlings per hill at close spacing [F64].
+- Transplanted rice: 2 to 3 seedlings per hill at wide spacing stretch seed further than 8 to 10 seedlings per hill at close spacing; different varieties may need different spacings [F64].
 - Direct-seeding machine: plant seed 2 to 3 cm deep, without ploughing [F33].
 - Polybag trial: thin to 3 plants per polybag at 2 weeks after planting [F2].
 - Papua yields by spacing (dry milled): jajar legowo 4:1 at 5.63 t/ha, jajar legowo 2:1 at 5.16 t/ha, and SRI 40 cm × 40 cm lowest at 4.27 t/ha [F14, F15, F17].
@@ -60,21 +60,21 @@ From a larger AI model's general knowledge, not from a quoted source.
 - Urea contains 46% nitrogen by weight [F27].
 - Kalosi Alau trial (AWD water): 150 kg/ha urea gave the highest yield, 5.90 t/ha, and 100 kg/ha gave the most productive tillers, 17.34 stems [F23, F24].
 - In the same trial, liquid organic fertilizer POC at 4 cc per litre of water gave the highest yield in its treatment set, 5.83 t/ha [F22].
-- Aceh farm: the best combination was 150 kg/ha NPK PIM 15-15-15 plus 150 kg/ha Polivit PIM [F49].
-- Rates of 40 kg/ha each of nitrogen, phosphorus and potassium are nutrient content, not fertilizer weight [F63].
+- Aceh farm (farmer's paddy field, East Aceh): the best dose combination tested was 150 kg/ha NPK PIM 15-15-15 plus 150 kg/ha Polivit PIM; variety and dose interacted significantly for yield [F49].
+- Tests and field experience show 40 kg/ha each of nitrogen, phosphorus and potassium gives optimum results under most local conditions; this is nutrient content, not fertilizer weight, and reduced rates give more modest yields [F63].
 - Sukias farm: apply 46 kg phosphorus, 60 kg potassium and 18 kg nitrogen with the seeder at sowing, then 100 to 150 kg nitrogen after sowing; the area basis is not stated [F35, F36].
 
 ## Water: when it matters most, and how much
 - Introduce a standing water layer 18 to 22 days after germination [F37].
 - Keep it 5 to 15 cm deep until 15 days before harvest [F38].
-- Flooding at 10 weeks after planting, the critical period, gave 1.59 t/ha, versus 3.46 t/ha when flooded at 14 weeks; both are polybag tank tests, not field depths [F6, F5, F3].
+- Flooding at 10 weeks after planting gave 1.59 t/ha, versus 3.46 t/ha when flooded at 14 weeks; both are polybag tank tests at 2 m depth, not field depths [F6, F5, F3].
 - Alternate wetting and drying saved about 55.03% of water compared with other methods in the cited study [F29].
 - For Latin America, about 1000 mm annual rainfall with about 200 mm per month during crop development is cited as most suitable (De Datta) [F39].
 
 ## Weeds, pests and disease: signs, losses, and control by hand
-- In Costa Rica, weed losses are estimated at about 10% with some control and 50% to 100% with none [F44].
+- In Costa Rica, weed losses can reach up to 10% with some control and 50% to 100% with none [F44].
 - Pull out escaped weedy rice plants by hand when they show a panicle, if the population is low [F43].
-- If you have a sprayer: apply a selective herbicide 15 days after germination [F40]. Separately, at the Sukias farm, glyphosate at 3 L/ha with 300 cc of 2,4-D and 1 cc per litre of penetrant was sprayed on weeds 20 cm tall or on stubble, in 150 L/ha of spray volume [F41].
+- A selective herbicide (for weeds, sedges and broadleaf weeds) was applied at the Sukias farm 15 days after germination [F40]. Separately, at the Sukias farm, glyphosate at 3 L/ha with 300 cc of 2,4-D and 1 cc per litre of penetrant was sprayed with ground equipment (110-02 nozzles, 40 psi) at 150 L/ha on weeds 20 cm tall, or on stubble where mowing could not be done [F41].
 - Stunting, few tillers and small pale-yellow leaves signal nitrogen shortage [F31].
 - A high percentage of empty grains (gabah hampa) shows low yield potential [F52].
 - Neem kernel extract was applied at 10 kg/ha in a Guyana trial on BR 444 [F48].
@@ -97,7 +97,7 @@ Rag Doll germination test, before sowing. Tools: 3 to 5 rags, seed, and a warm, 
 1. Place 100 grains on each of 3 to 5 rags [F58].
 2. Store the rags with seed in a warm, moist place for five days, moistening them several times daily. The rags must not dry out [F58].
 3. After five days, count the germinated grains on each rag and average across the rags [F59].
-4. Read the result: 80% or more is generally considered acceptable. At 60-80%, sow more seed to compensate; below 60%, the rice should probably not be used for seed [F59].
+4. Read the result: 80% or more is generally considered acceptable. At 60-80%, when procuring seed, buy more than usual to compensate, since more will have to be nursed; below 60%, the rice should probably not be used for seed (unless there is n… — the excerpt is cut off, so check the full text for the exception) [F59].
 
 ## Write down
 - Date and place:
