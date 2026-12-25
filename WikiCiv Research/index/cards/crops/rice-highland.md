@@ -96,6 +96,12 @@ Rag Doll germination test (tools: 3–5 rags, seed, a counter).
 - Rates and methods for compost and ash, and hand-weeding methods and timing.
 - Water quantity per rai, and how long to sun-dry harvested ears.
 
+## Units on this card
+- 1 Thai rai is 1,600 square metres, so 160 kg per rai is 1 tonne per hectare.
+- 1 acre is 0.4 hectare, and 1 pound per acre is about 1.1 kg per hectare.
+- 1 US bushel is about 35 litres: roughly 27 kg of wheat, 25 kg of shelled maize or 20 kg of rice in the husk.
+- 1 tonne per hectare is 100 grams per square metre.
+
 ## Sources
 
 | # | Source | Licence as found (check before reuse) |

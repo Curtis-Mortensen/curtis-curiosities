@@ -108,6 +108,9 @@
 - Fall armyworm control. Only the scoring scale is known.
 - Which variety suits your area, and yields without compost or with poor care in the Gowa trial.
 
+## Units on this card
+- 1 tonne per hectare is 100 grams per square metre.
+
 ## Sources
 
 | # | Source | Licence as found (check before reuse) |

@@ -82,15 +82,17 @@ UNITS = [
     (r"\blbs?\b|pounds?\b|\bacres?\b", "1 acre is 0.4 hectare, and 1 pound per acre is about 1.1 kg per hectare."),
     (r"\bbushels?\b", "1 US bushel is about 35 litres: roughly 27 kg of wheat, 25 kg of shelled maize or 20 kg of rice in the husk."),
     (r"\bquintals?\b|\bq/ha\b", "1 metric quintal is 100 kg."),
+    (r"\bcentners?\b|\bs/ha\b|\bc/ha\b|\bhwt", "1 centner (also written s/ha, c/ha or hwt) is 100 kg in these sources."),
+    (r"\bhm2\b|\bhm²", "1 hm² is 1 hectare."),
     (r"\bt/ha\b|kg/ha\b", "1 tonne per hectare is 100 grams per square metre."),
 ]
 
 def add_units(name):
     """Put a short list of the units a card really uses above its sources. No model is needed for this."""
     path = INDEX / "cards" / "crops" / f"{name}.md"
-    text = path.read_text()
+    text = re.sub(r"## Units on this card\n.*?\n\n(?=## Sources)", "", path.read_text(), flags=re.S)  # start fresh when run again
     used = [line for pattern, line in UNITS if re.search(pattern, text.split("## Sources")[0], re.I)]
-    if used and "## Units on this card" not in text:
+    if used:
         path.write_text(text.replace("## Sources\n", "## Units on this card\n" + "\n".join(f"- {line}" for line in used) + "\n\n## Sources\n", 1))
 
 def make(name):

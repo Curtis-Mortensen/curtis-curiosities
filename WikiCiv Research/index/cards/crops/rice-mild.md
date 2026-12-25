@@ -127,6 +127,10 @@ Second test: seed germination. Tools: 100 seeds per rag, a cloth, and a warm, mo
 - Pest and disease signs, losses and control.
 - Yield split for poor versus good care, and compost and field ash rates.
 
+## Units on this card
+- 1 decare (da) is 1,000 square metres, so 100 kg/da is 1 tonne per hectare.
+- 1 tonne per hectare is 100 grams per square metre.
+
 ## Sources
 
 | # | Source | Licence as found (check before reuse) |

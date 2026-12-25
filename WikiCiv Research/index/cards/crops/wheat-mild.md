@@ -105,6 +105,11 @@
 - How to convert seed in kg/ha to live seeds/m². No weight per seed is given [F16, F31].
 - Weed, pest and disease thresholds, or the losses they cause, for hand-grown wheat. The Hatay trial used chemical weeding with no hand method described [F42, F43].
 
+## Units on this card
+- 1 decare (da) is 1,000 square metres, so 100 kg/da is 1 tonne per hectare.
+- 1 acre is 0.4 hectare, and 1 pound per acre is about 1.1 kg per hectare.
+- 1 tonne per hectare is 100 grams per square metre.
+
 ## Sources
 
 | # | Source | Licence as found (check before reuse) |

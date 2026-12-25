@@ -93,6 +93,11 @@ Test: estimate yield per square metre. Tools: string and stakes to mark 1 m², a
 - How much water to supply beyond rain, if any.
 - Use of ash and legumes, and hand control of field diseases.
 
+## Units on this card
+- 1 acre is 0.4 hectare, and 1 pound per acre is about 1.1 kg per hectare.
+- 1 US bushel is about 35 litres: roughly 27 kg of wheat, 25 kg of shelled maize or 20 kg of rice in the husk.
+- 1 tonne per hectare is 100 grams per square metre.
+
 ## Sources
 
 | # | Source | Licence as found (check before reuse) |

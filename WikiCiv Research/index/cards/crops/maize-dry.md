@@ -114,6 +114,13 @@ Tools: a 1/4 m² quadrat (for example, a 50 × 50 cm frame), a pen and paper.
 - Which of Megaton F1 and Zamon yields more, and which variety suits your site.
 - Amounts of wood ash and compost, and pest control methods.
 
+## Units on this card
+- 1 acre is 0.4 hectare, and 1 pound per acre is about 1.1 kg per hectare.
+- 1 US bushel is about 35 litres: roughly 27 kg of wheat, 25 kg of shelled maize or 20 kg of rice in the husk.
+- 1 centner (also written s/ha, c/ha or hwt) is 100 kg in these sources.
+- 1 hm² is 1 hectare.
+- 1 tonne per hectare is 100 grams per square metre.
+
 ## Sources
 
 | # | Source | Licence as found (check before reuse) |

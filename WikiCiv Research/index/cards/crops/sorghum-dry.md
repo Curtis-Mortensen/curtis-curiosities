@@ -101,6 +101,13 @@ Tool: a thermometer and a notebook.
 - Whether compost, ash or legumes improve sorghum yield.
 - Safe handling of the formaldehyde seed treatment, and the signs and losses from weeds and pests.
 
+## Units on this card
+- 1 decare (da) is 1,000 square metres, so 100 kg/da is 1 tonne per hectare.
+- 1 acre is 0.4 hectare, and 1 pound per acre is about 1.1 kg per hectare.
+- 1 US bushel is about 35 litres: roughly 27 kg of wheat, 25 kg of shelled maize or 20 kg of rice in the husk.
+- 1 centner (also written s/ha, c/ha or hwt) is 100 kg in these sources.
+- 1 tonne per hectare is 100 grams per square metre.
+
 ## Sources
 
 | # | Source | Licence as found (check before reuse) |

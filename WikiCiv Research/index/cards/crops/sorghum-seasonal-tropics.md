@@ -131,6 +131,11 @@ Accuracy of this test is not given in the facts.
 - Safe handling of cypermethrin and formaldehyde, and a reliable smut seed treatment.
 - Which varieties suit your area and sowing date.
 
+## Units on this card
+- 1 acre is 0.4 hectare, and 1 pound per acre is about 1.1 kg per hectare.
+- 1 US bushel is about 35 litres: roughly 27 kg of wheat, 25 kg of shelled maize or 20 kg of rice in the husk.
+- 1 tonne per hectare is 100 grams per square metre.
+
 ## Sources
 
 | # | Source | Licence as found (check before reuse) |

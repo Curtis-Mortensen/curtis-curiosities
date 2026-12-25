@@ -113,6 +113,12 @@ Test for zinc deficiency. Tools: zinc sulfate, a 15 cc (one tablespoon) measure,
 - Disease signs and control.
 - How to count nematodes from the sample, and how often the zinc test is wrong.
 
+## Units on this card
+- 1 decare (da) is 1,000 square metres, so 100 kg/da is 1 tonne per hectare.
+- 1 acre is 0.4 hectare, and 1 pound per acre is about 1.1 kg per hectare.
+- 1 US bushel is about 35 litres: roughly 27 kg of wheat, 25 kg of shelled maize or 20 kg of rice in the husk.
+- 1 tonne per hectare is 100 grams per square metre.
+
 ## Sources
 
 | # | Source | Licence as found (check before reuse) |

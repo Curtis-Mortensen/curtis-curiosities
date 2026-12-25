@@ -116,6 +116,12 @@
 - Which maize variety yields best, and how to control diseases.
 - Whether the mulch figure of 5.0–7.5 mm is correct as written, and how to convert q/ha to kg/ha.
 
+## Units on this card
+- 1 acre is 0.4 hectare, and 1 pound per acre is about 1.1 kg per hectare.
+- 1 US bushel is about 35 litres: roughly 27 kg of wheat, 25 kg of shelled maize or 20 kg of rice in the husk.
+- 1 metric quintal is 100 kg.
+- 1 tonne per hectare is 100 grams per square metre.
+
 ## Sources
 
 | # | Source | Licence as found (check before reuse) |

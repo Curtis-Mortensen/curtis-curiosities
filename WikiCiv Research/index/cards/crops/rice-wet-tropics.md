@@ -105,6 +105,11 @@ Rag Doll germination test, before sowing. Tools: 3 to 5 rags, seed, and a warm, 
 - Rates and effects of manure, compost, ash and legumes.
 - Pest and disease signs beyond those listed, and how accurate the germination test is.
 
+## Units on this card
+- 1 acre is 0.4 hectare, and 1 pound per acre is about 1.1 kg per hectare.
+- 1 US bushel is about 35 litres: roughly 27 kg of wheat, 25 kg of shelled maize or 20 kg of rice in the husk.
+- 1 tonne per hectare is 100 grams per square metre.
+
 ## Sources
 
 | # | Source | Licence as found (check before reuse) |
