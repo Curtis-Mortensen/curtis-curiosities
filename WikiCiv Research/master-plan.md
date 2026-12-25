@@ -27,3 +27,8 @@ Only add to this file. Never rewrite what is already here.
 - Farm cards get the strict check too where a mistake can kill: poisons, treated seed, mould, poisonous crops, gas, large animals.
 - Changed by Curtis during the run: expand the index first, above all with regional colleges, grey papers and foreign languages. The crop cards by climate were therefore not written.
 - Outcome: 30.9M tokens used, 0.9M over the approved 30M. Hunts 11M, titles 17.3M, danger check 2.2M, choosing subjects 0.5M. Result in `atlas/world/` and `atlas/crops/`.
+
+## 2026-12-25: crop cards by climate
+
+- Approved by Curtis: 10% more of the weekly usage, on Haiku. The week stood at 81%, so helpers stop at 90%, which leaves the last point for the supervisor and helpers still running.
+- First the crop cards by climate, from field trials in many languages. What is left goes to unread titles and thin topics.
