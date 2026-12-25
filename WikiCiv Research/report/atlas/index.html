@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<!-- Why this file exists: it is the report on the whole WikiCiv research project, made for people, not programs.
+     On screen you can explore the world map and all 662 topics. When it is printed (or turned into the PDF by
+     make_pdf.js) the parts you click on are replaced by plain tables, so page and PDF always say the same thing.
+     The words live here. The lists live in topics.js, world.js and numbers.js, which build_data.py writes.
+     shapes.js holds the country outlines. -->
+<html lang="en"><head><meta charset="utf-8">
+<title>Rebuilding knowledge atlas</title>
+<meta name="claude:search" content="A research report and explorer about practical knowledge for rebuilding after a catastrophe. Browse 662 topics by category with answer cards, extract pages and best sources, and a clickable world map of sources by country and language. Also covers how AI tokens were spent and what was learned. Looks like a school atlas.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Besley:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* Colours come from school atlases: blue sea, land from pale yellow to dark brown, one red for what matters. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191d);--ink:light-dark(#14232b,#eaf0f0);--soft:light-dark(#4c5d66,#a9b9bd);--line:light-dark(#d5dcdd,#2e3f46);
+--sea:light-dark(#8fd0e4,#0f3a4c);--sand:light-dark(#fbe3a4,#3a2c12);--bar:light-dark(#0b6a8a,#4fb0cf);--red:light-dark(#c0301c,#ff8a70);--link:light-dark(#0a5675,#8fd3ea);
+--l0:light-dark(#fdfcf7,#2b4b57);--l1:light-dark(#ffdfb5,#85521f);--l2:light-dark(#f2b066,#a5672a);--l3:light-dark(#d07f28,#c37a2a);--l4:light-dark(#9c4a17,#e9ab58);--l5:light-dark(#5e260c,#ffdf9c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Besley,Georgia,serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.6vw,52px);max-width:19ch}h2{font-size:clamp(27px,3.2vw,38px);max-width:26ch}h3{font-size:21px}h4{margin:20px 0 4px;font-size:17px}
+p{max-width:68ch;margin:12px 0}a{color:var(--link);text-underline-offset:2px}a,td,li{overflow-wrap:anywhere}ul{margin:4px 0;padding-left:20px}li{margin:5px 0}
+section,header{padding:clamp(32px,4.5vw,64px) max(5vw,16px)}section>*,header>*{max-width:1240px;margin-inline:auto}section>p{max-width:1240px}section>p>span{display:block;max-width:68ch}
+.sea{background:var(--sea)}.sand{background:var(--sand)}.soft{color:var(--soft)}.sea .soft,.sand .soft{color:var(--ink)}small{font-size:14px;line-height:1.35}li small{display:inline-block}
+nav{position:sticky;top:0;z-index:5;background:var(--ink);padding:0 max(5vw,16px)}nav div{display:flex;gap:24px;overflow-x:auto;max-width:1240px;margin:auto}nav a{flex:none;color:var(--bg);text-decoration:none;padding:10px 0;font-weight:600}
+@media(max-width:900px){nav{position:static}}
+.top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 48px;align-items:end}.figs div{justify-content:flex-end}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 24px;margin:0}.figs div{display:flex;flex-direction:column-reverse}.figs dd{margin:0;font:700 clamp(28px,3.2vw,40px)/1.05 Besley,Georgia,serif}.figs dt{font-size:16px;line-height:1.3}
+.bar{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;margin-top:28px}label{display:grid;gap:3px;font-weight:600;font-size:15px}
+select,input[type=search]{font:400 16px/1.2 "Source Sans 3",system-ui,sans-serif;min-height:44px;padding:8px 12px;border:1.5px solid var(--ink);border-radius:4px;background:var(--bg);color:var(--ink);width:100%}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:start;cursor:pointer}.btn{border:1.5px solid var(--ink);border-radius:4px;min-height:44px;padding:8px 16px;font-weight:600;background:var(--bg)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+#map{position:relative;margin-top:12px}#map svg{display:block;width:100%;height:auto}#map path,#map circle{stroke:light-dark(#14232b,#0b1a20);stroke-width:.4;cursor:pointer;vector-effect:non-scaling-stroke}#map .on{stroke:var(--red);stroke-width:2.5}#map path:hover,#map circle:hover{stroke:var(--ink);stroke-width:1.6}
+#tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);padding:6px 10px;border-radius:4px;font-size:15px;line-height:1.3;max-width:240px}
+.key{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:15px}.key i{display:inline-block;width:18px;height:12px;margin-right:6px;border:1px solid var(--ink)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:32px 56px;align-items:start}
+.halves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 48px}
+@media(max-width:820px){.top,.two,.halves{grid-template-columns:minmax(0,1fr)}}
+.lang{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:10px;align-items:center;width:100%;min-height:34px;border-radius:3px}.lang:hover,.lang[aria-pressed=true]{background:light-dark(#e3f1f5,#1d3038)}.lang[aria-pressed=true]{font-weight:700}
+.t{display:flex;align-items:center;gap:8px}.t i{height:14px;background:var(--bar);border-radius:0 4px 4px 0;flex:none;width:calc((100% - 4em)*var(--w));min-width:2px}.t b{font-weight:600;font-size:15px;font-variant-numeric:tabular-nums}
+.nums{display:flex;flex-wrap:wrap;gap:8px 32px;margin:12px 0}.nums b{display:block;font:700 26px/1.1 Besley,Georgia,serif}.nums span{font-size:15px}
+.work{list-style:none;padding:0}.work li{padding:8px 0;border-top:1px solid var(--line);margin:0}.work small{display:block;color:var(--soft)}
+.branches{margin-top:20px}.br,.hd{display:grid;grid-template-columns:11.5em 3.5em repeat(3,minmax(0,1fr));gap:4px 20px;align-items:center;width:100%;padding:7px 8px}.hd{font-size:15px;font-weight:600;align-items:end}.br{border-top:1px solid var(--line);min-height:44px}.br:hover,.br[aria-pressed=true]{background:light-dark(#e3f1f5,#1d3038)}.br[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--bar)}.br>b:first-child{font-weight:700}.lb{display:none}
+@media(max-width:640px){.hd{display:none}.br{grid-template-columns:repeat(3,minmax(0,1fr))}.br>b:first-child{grid-column:span 2}.lb{display:block;font-size:13px;color:var(--soft)}}
+.find{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:16px;margin-top:28px}
+details.sub{border-top:2px solid var(--ink)}details.sub:last-of-type{border-bottom:2px solid var(--ink)}summary{cursor:pointer;min-height:44px;padding:10px 0}.sub>summary{font-weight:700;font-size:18px}.sub>summary small{font-weight:400;color:var(--soft)}
+.top1{border-top:1px solid var(--line);margin-left:18px}.top1>summary{padding:8px 0}.tag{display:inline-block;font-size:13px;font-weight:600;border-radius:3px;padding:0 7px;margin-left:6px;background:var(--sea);white-space:nowrap}.tag.c{background:var(--ink);color:var(--bg)}
+.in{padding:0 0 20px 18px}.in p{margin:4px 0 8px}.care{color:var(--red)}
+.jobs{display:grid;gap:9px;margin:20px 0}.jobs div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:16px;align-items:center;line-height:1.25}@media(max-width:560px){.jobs div{grid-template-columns:minmax(0,1fr);gap:2px}}
+.rd{position:relative;height:18px;margin-right:4.5em}.rd i{position:absolute;inset:0 auto 0 0;background:var(--bar);border-radius:0 4px 4px 0}.rd u{position:absolute;top:-5px;bottom:-5px;width:3px;background:var(--red);box-shadow:0 0 0 1.5px var(--sand)}.rd b{position:absolute;white-space:nowrap;top:-3px;padding-left:10px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:12px auto}th,td{text-align:left;vertical-align:top;padding:7px 14px 7px 0;border-bottom:1px solid var(--line)}.sand td,.sand th{border-color:color-mix(in srgb,var(--ink) 25%,transparent)}.n{text-align:right;font-variant-numeric:tabular-nums}.scroll{overflow-x:auto}
+.less{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px;margin-top:24px}@media(max-width:820px){.less{grid-template-columns:minmax(0,1fr)}}.less p{margin:6px 0}
+ol.next{padding-left:26px;max-width:75ch}.print{display:none}
+@media(max-width:600px){table{font-size:14px}th,td{padding-right:8px}}
+/* The PDF. Everything you click on is hidden and the plain tables appear. */
+@page{size:A4;margin:13mm 13mm 15mm}
+@media print{:root{color-scheme:light!important}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.screen,nav,#tip{display:none!important}.print{display:block}body{font-size:11pt;line-height:1.42}section,header{padding:0 0 7mm}h1{font-size:33pt}.top{padding-bottom:8mm}h2{font-size:18pt;margin-bottom:2mm}h3{font-size:12.5pt}h4{font-size:10.5pt;margin:3mm 0 1mm}p{margin:2mm 0;max-width:none}section>p>span{max-width:none}
+.sea,.sand{padding:6mm;border-radius:2mm;margin-bottom:6mm}.new{break-before:page}h2,h3{break-after:avoid}tr,.less>div,.jobs div,.br{break-inside:avoid}
+.top{grid-template-columns:1.2fr 1fr;gap:4mm 8mm}.figs dd{font-size:19pt}.figs dt{font-size:9.5pt}.less,.halves{grid-template-columns:1fr 1fr;gap:4mm 8mm}
+table{font-size:9.6pt;margin:2mm 0}th,td{padding:1.15mm 3mm 1.15mm 0}.br,.hd{display:grid;grid-template-columns:42mm 12mm repeat(3,1fr);padding:1.3mm 0;min-height:0;font-size:9.5pt}.br>b:first-child{grid-column:auto}.lb{display:none}.br[aria-pressed=true]{background:none;box-shadow:none}
+.t i{height:3mm}.t b{font-size:9pt}.jobs{gap:1.6mm;margin:3mm 0}.jobs div{grid-template-columns:minmax(0,1.15fr) minmax(0,1.2fr);font-size:10.3pt}.sand h3{margin-top:5mm!important}#lessons .less{gap:8mm;margin-top:6mm}.key{font-size:9pt}#map .on{stroke:#14232b;stroke-width:.4}.cols{columns:2;column-gap:8mm;font-size:9.6pt;line-height:1.4}.cols h3{margin:3mm 0 1mm;font-size:11pt}.cols p{margin:.4mm 0;break-inside:avoid}}
+</style></head><body>
+
+<header class="sea" id="map-by-country">
+<div class="top"><div><h1>We mapped where the knowledge to rebuild is kept</h1>
+<p>This project asked AI helpers to find, for 662 practical topics, which books, papers and places a community would need after a catastrophe. The map is broad, and most of what it points to has not been read. <b>No human expert has checked any of it.</b></p></div>
+<dl class="figs"><div><dt>topics mapped, in 8 branches</dt><dd>662</dd></div><div><dt>answer cards, with a quote behind each fact</dt><dd>72</dd></div><div><dt>useful titles in 40 languages, judged but not read</dt><dd>36,412</dd></div><div><dt>AI tokens used, December 24 and 25, 2026</dt><dd>82.1M</dd></div></dl></div>
+<div class="bar screen"><label for="measure">Colour the map by<select id="measure"></select></label><label for="lang">Language of the works<select id="lang"></select></label><label for="country">Country<select id="country"></select></label></div>
+<div id="map"></div><div class="key" id="key"></div>
+<p class="print"><small>Darker means more useful titles collected by a college in that country or about that country. The web version shows each country's colleges, local collections and example works.</small></p>
+</header>
+<nav class="screen"><div><a href="#world">World map</a><a href="#topics">Topics</a><a href="#research">What was researched</a><a href="#tokens">Tokens</a><a href="#lessons">What we learned</a><a href="#trust">Trust</a><a href="#next">Next</a></div></nav>
+
+<section id="world" class="screen"><div class="two"><div><h2 style="font-size:26px">Useful titles by language</h2><p class="soft">Pick a language to see its best titles and where they come from.</p><div id="langs"></div><p><button class="btn" id="more"></button></p></div><div id="place" aria-live="polite"></div></div>
+<details id="alltable" style="margin-top:28px"><summary><b>All countries as a table</b></summary><div class="scroll"></div></details>
+<p class="soft"><small>A title counts for a country when a college there wrote it, or when it is about that country, so one title can count more than once. When a language is chosen, the map counts only titles in that language.</small></p></section>
+
+<section id="topics"><h2>Two topics in three have a mapped book. Fewer than a third have a card</h2>
+<p><span>Each topic starts from a question a community would have to answer. We looked for books that answer it, copied the best passages for 87 topics, and wrote cards that touch 189. For 133 topics we found no book, title, page or card at all.</span></p>
+<div class="branches" id="branches"></div>
+<div class="screen"><div class="find"><label for="q">Search all 662 topics<input type="search" id="q" placeholder="well, bread, soap, T505" autocomplete="off"></label><label for="only">Show<select id="only"><option value="">Every topic</option><option value="card">Topics with a card</option><option value="page">Topics with an extract page</option><option value="book">Topics with a mapped book</option><option value="none">Topics where we found nothing</option></select></label></div>
+<p id="count" aria-live="polite"></p><div id="list"></div>
+<p class="soft"><small>The larger AI model matched cards to topics by hand, by subject. A card may answer only part of a topic. Book cautions were written by a small AI model.</small></p></div>
+<div class="print new"><h3>Every subject, with its number of topics</h3><p>B is topics with a mapped book, P with an extract page, C with a card. Open the web version for the topics themselves and their links.</p><div class="cols" id="subjects"></div></div></section>
+
+<section id="langprint" class="print new"><h2>The world map by language</h2><p>Free works counts everything OpenAlex lists in our practical subjects. Useful titles are the ones we read and kept. "Opens" is how many of 40 tested works a script could download as readable text or scans.</p><div id="langtable"></div><h3 class="new">The 32 countries with the most useful titles</h3><div id="countrytable"></div></section>
+
+<section id="research" class="new"><h2>The research ran in five rounds</h2>
+<div class="less">
+<div><h3>21 cards to test the method</h3><p>A small model, Haiku, read documents and pulled out facts with exact quotes. A script checked that each quote was really there. A second Haiku checked that the quote said what the fact claimed.</p></div>
+<div><h3>An atlas of 662 topics</h3><p>We described 408 libraries, judged 26,892 works, and mapped 1,963 books from their contents pages. 885 of those books were practical. 26 test cards showed which kinds of source work best.</p></div>
+<div><h3>87 pages of copied extracts</h3><p>A stronger model, Sonnet, chose passages by number and a script copied them, so the AI wrote only the headings. Text comes only from works that are free to copy.</p></div>
+<div><h3>25 life cards</h3><p>These answer questions where a mistake can kill, such as birth, burns and gas poisoning. The larger supervising model chose the books by hand and read each card for dangers.</p></div>
+<div><h3>A world map in 40 languages</h3><p>We judged 77,593 titles from OpenAlex, a free index of research, and kept 36,412. 28,914 of those are not in English. We also listed 26,684 colleges, 1,445 archives and 971 local farm-advice sites and collections.</p></div>
+<div><h3>A second look at older cards</h3><p>A stricter check compared cards 1 to 47 with their quotes. It changed 482 lines, mostly by putting back limits and conditions that had been dropped.</p></div></div>
+<h4>Read it all</h4><p id="files"></p></section>
+
+<section id="tokens" class="sand new"><h2>82 million tokens, and two rounds went slightly over</h2>
+<p><span>The bars show tokens used in each round. The red line is what was approved. The life cards ran 0.2M over and the world map 0.9M over, because too many helpers were still working when the budget ran out. The safety margin is now 1M instead of 0.15M.</span></p>
+<div class="jobs" id="rounds"></div>
+<h3 style="margin-top:32px">What the tokens did</h3><div class="jobs" id="jobs"></div>
+<h3 style="margin-top:32px">What one result cost</h3>
+<table><thead><tr><th>Result</th><th class="n">Tokens each</th><th class="n">How many</th></tr></thead><tbody>
+<tr><td>A foreign or regional title judged</td><td class="n">about 220</td><td class="n">77,593</td></tr>
+<tr><td>A checked fact with its quote</td><td class="n">about 2,800</td><td class="n">6,421</td></tr>
+<tr><td>A book mapped from its contents page</td><td class="n">about 3,500</td><td class="n">1,963</td></tr>
+<tr><td>A local site found and described</td><td class="n">about 11,300</td><td class="n">971</td></tr>
+<tr><td>A page of copied extracts (Sonnet)</td><td class="n">about 57,000</td><td class="n">87</td></tr></tbody></table>
+<p><span>At list prices the logged calls add up to about $51. Sonnet did 6% of the tokens and made up 42% of that price. These figures leave out the larger supervising model, and cheap repeated reads from memory are in the price but not in the token count. About 1M tokens were wasted when a mistake by the supervising model crashed two programs that had not saved their drafts.</span></p></section>
+
+<section id="lessons" class="new"><h2>What we learned</h2><div class="less">
+<div><h3>Choose the shelf by hand</h3><p>For building a wagon wheel, an automatic search read 12 documents, found 9 top-rated facts and picked two books about cars. Five books chosen on purpose gave 17.</p></div>
+<div><h3>No single kind of source wins</h3><p>Handbooks won for canning, earth walls and building checks. Papers won for crop trials, test methods, medicines and smelting iron. Hobby wikis won for generators and wagon parts.</p></div>
+<div><h3>Two checks still miss missing words</h3><p>The second AI caught 87 of 95 planted errors. It was weakest when a warning had been dropped: 15 of 18. One real error got through both checks: boiling-water canning times for green beans, which can cause deadly botulism. It has been corrected.</p></div>
+<div><h3>A true quote can still be bad advice</h3><p>Old books recommend aspirin for small children and a tight band around a snake bite. Those quotes were accurate, so no quote check could catch them. Someone has to ask whether a thing is still taught.</p></div>
+<div><h3>A safety check can remove safety</h3><p>The strict check deleted the bleach dose for drinking water because one condition was missing. We put it back with the condition, and the check now adds missing conditions instead of deleting lines.</p></div>
+<div><h3>Finding is easier than opening</h3><p>A script could download 45% of 1,160 works in 29 languages. Hungarian opened 90% of the time, Thai 85% and Vietnamese 72%. Persian opened 0% and Norwegian 8%.</p></div>
+<div><h3>Local knowledge is disappearing online</h3><p>Of 971 local sites, 69 addresses are dead, 168 did not answer and 101 refuse scripts. 195 look practical and are worth copying soon.</p></div>
+<div><h3>Drawings matter</h3><p>239 of the 885 practical handbooks lean on their pictures. Copied text loses the shape of a joint, a knot or a harness.</p></div>
+<div><h3>Trades and organising are the thin parts</h3><p>71 of 98 organisation topics have one practical handbook or none. So do 51 of 112 topics on tools and materials. That can also mean we searched badly.</p></div>
+<div><h3>Our crop model lost to a simple guess</h3><p>Against 19 real wheat harvests in New Zealand, a free crop model missed by about 2.6 tonnes a hectare. Guessing the average of the other trials missed by 1.9.</p></div>
+</div></section>
+
+<section id="trust" class="sea new"><h2>How far to trust this</h2><div class="halves"><div><h4>Before anyone's life depends on it</h4><p>Read the quoted source, and ask someone who does the work. The cards are a starting point, not a manual. The medical cards need an expert first.</p>
+<h4>Titles are not proof</h4><p>10,552 titles look directly usable, but that was judged from a title and a line or two. In a sample of 24, 23 were labelled correctly and about 17 were truly of direct use.</p></div>
+<div><h4>Blank spots</h4><p>There is almost nothing in Hindi, Bengali, Urdu, Swahili, Amharic or Hausa. We found no clearly practical local site for Pakistan, Iran, the Philippines, Tanzania and others. That says more about our search than about those places.</p>
+<h4>Left out</h4><p>About 31,000 collected titles were not judged. Haiku's safety filter refused another 2,280. The large Chinese paper databases are still closed to us.</p></div></div></section>
+
+<section id="next"><h2>What to do next</h2><ol class="next"><li><b>Get people to check the life cards.</b> One nurse, one builder and one farmer reading ten cards each would tell us more than another million tokens.</li><li><b>Read the best foreign crop trials</b> and turn them into the planned 50 crop cards by climate. This would take about 12M Haiku tokens and is not yet approved.</li><li><b>Copy the 195 practical local collections</b> before more of them vanish.</li><li><b>Choose shelves by hand for the thin trades,</b> such as blacksmithing, wheels, harness and boats.</li><li><b>Save the drawings</b> from the 239 handbooks that depend on them.</li></ol>
+<p class="soft"><small>Country outlines: Natural Earth. Counts of works, colleges and archives: OpenAlex. Its subjects, languages and countries are sorted by computer and contain mistakes.</small></p></section>
+
+<script src="shapes.js"></script><script src="topics.js"></script><script src="world.js"></script><script src="numbers.js"></script>
+<script>
+{
+// Where the cards, pages and tables live. If the branch is merged and deleted, change "claude/lucid-fermi-dcslf3" to "main".
+const REPO = 'https://github.com/Curtis-Mortensen/curtis-curiosities/blob/claude/lucid-fermi-dcslf3/WikiCiv%20Research/'
+const $ = id => document.getElementById(id)
+// Titles come from thousands of web pages, so every one is made safe before it goes on the page.
+const h = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`)
+const a = (text, url) => /^https?:/.test(url) ? `<a href="${h(url)}">${h(text)}</a>` : h(text)
+const n = x => x.toLocaleString('en-US')
+const m = x => (x / 1e6).toFixed(1) + 'M'
+const slug = b => b.toLowerCase().replace(/ /g, '-')
+const state = {measure: 'titles', lang: '', country: 'ID', show: 'country', branch: 'Health', q: '', only: '', allLangs: false}
+
+// ---- World map ----
+const MEASURES = {titles: ['Useful titles collected', [1, 10, 50, 200, 1000]], free: ['Free practical works listed', [1, 1000, 10000, 100000, 500000]], colleges: ['Colleges and institutes', [1, 10, 50, 200, 1000]], keepers: ['Local collections found', [1, 2, 4, 8, 12]]}
+const byCode = Object.fromEntries(COUNTRIES.map(c => [c.code, c]))
+const langOf = code => LANGUAGES.find(l => l.code === code)
+const value = c => !c ? 0 : state.lang ? c.langs[state.lang] || 0 : state.measure === 'keepers' ? c.keepers.length : c[state.measure]
+const steps = () => state.lang ? [1, 5, 20, 100, 500] : MEASURES[state.measure][1]
+const shade = c => `var(--l${steps().filter(s => value(c) >= s).length})`
+
+function drawMap() {
+  const on = code => state.show === 'country' && code && code === state.country ? ' class="on"' : ''
+  $('map').innerHTML = `<svg viewBox="0 0 1000 484" role="img" aria-label="World map shaded by country. The table below holds the same numbers.">${SHAPES.land.map(([c, name, d]) => `<path data-c="${c}" data-n="${h(name)}" d="${d}" fill="${shade(byCode[c])}"${on(c)}/>`).join('')}${SHAPES.dots.map(([c, name, x, y]) => value(byCode[c]) ? `<circle data-c="${c}" data-n="${h(name)}" cx="${x}" cy="${y}" r="3.4" fill="${shade(byCode[c])}"${on(c)}/>` : '').join('')}</svg><div id="tip" hidden></div>`
+  // The chosen country goes last, so that its outline is not hidden by its neighbours.
+  const chosen = $('map').querySelector('.on'); if (chosen) chosen.parentNode.append(chosen)
+  const s = steps(), what = state.lang ? `Useful titles in ${langOf(state.lang).name}` : MEASURES[state.measure][0]
+  $('key').innerHTML = `<b>${h(what)}</b>` + ['none', ...s.map((x, i) => i < 4 ? (s[i + 1] - 1 > x ? `${n(x)} to ${n(s[i + 1] - 1)}` : n(x)) : `${n(x)} or more`)].map((t, i) => `<span><i style="background:var(--l${i})"></i>${t}</span>`).join('')
+}
+$('map').addEventListener('pointermove', e => {
+  const c = e.target.dataset.c, tip = $('tip'); tip.hidden = c === undefined; if (tip.hidden) return
+  const box = $('map').getBoundingClientRect(), x = e.clientX - box.left
+  tip.textContent = `${byCode[c]?.name || e.target.dataset.n}: ${n(value(byCode[c]))}`
+  tip.style.cssText = `top:${e.clientY - box.top + 16}px;` + (x > box.width / 2 ? `right:${box.width - x + 8}px` : `left:${x + 8}px`)
+})
+$('map').addEventListener('pointerleave', () => $('tip').hidden = true)
+$('map').addEventListener('click', e => { const c = e.target.dataset.c; if (byCode[c]) { state.country = c; state.show = 'country'; world() } })
+
+const workList = picks => `<ul class="work">${picks.map(([en, own, url, lang, kind, year, college]) => `<li>${a(en, url)}${own ? `<small dir="auto">${h(own)}</small>` : ''}<small>${h([lang, kind, year, college].filter(Boolean).join(', '))}</small></li>`).join('')}</ul>`
+const placeList = list => `<ul>${list.map(([name, url, town]) => `<li>${a(name, url)} ${h(town)}</li>`).join('')}</ul>`
+const nums = list => `<div class="nums">${list.map(([v, t]) => `<div><b>${v}</b><span>${t}</span></div>`).join('')}</div>`
+
+function countryPanel(c) {
+  const langs = Object.entries(c.langs).slice(0, 6).map(([l, x]) => `${h(langOf(l)?.name || l)} ${n(x)}`).join(', ')
+  return `<h2>${h(c.name)}</h2>${nums([[n(c.titles), 'useful titles'], [n(c.usable), 'look directly usable'], [n(c.colleges), 'colleges and institutes'], [n(c.free), 'free practical works listed']])}
+  ${langs ? `<p><b>Languages of our titles:</b> ${langs}</p>` : ''}${c.strong ? `<p><b>Unusually strong in:</b> ${h(c.strong)}</p>` : ''}
+  ${c.picks.length ? `<h4>Titles worth opening first</h4>${workList(c.picks)}` : ''}
+  ${c.keepers.length ? `<h4>Local collections</h4><ul>${c.keepers.map(([t, u, stars, about]) => `<li>${a(t, u)} <small>(${['', 'some use', 'practical', 'very practical'][stars]})</small><br><small class="soft">${h(about)}</small></li>`).join('')}</ul>` : ''}
+  <div class="halves">${c.small.length ? `<div><h4>Smaller, practical colleges</h4>${placeList(c.small)}</div>` : ''}${c.big.length ? `<div><h4>Biggest colleges</h4>${placeList(c.big)}</div>` : ''}</div>
+  ${c.region ? `<p><a href="${REPO}atlas/world/${c.region}.md">The full page for this region</a></p>` : '<p class="soft">Too few works were listed for a full profile.</p>'}`
+}
+function languagePanel(l) {
+  const top = COUNTRIES.filter(c => c.langs[l.code]).sort((x, y) => y.langs[l.code] - x.langs[l.code]).slice(0, 6)
+  return `<h2>${h(l.name)}</h2>${nums([[n(l.titles), 'useful titles'], [n(l.usable), 'look directly usable'], [n(l.theses), 'free theses and reports listed'], [l.opens === null ? 'Not tried' : l.opens + '%', 'of tested works opened']])}
+  ${l.strong ? `<p><b>Unusually strong in:</b> ${h(l.strong)}</p>` : ''}<p><b>Most titles from or about:</b> ${top.map(c => `${h(c.name)} ${n(c.langs[l.code])}`).join(', ')}</p>
+  ${l.picks.length ? `<h4>Titles worth opening first</h4>${workList(l.picks)}` : ''}<p><a href="${REPO.replace('/blob/', '/tree/')}atlas/world/works">All titles, one table per branch</a></p>`
+}
+function world() {
+  drawMap()
+  $('measure').value = state.measure; $('lang').value = state.lang; $('country').value = state.country
+  const most = LANGUAGES[0].titles
+  $('langs').innerHTML = LANGUAGES.slice(0, state.allLangs ? 99 : 16).map(l => `<button class="lang" data-l="${l.code}" aria-pressed="${l.code === state.lang}"><span>${h(l.name)}</span><span class="t"><i style="--w:${l.titles / most}"></i><b>${n(l.titles)}</b></span></button>`).join('')
+  $('more').textContent = state.allLangs ? 'Show fewer languages' : `Show all ${LANGUAGES.length} languages`
+  $('place').innerHTML = state.show === 'lang' && state.lang ? languagePanel(langOf(state.lang)) : countryPanel(byCode[state.country])
+}
+const pickLang = code => { state.lang = code; state.show = code ? 'lang' : 'country'; world() }
+$('measure').innerHTML = Object.entries(MEASURES).map(([k, [t]]) => `<option value="${k}">${t}</option>`).join('')
+$('lang').innerHTML = '<option value="">All languages</option>' + LANGUAGES.map(l => `<option value="${l.code}">${h(l.name)}</option>`).join('')
+$('country').innerHTML = COUNTRIES.map(c => `<option value="${c.code}">${h(c.name)}</option>`).join('')
+$('measure').onchange = e => { state.measure = e.target.value; state.lang = ''; state.show = 'country'; world() }
+$('lang').onchange = e => pickLang(e.target.value)
+$('country').onchange = e => { state.country = e.target.value; state.show = 'country'; world() }
+$('langs').onclick = e => { const b = e.target.closest('button'); if (b) { pickLang(b.dataset.l === state.lang ? '' : b.dataset.l); $('langs').querySelector(`[data-l=${b.dataset.l}]`)?.focus() } }
+$('more').onclick = () => { state.allLangs = !state.allLangs; world() }
+const countryTable = list => `<table><thead><tr><th>Country</th><th class="n">Useful titles</th><th class="n">Directly usable</th><th class="n">Colleges</th><th class="n">Local collections</th><th class="n">Free works listed</th></tr></thead><tbody>${list.map(c => `<tr><td>${h(c.name)}</td><td class="n">${n(c.titles)}</td><td class="n">${n(c.usable)}</td><td class="n">${n(c.colleges)}</td><td class="n">${c.keepers.length}</td><td class="n">${n(c.free)}</td></tr>`).join('')}</tbody></table>`
+const ranked = [...COUNTRIES].sort((x, y) => y.titles - x.titles)
+$('alltable').ontoggle = () => $('alltable').querySelector('div').innerHTML = countryTable(ranked)
+
+// ---- Topics ----
+const BRANCHES = [...new Set(TOPICS.map(t => t.branch))]
+const HAS = {card: t => t.cards.length, page: t => t.page, book: t => t.books.length, none: t => !(t.cards.length || t.page || t.books.length || t.unread.length)}
+const words = Object.fromEntries(TOPICS.map(t => [t.id, `${t.id} ${t.name} ${t.ask} ${t.subject}`.toLowerCase()]))
+function drawBranches() {
+  const part = (list, test, label) => { const x = list.filter(HAS[test]).length; return `<span title="${x} of ${list.length} topics"><span class="lb">${label}</span><span class="t"><i style="--w:${x / list.length}"></i><b>${x}</b></span></span>` }
+  $('branches').innerHTML = `<div class="hd"><span>Branch</span><span class="n">Topics</span><span>With a mapped book</span><span>With an extract page</span><span>With a card</span></div>` +
+    BRANCHES.map(b => { const list = TOPICS.filter(t => t.branch === b); return `<button class="br" data-b="${b}" aria-pressed="${!state.q && b === state.branch}"><b>${b}</b><span class="n">${list.length}</span>${part(list, 'book', 'Book')}${part(list, 'page', 'Page')}${part(list, 'card', 'Card')}</button>` }).join('')
+}
+const topicBody = t => `<div class="in"><p>${h(t.ask)}</p>
+  ${t.cards.length ? `<h4>Answer cards</h4><ul>${t.cards.map(c => CARDS.find(x => x.n === c)).map(c => `<li><a href="${REPO}index/cards/${c.file}">${h(c.title)}</a> (card ${c.n})</li>`).join('')}</ul>` : ''}
+  ${t.page ? `<h4>Extract page</h4><p><a href="${REPO}pages/${t.page}">${h(t.name)}: passages copied from free sources</a></p>` : ''}
+  ${t.books.length ? `<h4>Best sources</h4><ul>${t.books.map(([title, url, year, draws, care]) => `<li>${a(title, url)}${year && !title.includes(year) ? `, ${year}` : ''}${draws ? '. Leans on its drawings' : ''}${care ? `<br><small class="care">Careful: ${h(care)}</small>` : ''}</li>`).join('')}</ul>` : ''}
+  ${t.unread.length ? `<h4>Promising titles nobody has opened</h4><ul>${t.unread.map(([x, u]) => `<li>${a(x, u)}</li>`).join('')}</ul>` : ''}
+  ${HAS.none(t) ? '<p><b>We found no book, page or card for this topic yet.</b></p>' : ''}
+  ${t.wiki.length ? `<p><b>Wikipedia:</b> ${t.wiki.map(([x, u]) => a(x, u)).join(', ')}</p>` : ''}
+  <p class="soft"><small>Needs first: ${h(t.first)}. Practical handbooks mapped: ${t.mapped} (${t.cover}). Works found: ${n(t.found)}, of which an estimated ${n(t.low)} to ${n(t.high)} are useful. <a href="${REPO}atlas/branches/${slug(t.branch)}.md">Whole branch</a></small></p></div>`
+function drawTopics(open) {
+  const q = state.q.trim().toLowerCase().split(/\s+/).filter(Boolean)
+  const list = TOPICS.filter(t => (q.length ? q.every(w => words[t.id].includes(w)) : t.branch === state.branch) && (!state.only || HAS[state.only](t)))
+  const groups = Map.groupBy ? Map.groupBy(list, t => t.branch + '|' + t.subject) : list.reduce((g, t) => g.set(t.branch + '|' + t.subject, [...(g.get(t.branch + '|' + t.subject) || []), t]), new Map())
+  $('count').textContent = list.length ? `${list.length} topic${list.length > 1 ? 's' : ''} in ${q.length ? 'all branches' : state.branch}. Open one to see its cards, pages and sources.` : `No topics match${q.length ? ` “${state.q.trim()}”` : ''}. Try another word or show every topic.`
+  $('list').innerHTML = [...groups].map(([key, ts], i) => { const [b, s] = key.split('|'); return `<details class="sub"${q.length && list.length < 60 || !i ? ' open' : ''}><summary>${h(s[0].toUpperCase() + s.slice(1))} <small>${q.length ? b + ', ' : ''}${ts.length} topic${ts.length > 1 ? 's' : ''}</small></summary>${ts.map(t => `<details class="top1" data-t="${t.id}"><summary>${h(t.name)}${t.cards.length ? `<span class="tag c">${t.cards.length > 1 ? t.cards.length + ' cards' : 'Card'}</span>` : ''}${t.page ? '<span class="tag">Page</span>' : ''}${t.books.length ? `<span class="tag">${t.books.length} book${t.books.length > 1 ? 's' : ''}</span>` : ''}</summary></details>`).join('')}</details>` }).join('')
+  if (open) { const d = $('list').querySelector(`[data-t="${open}"]`); if (d) { d.parentNode.open = true; d.open = true; return d } }
+}
+// A topic's sources are only written into the page when someone opens it, which keeps the page quick.
+$('list').addEventListener('toggle', e => { const d = e.target; if (d.dataset.t && d.open && d.children.length === 1) d.insertAdjacentHTML('beforeend', topicBody(TOPICS.find(t => t.id === d.dataset.t))) }, true)
+$('branches').onclick = e => { const b = e.target.closest('button'); if (b) { state.branch = b.dataset.b; state.q = $('q').value = ''; drawBranches(); drawTopics(); $('branches').querySelector(`[data-b="${state.branch}"]`).focus() } }
+$('q').oninput = e => { state.q = e.target.value; drawBranches(); drawTopics() }
+$('only').onchange = e => { state.only = e.target.value; drawTopics() }
+
+// ---- Tokens ----
+const most = 32e6
+$('rounds').innerHTML = ROUNDS.map(([name, ok, used]) => `<div><span>${h(name)}</span><span class="rd" title="${n(used)} used, ${ok}M approved"><i style="width:${used / most * 100}%"></i><u style="left:${ok * 1e6 / most * 100}%"></u><b style="left:${Math.max(used, ok * 1e6) / most * 100}%">${m(used)}</b></span></div>`).join('')
+const biggest = Math.max(...JOBS.map(j => j[1]))
+$('jobs').innerHTML = [...JOBS.slice(0, -1).sort((x, y) => y[1] - x[1]), JOBS.at(-1)].map(([name, x]) => `<div title="${n(x)} tokens"><span>${h(name)}</span><span class="t"><i style="--w:${x / biggest}"></i><b>${m(x)}</b></span></div>`).join('')
+$('files').innerHTML = [['Answer cards', 'index/README.md'], ['Topic atlas', 'atlas/README.md'], ['World map', 'atlas/world/README.md'], ['Crop tables', 'atlas/crops/README.md'], ['Extract pages', 'pages/README.md'], ['Work log', 'dev-log.md']].map(([t, u]) => `<a href="${REPO}${u}">${t}</a>`).join(', ')
+
+// ---- Plain tables for the PDF ----
+$('subjects').innerHTML = BRANCHES.map(b => { const subs = [...new Set(TOPICS.filter(t => t.branch === b).map(t => t.subject))]; return `<h3>${b}</h3>` + subs.map(s => { const ts = TOPICS.filter(t => t.branch === b && t.subject === s), c = k => ts.filter(HAS[k]).length; return `<p>${h(s[0].toUpperCase() + s.slice(1))}: <b>${ts.length}</b> (B ${c('book')}, P ${c('page')}, C ${c('card')})</p>` }).join('') }).join('')
+$('langtable').innerHTML = `<table><thead><tr><th>Language</th><th class="n">Useful titles</th><th class="n">Directly usable</th><th class="n">Free works listed</th><th class="n">Theses and reports</th><th class="n">Opens</th></tr></thead><tbody>${LANGUAGES.slice(0, 29).map(l => `<tr><td>${h(l.name)}</td><td class="n">${n(l.titles)}</td><td class="n">${n(l.usable)}</td><td class="n">${n(l.free)}</td><td class="n">${n(l.theses)}</td><td class="n">${l.opens === null ? '' : l.opens + '%'}</td></tr>`).join('')}</tbody></table><p>Eleven more languages have fewer than 40 useful titles each: ${LANGUAGES.slice(29).map(l => h(l.name)).join(', ')}.</p>`
+$('countrytable').innerHTML = countryTable(ranked.slice(0, 32))
+
+// On paper the report reads better when it says what was done before it lists the topics.
+addEventListener('beforeprint', () => document.querySelector('header').after($('research')))
+addEventListener('afterprint', () => $('tokens').before($('research')))
+
+// ---- Start. A link that ends in #T505 opens that topic. ----
+function start(saved) {
+  Object.assign(state, saved)
+  $('q').value = state.q; $('only').value = state.only
+  world(); drawBranches(); drawTopics(); follow()
+}
+function follow() {
+  const t = TOPICS.find(t => t.id === location.hash.slice(1).toUpperCase()); if (!t) return
+  Object.assign(state, {branch: t.branch, q: '', only: ''}); $('q').value = $('only').value = ''
+  drawBranches(); drawTopics(t.id).scrollIntoView()
+}
+addEventListener('hashchange', follow)
+// Keeps your search and choices when a new version of the page is published while you have it open.
+window.claude?.hot?.snapshot(() => state)
+window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {})
+}
+</script></body></html>

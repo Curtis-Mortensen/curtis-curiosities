@@ -176,3 +176,22 @@ Curtis approved 30M Haiku tokens and no Sonnet, then asked for the index to come
 **Not done**
 - The 50 crop cards by climate, and the thin topics such as trades and organising people.
 - About 31,000 collected titles were not read. None of the foreign works has been read in full.
+
+## 2026-12-25: atlas report as a web page and PDF (complete)
+
+Curtis asked for an HTML report with a matching PDF of about 10 pages: what was researched, how tokens were spent, what we learned, all 662 topics by category with links, and the world map by country and language. Published as a private artifact. No Haiku or Sonnet tokens were used.
+
+**Decisions**
+- One page makes both. `report/atlas/index.html` has print rules, and `make_pdf.js` prints it, so the two cannot disagree. The PDF has 9 pages.
+- `build_data.py` reads the existing tables. Run it again after the atlas changes, then `node make_pdf.js`, then publish again.
+- The data files are `.js`, not `.json`, so the page also opens from a folder without a web server.
+- Nothing linked cards to topics, so the larger model matched the 72 cards to 189 topics by hand (`CARD_TOPICS` in `build_data.py`). A card may answer only part of a topic.
+- Links point to the branch `claude/lucid-fermi-dcslf3`. After a merge, change `REPO` in `index.html` to `main`.
+
+**Bugs and problems met**
+- The longest bars were first cut to the same length, which made different numbers look equal. Fixed.
+- We had said about 80,000 titles were judged. The exact number is 77,593. The other 2,280 in that count are the ones Haiku refused.
+
+**Checks**
+- Opened in a browser at three widths and in dark mode. Search, filters, map and language choices worked.
+- Country counts match the region pages, and every linked card, page and branch file exists. Links to outside sources were not all tested again.
