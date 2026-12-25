@@ -1,0 +1,611 @@
+{
+ "question": "How do we grow soybean by hand in places with mild winters, and how much will we get?",
+ "parts": [
+  "When to sow or plant, and how much seed",
+  "Spacing and depth",
+  "Feeding the soil with manure, compost, ash and legumes",
+  "Water: when it matters most, and how much",
+  "Weeds, pests and disease: signs, losses, and control by hand",
+  "Yields to expect with poor and good care, and which varieties did best",
+  "Harvesting, drying and storing"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Organic soybean cultivation for food and feed, 2009 results (Denmark, 2010, in Danish)",
+   "link": "https://pure.au.dk/portal/files/4467175/ir_25_markbrug_50439_rapport.pdf",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 14
+  },
+  {
+   "id": "S2",
+   "title": "Organic and mineral fertilizers on soybean nitrogen fixation, olive wastewater (Turkey, 2019, in Turkish)",
+   "link": "https://avesis.mku.edu.tr/advisingTheses/details/3db2bee1-08c7-4dce-9179-f1bdf9edaa97/oai",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "The document carries a Turkish copyright notice: use of content without citing its source is subject to the provisions of Law No. 5846 on Intellectual and Artistic Works (5846 sayılı Fikir ve Sanat Eserleri Kanunu). No open licence is stated.",
+   "facts_kept": 3
+  },
+  {
+   "id": "S3",
+   "title": "Sapropel fertilizer and soybean yield under drought (Ukraine, 2023, in Ukrainian)",
+   "link": "https://doi.org/10.36910/acm.vi49.1013",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 2
+  },
+  {
+   "id": "S4",
+   "title": "Growing soybean Sachiyutaka to avoid rainy-season damage (Japan, 2016, in Japanese)",
+   "link": "https://repository.lib.tottori-u.ac.jp/records/6814",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 0
+  },
+  {
+   "id": "S5",
+   "title": "Labour-saving red morningglory control in late-planted soybean (Japan, 2017, in Japanese)",
+   "link": "https://doi.org/10.3719/weed.62.25",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 8
+  },
+  {
+   "id": "S6",
+   "title": "Soybean variety yields under different growing technology practices (Ukraine, 2018, in Ukrainian)",
+   "link": "https://doi.org/10.31210/visnyk2018.03.02",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 0
+  },
+  {
+   "id": "S7",
+   "title": "Soybeans: Culture and Varieties (USA, 1927)",
+   "link": "https://archive.org/details/CAT10310637",
+   "found_through": "hand-picked",
+   "arm": "handbooks",
+   "licence": "not stated",
+   "facts_kept": 9
+  },
+  {
+   "id": "S8",
+   "title": "Soya and other leguminous crops, Agrodok",
+   "link": "https://cgspace.cgiar.org/items/f6f198ba-12b2-4904-876e-124db69e2415",
+   "found_through": "hand-picked",
+   "arm": "handbooks",
+   "licence": "not stated",
+   "facts_kept": 4
+  }
+ ],
+ "facts": [
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Soybeans were sown at three dates in the 2009 Danish trial: mid-April, late April and mid-May.",
+   "quote": "Der blev i 2009 prøvet tre forskellige såtider (midten og slutningen af april og midten af maj; Tabel 3)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Danish field trials in 2009 (Jyndevad, Denmark); tested sowing dates, not a general recommendation",
+   "part": 1,
+   "id": "F1",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Aim for a stand of 70 soybean plants per square metre.",
+   "quote": "Der blev tilstræbt en plantetæthed på 70 planter/m2.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Danish 2009 trials with organic soybeans; target density used in the variety trial",
+   "part": 2,
+   "id": "F2",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "When calculating seed quantity, expect 90-95% emergence for Austrian varieties and 80% for other varieties.",
+   "quote": "Ved beregning af udsædsmængden blev der benyttet en forventet fremspiring på 90-95% for de østrigske sorter og 80% for de øvrige sorter.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Austrian varieties versus other varieties in the 2009 variety trial; seed quantity is calculated from the 70 plants/m2 target",
+   "part": 1,
+   "id": "F3",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Sow soybean seed 4 cm deep.",
+   "quote": "Sådybden var 4 cm, og fremspiringen var god.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Sowing-date trial, Jyndevad 2009; seedbed was harrowed to 7 cm depth beforehand",
+   "part": 2,
+   "id": "F4",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Soybeans probably need a soil reaction number above 6 to yield well.",
+   "quote": "sojabønner stiller krav om et vist niveau for reaktionstallet, formentlig >6",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Jyndevad V-field, sandy soil, after lime at 0, 4, 8 and 12 t/ha in the 2009 trial",
+   "part": 3,
+   "id": "F5",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "At Askov, one dose of livestock manure gave a seed yield of 11.4 hkg/ha at 100% dry matter.",
+   "quote": "1 husdyrgødning  1,7  7,8  11,4  165",
+   "context_quote": "Tabel 5. Udbytte og frøvægt i De Langvarige Gødningsforsøg på Askov Forsøgsstation i B2vest-marken. Værdier for Pt og Kt er fra 2004 (Christensen et al., 2006).\n  Pt  Kt  Udbytte  Frøvægt\n  [hkg/ha, 100% tørstof]  [mg]",
+   "kind": "data",
+   "limits": "Askov Long-Term Experiment, B2vest field, 2009; a row of the table, with Pt and Kt values from 2004",
+   "part": 3,
+   "id": "F6",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Lack of phosphorus or potassium halves the soybean yield.",
+   "quote": "Mangel på et af disse næringsstoffer vil give en halvering af udbyttet",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Askov trial on the B2vest field, referring to lack of P or K",
+   "part": 3,
+   "id": "F7",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Phosphorus deficiency shows as darker plants, which can be seen when walking the field.",
+   "quote": "Ved markvandring den 22. juni blev det konstateret, at P-mangel giver mørkere planter.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Jyndevad V-field, 22 June 2009; low-fertility plots",
+   "part": 3,
+   "id": "F8",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Very few or no root nodules on soybean roots in July indicate poor nucleation of the crop by nitrogen-fixing bacteria.",
+   "quote": "der var meget få eller ingen bakterieknolde på rødderne af sojabønnerne",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Jyndevad V-field, July 2009; low-fertility, low-yield plots",
+   "part": 3,
+   "id": "F9",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Irrigate once with 27 mm of water around 30 June.",
+   "quote": "Der er vandet den 30. juni (27 mm).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Jyndevad variety and sowing-date trials, 2009; a single irrigation event",
+   "part": 4,
+   "id": "F10",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "After emergence on 14 May, harrow three times: on 19 and 27 May and on 2 June.",
+   "quote": "Der blev striglet mod ukrudt før såning, og efter fremspiring 14. maj blev der striglet tre gange (den 19. og 27. maj, samt den 2. juni).",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Mechanical weeding with a harrow (strigle) in the Jyndevad 2009 variety trial",
+   "part": 5,
+   "id": "F11",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Two fungal diseases, Phomopsis and Diaporthe, can cause mouldy beans inside the pod.",
+   "quote": "To svampesygdomme kan fremkalde mugne bønner i bælgen: Phomopsis og Diaporthe.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Late-season moist conditions when seeds are ripening",
+   "part": 5,
+   "id": "F12",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Cordoba, Lissabon, Malaga and NS-L-200329 gave satisfactory yields and good quality, with few split seeds.",
+   "quote": "Sorterne Cordoba, Lissabon, Malaga og NS-L-200329 har givet tilfredsstillende udbytter af god kvalitet mht. bønnefarve og ensartethed med kun få flækkede frø.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Denmark 2009 variety trial (not an official variety test); Austrian, Canadian and Serbian varieties",
+   "part": 6,
+   "id": "F13",
+   "usefulness": 1
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Dry harvested beans in a plant dryer with cold air to about 85% dry matter.",
+   "quote": "plantørreri med kold luft til omkring 85% tørstof.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Trial harvest 2009 in Denmark; yields were then recalculated to 100% dry matter",
+   "part": 7,
+   "id": "F14",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Free-living (non-symbiotic) nitrogen fixation is usually estimated at about 2.5-3 kg N per hectare per year.",
+   "quote": "genellikle yılda 2,5-3 kg N/ha olarak tahmin edilen miktar ortalama olarak kabul edilebilir",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Non-symbiotic fixation, per hectare per year; an average estimate that the text says varies widely.",
+   "part": 3,
+   "id": "F15",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Among the leonardit doses tested, 600 kg/da gave the highest nodule count, 18 nodules per plant.",
+   "quote": "Leonardit uygulama dozlarında en yüksek nodül sayısı değeri L3 dozunda (600 kg/da) 18 ad./bitki olarak belirlenirken",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Pot trial in climate-chamber conditions; leonardit at 600 kg/da.",
+   "part": 3,
+   "id": "F16",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Long-term nitrate fertilization reduces nodulation and nitrogen fixation.",
+   "quote": "uzun süreli nitrat gübrelemesi nodülasyonu ve azot fiksasyonunu olumsuz yönde etkilemektedir",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Long-term nitrate fertilization, as reported from a cited study (Daimon and Yoshioka, 2001).",
+   "part": 3,
+   "id": "F17",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Use a row spacing (interrow width) of 45 cm when sowing soybean by Strip-Till.",
+   "quote": "передбачає її посів із шириною міжряддя 45 см",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Strip-Till soybean sowing as described in the document.",
+   "part": 2,
+   "id": "F18",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Naturally moist mined sapropel is about 92–98% water for its organic type.",
+   "quote": "It is also known that mined sapropel has a high moisture content, which ranges from 92–98% for its organic type.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Organic-type sapropel as mined, before any dewatering.",
+   "part": 3,
+   "id": "F19",
+   "usefulness": 0
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "In the three-herbicide full-tillage program, apply bentazone at 150 ml and quizalofop at 300 ml per 10 a at the soybean 2-leaf stage, then glufosinate at 500 ml per 10 a at the 5-leaf stage.",
+   "quote": "D・BQ・G  D（600 ml）  B（150 ml），Q（300 ml）  G（500 ml）",
+   "context_quote": "第1表  試験区の構成 | 除草体系記号 | 供試除草剤（10 a 当たりの処理量）1）| 播種後土壌処理剤 2）| ダイズ 2 葉期茎葉処理剤 3）| ダイズ 5 葉期茎葉処理剤 4）",
+   "kind": "instructions",
+   "limits": "Full-tillage sowing, per 10 a, 2014 and 2015 trials in Hiroshima",
+   "part": 5,
+   "id": "F20",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "For the glufosinate directed spray, use a spray pressure of 0.4 to 0.5 MPa.",
+   "quote": "は 0.4～0.5 Mpa とした。グルホシネート畦間・株間処理で",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Glufosinate inter-row and inter-plant directed spray using a hanging wide-angle nozzle",
+   "part": 5,
+   "id": "F21",
+   "usefulness": 1
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "Glufosinate is non-selective, so keep the spray off the soybean leaves.",
+   "quote": "G は非選択性であり，ダイズ本葉に薬液が付着しないよう，",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Glufosinate directed spray between rows and plants in soybean",
+   "part": 5,
+   "id": "F22",
+   "usefulness": 1
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "In the 2014 full-tillage plots with three herbicide treatments, soybean grain yield was 229.7 g/m² (±48.3) at 15% moisture.",
+   "quote": "D・BQ・G  0.1 ± 0.0  0.5 ± 0.3  229.7 ± 48.3",
+   "context_quote": "第2表  秋季における雑草の残存量およびダイズ子実重（2014 年試験）| 地上部乾物重（g/m2）| ダイズ子実重 4）（g/m2）",
+   "kind": "data",
+   "limits": "Full-tillage sowing, 2014 trial, grain weight converted to 15% moisture, mean ± SE of 3 replicates",
+   "part": 6,
+   "id": "F23",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "With no weed control in the 2014 full-tillage plots, soybean grain yield was 124.8 g/m² (±17.0) at 15% moisture.",
+   "quote": "N  108.5 ± 35.1  122.7 ± 38.4  124.8 ± 17.0",
+   "context_quote": "第2表  秋季における雑草の残存量およびダイズ子実重（2014 年試験）| 地上部乾物重（g/m2）| ダイズ子実重 4）（g/m2）",
+   "kind": "data",
+   "limits": "Full-tillage sowing, 2014 trial, unweeded control, 15% moisture, mean ± SE of 3 replicates",
+   "part": 6,
+   "id": "F24",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "To measure yield, cut a 2 m by 0.9 m strip covering three soybean rows by hand.",
+   "quote": "2 m ×幅 0.9 m，ダイズ 3 条）を坪刈した。坪刈したダイズ",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Yield sampling plot in the 2014 and 2015 trials, cut at harvest in November",
+   "part": 7,
+   "id": "F25",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "After air-drying and threshing, pass the soybean seed through a 7.3 mm sieve.",
+   "quote": "風乾後に脱穀した。ダイズ子実を 7.3 mm の篩にかけた後，",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Trial harvest of hand-cut samples",
+   "part": 7,
+   "id": "F26",
+   "usefulness": 1
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "Convert the seed weight to 15% moisture content to report soybean yield.",
+   "quote": "子実重量を水分含量 15％に換算してダイズ",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Yield reporting in this trial",
+   "part": 7,
+   "id": "F27",
+   "usefulness": 2
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "Mosaic disease can cut soybean seed yield by 30 to 75 per cent.",
+   "quote": "The yield of seed is reduced 30 to 75 per cent by mosaic.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Soybean mosaic disease, as reported in this 1927 US bulletin",
+   "part": 5,
+   "id": "F28",
+   "usefulness": 1
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "Mosaic-affected pods are stunted and flattened, and seed yield is materially reduced.",
+   "quote": "The pods are stunted and flattened and the yield of seed is materially reduced.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Soybean mosaic disease",
+   "part": 5,
+   "id": "F29",
+   "usefulness": 1
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "Save seed only from healthy plants, because seed from healthy plants produces mosaic-free seedlings.",
+   "quote": "while seed selected from healthy plants produce mosaic-free seedlings.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Soybean mosaic; varieties such as Midwest, Haberlandt, Black Eyebrow, A. K. and Arlington readily transmit mosaic through seed",
+   "part": 5,
+   "id": "F30",
+   "usefulness": 2
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "Grow the Soysota or Virginia varieties if mosaic is a problem, since they escaped infection in the reported trials.",
+   "quote": "The Soysota and Virginia varieties have escaped infection.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Soybean mosaic in the reported US trials; the document spells the name 'Soysota' and it may be an OCR error",
+   "part": 6,
+   "id": "F31",
+   "usefulness": 1
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "Fusarium wilt causes leaves or leaflets to yellow and shed, followed by death of the plant.",
+   "quote": "The disease is characterized by a chlorosis and shedding of the leaves or leaflets, followed by the death of the plants.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Fusarium blight or wilt of soybean, observed in North Carolina, Louisiana and Alabama",
+   "part": 5,
+   "id": "F32",
+   "usefulness": 1
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "Fusarium wilt is more common in coarse, sandy soils than in other soils.",
+   "quote": "the largest proportion of diseased plants occurring in coarse, sandy soils.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Fusarium wilt of soybean; soils infected with cowpea wilt in the reported localities",
+   "part": 5,
+   "id": "F33",
+   "usefulness": 1
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "Root injuries and root rots increase the share of diseased plants in the field, so avoid damaging roots.",
+   "quote": "and other root injuries are believed to increase materially the percentage of diseased plants in the field.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Fusarium wilt of soybean; the sentence cites root rots caused by Rhizoctonia and Sclerotium rolfsii as well",
+   "part": 5,
+   "id": "F34",
+   "usefulness": 1
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "The Black Eyebrow variety shows resistance to Fusarium wilt.",
+   "quote": "the Black Eyebrow variety was found to show resistance.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Fusarium wilt; North Carolina Agricultural Experiment Station trials",
+   "part": 6,
+   "id": "F35",
+   "usefulness": 1
+  },
+  {
+   "source": "S7",
+   "arm": "handbooks",
+   "claim": "The Laredo variety appears highly resistant to wilt.",
+   "quote": "the Laredo and two unnamed varieties appeared highly resistant to wilt.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Fusarium wilt; observed at Monetta, S. C.; the two other varieties are unnamed",
+   "part": 6,
+   "id": "F36",
+   "usefulness": 1
+  },
+  {
+   "source": "S8",
+   "arm": "handbooks",
+   "claim": "For a stand of 450,000 plants per hectare, sow about 65 kg of soybean seed per hectare when the seed weight is 9000 seeds per kg.",
+   "quote": "With a seed weight of 9000 seeds/ kg, 65 kg seed/ ha is required with 286 g inoculant.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Worked example in the document for 450,000 plants per hectare and a seed weight of 9000 seeds/kg; the document does not give a general seed rate for other densities.",
+   "part": 1,
+   "id": "F37",
+   "usefulness": 3
+  },
+  {
+   "source": "S8",
+   "arm": "handbooks",
+   "claim": "Plant soybean at 60 x 5 when grown with a machine, or at 50 x 2–3 as the alternative spacing given.",
+   "quote": "soybean, soya bean  Glycine max  60 x 5 ; 50 x 2–3 cultivated using machine",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Machine-cultivated soybean. The document does not state the units of these spacing numbers, and the table headings are not shown in the extract.",
+   "part": 2,
+   "id": "F38",
+   "usefulness": 3
+  },
+  {
+   "source": "S8",
+   "arm": "handbooks",
+   "claim": "Soybean grows best at temperatures of 20–30 °C.",
+   "quote": "soybean, soya bean  Glycine max  700–1000 mm  20o–30 o C",
+   "context_quote": "English name  Scientific name  climate/ water requirements  temperature  soil",
+   "kind": "data",
+   "limits": "Temperature range listed for soybean in the document.",
+   "part": 1,
+   "id": "F39",
+   "usefulness": 1
+  },
+  {
+   "source": "S8",
+   "arm": "handbooks",
+   "claim": "Inoculate soybean with rhizobium if the plants do not form active root nodules on their own.",
+   "quote": "If the soya plant does not form active root nodules on its own then the crops needs treating or inoculating with rhizobium.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Applies when the soya plant does not form active root nodules on its own.",
+   "part": 3,
+   "id": "F40",
+   "usefulness": 3
+  }
+ ],
+ "quotes_not_found": 34,
+ "rejected_by_checker": [
+  {
+   "id": "S1/12",
+   "why": "Quote refers only to harrowing on 27 May; claim generalises to all damp-weather harrowing."
+  },
+  {
+   "id": "S1/14",
+   "why": "Jyndevad is not named in the quote or passage excerpt, so the location cannot be verified. The under 3 hkg/ha figure matches."
+  },
+  {
+   "id": "S2/4",
+   "why": "Numbers match, but 'pot trial' is not stated in the quote or passage; unsupported condition."
+  },
+  {
+   "id": "S3/3",
+   "why": "The quote's table values cannot be mapped to the control; the excerpt doesn't say which variant column (№2–№7) is the control."
+  },
+  {
+   "id": "S3/4",
+   "why": "Quote doesn't show that 48.1 c/ha is the 20 t/ha Strip-Till variant; variant-column mapping is unidentifiable from the excerpt."
+  },
+  {
+   "id": "S3/5",
+   "why": "Quote doesn't identify the 48.2 c/ha variant as NPK with Strip-Till; column mapping is unverifiable, though the 10% figure is supported."
+  },
+  {
+   "id": "S5/4",
+   "why": "Source limits the <4 g/m² result to full-tillage three-herbicide plots; claim generalizes to all treatments, dropping the tillage condition."
+  },
+  {
+   "id": "S7/2",
+   "why": "The quote never says plants are stunted. The only 'stunted' in the passage refers to pods, so the claim misattributes it."
+  },
+  {
+   "id": "S8/2",
+   "why": "Quote gives only '286 g inoculant'; it never says rhizobium or per hectare, so both are inferred."
+  },
+  {
+   "id": "S8/4",
+   "why": "Table gives 700–1000 mm water with no growing-period duration for soybean; 'over its growing period' is unsupported."
+  }
+ ]
+}

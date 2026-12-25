@@ -1,0 +1,521 @@
+{
+ "question": "How do we grow mango by hand in the wet tropics (hot, with rain most of the year), and how much will we get?",
+ "parts": [
+  "When to sow or plant, and how much seed",
+  "Spacing and depth",
+  "Feeding the soil with manure, compost, ash and legumes",
+  "Water: when it matters most, and how much",
+  "Weeds, pests and disease: signs, losses, and control by hand",
+  "Yields to expect with poor and good care, and which varieties did best",
+  "Harvesting, drying and storing"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Kuwini mango wine fermented with Saccharomyces yeast (Indonesia, 2019, in Indonesian)",
+   "link": "https://journal.ubaya.ac.id/index.php/jimus/article/view/3763",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 1
+  },
+  {
+   "id": "S2",
+   "title": "Mango, guava and acerola mixed juice formulation study (Brazil, 2012, in Portuguese)",
+   "link": "https://doi.org/10.1590/s0103-84782012005000014",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 8
+  },
+  {
+   "id": "S3",
+   "title": "Mango varieties, intercropping and agroforestry traditions (Vietnam, 2013, in French)",
+   "link": "http://agritrop.cirad.fr/567846/",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "© Cirad, février 2013 (printed brochure \"Cultivons la biodiversité\"; no open licence stated)",
+   "facts_kept": 0
+  },
+  {
+   "id": "S4",
+   "title": "Reproductive problems of Ataulfo mango in Soconusco, Chiapas (Mexico, 2008, in Spanish)",
+   "link": "https://hdl.handle.net/2238/16722",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 15
+  },
+  {
+   "id": "S5",
+   "title": "Flowering and fruit-bearing of mango on Java (Indonesia, 1937, in Dutch)",
+   "link": "https://research.wur.nl/en/publications/een-bijdrage-tot-de-kennis-omtrent-het-bloeien-en-het-vruchtdrage",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 7
+  },
+  {
+   "id": "S6",
+   "title": "Mango physicochemical changes during ripening (2013, in Spanish)",
+   "link": "https://dialnet.unirioja.es/servlet/oaiart?codigo=6117807",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 5
+  }
+ ],
+ "facts": [
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Heat the Kuwini mango juice to 65°C for 15 minutes (pasteurize) before fermenting it into wine.",
+   "quote": "pasteurisasi pada suhu 65°C selama 15 menit.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Kuwini mango juice for wine, before yeast is added; this is the processing step in this study only, not field or harvest practice",
+   "part": 7,
+   "id": "F1",
+   "usefulness": 0
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Pasteurize the mixed fruit juice at 90 °C for 60 seconds in a jacketed pan, then fill it hot into glass bottles.",
+   "quote": "Os sucos foram submetidos à pasteurização a 90°C/60s em tacho encamisado, e envasados a quente em garrafas de vidro",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Juice made from mango, guava and acerola pulp in the Brazilian study (2012); this is juice processing, not orchard work.",
+   "part": 7,
+   "id": "F2",
+   "usefulness": 0
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Keep the finished juice refrigerated at 7 ± 2 °C until it is tested.",
+   "quote": "mantidas refrigeradas a 7±2oC em câmara de resfriamento até serem submetidas às análises",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Juice samples in the 2012 Brazilian study; cold storage temperature only.",
+   "part": 7,
+   "id": "F3",
+   "usefulness": 0
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Make the juice with the pulp at 35% of the total and sugar added until the juice reaches 11 °Brix.",
+   "quote": "o teor de sólidos solúveis totais foi fixado em 11ºBrix, e o teor da mistura de polpas em 35%, sendo este o mínimo estabelecido pela legislação para sucos tropicais",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Tropical mixed juice under the Brazilian legal minimum for tropical juices; 35% is the stated legal minimum.",
+   "part": 7,
+   "id": "F4",
+   "usefulness": 0
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Mix the fruit pulps with mineral water at 65% and sugar until the juice reaches 11 °Brix.",
+   "quote": "as polpas de frutas foram pesadas e homogeneizadas juntamente com água mineral (65%) e sacarose comercial (até atingir 11ºBrix)",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Mixed juice process in the 2012 Brazilian study using pasteurized, frozen or commercial pulps.",
+   "part": 7,
+   "id": "F5",
+   "usefulness": 0
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Bottle the juice in 318 mL glass bottles with screw-on plastic caps.",
+   "quote": "garrafas de vidro com tampas plásticas rosqueáveis com capacidade para 318mL",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Bottles used in the 2012 Brazilian study.",
+   "part": 7,
+   "id": "F6",
+   "usefulness": 0
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Pulp for each juice must stay within these limits: guava and mango 12.25% to 21%, and acerola 1.75% to 10.5%.",
+   "quote": "proporções de goiaba e manga com mínimo de 12,25% e máximo de 21%, e de acerola com mínimo de 1,75% e máximo de 10,5%",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Proportions of the three pulps in the simplex mixture design of the 2012 study; real proportions of the whole formulation.",
+   "part": 7,
+   "id": "F7",
+   "usefulness": 0
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "The best-liked blend was 13.65% mango, 18.20% guava and 3.15% acerola pulp.",
+   "quote": "A formulação com 13,65% de manga, 18,20% de goiaba e 3,15% de acerola foi a que obteve maior média.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Consumer acceptance (sensory, nine-point hedonic scale) in the 2012 Brazilian study; not a yield figure.",
+   "part": 6,
+   "id": "F8",
+   "usefulness": 0
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "A daily 200 mL dose of any of these juice formulations would meet the adult recommended daily intake of vitamin C, which is 45 mg.",
+   "quote": "uma dose diária de 200mL, de qualquer uma das formulações, supriria a ingestão diária recomendada de vitamina C para adulto, de acordo com a Resolução 269/05 (BRASIL, 2005), é de 45mg.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Mean vitamin C of the 10 juice formulations was 45.90 mg per 100 mL; adult intake figure from Brazilian Resolution RDC 269/05.",
+   "part": 6,
+   "id": "F9",
+   "usefulness": 0
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "The mango crop needs annual rainfall of 1,090 to 3,000 mm, falling from April to October.",
+   "quote": "requiere precipitaciones pluviales entre 1 090 a 3 000 mm anuales, de abril a octubre",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Mango crop in the document's climate discussion, citing SAGARPA 2006; not stated as Ataúlfo-specific",
+   "part": 4,
+   "id": "F10",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "The suitable temperature for this mango is 28 °C.",
+   "quote": "La temperatura adecuada para este mango es 28 °C",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Mango crop in the document's climate discussion, citing SAGARPA 2006",
+   "part": 4,
+   "id": "F11",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "The fruit should not experience temperature swings greater than 5 °C.",
+   "quote": "no debe sufrir oscilaciones isotermales mayores de 5 °C",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Mango fruit development in a warm humid or warm subhumid climate with summer rains (monsoonal)",
+   "part": 4,
+   "id": "F12",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "In some Soconusco orchards that once produced more than 15 tonnes of fruit per hectare, they now harvest less than 4 tonnes.",
+   "quote": "En huertos donde se llegaron a producir más de 15 toneladas de fruta por hectárea, ahora se cosechan menos de cuatro.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Ataúlfo orchards in the Soconusco region, Chiapas, Mexico",
+   "part": 6,
+   "id": "F13",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "Average Soconusco yields fell from 15 tonnes per hectare in 1980 to 4 to 6 tonnes per hectare in 2005.",
+   "quote": "han bajado de 15 toneladas por hectárea en 1980 a tan solo 4 a 6 t/ha, en 2005",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Regional average for Ataúlfo mango in the Soconusco region, Chiapas",
+   "part": 6,
+   "id": "F14",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "In Ataúlfo, about 3,000 flowers set one fruit, so normal set is expected to be 4 to 5 fruits per panicle.",
+   "quote": "la relación de flores a frutos prendidos es de aproximadamente 3,000:1, lo que hace esperar un prendimiento bajo condiciones normales de 4 a 5 frutos por panícula",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Ataúlfo under normal conditions; the author's observations in the last flowering showed far fewer fruit set (less than 0.01 per panicle)",
+   "part": 6,
+   "id": "F15",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "Yield is not reduced by the number of perfect flowers as long as their share stays at or above 4%.",
+   "quote": "la cantidad de flores perfectas no afecta la producción de mango, siempre y cuando esta no caiga debajo de 4%",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Mango in general, per Randhawa and Damodaran (1961), as cited in the document",
+   "part": 6,
+   "id": "F16",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "Pollen in Kensington mango is less than 50% viable when night temperatures fall below 10 °C.",
+   "quote": "las temperaturas nocturnas por debajo de 10 ºC causan una viabilidad del polen menor al 50%",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Kensington variety, as reported in the document; not shown for Ataúlfo",
+   "part": 6,
+   "id": "F17",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "Mango flowers open at dawn with the stigma receptive at once, and pollen is released from 8 a.m. to midday.",
+   "quote": "La flor abre en la madrugada, estando el estigma inmediatamente receptivo, y el polen se libera desde las 8 a. m. hasta el mediodía.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Mango flowers in general, as described in the document",
+   "part": 6,
+   "id": "F18",
+   "usefulness": 3
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "Ataúlfo is produced in February to May, the months with the highest international prices.",
+   "quote": "aunada a una producción en los meses de mayores precios internacionales para este fruto (febrero a mayo)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Ataúlfo mango in the Soconusco region",
+   "part": 1,
+   "id": "F19",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "Thrips (Franklinellia sp.) attack the flower clusters and severely stunt flower development.",
+   "quote": "thrips (Franklinellia sp.) que ataca las inflorescencias, reduciendo gravemente el desarrollo de la flor",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Ataúlfo orchards in the Soconusco region, from about 1980 onward",
+   "part": 5,
+   "id": "F20",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "Anthracnose (Colletotrichum gloeosporoides) affects flowers and fruit and seriously lowers yields.",
+   "quote": "anthracnosis (Colletotrichum gloeosporoides) que afecta las flores y los frutos, bajando seriamente los rendimientos",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Ataúlfo orchards in the Soconusco region",
+   "part": 5,
+   "id": "F21",
+   "usefulness": 2
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "A mango niño fruit is underdeveloped and shows a groove along its back and a pronounced beak.",
+   "quote": "“Mango niño”: Fruto subdesarrollado; muestra una hendidura en el lomo y un pico pronunciado.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Signs for identifying mango niño in the Soconusco region",
+   "part": 5,
+   "id": "F22",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "A parthenocarpic mango has no seed or exospermo and grows only to the marble stage before it aborts.",
+   "quote": "Sin formación de semilla ni exospermo, crecimiento parcial hasta la etapa de “canica” cuando se aborta.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Signs for identifying parthenocarpic mango in the Soconusco region",
+   "part": 5,
+   "id": "F23",
+   "usefulness": 1
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "Fruitlets dropping at marble size are linked to embryo abortion, unlike the normal drop of some fruitlets.",
+   "quote": "la abscisión de frutillas en tamaño de canicas se asocia con el aborto embrional",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Mango in general, as cited from Ram et al. 1976 in the document",
+   "part": 5,
+   "id": "F24",
+   "usefulness": 1
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "Site mango only where fewer than 15 rainy days fall in the four driest months of the year, the soil is deep, and the site is not higher than 750 feet above sea level.",
+   "quote": "less than 15 rainy days during the four subsequent driest monthsoftheyear; thesedistrictsarefit for mango plantations,provided the soilisdeep and thesituation not higher than 750 feetabovesea-leveL",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Netherlands Indies districts (Java and Madura context), per the author's climate criteria",
+   "part": 1,
+   "id": "F25",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "Mango will only yield a sufficient crop if a dry monsoon prevails at the time of flowering and fruit picking.",
+   "quote": "Within these boundaries the mango will only yield sufficient crops if at the time of flowering and fruit picking a dry monsoon prevails",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Within the temperature boundaries of the mango's cultivation area; the author cites savannah climates",
+   "part": 4,
+   "id": "F26",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "On Java the main mango flowering season begins 5 or 6 weeks after the rainy season ends.",
+   "quote": "In Java themainflowering season begins 5 or 6weeks after the end of the rainy season",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Java, Indonesia (Pasoeroean trees observed 1931-1936)",
+   "part": 6,
+   "id": "F27",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "Higher air temperature during October and November appears to speed up ripening of the fruit.",
+   "quote": "during October andNovemberacceleratestheripeningproces-sesofthe fruit",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Java, Pasoeroean; the author calls this probable, not proven",
+   "part": 7,
+   "id": "F28",
+   "usefulness": 1
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "Tree-level yield in the 1932 totals: tjengkir 104 had 1805 panicles, 353 fruits, and a yield of 20 percent.",
+   "quote": "tjengkir104...  1805  353  20  gadoeng22. .  5671  527  9",
+   "context_quote": "Totaalrendementen voor het jaar 1932 (Totaal-rendementen; column headings Boomen/trees, Pluimen/panicles, Vruchten/fruits, Rendement/yields)",
+   "kind": "data",
+   "limits": "1932 totals at the Pasoeroean test orchard; source column headings are garbled, so the column mapping is inferred",
+   "part": 6,
+   "id": "F29",
+   "usefulness": 1
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "Alphonso 115 bears at most 3 fruits per panicle in Java.",
+   "quote": "Alphonso 115bearsasamaximum 3fruits per panicle, in Java.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Java; Alphonso variety at Pasoeroean",
+   "part": 6,
+   "id": "F30",
+   "usefulness": 1
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "When working on a flowerhead, you may remove flowers from the lower side axes, but do not cut off the axes themselves, or the whole panicle may fail.",
+   "quote": "weliswaar de bloemen van de lagere zijassen kan verwijderen, doch de assen zelf niet mag afsnijden, op gevaar af de geheele pluim tezienmislukken",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "When making crosses on mango panicles",
+   "part": 6,
+   "id": "F31",
+   "usefulness": 3
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "The ripening study followed the fruit for 9 days after harvest, with ripening done at room temperature.",
+   "quote": "maduración para el mango se realizó 9 días después",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Common mango (Mangifera indica) in a laboratory ripening study in Colombia; describes the study, not a field recommendation.",
+   "part": 7,
+   "id": "F32",
+   "usefulness": 1
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Store the harvested mangoes at room temperature, around 25 °C.",
+   "quote": "temperatura ambiente alrededor de 25 ºC.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "After washing and disinfecting the fruit with sodium hypochlorite solution, under the study's laboratory conditions.",
+   "part": 7,
+   "id": "F33",
+   "usefulness": 1
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Wash and disinfect the mangoes with a sodium hypochlorite solution before storing them.",
+   "quote": "solución de hipoclorito de sodio y se almacenaron a",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "The document does not give the hypochlorite concentration or contact time.",
+   "part": 7,
+   "id": "F34",
+   "usefulness": 1
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Harvest mangoes when they are physiologically mature but still organoleptically immature.",
+   "quote": "lépticamente, pero fisiológicamente maduros [2], es",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Mango harvest for post-harvest ripening; the document gives no days-to-harvest figure.",
+   "part": 7,
+   "id": "F35",
+   "usefulness": 2
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "As the fruit becomes sweeter while ripening, it also attracts bacteria, rodents and insects.",
+   "quote": "vez se hace más atractivo para bacterias, roedores",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Ripening mango fruit, as sugar (°Brix) rises during ripening.",
+   "part": 5,
+   "id": "F36",
+   "usefulness": 1
+  }
+ ],
+ "quotes_not_found": 0,
+ "rejected_by_checker": [
+  {
+   "id": "S1/2",
+   "why": "8.47% is the 15% value, but 25% gave 8.72% v/v (both superscript 'a', not significantly different), so 15% is not the largest."
+  },
+  {
+   "id": "S5/4",
+   "why": "Garbled '3or34' makes the August figure doubtful: 3 or 3½ is an inference, and 3 or 4 is possible."
+  },
+  {
+   "id": "S5/7",
+   "why": "Quote supports 17 fruits from one flowerhead but not the 'highest count recorded' superlative."
+  },
+  {
+   "id": "S5/9",
+   "why": "Quote says one may reasonably confine crossing to the apical part; claim says 'only'. Omits that absolute counts favour the top in only some varieties and are worse in others (madoe 65, gadoeng 22, aroemanis 2)."
+  }
+ ]
+}

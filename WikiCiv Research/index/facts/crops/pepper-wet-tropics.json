@@ -1,0 +1,433 @@
+{
+ "question": "How do we grow pepper by hand in the wet tropics (hot, with rain most of the year), and how much will we get?",
+ "parts": [
+  "When to sow or plant, and how much seed",
+  "Spacing and depth",
+  "Feeding the soil with manure, compost, ash and legumes",
+  "Water: when it matters most, and how much",
+  "Weeds, pests and disease: signs, losses, and control by hand",
+  "Yields to expect with poor and good care, and which varieties did best",
+  "Harvesting, drying and storing"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Shallot extract soaking for black pepper cutting growth (Indonesia, 2026, in Indonesian)",
+   "link": "http://repository.unhas.ac.id/id/eprint/53990/",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 13
+  },
+  {
+   "id": "S2",
+   "title": "Palm wine with yeast, long pepper root and Rangoon creeper (Indonesia, 2016, in Indonesian)",
+   "link": "https://doi.org/10.35726/jp.v21i1.158",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 0
+  },
+  {
+   "id": "S3",
+   "title": "Four substrates on grafted chili pepper growth (Vietnam, 2016, in Vietnamese)",
+   "link": "https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/view/2699",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 1
+  },
+  {
+   "id": "S4",
+   "title": "Traditional local chili pepper cultivars in Cuba (Cuba, 2018, in Spanish)",
+   "link": "https://agrotecnia.edicionescervantes.com/index.php/agrotecnia/article/view/164",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 0
+  },
+  {
+   "id": "S5",
+   "title": "Climate change and black pepper yield, Towuti (Indonesia, 2022, in Indonesian)",
+   "link": "http://repository.unhas.ac.id/id/eprint/24047/",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 4
+  },
+  {
+   "id": "S6",
+   "title": "Diagnosis of dried chili pepper cultivation in Tantoyuca, Veracruz (Mexico, 2026, in Spanish)",
+   "link": "https://cdigital.uv.mx/handle/1944/54223",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 11
+  }
+ ],
+ "facts": [
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Take pepper cuttings from mother plants younger than about 3 to 4 years old.",
+   "quote": "Bahan tanam dipilih dari pohon induk yang berumur kurang 3-4 tahun.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Pepper variety Bengkayang, planting material taken in Bulukumba, Indonesia, in the study",
+   "part": 1,
+   "id": "F1",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Cut the shoot into pieces, slanting the cut on both the top and bottom ends of each cutting, using a cutter.",
+   "quote": "Sulur dipotong menjadi beberapa ruas, setek dipotong miring pada bagian permukaan atas dan bawahnya.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Method used in the study with a cutter",
+   "part": 1,
+   "id": "F2",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Cuttings with two to three nodes root faster, grow longer roots and produce more new shoots than one-node cuttings.",
+   "quote": "setek dengan dua hingga tiga ruas memberikan respon lebih baik dalam hal kecepatan munculnya akar, panjang akar, serta jumlah tunas baru dibandingkan dengan satu ruas",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Pepper stem cuttings; finding reported from other research cited in the document",
+   "part": 1,
+   "id": "F3",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Short cuttings use less planting material per cutting than long ones, so more cuttings can be made from one mother plant.",
+   "quote": "Sebaliknya, penerapan setek pendek lebih efesien karena memerlukan bahan tanam yang lebih sedikit",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Comparison with the common practice of cuttings with 5-7 nodes (Perbanyakan lada melalui metode setek umumnya dilakukan dengan batang yang memiliki 5-7 ruas.)",
+   "part": 1,
+   "id": "F4",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Prepare shallot extract by blending 300 g of shallots, then straining the liquid.",
+   "quote": "menimbang bawang merah sebanyak 300 g, kemudian dihaluskan dengan menggunakan blender. Setelah dihaluskan maka disaring untuk mendapatkan ekstrak bawang merahnya.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Preparation used in the study; the document does not give the volume of water used",
+   "part": 1,
+   "id": "F5",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Soak the cuttings in the shallot extract for 12 hours before planting.",
+   "quote": "Perendaman setek lada tanaman dilakukan dengan cara merendam bahan tanam hasil setek tanaman sesuai dengan beberapa perlakuan konsentrasi ekstrak bawang merah 12 jam.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Soaking in shallot extract at the study's concentrations; the document does not show which concentration gave the best growth",
+   "part": 1,
+   "id": "F6",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Test shallot extract at 200, 400 or 600 mL per litre, plus a control without extract.",
+   "quote": "esktrak bawang merah konsentrasi 200 mL L -1, 400 mL L-1, 600 mL L-1",
+   "context_quote": "2.2 Bahan dan Alat: Adapun bahan yang digunakan yaitu batang setek lada ruas 2, 3, dan 4 dari tanaman lada varietas bengkayang, esktrak bawang merah konsentrasi 200 mL L -1, 400 mL L-1, 600 mL L-1, kompos, tanah, dan air.",
+   "kind": "data",
+   "limits": "Concentrations used in the study for pepper cuttings in polybags",
+   "part": 1,
+   "id": "F7",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Fill 15 x 20 cm polybags with a mix of soil and compost in a 2:1 ratio for the cuttings.",
+   "quote": "Pengisian media tanam campuran tanah dan kompos (2:1) pada polybag berukuran 15x20 cm.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Polybag nursery of 15x20 cm, as used in the study; the document gives no field fertilizing rates",
+   "part": 3,
+   "id": "F8",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Water the soil until it is moist before planting the cuttings.",
+   "quote": "Penanaman setek pada media tanam dilakukan dengan meyiram media tanam terlebih dahulu hingga kondisi tanah lembab",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Polybag nursery planting",
+   "part": 4,
+   "id": "F9",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Water the nursery cuttings once or twice a day, depending on how wet the medium is.",
+   "quote": "Pemeliharaan bibit lada dilakukan dengan penyiraman 1-2 kali sehari atau tergantung dengan kondisi media.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Polybag nursery in Bulukumba study; the document does not give a volume of water per cutting",
+   "part": 4,
+   "id": "F10",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Cover the whole nursery set of cuttings with UV plastic to keep humidity steady.",
+   "quote": "Dilakukan penyungkupan secara keseluruhan menggunakan plastik UV sungkup, agar kelembaban tetap terjaga.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Polybag nursery stage in the study",
+   "part": 4,
+   "id": "F11",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Weed the polybags by pulling out weeds that grow in them.",
+   "quote": "dilakukan penyiangan dengan mencabut gulma yang tumbuh di polybag.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Polybag nursery stage in the study",
+   "part": 5,
+   "id": "F12",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "The study site in Bulukumba averages 23 to 27 °C with 800 to 1000 mm of rain a year, at 0 to 25 m altitude.",
+   "quote": "Kabupaten Bulukumba secara umum menunjukkan suhu rata-rata antara 23-27°C, curah hujan tahunan mencapai 800-1000 mm",
+   "context_quote": "2.1 Tempat dan Waktu: Wilayah ini berada pada ketinggian 0–25 mdpl dan memiliki karakteristik tanah bertipe latosol.",
+   "kind": "data",
+   "limits": "Bulukumba, South Sulawesi, Indonesia; background for the study only, not a rule for other wet-tropic sites",
+   "part": 4,
+   "id": "F13",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Per pot, apply about 3 g of fertilizer per application, roughly once a week.",
+   "quote": "theo từng giai đoạn bón chia ra làm 3 lần bón, trung bình 1 lần/tuần (3 g/chậu/lần/tuần)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Pots in the greenhouse trial of grafted ornamental pepper.",
+   "part": 3,
+   "id": "F14",
+   "usefulness": 3
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "An annual rainfall of 2000 mm spread evenly over the year is ideal for growing pepper.",
+   "quote": "Curah hujan tahunan 2000 mm dengan distribusi seragam sangat ideal.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Pepper cultivation in general, as stated in the document's literature review; not specific to Towuti",
+   "part": 4,
+   "id": "F15",
+   "usefulness": 1
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "About 70 mm of rain falling over 20 days in May to June is enough to trigger pepper shoot and flower formation, and rain must then keep falling until the fruit ripens.",
+   "quote": "Curah hujan 70 mm yang diterima dalam 20 hari selama Mei hingga Juni cukup untuk memicu proses pertunasan dan pembungaan, tetapi begitu proses dimulai harus ada hujan terus menerus sampai buah matang.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Pepper in the wet season, May to June; as reported in the document's literature review",
+   "part": 4,
+   "id": "F16",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "Even a few days without rain during the 16-week critical period from flowering to fruit maturity will give low pepper yield.",
+   "quote": "Musim kering apapun bahkan selama beberapa hari dalam periode kritis 16 minggu (berbunga hingga pematangan buah) akan menghasilkan hasil yang rendah.",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Pepper, 16-week critical period from flowering to fruit ripening",
+   "part": 4,
+   "id": "F17",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "National pepper productivity in Indonesia is still low, below 1.0 ton/ha.",
+   "quote": "Capaian produktivitas lada secara nasional masih rendah (< 1.0 ton/ha).",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "National average for Indonesia, as cited from BALITTRO 2012 in the document",
+   "part": 6,
+   "id": "F18",
+   "usefulness": 2
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Transplant criollo chile seedlings when the rains arrive, which in this community is from November through January.",
+   "quote": "El trasplante del chile criollo se realiza con la llegada de las lluvias que corresponden a los meses de noviembre hasta enero",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Tantoyuca, Veracruz; criollo chile grown in the rainy season, as described for this community",
+   "part": 1,
+   "id": "F19",
+   "usefulness": 3
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "A seedling roll contains about 100 seedlings packed in a ball of mud, and sells for 30 to 50 pesos at the municipal market.",
+   "quote": "Cada rollito está compuesto por aproximadamente 100 plántulas agrupadas en una bola de lodo y se vende a un precio que oscila entre los 30 y 50 pesos",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Municipal market of Tantoyuca, Veracruz; price as given in the document",
+   "part": 1,
+   "id": "F20",
+   "usefulness": 1
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Select only the most vigorous seedlings from the seedbed, with strong stems and well-developed roots, for transplanting.",
+   "quote": "seleccionan únicamente las plantas más vigorosas de los almácigos, asegurando que tengan tallos fuertes y raíces bien desarrolladas.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Tantoyuca criollo chile seedlings grown in almácigos (seedbeds)",
+   "part": 1,
+   "id": "F21",
+   "usefulness": 2
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Before planting, dip each seedling's roots in a mixture of mud, water and raízal.",
+   "quote": "Se prepara una mezcla de lodo, agua y raízal, en la cual se sumergen las raíces de cada plántula.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Tantoyuca criollo chile transplants, as practised by local growers",
+   "part": 1,
+   "id": "F22",
+   "usefulness": 2
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Plant chile in rows with about 50 cm between ridges (camellones) and about 30 cm between plants.",
+   "quote": "Las matas de chile se siembran en hileras organizadas con una separación aproximada de 50 centímetros entre camellones y 30 centímetros entre cada planta.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Tantoyuca criollo chile, planted with a traditional wooden stick tool called 'pistola'",
+   "part": 2,
+   "id": "F23",
+   "usefulness": 3
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Weed by hand, removing only the weeds and not the chile plants, to reduce competition for nutrients, water and light.",
+   "quote": "Uno de los cuidados fundamentales es el deshierbe, que se realiza de manera manual para evitar la competencia por nutrientes, agua y luz.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Tantoyuca traditional system; manual weeding",
+   "part": 5,
+   "id": "F24",
+   "usefulness": 2
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Remove caterpillars and other insects that attack the plants by hand, one by one.",
+   "quote": "Los gusanos y otros insectos que atacan las plantas son retirados uno por uno",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Small traditional plots; the document describes a leaf-feeding larva removed by hand",
+   "part": 5,
+   "id": "F25",
+   "usefulness": 2
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Before flowering, apply the commercial pesticide Foley according to the product's specifications.",
+   "quote": "Previo a la floración, los agricultores aplican Foley, un plaguicida del mercado que aplican según las especificaciones del producto.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Tantoyuca; dose and interval are not stated in the document, so follow the product's specifications",
+   "part": 5,
+   "id": "F26",
+   "usefulness": 2
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Cut off the terminal bud once the plant reaches an adequate size, to encourage side branches; some growers do this and others do not.",
+   "quote": "Este procedimiento consiste en cortar la yema terminal de la planta una vez que ha alcanzado un tamaño adecuado.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Optional practice used by some growers; no plant size is given in the document",
+   "part": 6,
+   "id": "F27",
+   "usefulness": 2
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Harvest criollo chile starting in early May, when most fruits have reached maturity.",
+   "quote": "La cosecha del chile criollo en la comunidad comienza a principios de mayo, cuando la mayoría de los frutos han alcanzado su madurez.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Tantoyuca community; timing as described for this community",
+   "part": 7,
+   "id": "F28",
+   "usefulness": 2
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Dry the harvested chiles in the sun on palm mats (petates).",
+   "quote": "Frutos de chile seco siendo secados al sol sobre petates de palma.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Sun drying on palm mats as practised in Tantoyuca; no drying time is given",
+   "part": 7,
+   "id": "F29",
+   "usefulness": 2
+  }
+ ],
+ "quotes_not_found": 13,
+ "rejected_by_checker": [
+  {
+   "id": "S1/2",
+   "why": "Quote says climbing shoots have strong vigour and uniform nodes; it does not say they root best."
+  },
+  {
+   "id": "S3/1",
+   "why": "Source applies 30,000 plants/ha only to calculate per-pot fertilizer in a pot trial, not as a planting recommendation."
+  },
+  {
+   "id": "S3/3",
+   "why": "Lowest result (7.5 fruits/plant) matches, but the '80 days after planting' timing is absent from the quoted passage."
+  }
+ ]
+}

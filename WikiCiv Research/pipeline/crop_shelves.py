@@ -24,6 +24,8 @@ def climate_fits(work, climate):
 def is_about(crop, title):
     name = OTHER_NAMES.get(crop, crop.replace("_", " ") + "(s|es)?")
     title = re.sub(r"sweet[ -]?potato(es)?", "sweetroot", title, flags=re.I) if crop == "potato" else title
+    if crop == "bean":  # these are other plants, and mung bean has cards of its own
+        title = re.sub(r"(mung|soy|soya|faba|fava|broad|cocoa|cacao|coffee|castor|velvet|vanilla|jack|winged|yam|lablab|locust|adzuki|guar|cluster)[ -]*beans?", "", title, flags=re.I)
     return re.search(rf"\b({name})\b", title, re.I)
 
 def readable(work):

@@ -1,0 +1,501 @@
+{
+ "question": "How do we grow banana by hand in the wet tropics (hot, with rain most of the year), and how much will we get?",
+ "parts": [
+  "When to sow or plant, and how much seed",
+  "Spacing and depth",
+  "Feeding the soil with manure, compost, ash and legumes",
+  "Water: when it matters most, and how much",
+  "Weeds, pests and disease: signs, losses, and control by hand",
+  "Yields to expect with poor and good care, and which varieties did best",
+  "Harvesting, drying and storing"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Demonstration trial of 27 introduced and local bananas (Philippines, 2007, in English)",
+   "link": "https://hdl.handle.net/10568/104898",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "IPB-UPLB, Bioversity International and DA-BAR encourage use of material from this publication for educational or other non-commercial purposes without permission from the copyright holders; acknowledgement is required. © IPB-UPLB, Bioversity International, and DA-BAR, 2007.",
+   "facts_kept": 10
+  },
+  {
+   "id": "S2",
+   "title": "Biols from farm waste for banana, Sarapiquí, Costa Rica (Costa Rica, 2010, in Spanish)",
+   "link": "https://hdl.handle.net/2238/3168",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 9
+  },
+  {
+   "id": "S3",
+   "title": "Bare fallow and soil flooding control banana root nematode (Côte d'Ivoire, 1983, in French)",
+   "link": "http://agritrop.cirad.fr/414233/",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 2
+  },
+  {
+   "id": "S4",
+   "title": "Fungi and nematodes causing banana underground root necrosis (Martinique, 1989, in French)",
+   "link": "http://agritrop.cirad.fr/461877/",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 1
+  },
+  {
+   "id": "S5",
+   "title": "Organic versus conventional banana, vegetable and fruit systems (Martinique, 2005, in French)",
+   "link": "http://agritrop.cirad.fr/532368/",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 2
+  },
+  {
+   "id": "S6",
+   "title": "Quality of sun-dried banana for banana syrup (Thailand, 2014, in Thai)",
+   "link": "https://ph01.tci-thaijo.org/index.php/KKUSciJ/article/view/249264",
+   "found_through": "world map",
+   "arm": "field trials",
+   "licence": "not stated",
+   "facts_kept": 9
+  }
+ ],
+ "facts": [
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "At planting, give basal fertilizer of 14-14-14 at 50 g per plant.",
+   "quote": "At planting, plants were given basal fertilizer using 14-14-14 at the rate of 50 g per plant.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Field trial at Mainit, Bay, Laguna, clay loam soil; rate per plant as used in the trial",
+   "part": 3,
+   "id": "F1",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Fertilize every 3 months with 37 g N, 14 g P2O5 and 44 g K2O per plant, about 296 kg N, 112 kg P and 352 kg K per hectare per year.",
+   "quote": "Plants were fertilized every 3 months thereafter at the rate on 37 g N, 14 g P205 and 44 g K2O per plant, equivalent to 296 kg N, 112 kg P and 352 kg K per hectare per year.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Field trial at Mainit, Bay, Laguna, clay loam soil, 2 m x 2 m spacing; document prints P as 'P205'",
+   "part": 3,
+   "id": "F2",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Dig drainage canals every two rows to prevent waterlogging.",
+   "quote": "Drainage canals every two rows were prepared to prevent waterlogging in the area.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Demonstration plot in Mainit, Bay, Laguna trial",
+   "part": 4,
+   "id": "F3",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Irrigate right after planting and whenever necessary during the growing period.",
+   "quote": "Irrigation was provided right after planting and whenever necessary during the growing period.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "No water amount or dry-spell threshold given in the document",
+   "part": 4,
+   "id": "F4",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Transplant plantlets to the field when they are about 8 weeks old with about 4-5 leaves.",
+   "quote": "Plantlets were about 8 weeks old with about 4-5 leaves when transplanted in the field.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Tissue-culture plantlets potted out before field planting",
+   "part": 1,
+   "id": "F5",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Pot plantlets in 5 cm x 8 cm polybags filled with a 1:1 mixture of garden soil and coconut coir dust.",
+   "quote": "Plantlets produced were potted out in 5 cm x 8 cm polybags using 1:1 mixture of garden soil and coconut coir dust",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Nursery stage before field planting, for tissue-culture plantlets",
+   "part": 1,
+   "id": "F6",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "At potting out, apply slow-release fertilizer (Osmocote) at 10 grams per bag, once.",
+   "quote": "Slow release fertilizer (Osmocote®) was applied once during potting-out at the rate of 10 grams per bag.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Polybag nursery stage for tissue-culture plantlets",
+   "part": 3,
+   "id": "F7",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Weed, deleaf, desucker, remove male buds and remove banana bunchy-top plants as needed.",
+   "quote": "Weeding and other practices such as deleafing, desuckering, removal of male buds and removal of banana bunchy-top plants were conducted as needed.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Demonstration plot in Mainit, Bay, Laguna; no frequency given",
+   "part": 5,
+   "id": "F8",
+   "usefulness": 3
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "Cachaco is susceptible to Race 2 of fusarium wilt.",
+   "quote": "Susceptible to Race 2 of fusarium wilt",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Cachaco (ABB) cultivar, Philippine demonstration plot",
+   "part": 5,
+   "id": "F9",
+   "usefulness": 2
+  },
+  {
+   "source": "S1",
+   "arm": "field trials",
+   "claim": "CRBP 39 is highly resistant to black leaf streak.",
+   "quote": "Highly resistant to black leaf streak",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "CRBP 39 cultivar, Philippine demonstration plot",
+   "part": 5,
+   "id": "F10",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "In this study the cow-dung biol base was enriched with whey and 1% molasses.",
+   "quote": "por lo cual se enriqueció con suero de leche y melaza al 1%.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "cow-dung (boñiga) base as used in this study",
+   "part": 3,
+   "id": "F11",
+   "usefulness": 2
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Cow-manure based biols contained about 0.7 to 1.13 g/L of nitrogen.",
+   "quote": "Cow-manure based biols showed nitrogen leves in the range of 0.7 to 1.13 g/L",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "cow-manure based biols in this study",
+   "part": 3,
+   "id": "F12",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Fermented-grass biols contained about 1.9 to 2.3 g/L of nitrogen, which is higher than cow-manure biols.",
+   "quote": "fermented-grass ones showed higher levels of nitrogen (1.9 - 2.3 g/l)",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "fermented-grass biols in this study",
+   "part": 3,
+   "id": "F13",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Nearly 50 to 70% of the minerals in biols were found in the supernatant rather than the crude biol.",
+   "quote": "it was observed that nearly 50 to 70 % of the minerals were found in the supernatant.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "crude biols and their supernatant as analysed in this study",
+   "part": 3,
+   "id": "F14",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "During 30 days of fermentation, the pH of cow-manure biols rose slightly from 5.4 to 5.7.",
+   "quote": "The pH of cow-manure based biols, slightly increased from 5.4 to 5.7",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "cow-manure based biols, 30 day fermentation process",
+   "part": 3,
+   "id": "F15",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "During 30 days of fermentation, the pH of fermented-grass biols rose from 4.2 to 4.6.",
+   "quote": "In the case of fermented grass biols pH increased from 4.2 to 4.6",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "fermented grass biols, 30 day fermentation process",
+   "part": 3,
+   "id": "F16",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Cow-dung biols at 30 days can contain about 16,000 CFU of fecal coliforms per mL, so they pose a health risk to people.",
+   "quote": "varios tratamientos presentaron 16 000 UFC de coliformes fecales por mililitro de biol",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "cow-dung (boñiga) based biols at 30 days of fermentation, analysed by the CIA-UCR laboratory",
+   "part": 3,
+   "id": "F17",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "Salmonella was not detected in the biols, regardless of the base ingredients used.",
+   "quote": "Salmonella sp. was not detected in the biols regardless of base ingredients.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "biols in this study, all base ingredients",
+   "part": 3,
+   "id": "F18",
+   "usefulness": 1
+  },
+  {
+   "source": "S2",
+   "arm": "field trials",
+   "claim": "After six weeks of weekly biol spraying on banana tissue-culture plants, only plant height differed slightly; no other growth variable differed.",
+   "quote": "After six weeks there was a slight difference in plant height but no difference was observed for the remaining growth variables",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "banana tissue-culture plants in a greenhouse nursery trial, not field yields",
+   "part": 6,
+   "id": "F19",
+   "usefulness": 1
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "From 1978, apply phenamiphos at 3 g per plant in place of ethoprophos as the granular nematicide.",
+   "quote": "le phénamiphos à raison de 3 g par plant remplaçant l'ethoprophos à partir de 1978",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Reference plots of the bare fallow trial, from 1978 onward.",
+   "part": 5,
+   "id": "F20",
+   "usefulness": 2
+  },
+  {
+   "source": "S3",
+   "arm": "field trials",
+   "claim": "Averaged over the trial excluding the preliminary phase, fallowed plots produced 71.5 t/ha per year, against 59.0 t/ha per year on reference plots.",
+   "quote": "sans inclure la phase préliminaire  59,0  71,5",
+   "context_quote": "TABLEAU 1 b - Production moyenne en t/ha/an. | headings: Référence | Jachère",
+   "kind": "data",
+   "limits": "Bare fallow trial on peat soils of the Agneby valley, Côte d'Ivoire; plots of about 210 m2 with 42 banana plants.",
+   "part": 6,
+   "id": "F21",
+   "usefulness": 3
+  },
+  {
+   "source": "S4",
+   "arm": "field trials",
+   "claim": "On banana roots inoculated with Cylindrocladium, necroses look red to brown-black and are either spots or elongated lesions.",
+   "quote": "Les nécroses , de couleur rouge et brun-noir, peuvent être ponctuelles ou plus allongées.",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Pot-grown plants artificially inoculated with Cylindrocladium sp. in controlled conditions (Martinique study, 1989); not a field diagnosis guide.",
+   "part": 5,
+   "id": "F22",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "In the trial, 9 g N per plant applied 6 times with organic fertiliser gave an average of 11.2 hands per bunch at flowering.",
+   "quote": "Organique  9  6  84  11,2",
+   "context_quote": "Tableau 2. Mensuration des bananiers à la floraison et taille du régime pour une fertilisation minérale standard et pour deux fertilisations à base d'engrais organiques. | Fertilisation | Quantité d'azote en g N / pied | Fréquence d'application | Circonférence à1m | Nombre de mains du régime",
+   "kind": "data",
+   "limits": "Organic fertilisation at 9 g N per plant, 6 applications, measured at flowering, Martinique trial",
+   "part": 6,
+   "id": "F23",
+   "usefulness": 2
+  },
+  {
+   "source": "S5",
+   "arm": "field trials",
+   "claim": "In the trial, organic fertiliser at 18 g N per plant applied 6 times gave an average of 11.4 hands per bunch at flowering, the highest of the four programs.",
+   "quote": "Organique double  18  6  86  11,4",
+   "context_quote": "Tableau 2. Mensuration des bananiers à la floraison et taille du régime pour une fertilisation minérale standard et pour deux fertilisations à base d'engrais organiques. | Fertilisation | Quantité d'azote en g N / pied | Fréquence d'application | Circonférence à1m | Nombre de mains du régime",
+   "kind": "data",
+   "limits": "Organic double fertilisation at 18 g N per plant, 6 applications, measured at flowering, Martinique trial",
+   "part": 6,
+   "id": "F24",
+   "usefulness": 2
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Store degraded sun-dried bananas for no more than 21 days at 4 °C before using them to make syrup.",
+   "quote": "however, it should not be stored more than 21 days.",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Degraded solar dried banana held at 4 °C as raw material for banana syrup; the document does not cover field planting or growing.",
+   "part": 7,
+   "id": "F25",
+   "usefulness": 0
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Storing degraded sun-dried bananas for 30 days at 4 °C before syrup making lowers syrup yield by about 1–2%.",
+   "quote": "ทําใหไดผลผลิตไซรัปกลวยลดลงตั้งแตรอยละ 1–2",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Degraded solar dried banana stored at 4 °C for 30 days, compared with 21 days or less; syrup production only.",
+   "part": 6,
+   "id": "F26",
+   "usefulness": 0
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Use about 2,000 g of degraded sun-dried banana per syrup batch.",
+   "quote": "กลวยตากตกเกรดจํานวน 2,000 กรัม ตอสิ่งทดลอง",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Batch size used in this study for enzyme extraction and evaporation to syrup.",
+   "part": 6,
+   "id": "F27",
+   "usefulness": 0
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Expect syrup yield of about 30.5–32.7% (volume per weight) when the banana extract is made from degraded sun-dried banana.",
+   "quote": "กล วยอยู ใ นช วงร อ ยละ 30.49–32.67 ของน้ํ าหนั ก",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Syrup made from degraded solar dried banana with pectin-digesting enzyme extraction and rotary evaporation; the four storage-time samples gave 30.49–32.67%.",
+   "part": 6,
+   "id": "F28",
+   "usefulness": 0
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Concentrate the banana extract in a rotary evaporator until soluble solids reach 75 °Brix.",
+   "quote": "ละลายน้ํ าได เ ท ากั บ 75 oBrix",
+   "context_quote": "",
+   "kind": "instructions",
+   "limits": "Method used in this study: rotary evaporator; final syrup target 75 °Brix.",
+   "part": 6,
+   "id": "F29",
+   "usefulness": 0
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Sun-dried banana should generally have moisture content of about 20–30%.",
+   "quote": "ความชื้ น อยู ใ นช ว งร อ ยละ 20–30",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Dried banana as stated by the cited product standard; not a field or drying-time instruction.",
+   "part": 7,
+   "id": "F30",
+   "usefulness": 0
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Dried banana should have water activity (aw) no higher than 0.75.",
+   "quote": "ตองมีคาไม สูงกว า 0.75",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Sun-dried banana, per the cited product standard.",
+   "part": 7,
+   "id": "F31",
+   "usefulness": 0
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Dried banana should contain no more than 1×10^3 total colonies and 100 yeast-and-mold colonies per gram.",
+   "quote": "1×103 และ 100 โคโลนีตอตัวอยาง 1 กรัม ตามลําดับ",
+   "context_quote": "",
+   "kind": "data",
+   "limits": "Microbial limit for dried banana per the cited product standard; colonies per 1 g sample.",
+   "part": 7,
+   "id": "F32",
+   "usefulness": 0
+  },
+  {
+   "source": "S6",
+   "arm": "field trials",
+   "claim": "Drying bananas in the sun for too long makes them dark in colour and affects product flavour.",
+   "quote": "ในการตากกลวยนานเกินไป จะเปนเหตุใหกลวยตากมีสี",
+   "context_quote": "",
+   "kind": "hazard",
+   "limits": "Sun-drying time that is too long; a sign to watch for in dried banana quality.",
+   "part": 7,
+   "id": "F33",
+   "usefulness": 0
+  }
+ ],
+ "quotes_not_found": 29,
+ "rejected_by_checker": [
+  {
+   "id": "S1/3",
+   "why": "Source says 3 m between cultivars; 'cultivar blocks' changes the spacing reference."
+  },
+  {
+   "id": "S1/12",
+   "why": "Passage block is cut off with no Cachaco header, so the 451-day, 12.54 kg and 5-hand values cannot be tied to Cachaco."
+  },
+  {
+   "id": "S1/13",
+   "why": "Passage block has no visible CRBP 39 header, so the 441-day and 12.30 kg values cannot be confirmed for CRBP 39."
+  },
+  {
+   "id": "S1/14",
+   "why": "Passage never names Cv. Rose and the block header is cut off, so the 380-day, 15.60 kg and 9-hand values cannot be attributed to it."
+  },
+  {
+   "id": "S2/1",
+   "why": "Quote gives the 1.67% nitrogen figure only. The 'which is why' causal link to the biol base is not stated; the passage cites availability and effectiveness."
+  },
+  {
+   "id": "S2/9",
+   "why": "Omits the same study's finding of 16,000 CFU/mL fecal coliforms in several cow-dung biols at 30 days, a safety-relevant contradiction."
+  },
+  {
+   "id": "S2/11",
+   "why": "Source says two biols (fermented grass and EM-inoculated, banana stalk juice) were tested; the claim's 'the selected biol' implies one."
+  },
+  {
+   "id": "S3/3",
+   "why": "Table 4 gives 49 and 39.4 correctly, but nothing in the table or quote says 'first cycle'."
+  }
+ ]
+}

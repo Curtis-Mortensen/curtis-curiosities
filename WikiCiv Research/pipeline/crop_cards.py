@@ -6,11 +6,12 @@
 #   python3 crop_cards.py rice-dry maize-cold  only these
 # Everything paid for is kept in the cache, so a stopped run goes on where it was.
 # Saves index/facts/crops/<name>.json and index/cards/crops/<name>.md.
-import re, sys
+import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import gather, probe, probe_card
 from crop_books import BOOKS
+from crop_notes import add_notes
 from crop_shelves import CROPS, is_about
 from handbooks import fetch, page_of
 from haiku import ask
@@ -74,33 +75,12 @@ def fill_shelf(card, shelf):
         kept = [(b, fetch(b)) for b in choose(card, "handbooks", list({b["fulltext"]: b for b in books}.values()), 2)]
         save(folder / "handbooks.json", [{"title": b["title"], "link": page_of(b["fulltext"]), "source": b["source"], "arm": "handbooks", "text": cut(crop_pages(card["crop"], t))} for b, t in kept if len(t) > 3000])
 
-# Many trials count in local land units. A reader far away needs them turned into hectares.
-UNITS = [
-    (r"kg/da\b|/da\b|decare", "1 decare (da) is 1,000 square metres, so 100 kg/da is 1 tonne per hectare."),
-    (r"\brai\b", "1 Thai rai is 1,600 square metres, so 160 kg per rai is 1 tonne per hectare."),
-    (r"\bdunum|\bdonum", "A dunum is 2,500 square metres in Iraq, but 1,000 in most neighbouring countries."),
-    (r"\blbs?\b|pounds?\b|\bacres?\b", "1 acre is 0.4 hectare, and 1 pound per acre is about 1.1 kg per hectare."),
-    (r"\bbushels?\b", "1 US bushel is about 35 litres: roughly 27 kg of wheat, 25 kg of shelled maize or 20 kg of rice in the husk."),
-    (r"\bquintals?\b|\bq/ha\b", "1 metric quintal is 100 kg."),
-    (r"\bcentners?\b|\bs/ha\b|\bc/ha\b|\bhwt", "1 centner (also written s/ha, c/ha or hwt) is 100 kg in these sources."),
-    (r"\bhm2\b|\bhm²", "1 hm² is 1 hectare."),
-    (r"\bt/ha\b|kg/ha\b", "1 tonne per hectare is 100 grams per square metre."),
-]
-
-def add_units(name):
-    """Put a short list of the units a card really uses above its sources. No model is needed for this."""
-    path = INDEX / "cards" / "crops" / f"{name}.md"
-    text = re.sub(r"## Units on this card\n.*?\n\n(?=## Sources)", "", path.read_text(), flags=re.S)  # start fresh when run again
-    used = [line for pattern, line in UNITS if re.search(pattern, text.split("## Sources")[0], re.I)]
-    if used:
-        path.write_text(text.replace("## Sources\n", "## Units on this card\n" + "\n".join(f"- {line}" for line in used) + "\n\n## Sources\n", 1))
-
 def make(name):
     card = plan(name)
     fill_shelf(card, load(CACHE / "crops" / "shelves.json")[name])
     probe.run(card)
     probe_card.write(card)
-    add_units(name)
+    add_notes(name)
 
 if __name__ == "__main__":
     (INDEX / "cards" / "crops").mkdir(exist_ok=True)
